@@ -1,0 +1,68 @@
+{
+  "slug": "mississauga-h-holding-provision-notices-hazelhurst-road-elizabeth-street-north",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Mississauga posts holding provision notices for Hazelhurst Road and Elizabeth Street North",
+  "homeHeadline": "Holding provision notices posted for two Mississauga sites",
+  "dek": "The City posted a notice of intent to remove the H holding provision at 0 Hazelhurst Road and a document on partial removal at 23 Elizabeth St. N. and 42-46 Park St. E.",
+  "summary": "Mississauga has posted notices on removing H holding provisions at 0 Hazelhurst Road and at Elizabeth Street North and Park Street East.",
+  "tldr": [
+    "A Dec. 1 notice says the City intends to pass a by-law removing the H holding provision from lands at 0 Hazelhurst Road (file H-OZ 26-9 W2).",
+    "A Dec. 3 posting covers partial removal of the H holding provision at 23 Elizabeth St. N. and 42-46 Park St. E. (file H-OZ 26-2 W1)."
+  ],
+  "whyItMatters": "A holding provision limits development on a site until its conditions are met, so removal is a step toward allowing it.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-01",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Mississauga holding provision notices, Hazelhurst and Elizabeth",
+  "seoDescription": "Mississauga posted notices on removing H holding provisions at 0 Hazelhurst Road and at 23 Elizabeth St. N. and 42-46 Park St. E.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga has posted two public notices about H holding provisions in zoning."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "0 Hazelhurst Road, file H-OZ 26-9 W2: a notice dated Dec. 1 says the City intends to pass a by-law to remove the H holding provision from the lands shown on a key map attached to the notice.",
+        "23 Elizabeth St. N. and 42-46 Park St. E., file H-OZ 26-2 W1: a posting dated Dec. 3, titled partial removal of the H holding provision, with an attached by-law document numbered BL 0181 2026. The page does not state whether council has passed it."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "p",
+      "text": "The Elizabeth Street site is east of Elizabeth Street North and north of Park Street East. The notice pages do not give further detail on the proposals; the key map and by-law are attached as PDFs on each page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Notice of Intent to Remove \"H\" Holding Provision – H-OZ 26-9 W2 – 0 Hazelhurst Road",
+      "url": "https://www.mississauga.ca/publication/notice-of-intent-to-remove-h-holding-provision-h-oz-26-9-w2-0-hazelhurst-road/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "H OZ 26-2 W1 – Partial Removal of the \"H\" Holding Provision",
+      "url": "https://www.mississauga.ca/publication/h-oz-26-2-w1-partial-removal-of-the-h-holding-provision/",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

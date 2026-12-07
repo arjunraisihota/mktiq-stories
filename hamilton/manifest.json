@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T13:45:15.284Z",
+ "version": "2026-12-07T14:42:49.642Z",
  "stories": [
   {
    "slug": "hamilton-5-13-lake-avenue-south-council-motion-discontinue-affordable-housing-december-9-2026",
@@ -12,6 +12,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "hamilton-conservation-advisory-board-december-10-2026-devils-punchbowl-master-plan",
+   "v": "a62ad7ed4a",
+   "d": "2026-12-03"
+  },
+  {
    "slug": "hamilton-council-december-9-2026-2027-user-fees-interim-tax-levy-service-delivery-review-vacant-unit-tax",
    "v": "4b1bad495c",
    "d": "2026-12-07"
@@ -22,9 +27,29 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "hamilton-curbside-yard-waste-collection-ends-december-7-11-resumes-april-5-2027",
+   "v": "391d699908",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "hamilton-drinking-water-fluoridation-pause-woodward-plant-end-of-2026",
+   "v": "c1130a2440",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "hamilton-health-sciences-oh-west-ct-mri-central-intake-office-juravinski-27-hospitals",
+   "v": "c589de5895",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "hamilton-liquor-licence-applications-westdale-cafe-eds-sports-bar-ancaster-funeral-home-december-2026",
    "v": "00eca2ea03",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "hamilton-police-service-board-budget-committee-december-10-16-2027-budget-discussion",
+   "v": "fc13834a10",
+   "d": "2026-12-04"
   }
  ],
  "removed": []

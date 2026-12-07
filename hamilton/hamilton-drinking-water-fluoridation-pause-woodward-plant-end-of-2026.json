@@ -1,0 +1,101 @@
+{
+  "slug": "hamilton-drinking-water-fluoridation-pause-woodward-plant-end-of-2026",
+  "eventDate": "2026-12-04",
+  "headline": "Hamilton to pause drinking water fluoridation by end of 2026 after supplier cannot deliver",
+  "homeHeadline": "Hamilton to pause water fluoridation by end of 2026",
+  "dek": "Hamilton Water says its fluoride supplier cannot deliver after Nov. 30 and no replacement has been found. The City says drinking water stays safe, and staff will update Council by June 30, 2027.",
+  "summary": "Hamilton Water will temporarily stop adding fluoride at the Woodward plant by the end of 2026 because no alternate supplier could be found, according to a staff update to Council.",
+  "tldr": [
+    "Hamilton Water will pause fluoridation at the Woodward Water Treatment Plant by the end of 2026.",
+    "The City's supplier said it cannot supply fluoride after Nov. 30, 2026, and existing reserves last to year end.",
+    "Staff will update Council by June 30, 2027, or sooner if a supply is secured."
+  ],
+  "whyItMatters": "The Woodward system supplies drinking water across the city, so fluoridation will stop for most Hamilton water customers until a new supply is in place.",
+  "whatsNext": "Staff will keep seeking a supplier and update Council by June 30, 2027, or sooner if supply is secured.",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Hamilton to pause drinking water fluoridation by end of 2026",
+  "seoDescription": "Hamilton Water will pause fluoridation at the Woodward plant by the end of 2026 after a global supply shortage. The City says drinking water remains safe.",
+  "keyDates": [
+    {
+      "date": "2026-11-30",
+      "precision": "day",
+      "label": "Current fluoride supplier's contract ends",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-06-30",
+      "precision": "day",
+      "label": "Staff to update Council on fluoride supply",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Water will temporarily pause fluoridation at the Woodward Water Treatment Plant by the end of 2026, according to a Communication Update to Mayor and Members of City Council dated Dec. 4 (HW2613)."
+    },
+    {
+      "kind": "p",
+      "text": "The City says its supplier, Univar Solutions Canada Ltd., cannot supply fluoride after its contract ends on Nov. 30, 2026, because of a global supply shortage. The City has enough fluoride in reserve to last until the end of the year, but staff have not been able to secure another source."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The pause applies to the Woodward Subsystem, which supplies drinking water citywide. The City says pausing fluoridation does not affect the safety of the drinking water, and that disinfection, routine monitoring and sampling continue as usual. Fluoride is added to help prevent tooth decay."
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health will continue its oral health promotion work during the pause and will look at ways to support groups most affected by dental disease."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The Fifty Road Subsystem in Ward 10, which gets water from Grimsby, and the communal well systems in Carlisle, Freelton, Greensville and Lynden already operate without fluoridation.",
+        "Staff contacted other Ontario municipalities and other North American vendors. All said they could not supply the product.",
+        "A joint tender with another municipality closed Nov. 2, 2026. That municipality received no bids.",
+        "The City says fluoride is a by-product of phosphate fertilizer manufacturing and has a short shelf life, so large stockpiles are not feasible."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Water will work with Public Health on communications with residents and with Haldimand, Halton Region and Grimsby, which receive water from the Woodward Subsystem. Staff will continue to seek a supplier so fluoridation can resume and will update Council by June 30, 2027, or sooner if supply is secured."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Communication Update: Pause in Drinking Water Fluoridation (HW2613)",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-12/comm-update-Pause-in-Drinking-Water-Fluoridation.pdf",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "HamiltonIQ Newsroom",
+  "neighbourhoods": []
+}

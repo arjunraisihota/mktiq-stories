@@ -1,5 +1,21 @@
 {
- "version": "2026-12-07T01:50:01.628Z",
- "stories": [],
+ "version": "2026-12-07T14:42:49.646Z",
+ "stories": [
+  {
+   "slug": "richmond-hill-holiday-donation-drive-dec-1-15-city-facilities",
+   "v": "baaf454873",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "richmond-hill-winter-snow-clearing-overnight-parking-ban-dec-1-march-31",
+   "v": "e71d40f169",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "richmond-hill-yonge-street-tower-hill-road-fatal-collision-second-driver-charged",
+   "v": "b194ac59bc",
+   "d": "2026-12-04"
+  }
+ ],
  "removed": []
 }

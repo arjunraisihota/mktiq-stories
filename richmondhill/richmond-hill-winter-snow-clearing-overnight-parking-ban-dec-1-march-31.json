@@ -1,0 +1,82 @@
+{
+  "slug": "richmond-hill-winter-snow-clearing-overnight-parking-ban-dec-1-march-31",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Richmond Hill overnight street parking ban runs Dec. 1 to March 31; plowing starts at 5 cm",
+  "homeHeadline": "Richmond Hill winter parking and plowing rules",
+  "dek": "The City says plowing begins once 5 cm of snow has accumulated, and parking is banned on streets during declared Winter Events even with a permit.",
+  "summary": "Richmond Hill reminds residents of winter snow clearing and parking rules, including the overnight street parking ban from Dec. 1 to March 31.",
+  "tldr": [
+    "Overnight street parking is prohibited from 1 a.m. to 7 a.m. from Dec. 1 to March 31 unless a permit is held.",
+    "Plowing begins once 5 cm or more of snow has accumulated; main roads, sidewalks and school routes are cleared first.",
+    "Street parking is prohibited during a declared Winter Event, even with a permit."
+  ],
+  "whyItMatters": "Parking on the street during a snowfall or Winter Event can bring a ticket and can interfere with plowing.",
+  "whatsNext": "The City posts Winter Event declarations on RichmondHill.ca when 5 cm or more of snow is forecast.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-23",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Richmond Hill overnight street parking ban runs Dec. 1 to March 3",
+  "seoDescription": "The City says plowing begins once 5 cm of snow has accumulated, and parking is banned on streets during declared Winter Events even with a permit.",
+  "keyDates": [
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Overnight street parking ban ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill says it maintains 1,200 km of roads and nearly 750 km of sidewalks, and clears snow windrows from the end of more than 50,000 residential driveways. Plowing begins once 5 cm or more of snow has accumulated. Primary roads, sidewalks and school routes are cleared first, then neighbourhood roads and sidewalks."
+    },
+    {
+      "kind": "p",
+      "text": "Windrow clearing, for local residential driveways excluding Regional roads, begins about two hours after road plows start their routes. The City aims to clear at least one car width at the curb."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Overnight street parking is banned from 1 a.m. to 7 a.m., Dec. 1 to March 31, unless you have a permit.",
+        "Street parking is banned during a declared Winter Event, even with a permit. A Winter Event is declared when 5 cm or more of snow is forecast.",
+        "Do not park across the sidewalk or near the bottom of your driveway during and after a snowfall until your neighbourhood is cleared.",
+        "Do not shovel snow onto the road or sidewalk, and put bins on the right side of your driveway as you face the house, away from the curb."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Winter Event declarations are posted at RichmondHill.ca/News. City services can be reached through Access Richmond Hill at 905-771-8800 or access@richmondhill.ca. For York Region roads, call Access York at 1-877-464-9675."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Winter is Coming and Richmond Hill is Ready",
+      "url": "https://www.richmondhill.ca/news/posts/winter-is-coming-and-richmond-hill-is-ready/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-23"
+    }
+  ]
+}

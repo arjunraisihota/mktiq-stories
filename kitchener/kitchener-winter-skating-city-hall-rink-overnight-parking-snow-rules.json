@@ -1,0 +1,76 @@
+{
+  "slug": "kitchener-winter-skating-city-hall-rink-overnight-parking-snow-rules",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Kitchener's City Hall rink is open; overnight street parking is banned until March 31",
+  "homeHeadline": "City Hall rink open; winter parking rules in effect",
+  "dek": "The skating rink at Carl Zehr Square opened Dec. 4, and the city is reminding residents of snow-clearing duties and overnight parking limits in effect from Dec. 1 to March 31.",
+  "summary": "Kitchener's Carl Zehr Square rink opened Dec. 4; overnight street parking is not permitted from 2:30 to 6 a.m. through March 31.",
+  "tldr": [
+    "The City Hall rink at Carl Zehr Square opened Dec. 4 and runs daily 9 a.m. to 10 p.m., weather permitting.",
+    "Overnight street parking is not permitted from 2:30 to 6 a.m., Dec. 1 to March 31, without an exemption.",
+    "Sidewalks next to a property must be cleared within 24 hours after snowfall ends."
+  ],
+  "whyItMatters": "The rules affect where residents can park overnight and who clears sidewalks and snow banks.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-03",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener rink open; winter parking and snow rules",
+  "seoDescription": "Kitchener's Carl Zehr Square rink opened Dec. 4. Overnight street parking is banned 2:30 to 6 a.m. through March 31.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Skating",
+      "id": "skating"
+    },
+    {
+      "kind": "p",
+      "text": "The skating rink at Kitchener City Hall (Carl Zehr Square) opened for public skating on Friday, Dec. 4, and runs daily from 9 a.m. to 10 p.m., weather permitting. Change rooms are available."
+    },
+    {
+      "kind": "p",
+      "text": "New this year, a Toronto Skate Rental shop at Carl Zehr Square offers skate, skating-aid and helmet rentals and skate sharpening until the end of February, weather permitting. Skates can also be borrowed free through the Kitchener Public Library's skate lending program. Outdoor neighbourhood rinks open only with sustained cold and suitable ice; the city is seeking volunteers and rink coordinators. Details are at kitchener.ca/skating."
+    },
+    {
+      "kind": "section",
+      "heading": "Winter rules",
+      "id": "winter-rules"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Overnight street parking is not permitted from 2:30 a.m. to 6 a.m. between Dec. 1 and March 31; vehicles parked on streets overnight need a parking exemption.",
+        "When the city declares a snow event after a snowfall of 8 cm or more, on-street parking is prohibited at any time until it is lifted.",
+        "Property owners must clear sidewalks next to their property within 24 hours after a snowfall ends, and clear windrows left by plows at driveway ends.",
+        "The city says it can take up to 24 hours after snow stops to clear all routes.",
+        "Residents are asked to stay off stormwater ponds, where ice can be thin."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Snow event notifications are available at kitchener.ca/snow."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Get ready to hit the ice this winter in Kitchener",
+      "url": "https://www.kitchener.ca/news/posts/get-ready-to-hit-the-ice-this-winter-in-kitchener/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of Kitchener",
+      "title": "Get winter ready: 5 quick tips and tools for winter in Kitchener",
+      "url": "https://www.kitchener.ca/news/posts/get-winter-ready-5-quick-tips-and-tools-for-winter-in-kitchener/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}

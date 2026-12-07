@@ -1,6 +1,16 @@
 {
- "version": "2026-12-07T13:38:51.297Z",
+ "version": "2026-12-07T14:42:49.643Z",
  "stories": [
+  {
+   "slug": "kingston-cram-the-cruiser-freshco-princess-street-dec-12",
+   "v": "512c90c3b7",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "kingston-davis-tannery-lands-2-river-street-tree-removal-december",
+   "v": "91ba6750ba",
+   "d": "2026-12-01"
+  },
   {
    "slug": "kingston-event-parking-pilot-49-place-darmes-7-flat-rate-designated-events",
    "v": "828ab17f3c",
@@ -10,6 +20,21 @@
    "slug": "kingston-lasalle-causeway-permanent-bridge-replacement-261-8-million-procurement-2027",
    "v": "e040afb2de",
    "d": "2026-11-16"
+  },
+  {
+   "slug": "kingston-police-debit-card-swap-scam-student-housing",
+   "v": "704be665f4",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "kingston-transit-holiday-service-schedule-dec-21-jan-3",
+   "v": "68b6cf5de4",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "kingston-weather-based-winter-parking-restrictions-dec-1",
+   "v": "59ae006b22",
+   "d": "2026-11-25"
   }
  ],
  "removed": []

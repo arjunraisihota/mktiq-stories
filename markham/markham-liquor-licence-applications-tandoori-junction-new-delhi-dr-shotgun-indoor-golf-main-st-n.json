@@ -1,0 +1,81 @@
+{
+  "slug": "markham-liquor-licence-applications-tandoori-junction-new-delhi-dr-shotgun-indoor-golf-main-st-n",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Two Markham liquor licence applications open for public comment: New Delhi Dr. and Main St. N.",
+  "homeHeadline": "Two Markham liquor licence applications open",
+  "dek": "The Alcohol and Gaming Commission of Ontario is accepting submissions on applications for Tandoori Junction Bar and Grill and Shotgun Indoor Golf. These are applications only.",
+  "summary": "AGCO lists two new liquor sales licence applications in Markham, with submission deadlines of Dec. 15 and Dec. 29.",
+  "tldr": [
+    "Tandoori Junction Bar and Grill, 160 New Delhi Dr., Unit 26: submissions due Dec. 15.",
+    "Shotgun Indoor Golf, 98 Main St. N.: submissions due Dec. 29.",
+    "Both are new applications; neither notice says when a business would open."
+  ],
+  "whyItMatters": "Residents can make written submissions to the AGCO on a licence application before the deadline.",
+  "whatsNext": "Objections and submissions are due to the AGCO by Dec. 15 for the New Delhi Dr. application and Dec. 29 for the Main St. N. application.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-03",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "seoTitle": "Two Markham liquor licence applications open for public comment: ",
+  "seoDescription": "The Alcohol and Gaming Commission of Ontario is accepting submissions on applications for Tandoori Junction Bar and Grill and Shotgun Indoor Golf. These are app",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "AGCO deadline for submissions, Tandoori Junction",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-29",
+      "precision": "day",
+      "label": "AGCO deadline for submissions, Shotgun Indoor Golf",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists two new applications for liquor sales licences in Markham. An application is not an approval, and the AGCO notice does not say whether or when either business will open."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Tandoori Junction Bar and Grill, 160 New Delhi Dr., Unit 26: new application, indoor area, file 3823306. Submissions due Dec. 15.",
+        "Shotgun Indoor Golf, 98 Main St. N.: new application, indoor area, file 4010969. Submissions due Dec. 29."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Objections and submissions go to the AGCO by the deadline listed for each application."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv#record-3823306",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}

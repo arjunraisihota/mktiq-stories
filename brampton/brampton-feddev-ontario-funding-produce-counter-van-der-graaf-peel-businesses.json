@@ -1,0 +1,69 @@
+{
+  "slug": "brampton-feddev-ontario-funding-produce-counter-van-der-graaf-peel-businesses",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Federal funding announced for two Brampton facilities among 15 Peel businesses",
+  "homeHeadline": "Federal funding for two Brampton facilities among 15 Peel projects",
+  "dek": "FedDev Ontario announced over $23 million combined for 15 Peel businesses and organizations on Dec. 4. Two projects name Brampton facilities: The Produce Counter and Van der Graaf.",
+  "summary": "FedDev Ontario announced funding for 15 Peel businesses on Dec. 4; two projects are at Brampton facilities, The Produce Counter and Van der Graaf.",
+  "tldr": [
+    "FedDev Ontario announced a combined investment of over $23 million for 15 businesses and organizations across Peel Region on Dec. 4.",
+    "The Produce Counter Ltd. is listed for $4,000,000 toward a $23,194,020 project consolidating processing into its Brampton facility.",
+    "Van der Graaf Inc. is listed for $900,000 toward a $3,352,820 project at its Brampton facility."
+  ],
+  "whyItMatters": "The two projects put federal money toward manufacturing and processing equipment at Brampton facilities.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "BramptonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Federal funding for two Brampton facilities, FedDev Ontario",
+  "seoDescription": "FedDev Ontario announced over $23 million for 15 Peel businesses on Dec. 4. Two projects name Brampton facilities.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Federal Economic Development Agency for Southern Ontario (FedDev Ontario) announced on Dec. 4 a combined investment of over $23 million to support 15 businesses and organizations across Peel Region. The announcement was made in Brampton by Secretary of State Ruby Sahota, the MP for Brampton North-Caledon."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "p",
+      "text": "The agency's backgrounder names two projects at Brampton facilities. Other recipients on the list do not state a location."
+    },
+    {
+      "kind": "facts",
+      "caption": "Brampton projects",
+      "rows": [
+        {
+          "label": "The Produce Counter Ltd.",
+          "value": "Modernize and consolidate processing operations into its Brampton facility. Total project cost $23,194,020; FedDev Ontario contribution $4,000,000"
+        },
+        {
+          "label": "Van der Graaf Inc.",
+          "value": "Acquire and integrate advanced automated production equipment at its Brampton facility. Total project cost $3,352,820; FedDev Ontario contribution $900,000"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Canada",
+      "title": "Fifteen businesses in Peel Region receive Government of Canada support to modernize operations, strengthen supply chain resilience and accelerate growth",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

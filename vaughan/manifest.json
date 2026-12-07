@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T13:38:51.301Z",
+ "version": "2026-12-07T14:42:49.647Z",
  "stories": [
   {
    "slug": "vaughan-0-thule-street-127-unit-rental-apartment-official-plan-zoning-applications-fieldgate",
@@ -15,6 +15,11 @@
    "slug": "vaughan-new-development-applications-cold-creek-road-valley-vista-drive-major-mackenzie-drive-west",
    "v": "0609574166",
    "d": "2026-11-27"
+  },
+  {
+   "slug": "vaughan-st-joan-of-arc-chs-chaplaincy-council-michael-carty-award",
+   "v": "9bce33b73c",
+   "d": "2026-12-01"
   }
  ],
  "removed": []

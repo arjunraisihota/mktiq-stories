@@ -1,0 +1,73 @@
+{
+  "slug": "st-catharines-free-holiday-parking-honk-hohohonk-dec-24",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "St. Catharines offers three hours of free weekday parking with HONK through Dec. 24",
+  "homeHeadline": "Free holiday parking returns with HONK code",
+  "dek": "Use promo code HOHOHONK in the HONK Mobile app for up to three hours of free weekday parking at select city lots and spots downtown and in Port Dalhousie through Dec. 24.",
+  "summary": "St. Catharines is offering up to three hours of free weekday parking through Dec. 24 at select lots using the HONK app code HOHOHONK.",
+  "tldr": [
+    "Weekdays from Dec. 1 to Dec. 24, up to three hours free with the HONK Mobile app and code HOHOHONK.",
+    "Applies at select city metered lots and spots and the Ontario Street Parking Garage.",
+    "Parking remains free on weekends and from 6 p.m. to 9 a.m. daily, except during special event periods."
+  ],
+  "whyItMatters": "Shoppers downtown and in Port Dalhousie can save on parking in December.",
+  "whatsNext": "The promotion runs through Thursday, Dec. 24.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-30",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free holiday parking with HONK in St. Catharines",
+  "seoDescription": "St. Catharines offers up to three hours of free weekday parking Dec. 1 to 24 at select lots using HONK promo code HOHOHONK.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Last day of free holiday parking promotion",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines is offering up to three hours of free weekday parking at select city metered lots and spots and the Ontario Street Parking Garage, for people heading downtown or to Port Dalhousie. The offer runs weekdays from Tuesday, Dec. 1 to Thursday, Dec. 24."
+    },
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Enter promo code HOHOHONK in the HONK Mobile app. Credit card information is not required for the free parking.",
+        "The three-hour time limit still applies. For longer stays, the Garden Park / Carlisle Street Parking Garage and Ontario Street Parking Garage offer regular paid parking.",
+        "Parking at city lots, garages and on-street spaces remains free on weekends and from 6 p.m. to 9 a.m. daily, except during special event parking periods.",
+        "Last year the code was used more than 6,800 times, saving visitors $34,800 in parking fees, the city says."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Help with the app is available at Citizens First, St. Catharines City Hall, 50 Church St., or by calling 905-688-5600."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Free holiday parking with HONK is back",
+      "url": "https://www.stcatharines.ca/news/posts/free-holiday-parking-with-honk-is-back/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-30"
+    }
+  ]
+}

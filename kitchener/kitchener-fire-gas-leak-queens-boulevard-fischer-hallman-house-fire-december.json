@@ -1,0 +1,70 @@
+{
+  "slug": "kitchener-fire-gas-leak-queens-boulevard-fischer-hallman-house-fire-december",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Kitchener Fire reports Queen's Boulevard gas leak and Fischer-Hallman Road house fire",
+  "homeHeadline": "Kitchener Fire: gas leak near hospital, house fire",
+  "dek": "Kitchener Fire responded to a gas line strike on Queen's Boulevard on Dec. 4 and a house fire on Fischer-Hallman Road on Dec. 2 that sent two residents to hospital.",
+  "summary": "Kitchener Fire handled a Dec. 4 gas leak on Queen's Boulevard near a hospital and a Dec. 2 Fischer-Hallman Road house fire causing about $500,000 in damage.",
+  "tldr": [
+    "Dec. 4: a gas line was damaged during construction on Queen's Boulevard; Kitchener Utilities stopped the leak and no hazardous gas levels were found.",
+    "Dec. 2: a house fire on Fischer-Hallman Road sent two residents to hospital with burns and smoke inhalation; estimated loss is about $500,000.",
+    "The Fischer-Hallman fire is not considered suspicious."
+  ],
+  "whyItMatters": "The reports give residents the outcome of two incidents that drew multiple crews.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Kitchener Fire: Queen's Blvd gas leak, Fischer-Hallman fire",
+  "seoDescription": "Kitchener Fire responded to a gas leak on Queen's Boulevard Dec. 4 and a Fischer-Hallman Road house fire Dec. 2 with about $500,000 in damage.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Queen's Boulevard gas leak, Dec. 4",
+      "id": "gas-leak"
+    },
+    {
+      "kind": "p",
+      "text": "Kitchener Fire responded to a natural gas leak on Queen's Boulevard shortly after 1:30 p.m. on Dec. 4 after a gas line was damaged during construction work. Four fire trucks attended. Crews monitored the air in nearby homes and at the adjacent hospital and detected no hazardous gas levels or other impacts."
+    },
+    {
+      "kind": "p",
+      "text": "Kitchener Utilities stopped the leak and will complete repairs to the gas line. Natural gas odours were detected in parts of the hospital, and precautionary measures included temporarily shutting down its ventilation system. Hospital officials advised that impacts on patients were minimal and maintenance staff were working to restore the system."
+    },
+    {
+      "kind": "section",
+      "heading": "Fischer-Hallman Road house fire, Dec. 2",
+      "id": "house-fire"
+    },
+    {
+      "kind": "p",
+      "text": "Just before 6 p.m. on Dec. 2, crews responded to a fire at a two-storey detached home on Fischer-Hallman Road, with heavy smoke coming from the second floor. Firefighters started with a defensive attack, then went inside and put out the fire. Two residents were taken to hospital for burns and smoke inhalation. No firefighters were injured."
+    },
+    {
+      "kind": "p",
+      "text": "The fire caused significant structural damage, with estimated losses of about $500,000. The occupants are displaced. The city says the fire is not considered suspicious."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Kitchener Fire Department: Incident report – December 4, 2026",
+      "url": "https://www.kitchener.ca/news/posts/kitchener-fire-department-incident-report-december-4-2026/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    },
+    {
+      "publisher": "City of Kitchener",
+      "title": "Kitchener Fire Department: Major incident report - December 2, 2026",
+      "url": "https://www.kitchener.ca/news/posts/kitchener-fire-department-major-incident-report-december-2-2026/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}

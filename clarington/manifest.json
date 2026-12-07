@@ -1,10 +1,20 @@
 {
- "version": "2026-12-07T13:38:51.296Z",
+ "version": "2026-12-07T14:42:49.641Z",
  "stories": [
+  {
+   "slug": "clarington-2400-green-road-brookhill-phase-5-holding-symbol-removal-notice",
+   "v": "6e0f1a09d6",
+   "d": "2026-12-04"
+  },
   {
    "slug": "clarington-winter-program-registration-opens-wednesday-december-16-7-am",
    "v": "f42e00550a",
    "d": "2026-11-25"
+  },
+  {
+   "slug": "newcastle-king-avenue-west-lane-restrictions-dec-3-17",
+   "v": "d9f416264f",
+   "d": "2026-12-02"
   }
  ],
  "removed": []

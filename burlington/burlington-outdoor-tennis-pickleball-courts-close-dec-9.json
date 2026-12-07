@@ -1,0 +1,68 @@
+{
+  "slug": "burlington-outdoor-tennis-pickleball-courts-close-dec-9",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Burlington outdoor tennis and pickleball courts close for winter, finishing Dec. 9",
+  "homeHeadline": "Outdoor tennis and pickleball courts closing Dec. 7 to 9",
+  "dek": "The City says closures begin Dec. 7 and are phased in through the week, with all outdoor courts closed by the end of the day on Dec. 9.",
+  "summary": "Burlington's outdoor tennis and pickleball courts are closing for the winter in phases from Dec. 7, with all closed by the end of Dec. 9.",
+  "tldr": [
+    "Closures of Burlington's outdoor tennis and pickleball courts begin Monday, Dec. 7.",
+    "All courts are to be closed by the end of the day on Dec. 9."
+  ],
+  "whyItMatters": "Players have until midweek to use the outdoor courts before the 2026 season ends.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington outdoor courts close for winter, Dec. 7-9",
+  "seoDescription": "Burlington's outdoor tennis and pickleball courts begin closing for winter on Dec. 7. All will be closed by the end of Dec. 9.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Court closures begin",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "All outdoor courts closed by end of day",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington says its outdoor tennis and pickleball courts begin closing for the winter season on Monday, Dec. 7."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "p",
+      "text": "Closures will be phased in throughout the week and completed by the end of the day on Dec. 9. The City's notice does not list which courts close on which day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Outdoor tennis and pickleball courts closing for 2026 season",
+      "url": "https://www.burlington.ca/news-and-notices/posts/facility-sports-field-and-pool-closures/outdoor-tennis-and-pickleball-courts-closing-for-2026-season/",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

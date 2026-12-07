@@ -1,0 +1,90 @@
+{
+  "slug": "hamilton-health-sciences-oh-west-ct-mri-central-intake-office-juravinski-27-hospitals",
+  "headline": "Regional CT and MRI referral office near Juravinski Hospital now routes scans for 27 hospital organizations",
+  "homeHeadline": "Regional CT and MRI intake run from Hamilton",
+  "dek": "Hamilton Health Sciences hosts the Ontario Health West central intake office, which launched in September. A March 2027 phase will look for the earliest appointment within about 45 to 80 kilometres.",
+  "summary": "Hamilton Health Sciences says a central intake office near Juravinski Hospital now handles CT and MRI referrals for 27 hospital organizations across Ontario Health West.",
+  "tldr": [
+    "The OH West Diagnostic Imaging Central Intake Program launched in September and covers 27 hospital organizations.",
+    "Referrals go through one process to 40 hospital sites with 51 CT and 38 MRI machines.",
+    "From March 2027, the system will weigh wait times and travel to find the earliest appointment."
+  ],
+  "whyItMatters": "Hamilton Health Sciences says patients in the region could previously face very different waits for the same scan depending on where a referral was sent.",
+  "whatsNext": "Regional load balancing is set to begin in March 2027.",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "CT and MRI central intake office near Juravinski, Hamilton",
+  "seoDescription": "Hamilton Health Sciences hosts a regional CT and MRI central intake office for 27 hospital organizations. Load balancing across sites begins March 2027.",
+  "keyDates": [
+    {
+      "date": "2027-03-01",
+      "precision": "month",
+      "label": "Regional load balancing phase begins (March 2027)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Health Sciences (HHS) says the Ontario Health West Diagnostic Imaging Central Intake Program launched in September and now coordinates non-emergency CT and MRI referrals for 27 hospital organizations. HHS marked the opening of the program's central intake office, located near Juravinski Hospital, in a story posted Dec. 7."
+    },
+    {
+      "kind": "p",
+      "text": "Physicians across the region now submit referrals through one centralized process, known as WE-CARE 2 IMAGE. Patients can be directed to one of 40 hospital sites, which together have 51 CT machines and 38 MRI machines. The region runs from Windsor to Niagara, Hamilton and Kitchener-Waterloo, and north to Grey-Bruce and Owen Sound."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "HHS says hospitals used to manage referrals independently, so a patient could wait months at one hospital for an exam that another nearby hospital could book within days. Under the new model, HHS is the regional hub, and 15 HHS clerks review referrals for completeness, check for duplicates and route them."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "In the first phase, referrals go to the hospital site the referring physician names on the requisition.",
+        "The office has processed 100,000 CT and MRI referrals, HHS says.",
+        "The project team developed standardized requisition forms and 175 common core protocols for frequently performed exams.",
+        "A patient survey during planning found most respondents preferred an earlier appointment even if it meant travelling farther, HHS says."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Beginning in March 2027, the next phase will introduce regional load balancing. The system will consider service availability, patient location, wait times and ability to travel, and aim to find the earliest appointment within about 45 to 80 kilometres of a patient's home. HHS notes that travel is not an option for everyone."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Health Sciences",
+      "title": "27 hospital organizations work together for more equitable access to CTs and MRIs",
+      "url": "https://www.hamiltonhealthsciences.ca/share/more-equitable-access-ct-mri/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "HamiltonIQ Newsroom",
+  "neighbourhoods": []
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "kingston-weather-based-winter-parking-restrictions-dec-1",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Kingston overnight winter parking rules in effect: weather-based in December, a full ban in January and February",
+  "homeHeadline": "Kingston winter parking rules now in effect",
+  "dek": "In December and March, overnight on-street parking is restricted only when weather requires it. In January and February, it is not permitted at all.",
+  "summary": "Kingston's winter overnight parking restrictions took effect Dec. 1, with bans announced the afternoon before they apply.",
+  "tldr": [
+    "Weather-based overnight on-street restrictions began Dec. 1.",
+    "December and March bans apply only when conditions require; January and February bans apply regardless of weather.",
+    "When a ban is on, parking is prohibited 1 a.m. to 7 a.m. (12 a.m. to 7 a.m. near Kingston General Hospital)."
+  ],
+  "whyItMatters": "Vehicles left on the street during a ban can be ticketed and towed.",
+  "whatsNext": "Watch for ban announcements each afternoon through the City's website, news releases and social media.",
+  "topic": "town-hall",
+  "seoTitle": "Kingston overnight winter parking rules in effect: weather-based ",
+  "seoDescription": "In December and March, overnight on-street parking is restricted only when weather requires it. In January and February, it is not permitted at all.",
+  "eventDate": "2026-11-25",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Weather-based overnight parking restrictions begin",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Kingston's on-street overnight winter parking restrictions took effect Tuesday, Dec. 1. During December and March, overnight on-street parking is restricted only if the weather and conditions require it. During January and February, overnight on-street parking is not permitted no matter the weather."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Ban hours",
+          "value": "1 a.m. to 7 a.m. on City streets"
+        },
+        {
+          "label": "Near Kingston General Hospital",
+          "value": "12 a.m. to 7 a.m."
+        },
+        {
+          "label": "Dec. and March",
+          "value": "Ban only if weather requires"
+        },
+        {
+          "label": "Jan. and Feb.",
+          "value": "No overnight on-street parking, regardless of weather"
+        },
+        {
+          "label": "Enforcement",
+          "value": "Ticketing and towing"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says bans will be announced in the afternoon before the night they take effect, through news releases, the City's winter parking webpage and social media. Residents can subscribe to the City's newsletter for ban notifications."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The City says crews need streets clear of parked vehicles to respond to winter weather."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "Weather-based winter parking restrictions go into effect on Dec. 1, 2026",
+      "url": "https://www.cityofkingston.ca/news/posts/weather-based-winter-parking-restrictions-go-into-effect-on-dec-1-2026/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-25"
+    }
+  ]
+}

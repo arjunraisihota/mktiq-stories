@@ -1,0 +1,88 @@
+{
+  "slug": "newmarket-16860-16920-leslie-street-321-townhouse-site-plan-application",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Site plan application filed for 321 townhouses at 16860 and 16920 Leslie St., Newmarket",
+  "homeHeadline": "321 townhouses proposed on Leslie St., Newmarket",
+  "dek": "Newmarket's active developments list shows a site plan application in progress for 321 townhouse units at 16860 and 16920 Leslie St. No public meeting date is listed.",
+  "summary": "A site plan application for 321 townhouse units at 16860 and 16920 Leslie St. is listed as in progress on Newmarket's active developments list.",
+  "tldr": [
+    "The application, file PLN-SPA-2026-007, is listed as Site Plan Application In Progress.",
+    "It would permit 321 townhouse units: 98 on public roads and 223 on private roads.",
+    "The owner is listed as Leslie Street (FGH) Inc."
+  ],
+  "whyItMatters": "Site plan applications set out the layout and details of a proposed development before it can proceed.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-26",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "seoTitle": "Site plan application filed for 321 townhouses at 16860 and 16920",
+  "seoDescription": "Newmarket's active developments list shows a site plan application in progress for 321 townhouse units at 16860 and 16920 Leslie St. No public meeting date is l",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket's active developments list shows a site plan application in progress for 16860 and 16920 Leslie St. The application would permit the development of 321 townhouse units, 98 of them on public roads and 223 on private roads."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "File",
+          "value": "PLN-SPA-2026-007"
+        },
+        {
+          "label": "Location",
+          "value": "16860 and 16920 Leslie St."
+        },
+        {
+          "label": "Type",
+          "value": "Site plan application"
+        },
+        {
+          "label": "Stage",
+          "value": "Site Plan Application In Progress"
+        },
+        {
+          "label": "Owner",
+          "value": "Leslie Street (FGH) Inc"
+        },
+        {
+          "label": "Proposed use",
+          "value": "Residential: 321 townhouse units"
+        },
+        {
+          "label": "Record last edited",
+          "value": "Nov. 26"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The record does not list a public meeting date. An application in progress is not an approval."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Active Developments: PLN-SPA-2026-007",
+      "url": "https://services3.arcgis.com/tSwsWwbYRimLwcCZ/arcgis/rest/services/OPENNewmarket_Active_Developments/FeatureServer/23/query?where=FILE_NUM%3D%27PLN-SPA-2026-007%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-26"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "welland-committee-of-adjustment-dec-16-hearing-broadway-gaiser-walts-clare",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Welland Committee of Adjustment to hear consent and variance applications Dec. 16",
+  "homeHeadline": "Welland Committee of Adjustment hearing Dec. 16",
+  "dek": "The committee will consider six applications at 5 p.m. on Dec. 16, covering properties on Broadway, Gaiser Road, Walts Street and Clare Avenue. Written comments are due by Dec. 10.",
+  "summary": "Welland's Committee of Adjustment will hold a Dec. 16 public hearing on six consent and minor variance applications; written comments are due Dec. 10.",
+  "tldr": [
+    "Hearing: 5 p.m., Wednesday, Dec. 16, Council Chambers, 60 East Main Street; livestreamed.",
+    "Applications cover 396 Broadway, 698 Gaiser Road, 144 Walts Street and 782-784 Clare Avenue.",
+    "Written comments are due to the Secretary-Treasurer by Thursday, Dec. 10."
+  ],
+  "whyItMatters": "Residents can speak at the hearing or send written comments before it; only those who ask in writing are notified of the decision.",
+  "whatsNext": "Written comments are due Dec. 10 and the hearing is Dec. 16 at 5 p.m.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-26",
+  "author": "WellandIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Welland Committee of Adjustment hearing Dec. 16",
+  "seoDescription": "Welland's Committee of Adjustment will hear consent and minor variance applications on Dec. 16; written comments are due Dec. 10.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Written comments due",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Committee of Adjustment hearing, 5 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Welland's Committee of Adjustment will hold a public hearing at 5 p.m. on Wednesday, Dec. 16, in Council Chambers at Civic Square, 60 East Main Street, to consider six applications. These are applications, not decisions. The hearing will be livestreamed at welland.ca/city-hall/mayor-and-council/council-livestream/."
+    },
+    {
+      "kind": "section",
+      "heading": "The applications",
+      "id": "applications"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "396 Broadway (PLCON202600262 and PLMV202600268): consent to convey about 369.1 square metres, creating one new lot fronting Santone Avenue for a future dwelling. Variances would allow deck stairs to encroach 3.47 metres into the rear yard (3 metres permitted) and a 4.4-metre rear yard for the retained dwelling (6 metres required).",
+        "698 Gaiser Road (PLCON202600276 and PLMV202600277): consent to convey about 2,840.8 square metres for one new lot for future residential use. A variance would allow a 9.73-metre driveway width (6 metres permitted) and a zero-metre driveway setback from the east side lot line (0.6 metres required) on the retained lot.",
+        "144 Walts Street (PLMV202600278): variance to allow a proposed 26.8-square-metre accessory building and an existing outdoor fireplace on a lot with no principal building. The existing open pergola would be replaced and roofed.",
+        "782-784 Clare Avenue (PLMV202600279): variance to permit two existing sea can storage containers in a Neighbourhood Commercial zone, used with the existing restaurant. No new development is proposed."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The notice's headline lists 369 Broadway and 144 Watts; the body of the notice gives 396 Broadway and 144 Walts St."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can attend in person or send written comments to the Secretary-Treasurer, Committee of Adjustment, by Thursday, Dec. 10 (cofa@welland.ca, 905-735-1700 x 2258). Those who want notice of the decision must request it in writing."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The committee will consider the applications at the Dec. 16 hearing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "Notice of Public Hearing Concerning Applications for Consent and Minor Variance: 369 Broadway, 698 Gaiser, 144 Watts, and 782-784 Clare",
+      "url": "https://www.welland.ca/news/posts/notice-of-public-hearing-concerning-applications-for-consent-and-minor-variance-369-broadway-698-gaiser-144-watts-and-782-784-clare/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-26"
+    }
+  ]
+}

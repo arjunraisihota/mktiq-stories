@@ -1,0 +1,119 @@
+{
+  "slug": "pickering-squires-beach-mckay-road-closures-duffin-creek-dec-12-13",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PickeringIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false,
+  "headline": "Squires Beach and McKay roads close intermittently Dec. 12 and 13 for Duffin Creek plant work",
+  "homeHeadline": "Squires Beach, McKay road closures Dec. 12-13",
+  "dek": "Durham Region says weekend construction at the Duffin Creek Water Pollution Control Plant will close the intersection from time to time between 9 a.m. and 3 p.m.",
+  "summary": "Durham Region will close the Squires Beach Road and McKay Road intersection intermittently Dec. 12 and 13, with Dec. 19 and 20 held as backup dates.",
+  "tldr": [
+    "Intermittent closures at Squires Beach Road and McKay Road run 9 a.m. to 3 p.m. on Dec. 12 and 13.",
+    "Dec. 19 and 20 are alternate dates if needed.",
+    "The plant's main gate is closed 8 a.m. to 4 p.m.; access is rerouted to Gate 5 at 865 McKay Road."
+  ],
+  "whyItMatters": "Drivers near the Duffin Creek plant on weekends can expect traffic control, noise, and possible steam plumes.",
+  "whatsNext": "Closures resume Dec. 12 and 13 from 9 a.m. to 3 p.m.",
+  "topic": "neighbourhoods",
+  "seoTitle": "Squires Beach and McKay roads close intermittently Dec. 12 and 13",
+  "seoDescription": "Durham Region says weekend construction at the Duffin Creek Water Pollution Control Plant will close the intersection from time to time between 9 a.m. and 3 p.m",
+  "eventDate": "2026-12-04",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Road closures, 9 a.m. to 3 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "Road closures, 9 a.m. to 3 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Alternate closure date if needed",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Regional Municipality of Durham says weekend construction at the Duffin Creek Water Pollution Control Plant in Pickering will require temporary road closures at the intersection of Squires Beach Road and McKay Road. Closures also took place Dec. 5 and 6."
+    },
+    {
+      "kind": "p",
+      "text": "The work is for upgrades and improvements to the facility and will take place inside the plant. The closures are for safety reasons, the Region says."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Squires Beach Road and McKay Road, Pickering"
+        },
+        {
+          "label": "Next closures",
+          "value": "Dec. 12 and 13, 9 a.m. to 3 p.m."
+        },
+        {
+          "label": "Alternate dates if needed",
+          "value": "Dec. 19 and 20, 9 a.m. to 3 p.m."
+        },
+        {
+          "label": "Main Gate",
+          "value": "Closed to public access 8 a.m. to 4 p.m.; use Gate 5 at 865 McKay Road"
+        },
+        {
+          "label": "Emergency vehicles",
+          "value": "Access maintained at all times"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Closures will be intermittent during the day, and traffic control personnel will assist motorists and pedestrians. Water sample deliveries to the Regional Environmental Lab will continue through Gate 5. Weather may affect the schedule."
+    },
+    {
+      "kind": "p",
+      "text": "Nearby residents may notice noise and ground vibrations from the equipment. Visible steam plumes may also be seen during steam blow operations; the Region says these are mostly water vapour and do not present a health or safety hazard. The work is being done under a temporary noise exemption granted by the City of Pickering."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Prudence Cheung, Region of Durham, at Prudence.Cheung@durham.ca or 289-830-4501. More information is at durham.ca/DuffinCreekSteamBlow."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Regional Municipality of Durham",
+      "title": "Notice of Construction - Road closures at the intersection of Squires Beach Road and McKay Road in Pickering",
+      "url": "https://www.durham.ca/news/posts/notice-of-construction-road-closures-at-the-intersection-of-squires-beach-road-and-mckay-road-in-pickering/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    }
+  ]
+}

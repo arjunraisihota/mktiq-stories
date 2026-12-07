@@ -1,0 +1,81 @@
+{
+  "slug": "kingston-cram-the-cruiser-freshco-princess-street-dec-12",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Cram the Cruiser food drive at FreshCo on Princess Street, Dec. 12",
+  "homeHeadline": "Cram the Cruiser food drive, Dec. 12",
+  "dek": "Kingston Police Community Volunteers invite residents to donate non-perishable food or cash for the local food bank on Saturday, Dec. 12.",
+  "summary": "Kingston Police Community Volunteers will collect food and cash donations for the local food bank at FreshCo, 2327 Princess St., on Dec. 12.",
+  "tldr": [
+    "The food drive runs Saturday, Dec. 12, 10 a.m. to 4 p.m. at FreshCo, 2327 Princess St.",
+    "Donations of non-perishable food or cash support the local food bank."
+  ],
+  "whyItMatters": "Residents can donate while shopping; police say last year's event collected more than 200 bags of groceries.",
+  "whatsNext": "The drive runs Saturday, Dec. 12, from 10 a.m. to 4 p.m.",
+  "topic": "neighbourhoods",
+  "seoTitle": "Cram the Cruiser food drive at FreshCo on Princess Street, Dec. 1",
+  "seoDescription": "Kingston Police Community Volunteers invite residents to donate non-perishable food or cash for the local food bank on Saturday, Dec. 12.",
+  "eventDate": "2026-12-03",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Cram the Cruiser at FreshCo, 10 a.m. to 4 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Kingston Police Community Volunteers are inviting residents to help Cram the Cruiser with donations for the local food bank. Residents can donate non-perishable food items or make a cash contribution."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "FreshCo, 2327 Princess St., Kingston"
+        },
+        {
+          "label": "When",
+          "value": "Saturday, Dec. 12, 10 a.m. to 4 p.m."
+        },
+        {
+          "label": "What to give",
+          "value": "Non-perishable food or cash"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Kingston Police say last year's event collected more than 200 bags of groceries, along with significant cash donations."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Kingston Police",
+      "title": "Cram the Cruiser Returns December 12",
+      "url": "https://www.kingstonpolice.ca/news/posts/cram-the-cruiser-returns-december-12/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}

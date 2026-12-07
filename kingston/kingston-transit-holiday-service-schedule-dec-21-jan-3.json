@@ -1,0 +1,143 @@
+{
+  "slug": "kingston-transit-holiday-service-schedule-dec-21-jan-3",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Kingston Transit runs modified holiday schedule Dec. 21 to Jan. 3",
+  "homeHeadline": "Kingston Transit holiday schedule, Dec. 21 to Jan. 3",
+  "dek": "Most weekday routes will run on a Saturday schedule and weekends on a Sunday schedule. There is no service on Dec. 25 or Jan. 1, and fares are free all day on Dec. 31.",
+  "summary": "Kingston Transit will run modified schedules from Dec. 21 through Jan. 3, with no service on Dec. 25 and Jan. 1 and free fares on Dec. 31.",
+  "tldr": [
+    "From Dec. 21 through Jan. 3, most weekday routes run on a Saturday schedule and weekends on a Sunday schedule.",
+    "There is no service on Dec. 25 or Jan. 1; Dec. 26 and 27 are Sunday service.",
+    "Fares are free all day on Dec. 31, and route N1 runs until about 3 a.m."
+  ],
+  "whyItMatters": "Riders planning holiday travel, work shifts or trips to CFB Kingston should check the changes, including the peak-only Route 12.",
+  "whatsNext": "Plan trips at kingstontransit.ca or on the Transit app before the modified schedule starts Dec. 21.",
+  "topic": "transit",
+  "seoTitle": "Kingston Transit runs modified holiday schedule Dec. 21 to Jan. 3",
+  "seoDescription": "Most weekday routes will run on a Saturday schedule and weekends on a Sunday schedule. There is no service on Dec. 25 or Jan. 1, and fares are free all day on D",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Modified holiday schedule begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "No service",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Free fares all day",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "No service",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Modified holiday schedule ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Kingston Transit will run a modified schedule from Monday, Dec. 21 through Sunday, Jan. 3. The City of Kingston says the temporary changes reflect holiday travel patterns."
+    },
+    {
+      "kind": "p",
+      "text": "From Monday to Friday, most routes will run on a Saturday schedule. Two exceptions apply. Express routes 501 and 502 will have 15-minute service from the start of the day until 7 p.m. Route 12 will operate during peak times only between Downtown and CFB Kingston, with no service to St. Lawrence College. On Saturdays and Sundays, buses will run on a Sunday schedule."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Dec. 21 to Jan. 3",
+          "value": "Modified schedule"
+        },
+        {
+          "label": "Weekdays",
+          "value": "Most routes on Saturday schedule"
+        },
+        {
+          "label": "Weekends",
+          "value": "Sunday schedule"
+        },
+        {
+          "label": "Dec. 25",
+          "value": "No service; customer service office closed"
+        },
+        {
+          "label": "Dec. 26 and 27",
+          "value": "Sunday service; customer service office closed"
+        },
+        {
+          "label": "Dec. 31",
+          "value": "Free fares all day; N1 route available until about 3 a.m."
+        },
+        {
+          "label": "Jan. 1",
+          "value": "No service; customer service office closed"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Customer service hours are 6:30 a.m. to 6:30 p.m. on Dec. 23, 24, 29, 30 and 31. The customer service office is also closed on Dec. 28."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Weekday service on a Saturday schedule means fewer trips on many routes, and Route 12 will not reach St. Lawrence College during the period."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Riders can plan trips at kingstontransit.ca or on the Transit app. Trip-planning questions can go to customer relations at 613-546-0000 or ContactUs@CityofKingston.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "Kingston Transit holiday service schedule",
+      "url": "https://www.cityofkingston.ca/news/posts/kingston-transit-holiday-service-schedule-1/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ]
+}

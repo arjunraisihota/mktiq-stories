@@ -1,0 +1,82 @@
+{
+  "slug": "newcastle-king-avenue-west-lane-restrictions-dec-3-17",
+  "review": {
+    "status": "approved",
+    "by": "ClaringtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "ClaringtonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false,
+  "headline": "Lane restrictions on King Avenue West in Newcastle through Dec. 17 for culvert work",
+  "homeHeadline": "King Avenue West lane restrictions, Newcastle",
+  "dek": "Durham Region says work near North Street and Baldwin Street to repair a concrete culvert will cause short delays and sidewalk interruptions until Dec. 17.",
+  "summary": "Durham Region has lane restrictions on King Avenue West (Highway 2) near North Street and Baldwin Street in Newcastle from Dec. 3 to 17.",
+  "tldr": [
+    "Lane restrictions run Dec. 3 to 17 on King Avenue West near North Street and Baldwin Street.",
+    "The work is a temporary flow passage system for Foster Creek and a concrete culvert repair.",
+    "Short traffic delays and sidewalk interruptions are possible; weather may affect the schedule."
+  ],
+  "whyItMatters": "Drivers, cyclists and pedestrians passing through Newcastle's main road should expect delays.",
+  "whatsNext": "Lane restrictions are scheduled through Dec. 17.",
+  "topic": "transit",
+  "seoTitle": "Lane restrictions on King Avenue West in Newcastle through Dec. 1",
+  "seoDescription": "Durham Region says work near North Street and Baldwin Street to repair a concrete culvert will cause short delays and sidewalk interruptions until Dec. 17.",
+  "eventDate": "2026-12-02",
+  "keyDates": [
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "Lane restrictions scheduled to end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Region of Durham is advising of lane restrictions on King Avenue West (Durham Regional Highway 2) in Newcastle, in Clarington, from Dec. 3 to 17."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "King Avenue West from North Street/Baldwin Street to west of North Street/Baldwin Street"
+        },
+        {
+          "label": "When",
+          "value": "Dec. 3 to 17, weather permitting"
+        },
+        {
+          "label": "Why",
+          "value": "Construct a temporary flow passage system for Foster Creek and repair the concrete culvert"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Region says residents may experience short traffic delays and sidewalk interruptions and asks drivers to use caution for pedestrians, cyclists and work crews. A live map of construction is at durham.ca/TrafficWatch."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Regional Municipality of Durham",
+      "title": "Upcoming lane restrictions on King Avenue West in Newcastle",
+      "url": "https://www.durham.ca/news/posts/upcoming-lane-restrictions-on-king-avenue-west-in-newcastle/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-02"
+    }
+  ]
+}

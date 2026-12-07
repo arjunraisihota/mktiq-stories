@@ -1,0 +1,55 @@
+{
+  "slug": "london-police-warn-payment-card-frauds-taxi-rideshare-food-delivery-pin-card-switching",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "London police warn of payment card frauds involving requests to pay for taxis, rideshares and deliveries",
+  "homeHeadline": "Police warn of debit card and PIN frauds",
+  "dek": "Police say suspects offered cash for a victim's debit card, distracted them to get the PIN and sometimes switched the card. Investigators believe the incidents are connected.",
+  "summary": "London police are investigating a series of connected payment card frauds and share steps to protect your PIN and card.",
+  "tldr": [
+    "Suspects ask victims to use their debit card on a portable payment terminal in exchange for cash, police say.",
+    "Police say PINs were obtained and some cards were switched, then used for unauthorized withdrawals and purchases.",
+    "Anyone with information is asked to call 519-661-5670."
+  ],
+  "whyItMatters": "The warning explains how the scheme works and what to do if a stranger asks to use your card.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-26",
+  "author": "LondonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "seoTitle": "London police warn of debit card and PIN fraud series",
+  "seoDescription": "London police are investigating connected payment card frauds in which suspects ask to use a debit card for taxi or delivery payments.",
+  "townWide": true,
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What police say is happening",
+      "id": "what-police-say-is-happening"
+    },
+    {
+      "kind": "p",
+      "text": "London Police Service Financial Crime Unit members are investigating a series of frauds in which individuals ask for help paying for taxis, rideshares or food deliveries. Police say suspects claim they cannot pay with cash, Apple Pay or their own card, and offer cash if the victim uses a debit card on a portable terminal in or near a vehicle. During the transaction they distract victims and obtain PINs, and in some cases swap cards. The cards and PINs were then used for unauthorized withdrawals and purchases. Suspects were associated with several vehicles, including white and grey Hyundai Elantras."
+    },
+    {
+      "kind": "section",
+      "heading": "How to protect yourself",
+      "id": "how-to-protect-yourself"
+    },
+    {
+      "kind": "p",
+      "text": "Police advise residents to be cautious if a stranger asks to use their card for payment, never let anyone handle their card, shield the keypad, check that the returned card is theirs, review account activity and tell their financial institution right away if a card may be stolen or switched. Anyone with information can call 519-661-5670."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London Police Service",
+      "title": "FINANCIAL CRIME UNIT INVESTIGATION 26-705515",
+      "url": "https://www.londonpolice.ca/news/posts/financial-crime-unit-investigation-26-705515/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-26"
+    }
+  ]
+}

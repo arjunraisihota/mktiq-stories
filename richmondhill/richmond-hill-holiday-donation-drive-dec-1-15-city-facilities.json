@@ -1,0 +1,78 @@
+{
+  "slug": "richmond-hill-holiday-donation-drive-dec-1-15-city-facilities",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Richmond Hill Holiday Donation Drive runs to Dec. 15 at more than 20 city facilities",
+  "homeHeadline": "Richmond Hill donation drive runs to Dec. 15",
+  "dek": "Residents can drop off non-perishable food, new unwrapped toys, toiletries and other items at fire stations, recreation and culture facilities and library branches.",
+  "summary": "Richmond Hill's annual Holiday Donation Drive runs Dec. 1 to 15, with drop-offs at more than 20 City facilities.",
+  "tldr": [
+    "Drop-offs run Dec. 1 to 15 at more than 20 City facilities.",
+    "Food goes to the Richmond Hill Community Food Bank; toys and other items support The Salvation Army, Yellow Brick House and York Hills Centre for Children, Youth and Families.",
+    "Food must be non-perishable and within its best before date."
+  ],
+  "whyItMatters": "The City lists baking items, non-perishable food, school snacks, new unwrapped toys and toiletries among the most urgently needed items.",
+  "whatsNext": "The drive ends Dec. 15; the full donation guide and drop-off list are at RichmondHill.ca/DonationDrive.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-02",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Richmond Hill Holiday Donation Drive runs to Dec. 15 at more than",
+  "seoDescription": "Residents can drop off non-perishable food, new unwrapped toys, toiletries and other items at fire stations, recreation and culture facilities and library branc",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Donation drive ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill's annual Holiday Donation Drive runs from Dec. 1 to 15. Residents can drop off items at more than 20 City facilities, including Richmond Hill fire stations, recreation and culture facilities and Richmond Hill Public Library branches."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Most urgently needed: baking items, non-perishable food items, school snacks, new unwrapped toys and toiletries.",
+        "Food donations go to the Richmond Hill Community Food Bank.",
+        "New toys, toiletries and other non-food items support The Salvation Army, Yellow Brick House and York Hills Centre for Children, Youth and Families.",
+        "Food donations must be non-perishable and within their best before date."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The drive closes Dec. 15. The full donation guide and list of drop-off locations are at RichmondHill.ca/DonationDrive."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "A Little Giving Goes A Long Way",
+      "url": "https://www.richmondhill.ca/news/posts/a-little-giving-goes-a-long-way/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-02"
+    }
+  ]
+}

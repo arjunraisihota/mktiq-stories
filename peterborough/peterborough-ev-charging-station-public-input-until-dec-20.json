@@ -1,0 +1,81 @@
+{
+  "slug": "peterborough-ev-charging-station-public-input-until-dec-20",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PeterboroughIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Peterborough seeks public input on future EV charging station locations until Dec. 20",
+  "homeHeadline": "Share input on EV charging stations by Dec. 20",
+  "dek": "The City is studying where new public electric vehicle chargers are needed and is collecting feedback through a survey, a mapping tool and a comment board.",
+  "summary": "Peterborough is collecting resident feedback on future public EV charging locations through Dec. 20 at connectptbo.ca/ev-charging-stations.",
+  "tldr": [
+    "The City is studying potential locations for new public EV charging stations.",
+    "Residents can respond to a survey, drop pins on a map or leave comments at connectptbo.ca/ev-charging-stations.",
+    "Engagement is open until Dec. 20, 2026."
+  ],
+  "whyItMatters": "Feedback will help inform recommendations and future planning for public charging in the city.",
+  "whatsNext": "Public engagement is open until Dec. 20, 2026.",
+  "topic": "town-hall",
+  "seoTitle": "Peterborough seeks public input on future EV charging station loc",
+  "seoDescription": "The City is studying where new public electric vehicle chargers are needed and is collecting feedback through a survey, a mapping tool and a comment board.",
+  "eventDate": "2026-11-27",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Public engagement closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Peterborough is undertaking a study to identify potential locations for new public electric vehicle charging stations. The City says the study will help it understand where chargers are needed and what barriers may prevent more people from choosing electric vehicles."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "EV Charging Survey: views on EVs, public charging needs, possible locations and factors that influence adoption.",
+        "Interactive Mapping Tool: drop a pin where future public charging stations should be considered.",
+        "Comment Board: submit comments, ideas and suggestions."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "All three are on the City's engagement platform, connectptbo.ca/ev-charging-stations."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Engagement closes Dec. 20, 2026. The City says the feedback will inform recommendations and future planning for public charging infrastructure."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "City Seeking Public Input on Future Electric Vehicle Charging Stations in Peterborough",
+      "url": "https://www.peterborough.ca/news/posts/city-seeking-public-input-on-future-electric-vehicle-charging-stations-in-peterborough/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-27"
+    }
+  ]
+}
