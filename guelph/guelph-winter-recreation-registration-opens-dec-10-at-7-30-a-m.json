@@ -1,0 +1,73 @@
+{
+  "slug": "guelph-winter-recreation-registration-opens-dec-10-at-7-30-a-m",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Guelph winter recreation registration opens Dec. 10 at 7:30 a.m.",
+  "dek": "The City of Guelph says registration for winter programs running January to March opens Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
+  "summary": "The City of Guelph says registration for winter programs running January to March opens Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
+  "tldr": [
+    "Online at recenroll.ca or by phone at 519-837-5699."
+  ],
+  "whyItMatters": "Spots can fill after Dec. 10, so families who want winter recreation programs (running between January and March) should be ready.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-19",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Guelph winter recreation registration opens Dec. 10 at 7:30 ",
+  "seoDescription": "The City of Guelph says registration for winter programs running January to March opens Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Registration opens",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Winter recreation programs (running between January and March) is offered at West End Community Centre, Victoria Road Recreation Centre, Evergreen Seniors Community Centre and South End Community Centre (in person, cash or in-person registration)."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Program",
+          "value": "Winter recreation programs (running between January and March)"
+        },
+        {
+          "label": "Registration opens",
+          "value": "Thursday, Dec. 10 at 7:30 a.m."
+        },
+        {
+          "label": "Where",
+          "value": "West End Community Centre, Victoria Road Recreation Centre, Evergreen Seniors Community Centre and South End Community Centre (in person, cash or in-person registration)"
+        },
+        {
+          "label": "Contact",
+          "value": "519-837-5699 · recenroll.ca"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Walking into a wonderful winter registration",
+      "url": "https://guelph.ca/2026/11/walking-into-a-wonderful-winter-registration/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-19"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "grimsby-closes-park-road-south-on-dec-7-for-ditch-repairs",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Grimsby closes Park Road South on Dec. 7 for ditch repairs",
+  "dek": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue closes Monday, Dec. 7.",
+  "summary": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue closes Monday, Dec. 7.",
+  "tldr": [
+    "Park Road South closed Dec. 7."
+  ],
+  "whyItMatters": "Anyone who uses Park Road South needs another way around on Monday, Dec. 7.",
+  "publishedAt": "2026-12-07",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Grimsby closes Park Road South on Dec. 7 for ditch repairs",
+  "seoDescription": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue closes Monday, Dec. 7.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Park Road South closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The closure is for ditch repairs."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Park Road South between Ridge Road East and Bell Avenue"
+        },
+        {
+          "label": "Starts",
+          "value": "Monday, Dec. 7"
+        },
+        {
+          "label": "Reason",
+          "value": "Ditch repairs"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Road Closure: Park Road South for Ditch Repairs",
+      "url": "https://www.grimsby.ca/news/post/road-closure-park-road-south-for-ditch-repairs/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

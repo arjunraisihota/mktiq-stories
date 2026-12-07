@@ -1,0 +1,76 @@
+{
+  "slug": "aurora-hosts-free-family-first-night-skate-and-swim-on-dec-31",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Aurora hosts free Family First Night skate and swim on Dec. 31",
+  "dek": "The Town of Aurora is offering free skating and swimming at the Aurora Family Leisure Complex on Thursday, Dec. 31.",
+  "summary": "The Town of Aurora is offering free skating and swimming at the Aurora Family Leisure Complex on Thursday, Dec. 31.",
+  "tldr": [
+    "Where: A.F.L.C.",
+    "Cost: Free Skating & Swimming."
+  ],
+  "whyItMatters": "Residents can take part.",
+  "publishedAt": "2026-12-07",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Aurora hosts free Family First Night skate and swim on Dec. ",
+  "seoDescription": "The Town of Aurora is offering free skating and swimming at the Aurora Family Leisure Complex on Thursday, Dec. 31.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Family First Night",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Aurora is holding Family First Night at the Aurora Family Leisure Complex on Thursday, Dec. 31, with free skating and swimming."
+    },
+    {
+      "kind": "p",
+      "text": "Listed times are a public skate from 10 a.m. to 11 a.m., a leisure swim from 10:30 a.m. to 12 p.m. and a second public skate from 11:30 a.m. to 12:30 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Event",
+          "value": "Family First Night"
+        },
+        {
+          "label": "When",
+          "value": "Thursday, Dec. 31 at 10 a.m. to 11 a.m. - Public Skate; 10:30 a.m. to 12 p.m. - Leisure Swim; 11:30 a.m. to 12:30 p.m. - Public Skate"
+        },
+        {
+          "label": "Where",
+          "value": "A.F.L.C."
+        },
+        {
+          "label": "Cost",
+          "value": "Free Skating & Swimming"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Family First Night - Special Event",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/holiday-schedules/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

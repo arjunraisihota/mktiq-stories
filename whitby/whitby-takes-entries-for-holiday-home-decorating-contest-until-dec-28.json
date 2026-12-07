@@ -1,0 +1,73 @@
+{
+  "slug": "whitby-takes-entries-for-holiday-home-decorating-contest-until-dec-28",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Whitby takes entries for holiday home decorating contest until Dec. 28",
+  "dek": "The Town of Whitby says applications close Monday, Dec. 28. Entries are a photo or a video under 12 seconds.",
+  "summary": "The Town of Whitby says applications close Monday, Dec. 28. Entries are a photo or a video under 12 seconds.",
+  "tldr": [
+    "Applications close Monday, Dec. 28."
+  ],
+  "whyItMatters": "Anyone who wants holiday home decorating contest entries has until Dec. 28 to apply.",
+  "publishedAt": "2026-12-07",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Whitby takes entries for holiday home decorating contest unt",
+  "seoDescription": "The Town of Whitby says applications close Monday, Dec. 28. Entries are a photo or a video under 12 seconds.",
+  "keyDates": [
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "Applications close",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Town of Whitby is accepting applications for holiday home decorating contest entries."
+    },
+    {
+      "kind": "section",
+      "heading": "How to apply",
+      "id": "how-to-apply"
+    },
+    {
+      "kind": "p",
+      "text": "Submit a photo or video under 12 seconds."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "What",
+          "value": "Holiday home decorating contest entries"
+        },
+        {
+          "label": "Closes",
+          "value": "Monday, Dec. 28"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Calling All Holiday Homes in Whitby",
+      "url": "https://www.whitby.ca/news/posts/calling-all-holiday-homes-in-whitby/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ]
+}

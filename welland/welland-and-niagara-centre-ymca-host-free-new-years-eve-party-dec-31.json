@@ -1,0 +1,81 @@
+{
+  "slug": "welland-and-niagara-centre-ymca-host-free-new-years-eve-party-dec-31",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Welland and Niagara Centre YMCA host free New Year's Eve party Dec. 31",
+  "dek": "The afternoon event runs 1 to 4 p.m. at 310 Woodlawn Road and is open to members and non-members.",
+  "summary": "The afternoon event runs 1 to 4 p.m. at 310 Woodlawn Road and is open to members and non-members.",
+  "tldr": [
+    "Where: 310 Woodlawn Road.",
+    "Cost: Free for everyone, including both members and non-members of the YMCA."
+  ],
+  "whyItMatters": "Residents can take part.",
+  "publishedAt": "2026-12-07",
+  "author": "WellandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Welland and Niagara Centre YMCA host free New Year's Eve par",
+  "seoDescription": "The afternoon event runs 1 to 4 p.m. at 310 Woodlawn Road and is open to members and non-members.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve Celebration",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "An afternoon of family fun with The Dino Boys mini show, interactive activities, face painting, caricature art, an inflatable bouncer and open swim."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Everyone is welcome; no YMCA membership required."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Event",
+          "value": "New Year's Eve Celebration"
+        },
+        {
+          "label": "When",
+          "value": "Thursday, Dec. 31 at 1 to 4 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "310 Woodlawn Road"
+        },
+        {
+          "label": "Cost",
+          "value": "Free for everyone, including both members and non-members of the YMCA"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "New Year's Eve Celebration",
+      "url": "https://www.welland.ca/community-and-recreation/signature-events/new-years-eve-celebration/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "pickering-closes-enterprise-gateway-dec-7-for-film-activity",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Pickering closes Enterprise Gateway Dec. 7 for film activity",
+  "dek": "The City of Pickering says the road between North Road and Whites Road closes Monday, Dec. 7 from 5 a.m. to 11 a.m.",
+  "summary": "The City of Pickering says the road between North Road and Whites Road closes Monday, Dec. 7 from 5 a.m. to 11 a.m.",
+  "tldr": [
+    "Questions: 905.420.4660 ext. 1158."
+  ],
+  "whyItMatters": "Anyone who uses Enterprise Gateway between North Road and Whites Road needs another way around on Monday, Dec. 7.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "PickeringIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Pickering closes Enterprise Gateway Dec. 7 for film activity",
+  "seoDescription": "The City of Pickering says the road between North Road and Whites Road closes Monday, Dec. 7 from 5 a.m. to 11 a.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Enterprise Gateway between North Road and Whites Road closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The closure is for film activity."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Enterprise Gateway between North Road and Whites Road"
+        },
+        {
+          "label": "Starts",
+          "value": "Monday, Dec. 7"
+        },
+        {
+          "label": "Reason",
+          "value": "Film activity"
+        },
+        {
+          "label": "Contact",
+          "value": "905.420.4660 ext. 1158"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Enterprise Gateway closure between North Road and Whites Road",
+      "url": "https://www.pickering.ca/news/posts/notice-of-enterprise-gateway-closure-between-north-road-and-whites-road/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "barrie-opens-winter-recreation-and-culture-registration-dec-8",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Barrie opens winter recreation and culture registration Dec. 8",
+  "dek": "The City of Barrie says registration for winter recreation and culture programming opens Tuesday, Dec. 8.",
+  "summary": "The City of Barrie says registration for winter recreation and culture programming opens Tuesday, Dec. 8.",
+  "tldr": [
+    "Residents can register for City of Barrie winter recreation and culture programming starting Tuesday, December 8."
+  ],
+  "whyItMatters": "Spots can fill after Dec. 8, so families who want winter recreation and culture programming should be ready.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Barrie opens winter recreation and culture registration Dec.",
+  "seoDescription": "The City of Barrie says registration for winter recreation and culture programming opens Tuesday, Dec. 8.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Registration opens",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Program",
+          "value": "winter recreation and culture programming"
+        },
+        {
+          "label": "Registration opens",
+          "value": "Tuesday, Dec. 8"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Stay active this season with winter recreation and holiday programs",
+      "url": "https://www.barrie.ca/government-news/news-notices/media-releases",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    }
+  ]
+}
