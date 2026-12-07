@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T14:42:49.645Z",
+ "version": "2026-12-07T15:23:13.404Z",
  "stories": [
   {
    "slug": "peterborough-2027-waste-management-calendar-pickup-locations",
@@ -22,9 +22,19 @@
    "d": "2026-11-27"
   },
   {
+   "slug": "peterborough-four-charged-drug-warrant-aylmer-street-charlotte-street-nov-30",
+   "v": "f48436a6e3",
+   "d": "2026-12-01"
+  },
+  {
    "slug": "peterborough-maria-street-swing-bridge-closed-dec-7-about-12-months-route-7-detours",
    "v": "c17cada369",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "peterborough-police-investigating-online-exploitation-incidents-teen-males",
+   "v": "b4e77ca4d2",
+   "d": "2026-12-02"
   },
   {
    "slug": "peterborough-water-master-plan-underway-drinking-water-system-growth-2051",

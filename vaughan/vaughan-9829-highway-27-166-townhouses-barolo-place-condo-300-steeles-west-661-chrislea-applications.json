@@ -1,0 +1,82 @@
+{
+  "slug": "vaughan-9829-highway-27-166-townhouses-barolo-place-condo-300-steeles-west-661-chrislea-applications",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "VaughanIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Vaughan lists 166 townhouses at 9829 Highway 27 and three other new development applications",
+  "homeHeadline": "Vaughan: 166 townhouses proposed at 9829 Highway 27",
+  "dek": "The City's listing shows four applications received Nov. 17 and Nov. 20, all marked proposed and in progress: townhouses, a condominium, a zoning extension and a site plan.",
+  "summary": "Vaughan's application listing adds 166 townhouses at 9829 Highway 27, a Barolo Place condominium, a Steeles Avenue West zoning extension and a Chrislea Road site plan.",
+  "tldr": [
+    "9829 Highway 27 (Ward 1), file DA.26.044: 166 townhouse units, received Nov. 17.",
+    "10, 11, 26, 36 and 39 Barolo Place (Ward 4): a condominium application for 104 stacked back-to-back townhouses, received Nov. 17.",
+    "300 Steeles Avenue West (Ward 5) would extend a temporary use by-law for three years; 661 Chrislea Road (Ward 3) seeks site plan approval for an outdoor play area and interior alterations."
+  ],
+  "whyItMatters": "These are applications under review; none has been approved.",
+  "eventDate": "2026-11-17",
+  "topic": "development",
+  "townWide": false,
+  "status": "proposed",
+  "seoTitle": "Vaughan applications: 9829 Hwy 27 townhouses, Barolo Place",
+  "seoDescription": "Vaughan lists 166 townhouses at 9829 Highway 27, a Barolo Place condominium, a Steeles Avenue West zoning extension and a Chrislea Road site plan.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan's development application listing shows four new applications received on Nov. 17 and Nov. 20. All four are marked Proposed (In Progress). None has been approved."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "9829 Highway 27 (Ward 1), file DA.26.044, received Nov. 17: the City describes an application to facilitate 166 townhouse units, made up of 63 front-loaded townhomes, 50 back-to-back townhomes and 53 dual-frontage townhomes. The record's application type is Official Plan Amendment.",
+        "10, 11, 26, 36 and 39 Barolo Place (Ward 4), file 19CDM-26V006, received Nov. 17: registration of a standard condominium with common elements for 104 stacked back-to-back townhouses with one level of underground parking.",
+        "300 Steeles Avenue West (Ward 5), file Z.26.036, received Nov. 17: a Zoning By-law Amendment to extend the in-force Temporary Use By-law (By-law 181-2024) beyond its original Oct. 29, 2027 expiry for another three years.",
+        "661 Chrislea Road (Ward 3), file DA.26.046, received Nov. 20: a site plan application for a proposed outdoor play area and interior alterations."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Official Plan Amendment, 9829 Highway 27 L0J 1C0, Ward 1, DA.26.044",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27DA.26.044%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-17"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Condominium, 10,11, 26,36 & 39 Barolo Place L6A 4Y3, Ward 4, 19CDM-26V006",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%2719CDM-26V006%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-17"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Zoning By-law Amendment, 300 Steeles Avenue West L4J 1A1, Ward 5, Z.26.036",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.036%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-17"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Site Plan, 661 CHRISLEA ROAD L4L 0C4, Ward 3, DA.26.046",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27DA.26.046%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-20"
+    }
+  ]
+}

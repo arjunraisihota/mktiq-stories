@@ -1,0 +1,122 @@
+{
+  "slug": "mississauga-miway-transit-garage-open-house-dec-8-bert-fleming-park-survey-dec-14",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Mississauga holds Dec. 8 open house on proposed MiWay garage at 7300 West Credit Ave.",
+  "homeHeadline": "MiWay garage open house Dec. 8 in Churchill Meadows",
+  "dek": "The City's first public information centre on a proposed zero-emission MiWay garage is Dec. 8, 6 to 8 p.m. A Bert Fleming Park survey is open until Dec. 14.",
+  "summary": "Mississauga holds a public information centre on MiWay's proposed zero-emission garage Dec. 8, and asks for Bert Fleming Park survey responses before Dec. 14.",
+  "tldr": [
+    "A public information centre on the proposed MiWay garage at 7300 West Credit Ave. runs Dec. 8, 6 to 8 p.m., at Churchill Meadows Community Centre and Mattamy Sports Park.",
+    "The online survey on the updated Bert Fleming Park plan in Ward 6 is to be completed before Dec. 14.",
+    "Applications for the City's emerging-artist banner program are due Jan. 11, 2027."
+  ],
+  "whyItMatters": "The garage would be MiWay's third and is meant to help expand service, grow the bus fleet and move to zero-emission technology.",
+  "whatsNext": "The open house is Dec. 8 with no registration required; a second public information centre is listed for winter 2027.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-17",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "MiWay garage open house Dec. 8; Bert Fleming Park survey",
+  "seoDescription": "Mississauga holds an open house on a proposed MiWay zero-emission garage at 7300 West Credit Ave. on Dec. 8 and seeks Bert Fleming Park feedback before Dec. 14.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "MiWay garage public information centre, 6 to 8 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Bert Fleming Park survey to be completed before this date",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Banner program applications due, 11:59 p.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga is holding the first public information centre on a proposed Zero-emission Transit Maintenance and Storage Facility at 7300 West Credit Avenue (Ward 9) on Dec. 8. It would be MiWay's third garage. The City says it would help expand service, grow the fleet and move to zero-emission technology under its Climate Change Action Plan."
+    },
+    {
+      "kind": "facts",
+      "caption": "Open house",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Dec. 8, 2026, 6 to 8 p.m."
+        },
+        {
+          "label": "Place",
+          "value": "Multipurpose Rooms 1 and 2, Churchill Meadows Community Centre and Mattamy Sports Park"
+        },
+        {
+          "label": "Registration",
+          "value": "Not required; drop-ins welcome"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The project page lists a second public information centre on the preliminary design concept in winter 2027 and a draft environmental project report in 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Other City requests",
+      "id": "other-city-requests"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Bert Fleming Park (Ward 6): complete the online survey on the updated plan before Dec. 14. The plan changes naturalization areas, park trails and open lawn areas, and adds an expanded children's play area and gathering spaces with seating.",
+        "Banner program: the City's public art program seeks emerging artists for banner artwork on urban agriculture and sustainable gardening. Applications are due Monday, Jan. 11, 2027, at 11:59 p.m."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "More projects seeking input are listed at yoursay.mississauga.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "MiWay Zero-Emission Transit Maintenance and Storage Facility",
+      "url": "https://yoursay.mississauga.ca/MiWayZEBtransitgarage",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Upcoming public engagements and community opportunities",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/upcoming-public-engagements-and-community-opportunities/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-17"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "MiWay Zero-Emission Transit Maintenance and Storage Facility",
+      "url": "https://www.mississauga.ca/projects-and-strategies/environmental-assessments/miway-zero-emission-transit-maintenance-and-storage-facility/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

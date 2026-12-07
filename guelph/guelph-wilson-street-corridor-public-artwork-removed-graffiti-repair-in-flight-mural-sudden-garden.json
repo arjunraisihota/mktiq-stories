@@ -1,0 +1,67 @@
+{
+  "slug": "guelph-wilson-street-corridor-public-artwork-removed-graffiti-repair-in-flight-mural-sudden-garden",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Guelph to repair Wilson Street Corridor public art after graffiti; Sudden Garden due back in 2027",
+  "homeHeadline": "Wilson Street art removed for repair",
+  "dek": "The City said it would begin removing public artwork along the Wilson Street Corridor on Oct. 29 for graffiti repair. The Sudden Garden is to return in 2027; the In-Flight mural will be relocated.",
+  "summary": "Guelph said it would remove two Wilson Street Corridor artworks for graffiti repair; Sudden Garden is to return in 2027 and In-Flight will move to a site not yet chosen.",
+  "tldr": [
+    "The City said removal of the public artwork would begin Oct. 29 for repair and conservation after graffiti damage.",
+    "The In-Flight mural will be repaired and relocated to a location yet to be determined.",
+    "The Sudden Garden installation will return to the Wilson Street Corridor in 2027."
+  ],
+  "whyItMatters": "Two public artworks in the corridor are to be off display while they are repaired.",
+  "whatsNext": "The Sudden Garden is to return in 2027; no relocation site for the In-Flight mural has been named.",
+  "publishedAt": "2026-12-07",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph removes Wilson Street Corridor public art for repair",
+  "seoDescription": "Guelph said it would remove public artwork along the Wilson Street Corridor on Oct. 29 for graffiti repair; the Sudden Garden is to return in 2027.",
+  "eventDate": "2026-10-28",
+  "keyDates": [
+    {
+      "date": "2026-10-29",
+      "precision": "day",
+      "label": "Artwork removal scheduled to begin",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph said in an Oct. 28 notice that it would begin removing public artwork along the Wilson Street Corridor on Oct. 29. The removal is for repair and conservation work to address damage caused by graffiti in the area."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "In-Flight mural: to be repaired and relocated to a new location yet to be determined.",
+        "Sudden Garden installation: to be removed and returned to the Wilson Street Corridor in 2027."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Removal of public artwork along Wilson Street Corridor",
+      "url": "https://guelph.ca/2026/10/removal-public-artwork-wilson-street-corridor-guelph/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-28"
+    }
+  ]
+}

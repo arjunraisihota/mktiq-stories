@@ -1,0 +1,109 @@
+{
+  "slug": "guelph-general-hospital-kohli-welcome-centre-lobby-construction-entrance-hours-january-2027",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Guelph General Hospital lobby renovation set to finish by Jan. 28; main entrance stays open",
+  "homeHeadline": "Hospital lobby renovation due by Jan. 28",
+  "dek": "Construction on the Ted and Neena Kohli Welcome Centre in Guelph General Hospital's main lobby was set to begin Nov. 11, with completion anticipated by Jan. 28, 2027. The main entrance stays open 5:30 a.m. to 9 p.m.",
+  "summary": "Guelph General Hospital's main lobby is being renovated, with completion anticipated by Jan. 28, 2027; the main entrance stays open 5:30 a.m. to 9 p.m.",
+  "tldr": [
+    "Construction of the Ted and Neena Kohli Welcome Centre was set to begin Nov. 11, with completion anticipated by Jan. 28, 2027.",
+    "The main entrance is open 5:30 a.m. to 9 p.m. seven days a week; overnight, enter through the Emergency Department.",
+    "Parking, programs and services are not affected, the hospital says."
+  ],
+  "whyItMatters": "Patients and visitors need to know the main entrance hours and the overnight entry route while the lobby is under construction.",
+  "whatsNext": "The hospital anticipates completion by Jan. 28, 2027.",
+  "publishedAt": "2026-12-07",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph General Hospital lobby project to Jan. 28, 2027",
+  "seoDescription": "Guelph General Hospital's main lobby welcome centre is under construction, with completion anticipated by Jan. 28, 2027; the main entrance stays open.",
+  "eventDate": "2026-11-03",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Guelph General Hospital said on Nov. 3 that construction of the Ted and Neena Kohli Welcome Centre in its main lobby would begin Nov. 11. The hospital's project page anticipates completion by Jan. 28, 2027. The project is funded by a donation from Ted and Neena Kohli through the hospital's foundation."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "An upgraded Information and Welcome Desk.",
+        "Improved wayfinding and signage, including a digital information display.",
+        "Updated finishes and design features for a more comfortable and functional space."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "What visitors need to know",
+      "rows": [
+        {
+          "label": "Main entrance hours",
+          "value": "5:30 a.m. to 9 p.m., seven days a week"
+        },
+        {
+          "label": "Overnight entry",
+          "value": "Through the Emergency Department"
+        },
+        {
+          "label": "Parking, programs and services",
+          "value": "Not impacted, per the hospital"
+        },
+        {
+          "label": "Contractor hours",
+          "value": "7 a.m. to 4 p.m., Monday to Friday"
+        },
+        {
+          "label": "Volunteers",
+          "value": "Remain in the main lobby to help with wayfinding"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "More information, including a project timeline, is at gghorg.ca/redevelopment."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Guelph General Hospital",
+      "title": "Construction Begins on Guelph General Hospital's New Welcome Centre",
+      "url": "https://www.gghorg.ca/news/construction-begins-on-guelph-general-hospitals-new-welcome-centre/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-03"
+    },
+    {
+      "publisher": "Guelph General Hospital",
+      "title": "Ted and Neena Kohli Welcome Centre",
+      "url": "https://www.gghorg.ca/redevelopment/ted-and-neena-kohli-welcome-centre/",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2027-01-28",
+      "precision": "day",
+      "label": "Anticipated completion",
+      "kind": "milestone"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "guelph-woodlawn-road-west-nicklin-road-signal-protected-bike-crossing-construction-january-2027",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Guelph signal work for protected bike crossing at Woodlawn and Nicklin expected to finish Jan. 4",
+  "homeHeadline": "Woodlawn and Nicklin signal work due Jan. 4",
+  "dek": "The City's Nov. 5 notice says installation of crossrides and traffic signal equipment at Woodlawn Road West and Nicklin Road is expected to run from about Nov. 9 to Jan. 4, 2027, weather permitting.",
+  "summary": "Guelph's notice says crossrides and signal equipment at Woodlawn Road West and Nicklin Road are expected to be installed by Jan. 4, 2027, weather permitting.",
+  "tldr": [
+    "The City expected work to begin on or about Nov. 9 and be completed by Jan. 4, 2027, weather permitting.",
+    "Two-way traffic will be maintained; occasional short-term lane closures and delays are possible.",
+    "Pedestrian access will be maintained throughout construction."
+  ],
+  "whyItMatters": "The work supports a continuous protected multi-use path and a protected bike crossing at the intersection; drivers should expect delays until early January.",
+  "whatsNext": "Work is expected to be completed by Jan. 4, 2027, weather permitting.",
+  "publishedAt": "2026-12-07",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Woodlawn and Nicklin signal work in Guelph to Jan. 4",
+  "seoDescription": "Guelph expects crossrides and traffic signal equipment at Woodlawn Road West and Nicklin Road to be installed by Jan. 4, 2027, weather permitting.",
+  "eventDate": "2026-11-05",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Expected completion",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph is working with TM3 Inc. to install new crossrides and traffic control signal infrastructure at Woodlawn Road West and Nicklin Road. The City says the project supports a continuous protected multi-use path and a protected bike crossing at the intersection."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Woodlawn Road West at Nicklin Road"
+        },
+        {
+          "label": "Expected start",
+          "value": "On or about Nov. 9, 2026"
+        },
+        {
+          "label": "Expected completion",
+          "value": "Jan. 4, 2027, weather permitting"
+        },
+        {
+          "label": "Traffic",
+          "value": "Two-way traffic maintained; a full road closure is not planned"
+        },
+        {
+          "label": "Transit and waste",
+          "value": "No changes to Guelph Transit or waste collection"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says occasional short-term lane closures may occur and delays should be expected. Pedestrian access will be maintained; if a section of sidewalk must close temporarily, a safe alternative route will be identified. Construction may temporarily affect access to private property."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The work is expected to be completed by Jan. 4, 2027, weather permitting. Information is at guelph.ca/construction."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Construction notice: Woodlawn Road West at Nicklin Road traffic control signal infrastructure improvements",
+      "url": "https://guelph.ca/2026/11/infrastructure-improvements-at-nicklin-road-and-woodloawn-road-west/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-05"
+    }
+  ]
+}

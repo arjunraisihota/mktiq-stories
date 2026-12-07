@@ -1,0 +1,84 @@
+{
+  "slug": "richmond-hill-2027-budget-public-survey-5-minutes",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "RichmondHillIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Richmond Hill invites residents to take 5-minute survey on 2027 budget",
+  "homeHeadline": "Richmond Hill asks for input on 2027 budget",
+  "dek": "The City says anyone who lives, works or runs a business in Richmond Hill can take the survey at RichmondHill.ca/Budget. The survey was still listed on the City's budget page Dec. 7.",
+  "summary": "Richmond Hill is working on its 2027 budget and has posted a 5-minute survey for residents, workers and business owners at RichmondHill.ca/Budget.",
+  "tldr": [
+    "The City of Richmond Hill is working on its 2027 budget and is seeking public input.",
+    "A 5-minute survey is at RichmondHill.ca/Budget for people who live, work or run a business in the city.",
+    "The City announced the survey Nov. 13; its budget page still listed it Dec. 7."
+  ],
+  "whyItMatters": "The City says its budget funds services such as roads and sidewalks, parks and trails, and fire and emergency services.",
+  "eventDate": "2026-11-13",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Richmond Hill 2027 budget survey: have your say",
+  "seoDescription": "Richmond Hill is working on its 2027 budget and invites residents, workers and business owners to take a 5-minute survey at RichmondHill.ca/Budget.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill is working on its 2027 budget and is asking for public input through a 5-minute survey. It says anyone who lives, works or runs a business in Richmond Hill can take part. The City announced the survey Nov. 13, and its budget page still lists the 2027 Budget Survey as of Dec. 7."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The City says its budget makes possible the services residents rely on, including maintaining roads and sidewalks, improving parks and trails, and providing fire and emergency services."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Who can take part",
+          "value": "People who live, work or run a business in Richmond Hill"
+        },
+        {
+          "label": "Survey length",
+          "value": "About 5 minutes"
+        },
+        {
+          "label": "Where",
+          "value": "RichmondHill.ca/Budget"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Budget 2027: Responsible Today. Ready For Tomorrow.",
+      "url": "https://www.richmondhill.ca/news/posts/budget-2027-responsible-today-ready-for-tomorrow-1/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-13"
+    },
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Budget and Finance",
+      "url": "https://www.richmondhill.ca/Budget",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}
