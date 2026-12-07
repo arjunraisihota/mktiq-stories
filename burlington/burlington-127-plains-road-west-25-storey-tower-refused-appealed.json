@@ -1,0 +1,127 @@
+{
+  "headline": "127 Plains Rd. W.: Council refused the Aldershot tower in 2025; City page now says approve",
+  "homeHeadline": "127 Plains Rd. W. tower shown as approved at Ontario Land Tribunal",
+  "dek": "Council refused Losani's 24-storey, 240-home proposal on Aug. 13, 2025. The City's project page, updated Nov. 24, 2026, now shows Approved at OLT, with a tribunal decision dated Sept. 29, 2026.",
+  "summary": "City page now shows the 127 Plains Rd. W. tower as approved at the Ontario Land Tribunal after Council refused it.",
+  "tldr": [
+    "City page updated Nov. 24 shows Status - Approved and Approved at OLT.",
+    "It lists an OLT case decision date of Sept. 29, 2026.",
+    "The proposal as described: 24 storeys, 240 homes, 475 square metres of non-residential space and 160 parking spaces."
+  ],
+  "whyItMatters": "The change means a tower Council refused in 2025 may now proceed through the tribunal's approval, a significant shift for Aldershot's Plains Road corridor.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-09-29",
+  "topic": "development",
+  "townWide": false,
+  "neighbourhoods": [],
+  "seoTitle": "127 Plains Rd. W. tower: approved at tribunal",
+  "seoDescription": "The City's page for Losani's 24-storey, 240-home proposal in Aldershot now reads Approved at OLT, with a tribunal case decision dated Sept. 29, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-09-29",
+      "precision": "day",
+      "label": "OLT case decision date listed on the City's page",
+      "kind": "milestone"
+    }
+  ],
+  "status": "approved",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington's project page for 127 Plains Rd. W., updated Nov. 24, 2026, lists the Losani Investment Corporation proposal with the status Approved and the note Approved at OLT, and an Ontario Land Tribunal case decision on Sept. 29, 2026. The same page showed Appealed when BurlingtonIQ first reported on the file on Nov. 11."
+    },
+    {
+      "kind": "facts",
+      "caption": "The proposal as the page describes it",
+      "rows": [
+        {
+          "label": "Site",
+          "value": "127 Plains Rd. W., Ward 1"
+        },
+        {
+          "label": "Applicant",
+          "value": "Losani Investment Corporation (planner: MHBC Planning)"
+        },
+        {
+          "label": "Building",
+          "value": "24-storey mixed-use"
+        },
+        {
+          "label": "Homes",
+          "value": "240 residential units"
+        },
+        {
+          "label": "Non-residential",
+          "value": "475 square metres at grade"
+        },
+        {
+          "label": "Parking",
+          "value": "160 vehicle spaces; access from Plains Road West and Howard Road"
+        },
+        {
+          "label": "City files",
+          "value": "Official Plan 505-04/25; zoning 520-05/25"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why Council refused it",
+      "id": "reasons"
+    },
+    {
+      "kind": "p",
+      "text": "Council refused both the Official Plan amendment and the rezoning on Aug. 13, 2025, the day of the statutory public meeting, and the City posted its decision notices on Aug. 14. The notices list these reasons:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "the building is more than is appropriate for a site at the periphery of the Aldershot GO major transit station area and along Plains Road West;",
+        "it does not meet the City's tall building design guidelines or its shadow-study and pedestrian-level wind-study guidelines;",
+        "it does not provide minimal access onto the City's road network;",
+        "it offers an insufficient mix of uses and of housing options;",
+        "it does not provide rental replacement or sufficient vegetation."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's decision notices describe a 25-storey building; its project page describes 24 storeys. The page lists a pre-application community meeting on May 1, 2024."
+    },
+    {
+      "kind": "section",
+      "heading": "What the page does not say",
+      "id": "what-the-page-does-not-say"
+    },
+    {
+      "kind": "p",
+      "text": "The page does not say what the tribunal decided in detail, whether the approval matches the application as described, or whether any conditions, holding provisions or changes to height or unit count apply. The Ontario Land Tribunal's own decision was not read. The page shows no public engagement scheduled."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Losani Investment Corporation - 127 Plains Rd. W.",
+      "url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/losani-investment-corporation-127-plains-rd-w/",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "burlington-127-plains-road-west-25-storey-tower-refused-appealed",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "BurlingtonIQ Newsroom",
+  "corrections": [
+    {
+      "date": "2026-12-07",
+      "text": "Updated to reflect the City's project page, which now shows the proposal as approved at the Ontario Land Tribunal. The Nov. 11 version reported the file as appealed."
+    }
+  ]
+}

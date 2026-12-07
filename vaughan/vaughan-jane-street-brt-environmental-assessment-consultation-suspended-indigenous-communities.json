@@ -1,0 +1,92 @@
+{
+  "slug": "vaughan-jane-street-brt-environmental-assessment-consultation-suspended-indigenous-communities",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Jane Street BRT environmental review is paused for added talks with Indigenous communities",
+  "homeHeadline": "Jane Street BRT consultation period paused",
+  "dek": "YRRTC said Aug. 28 it needs more time to discuss the Environmental Project Report with participating Indigenous communities. The 120-day consultation clock stops until a Notice of Resumption.",
+  "summary": "York Region Rapid Transit Corporation suspended the 120-day consultation period for the Jane Street BRT in Vaughan on Aug. 28 for more talks with Indigenous communities.",
+  "tldr": [
+    "YRRTC started the 120-day consultation on June 1, 2026 and suspended it Aug. 28 by Notice of Issue.",
+    "The project is 6.5 km of centre-median BRT lanes on Jane Street between Interchange Way and Major Mackenzie Drive.",
+    "The clock resumes once YRRTC issues a Notice of Resumption; no date was given."
+  ],
+  "whyItMatters": "The pause delays the formal environmental assessment steps for a rapid transit corridor serving the Vaughan Metropolitan Centre, Vaughan Mills and Cortellucci Vaughan Hospital.",
+  "whatsNext": "The consultation resumes only after a Notice of Resumption, with no date announced.",
+  "publishedAt": "2026-12-07",
+  "author": "VaughanIQ Newsroom",
+  "topic": "transportation",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Jane Street BRT consultation paused in Vaughan",
+  "seoDescription": "YRRTC suspended the 120-day consultation for Vaughan's Jane Street BRT on Aug. 28 to allow more discussion with Indigenous communities.",
+  "eventDate": "2026-08-28",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "York Region Rapid Transit Corporation (YRRTC) issued a Notice of Commencement on June 1, 2026, starting a 120-day consultation period under the province's Transit and Rail Project Assessment Process for the Jane Street Bus Rapid Transit project in Vaughan. On Aug. 28 it issued a Notice of Issue under Ontario Regulation 231/08 suspending that period."
+    },
+    {
+      "kind": "p",
+      "text": "YRRTC said it identified a need for additional time to discuss the Environmental Project Report, including technical studies and potential project impacts, with participating Indigenous communities. The period will resume when a Notice of Resumption is issued."
+    },
+    {
+      "kind": "section",
+      "heading": "About the project",
+      "id": "about-the-project"
+    },
+    {
+      "kind": "facts",
+      "caption": "Jane Street BRT",
+      "rows": [
+        {
+          "label": "Study area",
+          "value": "Jane Street, Interchange Way to Major Mackenzie Drive West"
+        },
+        {
+          "label": "Dedicated BRT lanes",
+          "value": "6.5 km"
+        },
+        {
+          "label": "Design",
+          "value": "Centre-median lanes and stations, cycle tracks, sidewalks and multi-use paths, utility relocations and landscaping"
+        },
+        {
+          "label": "Connects to",
+          "value": "Vaughan Metropolitan Centre, Vaughan Mills, Cortellucci Vaughan Hospital, Canada's Wonderland, TTC Line 1, Viva Orange"
+        },
+        {
+          "label": "Open houses held",
+          "value": "June 15 and June 23, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Project materials are at yrrtc.ca/jane_brt."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "York Region Rapid Transit Corporation",
+      "title": "Notice of Issue, Jane Street BRT",
+      "url": "https://www.yrrtc.ca/PDFs/janestreet/Jane-BRT-TRPAP-Notice-of-Issue-FINAL-August-28-2026.pdf",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-28"
+    },
+    {
+      "publisher": "York Region Rapid Transit Corporation",
+      "title": "Jane Street BRT",
+      "url": "https://www.yrrtc.ca/jane_brt.htm",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "headline": "Upper Middle Road work from Mountain Grove to Guelph Line runs fall 2026 to fall 2027",
+  "homeHeadline": "Upper Middle Road: cycle tracks, median and new watermain through 2027",
+  "dek": "The City and Halton Region plan a new watermain this winter, then sidewalks, off-road cycle tracks and a tree-lined median on Upper Middle Road between Mountain Grove Avenue and Guelph Line.",
+  "summary": "Upper Middle Road between Mountain Grove Avenue and Guelph Line gets a watermain this fall and winter, then cycle tracks, wider sidewalks and a median in 2027.",
+  "tldr": [
+    "Halton Region installs a new watermain from Mountain Grove Avenue to Guelph Line, fall 2026 to spring 2027, with night work at Guelph Line.",
+    "City work follows: south-side restoration spring to summer 2027, north-side cycle tracks and sidewalks summer to fall 2027.",
+    "A new centre median with trees is planned from Mountain Grove to the M.M. Robinson High School entrance."
+  ],
+  "whyItMatters": "The corridor will have lane restrictions for roughly a year, and the finished road adds off-road cycle tracks and wider sidewalks.",
+  "whatsNext": "The City says it will post updates on the project page as contracts are awarded and work proceeds.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-06-19",
+  "topic": "transit",
+  "townWide": false,
+  "neighbourhoods": [],
+  "seoTitle": "Upper Middle Road: cycle tracks, median and new watermain through 2027",
+  "seoDescription": "The City and Halton Region plan a new watermain this winter, then sidewalks, off-road cycle tracks and a tree-lined median on Upper Middle Road between Mountain",
+  "keyDates": [
+    {
+      "date": "2026-06-25",
+      "precision": "day",
+      "label": "Public information centre held at Mountainside Recreation Centre",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington and Halton Region are carrying out a minor reconstruction of Upper Middle Road from fall 2026 to fall 2027, between Mountain Grove Avenue and Guelph Line. The Region is installing a new watermain. The City will then add sidewalks and off-road cycle tracks, resurface the road and build a new centre median with trees from Mountain Grove to the M.M. Robinson High School entrance."
+    },
+    {
+      "kind": "facts",
+      "caption": "Tentative schedule from the City",
+      "rows": [
+        {
+          "label": "July to August 2026",
+          "value": "Tendering"
+        },
+        {
+          "label": "August to September 2026",
+          "value": "Contract award"
+        },
+        {
+          "label": "Fall 2026 to spring 2027",
+          "value": "Watermain installation"
+        },
+        {
+          "label": "Spring to summer 2027",
+          "value": "South-side restoration: resurfacing, sidewalks, median and trees"
+        },
+        {
+          "label": "Summer to fall 2027",
+          "value": "North-side restoration: resurfacing, sidewalks, cycle tracks"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Scope listed by the City: new asphalt cycle tracks, new widened sidewalks, asphalt resurfacing, watermain, streetlight and traffic signal improvements, spot curb and gutter repairs and a new concrete median with trees.",
+        "Guelph Line intersection: night work to install the watermain across the intersection and restore the trench.",
+        "Traffic: lane restrictions during watermain and surface work; local residents keep access to their homes.",
+        "Hours: vehicle access may be difficult Monday to Friday, 7 a.m. to 5:30 p.m., and driveways may close temporarily with notice from the inspector or contractor."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Background",
+      "id": "background"
+    },
+    {
+      "kind": "p",
+      "text": "The City held a public information centre at Mountainside Recreation Centre on June 25, 2026 from 6 to 7:30 p.m. The City describes the schedule as tentative and subject to change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Upper Middle Road Phase One Minor Reconstruction and Watermain Installation",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/upper-middle-road-phase-one-minor-reconstruction-and-watermain-installation/",
+      "published": "2026-06-19",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "burlington-upper-middle-road-mountain-grove-avenue-to-guelph-line-cycle-tracks-median-watermain-2026-2027",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "BurlingtonIQ Newsroom"
+}

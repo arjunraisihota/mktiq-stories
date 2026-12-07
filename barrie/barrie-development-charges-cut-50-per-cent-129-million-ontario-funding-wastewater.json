@@ -1,0 +1,120 @@
+{
+  "slug": "barrie-development-charges-cut-50-per-cent-129-million-ontario-funding-wastewater",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Barrie cuts residential development charges 50% and gets $129.2M from Ontario",
+  "homeHeadline": "Barrie halves residential development charges, gets $129M",
+  "dek": "Barrie council approved the 50 per cent cut on Sept. 16. The City said on Sept. 28 it will receive $129,184,724 from Ontario's Development Charge Reduction Program, to go toward wastewater capacity.",
+  "summary": "Barrie council cut residential development charges by half on Sept. 16, making the city eligible for $129,184,724 in provincial funding for wastewater upgrades.",
+  "tldr": [
+    "Council approved a 50 per cent reduction in residential development charge rates on Sept. 16; the new rates took effect Sept. 17.",
+    "The cut applies retroactively to building permits issued on or after March 30, 2026.",
+    "The City will receive $129,184,724 from Ontario and must keep the reduced rates for at least three years."
+  ],
+  "whyItMatters": "The decision commits the City to lower development charge revenue for three years, and the provincial money is meant to offset that while paying for wastewater treatment capacity that new housing needs.",
+  "whatsNext": "The City directs residents and builders to barrie.ca/DevelopmentCharges for details; the releases do not give a schedule for the wastewater projects.",
+  "publishedAt": "2026-12-07",
+  "author": "BarrieIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie halves development charges, gets $129M from Ontario",
+  "seoDescription": "Barrie council cut residential development charges 50 per cent on Sept. 16 and will receive $129,184,724 from Ontario's reduction program.",
+  "eventDate": "2026-09-28",
+  "keyDates": [
+    {
+      "date": "2026-09-16",
+      "precision": "day",
+      "label": "Council approves 50 per cent cut",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-09-17",
+      "precision": "day",
+      "label": "Reduced rates take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Barrie City Council approved an amendment to the City's Development Charge By-law on Sept. 16 that reduces residential development charge rates by 50 per cent. The reduced rates took effect Sept. 17 and apply retroactively to building permits issued on or after March 30, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "On Sept. 28 the City said the decision made it eligible for Ontario's Development Charge Reduction Program (DCRP), and that it will receive $129,184,724. Municipalities in the program must keep their reduced development charges in place for at least three years."
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Council decision",
+          "value": "Sept. 16, 2026"
+        },
+        {
+          "label": "Reduction",
+          "value": "50 per cent of residential development charge rates"
+        },
+        {
+          "label": "Rates effective",
+          "value": "Sept. 17, 2026"
+        },
+        {
+          "label": "Retroactive to",
+          "value": "Building permits issued on or after March 30, 2026"
+        },
+        {
+          "label": "Provincial funding",
+          "value": "$129,184,724 (Development Charge Reduction Program)"
+        },
+        {
+          "label": "Minimum period",
+          "value": "At least three years"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The provincial program is meant to offset revenue municipalities would otherwise have collected through development charges. Barrie said its allocation will support major wastewater infrastructure improvements that increase treatment capacity and allow future housing development."
+    },
+    {
+      "kind": "p",
+      "text": "The City describes the cut as a way to encourage residential development and increase housing supply. The releases do not say how many homes the change is expected to produce."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "City reduces residential development charges to help deliver more housing",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/city-reduces-residential-development-charges-help-deliver-more-housing",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-18"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Barrie receives more than $129 million in provincial funding after reducing residential development charges",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/barrie-receives-more-129-million-provincial-funding-after-reducing-residential-developme",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-28"
+    }
+  ]
+}

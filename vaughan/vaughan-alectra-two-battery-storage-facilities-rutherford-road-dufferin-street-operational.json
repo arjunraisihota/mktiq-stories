@@ -1,0 +1,72 @@
+{
+  "slug": "vaughan-alectra-two-battery-storage-facilities-rutherford-road-dufferin-street-operational",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Two Vaughan battery storage facilities now operate on Rutherford Road and Dufferin Street",
+  "homeHeadline": "Two Vaughan battery storage sites now operating",
+  "dek": "Alectra Energy Solutions and Convergent Energy and Power said Nov. 6 that the Vaughan sites, plus one in Guelph, add 320 MWh of storage under 20-year contracts with the IESO.",
+  "summary": "Alectra Energy Solutions and Convergent say two battery energy storage facilities in Vaughan, at 6531 Rutherford Rd. and 8118 Dufferin St., are operating.",
+  "tldr": [
+    "Vaughan 3 at 6531 Rutherford Rd. is 40 MW/160 MWh; Vaughan 1E at 8118 Dufferin St. is 20 MW/80 MWh.",
+    "With a Guelph site, the three facilities add 320 MWh of storage to Ontario's grid.",
+    "All three operate under 20-year contracts with the IESO awarded in 2023."
+  ],
+  "whyItMatters": "The batteries store power when it is plentiful and release it at peak demand, which the IESO uses to balance the grid.",
+  "publishedAt": "2026-12-07",
+  "author": "VaughanIQ Newsroom",
+  "topic": "infrastructure",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Two Vaughan battery storage facilities now operating",
+  "seoDescription": "Alectra Energy Solutions and Convergent say battery storage facilities at 6531 Rutherford Rd. and 8118 Dufferin St. in Vaughan are operating.",
+  "eventDate": "2026-11-06",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What opened",
+      "id": "what-opened"
+    },
+    {
+      "kind": "p",
+      "text": "Alectra Energy Solutions, with Convergent Energy and Power, said Nov. 6 that it completed two battery energy storage system facilities in Vaughan and one in Guelph. All three are operational and together add 320 megawatt-hours (MWh) of storage to Ontario's electricity grid."
+    },
+    {
+      "kind": "facts",
+      "caption": "The Vaughan sites",
+      "rows": [
+        {
+          "label": "Vaughan 3 Energy Storage",
+          "value": "40 MW / 160 MWh, 6531 Rutherford Rd."
+        },
+        {
+          "label": "Vaughan 1E Energy Storage",
+          "value": "20 MW / 80 MWh, 8118 Dufferin St."
+        },
+        {
+          "label": "Connection",
+          "value": "27.6 kilovolts"
+        },
+        {
+          "label": "Contract",
+          "value": "20 years with the IESO, awarded 2023 (Expedited Long-Term 1 procurement)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Battery systems store electricity when it is available and release it during periods of high demand, giving the Independent Electricity System Operator more flexibility to balance supply and demand. A ribbon-cutting was held at the Rutherford Road site. The province's energy minister said the three sites have enough capacity to power roughly 80,000 homes; that is the province's estimate."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alectra Inc.",
+      "title": "Alectra Energy Solutions and Convergent Energy and Power Complete Three Battery Storage Facilities Supporting Ontario's Electricity Grid",
+      "url": "https://www.alectra.com/news/alectra-energy-solutions-and-convergent-energy-and-power-complete-three-battery-storage",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-06"
+    }
+  ]
+}

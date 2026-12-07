@@ -1,0 +1,103 @@
+{
+  "slug": "hamilton-huntington-park-pool-closed-dec-8-to-jan-6-ancaster-warm-pool-closed-until-spring-2027",
+  "headline": "Huntington Park pool closes Dec. 8 to Jan. 6; Ancaster warm pool shut until spring",
+  "homeHeadline": "Two city pools affected: Huntington Park, Ancaster warm pool",
+  "dek": "The Huntington Park Recreation Centre pool closes for repairs to therapeutic jets from Dec. 8 to Jan. 6. The Ancaster Aquatic Centre warm pool, closed since June over ceiling cracks, will stay closed until spring 2027.",
+  "summary": "Hamilton says the Huntington Park Recreation Centre pool is closed Dec. 8 to Jan. 6 for jet repairs, and the Ancaster Aquatic Centre warm pool stays closed until spring 2027.",
+  "tldr": [
+    "Huntington Park Recreation Centre's pool (Ward 6) closes Dec. 8 and is to reopen Jan. 6, 2027; the rest of the centre stays open.",
+    "Ancaster Aquatic Centre's warm pool (Ward 12) has been closed since June because of ceiling cracks and will remain closed until spring 2027.",
+    "The City points swimmers to other pools; winter programs at Huntington Park start the week of Jan. 11."
+  ],
+  "whyItMatters": "The two closures overlap this winter, and Huntington Park is one of the alternatives the City lists for warm-water swimmers from Ancaster.",
+  "whatsNext": "The City says updated closure details will be posted at hamilton.ca/recprojects.",
+  "eventDate": "2026-11-30",
+  "topic": "neighbourhoods",
+  "townWide": false,
+  "seoTitle": "Huntington Park pool closed Dec. 8-Jan. 6; Ancaster pool shut",
+  "seoDescription": "Huntington Park Recreation Centre's pool is closed Dec. 8 to Jan. 6 for jet repairs. Ancaster Aquatic Centre's warm pool stays closed until spring 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton has told Council about two pool closures. The Huntington Park Recreation Centre pool in Ward 6 is closed from Dec. 8 to Jan. 6, 2027. The Ancaster Aquatic Centre warm pool in Ward 12 is closed until spring 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Huntington Park Recreation Centre",
+      "id": "huntington-park"
+    },
+    {
+      "kind": "p",
+      "text": "After a pool rehabilitation and slide installation project, staff found performance problems with several therapeutic pool jets. The City says repairs are tied to that earlier project and will be done within its approved budget, with no extra funding needed."
+    },
+    {
+      "kind": "p",
+      "text": "The rest of the recreation centre stays open and non-aquatic drop-in programs continue. The City suggests drop-in swims at Hill Park, Valley Park and Stoney Creek recreation centres. Camp Kidaca winter camp at Huntington Park continues, and winter recreation programs there begin the week of Jan. 11, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Ancaster Aquatic Centre",
+      "id": "ancaster-aquatic"
+    },
+    {
+      "kind": "p",
+      "text": "Staff closed the warm pool in June after finding cracks in its ceiling and installed temporary shoring. A structural assessment concluded the pool must stay closed until spring 2027 while repairs are planned and carried out. The City calls the closure unplanned."
+    },
+    {
+      "kind": "p",
+      "text": "Winter swim lessons affected by the closure will continue in the main pool where possible. The City lists warm-water drop-ins at Sir Allan MacNab, Huntington Park and Westmount recreation centres. Huntington Park's pool is closed Dec. 8 to Jan. 6."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City says it will post updated closure details at hamilton.ca/recprojects and on social media."
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Huntington Park Recreation Centre pool closes",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-06",
+      "precision": "day",
+      "label": "Huntington Park pool closure scheduled to end",
+      "kind": "milestone"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Huntington Park Recreation Centre Temporary Pool Closure",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-12/comm-update-Huntington-Park-Rec-Centre-Temporary-Pool-Closure-Nov-2026.pdf",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-25"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Ancaster Aquatic Centre Warm Pool Extended Closure",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-12/Communication%20Update%20-%20Ancaster%20Aquatic%20Centre%20Warm%20Pool%20Extended%20Closure%2C%20Nov%202026.pdf",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-30"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "HamiltonIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

@@ -1,0 +1,132 @@
+{
+  "headline": "Burlington lists 11-storey 517 Plains Rd. E. and 8-storey seniors' building as approved",
+  "homeHeadline": "517 and 235 Plains Rd. E. projects now listed as approved",
+  "dek": "City project pages updated Nov. 17 show both BryDec Developments proposals as approved: 179 homes at 517 Plains Rd. E. and a 140-unit seniors' building at 235 Plains Rd. E.",
+  "summary": "The City's project pages for two BryDec Developments proposals on Plains Road East now read Approved, replacing the Under Review status shown earlier in November.",
+  "tldr": [
+    "517 Plains Rd. E.: 11-storey mixed-use building with 179 homes and eight ground-floor commercial units.",
+    "235 Plains Rd. E. and 1022 Gallagher Rd.: eight-storey seniors' apartment building with 140 units.",
+    "Both pages, dated Nov. 17, show Status - Approved; the statutory meeting and recommendation report was listed for Sept. 15."
+  ],
+  "whyItMatters": "The two sites are among the larger Plains Road East proposals now cleared by the City, adding about 319 homes if built as described.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-17",
+  "topic": "development",
+  "townWide": false,
+  "neighbourhoods": [],
+  "seoTitle": "517 and 235 Plains Rd. E. projects now listed as approved",
+  "seoDescription": "City project pages updated Nov. 17 show both BryDec Developments proposals as approved: 179 homes at 517 Plains Rd. E. and a 140-unit seniors' building at 235 P",
+  "keyDates": [
+    {
+      "date": "2026-09-15",
+      "precision": "day",
+      "label": "Statutory public meeting and recommendation report listed",
+      "kind": "meeting"
+    }
+  ],
+  "status": "approved",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington's development pages for two BryDec Developments Inc. applications on Plains Road East now show the status Approved. Each page is dated Nov. 17, 2026. Both applications asked for Official Plan and zoning amendments, and both list the statutory public meeting and recommendation report as Sept. 15, 2026, at 9:30 a.m. at City Hall."
+    },
+    {
+      "kind": "facts",
+      "caption": "517 Plains Rd. E.",
+      "rows": [
+        {
+          "label": "Building",
+          "value": "11-storey mixed-use"
+        },
+        {
+          "label": "Homes",
+          "value": "179 residential units plus eight ground-floor commercial units"
+        },
+        {
+          "label": "Size",
+          "value": "About 13,574 square metres gross floor area; floor area ratio about 4.41:1"
+        },
+        {
+          "label": "Parking",
+          "value": "Two underground levels with 105 vehicle and 42 bicycle spaces; vehicle access from Mary Street"
+        },
+        {
+          "label": "City files",
+          "value": "Official Plan 505-06/26; zoning 520-06/26"
+        }
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "235 Plains Rd. E. and 1022 Gallagher Rd.",
+      "rows": [
+        {
+          "label": "Building",
+          "value": "Eight-storey seniors' apartment building"
+        },
+        {
+          "label": "Homes",
+          "value": "140 units"
+        },
+        {
+          "label": "Size",
+          "value": "About 6,702 square metres gross floor area; floor area ratio about 2.33:1"
+        },
+        {
+          "label": "Parking",
+          "value": "One underground level with 48 vehicle and 64 bicycle spaces; vehicle access from Gallagher Road"
+        },
+        {
+          "label": "City files",
+          "value": "Official Plan 505-09/26; zoning 520-10/26"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Background",
+      "id": "background"
+    },
+    {
+      "kind": "p",
+      "text": "Pre-application community meetings were held on Oct. 14, 2025 for 517 Plains Rd. E. and Oct. 6, 2025 for 235 Plains Rd. E. Both pages list no public engagement scheduled."
+    },
+    {
+      "kind": "section",
+      "heading": "What the pages do not say",
+      "id": "what-the-pages-do-not-say"
+    },
+    {
+      "kind": "p",
+      "text": "The pages give neither the date of Council's decision nor an appeal deadline, and they do not say whether any appeal has been filed. They describe the proposals as submitted; they do not list conditions or changes made at approval. BurlingtonIQ reported on Nov. 1 that the same pages still showed Under Review."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "BryDec Developments Inc. - 517 Plains Rd E.",
+      "url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/brydec-developments-inc-517-plains-rd-e/",
+      "published": "2026-11-17",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "BryDec Developments Inc. - 235 Plains Rd. E. and 1022 Gallagher Rd.",
+      "url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/brydec-developments-inc-235-plains-rd-e-and-1022-gallagher-rd/",
+      "published": "2026-11-17",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "burlington-517-plains-road-east-11-storey-235-plains-road-east-seniors-8-storey-city-pages-show-approved",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "BurlingtonIQ Newsroom"
+}

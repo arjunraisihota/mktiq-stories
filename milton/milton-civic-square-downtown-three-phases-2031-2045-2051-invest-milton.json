@@ -1,0 +1,82 @@
+{
+  "slug": "milton-civic-square-downtown-three-phases-2031-2045-2051-invest-milton",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Milton civic square plan: three phases from 2031 to 2051 for downtown around Town Hall",
+  "homeHeadline": "Milton downtown civic square planned in three phases to 2051",
+  "dek": "Invest Milton says the Council-approved square would replace surface parking and support mixed-use development.",
+  "summary": "Milton's civic square, approved by Council in 2025, would be built in three phases through 2051, starting with a public square and Mary Street links.",
+  "tldr": [
+    "Phase 1, to 2031, brings a central public square and Mary Street connectivity.",
+    "Phase 2, 2031 to 2045, adds mixed uses; Phase 3, 2045 to 2051, fully pedestrianizes the precinct.",
+    "No budget or construction date is given in the article."
+  ],
+  "whyItMatters": "The square would reshape parking and development around Town Hall and Main Street East.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-08-25",
+  "author": "MiltonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton civic square plan: three phases from 2031 to 2051 for down",
+  "seoDescription": "Milton's civic square, approved in 2025, would be built in three phases through 2051, starting with a public square and Mary Street links.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The plan",
+      "id": "the-plan"
+    },
+    {
+      "kind": "p",
+      "text": "Invest Milton describes the civic square, approved by Council in 2025, as a phased change of downtown Milton into a pedestrian-oriented, mixed-use district anchored by Town Hall and Main Street East. It would replace surface parking with a flexible public square and better streetscapes."
+    },
+    {
+      "kind": "facts",
+      "caption": "Phases",
+      "rows": [
+        {
+          "label": "Phase 1",
+          "value": "Present to 2031: central public square and better connectivity along Mary Street"
+        },
+        {
+          "label": "Phase 2",
+          "value": "2031 to 2045: future commercial, community and mixed uses in the precinct"
+        },
+        {
+          "label": "Phase 3",
+          "value": "2045 to 2051: full pedestrianisation of the precinct"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town says it is for",
+      "id": "what-the-town-says-it-is-for"
+    },
+    {
+      "kind": "p",
+      "text": "Economic development staff present the square as a first investment by the Town to attract private development, including on Town-owned lands in later phases. They say nearby Main Street properties could be repositioned to face both the street and the square."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The article does not give a budget, construction start or design approval date. Businesses and developers can contact Invest Milton for more information."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Invest in Milton (Town of Milton Economic Development)",
+      "title": "Civic Square: Positioning Downtown Milton for investment, talent, and long-term growth",
+      "url": "https://investmilton.ca/civic-square-positioning-downtown-milton-for-investment-talent-and-long-term-growth/",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-25"
+    }
+  ]
+}

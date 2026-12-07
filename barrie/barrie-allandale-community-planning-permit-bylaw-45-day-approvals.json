@@ -1,0 +1,63 @@
+{
+  "slug": "barrie-allandale-community-planning-permit-bylaw-45-day-approvals",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Barrie's Allandale transit area gets a single planning permit with 45-day review target",
+  "homeHeadline": "Allandale gets one-permit planning system, 45-day target",
+  "dek": "A Community Planning Permit By-law replaces zoning and site plan control in the Allandale Major Transit Station Area. Downtown was left out pending further study.",
+  "summary": "Barrie's new Community Planning Permit system for the Allandale Major Transit Station Area aims to cut approvals to 45 days; downtown is deferred.",
+  "tldr": [
+    "The Allandale CPP By-law replaces the Zoning and Site Plan Control by-laws in the Allandale Major Transit Station Area.",
+    "The City expects approval timelines of 45 days for developments in the area.",
+    "A permit system for downtown was deferred pending a future study; the rest of the city stays under Zoning By-law 2009-141."
+  ],
+  "whyItMatters": "Landowners in Allandale will apply for one permit instead of separate zoning, site plan and minor variance approvals.",
+  "publishedAt": "2026-12-07",
+  "author": "BarrieIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Allandale gets one-permit planning system in Barrie",
+  "seoDescription": "Barrie's Allandale Community Planning Permit By-law replaces zoning and site plan control and targets 45-day approvals. Downtown deferred.",
+  "eventDate": "2026-07-16",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes",
+      "id": "what-changes"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie has set up a Community Planning Permit System (CPPS) for the Allandale Major Transit Station Area, governed by the Council-approved Allandale Community Planning Permit By-law. It replaces both the Zoning and Site Plan Control by-laws in that area, so landowners need one permit instead of separate zoning, site plan and minor variance reviews."
+    },
+    {
+      "kind": "p",
+      "text": "The City anticipates the system will reduce approval timelines to 45 days."
+    },
+    {
+      "kind": "section",
+      "heading": "What was left out",
+      "id": "what-was-left-out"
+    },
+    {
+      "kind": "p",
+      "text": "The original plan covered both Downtown Barrie and Allandale. After public consultation the City deferred a system for downtown pending a future study. The rest of the city remains under Zoning By-law 2009-141."
+    },
+    {
+      "kind": "p",
+      "text": "The CPPS is an initiative under the City's Housing Accelerator Fund Action Plan. More information is at barrie.ca/AllandaleCPPS."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "New planning permit for Allandale area supports housing growth and streamlines development approvals",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/new-planning-permit-allandale-area-supports-housing-growth-and-streamlines-development-approvals",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-16"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "headline": "Tremaine Road interchange with Highway 401 opens, Halton Region says",
+  "homeHeadline": "Tremaine Road and Highway 401 interchange now open",
+  "dek": "Halton Region says the Tremaine Road Improvements Project is complete: a four-lane bridge over the 401, a new interchange connection and a commuter parking lot, with links between Milton and Halton Hills.",
+  "summary": "Halton Region announced Dec. 2 that the Tremaine Road interchange with Highway 401 is open, completing the corridor project that includes a new commuter parking lot.",
+  "tldr": [
+    "Region article dated Dec. 2: the Tremaine Road Improvements Project is complete and the 401 interchange connection is open.",
+    "The four-lane bridge over Highway 401 opened in July 2025; the project also adds a commuter parking lot.",
+    "The Region says the upgrade strengthens connections between communities in Milton, Halton Hills and across the region."
+  ],
+  "whyItMatters": "Drivers now have direct access to and from Highway 401 at Tremaine Road, which the Region says will cut travel times and congestion on nearby roads.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-02",
+  "topic": "transit",
+  "townWide": false,
+  "neighbourhoods": [],
+  "seoTitle": "Tremaine Road and Highway 401 interchange now open",
+  "seoDescription": "Halton Region says the Tremaine Road Improvements Project is complete: a four-lane bridge over the 401, a new interchange connection and a commuter parking lot,",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region says the Tremaine Road Improvements Project is complete and that the new interchange connection to Highway 401 is officially open. In an article dated Dec. 2, 2026, the Region describes the work as a major investment to improve connectivity and safety."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the corridor now has, according to the Region",
+      "rows": [
+        {
+          "label": "Bridge",
+          "value": "Fully open four-lane bridge over Highway 401, which opened in July 2025"
+        },
+        {
+          "label": "Road",
+          "value": "Realigned and modernized north-south corridor"
+        },
+        {
+          "label": "Highway access",
+          "value": "New interchange connection for direct access to and from Highway 401"
+        },
+        {
+          "label": "Parking",
+          "value": "New commuter parking lot for carpooling and highway access"
+        },
+        {
+          "label": "Active travel",
+          "value": "A more complete network for walking and cycling"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The Region says the changes improve traffic flow, reduce travel times and ease congestion for residents, commuters, businesses, emergency services and commercial vehicles. It says the upgrade strengthens connections between communities in Milton, Halton Hills and across the region and supports growth and employment."
+    },
+    {
+      "kind": "p",
+      "text": "The article does not say which municipality the interchange sits in, give a project cost, or list lane or ramp details beyond the above."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Tremaine Road and Hwy 401 Interchange Opens",
+      "url": "https://www.halton.ca/news/halton-highlights/2026/tremaine-road-and-hwy-401-interchange-opens",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "halton-region-tremaine-road-highway-401-interchange-opens-december-2026-milton-halton-hills-connection",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "HaltonHillsIQ Newsroom"
+}

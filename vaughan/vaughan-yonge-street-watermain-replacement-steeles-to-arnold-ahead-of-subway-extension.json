@@ -1,0 +1,80 @@
+{
+  "slug": "vaughan-yonge-street-watermain-replacement-steeles-to-arnold-ahead-of-subway-extension",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Vaughan plans Yonge Street watermain replacement from Steeles to Arnold before subway work",
+  "homeHeadline": "Yonge St. watermain replacement planned ahead of subway",
+  "dek": "The City's capital works record lists a $1,869,450 design-phase project to replace a 300 mm iron watermain with a 600 mm main, with construction starting in 2028.",
+  "summary": "Vaughan's capital works list a project to replace the aging Yonge Street watermain with a larger one before Metrolinx starts its Yonge North Subway Extension stations contract.",
+  "tldr": [
+    "The old 300 mm iron watermain would be replaced with a new 600 mm watermain between Steeles and Arnold avenues.",
+    "The record lists construction from June 30, 2028 with substantial completion by Dec. 24, 2029.",
+    "The project is in the design phase with an approved budget of $1,869,450."
+  ],
+  "whyItMatters": "Vaughan says the existing main needed excessive repairs, noted during Yonge North Subway Extension utility relocations, and should be replaced before the station contractor mobilizes.",
+  "publishedAt": "2026-12-07",
+  "author": "VaughanIQ Newsroom",
+  "topic": "infrastructure",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Vaughan plans Yonge St. watermain replacement",
+  "seoDescription": "Vaughan's capital works record shows a Yonge Street watermain replacement from Steeles to Arnold, planned for 2028-2029 ahead of subway stations work.",
+  "eventDate": "2026-12-07",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is planned",
+      "id": "what-is-planned"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan's capital works dataset lists project 26-24, a watermain replacement on Yonge Street in Ward 5 in support of Metrolinx's Yonge North Subway Extension (YNSE). The existing 300 mm iron watermain would be replaced with a new 600 mm watermain between Steeles and Arnold avenues, by the City, before the YNSE stations, rails and systems contractor begins work."
+    },
+    {
+      "kind": "p",
+      "text": "The record describes the work as Centre Street to Highway 407 and Steeles to Arnold Avenue. It says the old main has needed excessive maintenance and repairs, as seen during Metrolinx's utility relocation work."
+    },
+    {
+      "kind": "facts",
+      "caption": "Project 26-24 as listed",
+      "rows": [
+        {
+          "label": "Phase",
+          "value": "Design"
+        },
+        {
+          "label": "Approved budget",
+          "value": "$1,869,450"
+        },
+        {
+          "label": "Construction start",
+          "value": "June 30, 2028"
+        },
+        {
+          "label": "Substantial completion",
+          "value": "Dec. 24, 2029"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 5"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "These are planning dates from a City dataset last edited Dec. 7, 2026 and may change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Capital Works Linear Projects, project 26-24 (ArcGIS FeatureServer)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/PF_CAPITAL_WORKS_LINEAR_PROJECTS/FeatureServer/0/query?where=PROJ_NUM%3D%2726-24%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ]
+}

@@ -1,10 +1,35 @@
 {
- "version": "2026-12-07T16:17:16.116Z",
+ "version": "2026-12-07T17:32:05.091Z",
  "stories": [
+  {
+   "slug": "milton-cedar-hedge-road-full-closure-mcgibbon-drive-elsworthy-crossing-december-7-11-2026",
+   "v": "0e0831fbb5",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "milton-civic-square-downtown-three-phases-2031-2045-2051-invest-milton",
+   "v": "7fd6945369",
+   "d": "2026-08-25"
+  },
+  {
+   "slug": "milton-cn-logistics-hub-construction-under-way-operations-2027-300-conditions-halton-region-update",
+   "v": "265b22cabf",
+   "d": "2026-02-18"
+  },
   {
    "slug": "milton-curling-club-hosts-2027-ontario-mixed-senior-mixed-provincial-championships",
    "v": "e1f475f439",
    "d": "2026-10-22"
+  },
+  {
+   "slug": "milton-hdsb-plan-elementary-utilization-154-per-cent-2040-boundary-reviews-milton-heights-martin-street",
+   "v": "29bd123db9",
+   "d": "2025-12-01"
+  },
+  {
+   "slug": "milton-hpg-precision-manufacturer-6670-fifth-line-derry-green-200-employees",
+   "v": "461b64886c",
+   "d": "2026-10-21"
   },
   {
    "slug": "milton-massage-therapist-charged-sexual-assault-additional-victim-november-2026",
@@ -14,6 +39,16 @@
   {
    "slug": "milton-pur-and-simple-liquor-licence-application-1216-steeles-ave-e",
    "v": "d9a2fda300",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "milton-transit-route-31-fifth-line-derry-green-weekday-peak-school-extra-route-56-sept-8",
+   "v": "f100933ad8",
+   "d": "2026-09-08"
+  },
+  {
+   "slug": "milton-ward-2-applications-560-main-street-east-towers-588-units-esquesing-line-warehouse-terminal",
+   "v": "a04b4ec27d",
    "d": "2026-12-07"
   }
  ],

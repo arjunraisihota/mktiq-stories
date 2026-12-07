@@ -1,15 +1,35 @@
 {
- "version": "2026-12-07T16:17:16.103Z",
+ "version": "2026-12-07T17:32:05.088Z",
  "stories": [
+  {
+   "slug": "burlington-127-plains-road-west-25-storey-tower-refused-appealed",
+   "v": "174c63e0bc",
+   "d": "2026-09-29"
+  },
   {
    "slug": "burlington-4495-north-service-rd-two-industrial-buildings-zoning-application-under-review",
    "v": "68cc452c1c",
    "d": "2026-09-09"
   },
   {
+   "slug": "burlington-517-plains-road-east-11-storey-235-plains-road-east-seniors-8-storey-city-pages-show-approved",
+   "v": "2039b2ac11",
+   "d": "2026-11-17"
+  },
+  {
    "slug": "burlington-beach-regional-waterfront-park-shoreline-work-transport-canada-comment",
    "v": "cc169f1b29",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "burlington-blair-road-landmark-road-reconstruction-new-sidewalks-july-november-2026",
+   "v": "c0122dfdba",
+   "d": "2026-07-30"
+  },
+  {
+   "slug": "burlington-bromley-road-area-reconstruction-final-asphalt-spring-2027-verhoeven-broughton-linwood",
+   "v": "f6bb6a4b78",
+   "d": "2026-10-21"
   },
   {
    "slug": "burlington-committee-december-8-cootes-to-escarpment-ecopark-agreement-extension-2027-2031",
@@ -22,6 +42,21 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "burlington-community-foundation-300000-community-grants-33-organizations-november-2026",
+   "v": "14bd3bad6a",
+   "d": "2026-11-18"
+  },
+  {
+   "slug": "burlington-flooding-drainage-projects-new-street-tuck-creek-bridge-lower-rambo-creek-plains-road-drainage-study",
+   "v": "6af88843c3",
+   "d": "2026-07-23"
+  },
+  {
+   "slug": "burlington-halton-vacant-homes-tax-no-program-burlington-opted-out-oakville-declined-august-2026",
+   "v": "d8bc086e17",
+   "d": "2026-08-10"
+  },
+  {
    "slug": "burlington-jewellery-store-robberies-youth-charged-december-2026",
    "v": "3b5c19ccc1",
    "d": "2026-12-06"
@@ -30,6 +65,11 @@
    "slug": "burlington-joseph-brant-hospital-for-all-minds-mental-health-redevelopment-campaign-90-per-cent",
    "v": "d0dee1862c",
    "d": "2026-10-06"
+  },
+  {
+   "slug": "burlington-joseph-brant-hospital-foundation-50-years-campaigns-for-all-minds-20-million",
+   "v": "4ece9adbce",
+   "d": "2026-10-18"
   },
   {
    "slug": "burlington-kinton-ramen-liquor-licence-application-2091-lakeshore-road",
@@ -42,14 +82,34 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "burlington-oval-court-draft-plan-seven-mixed-use-blocks-1022-1028-1033-waterdown-road-rezoning-approved",
+   "v": "509f4a0ca0",
+   "d": "2026-09-10"
+  },
+  {
    "slug": "burlington-police-charge-91-year-old-five-counts-sexual-assault-seek-more-victims-november-2026",
    "v": "de17f70296",
    "d": "2026-11-24"
   },
   {
+   "slug": "burlington-prospect-street-area-reconstruction-protected-bike-lanes-brant-guelph-line-finish-december-2026",
+   "v": "1eec34c9a9",
+   "d": "2026-09-13"
+  },
+  {
    "slug": "burlington-tyendinaga-trail-opens-ribbon-cutting-december-18",
    "v": "16070c07d0",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "burlington-upper-middle-road-mountain-grove-avenue-to-guelph-line-cycle-tracks-median-watermain-2026-2027",
+   "v": "c5c26ed2e5",
+   "d": "2026-06-19"
+  },
+  {
+   "slug": "burlington-waterfront-parking-garage-414-locust-street-elevator-out-of-service-until-december-31-2026",
+   "v": "f81bb02861",
+   "d": "2026-07-29"
   }
  ],
  "removed": []

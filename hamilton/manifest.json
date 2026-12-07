@@ -1,10 +1,35 @@
 {
- "version": "2026-12-07T16:17:16.109Z",
+ "version": "2026-12-07T17:32:05.091Z",
  "stories": [
+  {
+   "slug": "hamilton-2027-arts-awards-nominations-open-until-january-10-creator-awards-2500",
+   "v": "2afbef7f69",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "hamilton-2051-population-projection-840808-ministry-of-finance-above-official-plan-forecast",
+   "v": "4b599fed7f",
+   "d": "2026-07-20"
+  },
   {
    "slug": "hamilton-5-13-lake-avenue-south-council-motion-discontinue-affordable-housing-december-9-2026",
    "v": "88d277f90c",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "hamilton-airport-porter-tampa-montego-bay-flights-montego-bay-starts-december-20",
+   "v": "bf388b2d1e",
+   "d": "2026-11-09"
+  },
+  {
+   "slug": "hamilton-chedoke-golf-course-land-use-feasibility-review-general-issues-committee-q1-2027",
+   "v": "39f8e9d2e0",
+   "d": "2026-07-02"
+  },
+  {
+   "slug": "hamilton-city-owned-sites-affordable-housing-70-hope-115-campbell-balmoral-grosvenor-207-parkside-1126-garth",
+   "v": "f5586534f6",
+   "d": "2026-10-06"
   },
   {
    "slug": "hamilton-committee-of-adjustment-december-10-2026-agenda",
@@ -37,9 +62,24 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "hamilton-eastwood-arena-111-burlington-street-east-reopened-sept-21-future-report-coming",
+   "v": "36df121abf",
+   "d": "2026-09-01"
+  },
+  {
+   "slug": "hamilton-electric-vehicle-parking-zoning-rules-no-longer-enforced-bill-98",
+   "v": "e1f61e2fc9",
+   "d": "2026-09-25"
+  },
+  {
    "slug": "hamilton-employment-area-review-phase-2-engagement-landowners-letters-complete-end-of-2027",
    "v": "b4d136ac02",
    "d": "2026-10-23"
+  },
+  {
+   "slug": "hamilton-health-sciences-cardia-ai-tool-routine-care-hamilton-general-cardiac-testing",
+   "v": "6b90a37c4a",
+   "d": "2026-11-12"
   },
   {
    "slug": "hamilton-health-sciences-oh-west-ct-mri-central-intake-office-juravinski-27-hospitals",
@@ -47,9 +87,24 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "hamilton-huntington-park-pool-closed-dec-8-to-jan-6-ancaster-warm-pool-closed-until-spring-2027",
+   "v": "971a58c56a",
+   "d": "2026-11-30"
+  },
+  {
    "slug": "hamilton-liquor-licence-applications-westdale-cafe-eds-sports-bar-ancaster-funeral-home-december-2026",
    "v": "00eca2ea03",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "hamilton-mcmaster-photonics-semiconductor-project-2-5-million-multi-project-wafer-service",
+   "v": "ed99bd39ee",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "hamilton-mohawk-college-1662-funded-student-spaces-priority-growth-fund-21-7-million",
+   "v": "6748b70df0",
+   "d": "2026-09-17"
   },
   {
    "slug": "hamilton-mohawk-college-dewalt-skilled-trades-scholarships-stoney-creek-campus-tools",
@@ -67,6 +122,16 @@
    "d": "2026-10-29"
   },
   {
+   "slug": "hamilton-pier-lift-bridge-lake-ontario-side-open-sept-23-closed-oct-31-to-may-1",
+   "v": "dd5599f44b",
+   "d": "2026-09-23"
+  },
+  {
+   "slug": "hamilton-police-headquarters-and-division-1-station-p3-procurement-100-wilson-street-partner-2027",
+   "v": "676ff35c24",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "hamilton-police-service-board-budget-committee-december-10-16-2027-budget-discussion",
    "v": "fc13834a10",
    "d": "2026-12-04"
@@ -82,6 +147,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "hamilton-short-term-rentals-must-collect-4-per-cent-municipal-accommodation-tax-since-july-1",
+   "v": "a00a80e715",
+   "d": "2026-06-17"
+  },
+  {
    "slug": "hamilton-southcote-road-ancaster-audit-15-82-million-cost-overrun",
    "v": "b12947ef25",
    "d": "2026-10-01"
@@ -90,6 +160,31 @@
    "slug": "hamilton-special-council-december-11-2026-closed-session-ontario-land-tribunal-urban-boundary-appeals",
    "v": "e6bce75f22",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "hamilton-spotted-lanternfly-first-canadian-detection-windsor-threatens-43-per-cent-public-trees",
+   "v": "276b01790c",
+   "d": "2026-10-06"
+  },
+  {
+   "slug": "hamilton-st-josephs-cares-mobile-hospital-team-downtown-core-police-partnership-1-2-million-campaign",
+   "v": "7e098d3f9e",
+   "d": "2026-11-17"
+  },
+  {
+   "slug": "hamilton-st-josephs-psychedelics-research-centre-chirp-two-1-million-gifts-cascioli-juravinski-foundation",
+   "v": "e8bd63b1b1",
+   "d": "2026-10-02"
+  },
+  {
+   "slug": "hamilton-stone-church-road-feedermain-1200mm-mud-street-paramount-drive-construction-2028-2031",
+   "v": "6fc6886b44",
+   "d": "2026-07-29"
+  },
+  {
+   "slug": "hamilton-stormwater-pond-upper-james-dickenson-english-church-diesel-spill-cleanup-491675",
+   "v": "d468031ad2",
+   "d": "2026-11-23"
   }
  ],
  "removed": []

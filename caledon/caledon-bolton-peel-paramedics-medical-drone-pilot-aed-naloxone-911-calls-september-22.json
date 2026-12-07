@@ -1,0 +1,90 @@
+{
+  "headline": "Peel paramedics launch a Bolton drone pilot to deliver AEDs and naloxone",
+  "homeHeadline": "Bolton 911 drone pilot: AEDs, naloxone delivered by air",
+  "dek": "Since Sept. 22, residents in Bolton who call 911 for certain emergencies may receive life-saving equipment by drone, with paramedics guiding callers by video.",
+  "summary": "Peel Regional Paramedic Services launched a medical drone pilot on Sept. 22 for Bolton, delivering AEDs, naloxone, trauma supplies or epinephrine to some 911 callers while paramedics are on the way.",
+  "tldr": [
+    "The Medical Drone Pilot Program started Sept. 22, 2026 for residents of Bolton who call 911.",
+    "Drones can deliver an AED for cardiac arrest, naloxone for a suspected opioid overdose, trauma supplies for severe bleeding or an epinephrine auto-injector for severe allergic reactions.",
+    "Paramedics guide residents through a video connection; the pilot supports research led with Sunnybrook."
+  ],
+  "whyItMatters": "The Region says the pilot aims to get equipment to patients minutes sooner, particularly in rural and remote communities.",
+  "topic": "town-hall",
+  "seoTitle": "Peel paramedics launch medical drone pilot in Bolton",
+  "seoDescription": "Peel Regional Paramedic Services began a pilot on Sept. 22 delivering AEDs and other emergency supplies by drone to some 911 callers in Bolton.",
+  "eventDate": "2026-09-22",
+  "keyDates": [
+    {
+      "date": "2026-09-22",
+      "precision": "day",
+      "label": "Medical Drone Pilot Program starts in Bolton",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Regional Paramedic Services launched its Medical Drone Pilot Program on Sept. 22, 2026. Residents in Bolton who call 911 for certain emergencies may receive life-saving equipment delivered by drone in the minutes before paramedics arrive."
+    },
+    {
+      "kind": "section",
+      "heading": "What drones can deliver",
+      "id": "what-drones-can-deliver"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "An automated external defibrillator (AED) for cardiac arrest.",
+        "Naloxone for a suspected opioid overdose.",
+        "Trauma supplies for severe bleeding.",
+        "An epinephrine auto-injector for allergic reactions, including anaphylaxis."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Paramedics give real-time guidance to residents through a video connection. The pilot supports existing community responder programs and the use of drones to deliver AEDs and medical supplies."
+    },
+    {
+      "kind": "section",
+      "heading": "Research",
+      "id": "research"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Paramedics is working with the Medical Director at the Sunnybrook Centre for Prehospital Medicine on research into drone-enabled AED delivery, including how it could support rural, remote and Indigenous communities across Ontario. The program builds on Peel's Community Safety Program, which also expands access to public AEDs and supports volunteer community responders."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The release does not give the number of drones, the service area within Bolton, or a pilot end date."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Peel Region",
+      "title": "Minutes save lives: Peel Regional Paramedic Services launches Medical Drone Pilot Program",
+      "url": "https://www.peelregion.ca/press-releases/minutes-save-lives-peel-regional-paramedic-services-launches-medical-drone-pilot-program",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-22"
+    }
+  ],
+  "slug": "caledon-bolton-peel-paramedics-medical-drone-pilot-aed-naloxone-911-calls-september-22",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "CaledonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false
+}

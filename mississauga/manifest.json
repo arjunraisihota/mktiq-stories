@@ -1,15 +1,30 @@
 {
- "version": "2026-12-07T16:17:16.116Z",
+ "version": "2026-12-07T17:32:05.092Z",
  "stories": [
+  {
+   "slug": "mississauga-12-26-park-street-east-26-storey-288-unit-rental-apartment-application-ward-1",
+   "v": "03bc16dd38",
+   "d": "2026-08-13"
+  },
   {
    "slug": "mississauga-20-thomas-street-streetsville-heritage-designation-notice-objections-dec-30",
    "v": "c540cf8787",
    "d": "2026-11-30"
   },
   {
+   "slug": "mississauga-4100-ponytrail-drive-1850-rathburn-road-east-three-20-storey-towers-695-units-public-meeting-september-21",
+   "v": "115316e8d1",
+   "d": "2026-06-10"
+  },
+  {
    "slug": "mississauga-6550-mississauga-road-industrial-shell-building-permit-161-million",
    "v": "b57d837daf",
    "d": "2026-11-25"
+  },
+  {
+   "slug": "mississauga-cooksville-burnhamthorpe-sustainable-neighbourhood-action-programs-implementation-renewal-2026-2027",
+   "v": "788a3e63bb",
+   "d": "2026-10-05"
   },
   {
    "slug": "mississauga-council-dec-9-heritage-designation-by-laws-3509-mississauga-road-75-lakeshore-road-east",
@@ -42,6 +57,16 @@
    "d": "2026-10-29"
   },
   {
+   "slug": "mississauga-development-applications-harborn-road-oneida-crescent-hurontario-street-ninth-line-townhouses-condos",
+   "v": "b85e663fd0",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "mississauga-downtown-vision-12-acres-city-land-living-arts-centre-site-engagement-business-case-spring-2027",
+   "v": "cfb2ebdcee",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "mississauga-fire-station-128-1392-dixie-road-planning-design-2026-2027-construction-2028-2029",
    "v": "aded0cdf47",
    "d": "2026-11-17"
@@ -50,6 +75,16 @@
    "slug": "mississauga-h-holding-provision-notices-hazelhurst-road-elizabeth-street-north",
    "v": "f11138ee31",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "mississauga-hospital-redevelopment-concrete-pour-underway-excavation-78-percent-roundabout-bronte-college-court",
+   "v": "2d804735a1",
+   "d": "2026-06-19"
+  },
+  {
+   "slug": "mississauga-john-b-cleary-park-redevelopment-m-city-park-construction-august-2026-summer-2027-ward-7",
+   "v": "3bd37080a5",
+   "d": "2026-08-19"
   },
   {
    "slug": "mississauga-miway-transit-garage-open-house-dec-8-bert-fleming-park-survey-dec-14",
@@ -62,9 +97,19 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "mississauga-trillium-health-partners-foundation-1-billion-built-for-us-campaign-myhal-10-million-matching-gift",
+   "v": "5373781f27",
+   "d": "2026-10-05"
+  },
+  {
    "slug": "mississauga-urban-design-awards-2027-submissions-open-march-31",
    "v": "0ba9814076",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "mississauga-urban-design-program-review-draft-directions-fall-2026-winter-2027-housing-supply",
+   "v": "8d7ed6380d",
+   "d": "2026-06-22"
   }
  ],
  "removed": []

@@ -1,0 +1,81 @@
+{
+  "slug": "vaughan-york-catholic-district-school-board-early-facilitation-information-evening-jan-28",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "YCDSB Jan. 28 evening informs parents of kindergarten-bound children with exceptionalities",
+  "homeHeadline": "YCDSB special education info session set for Jan. 28",
+  "dek": "The York Catholic District School Board session is for families of children with exceptionalities entering Kindergarten in September 2027. Registration closes Jan. 25.",
+  "summary": "YCDSB will hold an in-person Early Facilitation information evening on Jan. 28, 2027 in Aurora for families of children with exceptionalities starting Kindergarten.",
+  "tldr": [
+    "The session is Thursday, Jan. 28, 2027, 6:30 to 8:30 p.m., at the Catholic Education Centre, 320 Bloomington Rd. W., Aurora.",
+    "It is for parents and guardians of children with exceptionalities entering Kindergarten in September 2027.",
+    "The registration deadline is Monday, Jan. 25; the session will be recorded."
+  ],
+  "whyItMatters": "Families can meet special education staff and community agencies, including York Region Early Intervention Services, and learn about the Early Facilitation Process.",
+  "whatsNext": "Register by Jan. 25, 2027.",
+  "publishedAt": "2026-12-07",
+  "author": "VaughanIQ Newsroom",
+  "topic": "education",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "YCDSB early facilitation info evening Jan. 28",
+  "seoDescription": "YCDSB holds an in-person information evening Jan. 28 for families of children with exceptionalities entering Kindergarten in 2027.",
+  "eventDate": "2026-12-07",
+  "keyDates": [
+    {
+      "date": "2027-01-28",
+      "precision": "day",
+      "label": "Early Facilitation information evening",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Event details",
+      "id": "event-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Early Facilitation information evening",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Thursday, Jan. 28, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "6:30 to 8:30 p.m."
+        },
+        {
+          "label": "Location",
+          "value": "Catholic Education Centre boardroom, 320 Bloomington Road West, Aurora"
+        },
+        {
+          "label": "Registration deadline",
+          "value": "Monday, Jan. 25, 2027"
+        },
+        {
+          "label": "Format",
+          "value": "In person; session will be recorded"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The York Catholic District School Board invites parents and guardians of children with exceptionalities who enter Kindergarten (Year 1 or 2) in September 2027. Families can hear from special education experts, meet board coordinators and consultants, York Region Early Intervention Services and other community agencies, and learn about the Early Facilitation Process, the Kindergarten program and support services."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "York Catholic District School Board",
+      "title": "Save the Date: Early Facilitation Parent/Guardian Information Evening",
+      "url": "https://www.ycdsb.ca/save-the-date-early-facilitation-parent-guardian-information-evening/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-23"
+    }
+  ]
+}

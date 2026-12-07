@@ -1,0 +1,100 @@
+{
+  "headline": "Cambridge to show Dolph Street South one-way plan at Dec. 14 open house",
+  "homeHeadline": "Dolph St. S. one-way plan: open house Dec. 14",
+  "dek": "The City proposes a watermain replacement and a one-way conversion toward King Street East. Construction is expected in 2028, pending Council approval.",
+  "summary": "Cambridge will hold a public information centre on Dec. 14 for a proposed Dolph Street South watermain replacement and conversion to a one-way street northbound toward King Street East.",
+  "tldr": [
+    "Public information centre: Monday, Dec. 14, 5:30 to 8:30 p.m., Allan Reuter Centre, Chestnut Room, 507 King St. E.",
+    "The City proposes replacing the watermain and road on Dolph St. S. from Queenston Rd. to King St. E.",
+    "Dolph St. S. would become one-way northbound; construction is expected in 2028 pending Council approval."
+  ],
+  "whyItMatters": "The plan would change traffic direction and narrow the road for people who live on or use the street.",
+  "topic": "transit",
+  "seoTitle": "Dolph Street South one-way plan: open house Dec. 14",
+  "seoDescription": "Cambridge proposes a watermain replacement and one-way conversion for Dolph Street South. A public information centre is Dec. 14 at the Allan Reuter Centre.",
+  "eventDate": "2026-12-04",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Public information centre, 5:30 to 8:30 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Cambridge will replace the watermain and upgrade the road pavement on Dolph Street South from Queenston Road to King Street East, and proposes converting the street from two-way to one-way with traffic flowing north toward King Street East. The project is in the preliminary design stage and the City is seeking public feedback before moving to detailed design."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Replace the existing watermain, appurtenances and services to the property line.",
+        "Replace the road pavement, curb and gutter.",
+        "Convert to a one-way street with revised pavement markings and signage; the asphalt would narrow from 5.6 m to 4.0 m at its narrowest point.",
+        "Add 1.5 m concrete sidewalks on both sides, with a boulevard where possible."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Public information centre",
+      "id": "public-information-centre"
+    },
+    {
+      "kind": "facts",
+      "caption": "Open house",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Monday, Dec. 14, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "5:30 to 8:30 p.m. (drop-in)"
+        },
+        {
+          "label": "Place",
+          "value": "Allan Reuter Centre, Chestnut Room, 507 King St. E."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "Construction is expected in 2028, pending Council approval."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Dolph Street South One-Way Conversion and Watermain Replacement",
+      "url": "https://www.engagewr.ca/Dolph_St_OneWay",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    }
+  ],
+  "slug": "cambridge-dolph-street-south-one-way-conversion-watermain-public-information-centre-december-14",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "CambridgeIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false
+}

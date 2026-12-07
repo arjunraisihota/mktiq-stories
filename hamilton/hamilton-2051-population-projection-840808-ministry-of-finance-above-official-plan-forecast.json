@@ -1,0 +1,97 @@
+{
+  "slug": "hamilton-2051-population-projection-840808-ministry-of-finance-above-official-plan-forecast",
+  "headline": "Province now projects Hamilton at 840,808 people by 2051, down 12,322 from last year",
+  "homeHeadline": "Hamilton 2051 population projection cut to 840,808",
+  "dek": "The Ministry of Finance's 2026 projection is about 20,800 people above the 820,000 forecast in Hamilton's Official Plan. The City says a review of how much urban growth it needs would begin in 2027.",
+  "summary": "Ontario's 2026 projection puts Hamilton at 840,808 by 2051, 12,322 fewer than last year's, but still above the City's Official Plan forecast of 820,000.",
+  "tldr": [
+    "The Ministry of Finance projects 840,808 people in Hamilton by 2051, down from 853,130 in last year's projection and 903,270 in 2024's.",
+    "That is 20,808 more people than the 820,000 forecast in the Urban Hamilton Official Plan.",
+    "The Province points to a short-term drop in non-permanent residents as the main driver of slower growth.",
+    "The City says an urban growth review would start in 2027."
+  ],
+  "whyItMatters": "Population forecasts shape how much land and housing Hamilton plans for, including debates over urban boundary expansion.",
+  "whatsNext": "The City says an urban growth review phase, similar to its earlier GRIDS 2 process, would begin in 2027 as part of its Official Plan review.",
+  "eventDate": "2026-07-20",
+  "topic": "development",
+  "townWide": true,
+  "seoTitle": "Hamilton 2051 population projection falls to 840,808",
+  "seoDescription": "Ontario's 2026 projection has Hamilton at 840,808 people by 2051, down 12,322 from last year's. The City's Official Plan assumes 820,000.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Ministry of Finance's 2026 population projections put Hamilton at 840,808 people in 2051, according to a July 20 update from the City's Planning Division to Council. That is 12,322 fewer than the 853,130 in the 2025 projection and well below the 903,270 in 2024."
+    },
+    {
+      "kind": "p",
+      "text": "It is still 20,808 people more than the 820,000 that the Urban Hamilton Official Plan assumes for 2051. The Ministry points to a short-term decrease in non-permanent residents as the main reason for lower growth."
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ministry of Finance (2026) vs Urban Hamilton Official Plan",
+      "rows": [
+        {
+          "label": "2031",
+          "value": "680,335 (Ministry) vs 652,000 (Official Plan)"
+        },
+        {
+          "label": "2041",
+          "value": "759,878 vs 733,000"
+        },
+        {
+          "label": "2051",
+          "value": "840,808 vs 820,000"
+        },
+        {
+          "label": "Households, 2051",
+          "value": "341,245 (Ministry estimate) vs 332,800 (Official Plan)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Under the Provincial Planning Statement, 2024, municipalities must base growth projections on Ministry of Finance numbers, though they may modify them and may keep using the previous provincial forecast until their next Official Plan review. The City's growth policies rest on the earlier Growth Plan forecasts of 820,000 people and 360,000 jobs by 2051."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City is phasing a new city-wide Official Plan. An urban growth review phase, similar to GRIDS 2, would start in 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Updated Ministry of Finance Population Projections for the City of Hamilton to the Year 2051",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-09/comm-update-2026-Ministry-of-Finance-Population-Projections.pdf",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-20"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "HamiltonIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "milton-transit-route-31-fifth-line-derry-green-weekday-peak-school-extra-route-56-sept-8",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Milton Transit adds Route 31 on Fifth Line for Derry Green and changes School Extra routes",
+  "homeHeadline": "Milton Transit adds Fifth Line route and school routes",
+  "dek": "Route 31 serves Derry Green at weekday peak times, and a new Route 56 serves Elsie MacGill Secondary School.",
+  "summary": "Milton Transit said Route 31 would serve the Derry Green business park on weekday peaks from Sept. 8, 2026, alongside School Extra route changes.",
+  "tldr": [
+    "Route 31 - Fifth Line serves Derry Green on weekdays, 5:22 to 9:20 a.m. and 2:25 to 7:03 p.m.",
+    "Route 53A became Route 55, and new Route 56 serves Elsie MacGill Secondary School.",
+    "GO terminal stops changed for routes 9A, 9B, 2E and 2W."
+  ],
+  "whyItMatters": "The new route links a major employment area to transit, and school riders need the revised route numbers.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-09-08",
+  "author": "MiltonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Transit adds Route 31 on Fifth Line for Derry Green and ch",
+  "seoDescription": "Milton Transit's Route 31 serves Derry Green on weekday peaks from Sept. 8, 2026, with School Extra route changes and a new Route 56.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "New Route 31",
+      "id": "new-route-31"
+    },
+    {
+      "kind": "p",
+      "text": "Milton Transit said it would start Route 31 - Fifth Line on Sept. 8, 2026. The route serves the Derry Green Corporate Business Park during weekday peak periods."
+    },
+    {
+      "kind": "facts",
+      "caption": "Route 31 - Fifth Line",
+      "rows": [
+        {
+          "label": "Morning service",
+          "value": "5:22 a.m. to 9:20 a.m."
+        },
+        {
+          "label": "Afternoon and evening service",
+          "value": "2:25 p.m. to 7:03 p.m."
+        },
+        {
+          "label": "Days",
+          "value": "Weekday peak periods"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "School Extra routes",
+      "id": "school-extra-routes"
+    },
+    {
+      "kind": "p",
+      "text": "School Extra routes 50 to 54 were updated for the 2026-27 school year to match school schedules and locations. Route 53A, which serves Milton District High School, was renumbered Route 55, and a new Route 56 serves Elsie MacGill Secondary School."
+    },
+    {
+      "kind": "section",
+      "heading": "Milton GO bus terminal and Route 1",
+      "id": "milton-go-bus-terminal-and-route-1"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Routes 9A and 9B moved from Stop #2203 (outside loop) to Stop #2169 (inside loop).",
+        "Routes 2E and 2W moved from Stop #2169 (inside loop) to Stop #2203 (outside loop).",
+        "New stop numbers were introduced within the bus loop.",
+        "Route 1 - High Point received minor schedule adjustments."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Plan your trip",
+      "id": "plan-your-trip"
+    },
+    {
+      "kind": "p",
+      "text": "Schedules, maps and service details are at miltontransit.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Milton Transit introduces Fifth Line route and school service updates for fall",
+      "url": "https://www.milton.ca/news/posts/milton-transit-introduces-fifth-line-route-and-school-service-updates-for-fall/",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-19"
+    }
+  ]
+}

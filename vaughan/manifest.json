@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T15:23:13.405Z",
+ "version": "2026-12-07T17:32:05.094Z",
  "stories": [
   {
    "slug": "vaughan-0-thule-street-127-unit-rental-apartment-official-plan-zoning-applications-fieldgate",
@@ -17,6 +17,36 @@
    "d": "2026-11-17"
   },
   {
+   "slug": "vaughan-alectra-two-battery-storage-facilities-rutherford-road-dufferin-street-operational",
+   "v": "3d5acbaf1d",
+   "d": "2026-11-06"
+  },
+  {
+   "slug": "vaughan-jane-street-brt-environmental-assessment-consultation-suspended-indigenous-communities",
+   "v": "915f754692",
+   "d": "2026-08-28"
+  },
+  {
+   "slug": "vaughan-mackenzie-health-academic-family-health-team-approved-cortellucci-primary-care",
+   "v": "48058e2586",
+   "d": "2026-09-29"
+  },
+  {
+   "slug": "vaughan-mackenzie-health-emergency-departments-high-volume-urgent-care-hours-jan-3",
+   "v": "56e298d0f5",
+   "d": "2026-10-08"
+  },
+  {
+   "slug": "vaughan-mackenzie-health-first-onsite-ercp-level-3-vascular-program-designation",
+   "v": "7f342470ed",
+   "d": "2026-09-09"
+  },
+  {
+   "slug": "vaughan-mackenzie-health-telephone-town-hall-17000-households-wait-times-poll",
+   "v": "e8346b3952",
+   "d": "2026-11-30"
+  },
+  {
    "slug": "vaughan-new-development-applications-cold-creek-road-valley-vista-drive-major-mackenzie-drive-west",
    "v": "0609574166",
    "d": "2026-11-27"
@@ -25,6 +55,16 @@
    "slug": "vaughan-st-joan-of-arc-chs-chaplaincy-council-michael-carty-award",
    "v": "9bce33b73c",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "vaughan-yonge-street-watermain-replacement-steeles-to-arnold-ahead-of-subway-extension",
+   "v": "a95ef98f9d",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "vaughan-york-catholic-district-school-board-early-facilitation-information-evening-jan-28",
+   "v": "9ed4e44c87",
+   "d": "2026-12-07"
   }
  ],
  "removed": []

@@ -1,0 +1,100 @@
+{
+  "headline": "Mississauga reviews its Urban Design Program to ease housing approvals",
+  "homeHeadline": "Mississauga reviewing Urban Design Program for housing",
+  "dek": "The City is rewriting the guidelines that shape how buildings, streets and public spaces are designed. Draft directions are due this fall and winter, with final recommendations in spring 2027.",
+  "summary": "Mississauga is reviewing its Urban Design Program, aiming to deliver quality design while making it easier to build housing; draft directions are due fall 2026 to winter 2027.",
+  "tldr": [
+    "The review covers policies, guidelines and standards that shape the design of buildings, streets and public spaces across Mississauga.",
+    "Phase 1 (spring to summer 2026) was background review and early engagement; Phase 2, draft directions, runs fall 2026 to winter 2027.",
+    "Phase 3 final recommendations, including implementation costs, are due winter to spring 2027."
+  ],
+  "whyItMatters": "Design rules affect what developers can build and how fast; the City says it wants clearer rules that support more housing.",
+  "topic": "development",
+  "seoTitle": "Mississauga Urban Design Program review, 2026-2027",
+  "seoDescription": "Mississauga is reviewing its Urban Design Program to support housing. Draft directions are due fall 2026 to winter 2027; final recommendations in spring 2027.",
+  "eventDate": "2026-06-22",
+  "keyDates": [
+    {
+      "date": "2027-03-01",
+      "precision": "month",
+      "label": "Final recommendations phase (winter to spring 2027)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga is reviewing its Urban Design Program, the policies, guidelines and standards that shape how buildings, streets and public spaces are designed across the city. The City says the review aims to deliver high-quality, liveable places while increasing housing supply and making developments more efficient and affordable."
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "facts",
+      "caption": "Three phases",
+      "rows": [
+        {
+          "label": "Phase 1: spring to summer 2026",
+          "value": "Background review and early engagement"
+        },
+        {
+          "label": "Phase 2: fall 2026 to winter 2027",
+          "value": "Draft recommendations and updated guidelines, with ongoing consultation"
+        },
+        {
+          "label": "Phase 3: winter to spring 2027",
+          "value": "Final recommendations, including costs of implementation"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Goals",
+      "id": "goals"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Deliver well-designed buildings, streets and public spaces.",
+        "Increase housing supply and make developments more efficient and affordable.",
+        "Improve sustainability, climate resilience, equity and inclusion in design.",
+        "Make the program clearer and more consistent, and align it with the Mississauga Official Plan 2051 and the Zoning By-law."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City says it will use online information, meetings and a public open house to gather feedback, and residents can sign up for project updates on the City page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Urban Design Program review",
+      "url": "https://www.mississauga.ca/projects-and-strategies/city-projects/urban-design-program-review/",
+      "retrieved": "2026-12-07",
+      "published": "2026-06-22"
+    }
+  ],
+  "slug": "mississauga-urban-design-program-review-draft-directions-fall-2026-winter-2027-housing-supply",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "MississaugaIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false
+}

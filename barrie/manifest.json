@@ -1,10 +1,90 @@
 {
- "version": "2026-12-07T16:17:16.101Z",
+ "version": "2026-12-07T17:32:05.087Z",
  "stories": [
+  {
+   "slug": "barrie-126-130-ardagh-road-128-unit-five-storey-apartment-rezoning-ward-6",
+   "v": "e2c9136cb6",
+   "d": "2026-10-01"
+  },
+  {
+   "slug": "barrie-17-sophia-street-268-rental-homes-54-affordable-black-creek-group",
+   "v": "f6e3c5593e",
+   "d": "2026-07-08"
+  },
+  {
+   "slug": "barrie-26-grove-street-west-tower-c-365-rental-homes-930-total-skydev",
+   "v": "09abce2ce6",
+   "d": "2026-07-30"
+  },
+  {
+   "slug": "barrie-3218-wilson-drive-816-sunnidale-road-employment-subdivision-113-homes-ward-5",
+   "v": "8181fe961a",
+   "d": "2026-10-28"
+  },
+  {
+   "slug": "barrie-49-hanmer-street-west-496-homes-10-and-20-storey-buildings-rezoning-ward-3",
+   "v": "589a0c1161",
+   "d": "2026-10-29"
+  },
+  {
+   "slug": "barrie-49-miller-drive-655-homes-subdivision-official-plan-zoning-applications-ward-5",
+   "v": "9c9fc0a4be",
+   "d": "2026-09-22"
+  },
+  {
+   "slug": "barrie-550-576-essa-road-684-homes-16-and-18-storey-buildings-official-plan-zoning-ward-8",
+   "v": "2420c4eb5d",
+   "d": "2026-08-13"
+  },
+  {
+   "slug": "barrie-580-582-bayfield-street-800-homes-towers-rezoning-application-ward-3",
+   "v": "2bfe73e7a6",
+   "d": "2026-10-29"
+  },
+  {
+   "slug": "barrie-allandale-community-planning-permit-bylaw-45-day-approvals",
+   "v": "9570b1aacd",
+   "d": "2026-07-16"
+  },
+  {
+   "slug": "barrie-city-resurfacing-18-4-km-roads-2026-pavement-management-program",
+   "v": "56e02a75c7",
+   "d": "2026-07-17"
+  },
+  {
+   "slug": "barrie-defence-industry-zoning-by-law-2026-076-appeal-withdrawn-final",
+   "v": "6d29c88f90",
+   "d": "2026-09-10"
+  },
+  {
+   "slug": "barrie-development-charges-cut-50-per-cent-129-million-ontario-funding-wastewater",
+   "v": "d3c98f82c3",
+   "d": "2026-09-28"
+  },
   {
    "slug": "barrie-housekeeping-zoning-bylaw-amendments-rezonings-public-meeting-december-9",
    "v": "a9dac2f5c3",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "barrie-lakehead-university-stem-hub-opens-downtown-24-maple-avenue-5-ross-street",
+   "v": "bb2ec2a01b",
+   "d": "2026-08-20"
+  },
+  {
+   "slug": "barrie-mapleview-drive-east-reopens-six-weeks-early-medians-yonge-prince-william",
+   "v": "5c59168d0e",
+   "d": "2026-10-09"
+  },
+  {
+   "slug": "barrie-planting-5000-trees-ice-storm-replacement-2-1-million",
+   "v": "f74a9ebe43",
+   "d": "2026-06-16"
+  },
+  {
+   "slug": "barrie-public-meetings-november-25-41-royal-parkside-drive-960-lockhart-road-166-homes",
+   "v": "c911b25b93",
+   "d": "2026-11-25"
   },
   {
    "slug": "barrie-rvh-first-hospital-in-canada-angeleye-camera-system-nicu",
@@ -12,9 +92,24 @@
    "d": "2026-09-29"
   },
   {
+   "slug": "barrie-sp-global-reaffirms-aaa-credit-rating-october-2026",
+   "v": "6f1f5a2fd4",
+   "d": "2026-10-14"
+  },
+  {
+   "slug": "barrie-toronto-fc-ii-relocating-downtown-barrie-3500-seat-stadium-2028",
+   "v": "a452f4a6a0",
+   "d": "2026-07-14"
+  },
+  {
    "slug": "barrie-water-wastewater-master-plans-2051-study-area-expanded-annexed-lands-public-information-centre",
    "v": "3849432bbd",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "barrie-zoning-bylaw-enforcement-illegal-uses-notices-of-violation-property-owners",
+   "v": "9d8199b7f6",
+   "d": "2026-07-28"
   }
  ],
  "removed": []

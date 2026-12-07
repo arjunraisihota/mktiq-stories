@@ -1,0 +1,95 @@
+{
+  "headline": "Halton Hills' business parks: where the jobs are and where growth is planned",
+  "homeHeadline": "Halton Hills business parks: jobs, businesses and growth areas",
+  "dek": "The Town's economic development office lists Premier Gateway, Georgetown, Acton and Mansewood as designated employment areas and says Premier Gateway will take most forecast job growth to 2041.",
+  "summary": "Invest Halton Hills data show Georgetown's industrial area has the most jobs today while Premier Gateway is expected to add about 11,762 jobs by 2041; a new economic strategy is being drafted.",
+  "tldr": [
+    "Premier Gateway: 1,317 net acres, 3,720 jobs and 147 businesses; forecast to add 11,762 jobs to 2041.",
+    "Georgetown industrial area: 289 net acres, 4,670 jobs, 186 businesses; the Town says little vacant land remains.",
+    "Acton industrial area: 175 net acres, 1,530 jobs, 73 businesses. A new five-year Economic Development Strategy is in development."
+  ],
+  "whyItMatters": "Where Halton Hills can add jobs decides what gets built in the Premier Gateway and how much industrial land is left in Georgetown and Acton.",
+  "publishedAt": "2026-12-07",
+  "topic": "business",
+  "townWide": true,
+  "neighbourhoods": [],
+  "seoTitle": "Halton Hills business parks: jobs, businesses and growth areas",
+  "seoDescription": "The Town's economic development office lists Premier Gateway, Georgetown, Acton and Mansewood as designated employment areas and says Premier Gateway will take ",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Invest Halton Hills, the Town of Halton Hills' economic development division, describes four designated employment areas on its business parks page: the Premier Gateway, the Georgetown industrial area, the Acton industrial area and the Mansewood industrial area. The Town says the Premier Gateway will remain the main area of job growth between 2019 and 2041, accounting for about 85 per cent of forecast employment growth."
+    },
+    {
+      "kind": "facts",
+      "caption": "Employment areas, per the Town's table",
+      "rows": [
+        {
+          "label": "Premier Gateway",
+          "value": "1,317 net acres; 3,720 jobs; 147 businesses; 11,762 new jobs forecast to 2041"
+        },
+        {
+          "label": "Georgetown",
+          "value": "289 net acres; 4,670 jobs; 186 businesses; 855 new jobs forecast"
+        },
+        {
+          "label": "Acton",
+          "value": "175 net acres; 1,530 jobs; 73 businesses; 704 new jobs forecast"
+        },
+        {
+          "label": "Mansewood",
+          "value": "59 net acres; 8 businesses; 528 new jobs forecast; privately serviced"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Premier Gateway: on the north side of Highway 401 between James Snow Parkway and Mississauga. Retail, mostly the Toronto Premium Outlets mall, is about two-thirds of its jobs; transportation and warehousing 16 per cent; manufacturing 5 per cent.",
+        "Georgetown: north of Highway 7, near build-out. It holds 84 per cent of the Town's manufacturing jobs; the Town says new development there has been modest.",
+        "Acton: manufacturing is 53 per cent of jobs in the area, which has some vacant land suited to small and mid-sized industrial development.",
+        "Mansewood: on Regional Road 25 north of the Milton 401 Industrial/Business Park; the Town says the lack of municipal servicing limits development."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's strategy page says the 2021-2026 Economic Development and Tourism Strategy was approved by Council in February 2021 and that Invest Halton Hills is developing a new five-year Economic Development Strategy, with no date given."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills (Invest Halton Hills)",
+      "title": "Business Parks",
+      "url": "https://www.investhaltonhills.com/invest-grow/available-properties/business-parks",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Town of Halton Hills (Invest Halton Hills)",
+      "title": "Economic Development and Tourism Strategy",
+      "url": "https://www.investhaltonhills.com/about-us/economic-development-and-tourism-strategy",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "halton-hills-employment-areas-premier-gateway-georgetown-acton-industrial-jobs-businesses-new-economic-strategy",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "HaltonHillsIQ Newsroom"
+}

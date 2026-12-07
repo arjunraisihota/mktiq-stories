@@ -1,0 +1,85 @@
+{
+  "slug": "vaughan-mackenzie-health-emergency-departments-high-volume-urgent-care-hours-jan-3",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Mackenzie Health says ER volumes are high, extends weekend Urgent Care hours to Jan. 3",
+  "homeHeadline": "Mackenzie Health extends weekend urgent care to Jan. 3",
+  "dek": "Temporary beds have been set up in unconventional spaces at both emergency departments. The Urgent Care Centre at 9401 Jane St. is open weekends and holidays until Jan. 3, 2027.",
+  "summary": "Mackenzie Health says its emergency departments are very busy and that the Urgent Care Centre at 9401 Jane St. has added weekend and holiday hours until Jan. 3, 2027.",
+  "tldr": [
+    "Emergency departments at Mackenzie Richmond Hill Hospital and Cortellucci Vaughan Hospital reported high volumes on Oct. 8.",
+    "Urgent Care Centre, 9401 Jane St.: Monday to Friday, 4 to 10 p.m.; until Jan. 3, 2027 also Saturdays, Sundays and holidays, 9 a.m. to 5 p.m.",
+    "The hospital says temporary beds were opened in unconventional spaces."
+  ],
+  "whyItMatters": "For minor injuries such as cuts, sprains and minor fractures, the Urgent Care Centre is an alternative; life-threatening symptoms should go to 911 or the nearest ED.",
+  "whatsNext": "The Urgent Care weekend hours are listed through Jan. 3, 2027.",
+  "publishedAt": "2026-12-07",
+  "author": "VaughanIQ Newsroom",
+  "topic": "health",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mackenzie Health urgent care weekend hours to Jan. 3",
+  "seoDescription": "Mackenzie Health's EDs are busy. Urgent Care at 9401 Jane St. adds weekend and holiday hours until Jan. 3, 2027.",
+  "eventDate": "2026-10-08",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the hospital said",
+      "id": "what-the-hospital-said"
+    },
+    {
+      "kind": "p",
+      "text": "On Oct. 8 Mackenzie Health said the emergency departments at Mackenzie Richmond Hill Hospital and Cortellucci Vaughan Hospital were experiencing a high volume of patients. It said it had opened temporary beds in unconventional spaces to manage pressures, and that waits may be longer than it would like."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to go",
+      "id": "where-to-go"
+    },
+    {
+      "kind": "facts",
+      "caption": "Urgent Care Centre, 9401 Jane St., Vaughan",
+      "rows": [
+        {
+          "label": "Weekdays",
+          "value": "Monday to Friday, 4 to 10 p.m."
+        },
+        {
+          "label": "Weekends and holidays",
+          "value": "9 a.m. to 5 p.m., until Jan. 3, 2027"
+        },
+        {
+          "label": "Treats",
+          "value": "Minor injuries such as cuts, sprains and minor fractures"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For chest pain, trouble breathing, stroke signs or serious injuries, call 911 or go to the nearest ED. Other options listed are virtual care with a nurse practitioner at virtualcareclinic.ca and Ontario's 811 health advice line."
+    },
+    {
+      "kind": "p",
+      "text": "In its 2025/26 community report the hospital counted nearly 250,000 visits to its emergency departments and urgent care centre."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Mackenzie Health",
+      "title": "Emergency Department wait times: what you need to know",
+      "url": "https://www.mackenziehealth.ca/about-us/news/~442-emergency-department-wait-times-what-you-need-to-know-",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-08"
+    },
+    {
+      "publisher": "Mackenzie Health",
+      "title": "2025/26 Community Report",
+      "url": "https://www.mackenziehealth.ca/about-us/community-reports/mh-mhf-2025-26-community-report-fa.pdf",
+      "retrieved": "2026-12-07",
+      "published": "2026"
+    }
+  ]
+}

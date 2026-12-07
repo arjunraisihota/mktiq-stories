@@ -1,0 +1,87 @@
+{
+  "headline": "Burlington flood work: New Street bridge at Tuck Creek, Lower Rambo study paused",
+  "homeHeadline": "Three Burlington flood and drainage projects: where they stand",
+  "dek": "The City's pages show a bridge replacement scheduled to finish in November, a drainage study near Plains Road East that was due in September, and a Lower Rambo Creek flood assessment on hold.",
+  "summary": "Three City projects tied to flooding: the New Street bridge at Tuck Creek, a Plains Road East drainage study and the Lower Rambo Creek flood mitigation assessment.",
+  "tldr": [
+    "New Street Bridge at Tuck Creek: replacement, culvert and resurfacing, June 2025 to November 2026.",
+    "Industrial Street and Plains Road East drainage study (Guelph Line to Brant Street): final report was due by September 2026.",
+    "Lower Rambo Creek flood mitigation Class EA: paused until outside agencies finish reviewing creek flows and spills."
+  ],
+  "whyItMatters": "Flood risk is a continuing concern in Burlington, and these projects set what the City can do to reduce it in the downtown and Plains Road areas.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-07-23",
+  "topic": "neighbourhoods",
+  "townWide": false,
+  "neighbourhoods": [],
+  "seoTitle": "Three Burlington flood and drainage projects: where they stand",
+  "seoDescription": "The City's pages show a bridge replacement scheduled to finish in November, a drainage study near Plains Road East that was due in September, and a Lower Rambo ",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "New Street bridge at Tuck Creek",
+      "id": "new-street-bridge-at-tuck-creek"
+    },
+    {
+      "kind": "p",
+      "text": "The City is replacing the New Street bridge over Tuck Creek, replacing a stormwater culvert and resurfacing the road. The City's page, updated July 23, 2026, gives a schedule of June 2025 to November 2026. Traffic is staged so a single lane in each direction stays open, lane reductions are expected, and pedestrian detours are signed."
+    },
+    {
+      "kind": "section",
+      "heading": "Industrial Street and Plains Road area drainage study",
+      "id": "industrial-street-and-plains-road-area-drainage-study"
+    },
+    {
+      "kind": "p",
+      "text": "The City hired an engineering consultant to assess drainage on the Industrial Street and Plains Road East area between Guelph Line and Brant Street. The study aims to identify what causes flooding and recommend measures to improve drainage. According to the City's page, updated July 15, 2026, field work, drainage analysis and flood mitigation investigations were complete, a draft report was under staff review, and the findings were to be finalized by September 2026. The page does not say whether the report has been released."
+    },
+    {
+      "kind": "section",
+      "heading": "Lower Rambo Creek flood mitigation assessment",
+      "id": "lower-rambo-creek-flood-mitigation-assessment"
+    },
+    {
+      "kind": "p",
+      "text": "The City started an environmental assessment for flood mitigation along Lower Rambo Creek, working with Aquafor Beech Limited. The City says it is paused until external agencies complete a review of creek flows and spills. The study covers downtown Burlington and could evaluate stormwater conveyance upgrades, creek crossing upgrades and naturalization. A public information centre was held on May 27, 2025, and more consultation, including a review period for the draft report, is promised. The page was last updated Feb. 26, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "Each page says updates will be posted on the project page. The City's separate Rambo Creek erosion work near Victoria Avenue and Emerald Crescent is covered in an earlier BurlingtonIQ story."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "New Street Bridge Replacement at Tuck Creek",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/new-street-bridge-replacement-at-tuck-creek/",
+      "published": "2026-07-23",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Industrial Street and Plains Road Area Drainage Assessment Study",
+      "url": "https://www.burlington.ca/news-and-notices/posts/stormwater-management-projects/industrial-street-and-plains-road-area-drainage-assessment-study/",
+      "published": "2026-07-15",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Lower Rambo Creek Flood Mitigation Environmental Assessment",
+      "url": "https://www.burlington.ca/news-and-notices/posts/environmental-assessment-projects/lower-rambo-creek-flood-mitigation-environmental-assessment/",
+      "published": "2026-02-26",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "burlington-flooding-drainage-projects-new-street-tuck-creek-bridge-lower-rambo-creek-plains-road-drainage-study",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "BurlingtonIQ Newsroom"
+}

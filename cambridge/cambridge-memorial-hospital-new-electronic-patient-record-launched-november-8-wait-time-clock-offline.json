@@ -1,0 +1,71 @@
+{
+  "headline": "Cambridge Memorial Hospital moves to a shared electronic patient record",
+  "homeHeadline": "CMH switches to new electronic patient record",
+  "dek": "The new system, launched Nov. 8, is shared with Waterloo Regional Health Network. The hospital warned of possible delays and said its emergency wait-time clock is offline while it is reprogrammed.",
+  "summary": "Cambridge Memorial Hospital launched a new Oracle Health electronic patient record on Nov. 8, shared with Waterloo Regional Health Network, and warned patients of possible delays during the transition.",
+  "tldr": [
+    "CMH launched a new electronic patient record on Nov. 8, 2026, powered by Oracle Health.",
+    "The system is shared with Waterloo Regional Health Network, so both hospitals' care teams can see the same record.",
+    "The hospital said waits may be longer during the transition and its wait-time clock is offline until it is reprogrammed."
+  ],
+  "whyItMatters": "Patients may notice slower visits during the changeover, and the online emergency wait-time clock is not available for now.",
+  "topic": "neighbourhoods",
+  "seoTitle": "CMH launches new electronic patient record Nov. 8",
+  "seoDescription": "Cambridge Memorial Hospital launched a new Oracle Health patient record on Nov. 8, shared with Waterloo Regional Health Network. Waits may be longer.",
+  "eventDate": "2026-11-02",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Cambridge Memorial Hospital (CMH) says it launched a new electronic patient record on Nov. 8, 2026. The system is powered by Oracle Health and replaces several separate systems and much of the hospital's paper documentation."
+    },
+    {
+      "kind": "section",
+      "heading": "What it changes",
+      "id": "what-it-changes"
+    },
+    {
+      "kind": "p",
+      "text": "The record brings medications, test results and care plans together in one place. It is shared with Waterloo Regional Health Network, so care teams at both hospitals can access the same information. The hospital says staff and physicians completed required training, with extra staff and system experts on site around the clock at launch."
+    },
+    {
+      "kind": "section",
+      "heading": "What patients may notice",
+      "id": "what-patients-may-notice"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Longer waits, or some steps taking more time, as teams adjust to the new system.",
+        "The emergency wait-time clock on the hospital's website is offline because it relied on data from the old system. CMH says it will announce when the clock returns, through its social media channels and website."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The hospital says access to records is based on a person's role and need to know, and that the system tracks who views a record."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Cambridge Memorial Hospital",
+      "title": "A new electronic record for more connected care at CMH",
+      "url": "https://www.cmh.org/node/426",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-02"
+    }
+  ],
+  "slug": "cambridge-memorial-hospital-new-electronic-patient-record-launched-november-8-wait-time-clock-offline",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "CambridgeIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false
+}

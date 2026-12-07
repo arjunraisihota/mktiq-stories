@@ -1,0 +1,77 @@
+{
+  "slug": "barrie-planting-5000-trees-ice-storm-replacement-2-1-million",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Barrie is replanting 5,000 trees lost to the 2025 ice storm, a $2.1M program",
+  "homeHeadline": "Barrie replanting 5,000 ice storm trees",
+  "dek": "The City says more than 5,000 street and park trees were lost and about 46,000 municipal trees damaged. About 1,400 were planted by June 16; planting continues through spring 2027.",
+  "summary": "Barrie is spending $2.1 million to replace the 5,000 street and park trees lost in the 2025 ice storm; about 1,400 were planted by mid-June.",
+  "tldr": [
+    "The ice storm destroyed more than 5,000 street and park trees and damaged about 46,000 municipal trees.",
+    "The replacement program costs $2.1 million; about 1,400 trees were in the ground by June 16.",
+    "Planting continues in the fall and in spring 2027 to reach the 5,000-tree goal."
+  ],
+  "whyItMatters": "Residents can see planting locations, species and timing on the City's ice storm page.",
+  "whatsNext": "Planting continues fall 2026 and spring 2027.",
+  "publishedAt": "2026-12-07",
+  "author": "BarrieIQ Newsroom",
+  "topic": "environment",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie replanting 5,000 trees after ice storm",
+  "seoDescription": "Barrie is spending $2.1M to replant 5,000 trees lost in the 2025 ice storm; 1,400 were planted by June 16. More in fall and spring 2027.",
+  "eventDate": "2026-06-16",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie is replanting trees lost in last year's ice storm, which destroyed more than 5,000 street and park trees and damaged roughly 46,000 municipal trees. Council approved a replacement planting program in June 2025."
+    },
+    {
+      "kind": "facts",
+      "caption": "The program",
+      "rows": [
+        {
+          "label": "Budget",
+          "value": "$2.1 million"
+        },
+        {
+          "label": "Planted by June 16",
+          "value": "About 1,400"
+        },
+        {
+          "label": "Goal",
+          "value": "5,000 trees"
+        },
+        {
+          "label": "Remaining planting",
+          "value": "Fall 2026 and spring 2027"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The program covers choosing planting locations and species, removing and grinding stumps, planting, and ongoing watering and maintenance. Trees that were damaged but not lost are being monitored for pruning, watering and fertilizing."
+    },
+    {
+      "kind": "p",
+      "text": "Locations, species and timing are on barrie.ca/IceStorm."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Barrie planting 5,000 new trees to replace those lost in ice storm",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/barrie-planting-5000-new-trees-replace-those-lost-ice-storm",
+      "retrieved": "2026-12-07",
+      "published": "2026-06-16"
+    }
+  ]
+}

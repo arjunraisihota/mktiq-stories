@@ -1,0 +1,76 @@
+{
+  "slug": "barrie-lakehead-university-stem-hub-opens-downtown-24-maple-avenue-5-ross-street",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Lakehead University's Barrie STEM Hub opens downtown with up to 800 expected on site",
+  "homeHeadline": "Lakehead's STEM Hub opens in downtown Barrie",
+  "dek": "The hub has two sites, 24 Maple Avenue and 5 Ross Street, with more than 26,000 square feet of lab and classroom space. The first class started Sept. 8.",
+  "summary": "Lakehead University's STEM Hub opened in downtown Barrie, with 26,000 square feet of lab and classroom space and a first class starting Sept. 8.",
+  "tldr": [
+    "The multi-site hub is at 24 Maple Ave. (the former Barrie Transit Terminal) and 5 Ross St.",
+    "It offers undergraduate and graduate programs in engineering, mechatronics and computer science.",
+    "The City expects up to 800 students, researchers and employees downtown over the next several years."
+  ],
+  "whyItMatters": "It is the first university presence in the city's downtown, and the City hopes it adds daytime activity to the waterfront area.",
+  "publishedAt": "2026-12-07",
+  "author": "BarrieIQ Newsroom",
+  "topic": "education",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Lakehead's STEM Hub opens in downtown Barrie",
+  "seoDescription": "The City of Barrie and Lakehead University marked the opening of the Barrie STEM Hub at 24 Maple Ave. and 5 Ross St. First class started Sept. 8.",
+  "eventDate": "2026-08-20",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What opened",
+      "id": "what-opened"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie and Lakehead University celebrated the completion of the Lakehead University Barrie STEM Hub on Aug. 20. The hub is a two-site facility at 24 Maple Avenue, the former Barrie Transit Terminal, and 5 Ross Street."
+    },
+    {
+      "kind": "facts",
+      "caption": "The STEM Hub",
+      "rows": [
+        {
+          "label": "Locations",
+          "value": "24 Maple Avenue and 5 Ross Street"
+        },
+        {
+          "label": "Space",
+          "value": "More than 26,000 square feet of lab and classroom space"
+        },
+        {
+          "label": "Programs",
+          "value": "Engineering, mechatronics and computer science, undergraduate and graduate"
+        },
+        {
+          "label": "Expected population",
+          "value": "Up to 800 students, researchers and employees over the next several years"
+        },
+        {
+          "label": "First class",
+          "value": "Sept. 8, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "More information is at barrie.ca/STEMHub and lakeheadu.ca/barrie."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "City of Barrie and Lakehead University celebrate completion of new STEM Hub",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/city-barrie-and-lakehead-university-celebrate-completion-new-stem-hub",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-20"
+    }
+  ]
+}

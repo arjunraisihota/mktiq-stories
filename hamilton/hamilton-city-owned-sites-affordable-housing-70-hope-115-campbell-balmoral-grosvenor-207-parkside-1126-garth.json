@@ -1,0 +1,115 @@
+{
+  "slug": "hamilton-city-owned-sites-affordable-housing-70-hope-115-campbell-balmoral-grosvenor-207-parkside-1126-garth",
+  "headline": "Where five City-owned housing sites stand: Hope, Campbell, Balmoral, Parkside and Garth",
+  "homeHeadline": "City-owned lots for affordable housing: where five stand",
+  "dek": "Hamilton is offering City land to non-profit providers for affordable housing. 70 Hope Ave. is rezoned and awaiting a partner; 115 Campbell Ave. is in formal consultation; a long-term care site in Waterdown targets 2029 occupancy.",
+  "summary": "The City's project pages show five municipal sites at different stages, from a rezoned parking lot at 70 Hope Ave. to a Waterdown long-term care lease site aiming for 2029 occupancy.",
+  "tldr": [
+    "70 Hope Ave. (Ward 4) was rezoned in January for up to 50 one-bedroom units or townhouses; market offering submissions are under review.",
+    "115 Campbell Ave. and 299 and 302 Balmoral Ave. N. with 309 Grosvenor Ave. N. need rezoning; Council reports are expected in 2027.",
+    "207 Parkside Dr. in Waterdown is offered on a 29-year lease for long-term care, with occupancy anticipated in 2029."
+  ],
+  "whyItMatters": "These are public lands the City says will be offered at nominal value, with affordability requirements, to non-profit housing providers.",
+  "whatsNext": "The City's timelines point to partner selection and rezoning work through 2026 and 2027, with construction from 2027 to 2028 or later.",
+  "eventDate": "2026-10-06",
+  "topic": "housing",
+  "townWide": false,
+  "seoTitle": "City-owned sites for affordable housing: where five stand",
+  "seoDescription": "Hamilton's project pages show where City land at 70 Hope, 115 Campbell, Balmoral and Grosvenor, 207 Parkside and 1126 Garth stands for affordable housing.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton is offering municipal land to non-profit providers to build affordable housing. Its project pages, last updated between April and October, show five sites at different stages. A sixth, 5 and 13 Lake Ave. S. in Stoney Creek, is covered separately. The pages list construction as anticipated for 2026 to 2028 or later, not started."
+    },
+    {
+      "kind": "section",
+      "heading": "Site by site",
+      "id": "sites"
+    },
+    {
+      "kind": "facts",
+      "caption": "City-owned housing sites",
+      "rows": [
+        {
+          "label": "70 Hope Ave. (Homeside, Ward 4)",
+          "value": "Municipal parking lot rezoned to Mixed-Use Medium Density (C5); Council approved the rezoning Jan. 21 and the appeal period ended Feb. 24. Possible forms: a three-storey building with up to 50 one-bedroom units, or three-storey townhouses with up to 70 bedrooms. All units must be affordable. Status: market offering submissions under review. Occupancy anticipated 2028."
+        },
+        {
+          "label": "115 Campbell Ave. (Crown Point East, Ward 4)",
+          "value": "Municipal parking lot. A formal consultation application has been submitted. The City will seek a non-profit partner, then apply for rezoning in 2026; a report to Planning Committee and Council is expected in 2027, with construction 2028 or later."
+        },
+        {
+          "label": "299 and 302 Balmoral Ave. N. and 309 Grosvenor Ave. N. (Crown Point West, Ward 3)",
+          "value": "Three small lots; development potential is a triplex or fourplex and needs a rezoning. A public information meeting was held April 28. Status: market offering submissions under review. Rezoning report expected 2027; construction 2028 or later."
+        },
+        {
+          "label": "207 Parkside Dr. (Waterdown)",
+          "value": "About 0.43 acres offered on a nominal 29-year ground lease for an affordable long-term care home, under Institutional zoning. An open house was held Sept. 25, 2025. Site plan, building permit and funding applications are anticipated 2026 to 2027, construction 2027 to 2028 and occupancy 2029."
+        },
+        {
+          "label": "1126 Garth St. (Mountain)",
+          "value": "About 0.546 acres offered on a nominal 40-year ground lease for affordable townhouses. Expressions of interest were due Jan. 9. The City's page does not report a partner."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The pages say additional public meetings will be scheduled where rezoning or minor variances are needed, and that reports and studies will be posted when available."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "70 Hope Avenue",
+      "url": "https://www.hamilton.ca/build-invest-grow/buying-selling-city/real-estate/housing-opportunities-municipal-land/70-hope",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-24"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "115 Campbell Avenue",
+      "url": "https://www.hamilton.ca/build-invest-grow/buying-selling-city/real-estate/housing-opportunities-municipal-land/115-campbell",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-06"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "299 & 302 Balmoral Ave N & 309 Grosvenor Ave N",
+      "url": "https://www.hamilton.ca/build-invest-grow/buying-selling-city/real-estate/housing-opportunities-municipal-land/299-302",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-26"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "207 Parkside Drive",
+      "url": "https://www.hamilton.ca/build-invest-grow/buying-selling-city/real-estate/housing-opportunities-municipal-land/207-parkside",
+      "retrieved": "2026-12-07",
+      "published": "2026-05-05"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "1126 Garth Street, Hamilton",
+      "url": "https://www.hamilton.ca/build-invest-grow/buying-selling-city/real-estate/housing-opportunities-municipal-land/1126-garth",
+      "retrieved": "2026-12-07",
+      "published": "2026-04-21"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "HamiltonIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

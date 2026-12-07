@@ -1,0 +1,101 @@
+{
+  "headline": "Waterfront Parking Garage elevator out of service until Dec. 31",
+  "homeHeadline": "Waterfront Parking Garage elevator out until Dec. 31",
+  "dek": "The City is replacing the elevator at the Waterfront Parking Garage at 414 Locust St.; parking levels can be reached by stairs only until the work is finished.",
+  "summary": "The elevator at the Waterfront Parking Garage, 414 Locust St., has been out of service since Sept. 14 and is scheduled to return by Dec. 31, 2026.",
+  "tldr": [
+    "Replacement work began Sept. 14 and is expected to finish Dec. 31, 2026.",
+    "The elevator to the parking levels is out of service; access is by stairs only.",
+    "Noise and dust may be present around the elevator lobbies."
+  ],
+  "whyItMatters": "Anyone who needs an elevator, including people with mobility needs, should plan on other downtown parking until the new one opens.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-07-29",
+  "topic": "transit",
+  "townWide": false,
+  "neighbourhoods": [],
+  "seoTitle": "Waterfront Parking Garage elevator out of service until Dec. 31",
+  "seoDescription": "The City is replacing the elevator at the Waterfront Parking Garage at 414 Locust St.; parking levels can be reached by stairs only until the work is finished.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Scheduled completion of the elevator replacement",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington is replacing the elevator in the Waterfront Parking Garage at 414 Locust St. The City's page says work was scheduled to begin Monday, Sept. 14, 2026 and to be completed by Thursday, Dec. 31, 2026. The elevator is being replaced to improve reliability, safety and performance."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Waterfront Parking Garage, 414 Locust St."
+        },
+        {
+          "label": "Out of service",
+          "value": "Sept. 14 to Dec. 31, 2026 (scheduled)"
+        },
+        {
+          "label": "Access",
+          "value": "Stairs only to all parking levels"
+        },
+        {
+          "label": "Other effects",
+          "value": "Construction noise and dust possible near the elevator lobbies"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "With the elevator out, anyone who cannot use stairs has no step-free route to the garage's parking levels. The City points drivers to other nearby downtown parking lots on its downtown parking page. The Burlington Chamber of Commerce also posted the closure dates on Sept. 1."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the new elevator will have improved reliability, ride quality and updated safety features once the project is done."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Waterfront Parking Garage Elevator Replacement Project",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/waterfront-parking-garage-elevator-replacement-project/",
+      "published": "2026-07-29",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Burlington Chamber of Commerce",
+      "title": "Waterfront Parking Garage Elevator Closure: Sept. 14-Dec. 31, 2026",
+      "url": "https://www.burlingtonchamber.com/waterfront-parking-garage-elevator-closure-sept-14-dec-31-2026/",
+      "published": "2026-09-01",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "burlington-waterfront-parking-garage-414-locust-street-elevator-out-of-service-until-december-31-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "BurlingtonIQ Newsroom"
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "hamilton-health-sciences-cardia-ai-tool-routine-care-hamilton-general-cardiac-testing",
+  "headline": "Hamilton General now uses AI tool to pick between angiogram and CT scan for heart patients",
+  "homeHeadline": "Hamilton General uses AI tool to choose heart tests",
+  "dek": "Hamilton Health Sciences says its in-house CarDIA-AI tool became part of routine care in early October at the Hamilton General Hospital's Heart Investigation Unit. It says HHS is the first Canadian hospital to use it routinely.",
+  "summary": "HHS says CarDIA-AI, built in-house, now helps Hamilton General cardiologists decide whether patients suspected of coronary artery disease need an angiogram or a CT scan.",
+  "tldr": [
+    "CarDIA-AI became part of routine care in early October at the Hamilton General Hospital's Heart Investigation Unit, HHS says.",
+    "In a randomized trial, about 24 per cent of angiogram patients in the tool group had no significant blockages, versus about 61 per cent with usual care.",
+    "Cardiologists keep the clinical decision; the tool estimates the likelihood of a significant blockage."
+  ],
+  "whyItMatters": "Fewer unnecessary angiograms means fewer patients exposed to an invasive test that, in Ontario, causes a serious complication in about one in 1,000 cases.",
+  "eventDate": "2026-11-12",
+  "topic": "neighbourhoods",
+  "townWide": false,
+  "seoTitle": "Hamilton General uses AI tool to guide heart test choice",
+  "seoDescription": "Hamilton Health Sciences says its CarDIA-AI tool is now routine at Hamilton General, helping choose between an angiogram and a CT scan.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Health Sciences (HHS) said on Nov. 12 that CarDIA-AI, a machine-learning tool developed at HHS, became part of routine care in early October at the Heart Investigation Unit of Hamilton General Hospital. HHS says it is the first hospital in Canada to use the tool for routine cardiac care."
+    },
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "Many people suspected of coronary artery disease are sent for an invasive coronary angiogram, only to find no significant narrowing. For many of them a non-invasive coronary CT scan would have been enough. CarDIA-AI analyzes a patient's data to estimate the likelihood of a significant blockage. Patients judged more likely to have one go to angiography; others can be referred for a CT scan. HHS says cardiologists keep the clinical decision."
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "In a randomized controlled trial, about 61 per cent of usual-care patients who had an angiogram had no significant blockages, compared with about 24 per cent in the CarDIA-AI group.",
+        "The model was built using 12 years of referral data from nearly 30,000 cardiac patients at Hamilton General and Niagara Health's St. Catharines Hospital.",
+        "HHS says about one in 1,000 angiogram patients in Ontario has a serious complication, which can include stroke, heart attack or death."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Testing was funded by the Hamilton Academic Health Sciences Organization and the Population Health Research Institute, a joint institute of HHS and McMaster University."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "HHS says the tool could be adopted more widely in Ontario and Canada. The release gives no timeline."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Health Sciences",
+      "title": "HHS innovation brings smarter, more personalized approach to cardiac testing",
+      "url": "https://www.hamiltonhealthsciences.ca/share/cardia-ai-becomes-routine-care-at-hhs/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-12"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "HamiltonIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

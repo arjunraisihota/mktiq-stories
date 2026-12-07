@@ -1,0 +1,100 @@
+{
+  "headline": "Mississauga studies a vision for 12 acres of City land around the Living Arts Centre",
+  "homeHeadline": "12-acre downtown vision: engagement, business case under way",
+  "dek": "Council has approved using the vision as a guide and for more study. It has not approved a design, funding or construction; recommendations are due back in spring 2027.",
+  "summary": "Mississauga is evaluating a vision for 12 acres of City-owned land near City Hall, including the Living Arts Centre site, with public engagement and a business case this fall and winter.",
+  "tldr": [
+    "The vision covers 12 acres of City-owned land near City Hall, including the Living Arts Centre site and parts of Community Common and Princess Royal Drive.",
+    "As of March 2026, Council approved using the vision as a guide and further study and public engagement, but not a final design, funding approach or construction.",
+    "Public engagement and a business case run from fall 2026 to winter 2027, with recommendations to Council in spring 2027."
+  ],
+  "whyItMatters": "The City says the land could host a music venue, hotel and convention centre, parks, housing and offices, but no decision to build has been made.",
+  "topic": "development",
+  "seoTitle": "Mississauga downtown vision: 12 acres near City Hall",
+  "seoDescription": "Mississauga is studying a vision for 12 acres of City land near City Hall. Engagement and a business case run to winter 2027; no design or funding is approved.",
+  "keyDates": [
+    {
+      "date": "2027-04-01",
+      "precision": "month",
+      "label": "Recommendations to Council (spring 2027)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga is developing a vision to transform 12 acres of City-owned land near City Hall into a new downtown destination. The area includes the Living Arts Centre site and part of Community Common and Princess Royal Drive. The City says Council endorsed the vision in spring 2026 as a guide for further study and public engagement."
+    },
+    {
+      "kind": "section",
+      "heading": "What has and has not been approved",
+      "id": "what-has-and-has-not-been-approved"
+    },
+    {
+      "kind": "facts",
+      "caption": "As of March 2026, per the City",
+      "rows": [
+        {
+          "label": "Council approved",
+          "value": "Using the vision as a guide; further study and public engagement"
+        },
+        {
+          "label": "Not yet approved",
+          "value": "A final design; a funding approach; building the project"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says any future decisions would come back to Council."
+    },
+    {
+      "kind": "section",
+      "heading": "What the vision could include",
+      "id": "what-the-vision-could-include"
+    },
+    {
+      "kind": "p",
+      "text": "A music venue, a hotel and convention centre, urban parks and public spaces, new housing and office space, and improved walking connections. The City says the area builds on transit investments under way, including the Hazel McCallion Line, the downtown loop extension and the future Downtown Mobility Hub."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Fall 2026 to winter 2027: public engagement starts; a business case and market validation are prepared, assessing scope, costs, benefits and risks.",
+        "Spring 2027: recommendations to Council."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says timing depends on Council direction, funding, market conditions and partnerships."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Downtown Mississauga vision",
+      "url": "https://www.mississauga.ca/projects-and-strategies/city-projects/downtown-mississauga-vision/",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "mississauga-downtown-vision-12-acres-city-land-living-arts-centre-site-engagement-business-case-spring-2027",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "MississaugaIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false
+}

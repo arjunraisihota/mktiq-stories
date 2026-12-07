@@ -1,0 +1,81 @@
+{
+  "slug": "barrie-26-grove-street-west-tower-c-365-rental-homes-930-total-skydev",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "26 Grove Street West adds Tower C, bringing the Barrie rental project to 930 homes",
+  "homeHeadline": "Tower C launches at 26 Grove St. W., 930 rentals in all",
+  "dek": "SkyDev's third tower at 26 Grove Street West will add 365 rental homes, 73 of them affordable. Up to 32 households in subsidized housing may move into the new affordable units.",
+  "summary": "Tower C at 26 Grove Street West in Barrie will add 365 rental homes, including 73 affordable, as Tower B nears completion.",
+  "tldr": [
+    "Tower B is nearing completion; Tower C is the final phase of a 930-home rental development.",
+    "Tower C adds 365 rental units, 73 of them affordable, supported by the City's Development Charge Deferral Program.",
+    "Under an agreement with the County of Simcoe, up to 32 households in subsidized housing can move into the affordable units as they become available."
+  ],
+  "whyItMatters": "Moves out of subsidized housing free up space in that system for others waiting for assistance.",
+  "publishedAt": "2026-12-07",
+  "author": "BarrieIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie's 26 Grove St. W. adds 365 rentals in Tower C",
+  "seoDescription": "Tower C at 26 Grove Street West in Barrie adds 365 rental homes, 73 affordable. The three-tower project totals 930 homes.",
+  "eventDate": "2026-07-30",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie and developer SkyDev said July 30 that Tower B at 26 Grove Street West is nearing completion and that Tower C, the final phase, is launching. Once complete, the three towers will provide 930 purpose-built rental homes."
+    },
+    {
+      "kind": "facts",
+      "caption": "Tower C",
+      "rows": [
+        {
+          "label": "Rental units",
+          "value": "365"
+        },
+        {
+          "label": "Affordable homes",
+          "value": "73"
+        },
+        {
+          "label": "Support",
+          "value": "City Development Charge Deferral Program"
+        },
+        {
+          "label": "Subsidized-housing transitions",
+          "value": "Up to 32 households, via agreement with the County of Simcoe"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the County is involved",
+      "id": "why-the-county-is-involved"
+    },
+    {
+      "kind": "p",
+      "text": "As affordable homes become available, up to 32 households now in subsidized housing will have the chance to move in. The City says that creates capacity in the subsidized system for other residents on the waiting list."
+    },
+    {
+      "kind": "p",
+      "text": "The release does not give a completion date for Tower C."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "New rental housing development creates opportunities across Barrie's housing system",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/new-rental-housing-development-creates-opportunities-across-barries-housing-system",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-30"
+    }
+  ]
+}

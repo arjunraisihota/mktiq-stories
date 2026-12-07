@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T16:17:16.109Z",
+ "version": "2026-12-07T17:32:05.089Z",
  "stories": [
   {
    "slug": "halton-hills-13495-13571-steeles-avenue-toronto-premium-outlets-overflow-parking-temporary-use",
@@ -27,6 +27,16 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "halton-hills-employment-areas-premier-gateway-georgetown-acton-industrial-jobs-businesses-new-economic-strategy",
+   "v": "af48670aad",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "halton-hills-halton-vacant-homes-tax-no-program-halton-hills-opted-out-oakville-declined-august-2026",
+   "v": "0eaabf1570",
+   "d": "2026-08-10"
+  },
+  {
    "slug": "halton-hills-ligny-schoolhouse-7593-5-side-road-heritage-designation-objection-december-14",
    "v": "258a759ace",
    "d": "2026-12-07"
@@ -35,6 +45,16 @@
    "slug": "halton-hills-moratorium-proclamations-flag-raisings-council-december-14",
    "v": "b679b8e2f3",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "halton-hills-town-procurement-buy-ontario-directive-september-2026",
+   "v": "5682803214",
+   "d": "2026-09-23"
+  },
+  {
+   "slug": "halton-region-tremaine-road-highway-401-interchange-opens-december-2026-milton-halton-hills-connection",
+   "v": "f877714503",
+   "d": "2026-12-02"
   }
  ],
  "removed": []
