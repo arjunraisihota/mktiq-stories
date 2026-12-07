@@ -1,0 +1,129 @@
+{
+  "headline": "Province's Aldershot GO tower proposal: 6 buildings, 2,713 homes, under City review",
+  "homeHeadline": "Aldershot GO site: 6 towers, 2,713 homes proposed by the Province",
+  "dek": "Infrastructure Ontario's concept for provincial land at 119 Masonry Court is in City review, not approved. Burlington prefers a normal rezoning over a Minister's Zoning Order.",
+  "summary": "A provincial transit-oriented community concept for 119 Masonry Court near Aldershot GO would add six 30- to 48-storey buildings and about 2,713 homes; the City is reviewing it.",
+  "tldr": [
+    "Concept: six buildings of 30 to 48 storeys, about 2,713 homes and 2,086 square metres of retail and commercial space at 119 Masonry Crt.",
+    "Infrastructure Ontario submitted the concept to the City on June 9, 2026; the City says that starts its review and is not an approval.",
+    "Burlington has told the Province it prefers a formal zoning by-law amendment to a Minister's Zoning Order; the Province decides."
+  ],
+  "whyItMatters": "The site is provincial land beside Aldershot GO, so the Province, not Burlington Council, controls how the proposal moves through approvals.",
+  "whatsNext": "The City says it will report further information, including an expected provincial decision date, as it is received.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-06-24",
+  "topic": "development",
+  "townWide": false,
+  "neighbourhoods": [],
+  "seoTitle": "Aldershot GO site: 6 towers, 2,713 homes proposed by the Province",
+  "seoDescription": "Infrastructure Ontario's concept for provincial land at 119 Masonry Court is in City review, not approved. Burlington prefers a normal rezoning over a Minister'",
+  "keyDates": [
+    {
+      "date": "2026-06-09",
+      "precision": "day",
+      "label": "Concept submitted to the City",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-07-07",
+      "precision": "day",
+      "label": "Public meeting listed on the Province's website",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-07-14",
+      "precision": "day",
+      "label": "Second public meeting listed",
+      "kind": "meeting"
+    }
+  ],
+  "status": "under-review",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Province of Ontario, through Infrastructure Ontario, has proposed a transit-oriented community on provincial land at 119 Masonry Court, next to the Aldershot GO Station. According to the City of Burlington's project page, the initial concept has six buildings ranging from 30 to 48 storeys, about 2,713 new homes and 2,086 square metres of retail and commercial space."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the site is owned by Metrolinx and is provincial land. Infrastructure Ontario is leading the proposal on behalf of the Province under the Ministry of Infrastructure's Transit-Oriented Communities program. The City's role is to review the concept and technical materials and give feedback from planning, transportation, infrastructure, urban design and community-services standpoints."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands",
+      "id": "where-it-stands"
+    },
+    {
+      "kind": "facts",
+      "caption": "Timeline from the City's page",
+      "rows": [
+        {
+          "label": "March 2026",
+          "value": "Infrastructure Ontario began engagement with the City"
+        },
+        {
+          "label": "June 9, 2026",
+          "value": "Concept submitted to the City, which moves it into City review"
+        },
+        {
+          "label": "Mid-June 2026",
+          "value": "Postcards expected to go to landowners within 750 metres"
+        },
+        {
+          "label": "July 7 and July 14, 2026",
+          "value": "Public meetings listed, 6:30 to 8 p.m. and 6 to 8 p.m.; details on the Province's website"
+        },
+        {
+          "label": "Q3 2027",
+          "value": "Infrastructure Ontario's hoped-for date to establish zoning"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City stresses that the concept is not a City approval or endorsement of the height, density, design, parking or built form, and that it had not completed its technical review when the page was last updated on June 24."
+    },
+    {
+      "kind": "section",
+      "heading": "Zoning route",
+      "id": "zoning-route"
+    },
+    {
+      "kind": "p",
+      "text": "The City says it has asked Infrastructure Ontario to use a formal zoning by-law amendment, which allows public input, staff review, public reporting and a Council decision. The alternative, a Minister's Zoning Order, would let the Province make the zoning decision outside that process. The City says the choice belongs to the Province and that Infrastructure Ontario will take the City's preference under advisement."
+    },
+    {
+      "kind": "p",
+      "text": "The page says the proposal is separate from the 1200 King Road proposals, which are led by a different owner. City staff will consider the effects of both on traffic, transit access, active transportation, infrastructure capacity, phasing and community services."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City says staff will keep Council and the public informed as more information arrives, including an expected decision date from the Province. Infrastructure Ontario is running its own community engagement alongside the City's review."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Aldershot GO Transit Oriented Community (TOC)",
+      "url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/aldershot-go-transit-oriented-community-toc/",
+      "published": "2026-06-24",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "burlington-aldershot-go-transit-oriented-community-119-masonry-court-province-proposal-under-city-review",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "BurlingtonIQ Newsroom"
+}
