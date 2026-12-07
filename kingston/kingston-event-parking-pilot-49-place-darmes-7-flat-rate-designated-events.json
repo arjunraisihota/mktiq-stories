@@ -1,0 +1,77 @@
+{
+  "slug": "kingston-event-parking-pilot-49-place-darmes-7-flat-rate-designated-events",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Kingston launches event-only parking pilot at 49 Place d'Armes, $7 flat rate",
+  "homeHeadline": "Event parking pilot at 49 Place d'Armes",
+  "dek": "The downtown lot is open for parking only during designated events, including Slush Puppie Place events, at a flat $7. Spaces are first-come, first-served.",
+  "summary": "Kingston's event parking pilot at 49 Place d'Armes began Nov. 13, with a $7 flat rate during designated events only.",
+  "tldr": [
+    "The pilot at 49 Place d'Armes began Nov. 13 and covers designated events only; the lot is closed to public parking otherwise.",
+    "The rate is a flat $7, including Sundays; parking cannot be reserved.",
+    "The City will monitor usage and demand; no end date was given."
+  ],
+  "whyItMatters": "Drivers heading to downtown events have a set price and hours for this lot, but it is not available on non-event days.",
+  "topic": "town-hall",
+  "seoTitle": "Kingston event parking pilot at 49 Place d'Armes: $7",
+  "seoDescription": "Kingston's event parking pilot at 49 Place d'Armes runs during designated events only. Flat $7 rate, first-come first-served, payment options.",
+  "eventDate": "2026-11-12",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kingston began an event parking pilot at 49 Place d'Armes in downtown Kingston on Nov. 13. The lot is available only during designated events, including Slush Puppie Place events and other City-connected activities, and is closed to public parking outside those periods."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Rate",
+          "value": "Flat $7, including Sundays"
+        },
+        {
+          "label": "Hours during events",
+          "value": "6 p.m. to 1 a.m. weekdays; 6:30 a.m. to 1 a.m. weekends"
+        },
+        {
+          "label": "Reservations",
+          "value": "None; first-come, first-served"
+        },
+        {
+          "label": "Payment",
+          "value": "Cash, debit, credit or the HONK app"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City calls it a pilot and says it will monitor usage and demand to inform future decisions about the lot. No end date was given. More details are at CityofKingston.ca/Parking and CityofKingston.ca/EventParking."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "City launches event parking pilot at 49 Place d'Armes",
+      "url": "https://www.cityofkingston.ca/news/posts/city-launches-event-parking-pilot-at-49-place-darmes/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-12"
+    }
+  ]
+}

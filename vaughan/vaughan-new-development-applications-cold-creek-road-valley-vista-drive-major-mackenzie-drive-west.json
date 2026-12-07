@@ -1,0 +1,86 @@
+{
+  "slug": "vaughan-new-development-applications-cold-creek-road-valley-vista-drive-major-mackenzie-drive-west",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Vaughan lists three more zoning applications: Cold Creek Road, Valley Vista Drive and Major Mackenzie Drive West",
+  "homeHeadline": "Vaughan roundup: three new zoning applications",
+  "dek": "Applications received Nov. 27 and Dec. 3 seek farm dwelling units on Cold Creek Road and hold removals at two Maple-area sites.",
+  "summary": "Vaughan lists three zoning applications: five agricultural dwelling units on Cold Creek Road and hold removals at Valley Vista Drive and Major Mackenzie Drive West.",
+  "tldr": [
+    "11811 and 11825 Cold Creek Road: Zoning amendment would keep two existing houses and allow five accessory agricultural dwelling units (received Dec. 3).",
+    "271 and 470 Valley Vista Drive and 1150 Major Mackenzie Drive West: hold removal applications from Alletto Developments Ltd. c/o Treasure Hill Homes (received Nov. 27).",
+    "All three are listed as proposed and in progress."
+  ],
+  "whyItMatters": "These are applications under review; none has been approved.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-27",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Vaughan new zoning applications: Cold Creek, Valley Vista",
+  "seoDescription": "Vaughan lists zoning applications for Cold Creek Road farm dwellings and hold removals at Valley Vista Drive and 1150 Major Mackenzie Drive West.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan's development application listing added three zoning by-law amendment applications in recent days. All three are shown as Proposed (In Progress)."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "11811 and 11825 Cold Creek Road (Ward 1), Z.26.041, received Dec. 3: the application would keep the two existing single-detached dwellings at 11811 Cold Creek Road and allow five accessory agricultural dwelling units, two on 11825 and three on 11811. The owner is listed as George Sant & Sons Ltd.",
+        "271 and 470 Valley Vista Drive (Ward 4), Z.26.040, received Nov. 27: described as a hold removal for the Valley Vista Drive properties and part of Lot 20, Concession 2. The owner is listed as Alletto Developments Ltd. c/o Treasure Hill Homes.",
+        "1150 Major Mackenzie Drive West (Ward 4), Z.26.039, received Nov. 27: described as a hold removal. The owner is listed as Alletto Developments Ltd. c/o Treasure Hill Homes."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The listings do not say what development is planned under the two hold removal applications, and they do not give meeting dates."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The records list no public meeting dates. Details are in the City's development application viewer."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Zoning By-law Amendment, 11811 and 11825 Cold Creek Road, Z.26.041",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.041%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Zoning By-law Amendment, 271 and 470 Valley Vista Drive, Z.26.040",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.040%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-27"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Zoning By-law Amendment, 1150 Major Mackenzie Drive W, Z.26.039",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.039%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "milton-pur-and-simple-liquor-licence-application-1216-steeles-ave-e",
+  "headline": "Pur & Simple has applied for a liquor sales licence at 1216 Steeles Ave. E., Unit 8, Milton",
+  "homeHeadline": "Liquor licence application: Pur & Simple",
+  "dek": "The Alcohol and Gaming Commission of Ontario is accepting public submissions on the application until Dec. 16. It is an application only; the notice does not say when a business would open.",
+  "summary": "Pur & Simple has filed a new liquor sales licence application for 1216 Steeles Ave. E., Unit 8, Milton; public comments are accepted until Dec. 16.",
+  "tldr": [
+    "Pur & Simple filed a new application for a liquor sales licence at 1216 Steeles Ave. E., Unit 8, Milton.",
+    "The AGCO's objections and submissions deadline is Dec. 16.",
+    "The notice is for an application and does not say when any business would open."
+  ],
+  "whyItMatters": "Residents can make written submissions to the AGCO on a licence application before the deadline.",
+  "whatsNext": "The AGCO's public notice lists Dec. 16 as the deadline for objections and submissions.",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Pur & Simple liquor licence application, Milton",
+  "seoDescription": "Pur & Simple applied for a liquor sales licence at 1216 Steeles Ave. E., Unit 8, Milton. AGCO submissions are accepted until Dec. 16.",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "AGCO deadline for objections and submissions",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists a new application for a liquor sales licence for Pur & Simple at 1216 Steeles Ave. E., Unit 8, Milton. The application covers: indoor and outdoor areas."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Applicant premises",
+          "value": "Pur & Simple"
+        },
+        {
+          "label": "Address",
+          "value": "1216 Steeles Ave. E., Unit 8, Milton"
+        },
+        {
+          "label": "Application type",
+          "value": "New application, liquor sales licence"
+        },
+        {
+          "label": "Area",
+          "value": "indoor and outdoor areas"
+        },
+        {
+          "label": "Submissions deadline",
+          "value": "Dec. 16"
+        },
+        {
+          "label": "AGCO file number",
+          "value": "4002555"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "An application is not an approval. The AGCO's public notice data does not say whether or when a business will open at this address."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Objections and submissions on the application are due to the AGCO by Dec. 16."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv#record-4002555",
+      "published": "2026-12-07",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "MiltonIQ Newsroom"
+}

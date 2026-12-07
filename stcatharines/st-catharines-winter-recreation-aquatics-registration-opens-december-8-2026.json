@@ -1,0 +1,117 @@
+{
+  "slug": "st-catharines-winter-recreation-aquatics-registration-opens-december-8-2026",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "StCatharinesIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "St. Catharines winter recreation and aquatics registration opens Dec. 8 for residents",
+  "homeHeadline": "Winter recreation registration opens Dec. 8",
+  "dek": "Residents can register online from 6 p.m. Dec. 8, and in person Dec. 9. Registration opens to everyone Dec. 10 online and Dec. 11 in person.",
+  "summary": "St. Catharines opens winter recreation and aquatics registration to residents Dec. 8 at 6 p.m., with all-comers registration from Dec. 10.",
+  "tldr": [
+    "Residents can register online Tuesday, Dec. 8 at 6 p.m. and in person Wednesday, Dec. 9 at 8:30 a.m.",
+    "Registration opens to everyone online Thursday, Dec. 10 at 6 p.m. and in person Friday, Dec. 11 at 8:30 a.m.",
+    "An ActiveSTC account is required, and in-person registration is at the Kiwanis Aquatics Centre."
+  ],
+  "whyItMatters": "Popular classes can fill quickly, so residents have a head start of two days before registration opens to everyone.",
+  "whatsNext": "Residents' online registration begins Dec. 8 at 6 p.m.",
+  "eventDate": "2026-11-25",
+  "topic": "neighbourhoods",
+  "townWide": true,
+  "seoTitle": "St. Catharines winter recreation registration opens Dec. 8",
+  "seoDescription": "St. Catharines winter recreation and aquatics registration opens Dec. 8 for residents online, with all-comers registration Dec. 10 and 11.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Resident online registration opens at 6 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Resident in-person registration opens at 8:30 a.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Online registration opens to everyone at 6 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "In-person registration opens to everyone at 8:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines says registration for its winter recreation and aquatics programs opens Tuesday, Dec. 8, at 6 p.m. for residents registering online. The city posted the announcement on Nov. 25."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Registration schedule",
+      "rows": [
+        {
+          "label": "Residents, online",
+          "value": "Tuesday, Dec. 8, 6 p.m."
+        },
+        {
+          "label": "Residents, in person",
+          "value": "Wednesday, Dec. 9, 8:30 a.m."
+        },
+        {
+          "label": "Everyone, online",
+          "value": "Thursday, Dec. 10, 6 p.m."
+        },
+        {
+          "label": "Everyone, in person",
+          "value": "Friday, Dec. 11, 8:30 a.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Online registration is at stcatharines.ca/ActiveSTC and requires an ActiveSTC account. The city suggests creating or updating an account before registration day, and says programs can be added to a Wish List ahead of time. In-person registration is at the St. Catharines Kiwanis Aquatics Centre."
+    },
+    {
+      "kind": "p",
+      "text": "Programs the city highlights include Kindermusik for toddlers, Magic Explorers, Young Engineers, Teen Yoga and Adult Ballet. The city notes that popular classes can fill quickly."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The announcement does not give fees or program start dates. The city directs residents to stcatharines.ca/activestc for those details."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Get moving in the new year: Winter recreation and aquatics program registration set to open Dec. 8",
+      "url": "https://www.stcatharines.ca/news/posts/get-moving-in-the-new-year-winter-recreation-and-aquatics-program-registration-set-to-open-dec-8/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-25"
+    }
+  ]
+}

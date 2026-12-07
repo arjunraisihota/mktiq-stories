@@ -1,0 +1,82 @@
+{
+  "slug": "newmarket-1140-1154-ringwell-drive-site-plan-2114-square-metre-warehouse-addition",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Site plan application seeks 2,114 square metre warehouse addition at 1140 Ringwell Drive in Newmarket",
+  "homeHeadline": "Warehouse addition proposed at 1140 Ringwell Drive",
+  "dek": "A site plan application for 1140 and 1154 Ringwell Drive would permit a 2,114 square metre addition to an existing warehouse, according to the Town's development map.",
+  "summary": "A Newmarket site plan application at 1140 and 1154 Ringwell Drive proposes a 2,114 square metre addition to an existing warehouse.",
+  "tldr": [
+    "A site plan application (PLN-SPA-2026-005) is listed as in progress for 1140 and 1154 Ringwell Drive.",
+    "It would permit a 2,114 square metre addition to the existing warehouse at 1140 Ringwell Drive.",
+    "The owners are listed as Dofima Investment Inc. and Glengrove Heights Properties Inc."
+  ],
+  "whyItMatters": "The listing shows an industrial expansion application under review; it is not an approval.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-30",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Warehouse addition proposed at 1140 Ringwell Dr., Newmarket",
+  "seoDescription": "Site plan application PLN-SPA-2026-005 seeks a 2,114 square metre addition to a warehouse at 1140 Ringwell Drive, Newmarket. The application is in progress.",
+  "status": "proposed",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket's active developments map lists a site plan application for 1140 and 1154 Ringwell Drive. The file, PLN-SPA-2026-005, is described as a request to permit a 2,114 square metre addition to the existing warehouse at 1140 Ringwell Drive."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "1140 and 1154 Ringwell Drive"
+        },
+        {
+          "label": "File",
+          "value": "PLN-SPA-2026-005, Site Plan Approval"
+        },
+        {
+          "label": "Stage",
+          "value": "Application in progress"
+        },
+        {
+          "label": "Proposal",
+          "value": "2,114 square metre addition to existing warehouse at 1140 Ringwell Drive"
+        },
+        {
+          "label": "Owners",
+          "value": "Dofima Investment Inc. and Glengrove Heights Properties Inc."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The listing was last edited Nov. 30. It shows no public meeting for the file and does not give a building height or other details. A site plan application under review has not been approved."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Planning application: Site Plan Approval, 1140, 1154 Ringwell Dr, PLN-SPA-2026-005",
+      "url": "https://services3.arcgis.com/tSwsWwbYRimLwcCZ/arcgis/rest/services/OPENNewmarket_Active_Developments/FeatureServer/23/query?where=FILE_NUM%3D%27PLN-SPA-2026-005%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-30"
+    }
+  ]
+}

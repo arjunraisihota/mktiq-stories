@@ -1,0 +1,111 @@
+{
+  "slug": "niagara-falls-winter-recreation-registration-opens-december-9-2026",
+  "review": {
+    "status": "approved",
+    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "NiagaraFallsIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Niagara Falls winter recreation registration opens Dec. 9, with older adults first",
+  "homeHeadline": "Winter recreation registration opens Dec. 9",
+  "dek": "The City of Niagara Falls opens winter program registration in stages from Dec. 9 to Dec. 11. An ActiveNet account is required for all programs.",
+  "summary": "Niagara Falls residents can register online from 6 p.m. Dec. 9, after older adult programs open at 3 p.m. that day.",
+  "tldr": [
+    "Older adult program registration opens Dec. 9 at 3 p.m., online and in person, and requires a membership.",
+    "Online registration for Niagara Falls residents opens Dec. 9 at 6 p.m.; in-person registration for residents opens Dec. 10 at 9 a.m.",
+    "Non-residents can register starting Dec. 11 at 9 a.m., and an ActiveNet account is required for all programs."
+  ],
+  "whyItMatters": "Registration opens in stages, so residents who want winter programs need an ActiveNet account ready before Dec. 9.",
+  "whatsNext": "Registration begins Dec. 9 at 3 p.m. for older adult programs and 6 p.m. for online resident registration.",
+  "eventDate": "2026-12-02",
+  "topic": "neighbourhoods",
+  "townWide": true,
+  "seoTitle": "Niagara Falls winter recreation registration opens Dec. 9",
+  "seoDescription": "Niagara Falls winter recreation registration runs Dec. 9 to Dec. 11 in stages. An ActiveNet account is required for all programs.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Older adult registration opens at 3 p.m.; online resident registration opens at 6 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "In-person resident registration opens at 9 a.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Non-resident registration opens at 9 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Niagara Falls says registration for its winter recreation programs opens Wednesday, Dec. 9, and runs in stages through Friday, Dec. 11. The city posted the announcement on Dec. 2."
+    },
+    {
+      "kind": "p",
+      "text": "Anyone registering for any program needs an ActiveNet account. The city encourages people to create their account before registration opens."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Registration schedule",
+      "rows": [
+        {
+          "label": "Wed., Dec. 9, 3 p.m.",
+          "value": "Older adult programs, online and in person (membership required)"
+        },
+        {
+          "label": "Wed., Dec. 9, 6 p.m.",
+          "value": "Online registration for Niagara Falls residents"
+        },
+        {
+          "label": "Thu., Dec. 10, 9 a.m.",
+          "value": "In-person registration for residents"
+        },
+        {
+          "label": "Fri., Dec. 11, 9 a.m.",
+          "value": "Registration opens for non-residents"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Programs listed by the city include registered and drop-in options for children and youth, swimming lessons and programs, adult fitness for ages 18 and up, and older adult programs for ages 60 and up. Older adult programs require an active Older Adult 60+ membership."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The city's release does not list fees, program dates or the location for in-person registration. Residents can contact Beth Angle, the city's senior manager of recreation services, at 905-356-7521, ext. 3336."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Registration for Winter Recreation Programs Opens Wednesday, December 9",
+      "url": "https://niagarafalls.ca/news/posts/registration-for-winter-recreation-programs-opens-wednesday-december-9/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-02"
+    }
+  ]
+}

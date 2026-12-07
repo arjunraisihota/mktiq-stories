@@ -1,5 +1,21 @@
 {
- "version": "2026-12-07T01:50:01.629Z",
- "stories": [],
+ "version": "2026-12-07T13:38:51.301Z",
+ "stories": [
+  {
+   "slug": "vaughan-0-thule-street-127-unit-rental-apartment-official-plan-zoning-applications-fieldgate",
+   "v": "b76b4340db",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "vaughan-11363-huntington-road-51-unit-subdivision-zoning-applications-ward-1",
+   "v": "1ccb0c113a",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "vaughan-new-development-applications-cold-creek-road-valley-vista-drive-major-mackenzie-drive-west",
+   "v": "0609574166",
+   "d": "2026-11-27"
+  }
+ ],
  "removed": []
 }

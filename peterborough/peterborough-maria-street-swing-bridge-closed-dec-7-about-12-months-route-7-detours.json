@@ -1,0 +1,99 @@
+{
+  "slug": "peterborough-maria-street-swing-bridge-closed-dec-7-about-12-months-route-7-detours",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PeterboroughIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Peterborough's Maria Street Swing Bridge closes Dec. 7 for about 12 months; Route 7 keeps running",
+  "homeHeadline": "Maria Street Swing Bridge closed for replacement",
+  "dek": "Parks Canada is replacing the bridge, which closes Dec. 7 through December 2027. Hunter Street East and McFarlane Street carry detoured traffic, and Route 7 Lansdowne continues through the Lift Lock Tunnel.",
+  "summary": "The Maria Street Swing Bridge in Peterborough closes Dec. 7 for about a year; traffic uses Hunter Street East and McFarlane Street, and Route 7 still runs.",
+  "tldr": [
+    "Parks Canada is replacing the Maria Street Swing Bridge; it closes Dec. 7, 2026 for about 12 months, through December 2027.",
+    "The Lift Lock Tunnel on Hunter Street East is one-way eastbound for general traffic, with signals letting only transit go westbound.",
+    "Route 7 Lansdowne keeps running through the tunnel, with possible minor delays."
+  ],
+  "whyItMatters": "Drivers, transit riders and trail users in the Lift Lock area face a year of changed routes.",
+  "topic": "transit",
+  "seoTitle": "Maria Street Swing Bridge closed Dec. 7: detours, Route 7",
+  "seoDescription": "Peterborough's Maria Street Swing Bridge closes Dec. 7 for about 12 months. See detours on Hunter Street East and McFarlane Street and Route 7 transit changes.",
+  "eventDate": "2026-11-30",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Maria Street Swing Bridge closes for replacement",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Parks Canada is replacing the Maria Street Swing Bridge in Peterborough. The bridge closes Monday, Dec. 7, 2026, for about 12 months, through December 2027, according to the City of Peterborough."
+    },
+    {
+      "kind": "section",
+      "heading": "Traffic detours",
+      "id": "traffic"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Hunter Street East, from Armour Road to the Lift Lock Tunnel, stays two-way. The tunnel itself is one-way eastbound for general traffic, and temporary signals allow only transit vehicles westbound.",
+        "McFarlane Street, from Armour Road to Watts Avenue, stays two-way, except the bridge, which is one-way westbound.",
+        "Armour Road stays open to two-way traffic.",
+        "Signs will direct traffic."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Transit",
+      "id": "transit"
+    },
+    {
+      "kind": "p",
+      "text": "Route 7 Lansdowne continues to run through the Lift Lock Tunnel, which stays two-way for Peterborough Transit. Riders may see minor delays from temporary traffic controls."
+    },
+    {
+      "kind": "p",
+      "text": "In severe winter weather, Route 7 can use an alternate snow route to avoid the Hunter Street East hill, and it runs off schedule when it does. Westbound, that route uses Rogers Street, Hunter Street, George Street, Lansdowne Street, Ashburnham Drive, Maria Street, Walker Avenue and Marsdale Drive before rejoining the regular route. Eastbound it uses Maria Street, Ashburnham Drive, Lansdowne Street, George Street and Hunter Street."
+    },
+    {
+      "kind": "section",
+      "heading": "Pedestrians and cyclists",
+      "id": "trail"
+    },
+    {
+      "kind": "p",
+      "text": "The Trans Canada Trail multiuse pathway across Lock 20 stays open through the winter, including a path to Ashburnham Drive. Signs will show alternate crossings."
+    },
+    {
+      "kind": "section",
+      "heading": "More information",
+      "id": "more"
+    },
+    {
+      "kind": "p",
+      "text": "Transit routes and schedules: peterborough.ca/transit or 705-745-0525. Parks Canada project updates are on its project webpage or by email at trentsevern@pc.gc.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Maria Street Swing Bridge Replacement: Traffic Impacts and Transit Service",
+      "url": "https://www.peterborough.ca/news/posts/maria-street-swing-bridge-replacement-traffic-impacts-and-transit-service/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-30"
+    }
+  ]
+}

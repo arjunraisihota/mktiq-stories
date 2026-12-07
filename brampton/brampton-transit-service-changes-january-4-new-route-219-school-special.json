@@ -1,0 +1,93 @@
+{
+  "slug": "brampton-transit-service-changes-january-4-new-route-219-school-special",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Brampton Transit changes schedules on seven routes and adds school Route 219 on Jan. 4",
+  "homeHeadline": "Brampton Transit adds Route 219 and adjusts 7 routes Jan. 4",
+  "dek": "Brampton Transit will add school special Route 219 and adjust weekday schedules on several routes starting Monday, Jan. 4, the City says.",
+  "summary": "Brampton Transit adds school-special Route 219 and adjusts weekday schedules on seven routes effective Monday, Jan. 4.",
+  "tldr": [
+    "Effective Monday, Jan. 4, Brampton Transit adds Route 219, a school special serving St. Marguerite d'Youville Secondary School and Louise Arbour Secondary School.",
+    "Weekday schedules change on Routes 501 Züm Queen, 6 James Potter, 7/7A Kennedy, 13 Grenoble, 28/28A Wanless, 30 Airport and 58 Financial.",
+    "The City says the changes reflect operational changes, updated schedules, reliability and ridership demand."
+  ],
+  "whyItMatters": "Riders on the affected routes should check the updated schedules before service changes take effect after the holidays.",
+  "whatsNext": "Trip planning information is at bramptontransit.com or by phone at 905-874-2999.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "BramptonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton Transit service changes effective Jan. 4",
+  "seoDescription": "Brampton Transit adds school special Route 219 and adjusts weekday schedules on Routes 501, 6, 7/7A, 13, 28/28A, 30 and 58 effective Monday, Jan. 4.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Brampton Transit service changes take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Brampton Transit will change service on Monday, Jan. 4, according to a City of Brampton service update posted Dec. 4. The update adds one new route and adjusts weekday schedules on seven others."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "p",
+      "text": "The new Route 219 is a school special. It serves St. Marguerite d'Youville Secondary School and Louise Arbour Secondary School. The notice does not list route 219's stops, trip times or days of operation."
+    },
+    {
+      "kind": "p",
+      "text": "Weekday schedule adjustments take effect on these routes:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "501 Züm Queen",
+        "6 James Potter",
+        "7/7A Kennedy",
+        "13 Grenoble",
+        "28/28A Wanless",
+        "30 Airport",
+        "58 Financial"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City describes the schedule adjustments as meant to improve reliability. It attributes the changes to operational changes, updated schedules, improved service reliability or ridership demand. The notice does not give the new times for each route."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Riders can find trip-planning details at bramptontransit.com or call 905-874-2999. The City also posts service updates on X at @BramptonTransit."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Changes to Brampton Transit service effective January 4",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Service-and-Information-Update.aspx/698",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    }
+  ]
+}

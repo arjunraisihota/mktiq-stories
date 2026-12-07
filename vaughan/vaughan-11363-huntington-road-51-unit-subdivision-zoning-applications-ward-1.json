@@ -1,0 +1,110 @@
+{
+  "slug": "vaughan-11363-huntington-road-51-unit-subdivision-zoning-applications-ward-1",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Vaughan receives subdivision application for 51 homes at 11363 Huntington Road",
+  "homeHeadline": "51-home subdivision proposed at 11363 Huntington Road",
+  "dek": "Subdivision and zoning applications received Dec. 3 propose 28 single-detached homes and 23 street townhouses, plus partial school and neighbourhood park blocks, in Ward 1.",
+  "summary": "Applications received Dec. 3 propose a 51-unit subdivision with partial school and park blocks at 11363 Huntington Road in Vaughan.",
+  "tldr": [
+    "The City lists subdivision (19T-26V009) and zoning by-law amendment (Z.26.025) applications for 11363 Huntington Road, received Dec. 3.",
+    "The plan includes 51 units, 28 single-detached and 23 street townhouses, plus 17 part lots, with partial school and neighbourhood park blocks.",
+    "Both applications are shown as proposed and in progress."
+  ],
+  "whyItMatters": "The applications are under review; they are proposals, not approvals.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-03",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "51-unit subdivision proposed at 11363 Huntington Rd., Vaughan",
+  "seoDescription": "Vaughan lists subdivision and zoning applications for 51 homes, with partial school and park blocks, at 11363 Huntington Road in Ward 1.",
+  "status": "proposed",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan received two applications for 11363 Huntington Road, in Ward 1, on Dec. 3: a draft plan of subdivision (19T-26V009) and a Zoning By-law Amendment (Z.26.025). They describe a residential subdivision with partial school and neighbourhood park blocks."
+    },
+    {
+      "kind": "p",
+      "text": "The City's listing shows both as Proposed (In Progress). No decision has been made."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Site",
+          "value": "11363 Huntington Road (Part of Lots 29 and 30, Concession 9), Ward 1"
+        },
+        {
+          "label": "Proposal",
+          "value": "Residential subdivision with partial school and neighbourhood park blocks"
+        },
+        {
+          "label": "Homes",
+          "value": "51 units: 28 single-detached and 23 street townhouses, plus 17 part lots"
+        },
+        {
+          "label": "Applications",
+          "value": "19T-26V009 (Subdivision) and Z.26.025 (Zoning By-law Amendment)"
+        },
+        {
+          "label": "Owner",
+          "value": "1321362 Ontario Inc."
+        },
+        {
+          "label": "Received",
+          "value": "Dec. 3"
+        },
+        {
+          "label": "Stage",
+          "value": "Proposed, in progress"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The listing does not say how large the school and park blocks are, whether a school board has requested the school block, or when a public meeting will be held."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "No meeting date is listed in the records reviewed. The City's development application viewer carries the files and contact details for the planner."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Subdivision, 11363 Huntington Road L0J 1C0, Ward 1, 19T-26V009",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%2719T-26V009%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Zoning By-law Amendment, 11363 Huntington Road L0J 1C0, Ward 1, Z.26.025",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.025%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}

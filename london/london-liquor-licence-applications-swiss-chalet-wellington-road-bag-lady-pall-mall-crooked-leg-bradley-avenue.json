@@ -1,0 +1,88 @@
+{
+  "slug": "london-liquor-licence-applications-swiss-chalet-wellington-road-bag-lady-pall-mall-crooked-leg-bradley-avenue",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "LondonIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Three London liquor licence applications are open for comment, including Swiss Chalet on Wellington Road",
+  "homeHeadline": "Three London liquor licence applications open for comment",
+  "dek": "The AGCO lists a new application for 1105 Wellington Rd., a new application for 2206 Bradley Ave. and a change application for 474 Pall Mall St.",
+  "summary": "Three London liquor licence applications are listed for public comment with the AGCO, with deadlines from Dec. 17 to Jan. 3.",
+  "tldr": [
+    "Swiss Chalet, 1105 Wellington Rd., has a new indoor liquor sales licence application with a Jan. 3 deadline.",
+    "The Crooked Leg Espresso Bar inside County Paws Dogplex, 2206 Bradley Ave., has a new application with a Dec. 17 deadline.",
+    "The Bag Lady, 474 Pall Mall St., has a change application with a Dec. 19 deadline."
+  ],
+  "whyItMatters": "Residents can send comments on a licence application to the AGCO before each deadline.",
+  "whatsNext": "The first deadline is Dec. 17 for the Bradley Avenue application.",
+  "topic": "business",
+  "townWide": false,
+  "seoTitle": "London liquor licence applications open for comment",
+  "seoDescription": "The AGCO lists liquor licence applications for 1105 Wellington Rd., 2206 Bradley Ave. and 474 Pall Mall St. in London, with deadlines to Jan. 3.",
+  "keyDates": [
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "Comment deadline: 2206 Bradley Ave.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Comment deadline: 474 Pall Mall St.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Comment deadline: 1105 Wellington Rd.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists three London liquor licence applications undergoing public notice. These are applications only; the listing does not say any application has been approved."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Swiss Chalet, 1105 Wellington Rd.: new application, indoor areas. Submissions deadline Jan. 3, 2027.",
+        "The Crooked Leg Espresso Bar inside County Paws Dogplex, 2206 Bradley Ave.: new application, indoor and outdoor areas. Submissions deadline Dec. 17.",
+        "The Bag Lady, 474 Pall Mall St.: change application seeking changes or additions to existing licensed areas, indoor and outdoor. Submissions deadline Dec. 19."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The AGCO's public notice data lists the deadline for objections and submissions for each application. Details on how to submit comments are on the AGCO's website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ]
+}

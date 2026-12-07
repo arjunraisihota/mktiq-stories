@@ -1,0 +1,110 @@
+{
+  "slug": "vaughan-0-thule-street-127-unit-rental-apartment-official-plan-zoning-applications-fieldgate",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Fieldgate files applications for a 6-storey, 127-unit rental building at 0 Thule Street in Vaughan",
+  "homeHeadline": "127-unit rental apartment proposed at 0 Thule Street",
+  "dek": "Official plan and zoning amendment applications received Dec. 3 propose one 6-storey purpose-built rental apartment with 127 units at 0 Thule Street in Ward 3.",
+  "summary": "Applications received Dec. 3 propose a 6-storey, 127-unit purpose-built rental apartment at 0 Thule Street in Vaughan's Ward 3.",
+  "tldr": [
+    "The City lists official plan (OP.26.011) and zoning by-law (Z.26.042) amendment applications for 0 Thule Street, received Dec. 3.",
+    "They describe one 6-storey purpose-built rental apartment containing 127 dwelling units.",
+    "A related application, DA.26.047, is also listed. All are shown as proposed and in progress."
+  ],
+  "whyItMatters": "The applications are at the start of the City's review; nothing has been approved.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-03",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "127-unit rental apartment proposed at 0 Thule St., Vaughan",
+  "seoDescription": "Vaughan lists official plan and zoning applications for a 6-storey, 127-unit rental apartment at 0 Thule Street in Ward 3. Proposed; no approval.",
+  "status": "proposed",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Two applications for 0 Thule Street in Ward 3 were received by the City of Vaughan on Dec. 3: an Official Plan Amendment (OP.26.011) and a Zoning By-law Amendment (Z.26.042). Both describe one 6-storey purpose-built rental apartment containing 127 dwelling units."
+    },
+    {
+      "kind": "p",
+      "text": "The City's development application listing shows both as Proposed (In Progress). That means they are under review; no decision has been made and no public meeting date is listed."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Site",
+          "value": "0 Thule Street (Block 33, Plan 65M-4783 and part of the west half of Lot 21, Concession 5), Ward 3"
+        },
+        {
+          "label": "Proposal",
+          "value": "One 6-storey purpose-built rental apartment, 127 units"
+        },
+        {
+          "label": "Applications",
+          "value": "OP.26.011 (Official Plan Amendment), Z.26.042 (Zoning By-law Amendment); related file DA.26.047"
+        },
+        {
+          "label": "Owner",
+          "value": "Fieldgate Developments"
+        },
+        {
+          "label": "Agent",
+          "value": "KLM Planning Partners Inc."
+        },
+        {
+          "label": "Received",
+          "value": "Dec. 3"
+        },
+        {
+          "label": "Stage",
+          "value": "Proposed, in progress"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The listing does not give unit mix, parking, height in metres or what the site is currently designated or zoned. DA.26.047 is listed as a related application; its type is not described in the records reviewed."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The records do not state a public meeting date. The City's development application viewer lists the files and the City planner's contact."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Official Plan Amendment, 0 Thule Street L4H 4J7, Ward 3, OP.26.011",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27OP.26.011%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Zoning By-law Amendment, 0 Thule Street L4H 4J7, Ward 3, Z.26.042",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.042%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}

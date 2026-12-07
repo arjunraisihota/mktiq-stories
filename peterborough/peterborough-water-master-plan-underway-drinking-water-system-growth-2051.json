@@ -1,0 +1,98 @@
+{
+  "slug": "peterborough-water-master-plan-underway-drinking-water-system-growth-2051",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PeterboroughIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Peterborough is developing a Water Master Plan to guide drinking water investment",
+  "homeHeadline": "Peterborough starts Water Master Plan",
+  "dek": "The plan will assess the condition, capacity and performance of the city's drinking water system and set priorities for future infrastructure. Residents can comment through the City's project page.",
+  "summary": "Peterborough is developing a Water Master Plan assessing its drinking water system and growth needs; residents can comment at connectptbo.ca.",
+  "tldr": [
+    "The plan is in development and will assess the condition, capacity and performance of the drinking water system.",
+    "The system has 472 km of water mains, one treatment plant and a replacement value of $1.177 billion.",
+    "Residents can comment and subscribe for updates at connectptbo.ca/water-master-plan; no deadlines were announced."
+  ],
+  "whyItMatters": "The plan will help set long-term water infrastructure investment as the city is forecast to grow.",
+  "topic": "development",
+  "seoTitle": "Peterborough Water Master Plan: how to give input",
+  "seoDescription": "Peterborough is developing a Water Master Plan to assess its drinking water system and plan for growth. How to comment and subscribe for updates.",
+  "eventDate": "2026-11-30",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Peterborough is developing a Water Master Plan to assess the condition, capacity and performance of its drinking water system. The City says it will guide long-term infrastructure planning and investment for current and future needs. The plan is in development; no completion date was given."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "The drinking water system today",
+      "rows": [
+        {
+          "label": "Water mains",
+          "value": "472 km"
+        },
+        {
+          "label": "Hydrants",
+          "value": "2,471"
+        },
+        {
+          "label": "Individual water services",
+          "value": "27,818"
+        },
+        {
+          "label": "Storage facilities",
+          "value": "Five"
+        },
+        {
+          "label": "Pumping stations",
+          "value": "Nine"
+        },
+        {
+          "label": "Water treatment plants",
+          "value": "One"
+        },
+        {
+          "label": "Replacement value",
+          "value": "$1.177 billion"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Official Plan forecasts population growth from about 83,000 in 2016 to 125,000 by 2051. The plan will identify infrastructure needs for current demand and planned growth, assess risks and limitations, evaluate how growth affects performance and reliability, and prioritize future investments. It follows the Municipal Class Environmental Assessment process."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can learn more, submit questions and share comments with the project team at connectptbo.ca/water-master-plan, and can subscribe there for updates. The City did not list consultation dates or deadlines."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Water Master Plan to Guide Peterborough's Future Water Needs",
+      "url": "https://www.peterborough.ca/news/posts/water-master-plan-to-guide-peterborough-s-future-water-needs/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-30"
+    }
+  ]
+}
