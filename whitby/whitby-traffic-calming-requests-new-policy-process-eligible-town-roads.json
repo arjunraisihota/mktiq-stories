@@ -1,0 +1,89 @@
+{
+  "slug": "whitby-traffic-calming-requests-new-policy-process-eligible-town-roads",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Whitby's new traffic calming process: how residents request changes on Town roads",
+  "homeHeadline": "Whitby's new traffic calming request process explained",
+  "dek": "Whitby now assesses traffic calming requests under one policy approved in June, with requests reviewed and prioritized across eligible Town roads.",
+  "summary": "Whitby's Traffic Calming Policy sets one process for requests on eligible Town roads, approved by Council on June 22.",
+  "tldr": [
+    "Council approved the Town's Traffic Calming Policy on June 22, 2026, creating one process for evaluating requests.",
+    "Residents submit requests online; the Town reviews them, assesses and prioritizes eligible locations, then consults the community.",
+    "The process applies to eligible Town roads only, not Regional roads, provincial highways or private roads."
+  ],
+  "whyItMatters": "Residents now have one process for requesting traffic calming on eligible Town roads, and the Town said the top concerns raised were speeding, traffic volume, dangerous driving, cut-through traffic and school zones.",
+  "whatsNext": "Residents can check whether their street is eligible at whitby.ca/TraffiCalming before submitting a request.",
+  "eventDate": "2026-09-08",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby traffic calming requests: new process explained",
+  "seoDescription": "Whitby Council approved a Traffic Calming Policy on June 22, 2026. Here is how requests are reviewed, prioritized and consulted on for eligible Town roads.",
+  "keyDates": [
+    {
+      "date": "2026-06-22",
+      "precision": "day",
+      "label": "Council approved the Traffic Calming Policy",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's changed",
+      "id": "whats-changed"
+    },
+    {
+      "kind": "p",
+      "text": "Whitby did not previously have a Town-wide policy setting out a consistent process for assessing and prioritizing traffic calming requests on residential streets. On June 22, 2026, Council approved the Traffic Calming Policy, which the Town said creates one clear, consistent and data-driven process."
+    },
+    {
+      "kind": "section",
+      "heading": "How a request works",
+      "id": "how-it-works"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Request: residents submit a request online for an eligible Town road.",
+        "Review: the Town reviews the request and, where appropriate, collects and assesses traffic and road data.",
+        "Assess and prioritize: eligible locations are evaluated and ranked alongside other eligible locations.",
+        "Consult: community input is gathered before proposed measures move forward."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Measures covered by the policy include speed humps, speed cushions, raised crosswalks, curb extensions and mini neighbourhood roundabouts. The Town said not every request will result in measures."
+    },
+    {
+      "kind": "section",
+      "heading": "What the feedback showed",
+      "id": "feedback"
+    },
+    {
+      "kind": "p",
+      "text": "More than 900 people provided feedback through the Town's traffic calming survey and interactive mapping exercise. The top concerns were speeding, traffic volume, dangerous driving, cut-through traffic and school zones."
+    },
+    {
+      "kind": "p",
+      "text": "The process does not apply to Regional roads, provincial highways or private roads."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Whitby Introduces New Process for Traffic Calming Requests",
+      "url": "https://www.whitby.ca/news/posts/whitby-introduces-new-process-for-traffic-calming-requests/",
+      "published": "2026-09-08",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "publishedAt": "2026-12-07",
+  "author": "WhitbyIQ Newsroom"
+}

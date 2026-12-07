@@ -1,0 +1,81 @@
+{
+  "slug": "stratford-sals-book-bar-permanent-matilda-art-gallery",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "SAL's Book Bar is now a permanent bookshop inside Matilda Art Gallery on Downie St.",
+  "homeHeadline": "SAL's Book Bar now permanent inside Matilda Art Gallery",
+  "dek": "The Downtown Stratford BIA says Rina Barone's bookshop has moved from a pop-up to a permanent presence inside Matilda Art Gallery on Downie St.",
+  "summary": "SAL's Book Bar, owned by Rina Barone, has become a permanent bookshop inside Matilda Art Gallery on Downie Street, the Downtown Stratford BIA said.",
+  "tldr": [
+    "SAL's Book Bar began as a pop-up inside Matilda Art Gallery and is now a permanent presence there.",
+    "The shop stocks new books, including Stratford Festival plays, works by local authors and independent Canadian publishers.",
+    "Barone also founded Stratford Arts and Lectures, which runs author talks and a monthly Book Lovers Club."
+  ],
+  "whyItMatters": "It adds a permanent independent bookshop downtown, and the literary events run by its owner have taken place at several Stratford venues.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-03",
+  "author": "StratfordIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "SAL's Book Bar: permanent bookshop in Downtown Stratford",
+  "seoDescription": "SAL's Book Bar, owned by Rina Barone, is now a permanent bookshop inside Matilda Art Gallery on Downie St. in Stratford.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Downtown Stratford BIA welcomed Rina Barone, owner of SAL's Book Bar, which is located inside Matilda Art Gallery on Downie St. The BIA said the shop began as a pop-up in the gallery and has since become a permanent presence there."
+    },
+    {
+      "kind": "p",
+      "text": "Barone sold her independent bookstore, Curiosities, in Creemore and brought the bookstore concept to the gallery. The shop carries new and noteworthy books, including Stratford Festival plays, books by local authors, signed copies and works from independent Canadian publishers."
+    },
+    {
+      "kind": "section",
+      "heading": "Stratford Arts and Lectures",
+      "id": "stratford-arts-and-lectures"
+    },
+    {
+      "kind": "p",
+      "text": "Barone founded Stratford Arts and Lectures a year before the BIA profile. Over the past year the group has held pop-ups, sold-out author talks and events at The Bruce Hotel, The Livery Yard, Betty's Wine Bar and Matilda Art Gallery. Its events include book signings, author talks and a monthly Book Lovers Club."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Shop",
+          "value": "SAL's Book Bar"
+        },
+        {
+          "label": "Location",
+          "value": "Matilda Art Gallery, Downie St."
+        },
+        {
+          "label": "Owner",
+          "value": "Rina Barone"
+        },
+        {
+          "label": "Source",
+          "value": "Downtown Stratford BIA, posted Nov. 3"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Downtown Stratford BIA",
+      "title": "Welcome SAL's Book Bar",
+      "url": "https://downtownstratford.ca/business-spotlight/welcome-sals-book-bar/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-03"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "richmond-hill-coons-parkette-temporary-closure-walkway-construction",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Coon's Parkette temporarily closed for walkway work in Richmond Hill",
+  "homeHeadline": "Coon's Parkette closed for walkway work",
+  "dek": "The City closed Coon's Parkette for walkway construction from Nov. 18 after a partial reopening, with Fern Valley and Lupine Crescent entrances fenced off.",
+  "summary": "Richmond Hill's Coon's Parkette is closed for walkway construction, with both Crescent entrances fenced until the work is complete.",
+  "tldr": [
+    "The City temporarily closed Coon's Parkette for walkway construction beginning Nov. 18.",
+    "Both the Fern Valley Crescent and Lupine Crescent entrances are fenced off.",
+    "The notice gives no reopening date; the entrances stay closed until work is complete."
+  ],
+  "whyItMatters": "Both crescent entrances are fenced, so access to the parkette is limited until the walkway work is finished.",
+  "whatsNext": "The entrances stay fenced until the walkway work is complete; the notice gives no reopening date.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-17",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Coon's Parkette closed for walkway work in Richmond Hill",
+  "seoDescription": "Richmond Hill closed Coon's Parkette for walkway construction from Nov. 18, with Fern Valley and Lupine Crescent entrances fenced until work is complete.",
+  "keyDates": [
+    {
+      "date": "2026-11-18",
+      "precision": "day",
+      "label": "Temporary closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill has temporarily closed Coon's Parkette for walkway construction. The closure began Wednesday, Nov. 18, after a partial reopening of the parkette, according to a City notice posted Nov. 17."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The Fern Valley Crescent and Lupine Crescent entrances are fenced off.",
+        "The entrances stay closed until the walkway work is complete.",
+        "The notice gives no reopening date.",
+        "Questions can go to access@richmondhill.ca or 905-771-8800."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Notice of Temporary Closure: Coons Parkette",
+      "url": "https://www.richmondhill.ca/news/posts/notice-of-temporary-closure-coons-parkette/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-17"
+    }
+  ]
+}

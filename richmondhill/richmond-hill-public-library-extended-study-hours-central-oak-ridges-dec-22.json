@@ -1,0 +1,75 @@
+{
+  "slug": "richmond-hill-public-library-extended-study-hours-central-oak-ridges-dec-22",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Extended study hours return at Richmond Hill's Central and Oak Ridges libraries",
+  "homeHeadline": "Library extended study hours run to Dec. 22",
+  "dek": "Central and Oak Ridges branches offer evening study hours from Nov. 25 to Dec. 22, with extended hours on Monday to Thursday and weekends and none on Fridays.",
+  "summary": "Richmond Hill Public Library's Central and Oak Ridges branches offer extended study hours from Nov. 25 to Dec. 22.",
+  "tldr": [
+    "Extended study hours run at the Central and Oak Ridges branches from Nov. 25 to Dec. 22.",
+    "Monday to Thursday hours run 9 p.m. to 12 a.m.; Saturday and Sunday hours run 5 p.m. to 9 p.m.",
+    "There are no extended hours on Fridays."
+  ],
+  "whyItMatters": "The extended hours are offered for students studying for exams this fall.",
+  "whatsNext": "The extended study hours end Dec. 22.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-16",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Richmond Hill library extended study hours run to Dec. 22",
+  "seoDescription": "Richmond Hill Public Library's Central and Oak Ridges branches offer extended study hours from Nov. 25 to Dec. 22, with no Friday hours.",
+  "keyDates": [
+    {
+      "date": "2026-11-25",
+      "precision": "day",
+      "label": "Extended study hours begin",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Extended study hours end",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Richmond Hill Public Library has extended study hours at its Central Branch and Oak Ridges Branch from Nov. 25 to Dec. 22. The library announced the hours in a notice posted Nov. 16, aimed at students studying for fall exams."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Monday to Thursday, 9 p.m. to 12 a.m.",
+        "Saturday and Sunday, 5 p.m. to 9 p.m.",
+        "No extended hours on Fridays.",
+        "Extended hours are offered only at the Central and Oak Ridges branches."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Richmond Hill Public Library",
+      "title": "Extended Study Hours at RHPL",
+      "url": "https://www.rhpl.ca/news-and-announcements/extended-study-hours-at-rhpl",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-16"
+    }
+  ]
+}
