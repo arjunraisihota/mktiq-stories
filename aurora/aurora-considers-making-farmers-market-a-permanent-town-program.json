@@ -1,0 +1,97 @@
+{
+  "slug": "aurora-considers-making-farmers-market-a-permanent-town-program",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (facts copied into typed fields and checked against the source by code; headline and text edited by a Claude model from those facts; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Aurora considers making farmers market a permanent town program",
+  "dek": "Town staff recommend turning the 2026 pilot into a permanent program from 2027. Committee of the Whole discusses it Dec. 8; nothing has been decided.",
+  "summary": "Town of Aurora staff recommend making the Aurora Farmers Market pilot a permanent Town program in 2027. Committee of the Whole considers the report on Tuesday, Dec. 8. No decision has been made.",
+  "tldr": [
+    "Staff report CMS26-020 recommends the 2026 farmers market pilot become a permanent Town program from 2027.",
+    "This is a staff recommendation, not a decision. Committee of the Whole considers it Tuesday, Dec. 8, at 7 p.m.",
+    "Meetings are open in person and by live stream; see aurora.ca/participation."
+  ],
+  "whyItMatters": "If approved, the market's operation and staffing would become a standing Town program rather than a one-year pilot.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-08",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Aurora farmers market permanent program proposed",
+  "seoDescription": "Aurora staff recommend making the farmers market pilot a permanent Town program in 2027. Committee of the Whole considers it Dec. 8; no decision yet.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Committee of the Whole meeting, 7 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "the-details"
+    },
+    {
+      "kind": "p",
+      "text": "Aurora's Committee of the Whole will consider a staff recommendation to make the Aurora Farmers Market a permanent program of the Town of Aurora, starting in 2027. The item is Report No. CMS26-020, Aurora Farmers Market Pilot Project, on the Dec. 8 agenda. It is a recommendation only; no decision has been made."
+    },
+    {
+      "kind": "p",
+      "text": "The pilot project was initiated in 2026 to support the operation and staffing of the market. The recommendation is that the report be received and that the pilot become a permanent Town program commencing in 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Committee of the Whole meets Tuesday, Dec. 8, from 7 p.m. in Council Chambers at Aurora Town Hall. The meeting is open in person and by live stream on the Town's YouTube channel; details are at aurora.ca/participation. CityIQ will update this article once the outcome is confirmed."
+    },
+    {
+      "kind": "section",
+      "heading": "What we don't know yet",
+      "id": "not-yet-known"
+    },
+    {
+      "kind": "p",
+      "text": "The staff report attached to the agenda was not available to CityIQ, so this article reflects only the agenda wording. Costs, staffing details and any schedule changes would be in that report. No decision has been made."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "CMS26-020, Aurora Farmers Market Pilot Project"
+        },
+        {
+          "label": "Recommendation",
+          "value": "Make the pilot a permanent Town program commencing in 2027"
+        },
+        {
+          "label": "Meeting",
+          "value": "Committee of the Whole, Tuesday, Dec. 8, 7 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Council Chambers, Aurora Town Hall, and live stream"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "CMS26-020 - Aurora Farmers Market Pilot Project",
+      "url": "https://pub-auroraon.escribemeetings.com/Meeting.aspx?Id=a45ffd9a-173f-4c54-b01a-c9260c2df60f&Agenda=Agenda&lang=English&Item=24&Tab=attachments",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}
