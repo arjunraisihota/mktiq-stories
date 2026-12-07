@@ -1,0 +1,109 @@
+{
+  "slug": "kitchener-fire-station-8-housing-development-19-storey-281-rental-units-approved",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KitchenerIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Kitchener approved Fire Station 8 and 19-storey, 281-unit rental tower on King Street East",
+  "homeHeadline": "Council approved Fire Station 8 and 281-unit rental tower",
+  "dek": "Kitchener Council approved the plan for a downtown fire station combined with a proposed 19-storey rental building at 450-470 King Street East. The City is investing up to $22.6 million and targets Station 8 opening in 2028.",
+  "summary": "Kitchener Council approved the plan for a downtown development combining Fire Station 8 with a proposed 19-storey, 281-unit rental building, with the station targeted to open in 2028.",
+  "tldr": [
+    "Council approved the plan at its last meeting before summer recess; the City announced it July 13.",
+    "The proposed 19-storey building has about 281 below-market and market-rate rental units, with Kitchener Housing Inc.",
+    "The City is investing up to $22.6 million; construction is expected to begin in spring 2027."
+  ],
+  "whyItMatters": "The City says the station would complete its planned eight-station model and add rental housing downtown.",
+  "whatsNext": "The City said in July that a building permit was anticipated in fall 2026 and construction is expected to begin in spring 2027; the project page does not report that the permit has been issued.",
+  "eventDate": "2026-07-13",
+  "topic": "housing",
+  "townWide": true,
+  "seoTitle": "Kitchener approved Fire Station 8 and 281-unit rental tower",
+  "seoDescription": "Kitchener Council approved the Fire Station 8 Housing Development at 450-470 King Street East: a new station and a proposed 19-storey, 281-unit rental building.",
+  "status": "approved",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Kitchener City Council approved the plan for the Fire Station 8 Housing Development, a downtown mixed-use project at 450-470 King Street East that combines a new fire station with purpose-built rental housing. The City announced the approval on July 13 and says Council acted at its last meeting before summer recess; the City's project page dates the approval to June 29. Council had approved a zoning by-law amendment for the site on June 1."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Housing",
+          "value": "Proposed 19 storeys, about 281 below-market and market-rate rental units (one- to three-bedroom)"
+        },
+        {
+          "label": "Partner",
+          "value": "Kitchener Housing Inc."
+        },
+        {
+          "label": "City investment",
+          "value": "Up to $22.6 million, supported by federal and provincial governments, the Housing Accelerator Fund and development charges; the City says no impact on taxpayers"
+        },
+        {
+          "label": "Fire Station 8",
+          "value": "Targeted to open in 2028"
+        },
+        {
+          "label": "Housing completion",
+          "value": "By 2030, subject to funding and program supports"
+        },
+        {
+          "label": "Construction",
+          "value": "Expected to begin in spring 2027"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says the station will improve emergency response times in the downtown core and complete its planned eight-station model. The project also includes public gathering spaces and an urban plaza."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The project moves into detailed design, permitting and financing for the housing. The City said in July that a building permit was anticipated in fall 2026. The project page does not say whether the permit has been issued."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Kitchener City Council Approves Fire Station 8 Housing Development",
+      "url": "https://www.kitchener.ca/news/posts/kitchener-city-council-approves-fire-station-8-housing-development/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-13"
+    },
+    {
+      "publisher": "City of Kitchener",
+      "title": "City of Kitchener directs first water allocation to affordable housing and priority community projects",
+      "url": "https://www.kitchener.ca/news/posts/city-of-kitchener-directs-first-water-allocation-to-affordable-housing-and-priority-community-projects/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-21"
+    },
+    {
+      "publisher": "City of Kitchener",
+      "title": "Downtown fire station and residential development",
+      "url": "https://www.kitchener.ca/strategic-plans-and-projects/projects/downtown-fire-station-and-residential-development/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

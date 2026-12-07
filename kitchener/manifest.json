@@ -1,15 +1,80 @@
 {
- "version": "2026-12-07T14:42:49.643Z",
+ "version": "2026-12-07T16:17:16.113Z",
  "stories": [
+  {
+   "slug": "kitchener-878-frederick-street-kw-habilitation-18-supportive-affordable-homes-open",
+   "v": "a6fb92de8d",
+   "d": "2026-12-01"
+  },
+  {
+   "slug": "kitchener-build-now-holborn-court-river-road-east-ottawa-street-habitat-60-homes",
+   "v": "d4926f4ef1",
+   "d": "2026-07-02"
+  },
+  {
+   "slug": "kitchener-business-heritage-awards-nominations-open-until-march-1-2027",
+   "v": "a4b3dcb9b6",
+   "d": "2026-11-12"
+  },
+  {
+   "slug": "kitchener-christkindl-market-30th-anniversary-city-hall-december-3-13",
+   "v": "e9f1f7643d",
+   "d": "2026-11-27"
+  },
+  {
+   "slug": "kitchener-city-council-2026-2030-sworn-in-election-turnout-22-17-per-cent",
+   "v": "f2a573c715",
+   "d": "2026-11-24"
+  },
+  {
+   "slug": "kitchener-committee-of-adjustment-december-8-breckwood-place-joseph-street-st-leger-street",
+   "v": "4c19c939c8",
+   "d": "2026-11-20"
+  },
   {
    "slug": "kitchener-community-grant-tier-2-applications-open-until-december-17-2026",
    "v": "22aebbd0f5",
    "d": "2026-12-02"
   },
   {
+   "slug": "kitchener-cowan-recreation-centre-rbj-schlegel-park-opens-net-zero-glass-floor",
+   "v": "8a39fa4e8b",
+   "d": "2026-11-14"
+  },
+  {
    "slug": "kitchener-fire-gas-leak-queens-boulevard-fischer-hallman-house-fire-december",
    "v": "c8d599cf03",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "kitchener-fire-station-8-housing-development-19-storey-281-rental-units-approved",
+   "v": "99abe312e1",
+   "d": "2026-07-13"
+  },
+  {
+   "slug": "kitchener-first-water-allocation-11-43-litres-per-second-affordable-housing-priority-projects",
+   "v": "2d17ec498a",
+   "d": "2026-07-21"
+  },
+  {
+   "slug": "kitchener-market-fire-recovery-remediation-interim-market-vendor-rent-reduction",
+   "v": "bf2967aa17",
+   "d": "2026-10-08"
+  },
+  {
+   "slug": "kitchener-meadowlane-park-stormwater-pond-reopens-forest-heights-dmaf-building-faster-fund",
+   "v": "69a650cfd9",
+   "d": "2026-10-01"
+  },
+  {
+   "slug": "kitchener-mill-courtland-community-centre-reopens-5-32-million-expansion",
+   "v": "e36ce0093a",
+   "d": "2026-10-01"
+  },
+  {
+   "slug": "kitchener-plan-to-support-local-and-protect-jobs-tariff-trade-task-force",
+   "v": "6c355bae64",
+   "d": "2026-09-28"
   },
   {
    "slug": "kitchener-police-charge-29-year-old-man-manslaughter-december-2-shooting",
@@ -27,6 +92,21 @@
    "d": "2026-12-05"
   },
   {
+   "slug": "kitchener-utilities-natural-gas-supply-rate-decrease-october-1-2026",
+   "v": "944348227e",
+   "d": "2026-09-24"
+  },
+  {
+   "slug": "kitchener-victoria-hills-community-centre-closed-dec-14-jan-3-grand-river-recreation-centre-dec-21",
+   "v": "c2481eec6a",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "kitchener-victoria-park-master-plan-approved-32-recommendations-playground-basketball-court",
+   "v": "fe5d2eea6a",
+   "d": "2026-07-02"
+  },
+  {
    "slug": "kitchener-wcdsb-west-kitchener-waterloo-boundary-review-holy-rosary-st-paul-open-house-january-21-2027",
    "v": "264ace9911",
    "d": "2026-12-01"
@@ -35,6 +115,16 @@
    "slug": "kitchener-winter-skating-city-hall-rink-overnight-parking-snow-rules",
    "v": "8f781c0487",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "kw-titans-join-canadian-elite-basketball-league-kitchener-the-aud",
+   "v": "8ea36461be",
+   "d": "2026-12-01"
+  },
+  {
+   "slug": "waterloo-region-high-performance-development-standards-pilot-program-kitchener-developers",
+   "v": "4b5bab9f68",
+   "d": "2026-11-06"
   }
  ],
  "removed": []

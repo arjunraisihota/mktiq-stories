@@ -1,0 +1,99 @@
+{
+  "slug": "peterborough-snow-clearing-2026-27-1028-km-roads-428-km-sidewalks",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PeterboroughIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Peterborough snow crews cover 1,028 km of roads and 428 km of sidewalks this winter",
+  "homeHeadline": "Peterborough snow crews ready: roads, sidewalks and trails",
+  "dek": "The City says Public Works crews are available around the clock under a priority route system, with plow trucks, sidewalk plows and service for 650 bus stops and 29 municipal parking lots.",
+  "summary": "Peterborough's winter maintenance plan covers 1,028 kilometres of roads, 428 kilometres of sidewalks and 650 bus stops, with crews on call around the clock.",
+  "tldr": [
+    "Crews maintain 1,028 km of roads with 18 plow trucks and 428 km of sidewalks with 10 sidewalk plows.",
+    "Winter service also covers 44 km of trails, 650 bus stops and 29 municipal parking lots.",
+    "A priority route system follows provincial minimum maintenance standards, with transit routes and routes to the hospital prioritized."
+  ],
+  "whyItMatters": "The City's winter rules include an overnight parking ban from Dec. 1 to April 1 and a ban on parking during snow clearing.",
+  "topic": "neighbourhoods",
+  "seoTitle": "Peterborough snow crews cover 1,028 km of roads and 428 km of sid",
+  "seoDescription": "The City says Public Works crews are available around the clock under a priority route system, with plow trucks, sidewalk plows and service for 650 bus stops an",
+  "eventDate": "2026-11-23",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Peterborough said on Nov. 23 that snow-clearing crews are ready for the 2026-27 winter season, although temperatures have been milder than usual this fall. Public Works crews are available 24 hours a day, seven days a week to monitor conditions and carry out winter maintenance in line with provincial standards."
+    },
+    {
+      "kind": "section",
+      "heading": "What the City maintains",
+      "id": "what-the-city-maintains"
+    },
+    {
+      "kind": "facts",
+      "caption": "Winter service",
+      "rows": [
+        {
+          "label": "Roads",
+          "value": "1,028 km, with 18 plow trucks, 2 graders, 7 loaders and backhoes, and 4 light sanding units"
+        },
+        {
+          "label": "Sidewalks",
+          "value": "428 km, with 10 sidewalk plows"
+        },
+        {
+          "label": "Trails and bus stops",
+          "value": "44 km of trails and 650 bus stops"
+        },
+        {
+          "label": "Parking lots",
+          "value": "29 municipal parking lots"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Priority routes",
+      "id": "priority-routes"
+    },
+    {
+      "kind": "p",
+      "text": "Operations use a priority route system aligned with the Municipal Act, 2001 and Ontario Regulation 239/02, the minimum maintenance standards for municipal highways. Roads are classified by factors such as traffic volume and speed limit. The City says its priorities also consider transit service, and access to the hospital and other high-volume corridors gets priority. Once priority routes are addressed, crews move to residential and local streets. Sidewalk clearing typically takes about 48 hours after snowfall ends and may take longer in heavy or prolonged snowfall."
+    },
+    {
+      "kind": "section",
+      "heading": "Winter parking rules",
+      "id": "winter-parking-rules"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "From Dec. 1 to April 1, parking is prohibited on all city streets from 2 a.m. to 6 a.m. The penalty is $35.",
+        "During a snowstorm, while snow-clearing is under way, no parking or stopping is permitted on any city street. The penalty is $80 and vehicles may be towed.",
+        "Overnight parking is free at all municipal parking lots, including the King Street Parkade, 202 King St., and the Simcoe Parking Garage, 190 Simcoe St."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Residents can follow plowing activity on the City's interactive snowplow map at peterborough.ca/snow."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Snow-Clearing Crews Ready for 2026-2027 Winter Season",
+      "url": "https://www.peterborough.ca/news/posts/snow-clearing-crews-ready-for-2026-2027-winter-season/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-23"
+    }
+  ]
+}

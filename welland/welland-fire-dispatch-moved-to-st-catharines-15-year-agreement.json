@@ -1,0 +1,68 @@
+{
+  "headline": "Welland fire dispatch to move to St. Catharines under 15-year deal, City said in July",
+  "homeHeadline": "Welland fire dispatch handled by St. Catharines",
+  "dek": "The City said in July that Welland Fire and Emergency Services would move its fire dispatch on July 15 to a Next Generation 911 communications centre run by the City of St. Catharines under a 15-year agreement. Residents still call 911.",
+  "summary": "Welland said in July that fire dispatch would move to the City of St. Catharines on July 15 under a 15-year agreement; the City says how residents call for help has not changed.",
+  "tldr": [
+    "The City said fire dispatch would move to St. Catharines on July 15 under a 15-year agreement.",
+    "The centre is Next Generation 911 compliant and improves coordination with neighbouring fire departments.",
+    "Residents still call 911; fire response itself is unchanged, the City says."
+  ],
+  "whyItMatters": "Fire dispatchers take emergency calls and coordinate responses, so the change affects how Welland fire crews are sent, though the City says residents will not see a difference.",
+  "eventDate": "2026-07-10",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Welland fire dispatch moves to St. Catharines, July 15",
+  "seoDescription": "Welland Fire and Emergency Services moved its dispatch to St. Catharines on July 15 under a 15-year agreement. Residents still call 911.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Welland said on July 10 that Welland Fire and Emergency Services would move its fire dispatch to the City of St. Catharines on July 15. The City describes the new 15-year agreement as connecting Welland with a modern, Next Generation 911 (NG-911) compliant communications centre."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Fire dispatchers receive emergency calls, communicate with firefighters and coordinate responses.",
+        "The City says the agreement improves coordination with neighbouring fire departments across Niagara and adds enhanced notification capabilities and integrated communications technology.",
+        "Staff and St. Catharines prepared for several months through system configuration, planning, training, testing and interoperability exercises."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What residents should know",
+      "id": "what-residents-should-know"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the transition happens behind the scenes. Anyone needing fire or emergency help should continue to call 911, and the way Welland Fire and Emergency Services responds is not changing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "Fire dispatch transition strengthens emergency communications for Welland",
+      "url": "https://www.welland.ca/news/posts/fire-dispatch-transition-strengthens-emergency-communications-for-welland/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-10"
+    }
+  ],
+  "slug": "welland-fire-dispatch-moved-to-st-catharines-15-year-agreement",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WellandIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

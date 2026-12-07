@@ -1,0 +1,63 @@
+{
+  "slug": "st-catharines-service-request-portal-report-an-issue-online",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "St. Catharines launches online Service Request Portal to report and track issues",
+  "homeHeadline": "New online portal to report and track City issues",
+  "dek": "The City said on Oct. 5 that its Service Request Portal at stcatharines.ca/reportanissue replaces the Report an Issue form and lets residents track requests. Urgent road, water and sewer matters still go by phone.",
+  "summary": "St. Catharines replaced its Report an Issue form with a Service Request Portal that lets residents file and track non-urgent requests about roads, parks, trees, signs and property standards.",
+  "tldr": [
+    "The portal is at stcatharines.ca/reportanissue and is available 24 hours a day for non-urgent requests.",
+    "It replaces the City's previous Report an Issue form and lets residents track the progress of a request.",
+    "Urgent roads, water or sewer matters should be reported by phone to Citizens First at 905-688-5600."
+  ],
+  "whyItMatters": "Residents get one place to report problems and see where a request stands.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-10-05",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "New online portal to report and track City issues",
+  "seoDescription": "The portal at stcatharines.ca/reportanissue replaces the Report an Issue form and lets residents track their requests. Urgent road, water and sewer matters stil",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines launched a new Service Request Portal on Oct. 5. It replaces the existing Report an Issue online form and guides users through the details needed for each request, including roads, parks, trees, signs and property standards. Residents can track the progress of their submission."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Address: stcatharines.ca/reportanissue; open 24 hours a day for non-urgent requests.",
+        "Phone: Citizens First at 905-688-5600 remains available, and City Hall is open for help.",
+        "Urgent matters: roads, water or sewers should still be reported by phone."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The portal is tied to Cityworks, a system the City introduced earlier this year to manage service requests, work orders and assets. Requests submitted online flow directly into it."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "City launches new Service Request Portal to help residents report and track issues online",
+      "url": "https://www.stcatharines.ca/news/posts/city-launches-new-service-request-portal-to-help-residents-report-and-track-issues-online/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-05"
+    }
+  ]
+}

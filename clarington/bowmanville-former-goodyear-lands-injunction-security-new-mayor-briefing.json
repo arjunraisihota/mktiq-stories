@@ -1,0 +1,95 @@
+{
+  "slug": "bowmanville-former-goodyear-lands-injunction-security-new-mayor-briefing",
+  "review": {
+    "status": "approved",
+    "by": "ClaringtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "ClaringtonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false,
+  "headline": "Goodyear lands: Clarington sought injunction in August; new mayor wants briefing",
+  "homeHeadline": "Former Goodyear lands: injunction sought in August",
+  "dek": "The Municipality said in August it arranged 24-hour security and was proceeding with an urgent injunction to make the Bowmanville site safe. No outcome has been posted; on Nov. 23 the new mayor said he had asked for a briefing.",
+  "summary": "Clarington arranged 24-hour security at the former Goodyear plant in August and said it was seeking a court injunction; no outcome has been posted, and Mayor Dingwall has requested a briefing.",
+  "tldr": [
+    "On Aug. 11 Clarington said it arranged 24-hour security at the site after the owner did not comply with an order, and would seek its costs.",
+    "The Municipality said it was proceeding with an urgent injunction to let it do what is needed to make the property safe, including demolition. No outcome has been posted.",
+    "On Nov. 23 Mayor Tom Dingwall said he requested an immediate briefing on orders, enforcement, legal proceedings and environmental concerns."
+  ],
+  "whyItMatters": "The privately owned 15.5-hectare site south of downtown Bowmanville is the subject of municipal safety and enforcement orders, and the new mayor says it has long symbolized residents' frustration.",
+  "whatsNext": "The Municipality said in August it would post updates as information became available; none on the injunction has appeared on its news page as of Dec. 7. Mayor Dingwall said he will use every lawful authority and work with the Province.",
+  "topic": "development",
+  "seoTitle": "Goodyear lands: Clarington sought injunction over unsafe plant; n",
+  "seoDescription": "The Municipality said in August it arranged 24-hour security and was seeking an urgent injunction to make the Bowmanville site safe. In November, the new mayor ",
+  "eventDate": "2026-08-11",
+  "keyDates": [
+    {
+      "date": "2026-08-11",
+      "precision": "day",
+      "label": "24-hour security in place at the site",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Where things stand",
+      "id": "where-things-stand"
+    },
+    {
+      "kind": "p",
+      "text": "The Municipality of Clarington said on Aug. 11 that it was taking additional action at the former Goodyear lands in Bowmanville after the property owner's continued non-compliance with municipal orders. It said the main building had been declared unsafe and ordered demolished, and that the owner has appealed the order to the Ontario Superior Court of Justice."
+    },
+    {
+      "kind": "p",
+      "text": "A structural engineer retained by the Municipality's outside counsel visited on Aug. 4 with enforcement staff, and the Municipality said the assessment confirmed significant safety concerns, including deteriorating building conditions, unsecured areas, hidden hazards and evidence of unauthorized access and unlawful work. The owner was ordered to post 24-hour security by Aug. 9. When that did not happen, the Municipality arranged security, active as of Aug. 11, and said it would seek to recover the cost through the court process."
+    },
+    {
+      "kind": "p",
+      "text": "The Municipality also said it was proceeding with an urgent court injunction to authorize it to do all things necessary to make the property safe, including demolition, and to recover that cost from the owner. It said it would provide updates as new information became available. As of Dec. 7, its news page shows no later update on the injunction, and the sources do not say whether a court granted it."
+    },
+    {
+      "kind": "section",
+      "heading": "Background",
+      "id": "background"
+    },
+    {
+      "kind": "p",
+      "text": "The 15.5-hectare brownfield site, just south of downtown Bowmanville, held the Goodyear plant that operated for nearly a century and closed in 2016. In a June 30 update the Municipality said charges laid in 2023 over a Fire Code inspection order were dismissed after a 2024 trial, a demolition permit was issued for the main building in February 2025, and an Order to Remedy an Unsafe Building was issued in October 2025 after a fire. The Municipality has said the Ministry of the Environment, Conservation and Parks regulates environmental requirements for redevelopment."
+    },
+    {
+      "kind": "section",
+      "heading": "New mayor's request",
+      "id": "new-mayor-s-request"
+    },
+    {
+      "kind": "p",
+      "text": "In his Nov. 23 inaugural address, Mayor Tom Dingwall said the site has long symbolized residents' frustration. He said he had requested an immediate briefing and will use every lawful authority and work with the Province, including the environment minister, to pursue a resolution. He said the property must be made safe and environmental obligations met."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Clarington",
+      "title": "Clarington taking additional action to address urgent safety concerns at former Goodyear lands",
+      "url": "https://www.clarington.net/news/posts/clarington-taking-additional-action-to-address-urgent-safety-concerns-at-former-goodyear-lands/",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-11"
+    },
+    {
+      "publisher": "Municipality of Clarington",
+      "title": "Update on the former Goodyear lands in Bowmanville",
+      "url": "https://www.clarington.net/news/posts/update-on-the-former-goodyear-lands-in-bowmanville/",
+      "retrieved": "2026-12-07",
+      "published": "2026-06-30"
+    },
+    {
+      "publisher": "Municipality of Clarington",
+      "title": "Mayor Tom Dingwall's Inaugural Address",
+      "url": "https://www.clarington.net/news/posts/mayor-tom-dingwalls-inaugural-address/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-24"
+    }
+  ]
+}

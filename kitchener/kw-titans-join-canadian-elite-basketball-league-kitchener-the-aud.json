@@ -1,0 +1,93 @@
+{
+  "slug": "kw-titans-join-canadian-elite-basketball-league-kitchener-the-aud",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KitchenerIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "KW Titans join the Canadian Elite Basketball League; season tickets go on sale Dec. 8",
+  "homeHeadline": "KW Titans join CEBL, bringing pro basketball to Kitchener",
+  "dek": "The City welcomed the move Dec. 1. The Titans plan to announce the inaugural schedule and ticket details in coming weeks, with single-game tickets set for March 1, 2027.",
+  "summary": "The KW Titans have joined the Canadian Elite Basketball League, the City of Kitchener said Dec. 1; season-ticket sales start Dec. 8 and single-game tickets March 1, 2027.",
+  "tldr": [
+    "The City of Kitchener congratulated the KW Titans on joining the CEBL on Dec. 1.",
+    "Season ticket renewals and new sales start Dec. 8; group sales Jan. 4, 2027; single-game tickets March 1, 2027.",
+    "The inaugural schedule and ticket information will be announced by the Titans in coming weeks."
+  ],
+  "whyItMatters": "The City says the move brings the league to Waterloo Region; Mayor Berry Vrbanovic said he looks forward to welcoming fans to The Aud.",
+  "whatsNext": "The Titans are to announce ticket information and the inaugural CEBL schedule in the coming weeks.",
+  "eventDate": "2026-12-01",
+  "topic": "business",
+  "townWide": true,
+  "seoTitle": "KW Titans join the Canadian Elite Basketball League; season ticke",
+  "seoDescription": "The City welcomed the move Dec. 1. The Titans plan to announce the inaugural schedule and ticket details in coming weeks, with single-game tickets set for March",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Season ticket renewals and new sales start",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-01",
+      "precision": "day",
+      "label": "Single-game tickets on sale",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kitchener said on Dec. 1 that it congratulates the KW Titans on joining the Canadian Elite Basketball League (CEBL), which it says brings the league to Waterloo Region. As CEBL members the Titans will compete against teams from across the country."
+    },
+    {
+      "kind": "section",
+      "heading": "Key dates",
+      "id": "key-dates"
+    },
+    {
+      "kind": "facts",
+      "caption": "Per the City; dates and details subject to change",
+      "rows": [
+        {
+          "label": "Dec. 8, 2026",
+          "value": "Season ticket holder renewals and new season ticket sales start; Holiday Flex Pass available"
+        },
+        {
+          "label": "Jan. 4, 2027",
+          "value": "Group sales launch"
+        },
+        {
+          "label": "March 1, 2027",
+          "value": "Single-game tickets on sale; flex tickets redeemable"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Titans will announce ticket information and the team’s inaugural CEBL schedule in the coming weeks. The City’s statement says fans will be welcomed at The Aud but does not confirm a home schedule. Details come from the Titans’ website and social media channels."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Titans join the Canadian Elite Basketball League, bringing professional basketball to Kitchener",
+      "url": "https://www.kitchener.ca/news/posts/titans-join-the-canadian-elite-basketball-league-bringing-professional-basketball-to-kitchener/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-01"
+    }
+  ]
+}

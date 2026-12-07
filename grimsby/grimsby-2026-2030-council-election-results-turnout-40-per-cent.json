@@ -1,0 +1,119 @@
+{
+  "headline": "Grimsby election: 40.3% turnout; Mayor Jeff Jordan and council sworn in Nov. 23",
+  "homeHeadline": "Grimsby 2026-2030 council: 40.3% turnout, Jordan elected mayor",
+  "dek": "The Town certified results on Oct. 28: 10,786 votes were cast, up from 9,003 in 2022. Council members took their oaths on Nov. 23, and the Town named Grimsby's school board trustees.",
+  "summary": "Grimsby's 2026 election drew 10,786 votes, a turnout of 40.33 per cent; the 2026-2030 Council was sworn in on Nov. 23.",
+  "tldr": [
+    "Turnout was 40.33 per cent (10,786 votes) versus 37.6 per cent (9,003 votes) in 2022.",
+    "Mayor Jeff Jordan and eight ward councillors were elected; members of Council took their oaths on Nov. 23.",
+    "Deb Pearce (DSBN) and Lynn Dudok (Niagara Catholic) were elected trustees."
+  ],
+  "whyItMatters": "Council will set Grimsby's 2027 budget and direct work on projects including Downtown Reimagined and the new Official Plan.",
+  "eventDate": "2026-10-28",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Grimsby 2026 election results, turnout and new council",
+  "seoDescription": "Grimsby's 2026 election drew 40.33 per cent turnout. See the Mayor, eight councillors and school board trustees sworn in on Nov. 23.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby said on Oct. 28 that its 2026 municipal and school board election results had been certified by the Town Clerk and are official. The Town reported 10,786 votes cast, a turnout of 40.33 per cent, up from 9,003 votes and 37.6 per cent in 2022."
+    },
+    {
+      "kind": "section",
+      "heading": "Your council, 2026-2030",
+      "id": "your-council,-2026-2030"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Mayor: Jeff Jordan",
+        "Ward 1: George Bodnar and Margot Smeenk",
+        "Ward 2: Don Howe and Lianne Vardy",
+        "Ward 3: Jacob Baradziej and Jennifer Korstanje",
+        "Ward 4: Nick DiFlavio and Reg Freake"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Council members took their Oaths of Elected Office at the inaugural meeting on Nov. 23 at Town Hall."
+    },
+    {
+      "kind": "section",
+      "heading": "Turnout and trustees",
+      "id": "turnout-and-trustees"
+    },
+    {
+      "kind": "facts",
+      "caption": "Votes cast by ward",
+      "rows": [
+        {
+          "label": "Ward 1",
+          "value": "2,877 (42.5%)"
+        },
+        {
+          "label": "Ward 2",
+          "value": "3,419 (44.6%)"
+        },
+        {
+          "label": "Ward 3",
+          "value": "3,145 (42.9%)"
+        },
+        {
+          "label": "Ward 4",
+          "value": "1,345 (27%)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Deb Pearce was elected District School Board of Niagara trustee for Grimsby and Lincoln, and Lynn Dudok was elected Niagara Catholic District School Board trustee for Grimsby, Lincoln and West Lincoln. DSBN's board elected a chair and vice-chair on Nov. 17."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Town is recruiting residents for committees and boards for the 2026-2030 term; details are in a separate Town notice. The official signed summary is at grimsby.ca/town-hall/elections."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Town of Grimsby Certifies 2026 Municipal Election Results",
+      "url": "https://www.grimsby.ca/news/post/town-of-grimsby-certifies-2026-municipal-election-results/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-28"
+    },
+    {
+      "publisher": "Town of Grimsby",
+      "title": "A New Chapter Begins: Grimsby Welcomes its 2026-2030 Council",
+      "url": "https://www.grimsby.ca/news/post/a-new-chapter-begins-grimsby-welcomes-its-2026-2030-council/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-24"
+    },
+    {
+      "publisher": "District School Board of Niagara",
+      "title": "DSBN Welcomes New Board of Trustees and Elects Chair & Vice-Chair",
+      "url": "https://www.dsbn.org/media-releases/2026/11/18/dsbn-welcomes-new-board-of-trustees-and-elects-chair-vice-chair/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-18"
+    }
+  ],
+  "slug": "grimsby-2026-2030-council-election-results-turnout-40-per-cent",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "GrimsbyIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

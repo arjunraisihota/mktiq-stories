@@ -1,0 +1,92 @@
+{
+  "slug": "midland-security-patrol-pilot-little-lake-park-downtown",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Midland downtown security patrol pilot runs to Dec. 31; park patrols set to end Oct. 15",
+  "homeHeadline": "Midland downtown security patrol pilot runs to Dec. 31",
+  "dek": "Council approved the private security pilot on June 24, with up to $50,000 for Little Lake Park patrols and $50,000 for downtown. The Town's page says downtown patrols run weekdays through Dec. 31.",
+  "summary": "Midland's private security patrol pilot has downtown patrols weekdays through Dec. 31; Little Lake Park overnight patrols were scheduled to run through Oct. 15.",
+  "tldr": [
+    "Downtown patrols run Monday to Friday, 9 a.m. to 5 p.m., through Dec. 31, 2026, in the area bounded by Bayshore Drive, Midland Avenue, Yonge Street and First Street.",
+    "Overnight Little Lake Park patrols (10 p.m. to 5 a.m.) were scheduled to run through Oct. 15.",
+    "Council approved up to $50,000 for the park patrols and $50,000 for downtown on June 24."
+  ],
+  "whyItMatters": "The Town cited vandalism and damage to public infrastructure, which it said disrupts use of public spaces and adds costs.",
+  "whatsNext": "Staff will monitor the pilot and report back to Council with findings and recommendations.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-07-21",
+  "author": "MidlandIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland security patrol pilot: downtown runs to Dec. 31",
+  "seoDescription": "Midland's private security patrol pilot has downtown patrols weekdays through Dec. 31. Little Lake Park patrols were scheduled through Oct. 15.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Midland said on July 21 that it had finalized agreements for private security services under a pilot program approved by Council on June 24, 2026. The Town's Community Safety page now gives the schedule: a dedicated downtown patrol runs Monday through Friday, 9 a.m. to 5 p.m., through Dec. 31, 2026. Overnight patrols in Little Lake Park were set for 10 p.m. to 5 a.m. seven days a week through Oct. 15, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "Pilot details",
+      "rows": [
+        {
+          "label": "Downtown",
+          "value": "Mon.-Fri., 9 a.m.-5 p.m., through Dec. 31, 2026; Bayshore Drive, Midland Avenue, Yonge Street and First Street"
+        },
+        {
+          "label": "Little Lake Park",
+          "value": "Overnight, 10 p.m.-5 a.m., scheduled through Oct. 15, 2026"
+        },
+        {
+          "label": "Funding",
+          "value": "Up to $50,000 for park patrols; $50,000 for downtown (approved June 24)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Security personnel provide a visible presence, patrol designated areas, document incidents and report concerns to the appropriate authorities. The Town says the program complements existing enforcement and emergency services and does not replace police. The Town cited vandalism and damage to public infrastructure."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Council directed that the pilot be evaluated for its effectiveness in deterring vandalism and unlawful activity, protecting municipal assets and reducing damage costs. Staff will monitor it and report back to Council with findings and recommendations. More information is at midland.ca/CommunitySafety."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Town of Midland implements Security Patrol Pilot Program",
+      "url": "https://www.midland.ca/news-notices/posts/town-of-midland-implements-security-patrol-pilot-program/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-21"
+    },
+    {
+      "publisher": "Town of Midland",
+      "title": "Community Safety",
+      "url": "https://www.midland.ca/CommunitySafety",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Downtown security patrol pilot scheduled to end",
+      "kind": "milestone"
+    }
+  ]
+}

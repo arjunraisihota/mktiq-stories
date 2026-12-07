@@ -1,0 +1,79 @@
+{
+  "headline": "Welland's Virtual City Hall and new city app: tax and water accounts online",
+  "homeHeadline": "Welland Virtual City Hall and app: tax and water accounts online",
+  "dek": "The City said in July that property owners can view tax and water accounts and pay by credit card online through Virtual City Hall. A separate city app, announced in June, covers news, agendas, recreation registration and alerts.",
+  "summary": "Welland launched Virtual City Hall in July for tax and water accounts and a city app in June for services, agendas and alerts.",
+  "tldr": [
+    "Virtual City Hall lets property owners check tax and water accounts and pay by credit card for the first time.",
+    "E-billing users get free printable bills and no paper bills by mail.",
+    "The City app, on the App Store and Google Play, adds agendas, recreation registration and alerts."
+  ],
+  "whyItMatters": "Both tools give 24-hour access to account balances, billing history and city information.",
+  "eventDate": "2026-07-02",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Welland Virtual City Hall and city app: what they do",
+  "seoDescription": "Welland's Virtual City Hall gives online tax and water accounts and credit card payment; the City app adds agendas, recreation registration and alerts.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Welland has launched two digital services. Virtual City Hall, announced July 2, is a secure online platform for tax and water accounts. The City app, announced June 24, brings City services and information into one mobile app."
+    },
+    {
+      "kind": "section",
+      "heading": "Virtual City Hall",
+      "id": "virtual-city-hall"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Property owners can review balances, billing and payment history and pay bills online by credit card for the first time.",
+        "Users who enrol in e-billing can download and print bills at no cost and no longer receive paper bills by mail.",
+        "To register, owners need an email address, their tax roll or water account number, and the account holder name exactly as on their bill. Registration is at vch.welland.ca."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "City app",
+      "id": "city-app"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Features listed by the City include City news, community events, Council agendas and minutes, recreation program registration, parks, trails and facilities information, building permit search through CityView, parking information, jobs and forms.",
+        "A notification system sends updates on service disruptions and other alerts, and residents can send feedback in the app.",
+        "The app is available from the Apple App Store and Google Play."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "New Virtual City Hall expands online services for residents",
+      "url": "https://www.welland.ca/news/posts/new-virtual-city-hall-expands-online-services-for-residents/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-02"
+    },
+    {
+      "publisher": "City of Welland",
+      "title": "City of Welland launches new app to put City services at residents' fingertips",
+      "url": "https://www.welland.ca/news/posts/city-of-welland-launches-new-app-to-put-city-services-at-residents-fingertips/",
+      "retrieved": "2026-12-07",
+      "published": "2026-06-24"
+    }
+  ],
+  "slug": "welland-virtual-city-hall-and-city-app-online-tax-water-accounts",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WellandIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

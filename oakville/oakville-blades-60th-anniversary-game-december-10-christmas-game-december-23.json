@@ -1,0 +1,107 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "slug": "oakville-blades-60th-anniversary-game-december-10-christmas-game-december-23",
+  "headline": "Oakville Blades mark 60 years with anniversary game Dec. 10",
+  "homeHeadline": "Blades host 60th anniversary game Dec. 10",
+  "dek": "The junior hockey club hosts the Pickering Panthers at Sixteen Mile Sports Complex on Dec. 10, with a pre-game alumni ceremony. A Christmas game against the Toronto Warriors is Dec. 23.",
+  "summary": "The Oakville Blades host their 60th anniversary game Dec. 10 at Sixteen Mile Sports Complex, and a Christmas game with a postgame skate Dec. 23.",
+  "tldr": [
+    "The Blades host the Pickering Panthers on Thursday, Dec. 10, at 7 p.m. at Sixteen Mile Sports Complex, 3070 Neyagawa Blvd.",
+    "A pre-game ceremony will honour Blades alumni.",
+    "The Christmas game against the Toronto Warriors is Wednesday, Dec. 23, at 1 p.m., followed by a postgame skate."
+  ],
+  "whyItMatters": "The club says the anniversary game marks 60 years of junior hockey in Oakville.",
+  "whatsNext": "The anniversary game is Dec. 10 at 7 p.m.; the Christmas game is Dec. 23 at 1 p.m.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-04",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Blades 60th anniversary game, Dec. 10",
+  "seoDescription": "The Oakville Blades host the Pickering Panthers Dec. 10 for their 60th anniversary game, then the Toronto Warriors Dec. 23 for the Christmas game.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Blades 60th anniversary game vs. Pickering Panthers, 7 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Blades Christmas game vs. Toronto Warriors, 1 p.m., with postgame skate",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Oakville Blades are marking 60 years of junior hockey in Oakville with an anniversary game on Thursday, Dec. 10. The Blades host the Pickering Panthers at Sixteen Mile Sports Complex, 3070 Neyagawa Blvd. Puck drop is at 7 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The club said in a Nov. 4 post that the night includes a pre-game ceremony honouring Blades alumni. Anyone who has played for, coached or worked with the Blades can email agm@oakvilleblades.ca to be recognized."
+    },
+    {
+      "kind": "section",
+      "heading": "Christmas game",
+      "id": "christmas-game"
+    },
+    {
+      "kind": "p",
+      "text": "The Blades' annual Christmas game is Wednesday, Dec. 23, at 1 p.m. against the Toronto Warriors at Sixteen Mile Sports Complex. The club said in a Nov. 6 post that fans can bring skates for a postgame skate with the players."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "60th anniversary game",
+          "value": "Thursday, Dec. 10, 7 p.m., vs. Pickering Panthers"
+        },
+        {
+          "label": "Anniversary game tickets",
+          "value": "Adult $10 online, $15 at the door; youth and senior $5 online, $10 at the door"
+        },
+        {
+          "label": "Seating",
+          "value": "First come, first served"
+        },
+        {
+          "label": "Christmas game",
+          "value": "Wednesday, Dec. 23, 1 p.m., vs. Toronto Warriors, with postgame skate"
+        },
+        {
+          "label": "Venue",
+          "value": "Sixteen Mile Sports Complex, 3070 Neyagawa Blvd."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Blades",
+      "title": "60th Anniversary Game",
+      "url": "https://www.oakvilleblades.ca/60th-anniversary-game",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-04"
+    },
+    {
+      "publisher": "Oakville Blades",
+      "title": "Blades Christmas Game",
+      "url": "https://www.oakvilleblades.ca/blades-christmas-game",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-06"
+    }
+  ]
+}

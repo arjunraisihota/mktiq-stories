@@ -1,0 +1,92 @@
+{
+  "headline": "Welland Winter Lights Display Tour runs Dec. 3 to 17; vote for People's Choice",
+  "homeHeadline": "Welland Winter Lights Display Tour runs Dec. 3 to 17",
+  "dek": "The City's self-guided tour of decorated homes and businesses is under way. A digital map on Engage Welland lets visitors plan a route and vote in the People's Choice Award until Dec. 17.",
+  "summary": "Welland's self-guided Winter Lights Display Tour runs Dec. 3 to 17, with a digital map and People's Choice voting open until Dec. 17.",
+  "tldr": [
+    "Self-guided tour of participating homes and businesses runs Dec. 3 to 17.",
+    "A digital map on Engage Welland shows locations and hosts the vote.",
+    "People's Choice voting closes Dec. 17; winners are announced Dec. 18."
+  ],
+  "whyItMatters": "The tour is self-guided, and applications to take part closed Nov. 27.",
+  "whatsNext": "Winners will be announced Dec. 18 through the City's Facebook page and Engage Welland.",
+  "eventDate": "2026-11-16",
+  "topic": "neighbourhoods",
+  "townWide": true,
+  "seoTitle": "Welland Winter Lights Display Tour, Dec. 3 to 17",
+  "seoDescription": "Welland's self-guided Winter Lights Display Tour runs Dec. 3 to 17. Use the Engage Welland map and vote for the People's Choice Award by Dec. 17.",
+  "keyDates": [
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "People's Choice voting closes",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Winners announced",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Welland's Winter Lights Display Tour is on from Dec. 3 to 17. Residents and visitors can explore participating decorated homes and businesses at their own pace."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Tour dates",
+          "value": "Dec. 3 to 17"
+        },
+        {
+          "label": "Map",
+          "value": "Digital map of participating locations on Engage Welland"
+        },
+        {
+          "label": "People's Choice voting",
+          "value": "Closes Dec. 17"
+        },
+        {
+          "label": "Winners announced",
+          "value": "Dec. 18, on the City's Facebook page and Engage Welland"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Applications to take part ran from Nov. 16 to Nov. 27. The map and voting are at engagewelland.ca/welland-winter-lights-tour-2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "Winter Lights Display Tour returns with a call for community creativity",
+      "url": "https://www.welland.ca/news/posts/winter-lights-display-tour-returns-with-a-call-for-community-creativity/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-16"
+    }
+  ],
+  "slug": "welland-winter-lights-display-tour-dec-3-17-people-choice-vote",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WellandIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

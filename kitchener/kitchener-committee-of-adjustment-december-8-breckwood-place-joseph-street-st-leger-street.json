@@ -1,0 +1,78 @@
+{
+  "slug": "kitchener-committee-of-adjustment-december-8-breckwood-place-joseph-street-st-leger-street",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KitchenerIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Kitchener Committee of Adjustment Dec. 8: St Leger severance, two variances",
+  "homeHeadline": "Kitchener Committee of Adjustment hears three items Dec. 8",
+  "dek": "The committee meets at 10 a.m. Dec. 8 at City Hall on a lot severance at 299 St Leger St. and minor variances at 103 Joseph St. and 26 Breckwood Pl.",
+  "summary": "Kitchener’s Committee of Adjustment meets Dec. 8 at 10 a.m. to hear a severance and variances at 299 St Leger Street and minor variances at 103 Joseph Street and 26 Breckwood Place.",
+  "tldr": [
+    "The meeting is Tuesday, Dec. 8 at 10 a.m. in Council Chambers, 200 King St. W., and is livestreamed.",
+    "299 St Leger St.: a request to sever a lot into two, each with a single detached dwelling and three attached additional dwelling units.",
+    "103 Joseph St. and 26 Breckwood Pl.: minor variances for setbacks."
+  ],
+  "whyItMatters": "The meeting is public, and anyone with an interest may speak or send a written submission to the committee.",
+  "whatsNext": "Written submissions and agency comments are posted the Friday afternoon before the meeting at kitchener.ca/meetings; the meeting is livestreamed at kitchener.ca/watchnow.",
+  "eventDate": "2026-11-20",
+  "topic": "development",
+  "townWide": true,
+  "seoTitle": "Kitchener Committee of Adjustment Dec. 8: St Leger severance, two",
+  "seoDescription": "The committee meets at 10 a.m. Dec. 8 at City Hall on a lot severance at 299 St Leger St. and minor variances at 103 Joseph St. and 26 Breckwood Pl.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Committee of Adjustment meeting, 10 a.m.",
+      "kind": "meeting"
+    }
+  ],
+  "status": "proposed",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kitchener’s Committee of Adjustment will meet Tuesday, Dec. 8 at 10 a.m. in Council Chambers, 2nd Floor, City Hall, 200 King Street West, to hear applications for minor variance and consent. These are applications; the committee has not decided them."
+    },
+    {
+      "kind": "section",
+      "heading": "Applications",
+      "id": "applications"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A 2026-077, 26 Breckwood Place: a rear yard deck set back 0 m from the west side lot line rather than 1.2 m, to provide an emergency egress route from the rear of the building to the front yard as required by Fire Services.",
+        "A 2026-078, 103 Joseph Street: a west side yard setback of 0.8 m rather than 1.5 m and a rear yard setback of 0.7 m rather than 7.5 m, to allow more usable floor space for a dormer.",
+        "B 2026-034, B 2026-035, A 2026-079 and A 2026-080, 299 St Leger Street: consent to sever a parcel 9.1 m wide by 36.5 m deep (333.6 square metres), leaving retained land of the same size, with reciprocal vehicular access easements; variances for parking area setbacks of 0.6 m rather than 1.5 m, a maximum building height of 11.4 m rather than 9 m, and front yard setbacks of 5.0 m and 5.1 m rather than 6 m. Each lot is proposed for a single detached dwelling with three attached additional dwelling units."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone with an interest may speak at the meeting or send a written submission. Only the applicant, the Minister, a specified person or a public body with an interest may appeal a decision, and must make written submissions to the committee first. To be notified of a decision, write to the Secretary-Treasurer, Committee of Adjustment, at City Hall; questions go to CofA@kitchener.ca or 519-741-2203."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Committee of Adjustment Meeting - Tuesday, December 8, 2026",
+      "url": "https://www.kitchener.ca/news/posts/committee-of-adjustment-meeting-tuesday-december-8-2026/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-20"
+    }
+  ]
+}

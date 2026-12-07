@@ -1,0 +1,83 @@
+{
+  "slug": "guelph-transit-future-ready-action-plan-proposed-network-10-high-frequency-routes-council-next",
+  "headline": "Guelph Transit proposes 10 high-frequency routes; public feedback closed Nov. 27",
+  "homeHeadline": "Guelph Transit proposed new network; feedback closed Nov. 27",
+  "dek": "Guelph Transit proposed redesigning its bus network, replacing On-demand with a First-Last Mile service and running regular buses on Sundays and holidays. The City says Council approves the changes after feedback.",
+  "summary": "Guelph Transit proposed a redesigned bus network with 10 high-frequency routes, longer Sunday hours and a First-Last Mile service. Public feedback closed Nov. 27.",
+  "tldr": [
+    "Proposed network: 10 high-frequency routes, 17 base routes and 6 university routes.",
+    "Sundays, Civic Holiday and Boxing Day: regular routes would run 7:15 a.m. to 10:15 p.m. instead of On-demand service.",
+    "Public feedback ran Nov. 9 to 27; recommendations are then to go to Council."
+  ],
+  "whyItMatters": "The proposals would change how buses run across the city, including holiday service and the On-demand and mobility services riders now use.",
+  "whatsNext": "The City said feedback would refine the proposals before recommendations go to Council; no Council date has been published.",
+  "eventDate": "2026-11-09",
+  "topic": "transit",
+  "townWide": true,
+  "seoTitle": "Guelph Transit proposes new bus network and holiday service",
+  "seoDescription": "Guelph Transit proposes 10 high-frequency routes, regular Sunday and holiday service and a First-Last Mile model. Council has not approved the changes.",
+  "keyDates": [
+    {
+      "date": "2026-11-27",
+      "precision": "day",
+      "label": "Public feedback period closed",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's proposed",
+      "id": "whats-proposed"
+    },
+    {
+      "kind": "p",
+      "text": "Guelph Transit announced on Nov. 9 proposed updates to its Future Ready Action Plan, the 10-year plan for a more reliable and convenient system. The plan is at its halfway point, and the proposals follow a review of the past five years. The City said Council approves the changes after feedback is collected."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Conventional network: new routes, more high-frequency options and more connections, with 10 high-frequency routes, 17 base routes and 6 university routes.",
+        "Sundays, Civic Holiday (August) and Boxing Day: all regular routes except university routes would run from 7:15 a.m. to 10:15 p.m., replacing the current On-demand service.",
+        "Statutory holidays: regular routes except university routes would run hourly from 9:15 a.m. to 6:45 p.m.",
+        "On-demand: a new First-Last Mile model seven days a week during conventional and mobility service hours, connecting riders to the nearest fixed route when the trip is longer than 400 metres.",
+        "Mobility service: advance booking cut from seven days to three, more vehicles and capacity, existing hours kept."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The City says riders asked for more frequent and reliable buses, more cross-town service with fewer transfers, regular buses on Sundays and holidays instead of On-demand, and easier mobility bookings."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Public input was open from Nov. 9 to 27 through the City's Have Your Say page, which included a survey and an interactive route map. The City says the feedback will refine the proposed changes before recommendations go to Council. No Council date or start date for any change has been published."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Guelph Transit seeks public input on proposed updates to Future Ready Action Plan",
+      "url": "https://guelph.ca/2026/11/guelph-transit-seeks-public-input-proposed-updates-future-ready-action-plan/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-09"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "GuelphIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

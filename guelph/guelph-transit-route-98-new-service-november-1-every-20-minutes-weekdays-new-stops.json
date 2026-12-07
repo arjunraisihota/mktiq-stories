@@ -1,0 +1,89 @@
+{
+  "slug": "guelph-transit-route-98-new-service-november-1-every-20-minutes-weekdays-new-stops",
+  "headline": "Guelph Transit Route 98 was set to run every 20 minutes Monday to Saturday from Nov. 1",
+  "homeHeadline": "Route 98: every 20 minutes daytime from Nov. 1, new stops",
+  "dek": "Guelph Transit said in an Oct. 23 notice that new Route 98 service would start Nov. 1, with buses every 20 minutes from 7 a.m. to 6 p.m. Monday to Saturday and new stops along Woolwich, London and Speedvale.",
+  "summary": "Guelph Transit said new Route 98 service would begin Nov. 1, with 20-minute daytime frequency Monday to Saturday, Sunday service and 13 new stops on an unchanged route.",
+  "tldr": [
+    "Monday to Saturday: every 20 minutes from 7 a.m. to 6 p.m., every 30 minutes earlier and later.",
+    "Sundays, Civic Holiday and Boxing Day: every 30 minutes, 7:15 a.m. to 10:15 p.m.",
+    "The route itself is unchanged; stops were added."
+  ],
+  "whyItMatters": "The notice lists the schedule and 13 added stops for riders along Woolwich, London, Speedvale and Imperial.",
+  "eventDate": "2026-10-23",
+  "topic": "transit",
+  "townWide": false,
+  "seoTitle": "Guelph Transit Route 98: every 20 minutes from Nov. 1",
+  "seoDescription": "Guelph Transit's Route 98 runs every 20 minutes weekdays 7 a.m. to 6 p.m. from Nov. 1, with new stops on Woolwich, London, Speedvale and Imperial.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "In an Oct. 23 notice, Guelph Transit said new Route 98 service would begin Nov. 1. The notice predates the start date and does not confirm the service began as planned. The notice says there are no changes to the existing route."
+    },
+    {
+      "kind": "section",
+      "heading": "Schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Monday to Saturday",
+          "value": "Every 20 minutes, 7 a.m. to 6 p.m."
+        },
+        {
+          "label": "Monday to Saturday, early and late",
+          "value": "Every 30 minutes, 5:45 a.m. to 7 a.m. and 6 p.m. to 12:15 a.m."
+        },
+        {
+          "label": "Sunday, Civic Holiday, Boxing Day",
+          "value": "Every 30 minutes, 7:15 a.m. to 10:15 p.m."
+        },
+        {
+          "label": "Statutory holidays",
+          "value": "Every 30 minutes, 9:15 a.m. to 7:15 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "New stops",
+      "id": "new-stops"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Outbound: Woolwich at Heffernan, Cardigan and Norwich (northbound); London at Hamel (westbound); 249 Speedvale and Speedvale at Lewis (westbound).",
+        "Inbound: Imperial at Dunhill and at Westwood (northbound); Speedvale at Marksam and 226 Speedvale (eastbound); London at Hamel (eastbound); Woolwich at London and at Cardigan (southbound)."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Guelph Transit at 519-822-1811."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Guelph Transit Notice: New Route 98 service effective on November 1",
+      "url": "https://guelph.ca/2026/10/new-route-98-service-effective-november-1/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-23"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "GuelphIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

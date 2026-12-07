@@ -1,0 +1,59 @@
+{
+  "slug": "stratford-perth-county-paramedics-medical-priority-dispatch-system",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Perth County paramedic service says new medical dispatch system is in use for 911 calls",
+  "homeHeadline": "New medical 911 dispatch system in use in Perth County",
+  "dek": "Perth County Paramedic Services said on Oct. 14 that the Medical Priority Dispatch System is in use for all medical 911 calls in Perth County. Callers may notice dispatchers asking more questions about the patient.",
+  "summary": "Perth County Paramedic Services said the Medical Priority Dispatch System is in use for all medical 911 calls in the County, which means dispatchers ask extra questions about the patient.",
+  "tldr": [
+    "The system is in use for all medical 911 calls in Perth County, which provides paramedic response to Stratford and St. Marys.",
+    "Dispatchers ask more detailed questions to judge urgency and send the right resources.",
+    "The County says answering questions does not delay help."
+  ],
+  "whyItMatters": "The County says callers may be asked more questions about the patient and that answering them does not delay help.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-10-14",
+  "author": "StratfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Perth County uses new medical 911 dispatch system",
+  "seoDescription": "Perth County paramedics now use the Medical Priority Dispatch System for all medical 911 calls; callers may be asked more questions.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "Perth County Paramedic Services announced on Oct. 14 that the Medical Priority Dispatch System (MPDS) is now in use for all medical 911 calls in Perth County. Perth County provides emergency medical response to the county, the City of Stratford and the Town of St. Marys."
+    },
+    {
+      "kind": "p",
+      "text": "The system uses a structured set of questions that help Central Ambulance Communication Centres judge how urgent a call is and match paramedic resources to the patient. Dispatchers may also give instructions before paramedics arrive."
+    },
+    {
+      "kind": "section",
+      "heading": "What callers should know",
+      "id": "what-callers-should-know"
+    },
+    {
+      "kind": "p",
+      "text": "Residents calling 911 for a medical emergency may notice dispatchers asking additional questions about the patient's condition. The County says answering them does not delay help, and that more detail helps send the right resources faster. More information is at perthcounty.ca/MPDS."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Perth County",
+      "title": "News Release: Modernized Medical Priority Dispatch System Now Active in Perth County",
+      "url": "https://www.perthcounty.ca/news-public-notices/posts/news-release-modernized-medical-priority-dispatch-system-now-active-in-perth-county/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-14"
+    }
+  ]
+}

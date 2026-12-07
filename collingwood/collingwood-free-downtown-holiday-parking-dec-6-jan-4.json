@@ -1,0 +1,91 @@
+{
+  "slug": "collingwood-free-downtown-holiday-parking-dec-6-jan-4",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Free downtown parking in Collingwood runs Dec. 6 to Jan. 4",
+  "homeHeadline": "Free downtown holiday parking through Jan. 4",
+  "dek": "Free parking is available on designated downtown streets and municipal lots from Dec. 6 to Jan. 4. Overnight winter parking restrictions still apply from 1 a.m. to 7 a.m.",
+  "summary": "Downtown Collingwood offers free parking on designated streets and municipal lots from Dec. 6 to Jan. 4, with overnight restrictions still in force.",
+  "tldr": [
+    "Free parking runs Dec. 6, 2026 to Jan. 4, 2027 on designated downtown streets and municipal lots.",
+    "The Town advises anyone staying more than three hours to use municipal lots.",
+    "Overnight parking is not allowed from 1 a.m. to 7 a.m., Nov. 1 through March 31."
+  ],
+  "whyItMatters": "Free parking applies on designated downtown streets and municipal lots, but the overnight ban still brings ticketing and towing.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-03",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free downtown parking in Collingwood to Jan. 4",
+  "seoDescription": "Free parking is available on designated downtown streets and municipal lots from Dec. 6 to Jan. 4. Overnight winter parking restrictions still apply from 1 a.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-06",
+      "precision": "day",
+      "label": "Free downtown parking began",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Free downtown parking ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood said on Dec. 3 that free downtown parking began Sunday, Dec. 6, 2026, and runs to Monday, Jan. 4, 2027, on designated streets and in municipal parking lots."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Free parking",
+          "value": "Dec. 6, 2026 to Jan. 4, 2027"
+        },
+        {
+          "label": "Where",
+          "value": "Designated downtown streets and municipal lots"
+        },
+        {
+          "label": "Overnight restriction",
+          "value": "No parking on municipal roads or lots 1 a.m. to 7 a.m., Nov. 1 to March 31"
+        },
+        {
+          "label": "Info",
+          "value": "705-445-1030 or service@collingwood.ca"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town advises anyone staying more than three hours to use municipal lots where available, and points to its interactive parking map. In a Nov. 18 notice, the Town said vehicles obstructing winter operations may face the full penalties in the parking by-law, including towing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Free Downtown Holiday Parking Returns for the 2026 Season",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/free-downtown-holiday-parking-returns-2026-season",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    }
+  ]
+}

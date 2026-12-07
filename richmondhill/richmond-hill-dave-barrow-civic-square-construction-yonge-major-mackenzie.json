@@ -1,0 +1,100 @@
+{
+  "slug": "richmond-hill-dave-barrow-civic-square-construction-yonge-major-mackenzie",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "RichmondHillIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Richmond Hill broke ground on Dave Barrow Civic Square in July; construction runs to 2027",
+  "homeHeadline": "Dave Barrow Civic Square: groundbreaking held, construction under way",
+  "dek": "Richmond Hill held a groundbreaking July 15 for a park beside the Central Library with an outdoor stage, a winter rink and trails. The City says construction runs until the end of 2027.",
+  "summary": "Richmond Hill started construction in July on Dave Barrow Civic Square at Yonge Street and Major Mackenzie Drive West, with work expected to continue through the end of 2027.",
+  "tldr": [
+    "Construction began after a July 15 groundbreaking, at the southwest corner of Yonge Street and Major Mackenzie Drive West.",
+    "The City says work runs from summer 2026 until the end of 2027.",
+    "Plans include an outdoor amphitheatre, a seasonal skating rink, an events plaza and trails."
+  ],
+  "whyItMatters": "The square will be the city’s sixth destination park and is meant to serve as a gateway to the historic Village area beside the Central Library.",
+  "eventDate": "2026-07-15",
+  "topic": "development",
+  "townWide": true,
+  "seoTitle": "Dave Barrow Civic Square groundbreaking, Richmond Hill",
+  "seoDescription": "Richmond Hill broke ground July 15 on Dave Barrow Civic Square at Yonge Street and Major Mackenzie Drive West; construction is to run to the end of 2027.",
+  "status": "under construction",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill said in July that it was starting construction of Dave Barrow Civic Square, and its Parks Projects page now lists construction as underway. Council held a groundbreaking July 15 at the southwest corner of Yonge Street and Major Mackenzie Drive West, on green space beside the Richmond Hill Public Library’s Central Branch. Members of former Mayor Dave Barrow’s family attended."
+    },
+    {
+      "kind": "section",
+      "heading": "What is planned",
+      "id": "what-is-planned"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The Richmond Hill Bowl and Bowl Stage, an outdoor amphitheatre and permanent stage",
+        "Illuminated Richmond Hill letters with programmable lighting",
+        "A seasonal skating rink that converts to an events lawn",
+        "An events plaza and terrace",
+        "Woodlands, a pollinator meadow, a natural grass meadow and a marsh, linked by trails",
+        "A teaching garden"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "Southwest corner of Yonge St. and Major Mackenzie Dr. W."
+        },
+        {
+          "label": "Construction",
+          "value": "Summer 2026 to end of 2027 (City)"
+        },
+        {
+          "label": "Park plan approved",
+          "value": "Council, March 26, 2025"
+        },
+        {
+          "label": "Status",
+          "value": "Under construction"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The park preserves the existing memorial bench and Dave Barrow’s sandblasted quote. Barrow served Richmond Hill for more than 30 years, including as mayor from 2006 to 2021."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Richmond Hill Breaks Ground on Dave Barrow Civic Square",
+      "url": "https://www.richmondhill.ca/news/posts/richmond-hill-breaks-ground-on-dave-barrow-civic-square/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-15"
+    },
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Parks Projects",
+      "url": "https://www.richmondhill.ca/ParksProjects",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

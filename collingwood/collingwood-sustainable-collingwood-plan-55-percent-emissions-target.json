@@ -1,0 +1,86 @@
+{
+  "slug": "collingwood-sustainable-collingwood-plan-55-percent-emissions-target",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Collingwood Council endorsed climate plan targeting 55% emissions cut by 2040",
+  "homeHeadline": "Council-endorsed climate plan targets 55% emissions cut by 2040",
+  "dek": "The Town said on July 7 that Council endorsed the Sustainable Collingwood Plan, a community-wide climate action plan with a goal to cut greenhouse gas emissions at least 55 percent below 2019 levels by 2040.",
+  "summary": "Collingwood endorsed a community climate plan aiming to cut emissions at least 55 percent below 2019 levels by 2040.",
+  "tldr": [
+    "The Sustainable Collingwood Plan sets a goal of at least 55 percent below 2019 emissions by 2040.",
+    "2019 community emissions were estimated at 207,218 tonnes; transportation was 42.4 percent and residential energy 23.2 percent.",
+    "Without more action, emissions were projected to rise 31.2 percent by 2030."
+  ],
+  "whyItMatters": "Transportation and home energy are the largest sources of local emissions in the plan's 2019 estimate.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-07-07",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood climate plan targets 55% emissions cut by 2040",
+  "seoDescription": "The Town said on July 7 that Council endorsed the Sustainable Collingwood Plan, a community-wide climate action plan with a goal to cut greenhouse gas emissions",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Collingwood Council endorsed the Sustainable Collingwood Plan, a community-driven climate change action plan, the Town said on July 7. The plan sets a community-wide goal of cutting greenhouse gas emissions at least 55 percent below 2019 levels by 2040. The Town's news listing shows no later notice on the plan's implementation."
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "facts",
+      "caption": "Baseline, per the Town",
+      "rows": [
+        {
+          "label": "2019 community emissions",
+          "value": "About 207,218 tonnes of CO2 equivalent"
+        },
+        {
+          "label": "On-road transportation",
+          "value": "42.4 percent of emissions"
+        },
+        {
+          "label": "Residential energy",
+          "value": "23.2 percent of emissions"
+        },
+        {
+          "label": "Projection without more action",
+          "value": "Up 31.2 percent by 2030"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The plan outlines actions for residents, businesses, community organizations, regional and Indigenous partners and the Town. It also focuses on preparing for flooding, extreme heat, storms, shoreline damage and impacts on local ecosystems."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The notice does not set out costs or an implementation schedule."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Council Endorses the Sustainable Collingwood Plan",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/council-endorses-sustainable-collingwood-plan",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-07"
+    }
+  ]
+}

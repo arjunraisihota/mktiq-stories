@@ -1,0 +1,66 @@
+{
+  "slug": "midland-983-yonge-street-official-plan-zoning-approvals-county-review",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Midland passed 983 Yonge Street rezoning in May; Official Plan change went to County",
+  "homeHeadline": "983 Yonge St rezoning passed in May; Official Plan change to County",
+  "dek": "Midland Council adopted an Official Plan amendment and passed a zoning amendment for 983 Yonge Street on May 20, the Town said on June 4. The County of Simcoe makes the final decision on the Official Plan change.",
+  "summary": "Midland Council adopted an Official Plan amendment and passed rezoning for 983 Yonge Street on May 20; the County of Simcoe is the final approval authority for the Official Plan change.",
+  "tldr": [
+    "Council adopted Official Plan Amendment No. 5 and passed zoning amendment ZBA-03-24 for 983 Yonge Street on May 20.",
+    "The Town said the County of Simcoe reviews the Official Plan amendment and makes the final decision.",
+    "The zoning was subject to a 20-day appeal period; the notices do not state how many homes are planned."
+  ],
+  "whyItMatters": "The decisions set the land-use framework for a residential site on Yonge Street, with the County's approval still required for the Official Plan change.",
+  "whatsNext": "The County of Simcoe's decision on the Official Plan amendment was the next step; the sources read do not report it.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-06-04",
+  "author": "MidlandIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland approves 983 Yonge Street rezoning; County reviews",
+  "seoDescription": "Midland Council adopted an Official Plan amendment and passed a zoning amendment for 983 Yonge Street on May 20. The County of Simcoe makes the final decision.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Midland Town Council adopted Official Plan Amendment No. 5 (OPA-03-24, By-law 2026-31) and passed Zoning By-law Amendment ZBA-03-24 (By-law 2026-32) for 983 Yonge Street on May 20, 2026. The Town posted the notices on June 4. The owner is listed as Little Lake Communities Inc. The Town's development projects page now lists the application among its past projects; the sources read do not report the County's decision or any appeals."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Official Plan: redesignates the lands from Greenlands to Strategic Growth Areas I and Neighbourhood District, and from Natural Heritage to Neighbourhood Residential-Exception with a Natural Heritage Overlay, with new policies for the site.",
+        "Zoning: changes the lands from Residential, holding (R1(H)) to Residential Apartment-Exception 14, Residential Townhouse-Exception 27, Residential-Exception 19 and Environmental Protection-Exception 4, each with a holding symbol."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The zoning was subject to a 20-day appeal period, after which the by-law takes full effect if no appeals are received. The County of Simcoe reviews the Official Plan amendment and makes the final decision. The notices do not state the number of homes planned."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Notice of Adoption of an Official Plan Amendment | 983 Yonge Street",
+      "url": "https://www.midland.ca/news-notices/posts/notice-of-adoption-of-an-official-plan-amendment-983-yonge-street/",
+      "retrieved": "2026-12-07",
+      "published": "2026-06-04"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-05-20",
+      "precision": "day",
+      "label": "Council adopted OPA No. 5 and passed ZBA-03-24",
+      "kind": "milestone"
+    }
+  ]
+}

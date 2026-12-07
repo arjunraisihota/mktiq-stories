@@ -1,0 +1,68 @@
+{
+  "slug": "oshawa-hospital-emergency-department-text-message-updates-lakeridge-health",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "OshawaIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Oshawa Hospital emergency patients can opt in to text updates during their visit",
+  "homeHeadline": "Oshawa Hospital ED adds opt-in text updates",
+  "dek": "Lakeridge Health said in October that patients at Oshawa Hospital's emergency department can sign up for texts on triage, wait times and test orders.",
+  "summary": "Lakeridge Health introduced a text messaging service at Oshawa Hospital's emergency department that sends opt-in updates through a patient's visit.",
+  "tldr": [
+    "Patients opt in at an ED kiosk or by asking registration or nursing staff.",
+    "Texts can cover triage completion, hourly wait updates, provider assignment and diagnostic tests ordered.",
+    "A family member or support person can receive the updates; participation is optional each visit."
+  ],
+  "whyItMatters": "Lakeridge Health says the texts are meant to help patients feel more informed and reduce uncertainty during an emergency department visit.",
+  "eventDate": "2026-10-30",
+  "topic": "neighbourhoods",
+  "seoTitle": "Oshawa Hospital ED launches opt-in text message updates",
+  "seoDescription": "Lakeridge Health's Oshawa Hospital emergency department now offers opt-in text updates on triage, waits, provider assignment and diagnostic tests.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Lakeridge Health introduced a text messaging service at Oshawa Hospital that updates patients throughout an emergency department visit, the hospital said on Oct. 30. Patients who opt in receive automatic messages at key points in their care."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Messages may say when triage is complete.",
+        "Patients may get hourly updates while waiting to see a health care provider.",
+        "Messages may say when a provider has been assigned and is reviewing the chart.",
+        "Messages may say when diagnostic tests such as CT scans, X-rays or ultrasounds are ordered."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Patients can opt in when registering at an ED kiosk or by asking the registration or nursing team. They can also choose to have a family member or support person receive the updates. Opting in is optional and chosen each visit."
+    },
+    {
+      "kind": "p",
+      "text": "Lakeridge Health links the service to the Innovation and Technology for Better Care direction in its 2026-2031 Strategic Plan, and says it uses technology already in place."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Lakeridge Health",
+      "title": "New Text Messaging Service Helps Emergency Department Patients at Oshawa Hospital Stay Informed",
+      "url": "https://www.lh.ca/news-and-stories/posts/new-text-messaging-service-helps-emergency-department-patients-at-oshawa-hospital-stay-informed/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-30"
+    }
+  ]
+}

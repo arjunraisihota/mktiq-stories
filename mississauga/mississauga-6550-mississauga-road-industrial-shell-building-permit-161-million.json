@@ -1,0 +1,93 @@
+{
+  "headline": "Mississauga issues $161.8M permit for industrial building at 6550 Mississauga Road",
+  "homeHeadline": "$161.8M industrial building permit at 6550 Mississauga Rd",
+  "dek": "The City's permit data shows a building permit was issued Nov. 25 for a new one-storey industrial shell building, Building A, in Ward 11.",
+  "summary": "Mississauga issued a building permit on Nov. 25 for a new one-storey industrial shell building at 6550 Mississauga Road with an estimated construction value of $161.8 million.",
+  "tldr": [
+    "The permit for a one-storey industrial shell building (Building A) at 6550 Mississauga Rd. was issued Nov. 25.",
+    "Estimated construction value is $161,775,059.",
+    "The application was filed July 16, 2025; the City lists the site in Ward 11."
+  ],
+  "whyItMatters": "The permit record lists an estimated construction value above $161 million for the building.",
+  "topic": "development",
+  "seoTitle": "$161.8M industrial building permit, 6550 Mississauga Rd",
+  "seoDescription": "Mississauga issued a permit on Nov. 25 for a new one-storey industrial shell building at 6550 Mississauga Road, valued at an estimated $161.8 million.",
+  "eventDate": "2026-11-25",
+  "keyDates": [
+    {
+      "date": "2026-11-25",
+      "precision": "day",
+      "label": "Building permit issued",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga issued a building permit on Nov. 25 for a new industrial building at 6550 Mississauga Road, according to the City's issued building permits open data. The permit describes a one-storey industrial shell building, listed as Building A."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "6550 Mississauga Rd., Building A"
+        },
+        {
+          "label": "Scope",
+          "value": "New building: one-storey industrial shell building"
+        },
+        {
+          "label": "Estimated construction value",
+          "value": "$161,775,059"
+        },
+        {
+          "label": "Application date",
+          "value": "July 16, 2025"
+        },
+        {
+          "label": "Permit issued",
+          "value": "Nov. 25, 2026"
+        },
+        {
+          "label": "Ward",
+          "value": "11"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The permit record does not name an owner, tenant or end use, and it does not give a construction start date."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Issued Building Permits: BP 3NEW 25-8949 (City of Mississauga open data)",
+      "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO%3D%27BP%203NEW%2025-8949%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-25"
+    }
+  ],
+  "slug": "mississauga-6550-mississauga-road-industrial-shell-building-permit-161-million",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "MississaugaIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false
+}

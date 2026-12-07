@@ -1,6 +1,11 @@
 {
- "version": "2026-12-07T14:42:49.644Z",
+ "version": "2026-12-07T16:17:16.114Z",
  "stories": [
+  {
+   "slug": "markham-2026-election-successful-candidates-mayor-scarpitti-regional-councillors-ward-councillors-trustees",
+   "v": "3b66e363a4",
+   "d": "2026-10-28"
+  },
   {
    "slug": "markham-heritage-markham-committee-dec-9-3-franklin-street-sunroom-14-dublin-street-26-station-street",
    "v": "ce82e07f11",
@@ -10,6 +15,11 @@
    "slug": "markham-liquor-licence-applications-tandoori-junction-new-delhi-dr-shotgun-indoor-golf-main-st-n",
    "v": "e193c19287",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "markham-man-charged-criminal-harassment-assault-bodily-harm-aldergrove-denison-mallory-police-seek-victims",
+   "v": "1c18de0ec1",
+   "d": "2026-12-07"
   }
  ],
  "removed": []

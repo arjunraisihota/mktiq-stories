@@ -1,0 +1,121 @@
+{
+  "headline": "Markham's 2026 election results: mayor, regional and ward councillors, trustees",
+  "homeHeadline": "Markham's 2026 election winners: council and school trustees",
+  "dek": "The City of Markham listed Frank Scarpitti as mayor, with four regional councillors, eight ward councillors and school board trustees, on Oct. 26. The City Clerk certified the results on Oct. 28; 83,303 ballots were cast.",
+  "summary": "Markham's City release of Oct. 26 lists the successful candidates for mayor, regional councillor, ward councillor and school board trustee.",
+  "tldr": [
+    "Frank Scarpitti is listed as mayor; Amanda Yeung Collucci, Don Hamilton, Jack Heath and Jim Jones are the regional councillors.",
+    "Eight ward councillors and school board trustees are listed in the City's release.",
+    "The City's news listing says the City Clerk certified the results on Oct. 28 and the mayor gave his inaugural address on Nov. 24."
+  ],
+  "whyItMatters": "The list shows who represents each Markham ward and school board area for the 2026-2030 term.",
+  "eventDate": "2026-10-28",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Markham 2026 election: council and trustees elected",
+  "seoDescription": "The City of Markham listed Frank Scarpitti as mayor, with four regional councillors, eight ward councillors and school board trustees, on Oct. 26. The City Cler",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Elections Markham published unofficial results of the Oct. 26 municipal election that evening, listing the successful candidate in each contest. On Oct. 28 the City said Clerk Kimberley Kitteringham had formally certified the official results. The City said 83,303 ballots were cast, an overall turnout of approximately 32.5 per cent, with official turnout figures to follow within 30 days. Mayor Frank Scarpitti delivered his inaugural address on Nov. 24, according to the City's news listing."
+    },
+    {
+      "kind": "section",
+      "heading": "City council",
+      "id": "city-council"
+    },
+    {
+      "kind": "facts",
+      "caption": "Successful candidates",
+      "rows": [
+        {
+          "label": "Mayor",
+          "value": "Frank Scarpitti"
+        },
+        {
+          "label": "Regional councillors",
+          "value": "Amanda Yeung Collucci, Don Hamilton, Jack Heath, Jim Jones"
+        },
+        {
+          "label": "Ward 1",
+          "value": "Keith Irish"
+        },
+        {
+          "label": "Ward 2",
+          "value": "Ritch Lau"
+        },
+        {
+          "label": "Ward 3",
+          "value": "Marina Antonoglou"
+        },
+        {
+          "label": "Ward 4",
+          "value": "Karen Rea"
+        },
+        {
+          "label": "Ward 5",
+          "value": "Andrew Keyes"
+        },
+        {
+          "label": "Ward 6",
+          "value": "Kenneth Li"
+        },
+        {
+          "label": "Ward 7",
+          "value": "Nimisha Patel"
+        },
+        {
+          "label": "Ward 8",
+          "value": "Isa Lee"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "School board trustees",
+      "id": "trustees"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "York Region District School Board: Cindy Hackelberg (Wards 1 and 8), Joyce Chen (Wards 2 and 6), Ed Law (Wards 3 and 4), Michael Chen (Wards 5 and 7).",
+        "York Catholic District School Board: Simon Ho (Wards 1, 2, 3 and 6), James Bush (Wards 4, 5, 7 and 8).",
+        "Conseil scolaire Viamonde, York: Hanane Jaouich-Diakite, elected by acclamation. Conseil scolaire catholique MonAvenir results are by combined York Region totals, announced by the City of Vaughan."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's releases did not list vote totals; they point to the Elections Markham results page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Unofficial Results for 2026 Markham Municipal Election",
+      "url": "https://www.markham.ca/about-city-markham/news/news-releases/unofficial-results-2026-markham-municipal-election",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-26"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Markham City Clerk Certifies 2026 Municipal Election Results",
+      "url": "https://www.markham.ca/about-city-markham/news/news-releases/markham-city-clerk-certifies-2026-municipal-election-results",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-28"
+    }
+  ],
+  "slug": "markham-2026-election-successful-candidates-mayor-scarpitti-regional-councillors-ward-councillors-trustees",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "MarkhamIQ Newsroom",
+  "neighbourhoods": []
+}

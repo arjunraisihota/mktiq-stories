@@ -1,0 +1,89 @@
+{
+  "slug": "st-catharines-province-will-not-activate-drao-flood-assistance",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Ontario will not activate disaster aid (DRAO) for St. Catharines flooding, City says",
+  "homeHeadline": "Province declines flood aid program for St. Catharines",
+  "dek": "The City said Ontario's Ministry of Municipal Affairs and Housing told it on Dec. 3 that the Disaster Recovery Assistance for Ontarians program will not be activated for the summer flooding, as it found no eligible uninsurable damage.",
+  "summary": "Ontario will not activate DRAO for St. Catharines, the City said Dec. 3; the City says it will keep advocating and has raised flood alleviation funding to $20 million.",
+  "tldr": [
+    "The Ministry of Municipal Affairs and Housing told the City on Dec. 3 that DRAO will not be activated for St. Catharines.",
+    "The ministry said its assessment found no uninsurable damage eligible under the program.",
+    "The City's own survey identified 1,250 properties; 34 reported overland flooding, damage and either denied claims or no insurance."
+  ],
+  "whyItMatters": "Under the ministry's decision, as relayed by the City, residents with overland flooding losses their insurance does not cover will not receive DRAO help for this summer's storms.",
+  "whatsNext": "The City says it will keep advocating, and the Storm Master Servicing Plan is intended to begin in 2027.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-03",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Province declines flood aid program for St. Catharines",
+  "seoDescription": "Ontario told the City on Dec. 3 that the Disaster Recovery Assistance for Ontarians program will not be activated for the summer flooding, saying it found no el",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Province advised City DRAO will not be activated",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines said on Dec. 3 that the Province of Ontario will not activate its Disaster Recovery Assistance for Ontarians (DRAO) program for residents affected by this summer's flooding. The Ministry of Municipal Affairs and Housing advised City officials on Thursday, Dec. 3, according to the City; the ministry's own statement was not read. The ministry said its assessment did not identify any uninsurable damage eligible for assistance under the program."
+    },
+    {
+      "kind": "p",
+      "text": "The City said the decision to activate DRAO and its eligibility rules rest with the province. Mayor Mat Siscoe called the outcome deeply disappointing and said the City will continue to advocate for residents."
+    },
+    {
+      "kind": "section",
+      "heading": "The storms and the City's data",
+      "id": "the-storms-and-the-citys-data"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "St. Catharines had a series of 100-year rainstorms from July 21 to Aug. 2 that brought more than 300 mm of rain, the City said.",
+        "The City declared a significant weather event on July 28 and a state of emergency on Aug. 3, which stayed in place until Sept. 3.",
+        "City staff handled more than 2,500 service requests, inspections and resident inquiries.",
+        "In a Nov. 2 update (the City later said it gave Council a memo on Nov. 5 about the data sent to the Province), the City said its intake form identified 1,250 unique properties. Of those, 34 reported overland flooding and damage with either denied insurance claims or no coverage, and another 209 reported overland flooding and damage with insurance status uncertain."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City says recovery continues. It is raising its Emergency Flood Alleviation Program funding to $20 million from $150,000, creating a Flood Resilience Task Force, continuing its Sanitary Master Servicing Plan and intending to begin its Storm Master Servicing Plan in 2027. Updates are at stcatharines.ca/floods."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "City disappointed by province's decision to not activate flood recovery assistance for residents",
+      "url": "https://www.stcatharines.ca/news/posts/city-disappointed-by-provinces-decision-to-not-activate-flood-recovery-assistance-for-residents/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Update on advocacy for provincial disaster assistance following summer flooding",
+      "url": "https://www.stcatharines.ca/news/posts/update-on-advocacy-for-provincial-disaster-assistance-following-summer-flooding/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-02"
+    }
+  ]
+}

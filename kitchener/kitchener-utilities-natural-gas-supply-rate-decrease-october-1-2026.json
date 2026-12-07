@@ -1,0 +1,77 @@
+{
+  "slug": "kitchener-utilities-natural-gas-supply-rate-decrease-october-1-2026",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KitchenerIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Kitchener Utilities' gas supply rate fell to 15.348 cents per cubic metre on Oct. 1",
+  "homeHeadline": "Kitchener Utilities gas supply rate fell Oct. 1",
+  "dek": "Kitchener Utilities' supply rate dropped from 16.178 cents per cubic metre on Oct. 1. The utility expected the average residential system gas customer's annual bill to fall by about $17.",
+  "summary": "Kitchener Utilities' natural gas supply rate fell to 15.348 cents per cubic metre on Oct. 1, from 16.178 cents, an expected saving of about $17 a year for an average home.",
+  "tldr": [
+    "The supply rate fell to 15.348 cents per cubic metre from 16.178 cents on Oct. 1.",
+    "The utility expected about $17 less on the annual bill for an average system gas residential customer.",
+    "It says the supply program is run at cost with no profit."
+  ],
+  "whyItMatters": "The rate applies to system gas customers, the default supply option.",
+  "eventDate": "2026-09-24",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Kitchener Utilities cuts natural gas supply rate to 15.348 cents ",
+  "seoDescription": "The change from 16.178 cents is expected to cut the average residential system gas customer’s annual bill by about $17, the utility says.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Kitchener Utilities set a new natural gas supply rate effective Oct. 1, 2026, according to a notice posted Sept. 24. The supply rate decreased to 15.348 cents per cubic metre from 16.178 cents per cubic metre."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "New supply rate",
+          "value": "15.348 cents per cubic metre"
+        },
+        {
+          "label": "Previous rate",
+          "value": "16.178 cents per cubic metre"
+        },
+        {
+          "label": "Expected effect",
+          "value": "About $17 lower annual bill for the average system gas residential customer"
+        },
+        {
+          "label": "Average use assumed",
+          "value": "2,000 cubic metres a year"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The utility says customers on its supply and transportation program, called system gas, pay what it pays its suppliers without mark-up or discount, and that the program is operated at cost. The notice covers the supply rate only."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Kitchener Utilities sets new gas supply rate effective October 1, 2026",
+      "url": "https://www.kitchenerutilities.ca/news/posts/kitchener-utilities-sets-new-gas-supply-rate-effective-october-1-2026/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-24"
+    }
+  ]
+}

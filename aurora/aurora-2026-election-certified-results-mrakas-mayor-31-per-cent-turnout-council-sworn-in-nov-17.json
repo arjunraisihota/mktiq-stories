@@ -1,0 +1,129 @@
+{
+  "headline": "Aurora's 2026-2030 council: certified results, 31% turnout, next meetings Dec. 8 and 15",
+  "homeHeadline": "Aurora's new council: certified results and next meetings",
+  "dek": "Aurora's clerk certified the Oct. 26 election results on Oct. 28, and council was sworn in Nov. 17. Tom Mrakas won the mayor's race with 8,526 votes. Council meets next on Dec. 8 and Dec. 15.",
+  "summary": "Aurora certified its Oct. 26 election results: 15,773 of 50,578 electors voted. The 2026-2030 council was sworn in Nov. 17.",
+  "tldr": [
+    "The Town Clerk certified results showing 15,773 of 50,578 eligible electors voted in Aurora on Oct. 26, a 31 per cent turnout.",
+    "Tom Mrakas received 8,526 votes for Mayor and Regional Councillor, ahead of John Gallo with 4,991.",
+    "The seven-member council was sworn in Nov. 17; Committee of the Whole meets Dec. 8 at 7 p.m. and Council Dec. 15 at 7 p.m."
+  ],
+  "whyItMatters": "The certified results settle who sits on Aurora's council for the 2026-2030 term.",
+  "whatsNext": "Committee of the Whole meets Dec. 8 at 7 p.m., followed by Council on Dec. 15 at 7 p.m.",
+  "eventDate": "2026-10-28",
+  "topic": "town-hall",
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Committee of the Whole, 7 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Council meeting, 7 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "seoTitle": "Aurora 2026 election results and new council",
+  "seoDescription": "Aurora's clerk certified the Oct. 26 election results on Oct. 28, and council was sworn in Nov. 17. Tom Mrakas won the mayor's race with 8,526 votes. Council me",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora said on Oct. 28 that its Town Clerk and Returning Officer had certified the results of the Oct. 26 municipal and school board election. A total of 15,773 people voted out of 50,578 eligible electors, a 31 per cent turnout. There were 8 declined ballots and 10 rejected ballots."
+    },
+    {
+      "kind": "section",
+      "heading": "Certified results",
+      "id": "certified-results"
+    },
+    {
+      "kind": "facts",
+      "caption": "Votes received by the winning candidate in each race",
+      "rows": [
+        {
+          "label": "Mayor & Regional Councillor",
+          "value": "Tom Mrakas, 8,526 (John Gallo 4,991; Shawn Deane 1,521; Yafang Shi 643)"
+        },
+        {
+          "label": "Ward 1",
+          "value": "Lauren Hanna, 1,899"
+        },
+        {
+          "label": "Ward 2",
+          "value": "Angela Daust, 959"
+        },
+        {
+          "label": "Ward 3",
+          "value": "Nikki Alber, 1,632"
+        },
+        {
+          "label": "Ward 4",
+          "value": "Michael Thompson, 1,370"
+        },
+        {
+          "label": "Ward 5",
+          "value": "Jessie Fraser, 1,065"
+        },
+        {
+          "label": "Ward 6",
+          "value": "Harold Kim, 1,154"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "School board trustee vote totals are listed in the Town's certified results release."
+    },
+    {
+      "kind": "section",
+      "heading": "New term begins",
+      "id": "new-term"
+    },
+    {
+      "kind": "p",
+      "text": "The Town said the 2026-2030 Mayor and Council were sworn in at the Inaugural Meeting on Tuesday evening, Nov. 17. Those sworn in were Mayor Tom Mrakas and councillors Lauren Hanna, Angela Daust, Nikki Alber, Michael Thompson, Jessie Fraser and Harold Kim."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Town said the next meeting of Mayor and Council is the Committee of the Whole on Dec. 8 at 7 p.m., followed by Council on Dec. 15 at 7 p.m."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "2026 Municipal and School Board Election Results",
+      "url": "https://www.aurora.ca/news/posts/2026-municipal-and-school-board-election-results/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-28"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Town welcomes in 2026-2030 Mayor & Council at Inaugural Meeting",
+      "url": "https://www.aurora.ca/news/posts/town-welcomes-in-2026-2030-mayor-council-at-inaugural-meeting/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-17"
+    }
+  ],
+  "slug": "aurora-2026-election-certified-results-mrakas-mayor-31-per-cent-turnout-council-sworn-in-nov-17",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "AuroraIQ Newsroom",
+  "neighbourhoods": []
+}

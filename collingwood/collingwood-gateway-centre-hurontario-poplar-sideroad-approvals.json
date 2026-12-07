@@ -1,0 +1,85 @@
+{
+  "slug": "collingwood-gateway-centre-hurontario-poplar-sideroad-approvals",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Gateway Centre zoning passed in May; Official Plan change sat with County of Simcoe",
+  "homeHeadline": "Gateway Centre approvals: zoning passed, plan change with County",
+  "dek": "The Town said on May 27 that Council passed zoning and adopted an Official Plan amendment for The Gateway Centre, 3.76 hectares at Hurontario Street and Poplar Sideroad. The amendment was with the County for final approval.",
+  "summary": "The Gateway Centre zoning by-law passed; the Official Plan amendment allowing a grocery store and up to 165 apartments awaits County approval.",
+  "tldr": [
+    "The Town said on May 27 that Council passed Zoning By-law 2026-039 and adopted Official Plan Amendment No. 2 for The Gateway Centre at 853 and 859 Hurontario Street and 7564 Poplar Sideroad.",
+    "The amendment allows up to 165 apartments or a seniors residence and a supermarket of up to 2,880 square metres.",
+    "The amendment was with the County of Simcoe for final approval; the zoning appeal deadline was June 16."
+  ],
+  "whyItMatters": "The decisions set what can be built at the northeast corner of Hurontario Street and Poplar Sideroad, including apartments and a supermarket.",
+  "whatsNext": "The County of Simcoe's final decision on the Official Plan amendment was not known from the Town's notices; the Town's May notices are the latest status found.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-05-27",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Gateway Centre zoning passed; County review pending",
+  "seoDescription": "The Town said on May 27 that Council passed zoning and adopted an Official Plan amendment for The Gateway Centre, 3.76 hectares at Hurontario Street and Poplar ",
+  "keyDates": [
+    {
+      "date": "2026-06-16",
+      "precision": "day",
+      "label": "Deadline to appeal the zoning by-law to the Ontario Land Tribunal (passed)",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Where it stands",
+      "id": "where-it-stands"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood said on May 27 that Council passed Zoning By-law 2026-039 and adopted Official Plan Amendment No. 2 (By-law 2026-038) for The Gateway Centre, four parcels at 853 and 859 Hurontario Street and 7564 Poplar Sideroad totalling 3.76 hectares. Both by-laws replaced earlier ones to correct a mapping error. The Town's notices said the Official Plan amendment was with the County of Simcoe for final review and approval. The Town's news listing shows no later notice, and the County's decision and any appeals are not known."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Zoning: permits a grocery store, pharmacy and retail stores, and prohibits gas stations, car washes and repair garages.",
+        "Building: permits a twelve-storey building in the northwest section with commercial space at street level and apartments or seniors housing above.",
+        "Official Plan: allows six one-storey commercial buildings, one three-storey commercial building and one twelve-storey mixed-use building, up to 165 apartments or a seniors residence, retirement home or nursing home, and one supermarket up to 2,880 square metres.",
+        "Holding: an H29 holding zone means development cannot start until water and sewer capacity, wetland protection and detailed design approval are confirmed."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Appeals and notice",
+      "id": "appeals-and-notice"
+    },
+    {
+      "kind": "p",
+      "text": "The zoning decision could be appealed to the Ontario Land Tribunal by June 16, 2026; that date has passed. The Town's notice for the Official Plan amendment said people can ask the County Clerk for notice of the County's decision. Details are in Staff Report P2026-11."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Amended Notice of By-law Passing: The Gateway Centre",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/amended-notice-law-passing-gateway-centre",
+      "retrieved": "2026-12-07",
+      "published": "2026-05-27"
+    },
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Amended Notice of Official Plan Amendment",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/amended-notice-official-plan-amendment",
+      "retrieved": "2026-12-07",
+      "published": "2026-05-27"
+    }
+  ]
+}

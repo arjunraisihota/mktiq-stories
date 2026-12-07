@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T14:42:49.642Z",
+ "version": "2026-12-07T16:17:16.109Z",
  "stories": [
   {
    "slug": "hamilton-5-13-lake-avenue-south-council-motion-discontinue-affordable-housing-december-9-2026",
@@ -37,6 +37,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "hamilton-employment-area-review-phase-2-engagement-landowners-letters-complete-end-of-2027",
+   "v": "b4d136ac02",
+   "d": "2026-10-23"
+  },
+  {
    "slug": "hamilton-health-sciences-oh-west-ct-mri-central-intake-office-juravinski-27-hospitals",
    "v": "c589de5895",
    "d": "2026-12-07"
@@ -47,9 +52,44 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "hamilton-mohawk-college-dewalt-skilled-trades-scholarships-stoney-creek-campus-tools",
+   "v": "20711b6a36",
+   "d": "2026-11-19"
+  },
+  {
+   "slug": "hamilton-mohawk-college-embark-major-grant-500000-emerging-leaders-program-faculty-of-health",
+   "v": "c92146b280",
+   "d": "2026-11-02"
+  },
+  {
+   "slug": "hamilton-patty-crunch-halal-smash-burgers-opens-85-john-street-south-downtown",
+   "v": "360417444b",
+   "d": "2026-10-29"
+  },
+  {
    "slug": "hamilton-police-service-board-budget-committee-december-10-16-2027-budget-discussion",
    "v": "fc13834a10",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "hamilton-powell-park-birch-avenue-redevelopment-consultation-2026",
+   "v": "bcf5ee3458",
+   "d": "2026-09-29"
+  },
+  {
+   "slug": "hamilton-redeemer-university-master-of-arts-reformed-thought-applications-december-fall-2027",
+   "v": "2a121a40a9",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "hamilton-southcote-road-ancaster-audit-15-82-million-cost-overrun",
+   "v": "b12947ef25",
+   "d": "2026-10-01"
+  },
+  {
+   "slug": "hamilton-special-council-december-11-2026-closed-session-ontario-land-tribunal-urban-boundary-appeals",
+   "v": "e6bce75f22",
+   "d": "2026-12-07"
   }
  ],
  "removed": []

@@ -1,0 +1,73 @@
+{
+  "headline": "Welland pilot puts free sports-equipment lockers in nine parks",
+  "homeHeadline": "Free sports-equipment lockers in nine Welland parks",
+  "dek": "A pilot with Equip Sport and Canadian Tire Jumpstart Charities put nine free equipment lockers in parks, the City said on Aug. 12. Residents borrow balls, frisbees and rackets through an app at no cost to the City or users.",
+  "summary": "Welland installed nine self-serve sports equipment lockers in parks under a Jumpstart-funded pilot, the City said in August; borrowing is free through the Equip Sport app.",
+  "tldr": [
+    "Nine lockers were installed at parks including Chippawa Park, Gaiser Park and Maple Park, the City said on Aug. 12.",
+    "Residents borrow equipment free through the Equip Sport app; no credit card is needed.",
+    "Jumpstart funds the pilot and Equip Sport manages it at no cost to the City."
+  ],
+  "whyItMatters": "The City says the lockers aim to remove cost and equipment barriers to using parks and sport courts.",
+  "eventDate": "2026-08-12",
+  "topic": "neighbourhoods",
+  "townWide": true,
+  "seoTitle": "Free sports equipment lockers in nine Welland parks",
+  "seoDescription": "Welland's pilot with Equip Sport and Jumpstart installed nine free equipment lockers in parks. Borrow through the Equip Sport app at no cost.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Welland has installed nine free, self-serve sports equipment lockers at high-use community fields and courts under a pilot with Equip Sport and Canadian Tire Jumpstart Charities, the City said on Aug. 12."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Residents borrow equipment such as basketballs, soccer balls, frisbees and rackets through the Equip Sport app, use it at the park and return it.",
+        "The service is free and does not require a credit card.",
+        "Jumpstart funds the program with Equip Sport; Equip Sport handles installation, maintenance and usage reporting to City staff. The City says there is no cost to the City or residents."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Locker locations",
+      "rows": [
+        {
+          "label": "Parks",
+          "value": "Chippawa Park, Hooker Street Park, Station Park, Gaiser Park, Beamus Park, Glenwood Park, Almond Street Park, Rolling Acres Park and Maple Park"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says staff chose a mix of destination and neighbourhood parks so residents in different parts of the city can use the program."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "New pilot program brings free sports equipment to Welland parks",
+      "url": "https://www.welland.ca/news/posts/new-pilot-program-brings-free-sports-equipment-to-welland-parks/",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-12"
+    }
+  ],
+  "slug": "welland-nine-free-sports-equipment-lockers-city-parks-pilot",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WellandIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

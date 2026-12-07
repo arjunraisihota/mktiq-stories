@@ -1,0 +1,86 @@
+{
+  "slug": "collingwood-304-saint-paul-street-zoning-public-meeting-two-lots",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Collingwood rezoning application for 304 Saint Paul Street is under review",
+  "homeHeadline": "304 Saint Paul Street rezoning application under review",
+  "dek": "A zoning amendment would split vacant 304 Saint Paul Street into two single-detached lots. Council's public meeting was scheduled for Dec. 7; the Town lists the application as under review.",
+  "summary": "An application to rezone vacant 304 Saint Paul Street for two single-detached lots is under review; a decision is to come at a future Council meeting.",
+  "tldr": [
+    "The application would rezone 304 Saint Paul Street from C4-1 to an R2 exception zone to create two lots.",
+    "Both lots would have 10 metres of frontage, down from 15 metres and 12 metres.",
+    "The Town lists the file as under review; a public meeting was scheduled for Dec. 7 and Council is to decide at a future meeting."
+  ],
+  "whyItMatters": "The Town says comments must be shared before Council decides to preserve any right to appeal to the Ontario Land Tribunal.",
+  "whatsNext": "Council is to decide at a future meeting; the Town's notice gives no date.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-10-21",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "304 Saint Paul St rezoning application under review",
+  "seoDescription": "Collingwood's application to rezone 304 Saint Paul Street for two single-detached lots is under review; Council is to decide at a future meeting.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Public meeting scheduled during Council meeting, about 2 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood is reviewing a Zoning By-law Amendment application for 304 Saint Paul Street, which is vacant. The Town's Proposed Major Developments page lists the file as under review, with the application deemed complete on Oct. 13, 2026. This is an application, not an approval."
+    },
+    {
+      "kind": "p",
+      "text": "The Town had scheduled a public meeting for Monday, Dec. 7, at about 2 p.m. during the regular Council meeting. The Town had not posted an outcome when this story was prepared, and Council's decision is to come at a future meeting."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Rezone the land from C4-1 to Residential Second Density Exception (R2-XX) to allow two lots for single detached dwellings.",
+        "Reduce the minimum lot frontage for both the retained and severed lot, from 15 metres and 12 metres respectively, to 10 metres each."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "Written comments can be sent to the Town's planning staff named in the notice before Council decides. The Town says that to keep the right to appeal a decision to the Ontario Land Tribunal, a person must share comments before Council decides, and that third-party appeal rights on zoning amendments have been restricted by the Planning Act."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Public Meeting: Proposed Zoning Change at 304 Saint Paul Street",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/public-meeting-proposed-zoning-change-304-saint-paul-street",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-21"
+    },
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Proposed Major Developments",
+      "url": "https://www.collingwood.ca/development-growth-economy/development-management/proposed-major-developments",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

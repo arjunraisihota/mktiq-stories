@@ -1,0 +1,109 @@
+{
+  "slug": "whitby-hanover-court-sanitary-pumping-station-force-main-replacement-construction-february-2027",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "WhitbyIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Durham Region to replace Hanover Court sewage pumping station in Whitby by Feb. 28, 2027",
+  "homeHeadline": "Hanover Court sewage pumping station replacement planned in Whitby",
+  "dek": "The Region said in October that it is replacing the pumping station and force main near the northern end of Hanover Court to support future development, with bypass pumping keeping service running.",
+  "summary": "Durham Region has hired Ritestart Ltd. to replace the sanitary pumping station and force main near Hanover Court in Whitby, with completion expected by Feb. 28, 2027.",
+  "tldr": [
+    "Site preparation was scheduled for the week of Nov. 16, 2026; construction is expected to be complete by Feb. 28, 2027, weather permitting.",
+    "Temporary bypass pumping is meant to keep sanitary service uninterrupted for connected homes.",
+    "Temporary lane restrictions may be needed from time to time; access to homes will be maintained."
+  ],
+  "whyItMatters": "The Region says the work supports future development north of the existing end of Hanover Court; it says temporary lane restrictions and traffic impacts may be needed from time to time.",
+  "whatsNext": "The Region said pre-construction surveys of adjacent properties would be done before work begins, and post-construction surveys may follow if required.",
+  "eventDate": "2026-10-15",
+  "topic": "development",
+  "seoTitle": "Hanover Court pumping station replacement, Whitby, to Feb. 2027",
+  "seoDescription": "Durham Region is replacing the sanitary pumping station and force main near Hanover Court in Whitby, with work expected to finish by Feb. 28, 2027.",
+  "keyDates": [
+    {
+      "date": "2026-11-16",
+      "precision": "day",
+      "label": "Site preparation begins (week of)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-28",
+      "precision": "day",
+      "label": "Construction expected to be complete",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region has hired Ritestart Ltd. to replace the existing sanitary pumping station and sanitary force main near the northern limit of Hanover Court in Whitby. The Region published the notice, which includes a public information centre notice, on Oct. 15."
+    },
+    {
+      "kind": "p",
+      "text": "The work will replace the in-ground pumping station and use temporary bypass pumping to maintain service. Crews will install a new 75-millimetre high-density polyethylene force main by horizontal directional drilling, along with a new electrical feed and panel. The Region says the project supports future development north of the existing end of Hanover Court."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Contractor",
+          "value": "Ritestart Ltd."
+        },
+        {
+          "label": "Site preparation",
+          "value": "Scheduled for the week of Nov. 16, 2026"
+        },
+        {
+          "label": "Expected completion",
+          "value": "Feb. 28, 2027, weather permitting"
+        },
+        {
+          "label": "Service",
+          "value": "No interruption expected for connected homes"
+        },
+        {
+          "label": "Access",
+          "value": "Local residences maintained; temporary lane restrictions may be needed"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The contractor will survey properties next to the work area before construction to document existing conditions. Post-construction surveys may be done if required."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to the Region's project team at 905-668-4113 or 289-668-4113."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region",
+      "title": "Notice of Construction: Hanover Court, Town of Whitby",
+      "url": "https://www.durham.ca/news/posts/notice-of-construction-hanover-court-town-of-whitby/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-15"
+    }
+  ]
+}

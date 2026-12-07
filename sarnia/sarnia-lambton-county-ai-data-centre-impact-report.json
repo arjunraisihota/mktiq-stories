@@ -1,0 +1,71 @@
+{
+  "slug": "sarnia-lambton-county-ai-data-centre-impact-report",
+  "review": {
+    "status": "approved",
+    "by": "SarniaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Lambton County asks planners to report on AI data centre impacts, due early 2027",
+  "homeHeadline": "County to study AI data centre impacts",
+  "dek": "County Council endorsed a motion on Sept. 2 directing the Planning Department to report on land use, power, water and other effects of AI-related data centres in Lambton County.",
+  "summary": "Lambton County Council directed its planners to report in early 2027 on potential impacts of AI-related data centre development in the county.",
+  "tldr": [
+    "Council endorsed a motion on Sept. 2 for a staff report on AI-related data centre development.",
+    "The report is to cover land use, zoning, electrical power, water use, environmental impacts, jobs and municipal infrastructure.",
+    "It is to be presented to Council in early 2027."
+  ],
+  "whyItMatters": "The motion asks planners to assess how AI-related data centres could affect land use, power supply, water and infrastructure in the county.",
+  "whatsNext": "The County says the report will be presented to Council in early 2027.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-09-02",
+  "author": "SarniaIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Lambton County to report on AI data centres",
+  "seoDescription": "Lambton County Council asked planners for a report on AI data centre impacts on land use, power, water and the environment, due in early 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "Lambton County Council endorsed a motion on Sept. 2 directing the County Planning Department to prepare a report on potential impacts of AI-related data centre development within Lambton County."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Land use and zoning",
+        "Electrical power supply and capacity",
+        "Water consumption",
+        "Environmental impacts",
+        "Job creation",
+        "Municipal infrastructure requirements"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The report is to be presented to Council in early 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "What is not known",
+      "id": "what-is-not-known"
+    },
+    {
+      "kind": "p",
+      "text": "The County's summary does not name any specific data centre proposal."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Lambton",
+      "title": "Council Highlights - September 2026",
+      "url": "https://www.lambtoncounty.ca/news/posts/council-highlights-september-2026/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-02"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "kingston-city-ends-interest-st-peter-st-patrick-school-properties-council-nov-3",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Kingston ends its bids to buy St. Peter and St. Patrick school properties",
+  "homeHeadline": "City drops plans to buy two Catholic school sites",
+  "dek": "Council directed staff on Nov. 3 to release the Catholic school board from agreements for 48 Seventh Ave. and 158 Patrick St. The City had hoped to keep both sites in institutional use.",
+  "summary": "Kingston Council directed staff on Nov. 3 to end conditional agreements to buy two surplus Catholic school properties, St. Peter on Seventh Avenue and St. Patrick on Patrick Street.",
+  "tldr": [
+    "Council directed City staff on Nov. 3 to give the Algonquin and Lakeshore Catholic District School Board mutual releases for both agreements, ending the City's interest in the properties.",
+    "St. Peter Catholic School, 48 Seventh Ave., failed to clear the City's due diligence; no lease process will be launched.",
+    "Two submissions to the City's call for institutional buyers for St. Patrick Catholic School, 158 Patrick St., did not meet the agreement's financial conditions."
+  ],
+  "whyItMatters": "Both former schools were declared surplus by the school board, and the City had tried in July to keep them in institutional use; that effort has now ended.",
+  "topic": "neighbourhoods",
+  "seoTitle": "Kingston ends bids for St. Peter, St. Patrick school sites",
+  "seoDescription": "Kingston Council ended its conditional agreements to buy St. Peter (48 Seventh Ave.) and St. Patrick (158 Patrick St.) school properties on Nov. 3.",
+  "eventDate": "2026-11-04",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kingston is no longer pursuing the purchase of two surplus Catholic school properties. At its Nov. 3 meeting, Council directed City staff to give the Algonquin and Lakeshore Catholic District School Board (ALCDSB) mutual releases for the City's agreements to buy both sites. The City announced the outcome on Nov. 4."
+    },
+    {
+      "kind": "p",
+      "text": "The City had entered conditional agreements of purchase and sale for the properties in July 2026. It said at the time it wanted them to remain in institutional use, meaning uses such as a daycare, school, community centre, place of worship or library. It said that did not include social services such as housing or homelessness services."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "The two properties",
+      "rows": [
+        {
+          "label": "St. Peter Catholic School, 48 Seventh Ave.",
+          "value": "Agreement was conditional on City due diligence. After staff reported results to Council, they were directed to release the agreement. The City will not issue a call for institutional users to lease or lease-to-own the site."
+        },
+        {
+          "label": "St. Patrick Catholic School, 158 Patrick St.",
+          "value": "Agreement was conditional on finding an institutional user to buy the site from the City at fair market value. A call for submissions opened July 9 and closed Sept. 4. It drew two submissions, neither of which met the agreement's financial conditions."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's July announcement said St. Peter sits next to Ron LaVallee Park and that City ownership would have kept options open for park expansion. No park expansion projects had been proposed."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City's Nov. 4 notice does not say what the school board will do with the two properties now that the City has stepped back."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "Update on the City of Kingston's agreements to purchase two surplus school properties",
+      "url": "https://www.cityofkingston.ca/news/posts/update-on-the-city-of-kingstons-agreements-to-purchase-two-surplus-school-properties/",
+      "published": "2026-11-04",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "City of Kingston",
+      "title": "City seeks to enable two surplus school sites to maintain their institutional use through acquisition",
+      "url": "https://www.cityofkingston.ca/news/posts/city-seeks-to-enable-two-surplus-school-sites-to-maintain-their-institutional-use-through-acquisition/",
+      "published": "2026-07-09",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

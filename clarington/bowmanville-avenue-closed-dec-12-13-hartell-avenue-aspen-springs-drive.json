@@ -1,0 +1,95 @@
+{
+  "slug": "bowmanville-avenue-closed-dec-12-13-hartell-avenue-aspen-springs-drive",
+  "review": {
+    "status": "approved",
+    "by": "ClaringtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "ClaringtonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": false,
+  "headline": "Bowmanville Avenue closed Dec. 12 and 13 between Hartell Avenue and Aspen Springs Drive",
+  "homeHeadline": "Bowmanville Avenue closed Dec. 12 and 13",
+  "dek": "Durham Region says sanitary sewer work for the widening of Bowmanville Avenue (Regional Road 57) will close the road from Hartell Avenue to Aspen Springs Drive, with a detour via Waverley Road. Businesses stay open.",
+  "summary": "Bowmanville Avenue will be closed between Hartell Avenue and Aspen Springs Drive on Dec. 12 and 13 for sanitary sewer work in the road widening.",
+  "tldr": [
+    "The closure runs Dec. 12 to 13 on Bowmanville Avenue from Hartell Avenue to the north side of Aspen Springs Drive.",
+    "Traffic is detoured via Waverley Road, Roenigk Road and King Street.",
+    "The work is part of widening Bowmanville Avenue from two to four lanes; businesses remain open."
+  ],
+  "whyItMatters": "Drivers who use Bowmanville Avenue on the weekend will need the detour, and weather may change the schedule.",
+  "whatsNext": "The closure is scheduled for Dec. 12 and 13, weather permitting.",
+  "topic": "transit",
+  "seoTitle": "Bowmanville Avenue closed Dec. 12 and 13 between Hartell Avenue a",
+  "seoDescription": "Durham Region says sanitary sewer work for the widening of Bowmanville Avenue (Regional Road 57) will close the road from Hartell Avenue to Aspen Springs Drive,",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "Closure ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Region of Durham says Bowmanville Avenue (Regional Road 57) will be closed from Hartell Avenue to the north side of Aspen Springs Drive in Bowmanville on Dec. 12 and 13. The closure is to complete sanitary sewer installation as part of the widening of the road from two to four lanes. Unfavourable weather may affect the schedule."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Closure and detour",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Dec. 12 to 13"
+        },
+        {
+          "label": "Where",
+          "value": "Bowmanville Avenue, Hartell Avenue to north side of Aspen Springs Drive"
+        },
+        {
+          "label": "Detour from the south",
+          "value": "Waverley Road to Roenigk Road to King Street"
+        },
+        {
+          "label": "Detour from the north",
+          "value": "King Street to Roenigk Road to Waverley Road"
+        },
+        {
+          "label": "Why",
+          "value": "Sanitary sewer installation for the widening to four lanes"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Local residential and business access will be maintained by travelling northbound through the soft closure at the Hartell Avenue intersection (the notice also spells it Hartwell Avenue). Businesses in the area will remain open. More information is at durham.ca/BowmanvilleAvenueWidening."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Regional Municipality of Durham",
+      "title": "Road closure at Bowmanville Avenue and Aspen Springs Drive in Clarington",
+      "url": "https://www.durham.ca/news/posts/road-closure-at-bowmanville-avenue-and-aspen-springs-drive-in-clarington/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ]
+}

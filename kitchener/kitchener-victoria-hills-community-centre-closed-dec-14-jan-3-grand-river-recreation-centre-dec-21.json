@@ -1,0 +1,99 @@
+{
+  "slug": "kitchener-victoria-hills-community-centre-closed-dec-14-jan-3-grand-river-recreation-centre-dec-21",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KitchenerIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Victoria Hills Community Centre closes Dec. 14 to Jan. 3; Grand River Rec Centre Dec. 21",
+  "homeHeadline": "Kitchener closures: Victoria Hills Community Centre, Grand River Rec Centre",
+  "dek": "Victoria Hills Community Centre closes Dec. 14 to Jan. 3 for maintenance, with food distribution continuing until Dec. 14. Grand River Recreation Centre closes Dec. 21 for boiler work.",
+  "summary": "Victoria Hills Community Centre will close Dec. 14 to Jan. 3 for maintenance, and Grand River Recreation Centre will close Dec. 21 for boiler maintenance.",
+  "tldr": [
+    "Victoria Hills Community Centre: closed Dec. 14, 2026 to Jan. 3, 2027; services resume Jan. 4.",
+    "The library locker is unavailable during the closure; the last day to use it is Dec. 9.",
+    "Grand River Recreation Centre: closed Dec. 21 from 9 a.m. for boiler maintenance, reopening Dec. 22."
+  ],
+  "whyItMatters": "People who use the library locker or food distribution at Victoria Hills have limited dates to plan around.",
+  "whatsNext": "Victoria Hills registration help: 519-741-2907.",
+  "topic": "neighbourhoods",
+  "townWide": true,
+  "seoTitle": "Victoria Hills Community Centre closes Dec. 14 to Jan. 3; Grand R",
+  "seoDescription": "Victoria Hills Community Centre closes Dec. 14 to Jan. 3 for maintenance, with food distribution continuing until Dec. 14. Grand River Recreation Centre closes ",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Victoria Hills Community Centre closes",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Grand River Recreation Centre closes for the day",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kitchener has announced two temporary closures this month."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Victoria Hills Community Centre",
+          "value": "Closed for maintenance Dec. 14, 2026 to Jan. 3, 2027; regular services and programs resume Jan. 4"
+        },
+        {
+          "label": "Library locker",
+          "value": "Kitchener Public Library locker unavailable; last day to access it is Dec. 9"
+        },
+        {
+          "label": "Food distribution",
+          "value": "Continues until Dec. 14 through Gym A"
+        },
+        {
+          "label": "Grand River Recreation Centre",
+          "value": "Closed 9 a.m. Monday, Dec. 21 for boiler maintenance; expected to reopen Tuesday, Dec. 22"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For program registration or assistance at Victoria Hills, call 519-741-2907."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Victoria Hills Community Centre Closure",
+      "url": "https://www.kitchener.ca/news/posts/victoria-hills-community-centre-closure/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of Kitchener",
+      "title": "Grand River Recreation Centre temporary closure - December 21",
+      "url": "https://www.kitchener.ca/news/posts/grand-river-recreation-centre-temporary-closure-december-21/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ],
+  "eventDate": "2026-12-03"
+}

@@ -1,0 +1,96 @@
+{
+  "headline": "Essex Region Conservation Authority expects to merge into regional authority Feb. 1, 2027",
+  "homeHeadline": "ERCA expects to merge into Western Lake Erie authority Feb. 1",
+  "dek": "ERCA says it expects to join the Upper Thames River, Lower Thames Valley and St. Clair Region authorities, and its board approved a status quo 2027 draft budget in September with municipal funding unchanged from 2026.",
+  "summary": "The Essex Region Conservation Authority expects to merge with three other authorities on Feb. 1, 2027, as the Province directed, and approved a status quo 2027 draft budget.",
+  "tldr": [
+    "The merged body will be the Western Lake Erie Regional Conservation Authority, expected Feb. 1, 2027.",
+    "ERCA's 2027 draft budget keeps total municipal funding at the 2026 level, offset by accumulated surplus.",
+    "The draft excludes transition costs and any merger-related impacts, as the Province requested."
+  ],
+  "whyItMatters": "ERCA says the merger will change the structure and governance of the conservation authority serving the Windsor-Essex watershed.",
+  "eventDate": "2026-11-19",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "ERCA to merge into Western Lake Erie authority Feb. 1, 2027",
+  "seoDescription": "The Essex Region Conservation Authority expects to merge with three authorities on Feb. 1, 2027; its 2027 draft budget keeps municipal funding level.",
+  "keyDates": [
+    {
+      "date": "2027-02-01",
+      "precision": "day",
+      "label": "Anticipated merger date",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-21",
+      "precision": "day",
+      "label": "ERCA Annual Meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Essex Region Conservation Authority (ERCA) expects to merge with the Upper Thames River, Lower Thames Valley and St. Clair Region conservation authorities to form the Western Lake Erie Regional Conservation Authority (WLERCA) on Feb. 1, 2027, ERCA says. The consolidation was directed by the Province of Ontario under a regional conservation authority framework, set up through amendments to the Conservation Authorities Act in 2025."
+    },
+    {
+      "kind": "section",
+      "heading": "2027 budget",
+      "id": "2027-budget"
+    },
+    {
+      "kind": "p",
+      "text": "ERCA's board approved a draft 2027 budget in September for circulation to member municipalities. Total municipal funding stays at the 2026 level, offset by accumulated surplus. The Province asked each authority to prepare its 2027 budget on the same basis as 2026 and approve it before Dec. 31, 2026, so ERCA's budget is a status quo, full-year plan that does not include transition costs or merger-related changes to governance, staffing, services, assets, reserves or funding. ERCA noted actual 2027 operations may differ depending on provincial direction."
+    },
+    {
+      "kind": "p",
+      "text": "Projects highlighted for 2027 include restoration and climate resiliency work at Hillman Marsh and the Detroit River wetlands, invasive species management (including Hydrilla and Phragmites), more than 50,000 trees planted, 70 acres of habitat restored, and dyke repairs and trail work at the Collavino Conservation Area."
+    },
+    {
+      "kind": "section",
+      "heading": "Governance and what's next",
+      "id": "governance-and-what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "In October ERCA posted that the Province plans further amendments to the Conservation Authorities Act and the Clean Water Act, and is seeking early input on watershed councils that regional authorities must set up so local interests are considered. The merger means ERCA's 2026 conservation awards will be the final ERCA awards. ERCA's annual meeting is Jan. 21, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Essex Region Conservation Authority",
+      "title": "ERCA Approves 2027 Draft Budget Priorities",
+      "url": "https://www.essexregionconservation.ca/post/erca-approves-2027-draft-budget-priorities",
+      "published": "2026-09-15",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Essex Region Conservation Authority",
+      "title": "Additional Provincial Amendments Planned",
+      "url": "https://www.essexregionconservation.ca/post/additional-provincial-amendments-planned",
+      "published": "2026-10-30",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Essex Region Conservation Authority",
+      "title": "ERCA Seeking Nominees for Conservation Legacy Award",
+      "url": "https://www.essexregionconservation.ca/post/erca-seeking-nominees-for-conservation-legacy-award",
+      "published": "2026-11-19",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "windsor-erca-merger-western-lake-erie-regional-conservation-authority-february-1-2027",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WindsorIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

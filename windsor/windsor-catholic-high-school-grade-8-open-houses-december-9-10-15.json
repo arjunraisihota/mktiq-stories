@@ -1,0 +1,92 @@
+{
+  "headline": "Windsor-Essex Catholic high school Grade 8 open houses remain Dec. 9, 10 and 15",
+  "homeHeadline": "Catholic high school Grade 8 open houses on Dec. 9, 10 and 15",
+  "dek": "Windsor-Essex Catholic District School Board high schools host Grade 8 open houses from 6 to 8 p.m., doors open 5:30. Catholic Central, St. Joseph's and Cardinal Carter, in Leamington, are still to come.",
+  "summary": "The Windsor-Essex Catholic District School Board's Grade 8 open houses continue Dec. 9 at Catholic Central, Dec. 10 at St. Joseph's and Dec. 15 at Cardinal Carter.",
+  "tldr": [
+    "Catholic Central High School: Wednesday, Dec. 9, 6 to 8 p.m.",
+    "St. Joseph's Catholic High School: Thursday, Dec. 10, 6 to 8 p.m.",
+    "Cardinal Carter Catholic Secondary School (Leamington): Tuesday, Dec. 15, 6 to 8 p.m."
+  ],
+  "whyItMatters": "The open houses let Grade 8 students and parents compare high schools before choosing.",
+  "eventDate": "2026-11-30",
+  "topic": "schools",
+  "townWide": true,
+  "seoTitle": "Catholic high school Grade 8 open houses: Dec. 9, 10, 15",
+  "seoDescription": "Remaining WECDSB Grade 8 high school open houses: Catholic Central Dec. 9, St. Joseph's Dec. 10 and Cardinal Carter Dec. 15, 6 to 8 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Catholic Central High School open house",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "St. Joseph's Catholic High School open house",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Cardinal Carter Catholic Secondary School open house",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Windsor-Essex Catholic District School Board (WECDSB) is hosting open houses at its high schools for Grade 8 students. As of Dec. 7, three remain. Each runs 6 to 8 p.m., with doors open at 5:30 p.m."
+    },
+    {
+      "kind": "facts",
+      "caption": "Remaining open houses",
+      "rows": [
+        {
+          "label": "Catholic Central High School",
+          "value": "Wednesday, Dec. 9"
+        },
+        {
+          "label": "St. Joseph's Catholic High School",
+          "value": "Thursday, Dec. 10"
+        },
+        {
+          "label": "Cardinal Carter Catholic Secondary School",
+          "value": "Tuesday, Dec. 15 (in Leamington)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Open houses for Assumption College Catholic High School, F.J. Brennan Catholic High School, Holy Names Catholic High School, St. Anne Catholic Secondary School and St. Thomas of Villanova Catholic Secondary School were held Nov. 25 to Dec. 3, according to the board's schedule."
+    },
+    {
+      "kind": "p",
+      "text": "The board's notice encourages Grade 8 students to visit the high schools to see what each offers."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor-Essex Catholic District School Board",
+      "title": "Grade 8 Nights",
+      "url": "https://www.wecdsb.on.ca/cms/One.aspx?portalId=58453&pageId=110388810",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "windsor-catholic-high-school-grade-8-open-houses-december-9-10-15",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WindsorIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

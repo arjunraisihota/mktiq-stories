@@ -1,0 +1,69 @@
+{
+  "slug": "st-catharines-civic-carol-concert-dec-8-st-thomas-anglican",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "36th Civic Carol Concert is Tuesday, Dec. 8, at St. Thomas Anglican Church",
+  "homeHeadline": "Civic Carol Concert is Dec. 8 at St. Thomas Anglican",
+  "dek": "The City says the free noon concert at 99 Ontario St. features local choirs and brass, with donations going to Community Care of St. Catharines and Thorold. It will be broadcast on YourTV Niagara.",
+  "summary": "The City's 36th annual Civic Carol Concert runs noon to 1:30 p.m. Tuesday, Dec. 8, at St. Thomas Anglican Church, with free admission and donations to Community Care.",
+  "tldr": [
+    "Tuesday, Dec. 8, noon to 1:30 p.m. at St. Thomas Anglican Church, 99 Ontario St.; doors open at 11:30 a.m.",
+    "Admission is free; donations support Community Care of St. Catharines and Thorold.",
+    "The concert will be broadcast on YourTV Niagara; times were still being finalized."
+  ],
+  "whyItMatters": "Donations support food, housing, clothing and emergency health help for people in need, the City says.",
+  "whatsNext": "The concert is Dec. 8; broadcast times are on yourtv.tv/niagara/schedule.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-24",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Civic Carol Concert is Dec. 8 at St. Thomas Anglican",
+  "seoDescription": "The free noon concert at 99 Ontario St. features local choirs and brass, with donations going to Community Care of St. Catharines and Thorold. It will be broadc",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Civic Carol Concert, noon to 1:30 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines presents its 36th annual Civic Carol Concert on Tuesday, Dec. 8, from noon to 1:30 p.m. at St. Thomas Anglican Church, 99 Ontario St. Doors open at 11:30 a.m. and admission is free."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Performers: the Ridley College Vocal Ensemble, the Laura Secord Secondary School Concert Choir and the Civic Brass Ensemble, plus a Massed Choir conducted by Brad Barnham with organist Lesley Kingham.",
+        "Speaker: David Ceglie, CEO of Hotel Dieu Shaver Health and Rehabilitation Centre.",
+        "Donations: monetary donations support Community Care of St. Catharines and Thorold, which provides food security, housing help, clothing and emergency health support.",
+        "Broadcast: YourTV Niagara; check yourtv.tv/niagara/schedule for times."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Civic Carol Concert Set for Dec. 8",
+      "url": "https://www.stcatharines.ca/news/posts/civic-carol-concert-set-for-dec-8/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-24"
+    }
+  ]
+}

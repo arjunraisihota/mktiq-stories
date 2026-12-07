@@ -1,9 +1,29 @@
 {
- "version": "2026-12-07T15:23:13.401Z",
+ "version": "2026-12-07T16:17:16.102Z",
  "stories": [
   {
    "slug": "belleville-driver-charged-dangerous-operation-moira-street-west-elgin-street-dec-3",
    "v": "efea7efbec",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "belleville-hpedsb-declares-queen-victoria-quinte-secondary-sir-winston-churchill-schools-surplus",
+   "v": "df3bd64811",
+   "d": "2026-10-07"
+  },
+  {
+   "slug": "belleville-hpedsb-new-trustees-2026-2030-binder-chair-charlton-vice-chair",
+   "v": "17cdc20309",
+   "d": "2026-11-16"
+  },
+  {
+   "slug": "belleville-hpedsb-student-bus-passes-belleville-transit-grades-9-12-2026-2027",
+   "v": "06df838b70",
+   "d": "2026-08-26"
+  },
+  {
+   "slug": "belleville-loyalist-college-cybersecurity-incident-privacy-notification-international-applicants",
+   "v": "a62a729152",
    "d": "2026-12-04"
   },
   {
@@ -15,6 +35,26 @@
    "slug": "belleville-police-headquarters-tammies-jammies-pajama-drop-off-until-dec-20",
    "v": "8025b795aa",
    "d": "2026-11-19"
+  },
+  {
+   "slug": "belleville-quinte-health-ambulance-offload-times-bgh-14-minutes-october",
+   "v": "22ee2ae34c",
+   "d": "2026-12-01"
+  },
+  {
+   "slug": "belleville-quinte-health-mental-health-and-crisis-services-new-name-wca-wing-walk-in",
+   "v": "27f8c269ca",
+   "d": "2026-09-01"
+  },
+  {
+   "slug": "belleville-quinte-health-sills-5-mental-health-inpatient-unit-safety-upgrades-parrott-foundation",
+   "v": "c7b09a30a5",
+   "d": "2026-11-19"
+  },
+  {
+   "slug": "belleville-rural-transit-federal-2-8-million-two-hybrid-buses-three-minibuses",
+   "v": "f8c29bc515",
+   "d": "2026-10-16"
   }
  ],
  "removed": []

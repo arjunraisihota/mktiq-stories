@@ -1,0 +1,86 @@
+{
+  "slug": "richmond-hill-council-adopts-official-plan-amendment-18-9-conformity-zoning-by-law-82-26",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "RichmondHillIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Richmond Hill adopted Official Plan Amendment 18.9 in September; ministry approval pending",
+  "homeHeadline": "Richmond Hill adopted Official Plan update 18.9; approval pending",
+  "dek": "Council adopted Official Plan Amendment 18.9 on Sept. 16 and passed Zoning By-law 82-26. The City's Sept. 23 notices say the amendment, which applies city-wide, goes to the province for approval.",
+  "summary": "Richmond Hill council adopted Official Plan Amendment 18.9 and Zoning By-law 82-26 on Sept. 16; the Plan amendment now goes to the Ministry of Municipal Affairs and Housing.",
+  "tldr": [
+    "Council adopted OPA 18.9 (By-law 81-26) and passed Zoning By-law 82-26 on Sept. 16.",
+    "OPA 18.9 applies to all lands in Richmond Hill and addresses provincial conformity.",
+    "The Official Plan amendment is forwarded to the Ministry of Municipal Affairs and Housing for approval."
+  ],
+  "whyItMatters": "The amendment updates city-wide policy on employment lands, transit station areas, natural hazards and more, which guides future development decisions.",
+  "whatsNext": "The City's notices say the Official Plan amendment goes to the Ministry of Municipal Affairs and Housing for approval; no decision has been published on the City's site.",
+  "eventDate": "2026-09-23",
+  "topic": "development",
+  "townWide": true,
+  "seoTitle": "Richmond Hill adopts Official Plan Amendment 18.9",
+  "seoDescription": "Richmond Hill Council adopted Official Plan Amendment 18.9 and Zoning By-law 82-26 on Sept. 16; the Plan amendment awaits ministry approval.",
+  "status": "adopted",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Richmond Hill Council adopted Amendment No. 18.9 to the Richmond Hill Official Plan on Sept. 16 through By-law 81-26. The City says the amendment updates the Official Plan to meet provincial conformity and consistency requirements, incorporates applicable policies of the York Region Official Plan and includes updates to improve implementation. It applies to all lands in the city."
+    },
+    {
+      "kind": "p",
+      "text": "On the same date Council passed Zoning By-law 82-26, which the City says implements OPA 18.9 along with housekeeping amendments. It affects all lands subject to Zoning By-law 93-25."
+    },
+    {
+      "kind": "section",
+      "heading": "Topics covered",
+      "id": "topics-covered"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Employment lands",
+        "Protected major transit station areas and Regional mixed-use corridors",
+        "Local centres",
+        "Environment, natural hazards and the greenway system",
+        "Climate change and sustainable development",
+        "Water resource management",
+        "The agricultural system and mineral aggregate and petroleum resources",
+        "Place-making and urban design"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Official Plan amendment goes to the Ministry of Municipal Affairs and Housing, the approval authority. The portions of the zoning by-law that implement it depend on the amendment coming into effect. The City published both notices on Sept. 23. The deadline to appeal the zoning by-law to the Ontario Land Tribunal was Oct. 13; the notices do not say whether any appeals were filed, and the City had not published a ministry decision as of Dec. 7."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Notice of Adoption - OPA 18.9",
+      "url": "https://www.richmondhill.ca/news/posts/notice-of-adoption-opa-189/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-23"
+    },
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Notice of Passing of Zoning By-Law 82-26",
+      "url": "https://www.richmondhill.ca/news/posts/notice-of-passing-of-zoning-by-law-82-26/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-23"
+    }
+  ]
+}

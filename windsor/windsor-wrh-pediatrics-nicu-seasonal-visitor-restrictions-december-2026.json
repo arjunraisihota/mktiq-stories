@@ -1,0 +1,95 @@
+{
+  "headline": "Windsor Regional Hospital limits visitors to pediatrics and NICU for respiratory season",
+  "homeHeadline": "WRH tightens pediatrics and NICU visiting for respiratory season",
+  "dek": "Seasonal restrictions are in place: two visitors per family at a time, all visitors over 16, and no visits by anyone showing signs of illness.",
+  "summary": "Windsor Regional Hospital has put seasonal visiting restrictions in place for its pediatric unit and NICU to protect young patients during respiratory season.",
+  "tldr": [
+    "Pediatric unit visiting hours are 8 a.m. to 8 p.m., with one caregiver allowed overnight.",
+    "Both units allow two visitors per family at a time, and all visitors must be over 16, including siblings.",
+    "NICU parents are welcome 24 hours except during shift change, 6:45 to 7:45 a.m. and p.m."
+  ],
+  "whyItMatters": "Families with a child in hospital or a newborn in intensive care need the current rules before they visit.",
+  "eventDate": "2026-12-02",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "WRH pediatrics, NICU visitor restrictions for winter",
+  "seoDescription": "Windsor Regional Hospital's seasonal visiting rules for pediatrics and the NICU: two visitors per family, visitors over 16, strict illness screening.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Windsor Regional Hospital said on Dec. 2 that seasonal visiting restrictions are now in place for its pediatric unit and Neonatal Intensive Care Unit (NICU) as respiratory season continues. The hospital did not give an end date."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Pediatric unit",
+      "rows": [
+        {
+          "label": "Visiting hours",
+          "value": "8 a.m. to 8 p.m."
+        },
+        {
+          "label": "Overnight",
+          "value": "One caregiver may stay"
+        },
+        {
+          "label": "Visitors",
+          "value": "Two per family at a time, including parents; all visitors over 16, including siblings"
+        }
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "NICU",
+      "rows": [
+        {
+          "label": "Parents",
+          "value": "Welcome 24 hours except during shift change, 6:45 to 7:45 a.m. and p.m."
+        },
+        {
+          "label": "Other visitors",
+          "value": "12 p.m. to 6 p.m., when a parent is at the bedside"
+        },
+        {
+          "label": "Visitors",
+          "value": "Two per family at a time, including parents; all visitors over 16, including siblings"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Anyone showing signs of illness, such as cough, fever, chills or sore throat, will not be able to visit until they feel better, and should report symptoms to staff before entering either unit. Strict screening is in effect in the NICU."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital's general visitor guidelines are posted on its website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "Visitor Restrictions for Pediatrics & NICU",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15492",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "windsor-wrh-pediatrics-nicu-seasonal-visitor-restrictions-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WindsorIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

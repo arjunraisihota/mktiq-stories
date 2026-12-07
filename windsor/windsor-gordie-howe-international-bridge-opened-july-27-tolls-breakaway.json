@@ -1,0 +1,107 @@
+{
+  "headline": "Gordie Howe International Bridge, open since July 27: tolls $8, or $6 with Breakaway",
+  "homeHeadline": "Gordie Howe bridge open since July 27: $8 toll, $6 with Breakaway",
+  "dek": "The six-lane, 2.5-kilometre crossing between Windsor and Detroit opened to traffic July 27. The bridge authority's toll page, read Dec. 7, lists $8 CAD for a passenger vehicle and $6 CAD with a Breakaway account.",
+  "summary": "The Gordie Howe International Bridge has been open since July 27; the bridge authority's toll page lists $8 CAD for a passenger vehicle, or $6 CAD with a Breakaway account.",
+  "tldr": [
+    "Opened July 27, 2026, with six bridge lanes, 16 toll lanes and 60 inspection lanes.",
+    "Passenger vehicles pay $8 CAD ($5.75 USD), or $6 CAD with Breakaway; larger vehicles pay $12 CAD per axle, or $9.60 CAD with Breakaway.",
+    "Canada and the U.S. agreed to a 15-year economic development fund tied to a portion of bridge profits."
+  ],
+  "whyItMatters": "The bridge is a new Windsor-Detroit crossing with tolls for vehicles and a toll-free path for walkers and cyclists.",
+  "eventDate": "2026-07-10",
+  "topic": "transit",
+  "townWide": true,
+  "seoTitle": "Gordie Howe bridge open since July 27; tolls $8, $6 Breakaway",
+  "seoDescription": "The Gordie Howe International Bridge has been open since July 27. Current toll rates and the Breakaway discount for the Windsor-Detroit crossing.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Gordie Howe International Bridge between Windsor, Ontario and Detroit, Michigan has been open to traffic since Monday, July 27, 2026. The Windsor-Detroit Bridge Authority (WDBA) announced the date on July 10, after Canada and Michigan agreed to open the bridge with the support of the U.S. government. Officials held a ribbon-cutting ceremony on July 24."
+    },
+    {
+      "kind": "section",
+      "heading": "Toll rates",
+      "id": "toll-rates"
+    },
+    {
+      "kind": "facts",
+      "caption": "Toll rates listed on the bridge authority's website, read Dec. 7",
+      "rows": [
+        {
+          "label": "Personal vehicle",
+          "value": "$8.00 CAD / $5.75 USD; $6.00 CAD / $4.35 USD with Breakaway"
+        },
+        {
+          "label": "Personal vehicle with trailer",
+          "value": "$8.00 CAD plus $8.00 per trailer; $6.00 CAD plus $6.00 per trailer with Breakaway"
+        },
+        {
+          "label": "Large commercial and passenger vehicles",
+          "value": "$12.00 CAD / $8.75 USD per axle; $9.60 CAD / $6.90 USD per axle with Breakaway"
+        },
+        {
+          "label": "Hazardous and oversized vehicles",
+          "value": "$12.00 CAD / $8.75 USD per axle; $9.60 CAD / $6.90 USD per axle with Breakaway; additional fees may apply"
+        },
+        {
+          "label": "Walking and cycling",
+          "value": "Toll-free on the multi-use path"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Breakaway is the toll discount program: tagged vehicles drive through any open toll lane and the charge goes to their account. WDBA says all toll rates are subject to change, and that card payments at the toll lane are charged at the Canadian rate. Registration is at gordiehoweinternationalbridge.com."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Design: a six-lane, cable-stayed bridge about 2.5 kilometres long with an 853-metre main span, 16 toll lanes and 60 Canada and U.S. inspection lanes, linking Highway 401 and Interstate 75.",
+        "Local benefit: WDBA says the project contributed an estimated $1.3 billion to Windsor's GDP and included more than 455 student work placements.",
+        "Economic fund: Canada and the U.S. agreed to a 15-year economic development fund tied to a portion of profits from bridge operations, and the authority will work with the U.S. government on toll-rate adjustments, seeking concurrence for certain non-market-related toll changes."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor-Detroit Bridge Authority",
+      "title": "The Gordie Howe International Bridge will open on July 27th, strengthening trade, connectivity, and economic development",
+      "url": "https://gordiehoweinternationalbridge.com/the-gordie-howe-international-bridge-will-open-on-july-27/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-10"
+    },
+    {
+      "publisher": "Windsor-Detroit Bridge Authority",
+      "title": "Celebrating the Gordie Howe International Bridge",
+      "url": "https://gordiehoweinternationalbridge.com/celebrating-the-gordie-howe-international-bridge/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-24"
+    },
+    {
+      "publisher": "Windsor-Detroit Bridge Authority",
+      "title": "Toll Rates",
+      "url": "https://gordiehoweinternationalbridge.com/toll-rates/",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "windsor-gordie-howe-international-bridge-opened-july-27-tolls-breakaway",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WindsorIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

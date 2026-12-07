@@ -1,0 +1,72 @@
+{
+  "slug": "midland-gbgh-summer-demand-135-percent-occupancy-admissions-up-24-percent",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "GBGH reported 135% average acute medical occupancy over the summer",
+  "homeHeadline": "GBGH: 135% average acute occupancy over the summer",
+  "dek": "Georgian Bay General Hospital said on Sept. 29 that from June 1 to Labour Day admissions from its Emergency Department rose 24 percent and mental health visits 16 percent from last year, while acute medical occupancy averaged 135 percent.",
+  "summary": "Georgian Bay General Hospital said summer demand rose: ED admissions up 24 percent, mental health visits up 16 percent, acute medical occupancy averaging 135 percent.",
+  "tldr": [
+    "From June 1 to Labour Day, admissions from the Emergency Department were up 24 percent and mental health visits up 16 percent, the hospital said.",
+    "Acute medical occupancy averaged 135 percent and peaked at 157 percent on Labour Day.",
+    "The hospital expected demand to stay high into fall and flu season; its Emergency Department remains open 24 hours a day."
+  ],
+  "whyItMatters": "The hospital said sustained pressure could mean longer wait times and care in temporary spaces.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-09-29",
+  "author": "MidlandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "GBGH reports 135% acute occupancy over the summer",
+  "seoDescription": "Georgian Bay General Hospital said ED admissions rose 24 percent and acute medical occupancy averaged 135 percent from June 1 to Labour Day.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Georgian Bay General Hospital said on Sept. 29 that it operated under sustained pressure over the summer. Between June 1 and Labour Day, its Emergency Department saw about the same number of patients as in the same period last year, but more needed comprehensive care. The figures are the hospital's own."
+    },
+    {
+      "kind": "facts",
+      "caption": "Summer 2026 at GBGH",
+      "rows": [
+        {
+          "label": "Admissions from the Emergency Department",
+          "value": "Up 24 percent"
+        },
+        {
+          "label": "Mental health visits",
+          "value": "Up 16 percent from 2025"
+        },
+        {
+          "label": "Diagnostic imaging patients",
+          "value": "Up 15 percent"
+        },
+        {
+          "label": "Acute medical occupancy",
+          "value": "135 percent average; peak 157 percent on Labour Day"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The hospital said it has expanded its GBGH@Home program, nearly doubling the number of patients supported with hospital-level monitoring at home in recent months. It said demand is expected to stay high into fall and flu season, with possible longer wait times and care in temporary spaces. GBGH said its Emergency Department remains open 24 hours a day, seven days a week."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Georgian Bay General Hospital",
+      "title": "No Summer Holiday for GBGH: Georgian Bay General Hospital Experiences Significant Increase in Patient Complexity and Demand",
+      "url": "https://gbgh.on.ca/no-summer-holiday-for-gbgh-georgian-bay-general-hospital-experiences-significant-increase-in-patient-complexity-and-demand/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-29"
+    }
+  ]
+}

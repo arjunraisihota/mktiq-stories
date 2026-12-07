@@ -1,0 +1,86 @@
+{
+  "slug": "belleville-quinte-health-ambulance-offload-times-bgh-14-minutes-october",
+  "review": {
+    "status": "approved",
+    "by": "BellevilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "BellevilleIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Quinte Health cuts ambulance offload times; Belleville General at 14 minutes in October",
+  "homeHeadline": "Ambulance offload at Belleville General down to 14 minutes",
+  "dek": "Quinte Health says it has beaten the 30-minute provincial target by at least one-third since April. At Belleville General Hospital the 90th percentile fell from 21 minutes in April to 14 in October.",
+  "summary": "Quinte Health says ambulance offload times at Belleville General Hospital improved from 21 minutes in April to 14 minutes in October, well within the 30-minute provincial target.",
+  "tldr": [
+    "At Belleville General Hospital, the 90th percentile ambulance offload time fell from 21 minutes in April to 14 minutes in October.",
+    "At Trenton Memorial Hospital it fell from 18 minutes to 10 minutes over the same period.",
+    "Across Quinte Health, offload time was 14 minutes in October and 15 minutes in November, against a 30-minute provincial target."
+  ],
+  "whyItMatters": "Faster transfers get patients into care sooner and return ambulances to the community sooner to answer other calls.",
+  "topic": "neighbourhoods",
+  "seoTitle": "Belleville General ambulance offload down to 14 minutes",
+  "seoDescription": "Quinte Health says ambulance offload times at Belleville General fell from 21 minutes in April to 14 in October, inside the 30-minute provincial target.",
+  "eventDate": "2026-12-01",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Quinte Health reported on Dec. 1 that patients arriving by ambulance at its emergency departments are being transferred to hospital care faster. Since April, the hospital group says it has consistently beaten the 30-minute provincial target for ambulance offload times by at least one-third."
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "facts",
+      "caption": "90th percentile ambulance offload time",
+      "rows": [
+        {
+          "label": "Belleville General Hospital",
+          "value": "21 minutes in April; 14 minutes in October"
+        },
+        {
+          "label": "Trenton Memorial Hospital",
+          "value": "18 minutes in April; 10 minutes in October"
+        },
+        {
+          "label": "Quinte Health overall",
+          "value": "14 minutes in October; 15 minutes in November"
+        },
+        {
+          "label": "Provincial target",
+          "value": "30 minutes"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Ambulance offload time measures how quickly care is transferred from paramedics to hospital staff after a patient arrives at the emergency department. The 90th percentile means 90 per cent of patients arriving by ambulance were transferred within that time."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Quinte Health credits emergency department nurses, paramedics, registration staff and health records teams. It says faster transfers help ambulances return to the road to respond to other emergencies. The hospital group notes that emergency departments continue to see significant demand."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Quinte Health",
+      "title": "Faster Ambulance Offload Times Helping Improve Care and Community Response",
+      "url": "https://quintehealth.ca/news-story/faster-ambulance-offload-times-helping-improve-care-and-community-response/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

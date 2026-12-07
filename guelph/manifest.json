@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T15:23:13.403Z",
+ "version": "2026-12-07T16:17:16.108Z",
  "stories": [
   {
    "slug": "guelph-council-december-15-2026-100-norfolk-street-library-sale-consent-court-services-prosecutions",
@@ -17,9 +17,24 @@
    "d": "2026-11-03"
   },
   {
+   "slug": "guelph-general-hospital-redevelopment-update-speedvale-phase-2-18-million-provincial-7-1-million",
+   "v": "9254e6b10b",
+   "d": "2026-10-05"
+  },
+  {
+   "slug": "guelph-homecoming-working-group-university-police-city-hospital-unsanctioned-gatherings",
+   "v": "6ada6a3182",
+   "d": "2026-10-08"
+  },
+  {
    "slug": "guelph-lawrence-avenue-audrey-avenue-paving-lane-reductions-december-7",
    "v": "78ca9f644b",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "guelph-main-library-closes-february-1-2027-new-central-library-baker-street-april-target",
+   "v": "5afb145f9d",
+   "d": "2026-09-29"
   },
   {
    "slug": "guelph-man-arrested-replica-firearm-near-school-willow-dawson",
@@ -27,14 +42,34 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "guelph-ontario-land-tribunal-upholds-development-charges-601-scottsdale-drive-student-housing",
+   "v": "41a625ff6f",
+   "d": "2026-10-30"
+  },
+  {
    "slug": "guelph-police-seek-brampton-man-found-guilty-sexual-assault-trial-in-absence",
    "v": "c68d6a7379",
    "d": "2026-12-03"
   },
   {
+   "slug": "guelph-riverside-park-cricket-pitch-concrete-synthetic-turf-upgrade-opening-june-2027",
+   "v": "1c71728ec1",
+   "d": "2026-11-13"
+  },
+  {
    "slug": "guelph-transit-digital-signage-central-station-stone-road-mall",
    "v": "97f2148e40",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "guelph-transit-future-ready-action-plan-proposed-network-10-high-frequency-routes-council-next",
+   "v": "fb05a89e7a",
+   "d": "2026-11-09"
+  },
+  {
+   "slug": "guelph-transit-route-98-new-service-november-1-every-20-minutes-weekdays-new-stops",
+   "v": "8b54418b50",
+   "d": "2026-10-23"
   },
   {
    "slug": "guelph-wilson-street-corridor-public-artwork-removed-graffiti-repair-in-flight-mural-sudden-garden",

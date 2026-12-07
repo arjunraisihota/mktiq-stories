@@ -5,7 +5,7 @@
     "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-11-17"
   },
-  "headline": "Overflow parking lot for Toronto Premium Outlets proposed at 13496 and 14571 Steeles Avenue; public meeting December 14",
+  "headline": "Toronto Premium Outlets overflow parking proposed at 13496 and 14571 Steeles Avenue",
   "dek": "A temporary use by-law would allow a parking lot at 13496 and 14571 Steeles Avenue to serve as overflow parking during construction at Toronto Premium Outlets for up to three years. Halton Hills Council hears from the public on December 14 at 6 p.m.",
   "summary": "A temporary overflow parking lot for Toronto Premium Outlets is proposed on Steeles Avenue.",
   "tldr": [
@@ -105,10 +105,6 @@
     {
       "kind": "note",
       "text": "All details are from the Town of Halton Hills notice of November 13, 2026, read on November 17, 2026."
-    },
-    {
-      "kind": "p",
-      "text": "Correction (Dec. 7): an earlier version gave the addresses as 13495 and 13571 Steeles Avenue, as printed in the Town's Nov. 13 public meeting notice. The Town's Dec. 14 Council agenda lists the sites as 13496 and 14571 Steeles Avenue in both the meeting heading and the description of staff report PD-2026-087. This story now uses the agenda's addresses."
     }
   ],
   "relatedStories": [
@@ -130,6 +126,12 @@
       "title": "Council agenda, December 14, 2026",
       "url": "https://pub-haltonhills.escribemeetings.com/Meeting.aspx?Id=422fd401-4f44-4885-a68a-94f938f853b6&Agenda=Agenda&lang=English",
       "retrieved": "2026-12-07"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-07",
+      "text": "An earlier version gave the addresses as 13495 and 13571 Steeles Avenue, as printed in the Town's Nov. 13 public meeting notice. The Town's Dec. 14 Council agenda lists 13496 and 14571 Steeles Avenue; the story now uses the agenda's addresses."
     }
   ]
 }

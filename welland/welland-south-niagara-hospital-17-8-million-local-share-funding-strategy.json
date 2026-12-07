@@ -1,0 +1,122 @@
+{
+  "headline": "Welland council set a plan to fund its $17.8M share of South Niagara Hospital",
+  "homeHeadline": "Welland's $17.8M South Niagara Hospital share: the funding plan",
+  "dek": "The City said in March that Council chose a mix of reserves, debt in 2028 and a dedicated hospital tax levy of 0.62 per cent in 2027, 0.59 in 2028 and 0.57 in 2029. A separate hospital line will appear on tax bills.",
+  "summary": "Welland City Council approved in March how it will pay $17.8 million for the South Niagara Hospital project, including hospital levy increases that start in 2027.",
+  "tldr": [
+    "Welland's local share of the South Niagara Hospital project is $17.8 million.",
+    "Funding: $8.5 million from the Economic Development Reserve, $850,000 in a new Hospital Reserve, $8.45 million in debt in 2028.",
+    "A hospital levy rises 0.62 per cent in 2027, 0.59 per cent in 2028 and 0.57 per cent in 2029."
+  ],
+  "whyItMatters": "The hospital levy begins with the 2027 budget; the City estimates a cumulative $402.66 for an average home assessed at $234,000 from 2027 through 2038.",
+  "whatsNext": "The City has said its proposed 2027 budget is expected to be published for review in January.",
+  "eventDate": "2026-03-12",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Welland's plan to fund its $17.8M South Niagara Hospital share",
+  "seoDescription": "Welland council chose reserves, 2028 debt and a hospital levy of 0.62, 0.59 and 0.57 per cent for 2027 to 2029 to pay its $17.8M hospital share.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Proposed 2027 budget expected to be published for review",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Welland City Council has approved a multi-year strategy to pay the City's $17.8 million local share of the South Niagara Hospital project, the City said on March 12. The first hospital levy increase falls in the 2027 budget."
+    },
+    {
+      "kind": "p",
+      "text": "Council confirmed the commitment on Feb. 10 and asked staff for a funding plan. Of seven options presented, it chose one that combines existing reserves with tax increases spread over several years."
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "facts",
+      "caption": "Funding strategy",
+      "rows": [
+        {
+          "label": "Economic Development Reserve",
+          "value": "$8.5 million"
+        },
+        {
+          "label": "New Hospital Reserve",
+          "value": "$850,000"
+        },
+        {
+          "label": "Debt issued in 2028",
+          "value": "$8.45 million"
+        },
+        {
+          "label": "Hospital levy increase",
+          "value": "0.62% in 2027, 0.59% in 2028, 0.57% in 2029"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For an average residential property assessed at $234,000, the City says the chosen option adds up to about $402.66 in hospital levy from 2027 through 2038. Council also approved a dedicated hospital levy line on the property tax bill."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the hospital project stands",
+      "id": "where-the-hospital-project-stands"
+    },
+    {
+      "kind": "p",
+      "text": "The City's March release noted the Province's earlier commitment to renovations at the Welland Hospital site and a planning grant for its future redevelopment. Niagara Health said on Dec. 1 that South Niagara Hospital is expected to open in 2028, with 475 private patient rooms that add 156 beds to the region."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "In a September release on the 2027 budget process, the City said the proposed budget is expected to be published for review in January, with Council consideration continuing through January and February."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "City of Welland Council approves funding strategy for South Niagara Hospital",
+      "url": "https://www.welland.ca/news/posts/city-of-welland-council-approves-funding-strategy-for-south-niagara-hospital/",
+      "retrieved": "2026-12-07",
+      "published": "2026-03-12"
+    },
+    {
+      "publisher": "Niagara Health",
+      "title": "We're not just building a hospital: South Niagara Hospital on track to become Canada's First WELL Certified Hospital",
+      "url": "https://www.niagarahealth.on.ca/site/news/2026/12/01/were-not-just-building-a-hospital-south-niagara-hospital-on-track-to-become-canadas-first-well-certified-hospital",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-01"
+    },
+    {
+      "publisher": "City of Welland",
+      "title": "Welland residents invited to share priorities for Budget 2027",
+      "url": "https://www.welland.ca/news/posts/welland-residents-invited-to-share-priorities-for-budget-2027/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-09"
+    }
+  ],
+  "slug": "welland-south-niagara-hospital-17-8-million-local-share-funding-strategy",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WellandIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

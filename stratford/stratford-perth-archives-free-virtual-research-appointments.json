@@ -1,0 +1,84 @@
+{
+  "slug": "stratford-perth-archives-free-virtual-research-appointments",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Stratford-Perth Archives offers free virtual research appointments through March 31",
+  "homeHeadline": "Free virtual appointments at Stratford-Perth Archives",
+  "dek": "From Nov. 1 to March 31, 2027, researchers can book a free 30-minute virtual appointment with Stratford-Perth Archives staff, Tuesday to Friday.",
+  "summary": "Stratford-Perth Archives is offering free 30-minute virtual research appointments from Nov. 1 to March 31, 2027, bookable one week in advance.",
+  "tldr": [
+    "The service runs Nov. 1, 2026 to March 31, 2027.",
+    "Appointments are 30 minutes, Tuesday to Friday, 10 a.m. to noon and 2 to 4 p.m.",
+    "Book by email at archives@perthcounty.ca or by phone at 519-271-0531 ext. 259."
+  ],
+  "whyItMatters": "Researchers who cannot visit in person during winter weather can still get help from archive staff.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-10-22",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Stratford-Perth Archives virtual appointments",
+  "seoDescription": "Free 30-minute virtual research appointments with Stratford-Perth Archives run Nov. 1 to March 31, 2027, Tuesday to Friday.",
+  "keyDates": [
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Virtual appointment service ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how-it-works"
+    },
+    {
+      "kind": "p",
+      "text": "Stratford-Perth Archives has introduced a free virtual research appointment service for researchers who cannot visit in person. It runs from Nov. 1, 2026 to March 31, 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "Details",
+      "rows": [
+        {
+          "label": "Length",
+          "value": "30 minutes"
+        },
+        {
+          "label": "Hours",
+          "value": "10 a.m. to noon and 2 to 4 p.m., Tuesday to Friday"
+        },
+        {
+          "label": "Booking",
+          "value": "Up to one week in advance, subject to staff availability"
+        },
+        {
+          "label": "Limit",
+          "value": "One appointment per researcher per week"
+        },
+        {
+          "label": "Contact",
+          "value": "archives@perthcounty.ca or 519-271-0531 ext. 259"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "One hour of free staff research time per researcher per year is included before the appointment. Appointments can be used for questions about a research topic, reviewing staff findings, viewing scanned records or learning to use tools such as the city directories and newspaper database on the Archives website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Perth County",
+      "title": "News Release: Stratford-Perth Archives Launches New Virtual Appointment Service",
+      "url": "https://www.perthcounty.ca/news-public-notices/posts/news-release-stratford-perth-archives-launches-new-virtual-appointment-service/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-22"
+    }
+  ]
+}

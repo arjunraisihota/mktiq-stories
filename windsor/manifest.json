@@ -1,10 +1,75 @@
 {
- "version": "2026-12-07T15:23:13.406Z",
+ "version": "2026-12-07T16:17:16.129Z",
  "stories": [
+  {
+   "slug": "windsor-catholic-high-school-grade-8-open-houses-december-9-10-15",
+   "v": "ab2a455d6d",
+   "d": "2026-11-30"
+  },
+  {
+   "slug": "windsor-erca-conservation-legacy-award-nominations-deadline-december-17",
+   "v": "dcdb78aa2a",
+   "d": "2026-11-19"
+  },
+  {
+   "slug": "windsor-erca-merger-western-lake-erie-regional-conservation-authority-february-1-2027",
+   "v": "2284f63b46",
+   "d": "2026-11-19"
+  },
+  {
+   "slug": "windsor-fancsy-family-hospital-phase-1-construction-first-concrete-pour-parking-garage",
+   "v": "39e880214d",
+   "d": "2026-11-06"
+  },
   {
    "slug": "windsor-fancsy-family-hospital-phase-2-two-teams-invited-to-submit-proposals",
    "v": "ec4b35136d",
    "d": "2026-10-29"
+  },
+  {
+   "slug": "windsor-gordie-howe-bridge-make-a-joyful-noise-commemorative-artwork-underground-railroad",
+   "v": "ee9f57931b",
+   "d": "2026-09-28"
+  },
+  {
+   "slug": "windsor-gordie-howe-bridge-multi-use-path-winter-hours-sandwich-street-entrance",
+   "v": "8a42d75cff",
+   "d": "2026-07-24"
+  },
+  {
+   "slug": "windsor-gordie-howe-international-bridge-opened-july-27-tolls-breakaway",
+   "v": "4569fdbda7",
+   "d": "2026-07-10"
+  },
+  {
+   "slug": "windsor-grace-on-ouellette-apartments-1106-ouellette-avenue-19-affordable-units",
+   "v": "945af544e2",
+   "d": "2026-05-29"
+  },
+  {
+   "slug": "windsor-greater-essex-and-windsor-essex-catholic-school-boards-new-trustee-terms-chairs-named",
+   "v": "c11854a41c",
+   "d": "2026-11-18"
+  },
+  {
+   "slug": "windsor-greencorp-acquires-cavalier-tool-manufacturing-windsor",
+   "v": "aefe25b548",
+   "d": "2026-11-24"
+  },
+  {
+   "slug": "windsor-hotel-dieu-grace-rtms-treatment-resistant-depression-provincial-funding-prince-road",
+   "v": "09e22aec41",
+   "d": "2026-09-01"
+  },
+  {
+   "slug": "windsor-marathon-of-hope-cancer-centres-network-investment-university-of-windsor-wrh",
+   "v": "c5c5f06117",
+   "d": "2026-09-28"
+  },
+  {
+   "slug": "windsor-mental-health-addictions-urgent-crisis-centre-one-year-24-7-4222-visits",
+   "v": "04d446df6a",
+   "d": "2026-07-20"
   },
   {
    "slug": "windsor-police-dna-evidence-arrest-wyandotte-street-east-business-break-ins-august-20",
@@ -60,6 +125,51 @@
    "slug": "windsor-siu-investigating-pedestrian-struck-university-avenue-west-california-avenue-december-2-2026",
    "v": "b687ef6494",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "windsor-st-clair-college-centre-for-workforce-development-professional-training",
+   "v": "36aca6c699",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "windsor-st-clair-college-projects-3-6-million-operating-surplus-2026-27",
+   "v": "0b4e0fe7e9",
+   "d": "2026-11-26"
+  },
+  {
+   "slug": "windsor-st-josephs-catholic-high-school-eight-room-addition-opens-five-months-early",
+   "v": "9c0f3d6e83",
+   "d": "2026-09-04"
+  },
+  {
+   "slug": "windsor-wrh-cancer-centre-patients-kildare-road-shuttle-parking-metropolitan-campus",
+   "v": "5fd0f183f7",
+   "d": "2026-08-04"
+  },
+  {
+   "slug": "windsor-wrh-emergency-surgery-imaging-results-december-4",
+   "v": "e5f957d003",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "windsor-wrh-erie-shores-healthcare-shared-leadership-partnership",
+   "v": "ed01d16852",
+   "d": "2026-07-21"
+  },
+  {
+   "slug": "windsor-wrh-new-cardiac-cath-lab-ouellette-campus-second-linac-live",
+   "v": "5b998b39b6",
+   "d": "2026-07-08"
+  },
+  {
+   "slug": "windsor-wrh-pediatrics-nicu-seasonal-visitor-restrictions-december-2026",
+   "v": "7555a8c48f",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "windsor-wrh-rapid-referral-service-urgent-medicine-clinic-howard-avenue",
+   "v": "5069405809",
+   "d": "2026-09-30"
   }
  ],
  "removed": []

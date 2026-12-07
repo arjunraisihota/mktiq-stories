@@ -1,0 +1,71 @@
+{
+  "headline": "WRH opens a second cardiac cath lab table and brings a new radiation machine online",
+  "homeHeadline": "WRH adds second cath lab table, new radiation machine",
+  "dek": "A renovated cath lab at the Ouellette Campus and a new radiation treatment machine, part of a $30-million provincial investment, came into service this summer.",
+  "summary": "Windsor Regional Hospital completed a new cardiac catheterization lab with a second table and brought a second of three replacement radiation treatment machines online.",
+  "tldr": [
+    "The new cath lab at the Ouellette Campus adds a second table and 24-hour service; more than 17,000 square feet was renovated.",
+    "WRH said it has been sending about one patient a month to Henry Ford Hospital in Detroit for the procedure.",
+    "A second of three replacement linear accelerators went live in early July; WRH said in July it was targeting February 2027 for the third."
+  ],
+  "whyItMatters": "WRH says the new lab will nearly eliminate the need to send cardiac patients across the border, and the new radiation machine replaces equipment at the end of its life.",
+  "eventDate": "2026-07-08",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "WRH new cardiac cath lab and radiation machine in Windsor",
+  "seoDescription": "Windsor Regional Hospital's renovated cardiac cath lab adds a second table, and a new radiation linear accelerator is live; the third is due February 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Windsor Regional Hospital (WRH) said on June 29 that construction of its expanded cardiac catheterization lab at the Ouellette Campus was complete, with the first patient expected the following week. On July 8 it said a new radiation treatment linear accelerator (LINAC) had gone live at its cancer centre. Both projects were part of a $30-million Ontario government commitment announced in January 2023."
+    },
+    {
+      "kind": "section",
+      "heading": "Cardiac cath lab",
+      "id": "cardiac-cath-lab"
+    },
+    {
+      "kind": "p",
+      "text": "WRH has been the only hospital in Ontario with a cardiac catheterization program using one table. As a result it sends an average of one patient a month to Henry Ford Hospital in Detroit, at a cost of $43,000 to $75,000 US per procedure, with further interventions raising costs. The new lab adds a second table and 24-hour service. Over 17,000 square feet was renovated, and the lab moved from the basement to the second floor, closer to the Emergency Department and Cardiac Care Unit. Lester Construction began the work on Sept. 3, 2024."
+    },
+    {
+      "kind": "section",
+      "heading": "Radiation treatment",
+      "id": "radiation-treatment"
+    },
+    {
+      "kind": "p",
+      "text": "WRH performs about 30,000 radiation treatments a year. The new LINAC is the second of three machines being replaced because existing machines reached the end of their lives. The final old machine was to be decommissioned the following week, with the final replacement targeted, as of WRH's July 8 release, to be fully operational by February 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "WRH Celebrates New Cardiac Cath Lab",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15458",
+      "published": "2026-06-29",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "New Radiation Treatment Linear Accelerator (LINAC) Goes Live",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15459",
+      "published": "2026-07-08",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "windsor-wrh-new-cardiac-cath-lab-ouellette-campus-second-linac-live",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WindsorIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

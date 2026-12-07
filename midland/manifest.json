@@ -1,15 +1,95 @@
 {
- "version": "2026-12-07T14:42:49.644Z",
+ "version": "2026-12-07T16:17:16.115Z",
  "stories": [
+  {
+   "slug": "midland-150-albert-street-pickleball-facility-zoning-public-meeting-dec-9",
+   "v": "13e882bde4",
+   "d": "2026-10-23"
+  },
   {
    "slug": "midland-750-balm-beach-road-east-official-plan-zoning-amendment-public-meeting-december-9",
    "v": "5ba5a26561",
    "d": "2026-11-13"
   },
   {
+   "slug": "midland-830-yonge-street-acquired-possible-fire-hall-site",
+   "v": "1cda9efbbd",
+   "d": "2026-10-07"
+  },
+  {
+   "slug": "midland-9332-county-road-93-1051-unit-subdivision-application",
+   "v": "fda47bc93f",
+   "d": "2026-09-02"
+  },
+  {
+   "slug": "midland-983-yonge-street-official-plan-zoning-approvals-county-review",
+   "v": "756842d9ee",
+   "d": "2026-06-04"
+  },
+  {
+   "slug": "midland-ai-water-infrastructure-aquahacking-community-water-innovation-award",
+   "v": "1600dbd4d6",
+   "d": "2026-11-12"
+  },
+  {
+   "slug": "midland-bay-landing-development-will-not-proceed",
+   "v": "d9772a4621",
+   "d": "2026-06-05"
+  },
+  {
    "slug": "midland-community-vision-2050-validation-survey-open-until-dec-13",
    "v": "0674c65bc0",
    "d": "2026-11-27"
+  },
+  {
+   "slug": "midland-council-meetings-livestreamed-on-youtube",
+   "v": "aa3048fc54",
+   "d": "2026-09-21"
+  },
+  {
+   "slug": "midland-draft-2027-budget-to-council-dec-16-survey-closed",
+   "v": "d24f5179c5",
+   "d": "2026-11-18"
+  },
+  {
+   "slug": "midland-eighth-street-reconstruction-yonge-to-hugel",
+   "v": "16b1a73b8b",
+   "d": "2026-07-27"
+  },
+  {
+   "slug": "midland-gbgh-obstetrical-unit-closures-physician-shortage-letter",
+   "v": "164580ab23",
+   "d": "2026-09-28"
+  },
+  {
+   "slug": "midland-gbgh-summer-demand-135-percent-occupancy-admissions-up-24-percent",
+   "v": "0a6b1dcedb",
+   "d": "2026-09-29"
+  },
+  {
+   "slug": "midland-heritage-designations-four-properties-four-withdrawals",
+   "v": "49847c2bb7",
+   "d": "2026-07-14"
+  },
+  {
+   "slug": "midland-little-lake-park-splash-pad-opens-ontario-trillium-foundation-grant",
+   "v": "1dddcbf874",
+   "d": "2026-09-11"
+  },
+  {
+   "slug": "midland-penetanguishene-microtransit-paused-mid-pen-transit-continues",
+   "v": "d3c0f7c6b9",
+   "d": "2026-07-23"
+  },
+  {
+   "slug": "midland-security-patrol-pilot-little-lake-park-downtown",
+   "v": "ed2da0e0e4",
+   "d": "2026-07-21"
+  },
+  {
+   "slug": "midland-winter-overnight-parking-restrictions-nov-15-april-1",
+   "v": "407220995e",
+   "d": "2026-11-12"
   }
  ],
  "removed": []

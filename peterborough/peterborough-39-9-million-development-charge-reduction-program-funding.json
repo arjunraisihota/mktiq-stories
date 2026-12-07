@@ -1,0 +1,111 @@
+{
+  "slug": "peterborough-39-9-million-development-charge-reduction-program-funding",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PeterboroughIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Peterborough eligible for up to $39.9M to offset its 50 per cent development charge cut",
+  "homeHeadline": "Up to $39.9M for Peterborough development charge cut",
+  "dek": "Ontario and Canada announced on Nov. 9 the funding for roads and water projects, recognizing the City's halving of development charges to March 2029. It depends on agreements not yet signed.",
+  "summary": "Ontario and Canada announced up to $39.9 million for Peterborough's roads and water infrastructure, tied to its 50 per cent development charge cut and subject to signed agreements.",
+  "tldr": [
+    "The funding is up to $39.9 million through the Development Charge Reduction Program, subject to a Canada-Ontario agreement, further due diligence and a signed transfer payment agreement.",
+    "It recognizes the City's 50 per cent cut to development charges for all housing types from March 30, 2026 to March 31, 2029.",
+    "The governments estimate the cut lowers the cost of a new home by up to $34,302."
+  ],
+  "whyItMatters": "Development charges are part of the cost of new housing, and the money is meant to pay for the roads and water and sewer projects that new homes rely on.",
+  "whatsNext": "The release does not say when the money would flow; the reduced charges apply until March 31, 2029.",
+  "topic": "housing",
+  "seoTitle": "Peterborough eligible for up to $39.9M development charge funding",
+  "seoDescription": "Ontario and Canada announced up to $39.9 million for Peterborough roads and water projects, tied to its 50 per cent development charge cut, subject to agreements.",
+  "eventDate": "2026-11-09",
+  "keyDates": [
+    {
+      "date": "2026-03-30",
+      "precision": "day",
+      "label": "Development charge reduction begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2029-03-31",
+      "precision": "day",
+      "label": "Development charge reduction period ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The governments of Ontario and Canada announced on Nov. 9 that the City of Peterborough is eligible for up to $39.9 million through the Development Charge Reduction Program. The funding recognizes the City's commitment to cut development charges by 50 per cent for all housing types from March 30, 2026 to March 31, 2029. The City posted the Ontario news release on its website."
+    },
+    {
+      "kind": "p",
+      "text": "The money is subject to the signing of a Canada-Ontario Build Communities Strong Fund agreement, further due diligence by both governments and the signing of an Ontario-municipal Transfer Payment Agreement."
+    },
+    {
+      "kind": "section",
+      "heading": "What it would pay for",
+      "id": "what-it-would-pay-for"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A sanitary forcemain along the Otonabee River.",
+        "A replacement trunk sanitary sewer on South Park Drive.",
+        "Two sanitary pumping stations and a trunk sewer to the wastewater treatment plant.",
+        "A looped trunk watermain system.",
+        "Reconstruction and widening of existing four-lane corridors to five lanes, with replacement and added capacity for storm, wastewater and water servicing."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "facts",
+      "caption": "What the governments say",
+      "rows": [
+        {
+          "label": "Funding",
+          "value": "Up to $39.9 million"
+        },
+        {
+          "label": "Reduction",
+          "value": "50 per cent of development charges, all housing types"
+        },
+        {
+          "label": "Period",
+          "value": "March 30, 2026 to March 31, 2029"
+        },
+        {
+          "label": "Estimated saving",
+          "value": "Up to $34,302 per new home"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City estimates that the construction cost savings over the reduction period, together with the infrastructure investment, would unlock 9,276 new homes. The release does not say when the City would receive the money."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Ontario and Canada Making Homes More Affordable in Peterborough",
+      "url": "https://www.peterborough.ca/news/posts/ontario-and-canada-making-homes-more-affordable-in-peterborough/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-09"
+    }
+  ]
+}

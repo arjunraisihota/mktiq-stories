@@ -1,15 +1,35 @@
 {
- "version": "2026-12-07T14:42:49.639Z",
+ "version": "2026-12-07T16:17:16.100Z",
  "stories": [
+  {
+   "slug": "aurora-2026-election-certified-results-mrakas-mayor-31-per-cent-turnout-council-sworn-in-nov-17",
+   "v": "9102f491b4",
+   "d": "2026-10-28"
+  },
   {
    "slug": "aurora-45-tyler-street-draft-plan-of-subdivision-extension-committee-of-the-whole-dec-8",
    "v": "a1eed0483d",
    "d": "2026-12-03"
   },
   {
+   "slug": "aurora-4800-new-trees-635350-federal-grant-urban-canopy-by-end-of-2027",
+   "v": "bbdd131c97",
+   "d": "2026-10-21"
+  },
+  {
    "slug": "aurora-committee-of-adjustment-dec-10-minor-variances-mv-2026-46-to-50",
    "v": "8b637f3c83",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "aurora-community-reflection-space-opens-town-hall-river-plaza-sky-ribbon-wind-phone",
+   "v": "c8af72f129",
+   "d": "2026-11-10"
+  },
+  {
+   "slug": "aurora-victoria-hall-restaurant-lease-stephen-ho-heritage-upgrades-2027",
+   "v": "423de27937",
+   "d": "2026-10-09"
   }
  ],
  "removed": []

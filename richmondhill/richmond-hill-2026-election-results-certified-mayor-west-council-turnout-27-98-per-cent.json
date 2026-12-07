@@ -1,0 +1,113 @@
+{
+  "slug": "richmond-hill-2026-election-results-certified-mayor-west-council-turnout-27-98-per-cent",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "RichmondHillIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Richmond Hill certified 2026 election: David West elected mayor, turnout 27.98 per cent",
+  "homeHeadline": "Richmond Hill certified election results, turnout 27.98%",
+  "dek": "The City Clerk certified results Oct. 28: 44,614 voters cast ballots, 3,467 more than in 2022, and more than 80 per cent voted online. The new term runs Nov. 15, 2026 to Nov. 14, 2030.",
+  "summary": "Richmond Hill certified its 2026 municipal election results with Mayor David West elected, 44,614 voters and turnout of about 27.98 per cent.",
+  "tldr": [
+    "The City Clerk certified the results Oct. 28; 44,614 voters took part, up 3,467 from 2022.",
+    "More than 80 per cent of ballots were cast online; turnout was about 27.98 per cent.",
+    "The new Council term runs Nov. 15, 2026 to Nov. 14, 2030."
+  ],
+  "whyItMatters": "The new term of Council began Nov. 15, and the City said regular meetings resume Dec. 2.",
+  "eventDate": "2026-10-28",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Richmond Hill certifies 2026 election; turnout 27.98%",
+  "seoDescription": "Richmond Hill's City Clerk certified the 2026 election results on Oct. 28: 44,614 voters, turnout of about 27.98 per cent, David West elected mayor.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Richmond Hill’s City Clerk certified the official results of the 2026 municipal election on Oct. 28. A total of 44,614 voters cast ballots, 3,467 more than in 2022. More than 80 per cent of ballots were cast online, and overall turnout was about 27.98 per cent."
+    },
+    {
+      "kind": "section",
+      "heading": "Elected",
+      "id": "elected"
+    },
+    {
+      "kind": "facts",
+      "caption": "Results per the City",
+      "rows": [
+        {
+          "label": "Mayor",
+          "value": "David West"
+        },
+        {
+          "label": "Regional and Local Councillors",
+          "value": "Godwin Chan, Joe DiPaola"
+        },
+        {
+          "label": "Ward 1",
+          "value": "Carol Davidson"
+        },
+        {
+          "label": "Ward 2",
+          "value": "Scott Thompson"
+        },
+        {
+          "label": "Ward 3",
+          "value": "Castro Liu"
+        },
+        {
+          "label": "Ward 4",
+          "value": "Simon Cui"
+        },
+        {
+          "label": "Ward 5",
+          "value": "Karen Cilevitz"
+        },
+        {
+          "label": "Ward 6",
+          "value": "Michael Shiu"
+        },
+        {
+          "label": "YRDSB trustees",
+          "value": "Robert Kolosowski (Wards 1, 2, 4); Carol Chan (Wards 3, 5, 6)"
+        },
+        {
+          "label": "York Catholic trustees",
+          "value": "Joseph Dimeo and Maria Iafrate, both acclaimed"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City said the Mayor and Council were to be sworn in at the Inaugural Meeting on Nov. 23 at the Richmond Hill Centre for the Performing Arts, and that regular meetings would begin again on Dec. 2. Full results are at RichmondHill.ca/ElectionResults."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Richmond Hill Certifies 2026 Municipal Elections Results",
+      "url": "https://www.richmondhill.ca/news/posts/richmond-hill-certifies-2026-municipal-elections-results/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-28"
+    },
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "2026-2030 Richmond Hill Council Inaugural Meeting",
+      "url": "https://www.richmondhill.ca/news/posts/2026-2030-richmond-hill-council-inaugural-meeting/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-18"
+    }
+  ]
+}

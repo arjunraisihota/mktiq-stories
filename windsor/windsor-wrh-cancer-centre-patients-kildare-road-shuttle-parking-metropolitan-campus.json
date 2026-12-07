@@ -1,0 +1,63 @@
+{
+  "headline": "Cancer patients can park on Kildare Road and ride a free shuttle to WRH Cancer Centre",
+  "homeHeadline": "Free shuttle parking for WRH Cancer Centre patients",
+  "dek": "Windsor Regional Hospital announced on Aug. 4 designated parking at its staff lot at 1591 Kildare Road, with a complimentary shuttle to the Cancer Centre entrance at Met Campus.",
+  "summary": "Windsor Regional Hospital introduced designated Kildare Road parking and a free shuttle for cancer centre patients and support persons at its Metropolitan Campus.",
+  "tldr": [
+    "The hospital said cancer patients and support persons can use the staff lot at 1591 Kildare Road and a free shuttle to the Cancer Centre.",
+    "Patients receive a dashboard permit confirming registration to use the lot.",
+    "The shuttle lot frees spaces closest to the Cancer Centre for people with mobility needs."
+  ],
+  "whyItMatters": "The hospital says demand for parking near the Cancer Centre frequently exceeds supply and its landlocked campuses limit expansion.",
+  "eventDate": "2026-08-04",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "WRH cancer patients: Kildare Road shuttle parking",
+  "seoDescription": "Cancer Centre patients at Windsor Regional Hospital's Met Campus can park at 1591 Kildare Road and ride a free shuttle, effective Aug. 4.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Windsor Regional Hospital (WRH) announced on Aug. 4 a new parking option for Cancer Centre patients at its Metropolitan Campus. Effective immediately, cancer patients and their support persons can park at WRH's Kildare staff parking lot, 1591 Kildare Rd., and ride a complimentary shuttle to the Cancer Centre entrance on the southwest corner of the Met Campus."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Patients get a permit to place on the dashboard or mirror confirming their registration to use the lot, which the hospital will monitor.",
+        "Previously, when Cancer Centre spaces were full, patients were directed to the main visitor lot on the north side of the campus, a long walk from the entrance.",
+        "The shuttle is free for Cancer Centre patients."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "WRH said hundreds of patients visit the Cancer Centre each week and demand for nearby parking often exceeds supply. The hospital said the new option will not eliminate parking challenges. It said its existing campuses are landlocked, limiting opportunities for major parking expansion. The release gave no shuttle hours, and WRH's newsroom lists no later update on the service as of Dec. 7, so check with the hospital before travelling."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "Expanded Parking Access for Cancer Centre Patients",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15463",
+      "published": "2026-08-04",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "windsor-wrh-cancer-centre-patients-kildare-road-shuttle-parking-metropolitan-campus",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WindsorIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

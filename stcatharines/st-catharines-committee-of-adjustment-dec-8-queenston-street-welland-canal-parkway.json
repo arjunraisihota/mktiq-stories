@@ -1,0 +1,98 @@
+{
+  "slug": "st-catharines-committee-of-adjustment-dec-8-queenston-street-welland-canal-parkway",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Committee of Adjustment hears Queenston Street and Welland Canal Parkway variances Dec. 8",
+  "homeHeadline": "Dec. 8 variance hearings: 142 Queenston, 1620 Welland Canal Pkwy",
+  "dek": "The City's notices say the Committee of Adjustment meets Tuesday, Dec. 8, at 5 p.m. on variances for a tower project at 142 Queenston St. and a townhouse and apartment project at 1620 Welland Canal Parkway.",
+  "summary": "St. Catharines' Committee of Adjustment hears minor variance applications Dec. 8 for 831 units at 142 Queenston St. and townhomes plus an apartment building at 1620 Welland Canal Parkway.",
+  "tldr": [
+    "A-60/26: 10 variances for a mixed-use development with 831 residential units and 452 square metres of commercial space at 142 Queenston St.",
+    "A-61/26: 10 variances for five condominium townhouses and a four-storey, 8-unit apartment at 1620 Welland Canal Parkway.",
+    "The hearing is Tuesday, Dec. 8, at 5 p.m. in Council Chambers at City Hall."
+  ],
+  "whyItMatters": "The notices ask for exceptions to the zoning by-law for large residential projects; the Committee decides at the hearing.",
+  "whatsNext": "The hearing is Dec. 8 at 5 p.m. and will be livestreamed on the City's YouTube channel.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-18",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Dec. 8 variance hearings: 142 Queenston, 1620 Welland Canal Pkwy",
+  "seoDescription": "The Committee of Adjustment meets Tuesday, Dec. 8, at 5 p.m. on a tower project at 142 Queenston St. and a townhouse and apartment project at 1620 Welland Canal",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Committee of Adjustment hearing, 5 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "status": "proposed",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Committee of Adjustment will hear two minor variance applications on Tuesday, Dec. 8, at 5 p.m. in Council Chambers on the third floor of City Hall, 50 Church St. Hearings are in person and livestreamed on the City's YouTube account."
+    },
+    {
+      "kind": "section",
+      "heading": "142 Queenston Street (A-60/26)",
+      "id": "142-queenston-street-(a-60/26)"
+    },
+    {
+      "kind": "p",
+      "text": "Applicant 1001038236 Ontario Inc. seeks relief from Zoning By-law 2013-283 to facilitate a mixed-use development with 831 residential units and 452 square metres of ground-floor commercial space. The location is the south side of Queenston Street, north of Oakdale Avenue. The 10 requested variances include:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A setback abutting a G1 zone reduced from 6 m to 2.9 m at a corner of the Phase 2 building, and the same reduction to the rear yard setback.",
+        "Tower A floor plate increased from 1,250 m² to 1,360 m² above 22 m, and the distance between Towers A and B reduced from 22.4 m to 22 m.",
+        "Floor plate widths facing Queenston Street increased from 26 m to 27 m (Towers A and C) and 26.5 m (Tower B).",
+        "Fewer short-term bicycle parking spaces (16 for Tower A, 16 for Tower B and 5 for Tower C instead of 37), fewer long-term spaces for Tower A (0.17 per unit instead of 0.25) and long-term spaces permitted above grade."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "1620 Welland Canal Parkway (A-61/26)",
+      "id": "1620-welland-canal-parkway-(a-61/26)"
+    },
+    {
+      "kind": "p",
+      "text": "Applicant Miele Family Holdings Inc. seeks 10 variances to facilitate a private road development of five condominium townhouse units and a four-storey, 8-unit apartment building, on the east side of Welland Canal Parkway south of Queenston Street. They include raising the maximum building height from 11.0 m to 11.9 m for Blocks A and B, reducing the Block C front yard setback from 6.0 m to 1.8 m, and several reduced side, rear and between-building distances."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Written comments were due to the Secretary-Treasurer by noon on Dec. 4, which has passed; people can still appear in person at the hearing to speak. Submissions become part of the public record. The notices say an appeal to the Ontario Land Tribunal may be dismissed if no written or verbal submission was made before the Committee decides. Contact: cofa@stcatharines.ca or 905-688-5601 ext. 1715."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Committee of Adjustment Public Notice: 142 Queenston Street",
+      "url": "https://www.stcatharines.ca/news/posts/public-hearing-142-queenston-street/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-18"
+    },
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Public Hearing: 1620 Welland Canal Parkway",
+      "url": "https://www.stcatharines.ca/news/posts/public-notice-1620-welland-canal-parkway/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

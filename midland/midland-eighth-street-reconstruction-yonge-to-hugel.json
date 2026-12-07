@@ -1,0 +1,79 @@
+{
+  "slug": "midland-eighth-street-reconstruction-yonge-to-hugel",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Eighth Street rebuild from Yonge to Hugel finished in November, Midland says",
+  "homeHeadline": "Eighth Street rebuild from Yonge to Hugel completed in November",
+  "dek": "The Town of Midland lists the Eighth Street reconstruction between Yonge Street and Hugel Avenue as completed in November 2026. Eighth Street had been closed to through traffic from July 27 for the work.",
+  "summary": "Midland's road projects page lists the Eighth Street reconstruction between Yonge Street and Hugel Avenue as completed in November 2026.",
+  "tldr": [
+    "The Town lists the Eighth Street reconstruction between Yonge Street and Hugel Avenue as completed in November 2026.",
+    "Eighth Street was closed to through traffic from July 27, with emergency access maintained.",
+    "The Town's July notice described new sewer and watermain, sidewalks, curbs and bike lanes."
+  ],
+  "whyItMatters": "The work replaced underground services and rebuilt the road and sidewalks on a street linking Yonge Street and Hugel Avenue.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-07-27",
+  "author": "MidlandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland Eighth Street rebuild completed in November",
+  "seoDescription": "The Town of Midland lists the Eighth Street reconstruction between Yonge Street and Hugel Avenue as completed in November 2026.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Midland's road construction page lists the Eighth Street Reconstruction project as completed in November 2026. It covers reconstruction and resurfacing of Eighth Street between Yonge Street and Hugel Avenue."
+    },
+    {
+      "kind": "p",
+      "text": "The Town said in a July 27 notice that Eighth Street was closed to local traffic only between Yonge Street and Hugel Avenue for the duration of the work, with emergency access maintained, and that it expected the work to wrap up in November."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "p",
+      "text": "As described in the Town's July notice, the project included:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Replacing the sanitary sewer and watermain, including services to the property line.",
+        "Drainage improvements and storm sewer upgrades.",
+        "Full road reconstruction with new curb, sidewalks, granulars and asphalt.",
+        "New bike lanes.",
+        "Reinstatement of disturbed areas, including parts of driveways and boulevards."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "In May the Town said sections of Hugel Avenue would also get new bike lanes as part of resurfacing. More information on road projects is at midland.ca/roadwork."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Eighth Street closed for reconstruction project",
+      "url": "https://www.midland.ca/news-notices/posts/eighth-street-closed-for-reconstruction-project/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-27"
+    },
+    {
+      "publisher": "Town of Midland",
+      "title": "Road Construction Projects",
+      "url": "https://www.midland.ca/roadwork",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

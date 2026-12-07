@@ -1,0 +1,66 @@
+{
+  "slug": "st-catharines-mdc-8-academy-street-30-unit-modular-rental-housing",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "City development corporation starts 30-unit modular rental building on Academy St.",
+  "homeHeadline": "30-unit modular rental building starts at 8 Academy St.",
+  "dek": "The St. Catharines Municipal Development Corporation said in July that it had broken ground on its first project with Axe Living, a 30-unit prefabricated rental building at 8 Academy St., expected to finish by the end of 2026. No completion notice was found.",
+  "summary": "The St. Catharines Municipal Development Corporation and Axe Living broke ground in July on a 30-unit modular rental building at 8 Academy St., expected to be done by the end of 2026.",
+  "tldr": [
+    "The project is a 30-unit prefabricated rental apartment building on surplus City-owned land at 8 Academy St.",
+    "It is the first project of the Municipal Development Corporation, created by the City in June 2024.",
+    "The building is expected to be complete by the end of 2026, after demolition of the existing building."
+  ],
+  "whyItMatters": "It is the first housing project from the City's development corporation, which was set up to develop surplus City land.",
+  "whatsNext": "Construction by Axe Living follows demolition of the existing building; completion is expected by the end of 2026.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-07-13",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "30-unit modular rental building starts at 8 Academy St.",
+  "seoDescription": "The St. Catharines Municipal Development Corporation broke ground in July on its first project with Axe Living, a 30-unit prefabricated rental building on surpl",
+  "status": "under construction",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The St. Catharines Municipal Development Corporation (MDC) said on July 13 that construction was set to begin on its first housing development. The City's news page showed no later update on the project as of Dec. 7, so the end-of-2026 completion date is the MDC's July expectation. The MDC has partnered with Axe Living to build a 30-unit prefabricated rental apartment building on surplus City-owned land at 8 Academy St. The MDC, Axe Living and City representatives celebrated a groundbreaking that day."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Units: 30, described as affordable housing units.",
+        "Method: Axe Living's patented modular building system, which the MDC says will shorten construction timelines.",
+        "Sequence: demolition of the existing building, then construction.",
+        "Timeline: expected completion by the end of 2026."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City incorporated the MDC in June 2024 to act as lead developer for municipally owned real estate, working with private and not-for-profit partners."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "St. Catharines Municipal Development Corporation breaks ground on first project",
+      "url": "https://www.stcatharines.ca/news/posts/st-catharines-municipal-development-corporation-breaks-ground-on-first-project/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-13"
+    }
+  ]
+}

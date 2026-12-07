@@ -1,0 +1,73 @@
+{
+  "slug": "kingston-city-hall-payment-centre-new-hours-closed-wednesdays-fridays-nov-2",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Kingston City Hall Payment Centre cuts hours, closes Wednesdays and Fridays from Nov. 2",
+  "homeHeadline": "City Hall Payment Centre hours cut from Nov. 2",
+  "dek": "The centre at 216 Ontario St. is open Mondays, Tuesdays and Thursdays only. Commissioner of Oaths and vital statistics services moved to appointments.",
+  "summary": "Since Nov. 2, Kingston's Payment Centre at City Hall is open Mondays, Tuesdays and Thursdays and closed to the public Wednesdays and Fridays; some services need appointments.",
+  "tldr": [
+    "New hours from Nov. 2: Mondays, Tuesdays and Thursdays, 8:30 a.m. to 4 p.m., closed 12 to 1:30 p.m.",
+    "The Payment Centre is closed to the public on Wednesdays and Fridays.",
+    "Commissioner of Oaths and vital statistics services are by appointment: 613-546-4291 ext. 1270 or VitalStatistics@CityofKingston.ca."
+  ],
+  "whyItMatters": "Residents who pay taxes, utility bills, parking tickets or transit passes in person have fewer days to do it; the City lists other ways to pay.",
+  "topic": "town-hall",
+  "seoTitle": "Kingston City Hall Payment Centre: new hours from Nov. 2",
+  "seoDescription": "Kingston's Payment Centre at 216 Ontario St. is open Monday, Tuesday and Thursday from Nov. 2. Vital statistics and commissioner of oaths by appointment.",
+  "eventDate": "2026-09-28",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kingston changed the hours and services of the Payment Centre in City Hall, 216 Ontario St., effective Monday, Nov. 2, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Payment Centre from Nov. 2",
+      "rows": [
+        {
+          "label": "Open",
+          "value": "Mondays, Tuesdays and Thursdays, 8:30 a.m. to 4 p.m., with a closure from noon to 1:30 p.m."
+        },
+        {
+          "label": "Closed to the public",
+          "value": "Wednesdays and Fridays"
+        },
+        {
+          "label": "By appointment only",
+          "value": "Commissioner of Oaths and vital statistics services. Call 613-546-4291 ext. 1270 or email VitalStatistics@CityofKingston.ca"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City lists these alternatives for property taxes and Utilities Kingston bills: payment through a financial institution, preauthorized debit, mail to 216 Ontario St., or the 24-hour collection box at City Hall's Market Street entrance or at 1211 John Counter Blvd. The collection box does not accept cash. Parking tickets and permit renewals can be paid online at CityofKingston.ca/pay, by mail or in the collection box. Transit pass renewals can be done online through MyKingston.ca or in person at partner agencies. The City also lists credit card payment through Paymentus for taxes and Utilities Kingston bills, with service charges."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "New hours of operation and service changes coming to City Hall Payment Centre Nov. 2",
+      "url": "https://www.cityofkingston.ca/news/posts/new-hours-of-operation-and-service-changes-coming-to-city-hall-payment-centre-nov-2/",
+      "published": "2026-09-28",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

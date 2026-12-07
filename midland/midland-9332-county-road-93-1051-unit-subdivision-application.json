@@ -1,0 +1,91 @@
+{
+  "slug": "midland-9332-county-road-93-1051-unit-subdivision-application",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Midland subdivision application for 1,051 homes at 9332 County Road 93 still under review",
+  "homeHeadline": "1,051-unit proposal at 9332 County Road 93 still under review",
+  "dek": "The Town of Midland has applications for 619 townhouses and 432 apartments at 9332 County Road 93 that need Official Plan and zoning changes. A public meeting was scheduled for Sept. 23; no approval has been announced.",
+  "summary": "Applications for 1,051 homes at 9332 County Road 93 remain listed as current by the Town of Midland; a Sept. 23 public meeting was scheduled and no approval has been announced.",
+  "tldr": [
+    "The proposal is for 1,051 units: 619 townhouses and 432 apartments, with condominium and freehold units.",
+    "It needs an Official Plan amendment (OPA-01-26), a zoning amendment (ZBA-02-26) and draft plan of subdivision approval.",
+    "A statutory public meeting was scheduled for Sept. 23; the Town's notices do not report its outcome or a decision date."
+  ],
+  "whyItMatters": "The proposal would add more than 1,000 homes on land that is partly designated for natural heritage and greenlands.",
+  "whatsNext": "The Town's notices do not give a decision date; materials are on its development project webpage.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-09-02",
+  "author": "MidlandIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland 1,051-unit proposal at 9332 County Road 93",
+  "seoDescription": "Applications for 619 townhouses and 432 apartments at 9332 County Road 93 are under review in Midland. No approval has been announced.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Midland has received complete applications for an Official Plan Amendment (OPA-01-26), a Zoning By-law Amendment (ZBA-02-26) and a Draft Plan of Subdivision for 9332 County Road 93. The Town posted the complete-application notice on June 26 and a public meeting notice on Sept. 2. As of Dec. 7 the Town's development projects page still lists the combined application as current, and no approval has been announced. The applications are privately initiated and under review."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Units",
+          "value": "1,051 residential units: 619 townhouse and 432 apartment units, with condominium and freehold units"
+        },
+        {
+          "label": "Official Plan",
+          "value": "Redesignate part of the land from Greenlands and Natural Heritage to Strategic Growth Areas II, Neighbourhood Districts and Neighbourhood Residential and Open Space, with a maximum density of 75 units per hectare"
+        },
+        {
+          "label": "Zoning",
+          "value": "From Rural and Highway Commercial to townhouse, apartment, open space and environmental protection zones, with site-specific rules"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The plan also includes blocks for stormwater management and environmental protection. The notices do not name the applicant."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "A statutory public meeting on the Official Plan and zoning amendments was scheduled for Wednesday, Sept. 23, 2026, at 2 p.m. The sources read do not report what was said at that meeting or when Council will decide."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Notice of Public Meeting: Proposed Official Plan & Zoning By-law Amendments re 9332 County Road 93",
+      "url": "https://www.midland.ca/news-notices/posts/notice-of-public-meeting-proposed-official-plan-zoning-by-law-amendments-re-9332-county-road-93/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-02"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-09-23",
+      "precision": "day",
+      "label": "Statutory public meeting was scheduled for 2 p.m.",
+      "kind": "meeting"
+    }
+  ]
+}

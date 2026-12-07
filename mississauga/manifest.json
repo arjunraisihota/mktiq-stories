@@ -1,10 +1,15 @@
 {
- "version": "2026-12-07T15:23:13.404Z",
+ "version": "2026-12-07T16:17:16.116Z",
  "stories": [
   {
    "slug": "mississauga-20-thomas-street-streetsville-heritage-designation-notice-objections-dec-30",
    "v": "c540cf8787",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "mississauga-6550-mississauga-road-industrial-shell-building-permit-161-million",
+   "v": "b57d837daf",
+   "d": "2026-11-25"
   },
   {
    "slug": "mississauga-council-dec-9-heritage-designation-by-laws-3509-mississauga-road-75-lakeshore-road-east",
@@ -22,9 +27,24 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "mississauga-credit-river-erosion-control-dundas-street-west-highway-403-culham-trail-construction-2027",
+   "v": "07da57b4f5",
+   "d": "2026-10-01"
+  },
+  {
    "slug": "mississauga-dec-9-2027-fees-and-charges-by-law-budget-committee-update-parking-fee-waiver",
    "v": "36118b2a68",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "mississauga-development-applications-1315-bough-beeches-13-storey-rental-2915-derry-road-east-hotel",
+   "v": "73e5ccee4a",
+   "d": "2026-10-29"
+  },
+  {
+   "slug": "mississauga-fire-station-128-1392-dixie-road-planning-design-2026-2027-construction-2028-2029",
+   "v": "aded0cdf47",
+   "d": "2026-11-17"
   },
   {
    "slug": "mississauga-h-holding-provision-notices-hazelhurst-road-elizabeth-street-north",

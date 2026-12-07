@@ -1,0 +1,74 @@
+{
+  "slug": "kingston-building-permit-intake-ai-precheck-archistar-aug-31",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Kingston said AI PreCheck would screen building permit applications from Aug. 31",
+  "homeHeadline": "Kingston planned AI screening of building permit intake",
+  "dek": "The City said in July that Archistar AI PreCheck would check applications against zoning and the Building Code at intake. Staff would still review every application and make the final decision.",
+  "summary": "Kingston said in July that Building Services would begin using Archistar AI PreCheck on Aug. 31 to screen building permit applications for zoning and Building Code compliance and completeness.",
+  "tldr": [
+    "The City said on July 30 that it would begin using Archistar AI PreCheck at the intake stage of building permit applications on Aug. 31, 2026.",
+    "The first phase covers low-rise residential projects; the City scheduled a second phase for mid-rise buildings on Oct. 31.",
+    "The City said staff review every application and make final decisions, and that the tool does not approve applications."
+  ],
+  "whyItMatters": "The City said earlier feedback on missing documents and compliance issues should mean fewer revisions and shorter processing times for applicants.",
+  "topic": "development",
+  "seoTitle": "Kingston adds AI PreCheck to building permit intake",
+  "seoDescription": "Kingston began using Archistar AI PreCheck on Aug. 31 to screen building permit applications for zoning and Building Code compliance. Staff decide.",
+  "eventDate": "2026-07-30",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kingston said on July 30 that it would begin using Archistar AI PreCheck on Aug. 31, 2026, during the intake stage of building permit applications. The City described Kingston as one of a handful of Ontario municipalities to use AI for permit reviews. This story reports the City's announced plan; the City's news feed carried no later update on the rollout."
+    },
+    {
+      "kind": "p",
+      "text": "Applications continue to be submitted through the City's Development and Services Hub (DASH), and the overall process is unchanged. After submission, Building staff use the tool to review the initial application for zoning and Ontario Building Code compliance and to check that required documents are included. The applicant then receives a report listing any changes needed."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Intake is the only stage where AI is used. Qualified staff review every application and make final determinations.",
+        "The City said the tool screens for issues and does not approve applications.",
+        "Phase 1, Aug. 31: low-rise buildings, including single detached and semi-detached dwellings, duplexes, detached garages, sheds and additional residential units.",
+        "Phase 2, Oct. 31: mid-rise buildings, including row houses, stacked townhouses and multiplexes.",
+        "The tool is adapted to Kingston's zoning bylaws and the Ontario Building Code, according to the City."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The City said clearer expectations at submission should mean stronger first submissions, shorter processing times and fewer revisions, and that the change supports its goal of growing housing supply."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "City to launch innovative platform to enhance review processes for building permit applications",
+      "url": "https://www.cityofkingston.ca/news/posts/city-to-launch-innovative-platform-to-enhance-review-processes-for-building-permit-applications/",
+      "published": "2026-07-30",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

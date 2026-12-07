@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T15:23:13.404Z",
+ "version": "2026-12-07T16:17:16.119Z",
  "stories": [
   {
    "slug": "peterborough-2027-waste-management-calendar-pickup-locations",
@@ -12,6 +12,21 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "peterborough-39-9-million-development-charge-reduction-program-funding",
+   "v": "a2fb75e89c",
+   "d": "2026-11-09"
+  },
+  {
+   "slug": "peterborough-admiralty-building-overnight-winter-shelter-30-beds-dec-1-april-30",
+   "v": "7083a1950f",
+   "d": "2026-11-26"
+  },
+  {
+   "slug": "peterborough-building-faster-fund-1-65-million-545-housing-starts-2025",
+   "v": "9887c3fd9d",
+   "d": "2026-07-15"
+  },
+  {
    "slug": "peterborough-draft-2027-budget-9-2-per-cent-increase-council-adoption-february-1",
    "v": "6cf30f0f39",
    "d": "2026-11-30"
@@ -22,9 +37,29 @@
    "d": "2026-11-27"
   },
   {
+   "slug": "peterborough-flood-reduction-subsidy-program-backwater-valve-up-to-15000",
+   "v": "010810e4de",
+   "d": "2026-10-16"
+  },
+  {
    "slug": "peterborough-four-charged-drug-warrant-aylmer-street-charlotte-street-nov-30",
    "v": "f48436a6e3",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "peterborough-housing-accelerator-fund-seven-initiatives-complete-second-installment",
+   "v": "1b47ad6abc",
+   "d": "2026-08-11"
+  },
+  {
+   "slug": "peterborough-little-lake-loop-7-5-million-extension-crescent-haggart-street",
+   "v": "bb7546a90b",
+   "d": "2026-09-29"
+  },
+  {
+   "slug": "peterborough-low-income-senior-disability-property-tax-assistance-424-credit-feb-5",
+   "v": "ce7f9e8ddc",
+   "d": "2026-10-27"
   },
   {
    "slug": "peterborough-maria-street-swing-bridge-closed-dec-7-about-12-months-route-7-detours",
@@ -35,6 +70,41 @@
    "slug": "peterborough-police-investigating-online-exploitation-incidents-teen-males",
    "v": "b4e77ca4d2",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "peterborough-prhc-ceremonial-fire-space-first-nations-indigenous-courtyard",
+   "v": "9f8cc7b286",
+   "d": "2026-10-26"
+  },
+  {
+   "slug": "peterborough-prhc-himss-emram-stage-6-digital-health-certification",
+   "v": "4203361eb6",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "peterborough-regional-airport-nav-canada-proposes-air-traffic-control-comments-jan-19",
+   "v": "697eae8047",
+   "d": "2026-11-12"
+  },
+  {
+   "slug": "peterborough-snow-clearing-2026-27-1028-km-roads-428-km-sidewalks",
+   "v": "8a86a633b5",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "peterborough-toronto-airways-flight-training-centre-regional-airport",
+   "v": "a83f5175f5",
+   "d": "2026-10-14"
+  },
+  {
+   "slug": "peterborough-trent-prhc-natalie-beavis-research-grant-older-adult-patient-flow",
+   "v": "3e1643f38c",
+   "d": "2026-11-10"
+  },
+  {
+   "slug": "peterborough-trent-university-embark-525000-student-mental-health-accelerator-fund",
+   "v": "b80cc58ca2",
+   "d": "2026-11-24"
   },
   {
    "slug": "peterborough-water-master-plan-underway-drinking-water-system-growth-2051",

@@ -1,0 +1,103 @@
+{
+  "slug": "collingwood-44-hurontario-street-federal-building-offer-accepted",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Collingwood's offer to buy the federal building at 44 Hurontario Street was accepted",
+  "homeHeadline": "Town's offer for 44 Hurontario federal building accepted",
+  "dek": "The Town said on Aug. 21 that its offer to buy the federal building downtown was accepted, with closing no later than December. No closing has been announced and no future use is decided.",
+  "summary": "Collingwood's accepted offer to buy 44 Hurontario Street is due to close by December 2026; the Town has not announced a closing or a future use.",
+  "tldr": [
+    "The Town said on Aug. 21 that its offer for the building at 44 Hurontario Street was accepted.",
+    "Closing was expected no later than December 2026, once due diligence conditions are met; no closing has been announced.",
+    "No decision has been made on future use, and Service Canada continues to operate there under its existing lease."
+  ],
+  "whyItMatters": "The building is a prominent downtown landmark, and the Town says Council will decide its future use.",
+  "whatsNext": "The Town's project page says community ideas gathered June 22 to July 12 are going into a report to Council, with timing to be confirmed.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-08-21",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood offer for 44 Hurontario St accepted",
+  "seoDescription": "Collingwood said on Aug. 21 its offer for the federal building at 44 Hurontario Street was accepted; closing is due by December and no use is decided.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Latest expected closing, per the Town (December 2026)",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood said on Aug. 21 that its offer to purchase the federal building at 44 Hurontario Street was accepted. The Town said due diligence work was continuing. As of Dec. 7, the Town had not announced that the sale had closed."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Property",
+          "value": "44 Hurontario Street"
+        },
+        {
+          "label": "Status",
+          "value": "Offer accepted Aug. 21; closing not yet announced"
+        },
+        {
+          "label": "Closing",
+          "value": "No later than December 2026, per the Town"
+        },
+        {
+          "label": "Price",
+          "value": "To be disclosed when the sale closes"
+        },
+        {
+          "label": "Tenant",
+          "value": "Service Canada, under its existing lease for several years"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town invited ideas on the building's future from June 22 to July 12. Its project page says those ideas are being reviewed for a forthcoming report to Council, with details and timing to be confirmed. The Town said in June that an arts centre had been considered and judged unsuitable because of structural, site and parking constraints."
+    },
+    {
+      "kind": "p",
+      "text": "Community input will be weighed alongside financial, technical, operational, regulatory and heritage considerations, the Town said."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Town said in August that more public engagement would be announced in the coming months. Updates are posted at engage.collingwood.ca/federal-building."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Town of Collingwood's Offer Accepted for Historic Federal Building at 44 Hurontario Street",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/town-collingwoods-offer-accepted-historic-federal-building-44",
+      "retrieved": "2026-12-07",
+      "published": "2026-08-21"
+    }
+  ]
+}

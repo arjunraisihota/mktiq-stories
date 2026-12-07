@@ -1,0 +1,67 @@
+{
+  "slug": "pickering-fire-services-haas-safety-cloud-in-vehicle-alerts-12-trucks",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PickeringIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Pickering fire trucks to send in-vehicle alerts to nearby drivers",
+  "homeHeadline": "Pickering fire trucks adding in-vehicle driver alerts",
+  "dek": "Pickering Fire Services is equipping 12 trucks with HAAS Alert's Safety Cloud, which warns compatible vehicles and navigation apps that emergency vehicles are approaching or stopped nearby.",
+  "summary": "Pickering Fire Services is rolling out HAAS Alert's Safety Cloud on 12 trucks, giving nearby drivers up to 30 seconds of advance warning through vehicle dashboards and navigation apps.",
+  "tldr": [
+    "The first installation is complete on Ladder 55, in service from Station 5.",
+    "A total of 12 trucks will be equipped, with installation continuing over several weeks after Nov. 10, the City said.",
+    "Alerts reach compatible dashboards and apps including Waze and Apple Maps, with up to 30 seconds of warning."
+  ],
+  "whyItMatters": "Drivers with compatible vehicles or apps may get an earlier warning to slow down and move over for emergency vehicles.",
+  "whatsNext": "The City said on Nov. 10 that installation on the remaining trucks would continue over the following several weeks.",
+  "eventDate": "2026-11-10",
+  "topic": "neighbourhoods",
+  "seoTitle": "Pickering Fire adds Safety Cloud driver alerts on 12 trucks",
+  "seoDescription": "Pickering Fire Services is adding HAAS Alert's Safety Cloud to 12 trucks so compatible vehicles and apps warn drivers of approaching emergency vehicles.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Pickering Fire Services is implementing HAAS Alert's Safety Cloud, a digital alerting service, the City of Pickering said on Nov. 10. The system warns drivers when emergency vehicles are approaching, potentially before the trucks are visible or sirens are heard, and when emergency vehicles are stopped at an incident with crews working nearby."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the alerts give motorists up to 30 seconds of advance warning to slow down and move over. The first installation is complete on Ladder 55, which is in service from Station 5. In total, 12 trucks will be equipped, with implementation continuing over the several weeks after the Nov. 10 announcement. The City did not state a cost or a completion date."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "In-vehicle dashboard alerts in 2018 and newer Chrysler, Dodge, Jeep and RAM vehicles, and 2024 and newer Volkswagen vehicles.",
+        "Mobile alerts through supported navigation apps, including Waze and Apple Maps."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says the technology supports Ontario's Slow Down, Move Over law, which requires motorists to slow down, signal and move over for emergency vehicles."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Pickering Fire Services enhancing public safety with new digital alerting system",
+      "url": "https://www.pickering.ca/news/posts/pickering-fire-services-enhancing-public-safety-with-new-digital-alerting-system/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-10"
+    }
+  ]
+}

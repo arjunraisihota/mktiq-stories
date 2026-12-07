@@ -1,0 +1,82 @@
+{
+  "slug": "belleville-rural-transit-federal-2-8-million-two-hybrid-buses-three-minibuses",
+  "review": {
+    "status": "approved",
+    "by": "BellevilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "BellevilleIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Belleville to buy five accessible buses with $2.8M in federal rural transit funding",
+  "homeHeadline": "Belleville to replace rural transit fleet; $2.8M federal",
+  "dek": "Ottawa is paying $2.8 million toward two accessible hybrid buses and three accessible minibuses; Belleville is contributing $1.135 million. Funding is conditional on a signed contribution agreement.",
+  "summary": "Belleville will buy two accessible hybrid buses and three accessible minibuses to replace aging rural transit vehicles, with $2.8 million from the federal Rural Transit Solutions Fund.",
+  "tldr": [
+    "The federal government is investing $2.8 million through the Rural Transit Solutions Fund; the City of Belleville is contributing $1.135 million.",
+    "The City will buy two accessible hybrid buses and three accessible minibuses to replace aging vehicles.",
+    "The announcement was made Oct. 16 by MP Chris Malette and Mayor Neil Ellis."
+  ],
+  "whyItMatters": "The release says the funding will improve access to reliable rural transit in Belleville and surrounding communities by replacing aging vehicles.",
+  "topic": "transit",
+  "seoTitle": "Belleville gets $2.8M federal funding for rural transit buses",
+  "seoDescription": "Belleville will buy two accessible hybrid buses and three accessible minibuses with $2.8M from the federal Rural Transit Solutions Fund. The City adds $1.135M.",
+  "eventDate": "2026-10-16",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The federal government announced on Oct. 16 that it will invest $2.8 million in Belleville's rural transit service. Housing, Infrastructure and Communities Canada said the City of Belleville will upgrade and modernize its rural transit fleet by buying two accessible hybrid buses and three accessible minibuses to replace aging vehicles. The announcement was made by Bay of Quinte MP Chris Malette and Mayor Neil Ellis."
+    },
+    {
+      "kind": "section",
+      "heading": "Key numbers",
+      "id": "key-numbers"
+    },
+    {
+      "kind": "facts",
+      "caption": "Funding",
+      "rows": [
+        {
+          "label": "Federal investment, Rural Transit Solutions Fund",
+          "value": "$2,800,000"
+        },
+        {
+          "label": "City of Belleville contribution",
+          "value": "$1,135,000"
+        },
+        {
+          "label": "Vehicles",
+          "value": "Two accessible hybrid buses and three accessible minibuses"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Context",
+      "id": "context"
+    },
+    {
+      "kind": "p",
+      "text": "The announcement is separate from baseline funding under the federal Canada Public Transit Fund. The federal release says a 2025 allocation for Belleville amounts to over $4.5 million over 10 years for upgrading, replacing or modernizing the City's public transit infrastructure."
+    },
+    {
+      "kind": "p",
+      "text": "The federal release says funding is conditional on signing a contribution agreement. It does not give a delivery date for the vehicles."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Canada",
+      "title": "Federal government invests in rural transit in Belleville",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/10/federal-government-invests-in-rural-transit-in-belleville.html",
+      "published": "2026-10-16",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

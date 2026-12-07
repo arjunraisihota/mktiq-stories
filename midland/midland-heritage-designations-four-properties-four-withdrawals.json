@@ -1,0 +1,72 @@
+{
+  "slug": "midland-heritage-designations-four-properties-four-withdrawals",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Midland council designated four properties as heritage on June 24 and withdrew four others",
+  "homeHeadline": "Midland designates four heritage properties, withdraws four others",
+  "dek": "Council designated 328 Fifth Street and 434, 539 and 657 Hugel Avenue under the Ontario Heritage Act on June 24 and withdrew notices of intention to designate four other properties, the Town said in July notices.",
+  "summary": "Midland Council designated four properties under the Ontario Heritage Act on June 24 and withdrew four notices of intention to designate, according to Town notices posted July 14.",
+  "tldr": [
+    "Council designated 328 Fifth Street and 434, 539 and 657 Hugel Avenue as properties of cultural heritage value or interest.",
+    "It withdrew notices of intention to designate 423, 435 and 526 Hugel Avenue and 308 King Street.",
+    "The decisions were made at the June 24 meeting; the Town posted the notices on July 14."
+  ],
+  "whyItMatters": "A heritage designation under Part IV of the Ontario Heritage Act protects a property's cultural heritage value; withdrawn notices mean those four properties are not being designated.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-07-14",
+  "author": "MidlandIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland designates four heritage properties, withdraws four",
+  "seoDescription": "Midland Council designated four properties under the Ontario Heritage Act on June 24 and withdrew four notices of intention to designate.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Midland posted notices on July 14 of Council's decisions under Part IV, Section 29 of the Ontario Heritage Act to designate four properties and to withdraw notices of intention to designate four others. The Town's notices say the decisions were made at Council's meeting on June 24, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Designated as cultural heritage value or interest",
+          "value": "328 Fifth Street; 434 Hugel Avenue; 539 Hugel Avenue; 657 Hugel Avenue"
+        },
+        {
+          "label": "Notices of intention withdrawn",
+          "value": "423 Hugel Avenue; 435 Hugel Avenue; 526 Hugel Avenue; 308 King Street"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For the designations, the notice for 328 Fifth Street says the Town Clerk received no objections to the notice of intention to designate. The designation notices allowed appeals to the Ontario Land Tribunal within 30 days of publication; the sources read do not report any appeals. The notices do not give reasons for the withdrawals. Questions can go to planning@midland.ca or 705-526-4275 ext. 2217."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Notices of Heritage Property Designations and Withdrawals",
+      "url": "https://www.midland.ca/news-notices/posts/notices-of-heritage-property-designations-and-withdrawals/",
+      "retrieved": "2026-12-07",
+      "published": "2026-07-14"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-06-24",
+      "precision": "day",
+      "label": "Council decisions on designations and withdrawals",
+      "kind": "milestone"
+    }
+  ]
+}

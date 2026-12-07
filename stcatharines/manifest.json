@@ -1,6 +1,41 @@
 {
- "version": "2026-12-07T15:23:13.405Z",
+ "version": "2026-12-07T16:17:16.124Z",
  "stories": [
+  {
+   "slug": "st-catharines-109-st-paul-crescent-rodman-hall-annex-10-unit-development",
+   "v": "846b874dc0",
+   "d": "2026-11-12"
+  },
+  {
+   "slug": "st-catharines-2026-election-certified-results-new-council",
+   "v": "c9a3319fb8",
+   "d": "2026-10-28"
+  },
+  {
+   "slug": "st-catharines-8-gale-crescent-785-unit-three-tower-application",
+   "v": "ef1f5e7c1c",
+   "d": "2026-11-10"
+  },
+  {
+   "slug": "st-catharines-burgoyne-woods-pickleball-courts-playground-open",
+   "v": "f614e242f5",
+   "d": "2026-09-16"
+  },
+  {
+   "slug": "st-catharines-civic-carol-concert-dec-8-st-thomas-anglican",
+   "v": "adf2896989",
+   "d": "2026-11-24"
+  },
+  {
+   "slug": "st-catharines-committee-of-adjustment-dec-8-queenston-street-welland-canal-parkway",
+   "v": "c7865e91d1",
+   "d": "2026-11-18"
+  },
+  {
+   "slug": "st-catharines-fallen-firefighters-memorial-race-carlisle-streets",
+   "v": "debac12abf",
+   "d": "2026-09-29"
+  },
   {
    "slug": "st-catharines-fire-services-lithium-ion-battery-safety-gift-shopping",
    "v": "76a4777778",
@@ -12,14 +47,54 @@
    "d": "2026-11-30"
   },
   {
+   "slug": "st-catharines-habitat-niagara-junkin-street-home-renovation",
+   "v": "b7e05182ba",
+   "d": "2026-07-08"
+  },
+  {
+   "slug": "st-catharines-heritage-designation-notices-masonic-temple-37-39-ontario-164-king",
+   "v": "cfb1668fc6",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "st-catharines-joe-kushner-key-to-the-city-50-years-council",
+   "v": "15c3629a40",
+   "d": "2026-11-03"
+  },
+  {
+   "slug": "st-catharines-let-it-glow-light-tour-city-hall-st-paul-street-through-jan-3",
+   "v": "8e910c077d",
+   "d": "2026-11-04"
+  },
+  {
+   "slug": "st-catharines-mdc-8-academy-street-30-unit-modular-rental-housing",
+   "v": "c64d84c868",
+   "d": "2026-07-13"
+  },
+  {
    "slug": "st-catharines-museum-mitten-tree-dec-5-jan-3",
    "v": "e2f1a429d5",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "st-catharines-neil-peart-memorial-lakeside-park-1-million-goal-late-2027",
+   "v": "8bb6e59e07",
+   "d": "2026-09-22"
+  },
+  {
+   "slug": "st-catharines-province-will-not-activate-drao-flood-assistance",
+   "v": "a5aff3558f",
    "d": "2026-12-03"
   },
   {
    "slug": "st-catharines-selects-david-alyssa-general-paths-to-the-dish-geneva-street-triangle",
    "v": "d52f703ca8",
    "d": "2026-11-28"
+  },
+  {
+   "slug": "st-catharines-service-request-portal-report-an-issue-online",
+   "v": "26435c61ae",
+   "d": "2026-10-05"
   },
   {
    "slug": "st-catharines-tree-of-giving-campaign-december-13-2026",

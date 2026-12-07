@@ -1,0 +1,93 @@
+{
+  "slug": "collingwood-2026-road-work-fall-update-sixth-street-mountain-road",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Collingwood road work update: Sixth Street phase 1, Mountain Road and 2027 projects",
+  "homeHeadline": "Road work update: Sixth Street, Mountain Road, Fair Street",
+  "dek": "In a Nov. 25 update, the Town said Sixth Street phase 1 was expected to finish Nov. 30, Mountain Road widening continues through winter, and Fair Street and Victory Drive work is deferred to May 2027.",
+  "summary": "Collingwood's Nov. 25 road work update covers 2026 resurfacing, Sixth Street phase 1, Mountain Road widening and projects deferred or planned for 2027.",
+  "tldr": [
+    "Sixth Street phase 1 (High to Hurontario) was expected to finish Nov. 30; phase 2, Oak to High Street, is scheduled for 2027.",
+    "Mountain Road widening bridge work continues through winter; utility work resumes in spring 2027, with completion estimated by Dec. 1, 2027.",
+    "Victory Drive and Fair Street construction is deferred to May 2027."
+  ],
+  "whyItMatters": "The update shows what the Town finished in 2026 and which streets are slated for construction in 2027.",
+  "whatsNext": "The Town said it will post disruption notices on its News & Notices page and give another notice before Fair Street work starts.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-25",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood fall road work update: Sixth St, Mountain Rd",
+  "seoDescription": "The Town's Nov. 25 update: Sixth Street phase 1, Mountain Road widening through winter, and Fair Street and Victory Drive deferred to May 2027.",
+  "keyDates": [
+    {
+      "date": "2026-11-30",
+      "precision": "day",
+      "label": "Sixth Street phase 1 expected finish, per the Town",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-05-01",
+      "precision": "day",
+      "label": "Victory Drive and Fair Street construction expected to start (May 2027)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood published a fall update on Nov. 25 on its 2026 road and infrastructure projects. Resurfacing was about 90 percent complete, with no further closures expected in 2026 for that work, and micro-resurfacing was finished in August. The Town had not posted a completion notice for Sixth Street phase 1 as of Dec. 7."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Sixth Street (High Street to Hurontario Street): phase 1 was near completion and expected to finish by Nov. 30, 2026. Phase 2, from Oak to High Street, is scheduled for 2027.",
+        "Mountain Road widening (Cambridge Street to Tenth Line): began fall 2025; bridge work continues through winter 2026-27, weather permitting. Watermain and sewer work resumes in spring 2027 after half-load restrictions lift, with completion estimated by Dec. 1, 2027.",
+        "Katherine Street: construction is under way and expected to be substantially complete by the end of 2026.",
+        "Fair Street and Victory Drive: construction is deferred to May 2027 because of utility conflicts found elsewhere in the contract, the Town said in an Oct. 7 notice and the Nov. 25 update.",
+        "Tenth Line and Sixth Street roundabout: the County of Simcoe plans construction in 2027.",
+        "Peel Street reconstruction (Hume to Bush Street): tentatively 2027, pending Council approval through the 2027 budget review."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "what-s-next"
+    },
+    {
+      "kind": "p",
+      "text": "Disruption notices will be posted on the Town's News & Notices page. Larger projects, including Hurontario Street and High Street, are in design, with construction tentatively scheduled for 2028 or later, pending Council approval."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "2026 Road Work & Infrastructure Projects: Fall Update",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/2026-road-work-infrastructure-projects-fall-update",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-25"
+    },
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Notices of Construction Deferrals - Fair Street and Victory Street",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/notices-construction-deferrals-fair-street-and-victory-street",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-07"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "kingston-limestone-grade-8-information-nights-secondary-schools-dec-9-feb-2027",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Limestone Grade 8 information nights start Dec. 9 at Kingston Secondary School",
+  "homeHeadline": "Grade 8 information nights: Kingston dates and times",
+  "dek": "Kingston Secondary School hosts the first session on Wednesday, Dec. 9 at 6 p.m. Sessions at four other Kingston high schools run Jan. 6 to Jan. 14, covering programs and registration.",
+  "summary": "Limestone District School Board is holding Grade 8 information nights at secondary schools, starting Dec. 9 at Kingston Secondary School, to explain programs and registration.",
+  "tldr": [
+    "Kingston Secondary School: Dec. 9, 2026, 6 p.m.",
+    "La Salle Jan. 6; LCVI Jan. 12; Bayridge Jan. 13; Frontenac Jan. 14, all 6 p.m.",
+    "Each session covers the school, programs and the registration process; other schools in the district hold sessions through Feb. 18."
+  ],
+  "whyItMatters": "The sessions give families and Grade 8 students a presentation on each school, its programs and the registration process.",
+  "whatsNext": "The board says families can find a student's home secondary school using Tri-Board Student Transportation's My Bus Planner tool.",
+  "topic": "schools",
+  "seoTitle": "Limestone Grade 8 information nights: Kingston dates",
+  "seoDescription": "Limestone DSB Grade 8 information nights begin Dec. 9 at Kingston Secondary School. Dates and programs for Kingston-area secondary schools.",
+  "eventDate": "2026-12-03",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Grade 8 information night, Kingston Secondary School, 6 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-06",
+      "precision": "day",
+      "label": "La Salle information night, 6 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "LCVI information night, 6 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Bayridge Secondary School information night, 6 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-14",
+      "precision": "day",
+      "label": "Frontenac Secondary School information night, 6 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Limestone District School Board (LDSB) posted on Dec. 3 its schedule of Grade 8 information nights at secondary schools across the district. Each night includes a presentation about the school, its programs and the registration process, for families and students."
+    },
+    {
+      "kind": "section",
+      "heading": "Kingston-area sessions",
+      "id": "kingston-area-sessions"
+    },
+    {
+      "kind": "facts",
+      "caption": "Dates and times",
+      "rows": [
+        {
+          "label": "Kingston Secondary School",
+          "value": "Dec. 9, 2026, 6 p.m. Lists French Immersion, International Baccalaureate and specialist high skills programming in arts and culture, construction, food processing, manufacturing and sports."
+        },
+        {
+          "label": "La Salle Intermediate and Secondary School",
+          "value": "Jan. 6, 2027, 6 p.m."
+        },
+        {
+          "label": "Kingston Collegiate and Vocational Institute (LCVI)",
+          "value": "Jan. 12, 2027, 6 p.m."
+        },
+        {
+          "label": "Bayridge Secondary School",
+          "value": "Jan. 13, 2027, 6 p.m. Lists AP Computer Science."
+        },
+        {
+          "label": "Frontenac Secondary School",
+          "value": "Jan. 14, 2027, 6 p.m. Lists French Immersion and Advanced Placement."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Sessions at other schools in the district run through Feb. 18, 2027, according to the board's list. The board's list shows Sydenham High School on Jan. 13 at 6:30 p.m. Program details for each school are on the board's poster."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Families can use Tri-Board Student Transportation's My Bus Planner tool to find a student's home secondary school."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Limestone District School Board",
+      "title": "Grade 8 Information Nights for the 2026-2027 School Year",
+      "url": "https://www.limestone.on.ca/news/grade-8-information-nights-for-the-2026-2027-school-year",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

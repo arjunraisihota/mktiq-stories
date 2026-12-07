@@ -1,0 +1,80 @@
+{
+  "slug": "niagara-falls-airport-aspen-air-five-days-landline-five-departures-dec-14",
+  "review": {
+    "status": "approved",
+    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Niagara-on-the-Lake airport adds weekday Toronto flights; Pearson coach grows Dec. 14",
+  "homeHeadline": "More Toronto links from Niagara District Airport",
+  "dek": "The airport is in Niagara-on-the-Lake and co-owned by Niagara Falls. Aspen Air now flies weekdays to Billy Bishop, and Landline's Pearson coach moves to five daily departures on Dec. 14, with a Niagara Falls hotel stop.",
+  "summary": "Niagara District Airport in Niagara-on-the-Lake now has weekday Billy Bishop flights, and its Pearson coach moves to five daily departures on Dec. 14.",
+  "tldr": [
+    "Aspen Air flies twice daily, Monday to Friday, between Niagara District Airport and Billy Bishop; the one-way fare is $126 with taxes and fees, per the airport.",
+    "Landline's motorcoach to Toronto Pearson goes from three to five daily departures on Dec. 14, per Air Canada and Landline.",
+    "The coach also stops at the Marriott On The Falls Hotel in Niagara Falls."
+  ],
+  "whyItMatters": "The airport is owned by the cities of Niagara Falls and St. Catharines and the Town of Niagara-on-the-Lake, and the coach has a stop at a Niagara Falls hotel.",
+  "whatsNext": "The expanded Landline schedule starts Dec. 14, 2026.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-18",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "More Toronto links from Niagara District Airport",
+  "seoDescription": "Aspen Air now flies twice daily to Billy Bishop Monday to Friday, and Air Canada's Landline coach to Pearson goes to five daily departures on Dec. 14, with a st",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Landline coach expands to five daily departures",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Two transport links at Niagara District Airport (YCM) are expanding. The airport is in Niagara-on-the-Lake, not in Niagara Falls. It is owned by the City of Niagara Falls, the City of St. Catharines and the Town of Niagara-on-the-Lake, and the City of Niagara Falls posted both announcements on its news page."
+    },
+    {
+      "kind": "section",
+      "heading": "Flights to Billy Bishop",
+      "id": "flights-to-billy-bishop"
+    },
+    {
+      "kind": "p",
+      "text": "Aspen Air, which launched scheduled passenger service between YCM and Billy Bishop Toronto City Airport (YTZ) about two weeks before the Nov. 18 announcement, now flies Monday through Friday instead of three days a week. Twice-daily flights depart YCM at 7:40 a.m. and 4:40 p.m. and leave Billy Bishop at 8:50 a.m. and 5:50 p.m. The one-way fare is $126 including taxes and fees, and parking at YCM is free. Aspen Air cited more than 1,000 inquiries in two weeks and said it is on track for daily flights this spring."
+    },
+    {
+      "kind": "section",
+      "heading": "Coach to Pearson",
+      "id": "coach-to-pearson"
+    },
+    {
+      "kind": "p",
+      "text": "The Landline Company and Air Canada said on Oct. 13 that their motorcoach between YCM and Toronto Pearson (YYZ) goes from three to five daily departures beginning Dec. 14, 2026. The release says the coach also stops at the Marriott On The Falls Hotel in Niagara Falls. The service, which began in June, can be booked through Air Canada as part of an itinerary, or as a standalone seat from $44 for a limited time, according to the release. Fares and schedules are the operators' and may change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Niagara – Toronto passenger service expands to five days a week",
+      "url": "https://niagarafalls.ca/news/posts/niagara-toronto-passenger-service-expands-to-five-days-a-week/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-18"
+    },
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Niagara District Airport, Air Canada, and The Landline Company announce expansion of motorcoach service at YCM",
+      "url": "https://niagarafalls.ca/news/posts/niagara-district-airport-air-canada-and-the-landline-company-announce-expansion-of-motorcoach-service-at-ycm/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-13"
+    }
+  ]
+}

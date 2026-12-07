@@ -1,0 +1,78 @@
+{
+  "slug": "niagara-falls-vacant-building-registry-fees-penalties",
+  "review": {
+    "status": "approved",
+    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Niagara Falls Vacant Building Registry: $1,350 to register, $500 per enforcement visit",
+  "homeHeadline": "Niagara Falls Vacant Building Registry: fees and penalties",
+  "dek": "Owners of vacant buildings must register within 60 days and pay $1,350 at first registration, then $1,000 a year while the building stays vacant, under a by-law Council passed in December 2025.",
+  "summary": "Niagara Falls' Vacant Building Registry, launched under By-law 2025-140, requires owners to register vacant buildings within 60 days of becoming vacant.",
+  "tldr": [
+    "Owners must register a vacant building within 60 days unless an exemption applies.",
+    "First-year cost is $1,350 ($1,000 annual fee plus a $350 one-time fee); $1,000 each year after.",
+    "A $500 penalty may apply for each enforcement officer visit until the property complies."
+  ],
+  "whyItMatters": "Owners of empty buildings face recurring fees and penalties, and the City says the registry is meant to keep vacant properties secure and maintained.",
+  "whatsNext": "Owners unsure about exemptions are told to contact At Your Service Niagara Falls.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-09-04",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Vacant Building Registry now open in Niagara Falls",
+  "seoDescription": "Owners of vacant buildings must register within 60 days and pay $1,350 at first registration, then $1,000 a year while the building stays vacant, under a by-law",
+  "keyDates": [
+    {
+      "date": "2025-12-09",
+      "precision": "day",
+      "label": "Council approved the Vacant Building By-law",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Niagara Falls said on Sept. 4 that it is launching its Vacant Building Registry. Council approved the Vacant Building By-law 2025-140 on Dec. 9, 2025. Owners of vacant properties with a building on them must keep the building closed off from public access, including all doors and windows, and register with the City."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Register within 60 days of the building becoming vacant, unless an exemption applies.",
+        "Fees: $1,000 annual registration plus a one-time $350 administration fee, $1,350 in total at first registration.",
+        "Enforcement: failing to register or comply may bring administrative monetary penalties; $500 may apply for each officer visit until the property complies.",
+        "The City encourages owners to create a CityView account and pre-register."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The City says vacant buildings can deteriorate and attract unauthorized access, vandalism, pests and fire risk. The registry lets it identify and monitor them."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "City launches Vacant Building Registry to support safe, secure and well-maintained properties",
+      "url": "https://niagarafalls.ca/news/posts/city-launches-vacant-building-registry-to-support-safe-secure-and-well-maintained-properties/",
+      "retrieved": "2026-12-07",
+      "published": "2026-09-04"
+    }
+  ]
+}

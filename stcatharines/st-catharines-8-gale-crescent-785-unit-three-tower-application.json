@@ -1,0 +1,87 @@
+{
+  "slug": "st-catharines-8-gale-crescent-785-unit-three-tower-application",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Applications filed for 785 apartments in three 21-24 storey towers at 8 Gale Crescent",
+  "homeHeadline": "785-unit, three-tower proposal at 8 Gale Crescent",
+  "dek": "The City said the Official Plan and zoning applications for a mixed-use development at 8 Gale Crescent were declared complete as of Oct. 22. No decision has been made, and a public meeting will follow.",
+  "summary": "Applications to amend the Official Plan and zoning for 8 Gale Crescent, proposing 785 units in three towers of 21 to 24 storeys, were declared complete as of Oct. 22.",
+  "tldr": [
+    "The proposal is 785 residential units in three apartment buildings of 21 to 24 storeys, with 1,165 square metres of ground-floor commercial space.",
+    "The City declared the Official Plan and zoning applications complete as of Oct. 22; no decision has been made.",
+    "An open house was scheduled for Nov. 26; a public meeting will follow with 20 days' notice."
+  ],
+  "whyItMatters": "The applications ask for higher density than the current Official Plan designation and zoning allow.",
+  "whatsNext": "The City says a public meeting will be held at a later date with 20 days' notice; application materials are at stcatharines.ca/development.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-10",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "785-unit, three-tower proposal at 8 Gale Crescent",
+  "seoDescription": "The City has deemed complete the Official Plan and zoning applications for a mixed-use development at 8 Gale Crescent. No decision has been made, and a public m",
+  "keyDates": [
+    {
+      "date": "2026-11-26",
+      "precision": "day",
+      "label": "Open house was scheduled, City Hall, 6 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "status": "proposed",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines Planning and Building Services Department received applications to amend the Official Plan and Zoning By-law for 8 Gale Crescent and declared them complete as of Oct. 22, 2026, under the Planning Act. A notice dated Nov. 10 describes the proposal and an open house scheduled for Nov. 26 at 6 p.m. in City Hall. The height and density requested are the applicant's; no staff recommendation has been published."
+    },
+    {
+      "kind": "section",
+      "heading": "The proposal",
+      "id": "the-proposal"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "785 residential units in three apartment buildings of 21 to 24 storeys.",
+        "Two buildings are connected by a single-storey podium and contain 1,165 square metres of ground-floor commercial area; the third stands alone with no commercial space.",
+        "Parking in surface areas and an underground structure connecting all three buildings."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is being requested",
+      "id": "what-is-being-requested"
+    },
+    {
+      "kind": "p",
+      "text": "The Official Plan designates the land Mixed Medium High Density Residential / Commercial (60 to 198 units per hectare). The applicant seeks Mixed High Density Residential Commercial. The land is zoned Medium Density Mixed Use (M1); the applicant requests High Density Mixed Use with a special provision for site-specific standards."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The notice said no decision would be made at the open house. A public meeting will be held later with 20 days' notice. Questions go to Senior Planner Charlotte McEwan at 905-680-7175."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Notice of Complete Applications and Open House - 8 Gale Crescent",
+      "url": "https://www.stcatharines.ca/news/posts/notice-of-complete-applications-and-open-house-8-gale-crescent/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-10"
+    }
+  ]
+}

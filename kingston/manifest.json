@@ -1,6 +1,46 @@
 {
- "version": "2026-12-07T14:42:49.643Z",
+ "version": "2026-12-07T16:17:16.111Z",
  "stories": [
+  {
+   "slug": "kingston-2026-municipal-election-official-results-glenn-mayor-turnout-33-35-percent",
+   "v": "a7bd7cbfeb",
+   "d": "2026-10-27"
+  },
+  {
+   "slug": "kingston-315-queen-mary-road-shared-care-model-opens-transitional-housing-clinic",
+   "v": "da0d0b2366",
+   "d": "2026-09-10"
+  },
+  {
+   "slug": "kingston-bayridge-drive-transportation-improvements-completed-6-9-million-federal",
+   "v": "ae20a78f67",
+   "d": "2026-07-16"
+  },
+  {
+   "slug": "kingston-building-permit-intake-ai-precheck-archistar-aug-31",
+   "v": "09baff71d6",
+   "d": "2026-07-30"
+  },
+  {
+   "slug": "kingston-centre-70-arena-reopens-october-17-after-water-damage-closure",
+   "v": "07576ea8bf",
+   "d": "2026-10-09"
+  },
+  {
+   "slug": "kingston-city-ends-interest-st-peter-st-patrick-school-properties-council-nov-3",
+   "v": "6cbeab69d7",
+   "d": "2026-11-04"
+  },
+  {
+   "slug": "kingston-city-hall-payment-centre-new-hours-closed-wednesdays-fridays-nov-2",
+   "v": "d75975a1a5",
+   "d": "2026-09-28"
+  },
+  {
+   "slug": "kingston-city-takes-over-taxi-licensing-from-kingston-area-taxi-commission-oct-1",
+   "v": "495035a972",
+   "d": "2026-09-22"
+  },
   {
    "slug": "kingston-cram-the-cruiser-freshco-princess-street-dec-12",
    "v": "512c90c3b7",
@@ -17,14 +57,74 @@
    "d": "2026-11-12"
   },
   {
+   "slug": "kingston-indian-road-renamed-aki-road-odamino-park-council-june-16",
+   "v": "3fe331ef85",
+   "d": "2026-06-17"
+  },
+  {
+   "slug": "kingston-invista-centre-new-naming-partners-cs-physio-rink-mike-lee-desjardins-room",
+   "v": "4652c10a63",
+   "d": "2026-10-30"
+  },
+  {
+   "slug": "kingston-keeps-aa-plus-credit-rating-stable-outlook-fifth-year-sp",
+   "v": "485bba956b",
+   "d": "2026-10-19"
+  },
+  {
    "slug": "kingston-lasalle-causeway-permanent-bridge-replacement-261-8-million-procurement-2027",
    "v": "e040afb2de",
    "d": "2026-11-16"
   },
   {
+   "slug": "kingston-lemoine-point-grassland-restoration-cataraqui-conservation-through-spring-2027",
+   "v": "7927675bdb",
+   "d": "2026-08-24"
+  },
+  {
+   "slug": "kingston-limestone-board-eqao-results-2025-2026-grade-9-math-54-percent",
+   "v": "a07e4b0c77",
+   "d": "2026-10-01"
+  },
+  {
+   "slug": "kingston-limestone-board-new-trustees-sworn-in-karen-mcgregor-chair-nov-18",
+   "v": "c1baeb6969",
+   "d": "2026-11-19"
+  },
+  {
+   "slug": "kingston-limestone-grade-8-information-nights-secondary-schools-dec-9-feb-2027",
+   "v": "6c529a5ef9",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "kingston-mayor-glenn-keeps-existing-strong-mayor-powers-delegations",
+   "v": "4ff634e604",
+   "d": "2026-12-01"
+  },
+  {
+   "slug": "kingston-police-confirm-body-from-lake-ontario-identified-john-junior-wynne",
+   "v": "831fabf43e",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "kingston-police-debit-card-swap-scam-student-housing",
    "v": "704be665f4",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "kingston-police-project-brace-two-kingston-residents-charged-online-child-exploitation",
+   "v": "5d07ec51bd",
+   "d": "2026-11-26"
+  },
+  {
+   "slug": "kingston-queens-campus-master-plan-draft-updates-comments-until-dec-21",
+   "v": "ec4a99faa5",
+   "d": "2026-11-25"
+  },
+  {
+   "slug": "kingston-ten-new-family-physicians-2026-43-since-2022-recruitment-program",
+   "v": "67b4117a5f",
+   "d": "2026-10-15"
   },
   {
    "slug": "kingston-transit-holiday-service-schedule-dec-21-jan-3",
@@ -35,6 +135,11 @@
    "slug": "kingston-weather-based-winter-parking-restrictions-dec-1",
    "v": "59ae006b22",
    "d": "2026-11-25"
+  },
+  {
+   "slug": "kingston-westbrook-new-elementary-school-21-4-million-funding-land-exchange",
+   "v": "f01a497ddc",
+   "d": "2026-07-10"
   }
  ],
  "removed": []

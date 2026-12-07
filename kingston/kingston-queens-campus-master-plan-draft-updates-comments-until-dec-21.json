@@ -1,0 +1,78 @@
+{
+  "slug": "kingston-queens-campus-master-plan-draft-updates-comments-until-dec-21",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KingstonIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Queen's seeks comments on Campus Master Plan updates until Dec. 21",
+  "homeHeadline": "Queen's Campus Master Plan: comments due Dec. 21",
+  "dek": "The university says the 50-year plan does not reflect approved projects. A final report is expected in spring 2027 after the comment period closes.",
+  "summary": "Queen's University is accepting comments on proposed updates to its Campus Master Plan until Dec. 21, with a final report expected in spring 2027.",
+  "tldr": [
+    "Comments on the draft Campus Master Plan updates are open to faculty, staff, students and community members until Dec. 21.",
+    "The plan is a 50-year outlook on where buildings might go on campus lands; it does not reflect specific approved projects.",
+    "The final report is expected in spring 2027."
+  ],
+  "whyItMatters": "The plan outlines where new buildings might go on Queen's campus lands over 50 years; the university says it aims for campus land use to fit smoothly into the surrounding community.",
+  "whatsNext": "The final Campus Master Plan report is expected to be completed in spring 2027.",
+  "topic": "development",
+  "seoTitle": "Queen's Campus Master Plan: comments open until Dec. 21",
+  "seoDescription": "Queen's University is taking comments on proposed Campus Master Plan updates until Dec. 21; the final report is expected in spring 2027.",
+  "eventDate": "2026-11-25",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Comment period on draft Campus Master Plan updates closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Queen's University is collecting feedback on proposed updates to its Campus Master Plan (CMP) until Dec. 21, 2026. The university held an open house in the Mitchell Hall foyer on Nov. 20, where it says hundreds of students, staff, faculty and community neighbours viewed the proposals and spoke with planning consultants."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The CMP is a 50-year outlook on campus lands. It sets out where new buildings might go, based on proposed use and forecast space needs.",
+        "The university says the plan does not reflect specific approved projects.",
+        "Boards at the open house showed each major area of campus lands.",
+        "Queen's said reaction was overall positive. Some area residents said they wanted more densification than planned in some areas, and some wanted graduate student housing renewal accelerated."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The university's planning director urged people to review the updates on the Campus Master Plan website and comment before Dec. 21. The final report is expected in spring 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Queen's University",
+      "title": "Hundreds drop in to Campus Master Plan Open House",
+      "url": "https://www.queensu.ca/gazette/stories/hundreds-drop-campus-master-plan-open-house",
+      "published": "2026-11-25",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

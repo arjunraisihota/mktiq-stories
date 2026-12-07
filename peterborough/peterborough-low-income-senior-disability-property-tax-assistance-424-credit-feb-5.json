@@ -1,0 +1,77 @@
+{
+  "slug": "peterborough-low-income-senior-disability-property-tax-assistance-424-credit-feb-5",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "PeterboroughIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "$424 property tax credit for low-income seniors and ODSP recipients; apply by Feb. 5",
+  "homeHeadline": "$424 property tax credit applications open; deadline Feb. 5",
+  "dek": "The City's Low Income Senior and Low Income Persons with Disabilities Property Tax Assistance Program credit appears on the February 2027 interim tax bill. Applications are due Feb. 5, 2027.",
+  "summary": "Peterborough is accepting applications for a $424 property tax credit for low-income seniors and people receiving ODSP benefits, due Feb. 5, 2027.",
+  "tldr": [
+    "Qualifying applicants receive a $424 credit applied to the February 2027 interim tax bill.",
+    "Those who previously received more than $424 keep their existing credit amount.",
+    "The application deadline is Friday, Feb. 5, 2027."
+  ],
+  "whyItMatters": "The credit lowers the February 2027 interim tax bill for qualifying applicants.",
+  "whatsNext": "Applications are due Feb. 5, 2027 at peterborough.ca/TaxAssistance or Service Peterborough.",
+  "topic": "town-hall",
+  "seoTitle": "$424 property tax credit for low-income seniors and ODSP recipien",
+  "seoDescription": "The City's Low Income Senior and Low Income Persons with Disabilities Property Tax Assistance Program credit appears on the February 2027 interim tax bill. Appl",
+  "eventDate": "2026-10-27",
+  "keyDates": [
+    {
+      "date": "2027-02-05",
+      "precision": "day",
+      "label": "Application deadline",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Peterborough opened applications on Oct. 27 for its Low Income Senior and Low Income Persons with Disabilities Property Tax Assistance Program. Qualifying applicants receive a $424 tax credit applied to the February 2027 interim tax bill. Applicants who previously received a credit of more than $424 keep their pre-existing amount."
+    },
+    {
+      "kind": "section",
+      "heading": "Who qualifies",
+      "id": "who-qualifies"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Low-income seniors aged 65 or older.",
+        "Low-income seniors aged 55 to 64.",
+        "Low-income disabled persons receiving benefits under the Ontario Disability Support Program (ODSP)."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to apply",
+      "id": "how-to-apply"
+    },
+    {
+      "kind": "p",
+      "text": "Applications are on the City's website at peterborough.ca/TaxAssistance or at Service Peterborough, 500 George St. N. Residents who received tax credits in 2026 will automatically receive a 2027 application in the mail. The deadline is Friday, Feb. 5, 2027. For more information, call Service Peterborough at 705-742-7777 ext. 1865. The notice does not state income thresholds."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Low Income Senior and Low-Income Persons with Disabilities Property Tax Assistance Program Applications",
+      "url": "https://www.peterborough.ca/news/posts/low-income-senior-and-low-income-persons-with-disabilities-property-tax-assistance-program-applications/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-27"
+    }
+  ]
+}

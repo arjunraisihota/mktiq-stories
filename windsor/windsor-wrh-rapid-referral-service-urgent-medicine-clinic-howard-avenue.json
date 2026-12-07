@@ -1,0 +1,74 @@
+{
+  "headline": "WRH sends some ER patients to a Howard Avenue clinic for quick follow-up",
+  "homeHeadline": "WRH rapid referral sends some ER patients to Howard Ave. clinic",
+  "dek": "Eligible emergency patients leave with a confirmed appointment at the Urgent Medicine Clinic, 2464 Howard Ave., Suite 202, instead of being admitted for specialist follow-up.",
+  "summary": "Windsor Regional Hospital introduced a Rapid Referral Service giving eligible emergency patients appointments at its Urgent Medicine Clinic, with an internist, targeted within 24 hours on weekdays.",
+  "tldr": [
+    "Eligible patients leave the ER with an appointment card for the Urgent Medicine Clinic at 2464 Howard Ave., Suite 202.",
+    "The goal is an appointment within 24 hours on weekdays, or on the Monday after a weekend visit.",
+    "The clinic is staffed by WRH internists; ER clerks book the appointment before discharge."
+  ],
+  "whyItMatters": "The service aims to avoid hospital admissions that happen only to arrange specialist follow-up, freeing beds and shortening stays.",
+  "eventDate": "2026-09-30",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "WRH rapid referral to Howard Avenue clinic for ER patients",
+  "seoDescription": "Windsor Regional Hospital's new Rapid Referral Service books eligible ER patients into the Urgent Medicine Clinic on Howard Avenue within 24 hours.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "what-s-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Windsor Regional Hospital (WRH) announced on Sept. 30 a Rapid Referral Service for emergency department patients who are well enough to go home but need timely follow-up from an internal medicine specialist."
+    },
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how-it-works"
+    },
+    {
+      "kind": "p",
+      "text": "Eligible patients leave the emergency department with a confirmed appointment at the Urgent Medicine Clinic, a community-based clinic staffed by WRH internists at 2464 Howard Ave. (Suite 202). Emergency department clerks schedule the appointment before discharge and give patients an appointment card. The hospital said some patients are currently admitted mainly to arrange urgent specialist assessment or follow-up tests."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Appointments are targeted within 24 hours on weekdays, or on the Monday after a weekend emergency visit (WRH also cites within 72 hours of discharge on weekends).",
+        "Follow-up is with WRH internists who know the emergency visit.",
+        "WRH expects fewer avoidable admissions and better patient flow in its emergency departments."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "In its Dec. 4 results update, WRH listed the rapid referral service among the measures behind shorter emergency stays."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "WRH Launches New Rapid Referral Service to Expedite Specialist Follow-Up Care for Emergency Department Patients",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15470",
+      "published": "2026-09-30",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "Faster Emergency Care, More Surgeries and Additional Scans at WRH",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15493",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "slug": "windsor-wrh-rapid-referral-service-urgent-medicine-clinic-howard-avenue",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "author": "WindsorIQ Newsroom",
+  "publishedAt": "2026-12-07",
+  "neighbourhoods": []
+}

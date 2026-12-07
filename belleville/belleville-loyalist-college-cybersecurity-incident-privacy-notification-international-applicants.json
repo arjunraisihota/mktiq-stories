@@ -1,0 +1,91 @@
+{
+  "slug": "belleville-loyalist-college-cybersecurity-incident-privacy-notification-international-applicants",
+  "review": {
+    "status": "approved",
+    "by": "BellevilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "BellevilleIQ Newsroom",
+  "neighbourhoods": [],
+  "townWide": true,
+  "headline": "Loyalist College says July cyberattack accessed international applicants' personal data",
+  "homeHeadline": "Loyalist College details July cyberattack's privacy impact",
+  "dek": "The college published a privacy notification Dec. 4. It says names, birth dates, contact details and passport numbers of people who applied from abroad between March 2019 and February 2025 may have been affected.",
+  "summary": "Loyalist College says a July 9 cybersecurity incident gave a criminal actor access to personal information, including that of international applicants from March 2019 to February 2025.",
+  "tldr": [
+    "A criminal threat actor accessed Loyalist College's network, transferred data and encrypted parts of its systems after the college identified the incident on July 9, 2026.",
+    "Information that may be affected for international applicants from March 2019 to February 2025 includes name, address, contact details, applicant or student number, date of birth and passport number if provided.",
+    "The college is offering two years of complimentary Equifax protection where available in applicants' home countries; contact privacy@loyalistcollege.com."
+  ],
+  "whyItMatters": "The college says anyone who applied as an international applicant in that period may be affected, whether or not they enrolled.",
+  "whatsNext": "The college says affected individuals with contact information will be notified directly by email or letter.",
+  "topic": "schools",
+  "seoTitle": "Loyalist College cyberattack: privacy notice for applicants",
+  "seoDescription": "Loyalist College published a privacy notice Dec. 4 on its July 9 cyberattack. International applicants from 2019 to 2025 should review it.",
+  "eventDate": "2026-12-04",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Loyalist College, in Belleville, published a privacy notification on Dec. 4, 2026, about a cybersecurity incident it identified on July 9, 2026. The college says a criminal threat actor gained unauthorized access to its network, transferred data from certain systems and encrypted portions of its systems. It says it took immediate steps to contain and investigate the incident and engaged external cybersecurity and privacy specialists."
+    },
+    {
+      "kind": "p",
+      "text": "A review of the affected files identified personal information of certain individuals that was accessed without authorization. The college says the information involved varies by person and their relationship with the college."
+    },
+    {
+      "kind": "section",
+      "heading": "Who is affected",
+      "id": "who-is-affected"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Individuals with reliable contact details will get a notification by email or letter from the college, which will describe the information affected and steps to protect themselves.",
+        "Some of those individuals will be offered two years of free Equifax credit monitoring and identity protection.",
+        "Anyone who applied to Loyalist as an international applicant between March 2019 and February 2025 is covered by a public notice, whether or not they enrolled. The college says it cannot reasonably contact this group directly."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Information that may be affected for international applicants",
+      "id": "information-that-may-be-affected-for-international-applicants"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Full legal name, address and contact information",
+        "Loyalist College applicant and student number",
+        "Date of birth",
+        "Passport number, if provided"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The college says it is not aware of evidence that the information has been misused. It recommends being cautious of unsolicited emails, calls or messages asking for passport, identification or financial details, and contacting the passport-issuing authority at home with concerns. It says it will not ask for passwords, banking credentials or payment details to give information or access the protection services."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Applicants who think they are affected can contact the Loyalist College Privacy Office at privacy@loyalistcollege.com to confirm availability of Equifax protection where they live and to obtain an activation code. The college says it continues to review and strengthen its information security practices."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Loyalist College",
+      "title": "Cyberattack Update: Privacy Notification and Information for Affected Individuals",
+      "url": "https://loyalistcollege.com/cyber-incident-update",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

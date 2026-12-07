@@ -1,10 +1,70 @@
 {
- "version": "2026-12-07T14:42:49.641Z",
+ "version": "2026-12-07T16:17:16.105Z",
  "stories": [
+  {
+   "slug": "bowmanville-388-north-scugog-court-118-townhouse-units-public-meeting-dec-14",
+   "v": "02cb19daa6",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "bowmanville-avenue-closed-dec-12-13-hartell-avenue-aspen-springs-drive",
+   "v": "66b989d18f",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "bowmanville-community-complex-dome-opens-turf-walking-track-programs",
+   "v": "2c09c55d94",
+   "d": "2026-10-05"
+  },
+  {
+   "slug": "bowmanville-former-goodyear-lands-injunction-security-new-mayor-briefing",
+   "v": "4549105814",
+   "d": "2026-08-11"
+  },
+  {
+   "slug": "bowmanville-hetherington-drive-stormwater-outlet-upgrade-509118-provincial-funding",
+   "v": "db159314d6",
+   "d": "2026-07-08"
+  },
+  {
+   "slug": "bowmanville-hospital-redevelopment-contract-awarded-pcl-partnerships",
+   "v": "f2901428b3",
+   "d": "2026-11-05"
+  },
+  {
+   "slug": "bowmanville-police-seek-wanted-man-legion-poppy-donation-box-thefts",
+   "v": "475ee89c5c",
+   "d": "2026-11-27"
+  },
   {
    "slug": "clarington-2400-green-road-brookhill-phase-5-holding-symbol-removal-notice",
    "v": "6e0f1a09d6",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "clarington-community-improvement-plan-15-incentive-programs-jan-1-2027",
+   "v": "3f32b0ff52",
+   "d": "2026-09-10"
+  },
+  {
+   "slug": "clarington-council-endorses-first-active-transportation-master-plan",
+   "v": "d20539aba4",
+   "d": "2026-06-23"
+  },
+  {
+   "slug": "clarington-durham-region-protected-left-turn-signals-highway-2-courtice-road",
+   "v": "2c02a38d73",
+   "d": "2026-10-14"
+  },
+  {
+   "slug": "clarington-heart-of-clarington-awards-nominations-open-until-jan-31",
+   "v": "f560cdf2e9",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "clarington-mayor-dingwall-inaugural-address-zero-per-cent-levy-priorities",
+   "v": "d8fea7c84d",
+   "d": "2026-11-24"
   },
   {
    "slug": "clarington-winter-program-registration-opens-wednesday-december-16-7-am",
@@ -12,9 +72,24 @@
    "d": "2026-11-25"
   },
   {
+   "slug": "newcastle-courtice-outdoor-skate-season-opener-dec-18",
+   "v": "740cb1627a",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "newcastle-foster-northwest-k-12-school-construction-spring-2027",
+   "v": "b9712328c6",
+   "d": "2026-09-21"
+  },
+  {
    "slug": "newcastle-king-avenue-west-lane-restrictions-dec-3-17",
    "v": "d9f416264f",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "newcastle-lakeshore-road-bluff-stabilization-construction-boulton-riley",
+   "v": "48f14d5d62",
+   "d": "2026-11-24"
   }
  ],
  "removed": []
