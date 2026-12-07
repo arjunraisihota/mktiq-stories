@@ -1,0 +1,100 @@
+{
+  "slug": "newmarket-holiday-toy-food-drive-toys-for-tickets-end-december-4-municipal-offices",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Newmarket toy and food drive ends Friday, Dec. 4; Toys for Tickets accepted until 4:30 p.m.",
+  "dek": "Donations go to 395 Mulock Drive until Friday, and drivers can clear an eligible parking ticket by donating toys or food worth at least the fine. The Town presents the items on Monday, December 7.",
+  "summary": "Last day Friday to donate toys and food at Municipal Offices, or turn in an eligible parking ticket.",
+  "tldr": [
+    "Unwrapped toys and non-perishable food are accepted at the Municipal Offices, 395 Mulock Drive, until Friday, December 4, during regular hours (Monday to Friday, 8:30 a.m. to 4:30 p.m.).",
+    "Toys for Tickets lets drivers resolve an eligible Town parking ticket with donations equal to or above the fine; the Town accepts them until 4:30 p.m. on Friday, December 4.",
+    "The Town presents the donations to the Salvation Army and the Newmarket Food Pantry on Monday, December 7, at 10 a.m."
+  ],
+  "whyItMatters": "Friday afternoon is the last chance to give through the Town's drive or to settle an eligible parking ticket with a donation instead of a payment.",
+  "whatsNext": "The Town will present the donations to the Salvation Army and the Newmarket Food Pantry on Monday, December 7, at 10 a.m. at the Municipal Offices.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:39",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket toy and food drive, Toys for Tickets: Dec. 4",
+  "seoDescription": "Newmarket's holiday toy and food drive and Toys for Tickets end Friday, Dec. 4. Drop-off is at 395 Mulock Drive; presentation Dec. 7 at 10 a.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Toy and food drive and Toys for Tickets end",
+      "detail": "Municipal Offices, 395 Mulock Drive; Toys for Tickets donations accepted until 4:30 p.m.",
+      "kind": "deadline",
+      "time": "16:30"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Town presents donations to the Salvation Army and Newmarket Food Pantry",
+      "detail": "Municipal Offices, 395 Mulock Drive",
+      "kind": "milestone",
+      "time": "10:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town is collecting",
+      "id": "collecting"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket's annual Holiday Toy and Food Drive accepts unwrapped toys and non-perishable food items at the Municipal Offices, 395 Mulock Drive, until Friday, December 4. The Town says donations are taken during regular hours, Monday to Friday from 8:30 a.m. to 4:30 p.m., and asks donors who buy toys to think about a range of ages, from toddlers to teenagers."
+    },
+    {
+      "kind": "p",
+      "text": "The food list the Town gives includes canned chili and stews, canned fruit and vegetables, baked beans without pork, diced tomatoes, peanut butter, coffee, pasta sauce, toilet paper, personal care items, diapers, baby formula, baby food and baby cereal. Donations fill the shelves of the Newmarket Food Pantry and the local Salvation Army."
+    },
+    {
+      "kind": "section",
+      "heading": "Toys for Tickets",
+      "id": "toys-for-tickets"
+    },
+    {
+      "kind": "p",
+      "text": "The Town is running its first Toys for Tickets program between November 16 and December 4. A driver can resolve an eligible parking ticket by donating new, unwrapped toys or non-perishable food whose value equals or exceeds the fine. Participants bring the donation, the original purchase receipt and the parking ticket to Customer Service at the Municipal Offices during regular business hours. A Customer Service associate confirms eligibility and processes the ticket."
+    },
+    {
+      "kind": "p",
+      "text": "The program covers Town of Newmarket parking tickets, excluding accessible parking violations. The Town says tickets are ineligible if they are for fines unrelated to parking, if they are in the appeal process, or if they were issued before November 16, 2026. It asks drivers to process the ticket at Customer Service before putting the donation under the tree. Toys for Tickets donations are accepted until Friday, December 4, at 4:30 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the donations go",
+      "id": "where"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says it will formally present the items to the Salvation Army and the Newmarket Food Pantry on Monday, December 7, at 10 a.m. at the Municipal Offices. Toys for Tickets donations also support York Regional Police's Holiday Heroes campaign, according to the Town's Toys for Tickets notice. Residents who cannot get to the Municipal Offices can give money online to the Food Pantry and the Salvation Army through links on the Town's page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Help make the holidays merry and bright: donate to Newmarket’s Holiday Toy and Food Drive",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-11-12-help-make-holidays-merry-bright-donate-newmarkets-holiday",
+      "published": "2026-11-12",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Turn your parking ticket into holiday cheer with Toys for Tickets",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-11-16-turn-your-parking-ticket-holiday-cheer-toys-tickets",
+      "published": "2026-11-16",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

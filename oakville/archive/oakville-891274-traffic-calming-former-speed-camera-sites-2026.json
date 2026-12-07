@@ -1,0 +1,117 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "oakville-891274-traffic-calming-former-speed-camera-sites-2026",
+  "headline": "Oakville added an $891,274 provincially funded traffic-calming project at its former speed camera sites in August 2026",
+  "dek": "With speed cameras banned by the Province since November 2025, Council on August 10, 2026 added a project paid for by Ontario's Road Safety Initiatives Fund for traffic calming where Oakville's cameras used to be.",
+  "summary": "Council added $891,274 from Ontario's road safety fund for traffic calming where Oakville's speed cameras stood.",
+  "tldr": [
+    "On August 10, 2026, Council added an $891,274 project to the 2026 capital budget for traffic calming at former automated speed enforcement locations.",
+    "The money comes from Ontario's $210-million Road Safety Initiatives Fund, created after the Province banned municipal speed cameras on November 14, 2025.",
+    "The fund pays for measures such as speed bumps, raised crosswalks, roundabouts and signage in school zones and community safety zones."
+  ],
+  "whyItMatters": "Streets near schools and in community safety zones that relied on speed cameras are where this money is meant to change the road itself instead.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-08-10",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville: $891K for traffic calming at old camera sites",
+  "seoDescription": "Oakville Council added an $891,274 project funded by Ontario's Road Safety Initiatives Fund for traffic calming at its former speed camera locations.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council approved",
+      "id": "approved"
+    },
+    {
+      "kind": "p",
+      "text": "On August 10, 2026, Oakville Town Council amended the 2026 capital budget to add a new project worth $891,274, funded entirely by the provincial Road Safety Initiatives Fund (RSIF). According to the motion, the money is for eligible traffic-calming and roadway safety improvements at the Town's former automated speed enforcement locations, the places where its speed cameras operated. The item passed as part of the consent agenda, moved by Councillor Adams and seconded by Councillor Duddeck."
+    },
+    {
+      "kind": "p",
+      "text": "The report attached the Town's submission to the fund for safety improvements. Earlier in the year, at its March 30 meeting, Council had received a staff memo from Transportation and Engineering, dated March 11, on the Town's allocation from the fund."
+    },
+    {
+      "kind": "facts",
+      "caption": "The project (Council minutes, August 10, 2026)",
+      "rows": [
+        {
+          "label": "Amount",
+          "value": "$891,274, added to the 2026 capital budget"
+        },
+        {
+          "label": "Funding",
+          "value": "Ontario's Road Safety Initiatives Fund (RSIF)"
+        },
+        {
+          "label": "Where",
+          "value": "Former automated speed enforcement (speed camera) locations"
+        },
+        {
+          "label": "What",
+          "value": "Eligible traffic-calming and roadway safety improvements"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the cameras went",
+      "id": "background"
+    },
+    {
+      "kind": "p",
+      "text": "The money exists because the Province ended municipal speed cameras. Ontario's Building a More Competitive Economy Act received Royal Assent on November 3, 2025 and prohibited municipal speed cameras as of November 14, 2025. The Province cited public concerns that cameras were being used as a revenue-raising tool, and said more than 40 municipalities had camera programs before the ban."
+    },
+    {
+      "kind": "p",
+      "text": "On November 13, 2025, the Province announced the $210-million Road Safety Initiatives Fund for municipalities that had used speed cameras, with $42 million paid out immediately and the rest available through applications that opened on February 19, 2026. It is one-time funding. The Province lists the kinds of work it pays for as speed bumps, raised crosswalks, roundabouts, high-visibility signage and increased police enforcement in school zones and community safety zones where cameras had been deployed."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The minutes do not name the streets or the specific measures, and the staff report that would list them is not readable without a browser. As of November 11, 2026, OakvilleIQ found no Town notice announcing construction of the work, so residents near former camera sites should watch for project notices from Transportation and Engineering."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, August 10, 2026 (item 9.5, New Capital Project for the Road Safety Initiatives Fund (RSIF))",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=49b5ed3c-64bd-4642-b3b6-96fe2fd0790d&Agenda=PostMinutes&lang=English",
+      "published": "2026-08-10",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Launching Road Safety Initiatives Fund",
+      "url": "https://news.ontario.ca/en/release/1006726/ontario-launching-road-safety-initiatives-fund",
+      "published": "2025-11-13",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Expanding Support for Road Safety Initiatives",
+      "url": "https://news.ontario.ca/en/release/1007045/ontario-expanding-support-for-road-safety-initiatives",
+      "published": "2026-02-13",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, March 30, 2026 (item 13.3, Road Safety Initiatives Fund Funding Allocation to the Town)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=9dd3848d-b037-4122-9817-f310eaa43e57&Agenda=PostMinutes&lang=English",
+      "published": "2026-03-30",
+      "retrieved": "2026-11-11"
+    }
+  ]
+}

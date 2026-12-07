@@ -1,0 +1,100 @@
+{
+  "slug": "hamilton-atomvie-138-million-radiopharmaceutical-expansion-70-jobs",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "AtomVie announced a $138-million expansion of its Hamilton radiopharmaceutical plant in December 2025, with 70 new jobs",
+  "dek": "On December 3, 2025, the Province welcomed a $138-million investment by AtomVie Global Radiopharma, a McMaster spin-out, to expand its Hamilton facility, keeping 131 jobs and creating 70, with up to $5 million from the Invest Ontario Fund.",
+  "summary": "AtomVie is putting $138 million into its Hamilton cancer-drug plant, adding 70 jobs.",
+  "tldr": [
+    "AtomVie Global Radiopharma is investing more than $138 million to expand its Hamilton facility.",
+    "The Province says the expansion sustains 131 jobs and creates 70 new ones.",
+    "Ontario is providing up to $5 million through the Invest Ontario Fund."
+  ],
+  "whyItMatters": "The expansion adds 70 skilled manufacturing jobs in Hamilton and grows the city's role in producing targeted cancer treatments.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2025-12-03",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "AtomVie's $138M Hamilton radiopharma expansion, 70 jobs",
+  "seoDescription": "Record of AtomVie Global Radiopharma's $138M Hamilton expansion announced December 2025: 70 new jobs, 131 kept, up to $5M from the Invest Ontario Fund.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "On December 3, 2025, the Ontario government welcomed an investment of more than $138 million by AtomVie Global Radiopharma Inc. to expand its facility in Hamilton. The Province said the project would sustain 131 existing jobs and create 70 new, high-paying ones, and that it would support up to $5 million of it through the Invest Ontario Fund."
+    },
+    {
+      "kind": "p",
+      "text": "AtomVie makes radiopharmaceuticals, drugs that carry a radioactive isotope to a target in the body. The Province said the expansion will increase production capacity for both clinical trials and commercial manufacturing, and described the treatments as increasingly important in cancer care because they destroy cancer cells more precisely while sparing healthy cells."
+    },
+    {
+      "kind": "facts",
+      "caption": "The investment, from the Province's release",
+      "rows": [
+        {
+          "label": "Company",
+          "value": "AtomVie Global Radiopharma Inc."
+        },
+        {
+          "label": "Investment",
+          "value": "More than $138 million"
+        },
+        {
+          "label": "Jobs",
+          "value": "131 sustained, 70 new"
+        },
+        {
+          "label": "Provincial support",
+          "value": "Up to $5 million, Invest Ontario Fund"
+        },
+        {
+          "label": "Origin",
+          "value": "Spin-out of McMaster University's Centre for Probe Development and Commercialization"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The Hamilton connection",
+      "id": "hamilton"
+    },
+    {
+      "kind": "p",
+      "text": "According to the Province, AtomVie started as a spin-out of McMaster University's Centre for Probe Development and Commercialization and is the only contract development and manufacturing organization of its scale in Canada specializing in radiopharmaceuticals. In the release, chief executive Bruno Paquin pointed to Ontario's nuclear medicine infrastructure and growing radiopharmaceutical community as reasons for the expansion. Economic Development Minister Vic Fedeli called it terrific news for Hamilton workers."
+    },
+    {
+      "kind": "p",
+      "text": "The Province framed the investment as part of its response to U.S. tariffs and as the third major project it announced that week, which together totalled $400.8 million and up to 435 jobs across Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The release did not give the facility's address, a construction schedule or a date when the new jobs would be in place. HamiltonIQ checked the Ontario Newsroom on November 11, 2026, and found no later provincial update on the project, so its progress since the announcement is not confirmed here. Separately, in July 2026 the Province added $4.6 million for medical isotope production at the McMaster Nuclear Reactor, also in Hamilton."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Welcomes $138 Million Investment in the Life Sciences Sector",
+      "url": "https://news.ontario.ca/en/release/1006811/ontario-welcomes-138-million-investment-in-the-life-sciences-sector",
+      "published": "2025-12-03",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-mcmaster-nuclear-reactor-4-6-million-medical-isotopes-july-2026"
+  ]
+}

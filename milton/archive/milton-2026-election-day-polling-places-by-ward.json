@@ -1,0 +1,225 @@
+{
+  "slug": "milton-2026-election-day-polling-places-by-ward",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Where to vote in Milton on Monday: all 25 Election Day voting places, by ward",
+  "dek": "Milton's polls are open from 10 a.m. to 8 p.m. on October 26. The Town lists seven voting places in Ward 1 and six each in Wards 2, 3 and 4, and voters can use any of the places in their own ward.",
+  "summary": "The Town's 25 Election Day voting places for October 26, listed ward by ward.",
+  "tldr": [
+    "Voting on Monday, October 26 runs from 10 a.m. to 8 p.m.; the Town lists seven places in Ward 1 and six in each of Wards 2, 3 and 4.",
+    "Bring your voter notification card and identification showing your name and Milton address; a voter without a card can still vote with ID.",
+    "Eligible voters must be Canadian citizens aged 18 or older with a Milton residence or property."
+  ],
+  "whyItMatters": "Voting places are spread across 25 school, arena and community-centre sites, and a voter's ballot depends on the ward, so knowing the ward's list saves a trip.",
+  "publishedAt": "2026-10-25",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Election Day 2026 voting places by ward (Oct. 26)",
+  "seoDescription": "All 25 Milton Election Day voting places for October 26, listed by ward, with hours (10 a.m. to 8 p.m.), voter eligibility and what ID to bring.",
+  "keyDates": [
+    {
+      "date": "2026-10-26",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Election Day voting, 10 a.m. to 8 p.m.",
+      "detail": "Vote at any of the Town's voting places in your ward.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Hours and how it works",
+      "id": "hours"
+    },
+    {
+      "kind": "p",
+      "text": "Milton residents can vote in the 2026 municipal election on Monday, October 26, between 10 a.m. and 8 p.m. The Town of Milton lists voting places ward by ward below. Voters can use any polling station within their own ward, and the Town's ward map shows which ward an address is in."
+    },
+    {
+      "kind": "section",
+      "heading": "Ward 1",
+      "id": "ward-1"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ward 1 voting places (seven)",
+      "rows": [
+        {
+          "label": "Escarpment View Public School",
+          "value": "351 Scott Blvd."
+        },
+        {
+          "label": "Holy Rosary Catholic Elementary School",
+          "value": "141 Martin St."
+        },
+        {
+          "label": "John Tonelli Sports Centre Arena",
+          "value": "217 Laurier Ave."
+        },
+        {
+          "label": "Hugh Foster Hall",
+          "value": "141 King St."
+        },
+        {
+          "label": "Nassagaweya Community Centre",
+          "value": "2005 Cameron Dr."
+        },
+        {
+          "label": "Nassagaweya Tennis Centre and Community Hall",
+          "value": "9267 Guelph Line"
+        },
+        {
+          "label": "Sherwood Community Centre",
+          "value": "6355 Main St. W."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Ward 2",
+      "id": "ward-2"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ward 2 voting places (six)",
+      "rows": [
+        {
+          "label": "École élémentaire catholique Saint-Nicolas",
+          "value": "720 Woodward Ave."
+        },
+        {
+          "label": "École élémentaire Dyane-Adam",
+          "value": "500 Cedar Hedge Rd."
+        },
+        {
+          "label": "Milton Leisure Centre",
+          "value": "1100 Main St. E."
+        },
+        {
+          "label": "Milton Seniors Activity Centre",
+          "value": "500 Childs Dr."
+        },
+        {
+          "label": "Sam Sherratt Public School",
+          "value": "649 Laurier Ave."
+        },
+        {
+          "label": "St. Anthony of Padua Catholic Elementary School",
+          "value": "1240 Tupper Dr."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Ward 3",
+      "id": "ward-3"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ward 3 voting places (six)",
+      "rows": [
+        {
+          "label": "Beaty Branch Library",
+          "value": "945 Fourth Line"
+        },
+        {
+          "label": "Cedar Ridge Public School",
+          "value": "815 Kennedy Cir."
+        },
+        {
+          "label": "École élémentaire catholique Sainte-Anne",
+          "value": "1150 Ferguson Dr."
+        },
+        {
+          "label": "Guardian Angels Catholic Elementary School",
+          "value": "650 Bennett Blvd."
+        },
+        {
+          "label": "Hawthorne Village Public School",
+          "value": "850 Bennett Blvd."
+        },
+        {
+          "label": "Tiger Jeet Singh Public School",
+          "value": "650 Yates Dr."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Ward 4",
+      "id": "ward-4"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ward 4 voting places (six)",
+      "rows": [
+        {
+          "label": "Anne J. MacArthur Public School",
+          "value": "820 Farmstead Dr."
+        },
+        {
+          "label": "Milton Sports Centre",
+          "value": "605 Santa Maria Blvd."
+        },
+        {
+          "label": "P.L. Robertson Public School",
+          "value": "840 Scott Blvd."
+        },
+        {
+          "label": "Rattlesnake Point Public School",
+          "value": "1385 Kovachik Blvd."
+        },
+        {
+          "label": "St. Francis of Xavier Catholic Secondary School",
+          "value": "1145 Bronte St. S."
+        },
+        {
+          "label": "Viola Desmond Public School",
+          "value": "1450 Leger Way"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who can vote and what to bring",
+      "id": "eligibility"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "You can vote if you are a Canadian citizen, at least 18 years old, and live in Milton, own or rent property in Milton, or are the spouse of someone who does, and are not prohibited from voting by law.",
+        "The Town asks voters to bring their voter notification card and identification showing their name and address.",
+        "An eligible resident who did not receive a card can still vote by showing identification that includes a name and Milton address."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Locations are as listed in the Town of Milton's October 19 notice, and the Town says they can change at the Town Clerk's direction. School names follow the boards' spellings. For results, see MiltonIQ's election night story."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Municipal Election: Cast your vote on Oct. 26",
+      "url": "https://www.milton.ca/news/posts/municipal-election-cast-your-vote-on-oct-26/",
+      "published": "2026-10-19",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Voter information",
+      "url": "https://www.milton.ca/your-government/elections/2026-municipal-election/voter-information/",
+      "retrieved": "2026-10-25"
+    }
+  ],
+  "relatedStories": [
+    "milton-2026-election-night-results-when-and-where",
+    "milton-2026-election-how-to-vote"
+  ]
+}

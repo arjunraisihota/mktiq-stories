@@ -1,0 +1,140 @@
+{
+  "slug": "burlington-construction-noise-hours-bylaw-review-survey-nov-30-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Burlington is reviewing when construction is allowed, and wants residents' views by November 30",
+  "dek": "The City is reviewing the construction rules in its Noise and Nuisance Control By-law, which now allow work from 7 a.m. to 7 p.m., Monday to Saturday. A survey runs to November 30, with public meetings on November 17 and 19.",
+  "summary": "Burlington reviews permitted construction hours; survey open to Nov. 30, meetings Nov. 17 and 19.",
+  "tldr": [
+    "Construction is now allowed in Burlington from 7 a.m. to 7 p.m., Monday to Saturday, and not on Sundays or statutory holidays without an exemption.",
+    "The City's online survey on construction noise is open until November 30; meetings are November 17 at Alton Community Centre and November 19 online, both 6:30 to 7:30 p.m.",
+    "A staff recommendation report goes to Council in the first quarter of 2027."
+  ],
+  "whyItMatters": "Any change to permitted construction hours would affect both residents living next to building sites and the schedules and costs of projects across Burlington.",
+  "publishedAt": "2026-11-05",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-development-applications-how-they-work-and-how-to-comment",
+    "burlington-new-council-sworn-in-nov-16-2026"
+  ],
+  "seoTitle": "Burlington construction hours review: survey to Nov. 30",
+  "seoDescription": "Burlington is reviewing its 7 a.m. to 7 p.m. construction hours. Survey open to Nov. 30, 2026; public meetings Nov. 17 (Alton) and Nov. 19 (online).",
+  "keyDates": [
+    {
+      "date": "2026-11-17",
+      "time": "18:30",
+      "precision": "day",
+      "label": "In-person public meeting on construction noise",
+      "detail": "Alton Community Centre, 6:30 to 7:30 p.m.; staff presentation at 6:45 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-11-19",
+      "time": "18:30",
+      "precision": "day",
+      "label": "Virtual public meeting on construction noise",
+      "detail": "6:30 to 7:30 p.m.; presentation at 6:35 p.m. A recording will be posted afterwards.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-11-30",
+      "precision": "day",
+      "label": "Construction noise survey closes",
+      "detail": "Online at getinvolvedburlington.ca/bylaw.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Staff recommendation report to Council expected (first quarter of 2027)",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is being reviewed",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington is asking residents how construction affects their neighbourhoods as it reviews the construction rules in its Noise and Nuisance Control By-law, 19-2003. The City says the review follows Council direction to examine permitted construction hours; its engagement page says Council directed staff on June 23, 2026 to look at the process and considerations for regulating construction and its impact on residents. The City has not proposed specific new hours."
+    },
+    {
+      "kind": "facts",
+      "caption": "Burlington's current construction rules, as the City describes them",
+      "rows": [
+        {
+          "label": "Permitted hours",
+          "value": "7 a.m. to 7 p.m., Monday to Saturday"
+        },
+        {
+          "label": "Sundays and statutory holidays",
+          "value": "Construction prohibited unless the City grants an exemption"
+        },
+        {
+          "label": "When an exemption is granted",
+          "value": "The applicant must notify all residences within 150 metres of the site"
+        },
+        {
+          "label": "Not covered",
+          "value": "Backup beepers on construction vehicles, honking, workers talking on site, and traffic delays from construction"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The by-law defines construction equipment broadly, from compressors, pile drivers and excavators to cranes, pavers, generators, concrete mixers and haul trucks. The City is also consulting the construction industry on how any change could affect project timelines, costs and delivery. Its engagement page describes that work as looking at how reducing permitted construction hours could affect public and private projects."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Online survey: open until November 30, 2026, at getinvolvedburlington.ca/bylaw.",
+        "In person: Tuesday, November 17, 6:30 to 7:30 p.m., at Alton Community Centre. A staff presentation starts at 6:45 p.m., followed by questions and feedback on interactive \"dotmocracy\" voting boards.",
+        "Online: Thursday, November 19, 6:30 to 7:30 p.m. The presentation starts at 6:35 p.m., followed by questions. The City says a recording will be posted after the meetings."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the results of the public engagement will be summarized for Council in a staff recommendation report in the first quarter of 2027. Any change to the by-law would be decided by the new Council, which is sworn in on November 16."
+    },
+    {
+      "kind": "note",
+      "text": "The engagement page lists the City's By-law Compliance team, at 905-335-7731, as the contact for the review."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "City of Burlington seeking public input on construction-related noise and neighbourhood impacts",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-of-burlington-seeking-public-input-on-construction-related-noise-and-neighbourhood-impacts/",
+      "published": "2026-11-02",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Bylaw Updates and Engagement | Get Involved Burlington",
+      "url": "https://www.getinvolvedburlington.ca/bylaw",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

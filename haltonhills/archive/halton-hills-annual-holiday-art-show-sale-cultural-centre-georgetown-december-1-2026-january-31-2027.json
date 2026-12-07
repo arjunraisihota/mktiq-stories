@@ -1,0 +1,103 @@
+{
+  "slug": "halton-hills-annual-holiday-art-show-sale-cultural-centre-georgetown-december-1-2026-january-31-2027",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Halton Hills' annual holiday art show and sale opens in Georgetown, running to January 31",
+  "dek": "Work by local artists and artisans is on sale in the upper and lower Sisnett Lobby of the Cultural Centre. The Helson Gallery next door also has a Saturday painting workshop on December 5.",
+  "summary": "The Town's holiday show and sale of local art runs December 1 to January 31 in Georgetown.",
+  "tldr": [
+    "The Annual Holiday Show and Sale of Local Artists runs from December 1 to January 31, 2027 in the Cultural Centre's Sisnett Lobby.",
+    "The Helson Gallery's International Visions exhibition continues to January 10.",
+    "A watercolour workshop is on December 5 for $100 plus HST, and free Wednesday figure drawing ends December 9."
+  ],
+  "whyItMatters": "Holiday shoppers can buy work directly in support of local artists at a Town cultural venue in Georgetown.",
+  "whatsNext": "The holiday show and sale runs until January 31, 2027.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:11",
+  "eventDate": "2026-12-01",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "facilities": [
+      "halton-hills-public-library-and-cultural-centre"
+    ]
+  },
+  "seoTitle": "Halton Hills holiday art show and sale 2026",
+  "seoDescription": "Local artists' holiday show and sale at the Cultural Centre in Georgetown, December 1 to January 31, plus gallery workshops.",
+  "relatedStories": [
+    "helson-gallery-international-visions-exhibition-georgetown-november-2026"
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Watercolour and Beyond workshop with Rayne Tunley",
+      "detail": "9:30 a.m. to 3:30 p.m., Cultural Centre studio room; $100 plus HST.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-31",
+      "precision": "day",
+      "label": "Holiday show and sale closes",
+      "detail": "Upper and lower Sisnett Lobby.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The show",
+      "id": "show"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Halton Hills' Annual Holiday Show and Sale of Local Artists runs from December 1, 2026 to January 31, 2027 in the upper and lower Sisnett Lobby of the Cultural Centre in Georgetown, according to the Helson Gallery page. The Town describes it as a chance to find one-of-a-kind gifts while supporting local artists and artisans."
+    },
+    {
+      "kind": "facts",
+      "caption": "Also at the Cultural Centre and Helson Gallery",
+      "rows": [
+        {
+          "label": "International Visions exhibition",
+          "value": "Helson Gallery, to January 10, 2027"
+        },
+        {
+          "label": "Drawing in the Gallery",
+          "value": "Wednesdays 1 to 3 p.m. to December 9; free, bring dry media"
+        },
+        {
+          "label": "Watercolour workshop with Rayne Tunley",
+          "value": "December 5, 9:30 a.m. to 3:30 p.m.; $100 plus HST, materials extra"
+        },
+        {
+          "label": "Gallery hours",
+          "value": "Wednesday to Saturday 9:30 a.m. to 5 p.m.; Sunday 1 to 5 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The watercolour workshop is in the studio room of the Cultural Centre at 9 Church Street. The Town's page asks people to register by email; the address is on the gallery page."
+    },
+    {
+      "kind": "note",
+      "text": "The page does not list the exhibiting artists, prices of the works or separate hours for the lobby sale. The hours above are the gallery's."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Helson Gallery",
+      "url": "https://www.haltonhills.ca/play/arts-culture/helson-gallery",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-04"
+  },
+  "slug": "oakville-data-centre-320-mw-grid",
+  "headline": "A 320 MW AI data centre is proposed for Oakville — on a grid the IESO says is fed from Toronto",
+  "dek": "BUZZ HPC, a HIVE Digital subsidiary, says it assembled about 25 acres at 3480 Ninth Line for a $3.5-billion AI data centre needing roughly 320 MW by 2027 — while the IESO says the grid supplying Oakville is 'currently radially supplied from Toronto.'",
+  "summary": "A proposed 320 MW Oakville AI data centre meets a grid the IESO says is fed from Toronto.",
+  "tldr": [
+    "BUZZ HPC, a HIVE Digital subsidiary, says it assembled about 25 acres at 3480 Ninth Line for a $3.5-billion AI data centre needing roughly 320 MW, targeting 2027.",
+    "The IESO's 2026 regional plan says the area supplying Oakville is 'currently radially supplied from Toronto' and floats a new ~$200M Trafalgar–Oakville line.",
+    "The Town says it has received no formal data-centre application, and its one-year freeze on data centres on employment land runs to August 2027."
+  ],
+  "whyItMatters": "A single site's 320-megawatt appetite would land on the same Oakville grid the IESO is already planning to spend hundreds of millions to reinforce — a question of local power capacity, costs and land.",
+  "publishedAt": "2026-10-04",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "business",
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "socialType": "signal",
+  "socialStat": "320 MW",
+  "socialHeadline": "AI data centre proposed for Oakville",
+  "socialCategory": "Development",
+  "socialDek": "A proposed $3.5B AI data centre at 3480 Ninth Line would need about 320 MW — on a grid the IESO says is fed from Toronto.",
+  "seoTitle": "A 320 MW data centre meets Oakville's Toronto-fed grid",
+  "seoDescription": "BUZZ HPC proposes a $3.5B, 320 MW AI data centre at 3480 Ninth Line. The IESO says Oakville's grid is fed from Toronto and weighs ~$200M in new lines.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's proposed",
+      "id": "whats-proposed"
+    },
+    {
+      "kind": "p",
+      "text": "A company wants to build one of the largest private facilities Oakville has seen, and it would run on a very large amount of electricity. BUZZ HPC, a subsidiary of the publicly traded HIVE Digital Technologies Ltd., announced in May 2026 that it had acquired land in the Greater Toronto Area for an artificial-intelligence data centre it calls an 'AI gigafactory.' Industry and local reporting places the site in north Oakville, at 3480 Ninth Line, and the company's own figures describe its scale: about 25 acres of land, roughly 320 megawatts of electrical capacity, more than 100,000 graphics processors, and a target of coming online in the second half of 2027."
+    },
+    {
+      "kind": "p",
+      "text": "There is an important caveat up front. According to the Town of Oakville's own page on data centres, no formal development application for a data centre has been filed for any Oakville property. What exists today is a company announcement and a land assembly, not an approved project — and the Town has already frozen new data-centre applications on employment land for a year while it studies the use."
+    },
+    {
+      "kind": "facts",
+      "caption": "The proposed project, by the numbers",
+      "rows": [
+        {
+          "label": "Proponent",
+          "value": "BUZZ HPC, a subsidiary of HIVE Digital Technologies Ltd. (company announcement, 18 May 2026)"
+        },
+        {
+          "label": "Site",
+          "value": "About 25 acres at 3480 Ninth Line, north Oakville (per company and industry reporting)"
+        },
+        {
+          "label": "Land assembly",
+          "value": "~21 acres for $46M plus ~4 acres for $12M (company)"
+        },
+        {
+          "label": "Investment",
+          "value": "About $3.5 billion (company)"
+        },
+        {
+          "label": "Electrical capacity",
+          "value": "About 320 MW of utility capacity (company)"
+        },
+        {
+          "label": "Computing",
+          "value": "More than 100,000 GPUs at full build-out (company)"
+        },
+        {
+          "label": "Target",
+          "value": "Online in the second half of 2027 (company)"
+        },
+        {
+          "label": "Town application status",
+          "value": "No formal development application filed (Town of Oakville)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the company says about power",
+      "id": "company-on-power"
+    },
+    {
+      "kind": "p",
+      "text": "In its May 2026 announcement, HIVE described the site's electricity in two phrases that matter. It said the facility carries 'approximately 320 megawatts of utility capacity' and that it would be 'powered by Ontario's clean grid,' using a closed-loop, no-water cooling approach. In other words, the company is describing a facility that draws its power from the provincial electricity system rather than from an on-site generator."
+    },
+    {
+      "kind": "quote",
+      "text": "Powered by Ontario's Clean Grid.",
+      "attribution": "HIVE Digital Technologies / BUZZ HPC, company announcement, 18 May 2026"
+    },
+    {
+      "kind": "p",
+      "text": "What the company has not publicly detailed is the connection arrangement: whether 320 megawatts would be delivered through Oakville's local distribution system or through a dedicated high-voltage transmission connection, and what upgrades either path would require. Those are the questions that turn a press release into an engineering project, and they have not been answered on the public record."
+    },
+    {
+      "kind": "section",
+      "heading": "What the grid operator says",
+      "id": "grid-operator"
+    },
+    {
+      "kind": "p",
+      "text": "Independently of the data centre, Ontario's Independent Electricity System Operator (IESO) has been studying the electricity supply for this part of the Greater Toronto Area. In an August 2026 regional-planning presentation, the IESO describes the group of stations that supplies Oakville — Cooksville, Lorne Park and Oakville transformer stations — and states plainly that the area 'is currently radially supplied from Toronto.' A radial supply means a single supply path, without the looped backbone that lets power reach an area from more than one direction."
+    },
+    {
+      "kind": "p",
+      "text": "To fix that, the IESO's draft options analysis puts a new 230-kilovolt Trafalgar–Oakville transmission line on the table, which it estimates at about $200 million and describes as bringing 'new supply to area which is currently radially supplied from Toronto.' It also costs out a new Palermo transformer station at about $60 million and a $125-million conversion of the circuits that feed the Bronte transformer station. These are options under study, not a final decision."
+    },
+    {
+      "kind": "facts",
+      "caption": "The grid, per the IESO (August 2026)",
+      "rows": [
+        {
+          "label": "Current supply",
+          "value": "The Cooksville–Lorne Park–Oakville TS group is 'currently radially supplied from Toronto' (IESO)"
+        },
+        {
+          "label": "Forecast local need",
+          "value": "0 MW in 2026 rising to 238 MW (summer) / 183 MW (winter) by 2044 (IESO)"
+        },
+        {
+          "label": "Proposed fix",
+          "value": "New 230 kV Trafalgar–Oakville line, estimated ~$200 million (IESO, option under study)"
+        },
+        {
+          "label": "Also on the table",
+          "value": "New Palermo TS (~$60M) and a $125M 230 kV conversion feeding Bronte TS (IESO)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "There is one more figure that frames the data centre against the grid. The IESO notes that its regional demand forecast 'does not include potential transmission-connected large-scale customers' — the category a facility like a 320-megawatt data centre would fall into. That means the 238 megawatts of new local supply the IESO projects Oakville's area will need by 2044 does not count a data centre at all. A 320-megawatt facility would sit on top of that forecast gap, not inside it — larger, on its own, than the entire local shortfall the system operator is already planning to spend to close."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the Town stands",
+      "id": "town-stands"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has not approved anything here, and says it has not received an application. On 11 August 2026, Council passed Interim Control By-law 2026-129, freezing data-centre applications across every employment and Parkway Belt West designation in town for one year while staff study noise, emissions, electricity, water and land-use compatibility. The Town's data-centre page says it is 'aware that land may be under consideration by a proponent for a data centre,' but that no development application has been filed. The freeze runs to 11 August 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "What we know, and what we don't",
+      "id": "know-dont-know"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "What we know: the company says it assembled about 25 acres at 3480 Ninth Line for a $3.5-billion AI data centre needing roughly 320 MW, targeting 2027.",
+        "What we know: the IESO says the area that supplies Oakville is radially fed from Toronto and is weighing about $200 million in new transmission, among other options.",
+        "What we know: the Town says no formal development application has been filed, and a one-year freeze on data centres on employment land runs to August 2027.",
+        "What we don't know yet: how the facility would connect to the grid — local distribution or a dedicated transmission connection — and what upgrades that would require.",
+        "What we don't know yet: whether the IESO's proposed Trafalgar–Oakville line is driven by, or would serve, this project, and who would pay for any connection."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-happens-next"
+    },
+    {
+      "kind": "p",
+      "text": "Two processes will decide this story, and neither has concluded. If the project proceeds, a development application would have to clear the Town's planning process — which is frozen for data centres on employment land until August 2027 — and any large electrical connection would run through the IESO and the local utility. OakvilleIQ will update this story as a formal application, a connection request or an IESO decision reaches the public record."
+    },
+    {
+      "kind": "note",
+      "text": "This story reports what the company and the IESO have each put on the public record, and what the Town says about the application status. OakvilleIQ has not independently confirmed the 320 MW figure or any connection arrangement with the IESO or the local utility, and no development application has been filed. Figures attributed to the company are the company's own. We will update as the planning and electricity processes advance."
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-05-18",
+      "precision": "day",
+      "label": "Company announces the Oakville-area AI data centre",
+      "detail": "HIVE / BUZZ HPC states ~320 MW, ~$3.5B and a 2027 target.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-08-11",
+      "precision": "day",
+      "label": "Town's data-centre freeze takes effect",
+      "detail": "Interim Control By-law 2026-129, in force one year.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-08-11",
+      "precision": "day",
+      "label": "Data-centre freeze expires",
+      "calendarLabel": "Oakville's data-centre freeze expires",
+      "event": "oakville-data-centre-icbl-expires",
+      "detail": "Unless Council extends it or adopts permanent rules first.",
+      "kind": "milestone"
+    }
+  ],
+  "relatedStories": [
+    "oakville-pauses-data-centre-applications",
+    "oakville-transit-fleet-electrification-half",
+    "oakville-council-2027-budget-direction"
+  ],
+  "sources": [
+    {
+      "publisher": "HIVE Digital Technologies Ltd.",
+      "title": "HIVE's BUZZ HPC Announces 320 MW Sovereign AI Infrastructure in the Greater Toronto Area",
+      "url": "https://www.newsfilecorp.com/release/297771/",
+      "published": "2026-05-18",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "GTA West Regional Electricity Planning — Webinar #3: Detailed Options Analysis",
+      "url": "https://ieso.ca/-/media/Files/IESO/Document-Library/regional-planning/GTA-West/gta-west-20260820-presentation.pdf",
+      "published": "2026-08-20",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Data centres",
+      "url": "https://www.oakville.ca/business-development/planning-development/data-centres/",
+      "retrieved": "2026-10-04"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of passing of Interim Control By-law 2026-129",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-passing-of-interim-control-by-law-2026-129/",
+      "published": "2026-08-21",
+      "retrieved": "2026-10-04"
+    }
+  ]
+}

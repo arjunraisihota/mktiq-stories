@@ -1,0 +1,113 @@
+{
+  "slug": "milton-bergamot-avenue-bike-lanes-removed-parking",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Milton is removing the seasonal bike lanes on Bergamot Avenue to allow year-round parking on one side",
+  "dek": "Milton Council directed staff in June to remove the exclusive bike lanes on Bergamot Avenue between Tremaine Road and Savoline Boulevard, and in July passed a by-law that deletes the lanes and bans parking on the north side only.",
+  "summary": "Bergamot Avenue's bike lanes go; parking allowed year-round on one side.",
+  "tldr": [
+    "Council voted on June 22 to remove the exclusive-use bike lanes on Bergamot Avenue and allow parking on one side all year.",
+    "By-law 070-2026, passed July 13, deletes the lanes between Tremaine Road and Savoline Boulevard and bans parking on the north side.",
+    "Standard rules still apply, including the five-hour limit and no parking from 2 to 6 a.m."
+  ],
+  "whyItMatters": "Residents on Bergamot Avenue had faced bike lanes from April 15 to November 15 and street parking only in winter; the change replaces that seasonal switch with one fixed rule, while cyclists are pointed to Savoline Boulevard and Britannia Road.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-06-22",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [
+    "walker"
+  ],
+  "seoTitle": "Bergamot Avenue bike lanes removed for year-round parking",
+  "seoDescription": "Milton Council removed the seasonal bike lanes on Bergamot Avenue between Tremaine Road and Savoline Boulevard and allowed year-round parking on one side.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On June 22, 2026, Milton Council directed staff to remove the exclusive-use bicycle lanes on Bergamot Avenue and to permit on-street parking on one side of the street year-round, according to the meeting's minutes. The resolution, which began as a notice of motion introduced on May 11, also directed staff to bring forward the necessary changes to the Town's traffic and parking by-law and to keep enforcing the Town's standard parking rules there."
+    },
+    {
+      "kind": "p",
+      "text": "The motion says the lanes were installed to provide a future east-west cycling connection to the Milton Education Village, but that the development needed to support that cycling infrastructure will take several years. As an interim measure, Council had previously directed a seasonal approach, closing the bike lanes in winter so residents could park on the street and reinstating them in spring and summer. The motion says the seasonal restrictions have continued to create confusion and constraint for residents, and that Savoline Boulevard and Britannia Road already provide a continuous east-west cycling connection from Tremaine Road to the Milton Education Village."
+    },
+    {
+      "kind": "section",
+      "heading": "What the by-law changes",
+      "id": "by-law"
+    },
+    {
+      "kind": "p",
+      "text": "Council passed the implementing amendment, By-law 070-2026, on July 13, 2026, among the by-laws approved that evening according to the minutes. It takes effect once the appropriate signs are erected and on display."
+    },
+    {
+      "kind": "facts",
+      "caption": "Bergamot Avenue, Tremaine Road to Savoline Boulevard, under By-law 070-2026",
+      "rows": [
+        {
+          "label": "Cycle lanes",
+          "value": "Deleted (were on both sides, April 15 to November 15)"
+        },
+        {
+          "label": "Seasonal parking restriction",
+          "value": "Deleted (both sides, April 15 to November 15)"
+        },
+        {
+          "label": "No parking at any time",
+          "value": "Added on the north side"
+        },
+        {
+          "label": "Rules that still apply",
+          "value": "Five-hour maximum, no parking 2 a.m. to 6 a.m., and snow-clearing restrictions, per the June 22 resolution"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The same by-law makes several other changes elsewhere in Milton. It removes No. 14 Side Road between Appleby Line and Tremaine Road from the Town's list of through highways and adds stop signs on all four approaches at Bell School Line and 14 Side Road, and it deletes the year-round heavy-truck prohibitions on Fifth Line from Britannia Road to its north limit and on Main Street East between James Snow Parkway and Fifth Line."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Council Meeting - June 22, 2026 (Minutes)",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=4997a34f-5102-4d6d-a0ea-e64b899046a9&Agenda=PostMinutes&lang=English",
+      "published": "2026-06-22",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Notice of Motion: Bicycle Lane and On-street Parking on Bergamot Ave",
+      "url": "https://pub-milton.escribemeetings.com/filestream.ashx?DocumentId=16862",
+      "published": "2026-05-11",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Council Meeting - July 13, 2026 (Minutes)",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=7c8eccc0-290a-49a2-bf0b-490ced2f33b7&Agenda=PostMinutes&lang=English",
+      "published": "2026-07-13",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "By-law 070-2026: Uniform Traffic Control By-law Updates July 2026",
+      "url": "https://pub-milton.escribemeetings.com/filestream.ashx?DocumentId=17030",
+      "published": "2026-07-13",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hdsb-milton-education-village-boundary-review",
+    "milton-school-parking-enforcement-traffic-safety-plan"
+  ]
+}

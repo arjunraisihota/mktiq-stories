@@ -1,0 +1,206 @@
+{
+  "slug": "kitchener-line-closure-georgetown-acton-go-bus-route-33-october-31-november-1",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-28"
+  },
+  "headline": "Kitchener line closure October 31 and November 1: Georgetown and Acton GO riders can take bus route 33",
+  "dek": "GO Transit says trains will run between Mount Pleasant and Mount Dennis on the weekend, with GO bus route 33 for Georgetown and Acton riders. On Friday, October 30, the 9:34 p.m. train from Union ends at Georgetown. The changes repeat November 13 to 15.",
+  "summary": "GO says Georgetown and Acton riders can take bus route 33 on October 31 and November 1.",
+  "tldr": [
+    "On Saturday, October 31 and Sunday, November 1, GO says trains will run between Mount Pleasant and Mount Dennis, and Georgetown and Acton riders can take GO bus route 33.",
+    "On Friday, October 30, the 9:34 p.m. train from Union Station ends at Georgetown at 10:35 p.m. and does not stop at Acton; a GO bus makes all stops from Georgetown to Kitchener.",
+    "GO lists the same arrangements for Saturday, November 14 and Sunday, November 15, with the same late-night changes on Friday, November 13."
+  ],
+  "whyItMatters": "GO's notice sends riders at Halton Hills' two GO stations to a bus connection on both closure weekends, and the 9:34 p.m. train from Union on the Friday before each closure does not stop at Acton.",
+  "publishedAt": "2026-10-28",
+  "updatedAt": "2026-11-12",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "GO Kitchener line closure Oct. 31–Nov. 1: Georgetown, Acton",
+  "seoDescription": "GO trains run Mount Pleasant to Mount Dennis on Oct. 31 and Nov. 1; GO says Georgetown and Acton riders can take bus route 33. Repeats Nov. 14 and 15.",
+  "place": {
+    "focal": [
+      {
+        "reference": "go-georgetown"
+      },
+      {
+        "reference": "go-acton"
+      }
+    ]
+  },
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "Late-night Kitchener line changes",
+      "detail": "The 9:34 p.m. train from Union ends at Georgetown and skips Acton; a GO bus makes all stops from Georgetown to Kitchener.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-31",
+      "precision": "day",
+      "label": "Kitchener line weekend closure begins",
+      "detail": "GO trains run between Mount Pleasant and Mount Dennis; riders at Georgetown and Acton can take GO bus route 33.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "label": "Kitchener line weekend closure, second day",
+      "detail": "Same arrangements as Saturday.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-13",
+      "precision": "day",
+      "label": "Late-night Kitchener line changes",
+      "detail": "GO lists the same Friday-night changes as on October 30.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-14",
+      "precision": "day",
+      "label": "Second Kitchener line weekend closure begins",
+      "detail": "GO lists the same arrangements as October 31 and November 1, through Sunday, November 15.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "Second Kitchener line weekend closure, second day",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Saturday and Sunday, October 31 and November 1",
+      "id": "october-31"
+    },
+    {
+      "kind": "p",
+      "text": "GO Transit, which Metrolinx runs, says planned construction is taking place on the Kitchener line on Saturday, October 31 and Sunday, November 1, and that GO trains will run between Mount Pleasant and Mount Dennis GO stations. Train service will end at Mount Dennis, GO says, and there will be no GO service at Bloor GO."
+    },
+    {
+      "kind": "p",
+      "text": "For riders at Georgetown GO and Acton GO, GO says they can take regular GO bus route 33 to Mount Pleasant GO and connect to trains to Mount Dennis, or stay on the bus to York Mills Bus Terminal. From Mount Dennis, GO says to take Line 5 (the ECLRT) to connect to TTC Line 1 to Union Station, a trip it puts at 55 minutes."
+    },
+    {
+      "kind": "facts",
+      "caption": "Kitchener line, Saturday, October 31 and Sunday, November 1, from GO Transit's construction notice",
+      "rows": [
+        {
+          "label": "Trains",
+          "value": "Between Mount Pleasant GO and Mount Dennis GO"
+        },
+        {
+          "label": "From Georgetown GO or Acton GO",
+          "value": "Regular GO bus route 33 to Mount Pleasant GO for trains, or stay on the bus to York Mills Bus Terminal"
+        },
+        {
+          "label": "From Mount Dennis to Union Station",
+          "value": "Line 5 (ECLRT) to TTC Line 1; GO says 55 minutes"
+        },
+        {
+          "label": "Bloor GO",
+          "value": "No GO service"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Friday night, October 30",
+      "id": "friday"
+    },
+    {
+      "kind": "p",
+      "text": "GO lists three late-night changes on the Kitchener line on Friday, October 30, the night before the closure. The first affects Acton riders coming home from Toronto."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The 9:34 p.m. train from Union Station will end at Georgetown GO, arriving at 10:35 p.m. It will not stop at Acton, Guelph Central or Kitchener GO. A GO bus will run from Georgetown GO, making all stops to Kitchener GO.",
+        "The 10:34 p.m. train from Union Station will arrive at Kitchener GO at 12:31 a.m., five minutes later than scheduled.",
+        "The 11:34 p.m. train from Union Station to Mount Pleasant GO will not run. A GO bus will run direct from Union Station Bus Terminal to Bramalea GO, then make all stops to Mount Pleasant GO."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The next closure: November 14 and 15",
+      "id": "november"
+    },
+    {
+      "kind": "p",
+      "text": "GO's notice lists the same arrangements for Saturday, November 14 and Sunday, November 15: trains between Mount Pleasant and Mount Dennis, GO bus route 33 for riders from Georgetown and Acton, and the same three changes on the night of Friday, November 13. GO says updated schedules for that weekend will be available closer to the date."
+    },
+    {
+      "kind": "p",
+      "text": "The same page lists further Kitchener line construction weekends on December 12 and 13 and in February and April. GO's arrangements are not the same every weekend, so check that page before each one."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 1: GO's construction notice, re-read on the morning of November 1, the second day of the October 31 to November 1 closure, still lists the November 14 and 15 arrangements above, with the same three changes on the night of Friday, November 13. It gives these details for the later weekends, without a year:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "December 12 and 13: no GO train service between Stratford/Kitchener and Guelph Central GO. GO says more details will follow.",
+        "February 6 and 7: no GO train service between Stratford/Kitchener GO and Union Station, with late-night changes on Friday, February 5.",
+        "February 27 and 28: GO trains hourly between Mount Pleasant and Mount Dennis GO, select GO buses between Stratford or Kitchener GO and the Highway 407 Bus Terminal, and no GO service at Bloor GO, with late-night changes on Friday, February 26.",
+        "April 17 and 18: GO trains between Mount Pleasant and Mount Dennis GO, with GO buses replacing trains at Kitchener, Guelph, Acton and Georgetown GO, and late-evening changes on Friday, April 16.",
+        "April 24 and 25: no GO train service between Stratford/Kitchener GO and Union Station.",
+        "May 8 and 9: no GO train service between Stratford/Kitchener GO and Union Station, with late-night changes on Friday, May 7."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Fares and Acton parking",
+      "id": "fares-parking"
+    },
+    {
+      "kind": "p",
+      "text": "If you pay with PRESTO, a credit card or Interac debit, GO asks you to tap on before boarding a train, tap off at your destination, and tap on and off when you transfer to a bus, so that the fare is calculated correctly. GO's Acton GO service alerts also say a large area of the station's parking lot is closed for resurfacing work."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 12: Two days before the second closure, GO Transit's construction notice, re-read on the morning of November 12, still lists the Kitchener line construction weekend of Saturday, November 14 and Sunday, November 15. The arrangements for that weekend — trains between Mount Pleasant and Mount Dennis, GO bus route 33 for riders from Georgetown and Acton, and the late-night changes on Friday, November 13 — are as set out above. GO says updated weekend schedules are posted closer to the date, and that work can still be adjusted or rescheduled, so check GO's Trip Planner and the Georgetown and Acton service alerts before you travel."
+    },
+    {
+      "kind": "note",
+      "text": "GO says construction work may be adjusted, rescheduled or extended because of weather or unforeseen circumstances. Check GO's Trip Planner and service alerts before you travel, or call GO Customer Care at 1-888-438-6646."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Metrolinx",
+      "title": "Kitchener Construction (GO Transit construction notices)",
+      "url": "https://www.gotransit.com/en/the-future-and-go/construction-notices/kitchener-construction",
+      "retrieved": "2026-11-12"
+    },
+    {
+      "publisher": "Metrolinx",
+      "title": "Georgetown GO: Service Alerts (GO Transit)",
+      "url": "https://www.gotransit.com/en/find-a-station-or-stop/ge/service-alerts",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "Metrolinx",
+      "title": "Acton GO: Service Alerts (GO Transit)",
+      "url": "https://www.gotransit.com/en/find-a-station-or-stop/ac/service-alerts",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "Metrolinx",
+      "title": "Georgetown GO Station: Station Details (GO Transit)",
+      "url": "https://www.gotransit.com/en/find-a-station/ge/station-details",
+      "retrieved": "2026-10-28"
+    }
+  ],
+  "relatedStories": [
+    "georgetown-and-acton-go-service-kitchener-line-stations-and-upgrades"
+  ]
+}

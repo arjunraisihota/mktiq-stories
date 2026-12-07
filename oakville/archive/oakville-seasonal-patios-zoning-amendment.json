@@ -1,0 +1,142 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-25"
+  },
+  "slug": "oakville-seasonal-patios-zoning-amendment",
+  "headline": "Oakville proposed one town-wide rule for seasonal patios on private property",
+  "dek": "A town-initiated zoning by-law amendment would allow seasonal patios on private property between May and November each year and set consistent, town-wide definitions. The statutory public meeting was 2 March 2026.",
+  "summary": "A town-wide zoning amendment for seasonal private-property patios went to a public meeting on 2 March 2026.",
+  "tldr": [
+    "A Town-initiated zoning amendment would allow seasonal patios on private property from May to November town-wide.",
+    "It would also set consistent definitions separating permanent and seasonal patios.",
+    "The statutory public meeting was March 2, 2026."
+  ],
+  "whyItMatters": "It would give restaurants and residents one clear, consistent rule for seasonal patios across Oakville.",
+  "publishedAt": "2026-09-25",
+  "eventDate": "2026-03-02",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "development",
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville’s seasonal-patio zoning amendment explained",
+  "seoDescription": "A town-initiated zoning amendment would permit seasonal patios on private property from May to November. The public meeting was 2 March 2026.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville held a statutory public meeting on Monday 2 March 2026 at 6:30 p.m. in the Council Chamber on a town-initiated zoning by-law amendment for seasonal patios. The notice for the meeting was issued on 10 February 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The amendment would permit seasonal patio installations on private property each year between May and November, distinguish permanent patios from seasonal ones in the by-law, and establish town-wide consistency in how patios are defined and regulated."
+    },
+    {
+      "kind": "note",
+      "text": "\"Town-initiated\" means the Town, not a private applicant, brought the amendment forward. A statutory public meeting is where the proposal is presented and the public responds; no decision to approve is made at the meeting itself."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Proposed seasonal-patio zoning amendment",
+      "rows": [
+        {
+          "label": "Type",
+          "value": "Town-initiated zoning by-law amendment"
+        },
+        {
+          "label": "Public meeting",
+          "value": "2 March 2026, 6:30 p.m."
+        },
+        {
+          "label": "Notice issued",
+          "value": "10 February 2026"
+        },
+        {
+          "label": "What it would permit",
+          "value": "Seasonal patios on private property, May to November"
+        },
+        {
+          "label": "Also",
+          "value": "Separate rules for permanent vs. seasonal patios, town-wide"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Patios are small individually but they touch a lot of businesses, and inconsistent rules are exactly the kind of friction that makes a restaurant's summer season harder than it needs to be. A single town-wide standard for what counts as a seasonal patio, and where one is allowed, replaces a patchwork with one set of expectations."
+    },
+    {
+      "kind": "p",
+      "text": "It is also a small window into how zoning actually reaches residents. Most zoning news in Oakville is about towers; this is the same instrument applied to whether a café can put tables on its own lot from spring to fall."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "Where the amendment sits",
+      "steps": [
+        {
+          "label": "Notice issued",
+          "detail": "The Town published the meeting notice on 10 February 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Statutory public meeting",
+          "detail": "2 March 2026, Council Chamber.",
+          "state": "done"
+        },
+        {
+          "label": "Recommendation and decision",
+          "detail": "Staff report to Council, which adopts, modifies or refuses the amendment.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "After a statutory public meeting the Town's planning staff prepare a recommendation report, and Council decides whether to adopt, modify or refuse the amendment. To be notified of the decision, or to comment, a resident writes to the Town Clerk; the meeting notice carries the file details and contact."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of statutory public meeting for a proposed zoning by-law amendment on March 2, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-statutory-public-meeting-for-proposed-zoning-by-law-amendment-on-march-2-2026/",
+      "published": "2026-02-10",
+      "retrieved": "2026-09-25"
+    }
+  ],
+  "status": "under-review",
+  "statusAsOf": "2026-03-02",
+  "keyDates": [
+    {
+      "date": "2026-03-02",
+      "precision": "day",
+      "label": "Statutory public meeting",
+      "detail": "6:30 p.m., Council Chamber, Town Hall.",
+      "kind": "meeting"
+    }
+  ]
+}

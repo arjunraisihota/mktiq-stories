@@ -1,0 +1,99 @@
+{
+  "slug": "guelph-council-2026-2030-committee-chairs-board-appointments-library-board-november-23-2026",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Guelph Council names its committee chairs and board members for 2026-2030, and shrinks Council's seats on the library board",
+  "dek": "On November 23, Guelph City Council appointed councillors to chair its Committee of the Whole portfolios to November 2028, filled seats on outside boards, and changed the Guelph Public Library Board to 10 public members and two councillors.",
+  "summary": "Council's 2026-2030 appointments: committee chairs, police and library boards, and a new library board makeup.",
+  "tldr": [
+    "Committee of the Whole chairs to November 15, 2028: Councillors Williams (Audit), Gibson (Corporate Services), Downer (Infrastructure, Development and Environment) and Busuttil (Public Services).",
+    "Councillors Goller and Allt (as the Mayor's designate) go to the Guelph Police Services Board; the library board will have 10 public members and two councillors.",
+    "Every appointment motion carried 13 to 0 except the public library board appointments, 12 to 1."
+  ],
+  "whyItMatters": "These appointments decide which councillors lead each policy area and represent the City on the boards that run police, the library, public health and the conservation authority.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-23",
+  "author": "GuelphIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph Council 2026-2030 committee chairs and board seats",
+  "seoDescription": "Guelph City Council's November 23 appointments: Committee of the Whole chairs and vice-chairs, and police, library, public health and GRCA board seats.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Committee of the Whole chairs",
+      "id": "chairs"
+    },
+    {
+      "kind": "p",
+      "text": "At its November 23, 2026, meeting, Guelph City Council approved its 2026-2030 Council appointments (report 2026-520) by a vote of 13 to 0, according to the published minutes. Councillors will chair and vice-chair each portfolio of the Committee of the Whole for a term ending November 15, 2028."
+    },
+    {
+      "kind": "facts",
+      "caption": "Committee of the Whole chairs and vice-chairs, to November 15, 2028",
+      "rows": [
+        {
+          "label": "Audit Services",
+          "value": "Chair Councillor Williams; vice-chair Councillor Zuberi"
+        },
+        {
+          "label": "Corporate Services and Office of the CAO",
+          "value": "Chair Councillor Gibson; vice-chair Councillor Clark"
+        },
+        {
+          "label": "Infrastructure, Development and Environment Services",
+          "value": "Chair Councillor Downer; vice-chair Councillor Fry"
+        },
+        {
+          "label": "Public Services",
+          "value": "Chair Councillor Busuttil; vice-chair Councillor Adam"
+        },
+        {
+          "label": "Governance",
+          "value": "Vice-chair Councillor Allt"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Seats on outside boards",
+      "id": "boards"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Guelph Police Services Board: Councillor Goller to November 14, 2030, and Councillor Allt, as the Mayor's designate, to November 14, 2028.",
+        "Grand River Conservation Authority Board: Councillors Devos and Gibson, to November 14, 2030, or the date conservation authority amalgamation occurs.",
+        "Wellington-Dufferin-Guelph Public Health Board of Health: Councillors Lui and Busuttil, with the Clerk's Office to recruit a resident representative and report back in 2027.",
+        "Joint Social Services and Land Ambulance Committee: Mayor Caron and Councillors Busuttil, Downer and Williams to November 14, 2028, with Councillor Busuttil as chair or vice-chair.",
+        "Downtown Guelph Business Association board: Councillors Downer and Zuberi; Council also opened its two seats to councillors from any of Guelph's six wards, with a by-law to come to the December 15 Council meeting."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The library board",
+      "id": "library"
+    },
+    {
+      "kind": "p",
+      "text": "Council changed the Guelph Public Library Board of Directors to 10 members of the public and two members of Council, and appointed Councillors Fry and Williams to it to November 14, 2030. In a separate vote, carried 12 to 1 with Councillor Allt opposed, Council appointed 10 public members to the library board."
+    },
+    {
+      "kind": "p",
+      "text": "Earlier in the meeting Council voted 13 to 0 to appoint residents to its advisory committees, the Committee of Adjustment, the Art Gallery of Guelph, the Guelph Cemetery Commission and the Downtown Guelph Business Association board, and appointed Ajay Sharma as a public member of the Guelph Police Service Board to November 14, 2030."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Minutes of Guelph City Council, November 23, 2026",
+      "url": "https://pub-guelph.escribemeetings.com/Meeting.aspx?Id=adbca39c-0634-4f49-8577-13355c4ea7e7&Agenda=PostMinutes&lang=English",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "burlington-election-night-2026-when-and-where-results-are-posted",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Burlington election night: unofficial results start after polls close at 8 p.m. on October 26, with the City expecting all of them by 10 p.m.",
+  "dek": "The City will post unofficial results for Mayor, Council and school trustees at myvote.burlington.ca/results in batches after 8 p.m. Monday. They stay unofficial until the City Clerk certifies them.",
+  "summary": "Unofficial results post after 8 p.m. Oct. 26 at myvote.burlington.ca/results.",
+  "tldr": [
+    "Voting Day is Monday, October 26, from 10 a.m. to 8 p.m. at 24 locations, four in each ward; online voting was extended to 8 p.m. on October 25.",
+    "Unofficial results begin appearing after 8 p.m. at myvote.burlington.ca/results, posted in batches, with all unofficial results expected by 10 p.m.",
+    "The City Clerk declares the official results as soon as possible after Voting Day; the new Council is to be sworn in on November 16."
+  ],
+  "whyItMatters": "Results on election night are not final, and the City has said where it will post them and when the official declaration follows, so residents know which numbers to treat as official.",
+  "publishedAt": "2026-10-25",
+  "eventDate": "2026-10-24",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-how-to-vote-2026-election",
+    "burlington-2026-election-certified-candidates",
+    "burlington-new-ward-boundaries-2026-election"
+  ],
+  "seoTitle": "Burlington election night 2026: where to find results",
+  "seoDescription": "Burlington's unofficial election results post after 8 p.m. Oct. 26 at myvote.burlington.ca/results, all expected by 10 p.m.; the City Clerk declares official results later.",
+  "keyDates": [
+    {
+      "date": "2026-10-25",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Online voting closes",
+      "detail": "The City extended online voting from October 23 after a mailing error left about 5,000 Ward 6 voter information letters undelivered.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Voting Day: polls close",
+      "detail": "Voting is open from 10 a.m. at 24 locations.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "time": "22:00",
+      "precision": "day",
+      "label": "City expects all unofficial results posted",
+      "detail": "Results are posted in batches from 8 p.m. at myvote.burlington.ca/results.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-16",
+      "precision": "day",
+      "label": "New Council sworn in for the 2026-2030 term",
+      "detail": "The inauguration is at the Burlington Performing Arts Centre; the City says details will be confirmed.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Where and when results appear",
+      "id": "results"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington says unofficial results for the 2026 municipal election will begin appearing after polls close at 8 p.m. on Monday, October 26, at myvote.burlington.ca/results (the City's printed address, myvoteburlington.ca/results, redirects there). Voters are choosing a Mayor, six ward Councillors and school board trustees."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Results are posted in batches as they become available, and the City says it expects all unofficial results by 10 p.m.",
+        "The results page updates automatically, so there is no need to refresh it; the City warns that delays between updates are expected.",
+        "Election results are unofficial until certified by the City Clerk, who declares the official results as soon as possible after Voting Day. The City says those will be shared on the same website.",
+        "The City will also publish results in a machine-readable file for accredited media."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Voting Day: where and when",
+      "id": "voting-day"
+    },
+    {
+      "kind": "p",
+      "text": "On Monday, October 26, there are 24 in-person voting locations, four in each ward. An elector can vote at any location in their own ward between 10 a.m. and 8 p.m., and all locations are accessible. The City says voters should bring their Voter Information Letter and one piece of identification showing their name and address, but the letter is not required to vote in person. The 2026 election uses new ward boundaries, so the City's Find My Ward map is the way to check which ward you vote in."
+    },
+    {
+      "kind": "facts",
+      "caption": "Voting Day locations, October 26, 2026 (10 a.m. to 8 p.m.)",
+      "rows": [
+        {
+          "label": "Ward 1",
+          "value": "Holy Rosary Church (287 Plains Rd. E.); Tyandaga Golf Course (1265 Tyandaga Park Dr.); La Salle Park Pavilion (50 North Shore Blvd. E.); Aldershot Arena (494 Townsend Ave.)"
+        },
+        {
+          "label": "Ward 2",
+          "value": "Art Gallery of Burlington (1333 Lakeshore Rd.); Burlington Seniors' Centre (2285 New St.); Best Western Burlington Inn & Suites Conference Centre (2412 Queensway Dr.); Salvation Army Church (2090 Prospect St.)"
+        },
+        {
+          "label": "Ward 3",
+          "value": "Conservation Halton Admin Building (2596 Britannia Rd.); Brant Hills Community Centre (2255 Brant St.); Mountainside Recreation Centre (2205 Mount Forest Dr.); Calvary Baptist Church Burlington (2458 St. Frances Dr.)"
+        },
+        {
+          "label": "Ward 4",
+          "value": "Tansley Woods Community Centre (1996 Itabashi Way); Mainway Recreation Centre (4015 Mainway); New Street Education Centre (3250 New St.); Nelson High School (4181 New St.)"
+        },
+        {
+          "label": "Ward 5",
+          "value": "John William Boich Public School (2474 Sutton Dr.); Appleby Ice Centre (1201 Appleby Line); Ascension Catholic Elementary School (5202 New St.); Skyway Community Centre (129 Kenwood Ave.)"
+        },
+        {
+          "label": "Ward 6",
+          "value": "Alton Recreation Centre (3040 Tim Dobbie Dr.); St. Timothy Catholic Elementary School (2141 Deer Run Ave.); St. Paul the Apostle Church (2265 Headon Rd.); Grace United Church (2111 Walkers Line)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Online voting ends October 25",
+      "id": "online-voting"
+    },
+    {
+      "kind": "p",
+      "text": "Online voting was originally scheduled to close on October 23. On October 20 the City extended it to 8 p.m. on Sunday, October 25, after it became aware of a mailing error that left about 5,000 Voter Information Letters undelivered to Ward 6 households. The letter is required to vote online. Electors who have not received theirs can call 905-335-7777, ext. 8683, to have one issued. The advance polls on October 17 and 20 are over, so once online voting closes, the remaining chance to vote is in person on Voting Day."
+    },
+    {
+      "kind": "note",
+      "text": "The City's voting locations page still described online voting as running October 14 to 23 when BurlingtonIQ checked it on October 25; the City's October 20 news release and later notices give the extended deadline."
+    },
+    {
+      "kind": "section",
+      "heading": "After election night",
+      "id": "after"
+    },
+    {
+      "kind": "p",
+      "text": "Candidates in the 2026 election were certified by the City Clerk on August 21. The Mayor and Councillors also represent Burlington on Halton Regional Council. In its September 29 decision highlights, the City said the new Council will be sworn in on November 16 for the 2026-2030 term, at an inauguration open to the public at the Burlington Performing Arts Centre, with details to be confirmed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Results | Burlington Election",
+      "url": "https://myvote.burlington.ca/results",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Voting Day is Monday, Oct. 26: Be sure to cast your ballot",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/voting-day-is-monday-oct-26-be-sure-to-cast-your-ballot/",
+      "published": "2026-10-22",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "More opportunities to vote: Online voting period extended until Sunday, Oct. 25 at 8 p.m.",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/more-opportunities-to-vote-online-voting-period-extended-until-sunday-oct-25-at-8-pm/",
+      "published": "2026-10-20",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Voting Locations | Burlington Election",
+      "url": "https://myvote.burlington.ca/for-voters/voting-locations/",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington City Council Decision Highlights and Updates from Sept. 29, 2026",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-city-council-decision-highlights-and-updates-from-sept-29-2026/",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

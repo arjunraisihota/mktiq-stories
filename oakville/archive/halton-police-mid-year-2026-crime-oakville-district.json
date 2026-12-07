@@ -1,0 +1,149 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-20"
+  },
+  "slug": "halton-police-mid-year-2026-crime-oakville-district",
+  "headline": "Crime in Oakville's police district fell 17 per cent in the first half of 2026, Halton police mid-year report shows",
+  "dek": "Halton police's mid-year report, presented to the police board on September 24, puts 1 District's January-to-June crime rate at 753 offences per 100,000 residents, down from 909 a year earlier and a five-year low. Break-ins, auto theft and assaults all fell.",
+  "summary": "Halton police's mid-year report puts Oakville's crime rate at a five-year low, with break-ins and auto theft down.",
+  "tldr": [
+    "In 1 District, the service's Oakville district, the January-to-June crime rate fell to 753 offences per 100,000 people from 909 in 2025: a 17 per cent drop and a five-year low.",
+    "Region-wide, 6,623 criminal offences were reported in the first half of 2026 against 7,523 a year earlier; violent crime fell 18 per cent and property crime 11 per cent.",
+    "Collisions and impaired-driving apprehensions rose across Halton; the report says 2025 Statistics Canada data put Halton's crime rate below every other major Ontario service."
+  ],
+  "whyItMatters": "The district tables are the only regularly published, Oakville-specific crime figures, and they show the decline in break-ins and auto theft that began in 2025 continuing into 2026.",
+  "publishedAt": "2026-10-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville crime rate at five-year low, police report",
+  "seoDescription": "Halton police's 2026 mid-year report shows crime in Oakville's district down 17% per capita, with break-ins, auto theft and assaults all below 2025.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the report says",
+      "id": "what-the-report-says"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Regional Police Service's Mid-Year Performance Report, prepared by its Police Analytics Unit and presented to the Halton Police Board on September 24, compares January-to-June 2026 with the same months of previous years. Across the region, 6,623 criminal offences were reported in the first half of 2026, 900 fewer than the 7,523 recorded a year earlier. That is a 12 per cent drop in raw numbers and, once population growth is counted, a 14.6 per cent drop in the crime rate."
+    },
+    {
+      "kind": "p",
+      "text": "Violent crime fell 18.4 per cent, from 1,292 offences to 1,054, with assaults down 16 per cent to 610, which the report calls the lowest six-month count since the pandemic years of 2020 and 2021. Property crime fell 11.4 per cent to 4,929 occurrences, the second consecutive decline after five years of increases, and 22 per cent below the 2024 peak. Break and enter was down 22 per cent, theft 10 per cent, fraud 10 per cent and mischief 17 per cent."
+    },
+    {
+      "kind": "section",
+      "heading": "Oakville's district",
+      "id": "oakville-district"
+    },
+    {
+      "kind": "p",
+      "text": "The report breaks the region into the service's three districts. In 1 District, which polices Oakville, the figures below are rates per 100,000 residents for January to June of each year, which the service uses to strip out the effect of population growth."
+    },
+    {
+      "kind": "facts",
+      "caption": "1 District (Oakville), January to June, offences per 100,000 population (HRPS mid-year report)",
+      "rows": [
+        {
+          "label": "Total crime",
+          "value": "753 (2026) · 909 (2025) · 983 (2024) · five-year average 962"
+        },
+        {
+          "label": "Violent crime",
+          "value": "137 · 176 · 178 · average 176"
+        },
+        {
+          "label": "Assault",
+          "value": "80 · 105 · 100 · average 100"
+        },
+        {
+          "label": "Property crime",
+          "value": "516 · 612 · 708 · average 618"
+        },
+        {
+          "label": "Break and enter",
+          "value": "27 · 35 · 48 · average 38"
+        },
+        {
+          "label": "Auto theft",
+          "value": "53 · 56 · 90 · average 80 (96 in 2022)"
+        },
+        {
+          "label": "Theft",
+          "value": "288 · 347 · 367 · average 330"
+        },
+        {
+          "label": "Fraud",
+          "value": "96 · 118 · 124 · average 98"
+        },
+        {
+          "label": "Impaired driving",
+          "value": "24 · 31 · 24 · average 30"
+        },
+        {
+          "label": "Personal-injury collisions",
+          "value": "46 · 65 · 54 · average 57"
+        },
+        {
+          "label": "Crime clearance rate",
+          "value": "43.9% · 40.3% · 39.4% · average 45.6%"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Oakville's clearance rate, the share of offences solved, moved against the regional trend: it rose to 43.9 per cent from 40.3 per cent, while the region-wide rate slipped to 36.2 per cent from 37.8 per cent. The report attributes the regional dip to the changing mix of offences, since violent crimes, which fell most, are typically cleared at higher rates than property crimes."
+    },
+    {
+      "kind": "section",
+      "heading": "Auto theft and the road",
+      "id": "auto-theft-and-the-road"
+    },
+    {
+      "kind": "p",
+      "text": "Region-wide, auto theft occurrences fell to 509 from 542, a 6 per cent decline that becomes 9 per cent per capita. The report notes the category rose from 215 occurrences in the first half of 2019 to a peak of 796 in 2024 before reversing in 2025, and that the rate per 100,000 has now fallen 40 per cent from that peak, which it says positions the service well against its 2024–2027 Strategic Plan target of cutting auto theft in half."
+    },
+    {
+      "kind": "p",
+      "text": "Not every measure improved. Motor vehicle collisions across Halton rose 4.4 per cent to 5,177, driven by property-damage collisions; injury collisions were essentially flat at 467 and fatal collisions unchanged at two. Impaired-driving apprehensions rose 14 per cent to 244. Total enforcement, counting both provincial offence notices and warnings, fell 11.1 per cent to 24,750."
+    },
+    {
+      "kind": "section",
+      "heading": "How Halton compares",
+      "id": "how-halton-compares"
+    },
+    {
+      "kind": "p",
+      "text": "The report also draws on Statistics Canada's year-end 2025 data for Ontario's largest police services, released in July 2026, and says Halton's 2025 crime rate was lower than every major police service in the province. It adds that Halton's crime rate has generally declined since the early 1990s, with a post-pandemic rise in 2021 and 2022 that returned the region to levels last seen between 2017 and 2019."
+    },
+    {
+      "kind": "note",
+      "text": "The mid-year figures come from the service's own records system and use categories that differ slightly from the ones Statistics Canada publishes at year end; the service says they are valid for internal comparison. All crime rates were recalculated back to 2021 using population forecasts the board endorsed in January 2026. A full-year report is due to the board in early 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Police Board",
+      "title": "Halton Police Board Meeting – September 24, 2026: public agenda, including Report P26-09-R-02, Mid-Year Performance Report",
+      "url": "https://haltonpoliceboard.ca/wp-content/uploads/2026/09/Halton-Police-Board-Meeting-SEPTEMBER-24-2026-74213-2.pdf",
+      "published": "2026-09-24",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Halton Police Board",
+      "title": "September 24, 2026 — Meeting details",
+      "url": "https://haltonpoliceboard.ca/meetings/september-24-2026/",
+      "retrieved": "2026-10-20"
+    }
+  ],
+  "relatedStories": [
+    "halton-police-board-e-scooter-safety-priority-oakville"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "aurora-christmas-market-final-weekend-december-4-6-2026-town-square-free-admission",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora's Christmas Market runs Dec. 4 to 6 at Town Square: free entry, nightly shows and Santa photos",
+  "dek": "The Town's market is open 5 p.m. to 8:30 p.m. Friday to Sunday at 50 Victoria Street. Entry is free; the Coldplay Show on Friday and the Aurora Community Band on Saturday need tickets.",
+  "summary": "Aurora's Christmas Market has its second and final weekend, December 4 to 6.",
+  "tldr": [
+    "The Christmas Market is open from 5 p.m. to 8:30 p.m. on Friday, December 4, Saturday, December 5 and Sunday, December 6 at Aurora Town Square, 50 Victoria Street, and admission is free.",
+    "Free extras include nightly stage shows at 6 p.m. and 7:30 p.m., Santa photos from 6 p.m. to 7:30 p.m. and kids' activities from 5 p.m. to 8 p.m.",
+    "The Coldplay Show (Friday, 6:30 p.m.) and the Aurora Community Band's Hans Zimmer concert (Saturday, 3 p.m. and 7 p.m.) are ticketed shows sold online."
+  ],
+  "whyItMatters": "A free, family-friendly evening event runs in the middle of town this weekend, and the Town says show tickets stay on sale only until they sell out.",
+  "whatsNext": "The market closes after its Sunday, December 6 evening.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Christmas Market Dec. 4 to 6: hours, shows, tickets",
+  "seoDescription": "Aurora's Christmas Market runs Dec. 4 to 6, 2026 at Town Square, 5 to 8:30 p.m., free admission. Nightly shows, Santa photos and ticketed concerts.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Christmas Market, final weekend begins",
+      "detail": "Aurora Town Square, 50 Victoria Street, 5 p.m. to 8:30 p.m.; free admission",
+      "kind": "milestone",
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-06",
+      "precision": "day",
+      "label": "Christmas Market closes for 2026",
+      "detail": "Last evening, 5 p.m. to 8:30 p.m.",
+      "kind": "milestone",
+      "time": "17:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "When and where",
+      "id": "when"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora's Christmas Market has its second and last weekend of 2026 from Friday, December 4 to Sunday, December 6. It runs from 5 p.m. to 8:30 p.m. each night at Aurora Town Square, 50 Victoria Street, and admission is free. The Town's page says different vendors, including food vendors, are on site each night. The first weekend ran November 27 to 29."
+    },
+    {
+      "kind": "section",
+      "heading": "Free entertainment each night",
+      "id": "free"
+    },
+    {
+      "kind": "facts",
+      "caption": "Outdoor entertainment, as the Town lists it",
+      "rows": [
+        {
+          "label": "Friday, December 4",
+          "value": "NorthFIRE Circus and Dr. Draw, 6 p.m. to 6:30 p.m., with an encore from 7:30 p.m. to 8 p.m."
+        },
+        {
+          "label": "Saturday, December 5",
+          "value": "NorthFIRE Circus and an aerialist, 6 p.m. to 6:30 p.m., with an encore from 7:30 p.m. to 8 p.m."
+        },
+        {
+          "label": "Sunday, December 6",
+          "value": "Kiki Totally Outrageous, an all-80s show, 6 p.m. to 6:30 p.m., with an encore from 7:30 p.m. to 8 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Photos with Santa, taken on your own camera in Brevik Hall on the second level, run from 6 p.m. to 7:30 p.m. each night, with Mrs. Claus joining on Saturday. North Pole Kids Activities run nightly from 5 p.m. to 8 p.m. in Program Room A on the lower level."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Saturday, December 5, 6:30 p.m. to 8:30 p.m.: Silent Dance Party in the Addison Hall Dance Studio.",
+        "Sunday, December 6, 6 p.m. to 7:30 p.m.: cookie decorating in Program Room A, in limited quantities."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Ticketed shows",
+      "id": "tickets"
+    },
+    {
+      "kind": "p",
+      "text": "Two concerts need tickets, which the Town says are sold online until they sell out. The Coldplay Show is Friday, December 4 at 6:30 p.m. The Aurora Community Band presents A Hans Zimmer Christmas on Saturday, December 5 at 3 p.m. and 7 p.m. The Town's page does not list ticket prices."
+    },
+    {
+      "kind": "section",
+      "heading": "Before you go",
+      "id": "before"
+    },
+    {
+      "kind": "note",
+      "text": "The Town warns of phishing and fraudulent emails: official communications about the Christmas Market and any Town event come only from an address ending in @aurora.ca. The Town reserves the right to cancel, amend or change activities. Questions go to the Special Events Team at 905-726-4762."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Christmas Market",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/specialevents/christmas-market/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

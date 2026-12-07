@@ -1,0 +1,96 @@
+{
+  "slug": "duffys-lane-closed-culvert-replacement-november-23-december-4-2026",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Duffy's Lane fully closed north of Emil Kolb Parkway for an emergency culvert replacement, about November 23 to December 4",
+  "dek": "The Town of Caledon is replacing a culvert and rebuilding a failed roadside slope on Duffy's Lane, about 310 metres north of Emil Kolb Parkway. The road is closed between 14550 and 14600 Duffy's Lane, with a signed detour.",
+  "summary": "Duffy's Lane is closed near Emil Kolb Parkway for emergency culvert work, anticipated until December 4.",
+  "tldr": [
+    "The Town says Duffy's Lane will be fully closed between 14600 and 14550 Duffy's Lane during an emergency culvert replacement.",
+    "The Town's anticipated dates are November 23 to December 4, 2026.",
+    "Detour: Duffy's Lane, Emil Kolb Parkway, Highway 50, Castlederg Side Road, back to Duffy's Lane."
+  ],
+  "whyItMatters": "Anyone who uses Duffy's Lane north of Emil Kolb Parkway needs the detour until the work is finished.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-19",
+  "author": "CaledonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Duffy's Lane closed for culvert work to December 4",
+  "seoDescription": "Duffy's Lane in Caledon is fully closed north of Emil Kolb Parkway for an emergency culvert replacement, anticipated from November 23 to December 4, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Duffy's Lane culvert work: anticipated end",
+      "detail": "Full closure between 14600 and 14550 Duffy's Lane; the Town gives November 23 as the anticipated start.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "what-is-closed"
+    },
+    {
+      "kind": "p",
+      "text": "In a construction notice posted November 19, 2026, the Town of Caledon said emergency repairs will be done on Duffy's Lane about 310 metres north of Emil Kolb Parkway. A full road closure is needed so the work can be done safely, and Duffy's Lane is closed between 14600 and 14550 Duffy's Lane during construction."
+    },
+    {
+      "kind": "facts",
+      "caption": "Duffy's Lane emergency culvert replacement",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Duffy's Lane, about 310 m north of Emil Kolb Parkway (between 14600 and 14550 Duffy's Lane)"
+        },
+        {
+          "label": "Anticipated start",
+          "value": "November 23, 2026"
+        },
+        {
+          "label": "Anticipated end",
+          "value": "December 4, 2026"
+        },
+        {
+          "label": "Closure",
+          "value": "Full road closure during construction"
+        },
+        {
+          "label": "Detour",
+          "value": "Duffy's Lane → Emil Kolb Parkway → Highway 50 → Castlederg Side Road → Duffy's Lane"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The work",
+      "id": "the-work"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the work replaces the existing culvert, rebuilds and stabilizes the failed roadside slope, repaves the road with asphalt and restores the affected roadside areas once construction is finished."
+    },
+    {
+      "kind": "p",
+      "text": "Questions about the project go to Service Caledon at 905-584-2272 ext. 7750, the contact given in the notice."
+    },
+    {
+      "kind": "note",
+      "text": "The dates are the Town's anticipated start and end dates; emergency and weather-dependent work can run longer. The notice does not say what caused the slope to fail."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Caledon",
+      "title": "Construction Notice - Duffy's Lane Emergency Culvert Replacement",
+      "url": "https://www.caledon.ca/en/news/construction-notice-duffys-lane-emergency-culvert-replacement",
+      "published": "2026-11-19",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

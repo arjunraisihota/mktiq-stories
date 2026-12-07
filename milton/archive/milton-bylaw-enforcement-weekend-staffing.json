@@ -1,0 +1,100 @@
+{
+  "slug": "milton-bylaw-enforcement-weekend-staffing",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Milton adds weekend by-law officers for noise, parking and animal calls, with more requested in the 2027 budget",
+  "dek": "In June, Milton Council approved three part-time weekend compliance officers and a contract animal services officer after a staff review found the Town's enforcement team could not keep up with demand, and asked for more staff in 2027.",
+  "summary": "New weekend by-law officers approved for 2026; more sought in 2027.",
+  "tldr": [
+    "Council approved three part-time Community Compliance Officers for weekends and a two-year contract Animal Services Officer.",
+    "A staff review found existing enforcement staff could not reliably meet current service levels, with limited weekend and after-hours coverage.",
+    "Three full-time officers and a supervisor are proposed for 2027; the full package would cost $876,829 a year, about 0.7% on the tax rate."
+  ],
+  "whyItMatters": "Residents who call about weekend noise, parking, property standards or animals have had limited weekend coverage; the new part-time officers are meant to fill that gap, though not every weekend call will get an immediate response.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-06-22",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton adds weekend by-law enforcement officers",
+  "seoDescription": "Milton approved three part-time weekend by-law officers and an animal services officer in June, and asked for three full-time officers in the 2027 budget.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council approved",
+      "id": "approved"
+    },
+    {
+      "kind": "p",
+      "text": "On June 22, 2026, Milton Council approved new enforcement staff to start in 2026: three part-time Community Compliance Officers, one Animal Services Officer on a two-year contract, and the conversion of a contract supervisor position in licensing and enforcement administration to permanent, according to the meeting's minutes. The $131,264 cost for the rest of 2026 comes from the Tax Stabilization reserve. Council also asked the Head of Council to consider the further positions staff proposed for 2027, along with a vehicle, when preparing the 2027 budget."
+    },
+    {
+      "kind": "p",
+      "text": "The decision answers an earlier Council request for a report on enforcement staffing, service volumes and what it would take to offer Sunday licensing and enforcement service comparable to Saturdays, according to staff report CORS-015-26."
+    },
+    {
+      "kind": "section",
+      "heading": "What the review found",
+      "id": "findings"
+    },
+    {
+      "kind": "p",
+      "text": "The report says that from 2023 to 2025 the Town's core enforcement team stayed at one manager, one permanent supervisor, 7.5 municipal law enforcement officer positions and two animal services officers, with one contract supervisory role added in 2025. It covers community standards, noise, zoning, road fouling, snow and ice, property standards, parking and animal services. Staff found that existing service levels cannot be maintained with that complement, that Milton has fewer officers relative to population than nearby Halton municipalities, and that the team has had about two vacancies a year, each taking 10 to 12 weeks to fill. Weekend and after-hours coverage does not mirror weekday service, a gap the report says is most visible with noise complaints and animal services."
+    },
+    {
+      "kind": "facts",
+      "caption": "The two staffing packages (staff report CORS-015-26)",
+      "rows": [
+        {
+          "label": "Approved for 2026",
+          "value": "3 part-time Community Compliance Officers (up to 24 hours a week each, weekends); 1 Animal Services Officer (2-year contract); supervisor contract made permanent"
+        },
+        {
+          "label": "What the weekend officers handle",
+          "value": "Noise, minor community standards, minor road fouling, business licensing, parking, and monitoring noise-exemption permits and community events"
+        },
+        {
+          "label": "Proposed for 2027 (budget request)",
+          "value": "3 full-time Community Compliance Officers and 1 full-time supervisor, plus a vehicle"
+        },
+        {
+          "label": "Annual cost when fully in place",
+          "value": "$876,829 a year, about 0.7% on the Town's property tax rate; the figure assumes the budget for seasonal summer students is redirected to the new positions"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Staff described the 2026 package as the minimum they recommend. Even with it, the report says, not every weekend item will get an immediate response: calls will be triaged with life-safety matters first, and the added coverage will not include on-demand parking enforcement for all matters or on-site support for special events. Staff also said the two packages were designed to work together and that adding positions piecemeal would not achieve the intended result."
+    },
+    {
+      "kind": "note",
+      "text": "The 2027 positions are not yet approved. The report says their approval, and a funding source, could come through the 2027 budget process."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Council Meeting - June 22, 2026 (Minutes)",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=4997a34f-5102-4d6d-a0ea-e64b899046a9&Agenda=PostMinutes&lang=English",
+      "published": "2026-06-22",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "CORS-015-26: Enforcement Staffing and Service Review",
+      "url": "https://pub-milton.escribemeetings.com/filestream.ashx?DocumentId=16943",
+      "published": "2026-06-22",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-2027-budget-timeline",
+    "milton-noise-bylaw-review-survey",
+    "milton-school-parking-enforcement-traffic-safety-plan"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "hamilton-215-king-street-west-dundas-1861-cottage-designated-bylaw-26-172",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-23"
+  },
+  "headline": "Hamilton designates 215 King Street West, an 1861 brick worker's cottage in downtown Dundas",
+  "dek": "Council passed By-law 26-172 on October 7, 2026, designating the one-and-a-half-storey Georgian cottage under Part IV of the Ontario Heritage Act. The City published the notice of passing on November 23, which opens a 30-day appeal window.",
+  "summary": "An 1861 Georgian cottage on King Street West in Dundas is now heritage-designated.",
+  "tldr": [
+    "Council passed By-law 26-172 on October 7, 2026; the City had announced its intention to designate on July 6.",
+    "The City says the brick cottage was built by Moses Fennix in 1861 and was rented to local tradespeople before becoming a boarding house.",
+    "Anyone objecting can appeal to the Ontario Land Tribunal within 30 days of the November 23 notice."
+  ],
+  "whyItMatters": "Designation means changes to the cottage's protected features, such as its Flemish-bond brick front and side gable roof, will need a City heritage permit.",
+  "publishedAt": "2026-11-23",
+  "eventDate": "2026-10-07",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [
+    "colborne"
+  ],
+  "townWide": false,
+  "records": {
+    "heritage": [
+      "215-king-st-w"
+    ]
+  },
+  "seoTitle": "215 King St W, Dundas designated: By-law 26-172",
+  "seoDescription": "Hamilton designated the 1861 brick cottage at 215 King Street West in Dundas under By-law 26-172; the appeal window runs 30 days from November 23.",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Appeal window for By-law 26-172 closes (30 days from the November 23 notice)",
+      "detail": "Our count from the City's November 23 publication; the notice says 30 days after publication, so confirm the date with the City Clerk.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton City Council passed By-law 26-172 on October 7, 2026, to designate 215 King Street West, Dundas, as a property of cultural heritage value under Part IV of the Ontario Heritage Act. The City Clerk published the notice of passing on November 23, 2026. The City had published its notice of intention to designate the property on July 6, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "According to the City, the 0.012-hectare property holds a one-and-a-half-storey brick dwelling built in 1861, near the northwest corner of King Street West and Market Street North in the community of Dundas."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the City says it matters",
+      "id": "significance"
+    },
+    {
+      "kind": "p",
+      "text": "The City describes the building as a representative example of a Georgian-style dwelling, with a three-bay front, box-like massing, a side gable roof and rectangular window openings. Its brick front is laid in Flemish bond with English corner detailing and decorative cross brickwork under the eaves, which the City says shows a high degree of craftsmanship. The City also calls its asymmetrical front a local Dundas interpretation of the Georgian style."
+    },
+    {
+      "kind": "p",
+      "text": "The City links the property to worker housing in Dundas. Its notice says Dundas was a thriving industrial centre in the mid-nineteenth century and that it was home to a number of mills and manufacturers, and that many of the people they employed lived downtown, close to work. The house was built by Moses Fennix in 1861 and used as a single-family rental before being converted into a boarding house; the City says residents included a carpenter, an axe maker, a boiler maker and a plumber."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The front (south) and side (east and west) walls of the one-and-a-half-storey brick building, with its side gable roof and box-like massing.",
+        "The asymmetrical three-bay front, the Flemish-bond brick with English corner detail, and the decorative cross brickwork below the front eave.",
+        "The flat-headed front windows with brick voussoirs and stone sills, and the wood window and door surrounds on the front.",
+        "Its location facing King Street West, close to the public right-of-way."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The notice of passing says anyone who objects to the by-law may appeal to the Ontario Land Tribunal within 30 days after the notice was published, by giving the Tribunal and the City Clerk a notice of appeal with the objection, the reasons for it and the Tribunal's fee. Counted from November 23, that is about December 23, 2026; the Clerk's office is the authority on the exact date. The notice does not say whether any objection was received after the July notice of intention."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Passing of By-law to Designate 215 King Street West, Dundas",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/passing-by-law-designate-215-king-street-west-dundas",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Intention to Designate 215 King Street West, Dundas",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/intention-designate-215-king-street-west-dundas",
+      "published": "2026-07-06",
+      "retrieved": "2026-11-23"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-33-bowen-street-courthouse-hotel-stable-designated-bylaw-26-122",
+    "hamilton-heritage-register-january-1-2027-listed-properties"
+  ]
+}

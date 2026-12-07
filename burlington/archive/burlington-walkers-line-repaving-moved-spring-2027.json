@@ -1,0 +1,105 @@
+{
+  "slug": "burlington-walkers-line-repaving-moved-spring-2027",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-30"
+  },
+  "headline": "Walkers Line repaving between North Service Road and Upper Middle Road moves to spring 2027",
+  "dek": "The City says sidewalk, multi-use path, cycle track and street lighting work on the first stage of the Walkers Line renewal should be done this year, but the overnight milling and paving it had planned for fall 2026 is now set for spring 2027.",
+  "summary": "Walkers Line's overnight repaving, North Service to Upper Middle, is now set for spring 2027.",
+  "tldr": [
+    "The City's project page says boulevard work on Walkers Line from North Service Road to Upper Middle Road is expected to be complete in 2026.",
+    "Repaving that stretch, about three weeks of night work, has been rescheduled to spring 2027; the City's June update had it finishing in fall 2026.",
+    "Stage 2, from Upper Middle Road to Berton Avenue, is still scheduled for spring to fall 2027."
+  ],
+  "whyItMatters": "Overnight paving between North Service Road and Upper Middle Road now falls next spring instead of this fall, in the same year the City has scheduled Stage 2 of the project.",
+  "publishedAt": "2026-10-30",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-snake-road-delay-fall-construction-2026",
+    "spruce-avenue-closure-extended-roadwork-2027"
+  ],
+  "seoTitle": "Walkers Line repaving moves to spring 2027",
+  "seoDescription": "Burlington's Walkers Line repaving from North Service Rd. to Upper Middle Rd. is now set for spring 2027; boulevard work is expected to finish in 2026.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington's Walkers Line Renewal page, dated October 29 in the City's road construction feed, says all boulevard work on Stage 1, Walkers Line from North Service Road to Upper Middle Road, is expected to be complete in 2026: street lighting, sidewalk, multi-use pathway and asphalt cycle track. Road repaving on that stretch \"has been rescheduled to spring of 2027.\""
+    },
+    {
+      "kind": "p",
+      "text": "The final milling and paving for Stage 1 is to be done at night because of the high volume of vehicles on the road, the City says. It will take about three weeks and is now to be completed in spring 2027. The City's June 2026 project update had Stage 1 construction running until December 2026 and the night paving completed in fall 2026. Neither the page nor the June update gives a reason for the change, and no spring dates have been posted."
+    },
+    {
+      "kind": "facts",
+      "caption": "Walkers Line Renewal schedule, from the City's project page on October 30, 2026",
+      "rows": [
+        {
+          "label": "Stage 1: North Service Road to Upper Middle Road",
+          "value": "Boulevard work (street lighting, sidewalk, multi-use pathway, asphalt cycle track) expected to be complete in 2026; road repaving rescheduled to spring 2027"
+        },
+        {
+          "label": "Night work",
+          "value": "Final milling and paving for Stage 1, about three weeks, to be completed in spring 2027"
+        },
+        {
+          "label": "Stage 2: Upper Middle Road to Berton Avenue",
+          "value": "Spring to fall 2027"
+        },
+        {
+          "label": "Contractor",
+          "value": "Pave-Al Ltd."
+        },
+        {
+          "label": "Work across the project",
+          "value": "Curb repairs, sidewalk and multi-use pathway replacement, cycle track installation, localized storm sewer repairs, asphalt resurfacing, streetlight and traffic signal renewal, noise wall replacement"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "During construction",
+      "id": "during-construction"
+    },
+    {
+      "kind": "p",
+      "text": "The City's June update says lane restrictions will be in place during construction and full road closures are not planned, although some turning movements may be temporarily affected. Access to homes and businesses may be interrupted during normal construction hours, Monday to Friday from 7 a.m. to 5:30 p.m., and the update says the inspector or contractor will give notice of access interruptions before a closure."
+    },
+    {
+      "kind": "note",
+      "text": "The project page lists City contacts for day-to-day construction questions and for other inquiries, and residents can sign up there for email notices when the page is updated."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Walkers Line Renewal",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/walkers-line-renewal/",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Walkers Line Rehabilitation, North Service Road to South of Dundas Street, Project Update – June 2026",
+      "url": "https://www.burlington.ca/media/toufld32/es-26-06-walkers-project-update_1_june2026.pdf",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Road and Transportation Construction Projects",
+      "url": "https://www.burlington.ca/Modules/News/en/Road-Construction",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "aurora-committee-of-the-whole-december-8-2026-yonge-street-watermain-transfer-from-york-region",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora committee to consider taking over 1.8 km of Yonge Street watermain from York Region on Dec. 8",
+  "dek": "Report PDS26-103 recommends transferring the segment between Edward Street and Ridge Road to the Town, and a later transfer of the Industrial Parkway South valve chamber once its rehabilitation is tendered.",
+  "summary": "Aurora is asked to take ownership of a 1.8 km Yonge Street watermain from York Region.",
+  "tldr": [
+    "Report PDS26-103 on the Committee of the Whole agenda for Tuesday, December 8, 2026 recommends transferring a 1.8 km watermain segment on Yonge Street from Edward Street to Ridge Road from York Region to the Town.",
+    "It also recommends authorizing a future transfer of the Industrial Parkway South valve chamber once its rehabilitation is tendered.",
+    "The agenda page does not give the reason, cost or timing of the transfer."
+  ],
+  "whyItMatters": "Who owns and maintains a watermain decides who pays for repairs and upgrades under the road; the recommendation would move this stretch of Yonge Street to the Town.",
+  "whatsNext": "The Committee of the Whole meets Tuesday, December 8 at 7 p.m.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Yonge Street watermain transfer: Dec. 8 committee",
+  "seoDescription": "Aurora's Committee of the Whole considers taking over 1.8 km of Yonge Street watermain from York Region on Dec. 8, 2026 (report PDS26-103).",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Committee of the Whole meeting: Yonge Street watermain transfer (PDS26-103)",
+      "detail": "Council Chambers, Aurora Town Hall",
+      "kind": "meeting",
+      "time": "19:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The recommendation",
+      "id": "recommendation"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora's Committee of the Whole meets on Tuesday, December 8, 2026 at 7 p.m. in Council Chambers at Aurora Town Hall. Its Planning and Development Services section lists report PDS26-103, Transfer of Yonge Street Watermain from York Region to Town of Aurora."
+    },
+    {
+      "kind": "facts",
+      "caption": "What staff recommend",
+      "rows": [
+        {
+          "label": "Report",
+          "value": "PDS26-103"
+        },
+        {
+          "label": "Segment",
+          "value": "1.8 km of watermain on Yonge Street, from Edward Street to Ridge Road"
+        },
+        {
+          "label": "Transfer",
+          "value": "From York Region to the Town of Aurora"
+        },
+        {
+          "label": "Also",
+          "value": "Authorize the future transfer of the Industrial Parkway South valve chamber once rehabilitation of the chamber is tendered"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The agenda lists the report and a Yonge Street watermain location map as attachments. The recommendation is that the report be received and that both transfers be authorized."
+    },
+    {
+      "kind": "section",
+      "heading": "What the agenda does not say",
+      "id": "unsaid"
+    },
+    {
+      "kind": "note",
+      "text": "The agenda page does not say why the transfer is proposed, what it costs, or when the transfer would take effect. The Town's calendar lists a Council meeting on Tuesday, December 15 at 7 p.m.; its agenda had not been posted when this was written. The meeting is open to the public in person and on the Town's YouTube channel."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Committee of the Whole agenda, December 8, 2026 (item 14.2, PDS26-103)",
+      "url": "https://pub-auroraon.escribemeetings.com/Meeting.aspx?Id=a45ffd9a-173f-4c54-b01a-c9260c2df60f&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Council and committee meetings calendar (eSCRIBE)",
+      "url": "https://pub-auroraon.escribemeetings.com/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

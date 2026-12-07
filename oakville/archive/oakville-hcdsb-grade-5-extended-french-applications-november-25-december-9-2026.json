@@ -1,0 +1,118 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-26"
+  },
+  "slug": "oakville-hcdsb-grade-5-extended-french-applications-november-25-december-9-2026",
+  "headline": "Halton Catholic board's Grade 5 Extended French applications are open until December 9; Oakville has five program sites",
+  "dek": "Families of Halton Catholic students entering Grade 5 in September 2027 can apply for Extended French from November 25 to December 9, 2026. Places are limited and filled by lottery. In Oakville the program runs at five designated schools.",
+  "summary": "HCDSB's Grade 5 Extended French portal is open November 25 to December 9, 2026; Oakville's five sites are listed.",
+  "tldr": [
+    "The Halton Catholic District School Board's online application for Grade 5 Extended French in 2027-2028 is open from November 25 to December 9, 2026.",
+    "Enrolment is limited and decided by random selection (a lottery); only one application per child counts, and duplicates are cancelled.",
+    "Oakville's designated sites are Our Lady of Peace, St. Bernadette, St. Joan of Arc, St. Marguerite d'Youville and St. Nicholas."
+  ],
+  "whyItMatters": "The two-week online window is how Oakville families apply for a place in the board's Grade 5 Extended French program for September 2027.",
+  "publishedAt": "2026-11-26",
+  "eventDate": "2026-11-25",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HCDSB Extended French Grade 5: Oakville apply by Dec. 9",
+  "seoDescription": "Halton Catholic board's Grade 5 Extended French applications for 2027-28 are open Nov. 25 to Dec. 9, 2026. Lottery-based; Oakville's five sites listed.",
+  "relatedStories": [
+    "oakville-kindergarten-2027-registration-open-houses"
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Extended French applications close",
+      "detail": "The board's online portal for Grade 5 Extended French in 2027-2028 closes December 9, 2026.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The application window",
+      "id": "window"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Catholic District School Board (HCDSB) opened its online application portal for Grade 5 Extended French on November 25, 2026, and it closes on December 9, 2026. It is for students who will be entering Grade 5 in September 2027; the program begins in Grade 5, and this intake is for the 2027-2028 school year."
+    },
+    {
+      "kind": "p",
+      "text": "Extended French is optional and has limited enrolment, the board says. Its goal is functional proficiency in French, with a significant portion of the curriculum taught in French."
+    },
+    {
+      "kind": "section",
+      "heading": "How places are given out",
+      "id": "lottery"
+    },
+    {
+      "kind": "p",
+      "text": "Places are assigned by random selection, a lottery. Parents will be told whether their child was selected or placed on a waiting list. Only one registration per child is included, duplicate registrations are cancelled, and families with more than one eligible child are asked to apply for each. Applications go through the board's PowerSchool Enrolment form; first-time users must create an account."
+    },
+    {
+      "kind": "p",
+      "text": "The board's page does not say how many places are available at each school or when lottery results will be sent."
+    },
+    {
+      "kind": "section",
+      "heading": "Oakville's five program sites",
+      "id": "oakville-sites"
+    },
+    {
+      "kind": "facts",
+      "caption": "Designated Grade 5 Extended French school and its area schools, from the board's 2027-2028 list",
+      "rows": [
+        {
+          "label": "Our Lady of Peace",
+          "value": "Our Lady of Peace, St. Andrew, St. Michael"
+        },
+        {
+          "label": "St. Bernadette",
+          "value": "St. Bernadette, St. Matthew, St. Teresa of Calcutta"
+        },
+        {
+          "label": "St. Joan of Arc",
+          "value": "St. Joan of Arc, St. John Paul II, St. Mary"
+        },
+        {
+          "label": "St. Marguerite d'Youville",
+          "value": "Holy Family, St. Cecilia, St. Gregory the Great, St. Marguerite d'Youville"
+        },
+        {
+          "label": "St. Nicholas",
+          "value": "St. Dominic, St. Luke, St. Nicholas, St. Vincent"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Families can confirm their school's designated site on the board's list, linked below. The board says program sites change from time to time to address enrolment and other considerations."
+    },
+    {
+      "kind": "note",
+      "text": "Siblings of students already in an optional French program can ask for cross-boundary status through the board's cross-boundary process, but schools the board deems closed because of enrolment do not accept those requests, according to the board."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Extended French",
+      "url": "https://www.hcdsb.org/learning-resources/french-programs/extended-french/",
+      "retrieved": "2026-11-26"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Grade 5 Extended French Program List of Designated Schools (2027-2028)",
+      "url": "https://www.hcdsb.org/wp-content/uploads/2026/11/Extended-French-School-Sites-2027-2028.pdf",
+      "retrieved": "2026-11-26"
+    }
+  ]
+}

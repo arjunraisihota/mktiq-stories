@@ -1,0 +1,103 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-17"
+  },
+  "slug": "oakville-transit-holiday-service-christmas-2026-new-years-day-2027-sunday-schedule",
+  "headline": "Oakville Transit runs a Sunday schedule on Christmas Day, Boxing Day, December 28 and New Year's Day",
+  "dek": "On its four holiday service dates this season, Oakville Transit follows the Sunday schedule, with service from 8 a.m. to 8 p.m. and no buses on routes that do not run on Sundays. Schedules for the days in between are due in December.",
+  "summary": "Oakville Transit follows its Sunday schedule on December 25, 26 and 28, 2026 and January 1, 2027.",
+  "tldr": [
+    "Oakville Transit lists December 25, December 26, December 28 (Boxing Day, observed) and January 1, 2027 as holiday service dates.",
+    "Holiday service follows the Sunday schedule, which offers service from 8 a.m. to 8 p.m.; routes that do not run on Sundays get no holiday service.",
+    "Modified schedules for the dates between the Christmas and New Year's holidays are made available in December and had not been posted as of November 17."
+  ],
+  "whyItMatters": "Riders who commute or shop by bus over the holidays have a shorter service day on four dates, and some weekday routes will not run at all on them.",
+  "publishedAt": "2026-11-17",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Transit Christmas and New Year's schedule 2026",
+  "seoDescription": "Oakville Transit runs Sunday service, 8 a.m. to 8 p.m., on Dec. 25, 26 and 28, 2026 and Jan. 1, 2027. Schedules for days in between are due in December.",
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Oakville Transit holiday service begins: Sunday schedule on Christmas Day",
+      "event": "oakville-transit-holiday-service-2026",
+      "detail": "Sunday schedule, 8 a.m. to 8 p.m., on December 25, 26 and 28, 2026 and January 1, 2027.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The four dates",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit will run its Sunday schedule on four dates over the holidays: Christmas Day, December 25; Boxing Day, December 26; December 28, which it lists as Boxing Day (observed); and New Year's Day, January 1, 2027. The dates are on the agency's holiday service page, which lists its 2026 holiday service dates."
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit says service on holidays follows the Sunday service schedule, which offers transit service from 8 a.m. to 8 p.m. Routes that are not serviced on Sundays do not receive holiday service. Pick-up and drop-off times are listed for each route on its Schedules and Maps page."
+    },
+    {
+      "kind": "facts",
+      "caption": "Oakville Transit holiday service dates this season",
+      "rows": [
+        {
+          "label": "December 25, 2026",
+          "value": "Christmas Day: Sunday schedule"
+        },
+        {
+          "label": "December 26, 2026",
+          "value": "Boxing Day: Sunday schedule"
+        },
+        {
+          "label": "December 28, 2026",
+          "value": "Boxing Day (observed): Sunday schedule"
+        },
+        {
+          "label": "January 1, 2027",
+          "value": "New Year's Day: Sunday schedule"
+        },
+        {
+          "label": "Hours on those dates",
+          "value": "8 a.m. to 8 p.m."
+        },
+        {
+          "label": "Routes with no Sunday service",
+          "value": "No holiday service"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The days in between",
+      "id": "between"
+    },
+    {
+      "kind": "p",
+      "text": "The schedule for the rest of the season is not out yet. Oakville Transit says modified schedules for the dates between the Christmas and New Year's holidays are made available in December each year and will be posted on the same page when available. As of November 17, 2026, none had been posted, and the page says nothing about New Year's Eve service."
+    },
+    {
+      "kind": "note",
+      "text": "Dates and hours are from Oakville Transit's holiday service page, read on November 17, 2026. Check it again in December for the modified schedules."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Holiday service",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/holiday-service/",
+      "retrieved": "2026-11-17"
+    }
+  ],
+  "relatedStories": [
+    "oakville-transit-november-1-2026-schedule-updates"
+  ]
+}

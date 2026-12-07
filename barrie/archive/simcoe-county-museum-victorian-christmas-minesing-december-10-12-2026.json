@@ -1,0 +1,111 @@
+{
+  "slug": "simcoe-county-museum-victorian-christmas-minesing-december-10-12-2026",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-30"
+  },
+  "headline": "Simcoe County Museum in Minesing holds Victorian Christmas evenings Thursday, Dec. 10 to Saturday, Dec. 12",
+  "dek": "The three evenings run 6 to 8:30 p.m. with admission by donation, and the proceeds go to the Friends of the Simcoe County Museum.",
+  "summary": "Victorian Christmas evenings at the Simcoe County Museum, December 10 to 12.",
+  "tldr": [
+    "The Simcoe County Museum's Victorian Christmas runs Thursday, December 10 to Saturday, December 12, 2026, from 6 to 8:30 p.m. each evening.",
+    "Admission is by donation; the County says all proceeds support the Friends of the Simcoe County Museum.",
+    "The museum is at 1151 Highway 26 in Minesing."
+  ],
+  "whyItMatters": "It is a low-cost evening out for Barrie families in the first half of December: the County says there are activities for all ages, and visitors pay what they choose at the door.",
+  "whatsNext": "Victorian Christmas runs from Thursday, December 10 to Saturday, December 12, 2026, 6 to 8:30 p.m.",
+  "publishedAt": "2026-11-30",
+  "publishedTime": "19:16",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Simcoe County Museum Victorian Christmas: Dec. 10 to 12",
+  "seoDescription": "Victorian Christmas at the Simcoe County Museum in Minesing, December 10 to 12, 2026, 6 to 8:30 p.m. Admission by donation. What's on and where.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Victorian Christmas begins at the Simcoe County Museum",
+      "detail": "6 to 8:30 p.m.; also December 11 and 12.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Last evening of Victorian Christmas",
+      "detail": "6 to 8:30 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Dates, times and cost",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The County of Simcoe announced on November 30 that the Simcoe County Museum will hold its annual Victorian Christmas from Thursday, December 10 to Saturday, December 12, 2026. The event runs from 6 to 8:30 p.m. each of the three evenings at the museum, 1151 Highway 26 in Minesing."
+    },
+    {
+      "kind": "p",
+      "text": "Admission is by donation. The County says all proceeds support the Friends of the Simcoe County Museum, and that the event has activities for all ages. The release does not say whether tickets or advance registration are needed; it points visitors to museum.simcoe.ca for more details."
+    },
+    {
+      "kind": "facts",
+      "caption": "Victorian Christmas 2026 (County of Simcoe)",
+      "rows": [
+        {
+          "label": "Dates",
+          "value": "Thursday, December 10 to Saturday, December 12, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "6 to 8:30 p.m."
+        },
+        {
+          "label": "Place",
+          "value": "Simcoe County Museum, 1151 Highway 26, Minesing"
+        },
+        {
+          "label": "Cost",
+          "value": "Admission by donation (proceeds to the Friends of the Simcoe County Museum)"
+        },
+        {
+          "label": "Museum contact",
+          "value": "(705) 728-3721"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is on",
+      "id": "whats-on"
+    },
+    {
+      "kind": "p",
+      "text": "According to the County, visitors can walk lantern-lit pathways, go inside the decorated heritage buildings, ride through the forest on a horse-drawn wagon and hear traditional Christmas music around the grounds. The release also lists gifts from local artisans, a visit with Father Christmas, traditional holiday crafts and treats, Victorian sweets, and carolling in the museum's 150-year-old church."
+    },
+    {
+      "kind": "p",
+      "text": "The Simcoe County Museum is run by the County of Simcoe and is open year round. Its permanent exhibits, listed on the museum's website, include a Barrie's Main Street gallery alongside its heritage buildings and the Red Pine House."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Simcoe",
+      "title": "Experience the magic of a traditional Victorian Christmas at the Simcoe County Museum",
+      "url": "https://simcoe.ca/featured-news/experience-the-magic-of-a-traditional-victorian-christmas-at-the-simcoe-county-museum/",
+      "published": "2026-11-30",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "publisher": "County of Simcoe",
+      "title": "Simcoe County Museum",
+      "url": "https://museum.simcoe.ca/",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "slug": "halton-hills-generating-station-expansion-request-council-decision-and-ieso-process",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "The Halton Hills Generating Station: the 265-megawatt expansion request, Council's answer and how IESO contracts are won",
+  "dek": "Atura Power asked the Town in 2023 to back a new gas turbine of up to 265 megawatts at its Steeles Avenue plant. Council declined. This reference page sets out each party's role, the IESO process and the published record as of October 25, 2026.",
+  "summary": "The 2023 request, Council's decision, IESO's role and what the record shows now.",
+  "tldr": [
+    "In 2023 Atura Power asked Halton Hills Council for a municipal support resolution for a new gas turbine of up to 265 megawatts at the existing plant at Sixth Line and Steeles Avenue.",
+    "Council's December 11, 2023 minutes record that the request was not granted; 17 delegations spoke on the item, including Atura Power and the IESO.",
+    "As of October 25, 2026, IESO's published LT1 and first-window LT2 results list no Halton Hills expansion; the plant's separate 31.5-megawatt upgrade contract runs to April 2035."
+  ],
+  "whyItMatters": "The plant feeds the provincial grid from inside Halton Hills, so a municipal support decision and an IESO contract together shape whether a larger gas plant is built here.",
+  "publishedAt": "2026-10-25",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "development",
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Halton Hills Generating Station expansion: Council, IESO",
+  "seoDescription": "The 2023 request to add a 265 MW gas turbine at the Halton Hills Generating Station, Council's decision, IESO's LT1 and LT2 process and the published record in 2026.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The plant today",
+      "id": "plant"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Hills Generating Station is a natural gas power plant at Sixth Line and Steeles Avenue. The Independent Electricity System Operator (IESO), which runs Ontario's power grid and buys new electricity supply, lists its owner as Portlands Energy Centre L.P., operating as Atura Power. IESO's records give the plant's size in more than one way, depending on the document."
+    },
+    {
+      "kind": "facts",
+      "caption": "The Halton Hills Generating Station in IESO's published documents",
+      "rows": [
+        {
+          "label": "Fuel and location",
+          "value": "Natural gas; Sixth Line and Steeles Avenue, as described in Town Council's December 11, 2023 minutes"
+        },
+        {
+          "label": "Size in IESO's supply overview",
+          "value": "705 megawatts (MW) is listed against the station"
+        },
+        {
+          "label": "Same Technology Upgrades agreement",
+          "value": "Average capacity of 641.5 MW with a 31.5 MW upgrade; contract end date April 2035 (IESO table dated September 18, 2023)"
+        },
+        {
+          "label": "Hydrogen blending pilot",
+          "value": "IESO's Hydrogen Innovation Fund lists a 2023-contracted pilot to blend up to 15% hydrogen with natural gas in two combined-cycle units, total cost $12,641,900, status open"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The 2023 expansion request",
+      "id": "request"
+    },
+    {
+      "kind": "p",
+      "text": "In 2023 the IESO ran a procurement called the Long-Term 1 Request for Proposals, or LT1 RFP, to buy year-round electricity capacity that would come into service between 2026 and 2028. Proponents' submissions included a form for evidence of municipal support. Atura Power asked the Town for a 'Municipal Support Resolution' for what Council's minutes describe as a proposed new natural gas turbine generator expansion, an LT1 reliability project of up to 265 MW, at the existing plant."
+    },
+    {
+      "kind": "p",
+      "text": "The request came to Council's General Committee on December 11, 2023 as staff report ADMIN-2023-036. The minutes list 17 delegations on the item. Brad Kyte of Atura Power spoke for the proponent, and Chuck Farmer spoke for the IESO. The others were residents and organizations, including The Atmospheric Fund, Ontario Clean Air Alliance and Environmental Defence. The minutes name the speakers and their subject but do not summarize what each said."
+    },
+    {
+      "kind": "section",
+      "heading": "Where each party stood",
+      "id": "positions"
+    },
+    {
+      "kind": "facts",
+      "caption": "Positions on the public record, each attributed to its own source",
+      "rows": [
+        {
+          "label": "Atura Power",
+          "value": "Asked the Town for a municipal support resolution for up to 265 MW of new gas generation at the existing station, and delegated to Council on December 11, 2023 (Council minutes)"
+        },
+        {
+          "label": "Halton Hills Council, December 11, 2023",
+          "value": "Adopted the General Committee recommendation, as amended, that the request for a Municipal Support Resolution 'not be granted to Atura Power' (Resolution 2023-0243; minutes do not print a vote count)"
+        },
+        {
+          "label": "Halton Hills Council, July 4, 2022",
+          "value": "Carried Resolution 2022-0133 as amended. As moved, it said Council would continue to support natural gas plants until a clean source can replace them without dramatically increasing electricity prices. The minutes do not spell out the amendment"
+        },
+        {
+          "label": "IESO",
+          "value": "Runs the procurement and awards the contracts. It presented to Council on December 11, 2023; its LT1 page says the procurement produced competitive prices, municipal support and Indigenous participation"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The two Council decisions answer different questions. The 2022 motion concerned whether gas plants should be phased out province-wide, while the 2023 decision concerned one request to back an expansion at one site. The minutes of the December 2023 meeting record the outcome but not Council's reasons."
+    },
+    {
+      "kind": "section",
+      "heading": "How the IESO process works",
+      "id": "process"
+    },
+    {
+      "kind": "stages",
+      "caption": "The 2023 request and the IESO's procurement, as the published records show",
+      "steps": [
+        {
+          "label": "IESO posts the LT1 RFP",
+          "detail": "September 29, 2023, with prescribed forms including Evidence of Municipal Support.",
+          "state": "done"
+        },
+        {
+          "label": "Council considers the support request",
+          "detail": "December 11, 2023: request not granted, as the minutes record.",
+          "state": "done"
+        },
+        {
+          "label": "IESO concludes LT1",
+          "detail": "IESO's final results table is dated April 17, 2026. It lists 13 selected proponents and about 2,195 MW of new capacity, including 410 MW from natural gas and biogas.",
+          "state": "done"
+        },
+        {
+          "label": "LT2 windows continue",
+          "detail": "IESO executed LT2 window 1 contracts for 1,115.10 MW (energy) and 640.00 MW (capacity), and posted draft documents for window 2 on October 9, 2026.",
+          "state": "now"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "IESO, not a municipality, decides which proposals win a contract; evidence of municipal support was one of the items LT1 proponents submitted. Other approvals a power plant needs, such as environmental and building approvals, are separate and are not covered here."
+    },
+    {
+      "kind": "section",
+      "heading": "What the record shows on October 25, 2026",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "IESO's LT1 final results table does not list a Halton Hills Generating Station expansion. Its only natural gas project from Atura Power is the Napanee Generating Station Expansion, at 430 MW nameplate capacity with a 405 MW contract capacity. The LT2 window 1 energy and capacity result tables list neither Halton Hills nor Atura. The Town's Council minutes read for this page show no later request for municipal support for an expansion."
+    },
+    {
+      "kind": "p",
+      "text": "That is the state of the published record, and it does not say whether Atura Power or another proponent will propose an expansion in a later procurement window. Council's agendas and minutes, linked below, are where any future request would appear."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to check",
+      "id": "where-to-check"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Council agendas, minutes and video: the Municipal Calendar at calendar.haltonhills.ca/meetings, which links to the Town's eSCRIBE agenda site.",
+        "IESO procurements and results: the Long-Term 1 RFP and Long-Term 2 RFP pages under Resource Acquisition and Contracts at ieso.ca.",
+        "Speaking to Council: the Town's delegation process is covered in the Wards and Council guide on this site."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Council - December 11, 2023: Post-Meeting Minutes",
+      "url": "https://calendar.haltonhills.ca/meetings/Detail/2023-12-11-1500-Council/d73568be-3b18-481d-bf9c-b1000160521e",
+      "published": "2023-12-11",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Council Meeting - July 4, 2022: Minutes",
+      "url": "https://calendar.haltonhills.ca/meetings/Detail/2022-07-04-1500-Council-Meeting/dc729200-9c92-4222-803d-af09011136b9",
+      "published": "2022-07-04",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "Long-Term 1 RFP and Expedited Process",
+      "url": "https://www.ieso.ca/Sector-Participants/Resource-Acquisition-and-Contracts/Long-Term-RFP-and-Expedited-Process",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "Long-Term RFP (LT1 RFP) - Final Results",
+      "url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/LT1-RFP-results-table-20260417.pdf",
+      "published": "2026-04-17",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "Long-Term 2 RFP",
+      "url": "https://www.ieso.ca/Sector-Participants/Resource-Acquisition-and-Contracts/Long-Term-2-RFP",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "Long-Term 2 Energy Supply (Window 1) RFP - Final Results",
+      "url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "published": "2026-05-08",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "LT2(c-1) RFP final results table",
+      "url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf",
+      "published": "2026-07-02",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "Same Technology Upgrades Solicitation - Executed Agreements",
+      "url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/Same-Technology-Upgrades-Results.pdf",
+      "published": "2023-09-18",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "Halton Hills Hydrogen Blending: Hydrogen Innovation Fund Project Details",
+      "url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/hif/HIF-Project-Brief-Atura-Power.pdf",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Independent Electricity System Operator",
+      "title": "Transmission-Connected Resources",
+      "url": "https://ieso.ca/power-data/supply-overview/transmission-connected-generation",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

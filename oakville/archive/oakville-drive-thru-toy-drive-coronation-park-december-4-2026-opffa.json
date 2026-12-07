@@ -1,0 +1,123 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-26"
+  },
+  "slug": "oakville-drive-thru-toy-drive-coronation-park-december-4-2026-opffa",
+  "headline": "Oakville's drive-thru toy drive is at Coronation Park on December 4, 5 to 9 p.m.; no parking in the park that night",
+  "dek": "The Town and the Oakville Professional Firefighters Association hold their drive-thru toy drive at Coronation Park on Friday, December 4. Bring new, unwrapped gifts; the greatest need is clothing for newborns and infants and gifts for ages 13 to 15.",
+  "summary": "Drive-thru toy drive at Coronation Park on December 4, 5 to 9 p.m.; drop-offs run to December 18.",
+  "tldr": [
+    "The drive-thru toy drive is at Coronation Park on Friday, December 4, 2026, from 5 to 9 p.m., during Holiday Lights by the Lake.",
+    "Only new, unwrapped gifts are accepted; the greatest need is newborn and infant clothing and gifts for ages 13 to 15.",
+    "No parking in the park on December 4. Drop-offs run November 23 to December 18 at Town Hall and all fire stations."
+  ],
+  "whyItMatters": "The donations go to local agencies supporting youth and families in need, and the Town says the drive's biggest gaps are baby clothing and gifts for young teens.",
+  "publishedAt": "2026-11-26",
+  "eventDate": "2026-11-25",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville drive-thru toy drive Dec. 4 at Coronation Park",
+  "seoDescription": "Oakville's OPFFA drive-thru toy drive is Dec. 4, 2026, 5 to 9 p.m. at Coronation Park. New, unwrapped gifts; drop-offs at fire stations to Dec. 18.",
+  "relatedStories": [
+    "oakville-holiday-lights-by-the-lake-coronation-park-december-1-2026-to-february-15-2027",
+    "halton-police-cram-a-cruiser-toy-drive-oakville-hyde-park-gate-dundas-street-east-kerr-street-2026"
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Drive-thru toy drive at Coronation Park",
+      "detail": "5 to 9 p.m.; drive-thru only, no parking in the park that night, per the Town.",
+      "kind": "milestone",
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Last day for toy drive drop-offs",
+      "detail": "Gift cards, toys and non-perishable food are accepted from November 23 to December 18 at Town Hall, all Oakville fire stations and select recreation and culture facilities.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The drive-thru night",
+      "id": "drive-thru"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville and the Oakville Professional Firefighters Association (OPFFA) are holding their drive-thru Toy Drive at Coronation Park on Friday, December 4, 2026, from 5 to 9 p.m., the Town said on November 25. Donations will be distributed to local institutions and community agencies supporting youth and families in need."
+    },
+    {
+      "kind": "p",
+      "text": "Drivers can go through the park, see the Holiday Lights by the Lake display, drop off a gift card or toy, and wave to Santa or hand over a letter. The Town says performers and other guests will be there, including the Oakville Fire Safety team and Sparky the Fire Dog."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Town's November 25, 2026 release",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Friday, December 4, 2026, 5 to 9 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Coronation Park (drive-thru only)"
+        },
+        {
+          "label": "Accepted",
+          "value": "New, unwrapped gifts and gift cards; cash and tap-to-donate"
+        },
+        {
+          "label": "Greatest need",
+          "value": "Clothing for newborns and infants; gifts for youth aged 13 to 15"
+        },
+        {
+          "label": "Parking",
+          "value": "Not permitted at Coronation Park on December 4"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What to give",
+      "id": "what-to-give"
+    },
+    {
+      "kind": "p",
+      "text": "Only new, unwrapped gifts are accepted. The Town says that while all donations are welcome, the greatest need again this year is clothing for newborns and infants and gifts for youth aged 13 to 15. The OPFFA Toy Drive page has gift ideas for those and other age groups."
+    },
+    {
+      "kind": "section",
+      "heading": "If you cannot go on December 4",
+      "id": "drop-off"
+    },
+    {
+      "kind": "p",
+      "text": "The OPFFA is accepting gift cards, toys and non-perishable food from November 23 to December 18 at several locations, the Town says, including Town Hall, all Oakville Fire Department fire stations and select recreation and culture facilities. The release does not list which recreation facilities take part."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting into the park",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "On December 4 Coronation Park is open as a drive-thru event only, and parking is not permitted. After December 4 the park reopens to pedestrians and to drivers who want to see the holiday lights, and parking will be available, the Town says."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Give back this holiday season at the annual drive-thru toy drive",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/give-back-this-holiday-season-at-the-annual-drive-thru-toy-drive/",
+      "published": "2026-11-25",
+      "retrieved": "2026-11-26"
+    }
+  ]
+}

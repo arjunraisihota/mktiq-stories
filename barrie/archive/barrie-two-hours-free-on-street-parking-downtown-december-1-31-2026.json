@@ -1,0 +1,124 @@
+{
+  "slug": "barrie-two-hours-free-on-street-parking-downtown-december-1-31-2026",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-30"
+  },
+  "headline": "Barrie offers two hours of free on-street parking downtown from Tuesday, Dec. 1 to Dec. 31",
+  "dek": "No permit or app is needed for the December offer, but regular fees still apply in City lots and the Collier Street Parkade. Resident waterfront permits that were due to expire at the end of 2026 now run to the end of 2028.",
+  "summary": "Downtown Barrie street parking is free for two hours all December.",
+  "tldr": [
+    "From December 1 to 31, 2026, the first two hours of on-street parking in downtown Barrie are free, with no action needed.",
+    "Standard fees still apply in municipal parking lots and at the Collier Street Parkade.",
+    "Resident waterfront parking permits set to expire December 31, 2026 have been extended automatically to December 31, 2028."
+  ],
+  "whyItMatters": "Anyone shopping, eating out or running errands downtown in December can park on the street for two hours without paying, but the free time does not cover the City's lots or the parkade.",
+  "whatsNext": "The free two-hour on-street parking runs from December 1 to December 31, 2026.",
+  "publishedAt": "2026-11-30",
+  "publishedTime": "11:18",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [
+    "downtown"
+  ],
+  "relatedStories": [
+    "barrie-overnight-on-street-parking-ban-december-1-march-31-holiday-exceptions",
+    "barrie-municipal-parking-strategy-survey-open-until-december-16-pop-ups"
+  ],
+  "seoTitle": "Barrie free downtown parking: two hours, December 1 to 31",
+  "seoDescription": "Two hours of free on-street parking in downtown Barrie, December 1 to 31, 2026. City lots and the Collier Street Parkade still charge. How it works.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Two hours of free on-street parking downtown begins",
+      "detail": "Runs to December 31, 2026; on-street spaces only.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Free two-hour downtown on-street parking ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is free, and where",
+      "id": "offer"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie announced on November 30 that on-street parking in downtown Barrie will be free for two hours from December 1 to 31, 2026. The City describes the offer as an annual initiative meant to encourage residents and visitors to visit downtown shops, restaurants and services over the holidays. Drivers do not need to register or do anything to get the free time: the City says to just park."
+    },
+    {
+      "kind": "p",
+      "text": "The offer applies to on-street spaces only. The City says standard parking fees remain in effect in municipal parking lots and at the Collier Street Parkade."
+    },
+    {
+      "kind": "quote",
+      "text": "Offering two hours of free parking downtown makes it easier for residents and visitors to spend time here, supporting local entrepreneurs and keeping holiday spending right here in Barrie.",
+      "attribution": "Barrie Mayor Alex Nuttall, in the City's November 30 release"
+    },
+    {
+      "kind": "section",
+      "heading": "When downtown parking is always free",
+      "id": "always-free"
+    },
+    {
+      "kind": "facts",
+      "caption": "Downtown Barrie parking, December 2026 (City of Barrie)",
+      "rows": [
+        {
+          "label": "On-street, December 1 to 31",
+          "value": "First two hours free"
+        },
+        {
+          "label": "All downtown parking, weekdays after 5 p.m.",
+          "value": "Free"
+        },
+        {
+          "label": "All downtown parking, weekends and statutory holidays",
+          "value": "Free all day"
+        },
+        {
+          "label": "Municipal lots and the Collier Street Parkade",
+          "value": "Standard fees apply (outside the free times above)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "December 1 is also the day Barrie's overnight on-street parking restrictions begin. Under the Overnight Parking By-law, on-street parking is not permitted from 3 to 6 a.m. within the Downtown Business Improvement Area, and from 12:01 to 7 a.m. on other City streets, from December 1 through March 31, so the free daytime parking does not extend to leaving a car on a downtown street overnight."
+    },
+    {
+      "kind": "section",
+      "heading": "Waterfront parking permits extended",
+      "id": "waterfront"
+    },
+    {
+      "kind": "p",
+      "text": "The same release says resident waterfront parking permits that were set to expire on December 31, 2026 have been extended automatically, with no reapplication needed. Waterfront permits issued between 2022 and 2028 now expire on December 31, 2028. Barrie residents need the digital waterfront permit to park for free at specific waterfront areas."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Support local businesses with two hours of free on-street parking in downtown Barrie in December",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/support-local-businesses-two-hours-free-street-parking-downtown-barrie-december",
+      "published": "2026-11-30",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Overnight Parking By-law",
+      "url": "https://www.barrie.ca/government/policies-laws/laws-listing/overnight-parking-law",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

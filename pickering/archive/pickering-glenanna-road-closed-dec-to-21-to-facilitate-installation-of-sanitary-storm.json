@@ -1,0 +1,90 @@
+{
+  "slug": "pickering-glenanna-road-closed-dec-to-21-to-facilitate-installation-of-sanitary-storm",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "Glenanna Road closed Dec. 7 to 21 for to facilitate the installation of the sanitary and storm sewer.",
+  "dek": "City of Pickering says Glenanna Road between Kingston Road and the entrance of the Health Services Centre, approximately 60 metres north of The Esplanade North intersection is closed from Monday, Dec. 7 to Monday, Dec. 21.",
+  "summary": "City of Pickering says Glenanna Road between Kingston Road and the entrance of the Health Services Centre,",
+  "tldr": [
+    "Glenanna Road closed Dec. 7 to 21."
+  ],
+  "whyItMatters": "Anyone who uses Glenanna Road needs another way around until Monday, Dec. 21.",
+  "publishedAt": "2026-12-06",
+  "publishedTime": "18:20",
+  "eventDate": "2026-12-05",
+  "author": "PickeringIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Glenanna Road closed Dec. 7 to 21 for to facilitate the",
+  "seoDescription": "City of Pickering says Glenanna Road between Kingston Road and the entrance of the Health Services Centre, approximately 60 metres north of The Esplanade",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Glenanna Road closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Glenanna Road closure ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The closure is for to facilitate the installation of the sanitary and storm sewer."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The east sidewalk from the north limit of The Esplanade North to the entrance of the Health Services Centre and mall",
+        "The west sidewalk of Glenanna Road from Pickering Parkway to The Esplanade South"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Access to the Health Services Centre will be provided through a temporary gravel driveway near the south end of the closure."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Glenanna Road between Kingston Road and the entrance of the Health Services Centre, approximately 60 metres north of The Esplanade North intersection"
+        },
+        {
+          "label": "Starts",
+          "value": "Monday, Dec. 7"
+        },
+        {
+          "label": "Ends",
+          "value": "Monday, Dec. 21"
+        },
+        {
+          "label": "Reason",
+          "value": "To facilitate the installation of the sanitary and storm sewer."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Temporary Road and Sidewalk Closure - Glenanna Road",
+      "url": "https://www.pickering.ca/news/posts/notice-of-temporary-road-and-sidewalk-closure-glenanna-road/",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-05"
+    }
+  ]
+}

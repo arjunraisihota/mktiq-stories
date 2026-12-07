@@ -1,0 +1,111 @@
+{
+  "slug": "burlington-heritage-register-removals-january-2027-906-brant-2075-lakeshore-designation-committee-december-8",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Burlington heritage register: staff propose designations and removals before a Dec. 8 committee vote",
+  "dek": "Recommendations include designating 906 Brant St. and 2075 Lakeshore Rd. and a listed group of properties, then removing the remaining listed ones from the register.",
+  "summary": "Burlington committee weighs heritage designations and register removals on December 8.",
+  "tldr": [
+    "Burlington's Committee of the Whole has heritage recommendations on its agenda for Tuesday, December 8, 2026.",
+    "One would state an intention to designate a list of properties and remove the remaining listed ones from the register effective January 1, 2027, or a prescribed later date.",
+    "Separate items would state an intention to designate 906 Brant St. and 2075 Lakeshore Rd."
+  ],
+  "whyItMatters": "Owners of properties on Burlington's heritage register could see them either proposed for designation or removed from the register.",
+  "whatsNext": "The Committee of the Whole meets on Tuesday, December 8; the deadline to register to speak is noon on Friday, December 4.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "19:32",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods",
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "records": {
+    "heritage": [
+      "906-brant-st"
+    ],
+    "heritageRegister": true
+  },
+  "seoTitle": "Burlington heritage register removals: Dec. 8 vote",
+  "seoDescription": "Burlington committee considers heritage designations and register removals on Dec. 8. Register to speak by noon Friday, Dec. 4.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "time": "12:00",
+      "label": "Deadline to register to speak at the December 8 Committee of the Whole",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Burlington Committee of the Whole",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Earliest effective date of the proposed heritage register removals",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The register recommendation",
+      "id": "register"
+    },
+    {
+      "kind": "p",
+      "text": "A report titled Post-Bill 23 heritage strategy and Register removals (DGM-29-26) is on the agenda of Burlington's Committee of the Whole for Tuesday, December 8, 2026. Its recommendation, as printed on the agenda, asks the committee to:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "State an intention to designate, under section 29 of the Ontario Heritage Act, the properties listed in the report's Appendix B.",
+        "Direct staff to give notice of that intention, bring forward by-laws if no objections are received, and report back to Council on any objections.",
+        "Direct the Director of Community Planning to create a City of Burlington Heritage Inventory.",
+        "Remove the remaining properties listed under section 27 of the Act from the Municipal Heritage Register effective January 1, 2027, or a date prescribed under subsection 27(16), whichever comes later."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The agenda page does not say how many properties are in Appendix B or how many would be removed. Owners who want to know where an address stands should check the appendices attached to the agenda item, which include the list of properties and owner positions."
+    },
+    {
+      "kind": "section",
+      "heading": "906 Brant St. and 2075 Lakeshore Rd.",
+      "id": "two-properties"
+    },
+    {
+      "kind": "p",
+      "text": "Two further items, DGM-42-26 and DGM-60-26, recommend that the City state an intention to designate 906 Brant St. and 2075 Lakeshore Rd. under Part IV of the Ontario Heritage Act. Each would be followed by notice of the intention and a designation by-law if no objections are received; an objection would come back to Council, which would decide whether to withdraw the notice."
+    },
+    {
+      "kind": "p",
+      "text": "These are recommendations to a committee. The agenda records no decision."
+    },
+    {
+      "kind": "section",
+      "heading": "How to have a say",
+      "id": "delegate"
+    },
+    {
+      "kind": "p",
+      "text": "The meeting is at City Hall, 426 Brant St. To speak, the agenda says to register at burlington.ca/delegate, write to Legislative Services or phone 905-335-7777, ext. 7481, by noon the Friday before the meeting, which is Friday, December 4. People who do not wish to speak may send written comments, which are circulated to committee members."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Committee of the Whole agenda, December 8, 2026",
+      "url": "https://burlingtonpublishing.escribemeetings.com/Meeting.aspx?Id=fef05da9-9224-478e-8995-56f866db27f6&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

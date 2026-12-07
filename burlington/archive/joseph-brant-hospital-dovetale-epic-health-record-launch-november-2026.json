@@ -1,0 +1,107 @@
+{
+  "slug": "joseph-brant-hospital-dovetale-epic-health-record-launch-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Joseph Brant Hospital switches to a new digital health record shared with St. Joseph's Hamilton, and asks patients for patience",
+  "dek": "Burlington's hospital launched Dovetale, the Epic-based health information system used by St. Joseph's Healthcare Hamilton, on November 1. Some processes may take longer in the first days and weeks, it says, and patients can now use the MyDovetale portal.",
+  "summary": "Joseph Brant Hospital moved to the Dovetale health record on Nov. 1; expect some delays at first.",
+  "tldr": [
+    "Joseph Brant Hospital launched Dovetale, St. Joseph's Healthcare Hamilton's Epic digital health information system, on November 1, 2026.",
+    "The hospital says patients and visitors may see temporary delays, and some processes may take longer than usual in the first days and weeks.",
+    "Patients can use MyDovetale, a secure online portal, to view their appointments and available health information."
+  ],
+  "whyItMatters": "Anyone with a visit, test or appointment at Joseph Brant Hospital in the coming weeks may find some processes slower while staff adjust, and gains a new way to see their own appointments and records online.",
+  "publishedAt": "2026-11-05",
+  "eventDate": "2026-11-01",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-free-flu-covid-19-vaccines-fall-2026"
+  ],
+  "seoTitle": "Joseph Brant Hospital moves to Dovetale: what to expect",
+  "seoDescription": "Joseph Brant Hospital moved to the Dovetale (Epic) health record shared with St. Joseph's Hamilton on Nov. 1, 2026. Expect some delays at first.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "Joseph Brant Hospital in Burlington moved to a new digital health information system on November 1, 2026. The system, Dovetale, is the Epic-based platform already used by St. Joseph's Healthcare Hamilton, and the two hospitals now share it. The hospital calls the launch the central milestone of Project Harmony, a digital transformation it undertook in partnership with St. Joseph's."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital says a shared platform gives care teams at both hospitals more seamless access to patient information, supporting coordination and continuity of care. For staff, it says, Dovetale is meant to provide more complete and consistent patient information, improve communication between care teams and reduce reliance on paper records, with the benefits coming over time as teams adopt it."
+    },
+    {
+      "kind": "quote",
+      "text": "Going live is a significant achievement, but it is also the beginning of a period of adjustment.",
+      "attribution": "Eric Vandewall, President and CEO, Joseph Brant Hospital, November 1, 2026"
+    },
+    {
+      "kind": "section",
+      "heading": "What patients can expect",
+      "id": "patients"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Patients and visitors may experience temporary delays, and some hospital processes may take longer than usual during the first days and weeks after the launch, the hospital says.",
+        "Patients may notice changes in how their information is collected, documented and shared during their care.",
+        "Trained Super Users and help teams in high-visibility vests are circulating throughout the hospital to support staff and physicians during the switch.",
+        "Patients continue to receive care throughout the transition. The hospital asks anyone with questions or concerns about their experience to speak with a member of their care team."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Patients can also use MyDovetale, a secure online portal that lets them view their appointments and available health information from a computer, smartphone or tablet. More information about Project Harmony and the go-live period is on the hospital's website, josephbranthospital.ca."
+    },
+    {
+      "kind": "facts",
+      "caption": "Joseph Brant Hospital, from its October 14, 2026 release",
+      "rows": [
+        {
+          "label": "Physicians",
+          "value": "192"
+        },
+        {
+          "label": "Staff",
+          "value": "More than 2,000 full- and part-time"
+        },
+        {
+          "label": "Volunteers",
+          "value": "Almost 400"
+        },
+        {
+          "label": "Communities served",
+          "value": "Burlington and surrounding communities of Halton Region, Hamilton, Waterdown, Flamborough and Stoney Creek"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Joseph Brant Hospital",
+      "title": "Joseph Brant Hospital Goes Digital",
+      "url": "https://www.josephbranthospital.ca/news/article/~278-joseph-brant-hospital-goes-digital",
+      "published": "2026-11-01",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Joseph Brant Hospital",
+      "title": "Joseph Brant Hospital to launch Dovetale digital health information system on November 1",
+      "url": "https://www.josephbranthospital.ca/news/article/~276-joseph-brant-hospital-to-launch-dovetale-digital-health-information-system-on-november-1",
+      "published": "2026-10-14",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

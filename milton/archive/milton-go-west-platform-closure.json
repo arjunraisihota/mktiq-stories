@@ -1,0 +1,106 @@
+{
+  "slug": "milton-go-west-platform-closure",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Milton GO's west platform is closed for repairs until late December",
+  "dek": "GO Transit has closed the west end of the Milton GO platform for asphalt repairs and new safety features, expected to finish by late December 2026. Riders board at the east end, and not every train door will open at Milton.",
+  "summary": "Board at the east end of Milton GO; west platform repairs run to late December.",
+  "tldr": [
+    "The west end of the Milton GO platform is closed for repairs; trains board at the east end.",
+    "Not all train doors open at Milton GO, so riders heading there should board at or east of the accessibility ramp.",
+    "GO expects the work to be complete by late December 2026; it also plans to upgrade the old platform shelters and lighting."
+  ],
+  "whyItMatters": "Riders bound for Milton who board in the wrong coach may find their door does not open, and the closure is expected to last into late December.",
+  "publishedAt": "2026-10-08",
+  "eventDate": "2026-10-02",
+  "author": "MiltonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton GO west platform closed until late December",
+  "seoDescription": "GO Transit has closed the west end of the Milton GO platform for repairs until late December 2026. Board at the east end; not all train doors open at Milton.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "month",
+      "label": "West platform repairs expected complete",
+      "detail": "GO Transit expects the work to be complete by late December 2026.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "what-closed"
+    },
+    {
+      "kind": "p",
+      "text": "GO Transit has temporarily closed the west end of the platform at Milton GO station for repairs. Trains are boarding at the east end of the platform. During the closure, crews are repairing the platform asphalt and installing platform safety features. GO says the work is expected to be complete by late December 2026, and that the schedule could change because of weather or unforeseen circumstances."
+    },
+    {
+      "kind": "section",
+      "heading": "What riders need to do",
+      "id": "riders"
+    },
+    {
+      "kind": "p",
+      "text": "Not all train doors will open on arrival at Milton GO. GO Transit asks riders travelling to Milton from Union Station, or from another Milton line station, to board at the accessibility ramp or east of it. Riders already on board may need to walk through the train to a coach whose doors will open, and should listen for instructions from the Customer Service Ambassador."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Spread out along the platform and use all available doors when boarding.",
+        "Allow extra time for parking and for getting to the train.",
+        "Follow the directional signs and take care around the construction area."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "GO says a future phase will bring more improvements around the station, including upgrades to the old platform shelters and lighting. It has not published dates for that phase."
+    },
+    {
+      "kind": "section",
+      "heading": "Also changed at the station this fall",
+      "id": "bus-loop"
+    },
+    {
+      "kind": "p",
+      "text": "Separately, the Town of Milton announced that Milton Transit stops inside the Milton GO bus terminal would change with its fall service update starting September 8, to improve operations in the terminal. The notice said that from that date Routes 9A and 9B would move from Stop #2203 on the outside loop to Stop #2169 on the inside loop, Routes 2E and 2W would move the other way, and stops within the loop would get new identification numbers."
+    },
+    {
+      "kind": "p",
+      "text": "The same fall update introduced Route 31 – Fifth Line, serving the Derry Green Corporate Business Park during weekday peak periods: mornings from 5:22 a.m. to 9:20 a.m., and afternoons and evenings from 2:25 p.m. to 7:03 p.m. It also revised School Extra routes 50 to 54 for the 2026-27 school year, renumbered Route 53A as Route 55, and added a new Route 56 serving Elsie MacGill Secondary School."
+    },
+    {
+      "kind": "note",
+      "text": "Platform details are from GO Transit's Milton GO notice, last updated October 2, 2026. GO did not state when the west-platform closure began. Milton Transit details are from the Town of Milton's August 19 service notices."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "GO Transit",
+      "title": "Milton GO is Getting Upgraded",
+      "url": "https://www.gotransit.com/en/the-future-and-go/milton-go-is-getting-upgraded",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Milton Transit introduces Fifth Line route and school service updates for fall",
+      "url": "https://www.milton.ca/news/posts/milton-transit-introduces-fifth-line-route-and-school-service-updates-for-fall/",
+      "published": "2026-08-19",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Fall service changes starting Sept. 8",
+      "url": "https://www.milton.ca/news/posts/fall-service-changes-starting-sept-8/",
+      "published": "2026-08-19",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

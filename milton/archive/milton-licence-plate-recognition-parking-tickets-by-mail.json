@@ -1,0 +1,131 @@
+{
+  "slug": "milton-licence-plate-recognition-parking-tickets-by-mail",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Milton has mailed camera-issued parking tickets since March 3, 2025: how Licence Plate Recognition works",
+  "dek": "Cameras on Town by-law vehicles scan the plates of parked cars, and tickets go to the registered owner by mail with a photo. The Town announced the program on February 21, 2025 and warned that repeat offenders could get several before the first arrives.",
+  "summary": "Milton's camera-based parking enforcement began March 3, 2025; tickets arrive by mail.",
+  "tldr": [
+    "Milton's Licence Plate Recognition program started on March 3, 2025, using cameras mounted on by-law enforcement vehicles.",
+    "Tickets are mailed to the registered owner with the violation details and an image of the vehicle and plate; a $10 mail service fee applies.",
+    "To dispute a ticket, a review must be requested within 30 days of the date it was issued."
+  ],
+  "whyItMatters": "A driver ticketed this way finds out days later by mail rather than from a slip on the windshield, so someone who parks illegally several days in a row can receive several tickets before learning of the first.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2025-02-21",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton licence plate recognition: parking tickets by mail",
+  "seoDescription": "Milton has issued camera-based parking tickets by mail since March 3, 2025. How Licence Plate Recognition works, what a ticket shows and how to dispute it.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "On February 21, 2025, the Town of Milton announced that it would launch a Licence Plate Recognition program on March 3, 2025. The system uses cameras mounted on Milton by-law vehicles to capture images of vehicles that are parked or stopped in violation of the Town's parking by-laws. According to the release, the system issues tickets automatically, and each is mailed to the vehicle's registered owner."
+    },
+    {
+      "kind": "p",
+      "text": "The program is still in use. The Town's Licence Plate Recognition page, read on November 9, 2026, describes it as technology that scans the plates of parked vehicles and checks them against parking regulations, and says a ticket \"may be issued and mailed\" when a violation is identified."
+    },
+    {
+      "kind": "section",
+      "heading": "What a mailed ticket contains",
+      "id": "ticket"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Details of the parking violation.",
+        "An image of the vehicle and its licence plate.",
+        "Instructions for paying or disputing the ticket."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town's page says a $10 standard mail service fee applies to these tickets under the User Fees By-law."
+    },
+    {
+      "kind": "section",
+      "heading": "The catch: tickets can stack up",
+      "id": "delay"
+    },
+    {
+      "kind": "p",
+      "text": "The Town was direct about the main difference from a ticket left on a windshield. Because of the delay between an infraction and the mail arriving, its release said, people who park in violation of the by-laws on consecutive days \"may receive multiple tickets before being notified of the original infraction.\""
+    },
+    {
+      "kind": "section",
+      "heading": "Where enforcement is concentrated",
+      "id": "where"
+    },
+    {
+      "kind": "p",
+      "text": "The 2025 release said the program would prioritize school zones, community safety zones and the overnight on-street parking restrictions. The Town's page lists the same priorities today: school and community safety zones, and overnight on-street parking compliance."
+    },
+    {
+      "kind": "section",
+      "heading": "Paying or disputing a ticket",
+      "id": "dispute"
+    },
+    {
+      "kind": "facts",
+      "caption": "If a ticket or penalty notice arrives by mail (Town of Milton)",
+      "rows": [
+        {
+          "label": "Pay online",
+          "value": "Through the Town of Milton's website"
+        },
+        {
+          "label": "Pay in person",
+          "value": "Town Hall, 150 Mary Street, during business hours"
+        },
+        {
+          "label": "Dispute",
+          "value": "Submit a review request within 30 days of the date the ticket was issued, following the instructions on the ticket"
+        },
+        {
+          "label": "If you do nothing",
+          "value": "You waive your right to a review and the penalty remains payable, with possible additional fees"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Privacy",
+      "id": "privacy"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's page says images of people and of unrelated vehicles are blurred where possible, that recorded data is used only for enforcement, and that the information is managed under the Town's policies. It does not say how long images are kept. The Town has not published how many of its vehicles carry the cameras or how many tickets the system has issued."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Town of Milton launches Licence Plate Recognition program",
+      "url": "https://www.milton.ca/news/posts/town-of-milton-launches-licence-plate-recognition-program/",
+      "published": "2025-02-21",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Licence Plate Recognition",
+      "url": "https://www.milton.ca/parking-transportation/parking/licence-plate-recognition/",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-school-parking-enforcement-traffic-safety-plan",
+    "milton-winter-storm-parking-rules-park-lots-extended-exceptions",
+    "milton-bylaw-enforcement-weekend-staffing"
+  ]
+}

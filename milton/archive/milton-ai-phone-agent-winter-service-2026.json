@@ -1,0 +1,118 @@
+{
+  "slug": "milton-ai-phone-agent-winter-service-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Milton's AI phone agent, launched January 23, 2026, supported 435 calls to Town Operations in its first snowstorm",
+  "dek": "The Town said the voice assistant, built with Spare AI as a pilot, resolved nearly half of the calls it received during the January 24 and 25, 2026 snowfall without staff. It is now listed as a round-the-clock service.",
+  "summary": "Milton's AI phone agent, launched January 23, 2026, supported 435 calls to Operations during its first storm.",
+  "tldr": [
+    "The Town deployed a phone-based AI agent on January 23, 2026, the day before a major snowfall, to answer questions about winter operations.",
+    "During the storm it supported 435 incoming calls to the Operations team, resolved nearly half without staff and handled 297 minutes of call time.",
+    "As of November 9, 2026 the Town lists the assistant as available 24 hours a day for Operations and after-hours inquiries."
+  ],
+  "whyItMatters": "A resident who phones the Town about an unplowed street or a blocked driveway this winter may be answered first by software, and the first storm showed both what it handled and what residents most wanted to know.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-01-23",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton's AI phone agent for snow calls: first results",
+  "seoDescription": "Milton launched an AI phone agent on Jan. 23, 2026. In the Jan. 24-25 snowstorm it supported 435 calls to Operations and resolved nearly half itself.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town launched",
+      "id": "launch"
+    },
+    {
+      "kind": "p",
+      "text": "On January 23, 2026, the Town of Milton began answering calls about winter operations with a phone-based artificial intelligence agent. The Town announced it on February 9, 2026, after the agent's first test: the snowfall of January 24 and 25, which the Town classed as a significant weather event. It described the agent as a pilot project developed with Spare AI."
+    },
+    {
+      "kind": "p",
+      "text": "According to the Town, the agent gave callers verified information on how snow operations work, parking options and restrictions, waste collection, the status of recreation programs, and facility closures and hours. The stated aim was to give residents answers during a service disruption while leaving staff free for complex and urgent calls."
+    },
+    {
+      "kind": "section",
+      "heading": "What it handled in the first storm",
+      "id": "results"
+    },
+    {
+      "kind": "facts",
+      "caption": "The AI agent during the January 24 and 25, 2026 weather event, as reported by the Town of Milton",
+      "rows": [
+        {
+          "label": "Calls supported",
+          "value": "435 incoming calls to the Operations team"
+        },
+        {
+          "label": "Resolved without staff",
+          "value": "Nearly half"
+        },
+        {
+          "label": "Call time handled",
+          "value": "297 minutes"
+        },
+        {
+          "label": "Most common subject",
+          "value": "Snow clearing on residential roads"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town also reported what the calls revealed. There was a steep rise in early-morning calls when schools reopened. Many calls about windrows, the ridge of snow a plow leaves across a driveway, came from people who identified themselves as seniors unable to clear it, and the agent gave them information about the Town's windrow removal program. Once the weather event was over, calls shifted to potholes and road maintenance."
+    },
+    {
+      "kind": "p",
+      "text": "The release gives no figure for how many callers asked for a person, how long people waited, or how the agent's answers were checked, and it does not say what the pilot cost. Those numbers have not appeared in the Town documents read for this story."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The pilot has become a listed service. As of November 9, 2026, the Town's Digital Transformation and Customer Experience page describes Spare AI Voice for the Operations team and after-hours support: an AI-powered call assistant that answers general inquiries, helps residents report operational and maintenance issues, and collects information to help staff decide where to send crews, 24 hours a day, seven days a week. The page does not limit it to winter."
+    },
+    {
+      "kind": "p",
+      "text": "The Town's Winter Maintenance page gives the Operations number as 905-878-7252, extension 2500, with office hours of 8 a.m. to 4 p.m. It asks residents to wait a full 24 hours after a storm ends before reporting a road that has not been cleared, and warns that clearing takes longer than that during significant weather events."
+    },
+    {
+      "kind": "p",
+      "text": "For the questions the agent fielded most in January, MiltonIQ's guides to snow-clearing priorities, winter parking rules and the windrow removal program set out the Town's current rules for the 2026–27 season."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Town launches AI agent to support winter service updates",
+      "url": "https://www.milton.ca/news/posts/town-launches-ai-agent-to-support-winter-service-updates/",
+      "published": "2026-02-09",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Digital Transformation and Customer Experience",
+      "url": "https://www.milton.ca/business-development/digital-transformation-and-customer-experience/",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Winter Maintenance",
+      "url": "https://www.milton.ca/safety-emergencies/winter-maintenance/",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-snow-clearing-priorities-sidewalk-rules-2026-27",
+    "milton-winter-storm-parking-rules-park-lots-extended-exceptions",
+    "milton-windrow-removal-program-2026-registration"
+  ]
+}

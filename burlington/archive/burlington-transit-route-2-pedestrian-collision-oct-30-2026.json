@@ -1,0 +1,103 @@
+{
+  "slug": "burlington-transit-route-2-pedestrian-collision-oct-30-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-12"
+  },
+  "headline": "Burlington Transit Route 2 bus was in a collision with a pedestrian on Oct. 30; Transit is reviewing",
+  "dek": "A Burlington Transit bus on Route 2 was involved in a collision with a pedestrian near Cavendish Drive and Coventry Way on October 30, the City says. The pedestrian was taken to hospital, and Burlington Transit says it is reviewing the circumstances.",
+  "summary": "A Burlington Transit Route 2 bus was in a collision with a pedestrian on Oct. 30; the person went to hospital.",
+  "tldr": [
+    "A Burlington Transit bus on Route 2 was involved in a collision with a pedestrian near Cavendish Drive and Coventry Way at about 8:53 a.m. on October 30, the City says.",
+    "The pedestrian was taken to hospital; the release does not state a condition, and emergency services attended the scene.",
+    "Burlington Transit says it is reviewing the circumstances; the City issued the release on October 30 and had posted no update as of November 12."
+  ],
+  "whyItMatters": "Route 2 is one of Burlington Transit's core routes, and the City's release is the only official account of what happened and what the transit agency is doing in response.",
+  "publishedAt": "2026-11-12",
+  "eventDate": "2026-10-30",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-pedestrian-dies-mainway-walkers-line-collision-october-2026"
+  ],
+  "seoTitle": "Burlington Transit Route 2 bus in collision with pedestrian",
+  "seoDescription": "A Burlington Transit bus on Route 2 was in a collision with a pedestrian near Cavendish Dr. and Coventry Way on Oct. 30, 2026; Transit is reviewing.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City says",
+      "id": "what-the-city-says"
+    },
+    {
+      "kind": "p",
+      "text": "A Burlington Transit bus operating on Route 2 was involved in a collision with a pedestrian at approximately 8:53 a.m. on Thursday, October 30, 2026, near Cavendish Drive and Coventry Way, according to a media release from the City of Burlington."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the pedestrian was taken to hospital. The release does not describe the person's condition. Emergency services attended the scene, and Burlington Transit says it is reviewing the circumstances of the incident. The City directs media inquiries to its Communications office."
+    },
+    {
+      "kind": "quote",
+      "text": "operating on Route 2 was involved in a collision with a pedestrian",
+      "attribution": "City of Burlington media release, Oct. 30, 2026"
+    },
+    {
+      "kind": "facts",
+      "caption": "Burlington Transit incident on Route 2, as stated by the City",
+      "rows": [
+        {
+          "label": "When",
+          "value": "About 8:53 a.m., Thursday, October 30, 2026"
+        },
+        {
+          "label": "Where",
+          "value": "Near Cavendish Drive and Coventry Way"
+        },
+        {
+          "label": "Route",
+          "value": "Burlington Transit Route 2"
+        },
+        {
+          "label": "Pedestrian",
+          "value": "Taken to hospital; the release does not state a condition"
+        },
+        {
+          "label": "Response",
+          "value": "Emergency services attended; Burlington Transit is reviewing the circumstances"
+        },
+        {
+          "label": "Media inquiries",
+          "value": "City of Burlington Communications"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where this stands",
+      "id": "where-this-stands"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington issued its release on October 30, 2026, the day of the incident. As of November 12, the City had not posted a further update, and a check for a follow-up release found none. Burlington Transit said at the time that it was reviewing the circumstances; the release did not say when that review would conclude or what it would examine."
+    },
+    {
+      "kind": "note",
+      "text": "This account uses the City's own wording. No one involved is named, no cause or fault is stated, and the City's release is the only source. Any further detail would come from the City of Burlington."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington Transit incident on Route 2",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-transit-incident-on-route-2/",
+      "published": "2026-10-30",
+      "retrieved": "2026-11-12"
+    }
+  ]
+}

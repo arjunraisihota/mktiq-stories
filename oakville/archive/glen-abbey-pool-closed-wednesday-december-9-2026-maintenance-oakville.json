@@ -1,0 +1,81 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-12-03"
+  },
+  "slug": "glen-abbey-pool-closed-wednesday-december-9-2026-maintenance-oakville",
+  "headline": "Glen Abbey pool in Oakville closed Wednesday, Dec. 9, 6 a.m. to 4 p.m., for maintenance",
+  "dek": "All aquatic programs scheduled during the closure are cancelled while the Town works on the pool's dehumidification system and changeroom showers.",
+  "summary": "Glen Abbey pool closes 6 a.m. to 4 p.m. on Wednesday, December 9.",
+  "tldr": [
+    "Glen Abbey pool is closed on Wednesday, December 9, 2026, from 6 a.m. to 4 p.m.",
+    "The Town says the work is on the pool's dehumidification system and changeroom showers.",
+    "All aquatic programs scheduled in that window are cancelled; the Town points swimmers to its Swimming page for other locations."
+  ],
+  "whyItMatters": "Swimmers and families booked into programs at Glen Abbey that Wednesday lose their session and will need another pool.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "15:31",
+  "eventDate": "2026-12-03",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "facility": "glen-abbey-community-centre",
+        "label": "Glen Abbey Community Centre, 1415 Third Line"
+      }
+    ]
+  },
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "glen-abbey"
+  ],
+  "seoTitle": "Glen Abbey pool closed Dec. 9 in Oakville",
+  "seoDescription": "Oakville's Glen Abbey pool is closed Wednesday, December 9, 2026, 6 a.m. to 4 p.m., for maintenance. Aquatic programs in that window are cancelled.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Glen Abbey pool closed, 6 a.m. to 4 p.m.",
+      "calendarLabel": "Glen Abbey pool closed for maintenance",
+      "kind": "milestone"
+    }
+  ],
+  "whatsNext": "The Town's notice gives the closure as Wednesday, December 9, from 6 a.m. to 4 p.m.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed, and when",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says Glen Abbey pool will be closed on Wednesday, December 9, 2026, from 6 a.m. to 4 p.m. The closure is to allow maintenance work on the pool's dehumidification system and changeroom showers."
+    },
+    {
+      "kind": "p",
+      "text": "According to the Town's notice, all aquatic programs scheduled during that time are cancelled. The notice does not say whether registered participants will be credited or rebooked."
+    },
+    {
+      "kind": "section",
+      "heading": "Where else to swim",
+      "id": "alternatives"
+    },
+    {
+      "kind": "p",
+      "text": "The Town directs swimmers to its Swimming page for swim times at other locations. The notice does not list specific replacement sessions."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Glen Abbey pool closed on December 9, 2026 for maintenance",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/glen-abbey-pool-closed-on-december-9-2026-for-maintenance/",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

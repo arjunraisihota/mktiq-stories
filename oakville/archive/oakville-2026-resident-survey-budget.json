@@ -1,0 +1,125 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "oakville-2026-resident-survey-budget",
+  "headline": "What Oakville residents told the Town they want from the 2027 budget",
+  "dek": "A Nanos Research survey presented to Council ranks public safety, taxes and infrastructure as residents' top priorities, finds broad support for core services — and shows most residents don't follow the budget at all.",
+  "summary": "A Nanos survey puts public safety, taxes and roads atop residents' 2027 budget priorities.",
+  "tldr": [
+    "A Nanos Research survey presented to Council ranks public safety (88%), managing taxes (84%) and repairing roads (81%) as residents' top 2027 budget priorities.",
+    "It finds broad support for core services but shows most residents don't follow the budget closely."
+  ],
+  "whyItMatters": "The survey feeds directly into how Council sets the 2027 budget and what it chooses to fund.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-09-28",
+  "socialType": "signal",
+  "socialStat": "88%",
+  "socialHeadline": "Public safety tops Oakville's budget list",
+  "socialCategory": "Civic Data",
+  "socialDek": "In a Town survey, 88% of residents called public safety a top 2027 budget priority — ahead of taxes (84%) and roads (81%).",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville's 2026 resident survey, by the numbers",
+  "seoDescription": "A Nanos survey for Oakville's 2027 budget ranks public safety (88%), taxes (84%) and roads (81%) highest; about 70% of residents don't follow the budget.",
+  "keyDates": [
+    {
+      "date": "2026-09-28",
+      "precision": "day",
+      "label": "Survey results go to Council",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the survey is",
+      "id": "what-the-survey-is"
+    },
+    {
+      "kind": "p",
+      "text": "The 2026 Town of Oakville Resident Survey, conducted by Nanos Research using a random dual-frame telephone method that reached residents on both landline and cellular numbers, went to Council on September 28 as a staff memo tied to direction for the 2027 budget."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents put first",
+      "id": "priorities"
+    },
+    {
+      "kind": "p",
+      "text": "The survey found strong, broadly consistent support for core municipal services, with public safety and fiscal discipline at the top across demographic groups. The shares of residents rating each area important:"
+    },
+    {
+      "kind": "facts",
+      "caption": "Residents rating each priority important",
+      "rows": [
+        {
+          "label": "Public safety",
+          "value": "88%"
+        },
+        {
+          "label": "Managing taxes",
+          "value": "84%"
+        },
+        {
+          "label": "Repairing roads and infrastructure",
+          "value": "81%"
+        },
+        {
+          "label": "Controlling municipal expenses",
+          "value": "79%"
+        },
+        {
+          "label": "Upkeeping community facilities",
+          "value": "78%"
+        },
+        {
+          "label": "Social services and public health",
+          "value": "77%"
+        },
+        {
+          "label": "Traffic management",
+          "value": "74%"
+        },
+        {
+          "label": "Affordable housing",
+          "value": "68%"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Housing and growth",
+      "id": "housing-and-growth"
+    },
+    {
+      "kind": "p",
+      "text": "Affordable housing was called important by 68 per cent of residents, with higher importance among younger residents. Views on growth were more divided, though a majority — 52.5 per cent — said they support or somewhat support housing density near GO Transit stations."
+    },
+    {
+      "kind": "section",
+      "heading": "Few residents follow the budget",
+      "id": "budget-awareness"
+    },
+    {
+      "kind": "p",
+      "text": "About 70 per cent of respondents said they do not follow the Town's budget process at all, a gap most pronounced among residents aged 18 to 34. Staff frame this as a reason to strengthen budget engagement, and present the survey as one input — alongside Council's priorities, legislative obligations and long-term financial plans — into the 2027 budget."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Office of the Mayor and Council — 2026 Town of Oakville Resident Survey and Budget Direction",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=Agenda&lang=English&Item=74&Tab=attachments",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "hamilton-urban-tree-renewal-downtown-king-william-bay-york-2027-james-stuart-wilson-2028",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-23"
+  },
+  "headline": "Downtown Hamilton street tree renewal planned for King William, Bay and York in 2027, then James, Stuart and Wilson in 2028",
+  "dek": "A new City of Hamilton programme page lists construction in 2027 and 2028 to repair growing conditions for existing street trees and plant new ones with more soil on six downtown streets.",
+  "summary": "City lists 2027 and 2028 downtown street tree renewal on six streets, from King William to James.",
+  "tldr": [
+    "In 2027, the City plans tree renewal construction on King William Street, Bay Street South and North, and York Boulevard downtown.",
+    "In 2028, the work moves to James Street from the GO terminal to Charlton Avenue East, Stuart Street and Wilson Street.",
+    "The work repairs growing conditions for existing trees and plants new ones with enhanced soil volume; the page gives no months, budget or closure details."
+  ],
+  "whyItMatters": "The programme names the downtown blocks that will see construction in 2027 and 2028, though the City has not yet said when in each year or what closures it will need.",
+  "publishedAt": "2026-11-23",
+  "eventDate": "2026-11-05",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Downtown Hamilton street tree renewal: 2027 and 2028 streets",
+  "seoDescription": "Hamilton's Urban Tree Renewal Program lists King William, Bay and York for 2027 and James, Stuart and Wilson for 2028, to repair and replant downtown street trees.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Urban Tree Renewal construction year on King William Street, Bay Street and York Boulevard (2027)",
+      "detail": "The City gives the year only.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2028-01-01",
+      "precision": "month",
+      "label": "Urban Tree Renewal construction year on James Street, Stuart Street and Wilson Street (2028)",
+      "detail": "The City gives the year only.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The streets and the years",
+      "id": "streets"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton has posted an Urban Tree Renewal Program page that names six downtown streets for tree work over the next two construction years. The City says construction will include repairs to existing tree growing conditions and new tree planting with enhanced soil volume. The page appeared in the City's feed of newly published pages on November 5, 2026, and was last modified November 6."
+    },
+    {
+      "kind": "facts",
+      "caption": "Planned projects, as the City lists them",
+      "rows": [
+        {
+          "label": "2027",
+          "value": "King William Street, James Street North to Ferguson Avenue North; Bay Street South and North, City Hall to Cannon Street West; York Boulevard, Hess Street North to James Street North"
+        },
+        {
+          "label": "2028",
+          "value": "James Street, GO Terminal / Liuna Station to Charlton Avenue East; Stuart Street, MacNab Street North to Bay Street North; Wilson Street, James Street North to John Street North"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The page does not say in which months the work will happen, how many trees will be planted or replaced, what the programme costs, or whether lanes, parking or sidewalks will be closed while it is under way. It does not mention a Council decision. It names a senior project manager in policy and preservation as the contact."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the City says it is needed",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Urban trees face many stressors and can be some of the most challenging to grow, the City says, so it is providing more suitable growing conditions for new trees and for existing trees that are struggling, by improving soil conditions and expanding growing space. It says trees reduce heat exposure and temperatures, manage rainwater and make streets more inviting, and that a greener downtown with tree-lined streets can help attract visitors and support local shops and restaurants."
+    },
+    {
+      "kind": "p",
+      "text": "The programme page links to the City's Urban Forest Strategy, which the City describes as a plan to guide the protection, care and planting of trees and forests on public and private land in the urban area, and to help meet the urban forestry goals in the Urban Hamilton Official Plan."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Urban Tree Renewal Program",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/streets-sidewalks/urban-tree-renewal-program",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Urban Forest Strategy",
+      "url": "https://www.hamilton.ca/home-neighbourhood/environmental-stewardship/environmental-plans-strategies/urban-forest-strategy",
+      "retrieved": "2026-11-23"
+    }
+  ]
+}

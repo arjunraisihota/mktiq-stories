@@ -1,0 +1,97 @@
+{
+  "slug": "burlington-traffic-bylaw-55-2026-stop-signs-right-on-red",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "No right on red at Regency Court and Prospect Street: Burlington's latest traffic by-law changes",
+  "dek": "An amendment Burlington Council passed on September 29 bans right turns on red from Regency Court at Prospect Street, adds stop controls at North Shore Boulevard East and Lemonville Road intersections, and moves streets off Spruce Avenue from yield to stop.",
+  "summary": "By-law 55-2026: no right on red at Regency Ct. and new stop controls on several streets.",
+  "tldr": [
+    "Right turns on a red signal are now prohibited all day for northbound and southbound Regency Court at Prospect Street.",
+    "Stop signs for southbound Eagle Drive and Glenwood Avenue at North Shore Boulevard East, and for Lemonville Road at Hidden Valley Road, are added to the by-law.",
+    "The by-law took effect on September 29, 2026, the day Council passed it."
+  ],
+  "whyItMatters": "Changes to the traffic by-law are what make a turn ban or a stop sign enforceable for drivers on these streets.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-29",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-council-sept-29-2026-highlights"
+  ],
+  "seoTitle": "Burlington By-law 55-2026: no right on red, new stop signs",
+  "seoDescription": "Burlington By-law 55-2026 bans right on red from Regency Ct. at Prospect St. and adds stop controls on North Shore Blvd. E., Lemonville Rd. and Penn Dr.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council passed",
+      "id": "what-passed"
+    },
+    {
+      "kind": "p",
+      "text": "At its September 29 meeting, Burlington City Council enacted By-law 55-2026, which amends the City's traffic by-law, By-law 86-2007. The minutes record that it passed with the other by-laws on the agenda, 7 to 0, and the by-law states that it came into force the day it was passed. It was added to the agenda as an addendum item, and BurlingtonIQ did not find a separate City announcement about it."
+    },
+    {
+      "kind": "section",
+      "heading": "Turn restriction",
+      "id": "turn-restriction"
+    },
+    {
+      "kind": "p",
+      "text": "The by-law adds Regency Court at Prospect Street to the list of prohibited turns: no right turn on a red signal, all day, for both northbound and southbound traffic on Regency Court."
+    },
+    {
+      "kind": "section",
+      "heading": "Stop signs added to the by-law",
+      "id": "stop-signs"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Eagle Drive at North Shore Boulevard East: southbound Eagle Drive.",
+        "Glenwood Avenue at North Shore Boulevard East: southbound Glenwood Avenue.",
+        "Edgewater Crescent at North Shore Boulevard East: northbound Edgewater Crescent, re-listed under the corrected street name.",
+        "Lemonville Road at Hidden Valley Road: eastbound and westbound Lemonville Road."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Streets near Spruce Avenue",
+      "id": "spruce-area"
+    },
+    {
+      "kind": "p",
+      "text": "Three connected streets off Spruce Avenue move to stop control in the by-law's schedules. Penn Drive, from Spruce Avenue to its western end, moves from the yield-controlled through-highway schedule to the stop-controlled one. Malvern Road, from Spruce Avenue to its southern end, and Walden Drive, between Malvern and Penn Drive, are added as stop-controlled through highways, and the yield sign listed for westbound Walden Drive at Malvern Road is removed."
+    },
+    {
+      "kind": "p",
+      "text": "The by-law also rewrites the entries for North Shore Boulevard, splitting them into North Shore Boulevard East and West segments between LaSalle Park Road, Glenwood Avenue, Eagle Drive, Edgewater Crescent, King Road and Indian Road, and rewrites the entries for Fairwood Place West, near LaSalle Park Road and Hendrie Avenue."
+    },
+    {
+      "kind": "note",
+      "text": "The by-law text sets out which intersections carry each control. It does not say whether the signs are newly installed or are existing signs being formally added to the by-law, and the City has not published a staff report explaining the changes. This story will be updated if the City provides one."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "City of Burlington By-law 55-2026: A by-law to amend By-law 86-2007, as amended, being a by-law for the regulation of traffic",
+      "url": "https://burlingtonpublishing.escribemeetings.com/filestream.ashx?DocumentId=99245",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Regular Meeting of Council - September 29, 2026 (Minutes)",
+      "url": "https://burlingtonpublishing.escribemeetings.com/Meeting.aspx?Id=11d55d41-ddf4-4e1d-aeaa-37230b0ba305&Agenda=PostMinutes&lang=English",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "caledon-recreation-subsidy-program-250-per-person-a-year",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Caledon's new Recreation Subsidy Program gives eligible residents $250 a year toward Town programs, memberships and drop-ins",
+  "dek": "The Town of Caledon's new Recreation Subsidy Program credits eligible residents with $250 per person a year for Town recreation. Low-income households and people on Ontario Works or ODSP can apply; approval can take six weeks.",
+  "summary": "Eligible residents can get a $250-a-year credit for Town recreation; apply about six weeks ahead.",
+  "tldr": [
+    "Approved applicants get $250 per eligible person per year, credited to their Town recreation account.",
+    "Residents qualify with household income within the Low Income Cut-Off limits, or by being enrolled in Ontario Works or ODSP.",
+    "Applications take up to six weeks; credits must be used by registering before December 31 of the approved year."
+  ],
+  "whyItMatters": "Applications can take up to six weeks to process, so the Town encourages residents to apply well before they plan to register for a program.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-10-29",
+  "author": "CaledonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Caledon Recreation Subsidy: $250 a year, how to apply",
+  "seoDescription": "Caledon's Recreation Subsidy Program gives eligible residents $250 a person a year for Town recreation. Who qualifies, the documents needed and when to apply.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the program pays",
+      "id": "what-it-pays"
+    },
+    {
+      "kind": "p",
+      "text": "On October 29, 2026, the Town of Caledon announced a new Recreation Subsidy Program to help eligible residents with the cost of recreation. Its program page says approved applicants receive $250 per eligible individual per year, applied directly to their recreation account for eligible Town recreation programs, memberships and drop-in activities."
+    },
+    {
+      "kind": "facts",
+      "caption": "Recreation Subsidy Program, as the Town describes it",
+      "rows": [
+        {
+          "label": "Credit",
+          "value": "$250 per eligible individual per year"
+        },
+        {
+          "label": "Use",
+          "value": "Eligible Town recreation programs, memberships and drop-in activities"
+        },
+        {
+          "label": "Processing time",
+          "value": "Typically within six weeks of a complete application"
+        },
+        {
+          "label": "Credit expires",
+          "value": "December 31 of the approved subsidy year; no carry-forward"
+        },
+        {
+          "label": "Apply",
+          "value": "Online, or in person with staff help at any Town recreation centre"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who qualifies",
+      "id": "who-qualifies"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Be a resident of the Town of Caledon.",
+        "Have total household income within the Low Income Cut-Off (LICO) limits, or be enrolled in Ontario Works or the Ontario Disability Support Program.",
+        "Provide documents verifying residency, family composition and financial eligibility, such as a CRA Notice of Assessment, a GST/HST credit notice, a Canada Child Benefit notice, an Ontario Works or ODSP statement, or a Caledon Community Services verification letter, depending on the household."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Timing",
+      "id": "timing"
+    },
+    {
+      "kind": "p",
+      "text": "The Town encourages applicants to apply at least six weeks before they plan to register. What counts is the registration date, not the program's start date: a credit can pay for a program that starts next year if the registration is made before December 31 of the approved year, but next year's credit cannot be used before January 1."
+    },
+    {
+      "kind": "p",
+      "text": "Credits cannot be transferred or exchanged for cash. If an eligible program is cancelled or the participant withdraws, any refund goes back to the account as a subsidy credit under the Town's cancellation policy."
+    },
+    {
+      "kind": "note",
+      "text": "Recreation centre staff can help submit an application but cannot approve or deny it; the Town's Recreation Subsidy team reviews each one. The Town's page does not publish the LICO dollar limits it applies."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Caledon",
+      "title": "New program helps make recreation more accessible for Caledon residents",
+      "url": "https://www.caledon.ca/en/news/new-program-helps-make-recreation-more-accessible-for-caledon-residents",
+      "published": "2026-10-29",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Town of Caledon",
+      "title": "Subsidy and fee assistance",
+      "url": "https://www.caledon.ca/en/living-here/recreation-subsidy",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

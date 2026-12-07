@@ -1,0 +1,112 @@
+{
+  "slug": "mississauga-50-high-street-east-port-credit-11-storey-96-unit-rental-building-permit",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Port Credit: permit issued for an 11-storey, 96-unit rental building at 50 High Street East",
+  "dek": "The City's record shows a foundation-to-roof permit issued November 23 with a stated construction value of $23.6 million, less than three weeks after the site plan approval date of November 5.",
+  "summary": "Foundation-to-roof permit issued for 96 rental units at 50 High St. E.",
+  "tldr": [
+    "A partial, foundation-to-roof permit for an 11-storey rental apartment building at 50 High Street East was issued on November 23.",
+    "The permit lists 96 residential units and an estimated construction value of $23,577,364.",
+    "City layers show the rezoning approved on January 28, 2026, and the site plan approved on November 5, 2026."
+  ],
+  "whyItMatters": "Neighbours near High Street East, north of Lakeshore Road, now have an issued permit for new construction on the site, which is for a rental apartment building with 96 units in Port Credit.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "12:01",
+  "eventDate": "2026-11-23",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "development": [
+      "50-high-st-e"
+    ]
+  },
+  "seoTitle": "50 High St. E, Port Credit: 11-storey rental permit issued",
+  "seoDescription": "Mississauga issued a foundation-to-roof permit on Nov. 23 for an 11-storey, 96-unit rental building at 50 High Street East in Port Credit.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the permit covers",
+      "id": "permit"
+    },
+    {
+      "kind": "p",
+      "text": "A new rental apartment building in Port Credit has moved from planning approvals to a building permit. The City of Mississauga's issued-permits record shows permit BP 3NEW 26-1839 FTR, issued on November 23, 2026, for 50 High Street East. Its description reads as a partial permit, foundation to roof, for a new 11-storey rental apartment building with a basement."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the City's permit record",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "50 High Street East, Ward 1"
+        },
+        {
+          "label": "Issued",
+          "value": "Monday, November 23, 2026"
+        },
+        {
+          "label": "Scope",
+          "value": "Partial permit, foundation to roof, new building"
+        },
+        {
+          "label": "Storeys",
+          "value": "11"
+        },
+        {
+          "label": "Residential units",
+          "value": "96"
+        },
+        {
+          "label": "Estimated construction value",
+          "value": "$23,577,364"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How the file got here",
+      "id": "approvals"
+    },
+    {
+      "kind": "p",
+      "text": "The City's rezoning layer places the site north of Lakeshore Road and east of Elizabeth Street, in the Port Credit area. File OZ 25/19, to permit a residential apartment building with 96 units, is listed with an application date of September 5, 2025, and an approval date of January 28, 2026. The matching site plan file, SP 26/6 W1, is listed with an application date of January 26, 2026, and an approval date of November 5, 2026, and is now marked approved."
+    },
+    {
+      "kind": "p",
+      "text": "A building permit is permission to build. It is not proof that work has started, and it is not a completion or occupancy date. This one is described as partial, covering foundation to roof."
+    },
+    {
+      "kind": "note",
+      "text": "The records cited here do not state a construction start date, a completion date, rents, unit sizes or parking."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Issued Building Permits: BP 3NEW 26-1839 FTR (City of Mississauga open data)",
+      "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO%3D%27BP%203NEW%2026-1839%20FTR%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-23"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Rezoning Applications layer: file OZ 25/19 (City of Mississauga open data)",
+      "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Rezoning_Applications/FeatureServer/0",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Site Plan Applications layer: file SP 26/6 W1 (City of Mississauga open data)",
+      "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Site_Plan_Applications/FeatureServer/0",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "hamilton-general-hospital-parking-garage-reopens-november-13-st-joes-charlton-entrances",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Hamilton General's Victoria Avenue parking garage reopens November 13, and St. Joe's Charlton campus changes entrances to November 17",
+  "dek": "Hamilton General's Victoria Avenue North garage, closed since June 22, reopens November 13, the last day of the shuttle from Ron Joyce Children's Health Centre. At St. Joe's Charlton, after-hours visitors use the Mary Grace entrance until November 17.",
+  "summary": "Hamilton General's garage reopens November 13; St. Joe's Charlton changes entrances to November 17.",
+  "tldr": [
+    "Hamilton General Hospital's Victoria Avenue North parking garage, closed since June 22, reopens November 13, Hamilton Health Sciences says; the free shuttle from Ron Joyce Children's Health Centre runs for the last time that day.",
+    "At St. Joseph's Charlton campus, a hallway closure for construction to improve emergency psychiatric services runs November 3 to 17; the emergency department entrance stays open 24/7.",
+    "After 9 p.m., St. Joe's Charlton visitors and after-hours patients must use the Mary Grace main entrance off Charlton Avenue and buzz for entry."
+  ],
+  "whyItMatters": "Patients and visitors heading to either hospital in the next two weeks may need a different car park or entrance than usual, and should allow extra time.",
+  "publishedAt": "2026-11-05",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Hamilton General garage reopens Nov. 13; St. Joe's entrances",
+  "seoDescription": "Hamilton General's Victoria Ave. N. parking garage reopens Nov. 13 and the shuttle ends. St. Joe's Charlton campus entrance changes run to Nov. 17.",
+  "keyDates": [
+    {
+      "date": "2026-11-13",
+      "precision": "day",
+      "label": "Hamilton General Hospital's Victoria Avenue North parking garage reopens",
+      "detail": "Last day of the free shuttle from Ron Joyce Children's Health Centre.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-17",
+      "precision": "day",
+      "label": "St. Joseph's Charlton campus temporary access changes end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Hamilton General Hospital",
+      "id": "hamilton-general"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Health Sciences says the parking garage at Hamilton General Hospital, entered off Victoria Avenue North behind the hospital, reopens on November 13, 2026. It has been closed since June 22. During the closure, HHS has asked patients and visitors to park at the Ron Joyce Children's Health Centre lot, entered from Wellington Street North or Barton Street East, and has run a free patient and visitor shuttle from there to the hospital's McMaster entrance on Copeland Avenue, Monday to Friday from 7:30 a.m. to 8 p.m. The last day of the shuttle is November 13."
+    },
+    {
+      "kind": "facts",
+      "caption": "Hamilton General Hospital parking, from the HHS parking page as of November 5, 2026",
+      "rows": [
+        {
+          "label": "Rates",
+          "value": "$4.50 for each 30 minutes or less, $24 daily maximum; the first 15 minutes are free"
+        },
+        {
+          "label": "Accessible parking in the garage",
+          "value": "Levels B and F"
+        },
+        {
+          "label": "Parking office during the closure",
+          "value": "293 Wellington Street, suite 101A; 905-521-2100 ext. 44061; Monday to Friday, 8 a.m. to 4 p.m."
+        },
+        {
+          "label": "Other lot",
+          "value": "Regional Rehabilitation Centre pay-and-display lot, entered off Birge Street"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The parking page says the office normally sits on Level A of the Victoria Avenue garage, next to the exit, but it does not say when it moves back from Wellington Street. A lost ticket is charged the daily maximum, HHS says."
+    },
+    {
+      "kind": "section",
+      "heading": "St. Joseph's Charlton campus",
+      "id": "st-joes-charlton"
+    },
+    {
+      "kind": "p",
+      "text": "St. Joseph's Healthcare Hamilton says that from November 3 to 17, patients and visitors at its Charlton campus may need to use different entrances and routes because a hallway is temporarily closed while construction is under way to improve emergency psychiatric services. The usual public route between the emergency department entrance and the main hospital is unavailable during the closure."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The emergency department entrance stays open 24/7 for people who need emergency care.",
+        "Visitors arriving after 9 p.m. and patients with after-hours appointments must use the Mary Grace main entrance off Charlton Avenue and buzz for entry.",
+        "Anyone who needs the Luke wing elevators should enter through the Mary Grace main entrance.",
+        "Patients returning to the emergency department from the main hospital can use an intercom at the Luke hallway doors, with signs posted."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Both hospitals ask visitors to allow extra time. St. Joe's says questions about a visit should go to the patient's care team; HHS parking questions go to the parking office."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Health Sciences",
+      "title": "Parking: Hamilton General Hospital",
+      "url": "https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/hamilton-general-hospital/parking/",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "St. Joseph's Healthcare Hamilton",
+      "title": "Charlton campus: Temporary changes to hospital access from November 3–17",
+      "url": "https://www.stjoes.ca/our-stories/news/~2653-charlton-campus-temporary-changes-to-hospital-access-from-november-3-17-",
+      "retrieved": "2026-11-05"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-fall-respiratory-vaccines-2026",
+    "hamilton-general-hospital-emergency-department-expansion-groundbreaking-25-million"
+  ]
+}

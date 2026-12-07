@@ -1,0 +1,165 @@
+{
+  "slug": "milton-neighbourhood-rinks-volunteers-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Applications to run Milton's volunteer neighbourhood rinks have closed; sites are confirmed November 18 to 20",
+  "dek": "The Town of Milton's call for teams of at least six adults to build and run free outdoor ice rinks in pre-approved neighbourhood parks for 2026–27 closed November 8. The Town reviews applications this week and expects rinks to open in January.",
+  "summary": "Milton's neighbourhood rink applications have closed; rinks are expected to open in January, weather permitting.",
+  "tldr": [
+    "Applications from groups of six or more adults closed Sunday, November 8; the Town reviews them November 9 to 13 and contacts teams and confirms sites November 18 to 20.",
+    "The Town supplies boards, the first water fill, signage, a picnic table and up to $500 per rink; volunteers flood and clear it daily.",
+    "Rinks are expected to open in January and February 2027, weather permitting, and close in March."
+  ],
+  "whyItMatters": "The program relies on teams of neighbours to build and run each free rink, so which parks get a rink this winter depends on the applications the Town received by November 8.",
+  "publishedAt": "2026-10-09",
+  "updatedAt": "2026-11-09",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton neighbourhood rink applications have closed",
+  "seoDescription": "Applications to build and run Milton's free volunteer neighbourhood outdoor rinks for 2026–27 closed November 8. Sites are confirmed November 18 to 20.",
+  "keyDates": [
+    {
+      "date": "2026-11-08",
+      "precision": "day",
+      "label": "Neighbourhood rink volunteer applications close",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-18",
+      "precision": "week-of",
+      "label": "Volunteer teams contacted and rink sites confirmed",
+      "detail": "November 18 to 20, 2026, per the Town's schedule.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Volunteer training: policies and procedures",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Neighbourhood rinks open, weather permitting",
+      "detail": "The Town expects rinks to open in January and February 2027 and close in March 2027.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Update, November 9: The application period has ended. The Town's Neighbourhood Outdoor Ice Rinks page now says applications for the 2026–27 season are closed. Its published schedule is unchanged: staff review applications from November 9 to 13, contact volunteer teams and confirm rink sites from November 18 to 20, and train volunteers in December, with rinks expected to open in January and February 2027, weather permitting."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town asked for",
+      "id": "asking"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton is inviting residents to volunteer to build, maintain and operate an outdoor ice rink in their neighbourhood for the 2026–27 winter. Applications opened on Friday, October 9 and close on Sunday, November 8. The program, which began in the winter of 2022–23 and is entering its fifth season, depends on volunteer teams; the rinks are free for everyone to use and are not supervised or operated by Town staff."
+    },
+    {
+      "kind": "p",
+      "text": "A team must include at least six adults, over 18 and from different households, who live in the surrounding area and commit to maintaining the rink all winter, with one person named as the primary contact. Rinks go in pre-approved parks. New and returning volunteers are encouraged to apply through the online form on the Town's Neighbourhood Outdoor Ice Rinks page."
+    },
+    {
+      "kind": "section",
+      "heading": "Who does what",
+      "id": "who-does-what"
+    },
+    {
+      "kind": "facts",
+      "caption": "Responsibilities, from the Town of Milton's program page",
+      "rows": [
+        {
+          "label": "The Town provides",
+          "value": "Perimeter boards (about 32 by 64 feet), the initial water fill, rink rules and open/closed signs, a picnic table, liability insurance where the agreement is upheld, training, and up to $500 per rink for maintenance costs"
+        },
+        {
+          "label": "Volunteers provide",
+          "value": "Daily maintenance, flooding and supervision; a daily rink record; shovels and maintenance equipment; water for flooding; litter clean-up; an open emergency access route"
+        },
+        {
+          "label": "Rink hours",
+          "value": "Dawn to dusk, or until 10 p.m. where Town or pre-approved lighting is available"
+        },
+        {
+          "label": "Cost to skaters",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The season's schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "stages",
+      "caption": "2026–27 neighbourhood rink timeline, as published by the Town",
+      "steps": [
+        {
+          "label": "Applications open",
+          "detail": "October 9, 2026",
+          "state": "done"
+        },
+        {
+          "label": "Applications close",
+          "detail": "November 8, 2026",
+          "state": "done"
+        },
+        {
+          "label": "Applications reviewed",
+          "detail": "November 9 to 13, 2026",
+          "state": "now"
+        },
+        {
+          "label": "Teams contacted and sites confirmed",
+          "detail": "November 18 to 20, 2026",
+          "state": "next"
+        },
+        {
+          "label": "Volunteer training",
+          "detail": "Policies and procedures December 8; ice making and maintenance December 14 to 18, 2026",
+          "state": "next"
+        },
+        {
+          "label": "Rinks open",
+          "detail": "January to February 2027, weather dependent; rinks close in March 2027",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Outdoor rinks depend on the weather, and the Town says long stretches above zero may force closures, which it posts on its social media channels. Rink problems can be reported through the Town's online operations form."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Volunteer applications to maintain and operate neighbourhood rinks open Oct. 9",
+      "url": "https://www.milton.ca/news/posts/volunteer-applications-to-maintain-and-operate-neighbourhood-rinks-open-oct-9/",
+      "published": "2026-10-08",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Neighbourhood Outdoor Ice Rinks",
+      "url": "https://www.milton.ca/explore-play/parks-trails/neighbourhood-outdoor-ice-rinks/",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-boards-committees-applications-2026"
+  ]
+}

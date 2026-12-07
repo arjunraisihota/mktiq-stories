@@ -1,0 +1,115 @@
+{
+  "slug": "london-council-committees-december-7-8-9-2026-agendas-adelaide-street-north-expropriation-transit-review-audit",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "London committees meet December 7, 8 and 9: Adelaide Street North expropriation, LTC review, internal audit",
+  "dek": "Posted agendas list contract awards and an expropriation on Monday, a downtown plan and a transit review on Tuesday, and an internal audit update on Wednesday.",
+  "summary": "Three London committees meet December 7 to 9; agenda headings listed.",
+  "tldr": [
+    "Infrastructure and Corporate Services meets Monday, December 7, at 1 p.m.; Strategic Priorities and Policy meets Tuesday, December 8, at 1 p.m.; Audit meets Wednesday, December 9, at noon.",
+    "Monday's agenda includes an expropriation report for the Adelaide Street North corridor from Kipps Lane to Oxford Street.",
+    "Tuesday's includes a London Transit route planning and rapid transit operational readiness review."
+  ],
+  "whyItMatters": "The agendas show which City decisions are coming to committee this week, including road, transit, downtown and audit items.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "author": "LondonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London committee meetings Dec. 7 to 9: agenda items",
+  "seoDescription": "London's Infrastructure and Corporate Services, Strategic Priorities and Policy, and Audit committees meet December 7, 8 and 9. What each agenda lists.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Infrastructure and Corporate Services Committee",
+      "detail": "1 p.m., Council Chambers",
+      "kind": "meeting",
+      "time": "13:00"
+    },
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Strategic Priorities and Policy Committee",
+      "detail": "1 p.m., Council Chambers",
+      "kind": "meeting",
+      "time": "13:00"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Audit Committee",
+      "detail": "Noon, Council Chambers",
+      "kind": "meeting",
+      "time": "12:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Monday, December 7: Infrastructure and Corporate Services Committee",
+      "id": "icsc"
+    },
+    {
+      "kind": "p",
+      "text": "The committee's first meeting is posted for Monday, December 7, 2026, from 1 p.m. to 2 p.m. in Council Chambers, with Councillor S. Lewis as chair. After the election of a vice chair, for which the agenda lists submissions from Mayor J. Morgan and Deputy Mayor S. Lewis, its consent agenda lists contract awards for the EnviroDepot operation and management program (RFP 2026-203) and the leaf and yard material management program (LT-2026-338), red light camera vendor contract extensions, and renewals of climate action memoranda of understanding with the London Chamber of Commerce and the University of Western Ontario."
+    },
+    {
+      "kind": "p",
+      "text": "Also on the consent agenda are the 2027 authorization for temporary borrowing, two accounts-receivable write-offs (miscellaneous and Provincial Offences Act), the bi-annual procurement report and an expropriation of lands for Adelaide Street North corridor improvements from Kipps Lane to Oxford Street. One item is listed for direction: Improving Construction, submitted by Mayor J. Morgan. The agenda also lists two closed-session matters, one on a land acquisition and one on litigation about a claim for compensation following the expropriation of property at 1152 Dundas Street at the Ontario Land Tribunal."
+    },
+    {
+      "kind": "section",
+      "heading": "Tuesday, December 8: Strategic Priorities and Policy Committee",
+      "id": "sppc"
+    },
+    {
+      "kind": "p",
+      "text": "The committee's second meeting is posted for Tuesday, December 8, from 1 p.m. to 2 p.m. in Council Chambers, chaired by Councillor C. Rahman. Its consent items are amendments to the Diversity, Race Relations and Inclusivity Awards policy, the 2026 Resident Satisfaction Survey, appointments to the London Downtown Business Association and Downtown Reimagined: City of London Downtown Plan, Implementation Plan. Scheduled items are an overview of City-funded economic development partners, with delegations from the chief executive officers of TechAlliance and the London Economic Development Corporation and from the executive director of the Small Business Centre, London."
+    },
+    {
+      "kind": "p",
+      "text": "The one item for direction is London Transit Route Planning, Route Review and Rapid Transit Operational Readiness Review."
+    },
+    {
+      "kind": "section",
+      "heading": "Wednesday, December 9: Audit Committee",
+      "id": "audit"
+    },
+    {
+      "kind": "p",
+      "text": "The Audit Committee's first meeting is posted for Wednesday, December 9, from noon to 1 p.m. in Council Chambers, chaired by Councillor S. Lehman. It lists an Audit Committee overview and an education presentation by MNP on roles and responsibilities, then a summary update from internal audit, the internal audit follow-up activities dashboard and a continuous improvement audit, all by MNP."
+    },
+    {
+      "kind": "note",
+      "text": "This story reports what the posted agendas list. The staff reports and submissions attached to each agenda are not summarized here, and the agendas say to check the City's website for additional meeting details. No vote is predicted."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Agenda: Infrastructure and Corporate Services Committee, December 7, 2026",
+      "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=a52852d4-3db1-4a97-86c6-f6484e7a5c17&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of London",
+      "title": "Agenda: Strategic Priorities and Policy Committee, December 8, 2026",
+      "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=ee1ea05b-862e-41ca-b5a1-4d7707a7e166&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of London",
+      "title": "Agenda: Audit Committee, December 9, 2026",
+      "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=19ca40c7-248b-4f5d-b42b-ffe22c136eb0&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

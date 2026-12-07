@@ -1,0 +1,98 @@
+{
+  "slug": "aurora-curbside-yard-waste-pickup-ends-first-week-of-december-christmas-trees-january-12-to-15-2027",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora curbside yard waste pickup ends after the first week of December; Christmas trees go out Jan. 12 to 15",
+  "dek": "The Town extended fall yard waste collection for falling leaves. After it ends, leaves go to a York Region waste depot; trees are collected on the regular day from Jan. 12 to 15, 2027.",
+  "summary": "Aurora's extended yard waste pickup wraps up this week; Christmas tree dates are set.",
+  "tldr": [
+    "The Town extended curbside yard waste collection through the first week of December; check the collection calendar for your exact date.",
+    "Afterwards, leftover yard waste can go to a York Region waste depot; Aurora's Bloomington Yard Waste Depot charges a $10 minimum for up to one cubic yard.",
+    "Christmas tree collection is January 12 to 15, 2027, on your regular day, with trees at the curb by 7 a.m."
+  ],
+  "whyItMatters": "Anyone with leaves still on the lawn has days, not weeks, to get them to the curb, and the Town spells out which containers and bundles are collected.",
+  "whatsNext": "Christmas tree collection runs January 12 to 15, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora yard waste pickup ends; Christmas tree dates",
+  "seoDescription": "Aurora's extended curbside yard waste pickup ends after the first week of December 2026. Rules, depot fees and Christmas tree pickup Jan. 12 to 15.",
+  "keyDates": [
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Christmas tree collection begins in Aurora",
+      "detail": "Collected on your regular day from January 12 to 15, 2027; trees at the curb by 7 a.m.",
+      "kind": "milestone",
+      "time": "07:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Final yard waste pickup",
+      "id": "final"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora says it extended curbside yard waste collection through to the first week of December to give residents extra time to gather leaves that are still falling. Yard waste is collected with recycling every second week, so the Town directs residents to its collection calendar for exact dates. Place yard waste at the curb on your regular collection day, and by 7 a.m. (6 a.m. on Yonge Street and Industrial Parkway), but not before 5 p.m. the night before."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Use paper yard waste bags or a rigid open-top container with sturdy handles. A rigid container needs the free yellow Yard Waste sticker, available by calling 905-727-1375.",
+        "Bundle branches with twine: each branch no larger than 10 cm (4 inches) across, bundles no heavier than 22 kg (50 lbs) and no longer than 1.2 m (4 feet).",
+        "Each bag or container can weigh up to 22 kg (50 lbs). Pumpkins, corn stalks and straw can go out with yard waste.",
+        "Grass clippings, kitchen scraps, rocks, dirt, sod, tree stumps, flower pots and trays, invasive species plants, treated wood and animal droppings are not part of the program."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "After the pickup ends",
+      "id": "after"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says leftover yard waste can be taken to a York Region waste depot. At the Bloomington Yard Waste Depot, it says, a minimum charge of $10 applies to residents bringing up to one cubic yard (up to nine paper bags), and residential loads above one cubic yard are $65 per tonne. For garbage, yard waste and green bin collection questions, the Town points residents to its contractor, GFL, at 1-866-421-5625."
+    },
+    {
+      "kind": "section",
+      "heading": "Christmas tree collection",
+      "id": "trees"
+    },
+    {
+      "kind": "p",
+      "text": "Christmas tree collection is January 12 to 15, 2027. Trees are picked up on your scheduled collection day and should be at the curb by 7 a.m. Remove decorations, tree skirts and plastic tree bags first, and keep trees to 1.8 m (6 feet) or shorter. The Town notes that crews will not dig through snow or climb a snowbank to retrieve a tree."
+    },
+    {
+      "kind": "note",
+      "text": "The Town's Collection Information page still carries older wording that gives tree collection as January 12 to 16, 2026. The Town's main Garbage, Recycling and Composting page gives January 12 to 15, 2027, which is what this story uses."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Yard Waste",
+      "url": "https://www.aurora.ca/town-services/garbage-recycling-and-composting/yard-waste/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Garbage, Recycling and Composting",
+      "url": "https://www.aurora.ca/town-services/garbage-recycling-and-composting/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Collection Information",
+      "url": "https://www.aurora.ca/home-and-property/garbage-recycling-and-composting/collection-information/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

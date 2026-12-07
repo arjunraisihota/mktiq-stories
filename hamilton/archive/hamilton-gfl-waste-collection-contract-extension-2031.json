@@ -1,0 +1,120 @@
+{
+  "slug": "hamilton-gfl-waste-collection-contract-extension-2031",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton to negotiate extending GFL's garbage and green bin collection contract to as late as March 2031",
+  "dek": "Council voted 13 to 2 on September 9 to direct staff to negotiate, without a competitive process, an extension of the contract under which GFL Environmental collects garbage, green bins, bulk items and yard waste for about half of Hamilton.",
+  "summary": "Council backs talks to extend GFL's half-city waste collection contract from 2029 to as late as 2031.",
+  "tldr": [
+    "Council directed staff to negotiate extending Contract C11-55-19 with GFL Environmental Inc. to no later than March 30, 2031.",
+    "The contract, which started April 1, 2021, now runs to April 1, 2029, including its one renewal option.",
+    "Staff will report back on the negotiated terms, including costs, before anything is final."
+  ],
+  "whyItMatters": "The contract covers weekly garbage, green bin, bulk and yard waste pickup for about half the city, and the extension would push the next full procurement to a later Council term.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-09",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton to negotiate GFL waste contract extension",
+  "seoDescription": "Hamilton Council directed staff to negotiate extending GFL's waste collection contract, now ending April 2029, to as late as March 30, 2031.",
+  "keyDates": [
+    {
+      "date": "2029-04-01",
+      "precision": "day",
+      "label": "Current GFL waste collection contract scheduled to expire",
+      "detail": "Contract C11-55-19 expires April 1, 2029, including its one-year option, unless an extension is negotiated and approved.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The decision",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "At its September 9, 2026, meeting, Hamilton City Council approved a Public Works Committee recommendation directing City staff to enter negotiations with GFL Environmental Inc. to extend Contract C11-55-19, Waste Collection Services, for a term not to exceed March 30, 2031. The item was voted on separately and carried 13 to 2, according to the Council minutes."
+    },
+    {
+      "kind": "p",
+      "text": "The negotiations are to take place under the City's Procurement Policy #11 for non-competitive procurement. Council also authorized the General Manager of Public Works to sign the resulting agreement and directed staff to report back to a future Public Works Committee meeting with the outcome, including financial and operational impacts."
+    },
+    {
+      "kind": "facts",
+      "caption": "From staff Report PW26077 (August 31, 2026)",
+      "rows": [
+        {
+          "label": "Contractor",
+          "value": "GFL Environmental Inc."
+        },
+        {
+          "label": "Contract start",
+          "value": "April 1, 2021"
+        },
+        {
+          "label": "Current end date",
+          "value": "April 1, 2029, including one optional one-year extension"
+        },
+        {
+          "label": "Proposed outer limit",
+          "value": "March 30, 2031"
+        },
+        {
+          "label": "Services",
+          "value": "Weekly garbage, bulk, green bin and yard waste collection for about half the city; city-wide front-end bin garbage and blue box collection from non-eligible sources"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why staff recommended it",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Staff said the province's transfer of the Blue Box program to producers is still being monitored, and that tendering a new long-term contract before its effects are understood could mean decisions based on incomplete information. A longer timeline would also let staff evaluate service options from the 2026–2050 Solid Waste Management Master Plan so the next term of Council can set service levels before the next procurement."
+    },
+    {
+      "kind": "p",
+      "text": "The report argued an extension may keep the current contract's pricing, subject to negotiation, and avoid risk premiums bidders might add during regulatory uncertainty. It noted a new contractor would need at least a year to buy equipment, and that new collection vehicles would cost much more than letting the current contractor keep using its fleet."
+    },
+    {
+      "kind": "section",
+      "heading": "The alternative",
+      "id": "alternative"
+    },
+    {
+      "kind": "p",
+      "text": "Council could have kept the April 1, 2029, expiry and started procuring a new contract on the existing timeline, which staff estimated would begin in the second quarter of 2027. Staff said that would leave less flexibility and could bring higher operating costs sooner."
+    },
+    {
+      "kind": "note",
+      "text": "The report says approving negotiations has no financial implications on its own; any contract changes, including costs, are to come back to committee for Council's consideration."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "City Council Minutes 26-017, September 9, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510399",
+      "published": "2026-09-09",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "PW26077 – Contract C11-55-19 – Waste Collections Services, Contract Extension Negotiation",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=504759",
+      "published": "2026-08-31",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

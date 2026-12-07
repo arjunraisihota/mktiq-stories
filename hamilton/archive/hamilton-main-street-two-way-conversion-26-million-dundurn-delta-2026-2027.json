@@ -1,0 +1,117 @@
+{
+  "slug": "hamilton-main-street-two-way-conversion-26-million-dundurn-delta-2026-2027",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Main Street's two-way conversion from Dundurn to the Delta has a $26.2-million budget, with construction planned from late 2026 through 2027",
+  "dek": "Hamilton told Council in June 2026 that the Main Street renewal, which converts the street to two-way traffic from Dundurn Street to the Delta and adds bike lanes from Victoria to Sherman, was headed to tender with a $26.2-million budget.",
+  "summary": "Main Street goes two-way from Dundurn to the Delta in a $26.2-million rebuild through 2027.",
+  "tldr": [
+    "The project resurfaces Main Street from Dundurn Street to the Delta, converts it to two-way traffic and rebuilds every curb ramp to accessibility standards.",
+    "Separated bike lanes are planned between Victoria and Sherman avenues, and on-street parking with tree-planted curb extensions east of Sherman.",
+    "The City's project page, updated in October 2026, says construction is planned to begin in late 2026 and continue through 2027."
+  ],
+  "whyItMatters": "Main Street is one of the lower city's busiest corridors, and the conversion changes how drivers, cyclists, pedestrians and HSR riders use it for years to come.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-06-05",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Main Street two-way conversion: $26.2M, Dundurn to the Delta",
+  "seoDescription": "Hamilton's Main Street renewal: two-way traffic from Dundurn St to the Delta, protected bike lanes, a $26.2M budget and construction late 2026 to 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City reported",
+      "id": "update"
+    },
+    {
+      "kind": "p",
+      "text": "In a communication update to Council dated June 5, 2026, Hamilton's Engineering Services director set out the status of the Main Street Renewal and Redesign Project, which carries out Council's May 2022 direction to convert Main Street from one-way to two-way traffic as part of safety improvements on downtown arterial roads. Detailed design was complete and the project was moving to a two-stage tender, starting with pre-qualification of bidders. Staff expected the formal tender to begin in early July for a September 2026 construction start, with all work finished by the end of 2027."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Full road resurfacing from Dundurn Street to King Street East at the Delta.",
+        "Rebuilding all curb ramps at intersections to Accessibility for Ontarians with Disabilities Act standards.",
+        "Curb extensions and greening east of Sherman Avenue and at other locations.",
+        "Enhanced cycling facilities between Victoria Avenue and Sherman Avenue.",
+        "New traffic signals and street lighting, and conversion of the roadway to two-way traffic."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How each section will look",
+      "id": "design"
+    },
+    {
+      "kind": "p",
+      "text": "From Dundurn Street to Victoria Avenue, staff said, the street will generally have three eastbound lanes and one westbound lane as far as Bay Street, then two through lanes eastbound with one westbound lane and turn lanes to Victoria. The design removes the slip-off right turn from Main onto Dundurn Street South, adds buffers along both curbs and places median islands at Catherine, Ferguson and Wellington streets, with new signals and crossings at Strathcona Avenue and Ferguson Avenue, according to the project page. Staff said this section offers similar capacity to the three-lane layout in place since 2022."
+    },
+    {
+      "kind": "p",
+      "text": "From Victoria Avenue to Sherman Avenue, Main Street will have two eastbound lanes, one westbound lane and turn lanes, with cycle lanes in each direction separated by curbs and flex posts and protected-intersection designs at Victoria and Sherman. Staff said the bike lanes do not reduce the number of traffic lanes. From Sherman Avenue to the Delta, the north curb lane, now closed to through traffic by temporary concrete barriers, becomes permanent on-street parking with curb extensions and tree planting, and the rail crossing at Gage Avenue is improved."
+    },
+    {
+      "kind": "facts",
+      "caption": "Project budget, from the June 5, 2026 update",
+      "rows": [
+        {
+          "label": "Resurfacing and sidewalk repairs",
+          "value": "About $10 million"
+        },
+        {
+          "label": "Corridor improvements (accessibility, curb extensions, line painting)",
+          "value": "$3.4 million"
+        },
+        {
+          "label": "Traffic signals, permanent and temporary",
+          "value": "$8.4 million"
+        },
+        {
+          "label": "Protected intersection, railway signal, contingency and inflation",
+          "value": "$4.4 million"
+        },
+        {
+          "label": "Total",
+          "value": "$26.2 million, approved in the 2025 budget and affirmed in 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The City's project StoryMap at hamilton.ca/mainstreetcorridor, last updated October 2, 2026 when HamiltonIQ checked it on November 11, says construction is planned to begin in late 2026 and continue through 2027, coordinated with other infrastructure work in the lower city. That is later than the September start the June update anticipated. The page notes that watermain lining between Dundurn Street and Victoria Avenue, which began in late March, is under way ahead of the redesign and may bring lane restrictions and night work. HamiltonIQ found no published contract award or construction start date as of November 11."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Communication Update: Main Street Project Updates (ENG2603)",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-06/comm-update-Main-Street-Project-Updates-%28ENG2603%29.pdf",
+      "published": "2026-06-05",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Main Street Renewal and Redesign",
+      "url": "https://www.hamilton.ca/mainstreetcorridor",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-150-million-roads-2026-resurfacing-main-street-two-way-nebo-road",
+    "hamilton-main-ottawa-intersection-closure",
+    "hamilton-lrt-route-stops-timeline"
+  ]
+}

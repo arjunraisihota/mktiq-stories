@@ -1,0 +1,130 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-09"
+  },
+  "slug": "oakville-ward-1-southeast-campus-of-parks-study-2026",
+  "headline": "Oakville opens a survey for a 'Campus of Parks' study of Ward 1's lakeside southeast, running to November 27",
+  "dek": "The Town wants to plan the community parks, parkettes, trails and open spaces south of the QEW between Bronte Road and Third Line as one connected network. A resident survey is open from November 9 to 27, the first of three rounds of public input.",
+  "summary": "Oakville opens a Nov. 9 to 27 survey for a Campus of Parks study of Ward 1's lakeside southeast.",
+  "tldr": [
+    "A survey on the area's parks, trails and open spaces is open from November 9 to 27, 2026.",
+    "The study covers everything south of the QEW to Lake Ontario, between Bronte Road and Third Line, in Ward 1.",
+    "Two public meetings are tentatively planned for early 2027, and any changes would go through the capital budget."
+  ],
+  "whyItMatters": "It is residents' earliest say on how the Town invests in the parks, trails and open spaces across Ward 1's lakeside southeast.",
+  "publishedAt": "2026-11-09",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "bronte"
+  ],
+  "seoTitle": "Oakville 'Campus of Parks' survey: Ward 1, to Nov 27",
+  "seoDescription": "Oakville opened a survey, open November 9 to 27, 2026, for a Campus of Parks study of parks, trails and open spaces in Ward 1's lakeside southeast.",
+  "keyDates": [
+    {
+      "date": "2026-11-27",
+      "precision": "day",
+      "label": "Ward 1 Southeast Campus of Parks survey closes",
+      "event": "ward-1-southeast-campus-of-parks-survey-2026",
+      "detail": "The Town's online survey on the area's parks, trails and open spaces closes.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has started a Ward 1 Southeast Campus of Parks Study and opened a public survey to go with it. In a November 9 release, the Town says the study will look at the community parks, neighbourhood parks, parkettes, trails and open spaces in the area as one connected network, a \"campus of parks,\" rather than as separate sites, and asks residents and park users to weigh in before it drafts a long-term vision."
+    },
+    {
+      "kind": "p",
+      "text": "The study area is the part of Ward 1 south of the QEW down to Lake Ontario, between Bronte Road and Third Line. The Town's project page sets out the same boundary and links a map; it does not list the individual parks, but the lands take in the lakeside green space on the east side of the Bronte area."
+    },
+    {
+      "kind": "section",
+      "heading": "The study area and phases",
+      "id": "area"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ward 1 Southeast Campus of Parks Study (Town of Oakville; timelines are tentative)",
+      "rows": [
+        {
+          "label": "Area",
+          "value": "South of the QEW to Lake Ontario, between Bronte Road and Third Line, in Ward 1"
+        },
+        {
+          "label": "What it covers",
+          "value": "Community parks, neighbourhood parks, parkettes, trails and open spaces, treated as one connected network"
+        },
+        {
+          "label": "Phase 1 (now)",
+          "value": "Public survey, November 9 to 27, 2026, online through the Town's project page"
+        },
+        {
+          "label": "Phase 2",
+          "value": "A public meeting and community feedback period, tentatively January or February 2027"
+        },
+        {
+          "label": "Phase 3",
+          "value": "A public meeting to present study findings and draft recommendations, tentatively March or April 2027"
+        },
+        {
+          "label": "Phase 4",
+          "value": "Implementation of any recommendations, subject to approval through the capital budget process"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "p",
+      "text": "The survey asks how people use the parks, what they value most and what changes would make the spaces more welcoming and accessible. It is open until November 27, 2026, through the Ward 1 Southeast Campus of Parks Study page on oakville.ca. The Town says it will post details of later engagement opportunities once they are confirmed."
+    },
+    {
+      "kind": "section",
+      "heading": "What it means",
+      "id": "means"
+    },
+    {
+      "kind": "p",
+      "text": "Nothing is decided yet. The Town frames this as the start of a long-term vision for the area's green space, and its own materials stress that the phase dates are tentative and that acting on any recommendation would have to compete for money through the capital budget. For now the practical step is the survey: it is the first point at which residents can shape what the study weighs."
+    },
+    {
+      "kind": "note",
+      "text": "The study area, survey dates and phases are from the Town of Oakville's November 9, 2026 release and its Ward 1 Southeast Campus of Parks Study page, both read November 9, 2026. The Town names no specific public-meeting dates yet; check the project page for updates."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "'Campus of Parks' study to help shape future of local green space in Oakville's Ward 1 southeast area",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/campus-of-parks-study-to-help-shape-future-of-local-green-space-in-oakvilles-ward-1-southeast-area/",
+      "published": "2026-11-09",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Ward 1 Southeast Campus of Parks Study (oakville.ca project page)",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/park-planning-projects/ward-1-southeast-campus-of-parks-study/",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "lake-ontario-shoreline-hazard-mapping-open-house-oakville-november-17-2026",
+    "worthington-park-playground-consultation-2026",
+    "riverstone-park-preferred-design"
+  ]
+}

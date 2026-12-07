@@ -1,0 +1,123 @@
+{
+  "slug": "brampton-winter-2027-recreation-registration-december-7-14-march-break-camps",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Brampton winter 2027 recreation registration opens December 7; swim and skate lessons December 14",
+  "dek": "Brampton residents can register for most winter 2027 recreation programs, sports leagues and March Break camps from 7 a.m. on Monday, December 7. Learn to Swim and Learn to Skate open a week later. Non-residents register from December 29.",
+  "summary": "Resident registration opens Dec. 7 at 7 a.m.; Learn to Swim and Learn to Skate on Dec. 14.",
+  "tldr": [
+    "Residents: most winter programs, Brampton Sports Leagues and March Break camps open for registration Monday, December 7 at 7 a.m.; Learn to Swim and Learn to Skate on Monday, December 14 at 7 a.m.",
+    "The winter session runs January 4 to March 28, 2027; March Break camps run March 15 to 19, 2027.",
+    "Non-residents can register from December 29 at 6 a.m. (swim and skate lessons from January 4)."
+  ],
+  "whyItMatters": "Popular swim and skate classes often fill quickly, so the opening hour on each registration day matters for families.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-24",
+  "author": "BramptonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton winter 2027 recreation registration: Dec. 7 and 14",
+  "seoDescription": "Brampton winter 2027 recreation and March Break camp registration opens December 7 at 7 a.m.; Learn to Swim and Learn to Skate open December 14.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "time": "07:00",
+      "label": "Brampton winter 2027 program registration opens (residents)",
+      "detail": "Most winter programs, Brampton Sports Leagues and March Break camps.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "time": "07:00",
+      "label": "Learn to Swim and Learn to Skate registration opens (residents)",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-29",
+      "precision": "day",
+      "time": "06:00",
+      "label": "Non-resident registration opens for most winter programs",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Key dates",
+      "id": "key-dates"
+    },
+    {
+      "kind": "p",
+      "text": "In a service update on November 24, 2026, the City of Brampton said all of its winter 2027 recreation programs can now be viewed online, and set out when registration opens. The dates differ for residents and non-residents, and swimming and skating lessons open a week after everything else."
+    },
+    {
+      "kind": "facts",
+      "caption": "Winter 2027 registration and program dates, as listed by the City",
+      "rows": [
+        {
+          "label": "Residents: most programs, sports leagues, March Break camps",
+          "value": "Monday, December 7, 2026, 7 a.m."
+        },
+        {
+          "label": "Residents: Learn to Swim and Learn to Skate",
+          "value": "Monday, December 14, 2026, 7 a.m."
+        },
+        {
+          "label": "Non-residents: most programs and March Break camps",
+          "value": "December 29, 2026, 6 a.m."
+        },
+        {
+          "label": "Non-residents: Learn to Swim and Learn to Skate",
+          "value": "January 4, 2027, 6 a.m."
+        },
+        {
+          "label": "Winter session",
+          "value": "Monday, January 4 to Sunday, March 28, 2027"
+        },
+        {
+          "label": "March Break camps",
+          "value": "Monday, March 15 to Friday, March 19, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "March Break camps",
+      "id": "march-break"
+    },
+    {
+      "kind": "p",
+      "text": "The City says it is partnering with The Superfan Nav Bhatia Foundation on THE BIG BREAK, a free basketball camp at the Brampton Soccer Centre from March 15 to 19, 2027, for 100 youth from families facing financial barriers. Registration details for that camp are to be posted later at brampton.ca/registerforprograms."
+    },
+    {
+      "kind": "p",
+      "text": "The Brampton Steelheads will again take over the City's March Break camps that week, for campers aged 4 to 14, with themes including science and technology, LEGO engineering, gymnastics and cheerleading, an inclusive camp, cooking, skating lessons and soccer. The City says these camps include a game ticket, popcorn, transportation, a free T-shirt and themed activities."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Programs can be browsed now, and registered for from the dates above, at brampton.ca/registerforprograms.",
+        "Learn to Swim and Learn to Skate open a week after other programs for residents, and on January 4, 2027 for non-residents."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The City's update gives the non-resident dates as \"Monday, December 29\" and \"Sunday, January 4\"; December 29, 2026 is a Tuesday and January 4, 2027 a Monday, so the days of the week are left out above. The update does not give fees or how many spaces each program has."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Registration for Brampton's winter 2027 recreation programs and March Break camps opens December",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Service-and-Information-Update.aspx/697",
+      "published": "2026-11-24",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

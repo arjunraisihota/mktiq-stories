@@ -1,0 +1,87 @@
+{
+  "slug": "milton-major-gas-leak-bartleman-terrace-evacuations-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-03"
+  },
+  "headline": "Major gas leak on Bartleman Terrace forces Milton evacuations; transit buses shelter residents",
+  "dek": "Halton Police, Milton Fire, Milton Hydro and Enbridge responded to a major gas leak inside a home near Regional Road 25 and Louis St. Laurent Avenue on the evening of November 2. Nearby homes were evacuated and transit buses sheltered residents.",
+  "summary": "A major gas leak on Bartleman Terrace led to home evacuations and transit buses sheltering residents.",
+  "tldr": [
+    "Emergency crews responded at approximately 7:45 p.m. on November 2 to a major natural gas leak inside a home on Bartleman Terrace, near Regional Road 25 and Louis St. Laurent Avenue in Milton.",
+    "Area homes were evacuated as a precaution and transit buses were deployed to temporarily shelter affected residents.",
+    "Emergency and utility crews were engaged in a methodical staged response; no estimated resolution time was given."
+  ],
+  "whyItMatters": "A major gas leak in a residential area is a direct safety risk. Residents near Bartleman Terrace should follow any evacuation directions and check Halton Regional Police for updates.",
+  "publishedAt": "2026-11-03",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Milton gas leak: Bartleman Terrace homes evacuated Nov 2026",
+  "seoDescription": "A major natural gas leak on Bartleman Terrace near Regional Road 25 forced Milton home evacuations on Nov. 2, 2026. Transit buses sheltered residents. What we know.",
+  "keyDates": [
+    {
+      "date": "2026-11-02",
+      "time": "19:45",
+      "precision": "day",
+      "label": "Emergency crews respond to major gas leak on Bartleman Terrace",
+      "detail": "Halton Regional Police, Milton Fire Dept., Milton Hydro and Enbridge Gas responded at approximately 7:45 p.m. to what Enbridge determined was an apparent major gas leak inside a home.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Regional Police, the Milton Fire Department, Milton Hydro and Enbridge Gas responded at approximately 7:45 p.m. on November 2, 2026 to a natural gas emergency on Bartleman Terrace, near Regional Road 25 and Louis St. Laurent Avenue in Milton. Gas workers had originally responded to an odour-of-gas call and determined there was an apparent major gas leak within the home, police said."
+    },
+    {
+      "kind": "section",
+      "heading": "Evacuations and shelter",
+      "id": "evacuations"
+    },
+    {
+      "kind": "p",
+      "text": "Area homes were evacuated as a precaution. Transit buses were deployed to temporarily shelter affected residents while emergency and utility crews carried out what police described as a methodical staged response to the incident. No estimated resolution time was given in the release."
+    },
+    {
+      "kind": "section",
+      "heading": "Contact",
+      "id": "contact"
+    },
+    {
+      "kind": "facts",
+      "caption": "Halton Regional Police contact",
+      "rows": [
+        {
+          "label": "Media Relations",
+          "value": "905-825-4899"
+        },
+        {
+          "label": "Email",
+          "value": "corpcomm@haltonpolice.ca"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Residents near Bartleman Terrace should follow any directions from emergency crews on site. MiltonIQ will update this story as more information becomes available from Halton Regional Police or the Town of Milton."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Major Residential Natural Gas Leak in Milton",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/major-residential-natural-gas-leak-in-milton/",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-03"
+    }
+  ]
+}

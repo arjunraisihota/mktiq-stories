@@ -1,0 +1,106 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-09"
+  },
+  "slug": "oakville-manufacturers-darlington-small-modular-reactor-contracts",
+  "headline": "Two Oakville manufacturers named among suppliers to Ontario's first small modular reactor at Darlington",
+  "dek": "Promation has a $3.9 million contract for a control rod drive platform and Hooper Welding a $1.7 million contract to supply steel for structural modules, the Province said on November 6, naming 12 GTHA companies supplying the Darlington New Nuclear Project.",
+  "summary": "Oakville's Promation and Hooper Welding win Darlington small modular reactor contracts worth $5.6 million combined.",
+  "tldr": [
+    "Ontario named 12 Greater Toronto and Hamilton Area companies on November 6 as suppliers to the Darlington New Nuclear Project, two of them based in Oakville.",
+    "Promation has a $3.9 million contract for a Fine Motion Control Rod Drive platform, creating four jobs; Hooper Welding a $1.7 million steel supply contract.",
+    "The Province says the 14 contracts announced add more than $110 million to Ontario's GDP; the first of four planned reactors is under construction."
+  ],
+  "whyItMatters": "The contracts put two Oakville manufacturers in the supply chain of what the Province calls the G7's first small modular reactor, work it pitches as a new market for industries hit by U.S. tariffs.",
+  "publishedAt": "2026-11-09",
+  "eventDate": "2026-11-06",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "seoTitle": "Oakville firms win Darlington SMR supply contracts",
+  "seoDescription": "Oakville's Promation ($3.9M) and Hooper Welding ($1.7M) are among 12 GTHA suppliers Ontario named for the Darlington small modular reactor project.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario's Ministry of Energy and Mines said on November 6, 2026 that 14 contracts had been awarded to companies in the Greater Toronto and Hamilton Area to build the first small modular reactor at Ontario Power Generation's Darlington New Nuclear Project. The Province's backgrounder names 12 companies. Two of them are based in Oakville."
+    },
+    {
+      "kind": "p",
+      "text": "Promation, which the backgrounder lists as Oakville-based, has a $3.9 million contract to provide a Fine Motion Control Rod Drive platform, and the Province says the work creates four new jobs. Hooper Welding, also listed as based in Oakville, has a $1.7 million contract to supply steel for the Diaphragm Plate Steel Composite modules used to build the plant. The Province says that contract supports jobs but gives no number."
+    },
+    {
+      "kind": "facts",
+      "caption": "Oakville companies in the November 6 contract list (Government of Ontario backgrounder)",
+      "rows": [
+        {
+          "label": "Promation",
+          "value": "$3.9 million; a Fine Motion Control Rod Drive platform; four new jobs"
+        },
+        {
+          "label": "Hooper Welding",
+          "value": "$1.7 million; steel for Diaphragm Plate Steel Composite structural modules; job count not given"
+        },
+        {
+          "label": "All 12 GTHA companies",
+          "value": "14 contracts, which the Province says add more than $110 million to Ontario's GDP"
+        },
+        {
+          "label": "Other Halton company",
+          "value": "Clyde Union Canada (Celeros Flow Technology), Burlington: $300,000 for a pump and pump motor"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the companies said",
+      "id": "companies"
+    },
+    {
+      "kind": "p",
+      "text": "The Province's release singles out Hooper Welding's steel as an example of the project opening markets for sectors under pressure from U.S. tariffs. In a quote carried in the release, Promation president Darryl Spector called the Province's decision to invest in the reactor \"destiny defining for companies like Promation\" and said being an early supplier to the BWRX-300 design being built at Darlington gives the company a path to work on later builds. Chris Hooper, vice-president of Hooper Welding Enterprises, said in the release that the Province's and OPG's leadership gives Ontario businesses the confidence to invest, and that for his company that includes a new dedicated nuclear manufacturing bay in Hamilton."
+    },
+    {
+      "kind": "section",
+      "heading": "The project",
+      "id": "project"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario Power Generation's Darlington New Nuclear Project is planned as four small modular reactors. The Province says the four units would deliver 1,200 megawatts, which it equates to about 1.2 million homes, and that it has worked with OPG so that 80 per cent of project spending goes to Ontario companies. The Province approved construction of the first unit in 2025; the backgrounder says the 2.1-million-pound reactor basement has been placed and work on the reactor and turbine buildings is progressing."
+    },
+    {
+      "kind": "p",
+      "text": "Beyond Mr. Hooper's reference to the Hamilton bay, neither provincial document says where the contract work will be done, how long the contracts run or when deliveries are due. OakvilleIQ will report those details if the companies or OPG publish them."
+    },
+    {
+      "kind": "note",
+      "text": "Company locations, contract values, the items supplied and job figures are from the Government of Ontario's November 6, 2026 backgrounder; the contract count, project figures and quotes are from the news release of the same date. Both were read November 9, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Awards Contracts to GTHA Manufacturers to Build G7's First Small Modular Reactor (news release)",
+      "url": "https://news.ontario.ca/en/release/1008248/ontario-awards-contracts-to-gtha-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Awards Contracts to GTHA Manufacturers to Build G7's First Small Modular Reactor (backgrounder)",
+      "url": "https://news.ontario.ca/en/backgrounder/1008247/ontario-awards-contracts-to-gtha-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "siemens-oakville-battery-rd-centre-federal-funding"
+  ]
+}

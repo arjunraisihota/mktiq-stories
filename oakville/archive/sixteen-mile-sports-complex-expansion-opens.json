@@ -1,0 +1,196 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-25"
+  },
+  "slug": "sixteen-mile-sports-complex-expansion-opens",
+  "headline": "North Oakville's Sixteen Mile Sports Complex reopens with a 65,000-square-foot community centre",
+  "dek": "The expanded complex on Neyagawa Boulevard was officially opened on 30 May 2026, adding a community centre and an 18,000-square-foot public library branch to the existing arena. Both had opened to the public on 31 March.",
+  "summary": "The expanded Sixteen Mile Sports Complex was officially opened on 30 May 2026 with a community centre and library.",
+  "tldr": [
+    "The expanded Sixteen Mile Sports Complex at 3070 Neyagawa Boulevard was officially opened May 30, 2026; its community centre and library opened to the public March 31.",
+    "It adds a 65,000-square-foot community centre and an 18,000-square-foot library branch to the existing arena, plus a fitness centre, gym and program space."
+  ],
+  "whyItMatters": "It gives north Oakville a major recreation and library hub close to home.",
+  "publishedAt": "2026-09-25",
+  "updatedAt": "2026-11-10",
+  "eventDate": "2026-05-30",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "facility": "sixteen-mile-sports-complex",
+        "label": "Sixteen Mile Sports Complex"
+      }
+    ]
+  },
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Sixteen Mile Sports Complex expansion opens",
+  "seoDescription": "The expanded Sixteen Mile Sports Complex on Neyagawa Boulevard was officially opened 30 May 2026, with a 65,000-sq-ft community centre and library.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville officially opened the expanded Sixteen Mile Sports Complex at 3070 Neyagawa Boulevard on Saturday 30 May 2026, with a ribbon cutting and a free community celebration. The new community centre and library branch had been open to the public since 31 March. The expansion adds a community centre and a public library branch to a site that had been an arena since 2010."
+    },
+    {
+      "kind": "p",
+      "text": "The new community centre is 65,000 square feet and holds a fitness centre, a gymnasium and program space. The Oakville Public Library branch inside it is 18,000 square feet, with a children's area, a discovery zone, a community living room, a laptop bar and a quiet study room."
+    },
+    {
+      "kind": "p",
+      "text": "Outdoors, the site adds a playground, a bike pump track, an all-wheel park, an outdoor fitness station, cricket and sports fields and a dog park. Basketball, pickleball, tennis and beach-volleyball courts were scheduled to open over the summer. The existing ice remains: an Olympic-sized rink and three NHL-sized pads."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 10, 2026: The community centre's aquatic centre opened to the public on 20 July 2026, once pool testing and staff training were complete. It has a 25-metre, six-lane lap pool and a warm-water leisure pool. OakvilleIQ's story on the pool opening has the details."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Sixteen Mile Sports Complex expansion",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "3070 Neyagawa Boulevard, north Oakville"
+        },
+        {
+          "label": "Opened",
+          "value": "To the public 31 March 2026; officially 30 May 2026"
+        },
+        {
+          "label": "Community centre",
+          "value": "65,000 square feet"
+        },
+        {
+          "label": "Library branch",
+          "value": "18,000 square feet (Oakville Public Library)"
+        },
+        {
+          "label": "Indoor",
+          "value": "Fitness centre, gymnasium, program space"
+        },
+        {
+          "label": "Aquatic centre",
+          "value": "25-metre, six-lane lap pool and a leisure pool, opened 20 July 2026"
+        },
+        {
+          "label": "Ice",
+          "value": "One Olympic-sized rink, three NHL-sized pads"
+        },
+        {
+          "label": "Outdoor",
+          "value": "Playground, pump track, all-wheel park, sports and cricket fields, dog park"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "North Oakville has taken most of the town's residential growth this decade while its recreation capacity lagged the older neighbourhoods to the south. A 65,000-square-foot community centre with a full library branch is the kind of amenity that had been missing north of Dundas, and it lands as the surrounding subdivisions and the new secondary school fill in."
+    },
+    {
+      "kind": "p",
+      "text": "The Town has said publicly it wants a community centre serving each of its seven wards. This opening is one of the larger steps toward that, pairing indoor recreation and a library under one roof rather than as separate buildings."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the project stands",
+      "id": "status"
+    },
+    {
+      "kind": "stages",
+      "caption": "Sixteen Mile Sports Complex expansion",
+      "steps": [
+        {
+          "label": "Arena in service",
+          "detail": "The original complex opened in 2010.",
+          "state": "done"
+        },
+        {
+          "label": "Expansion opens",
+          "detail": "Community centre and library open to the public 31 March 2026; official opening 30 May 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Aquatic centre opens",
+          "detail": "Lap pool and leisure pool, 20 July 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Outdoor courts",
+          "detail": "Basketball, pickleball and tennis courts are listed as open on the Town's project page; beach volleyball is listed as opening soon (checked 9 November 2026).",
+          "state": "now"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-11-10",
+      "text": "An earlier version said the expanded complex opened on 30 May 2026. Its community centre and library opened to the public on 31 March 2026; 30 May was the official opening celebration."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Town celebrates opening of expanded Sixteen Mile Sports Complex",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/town-celebrates-opening-of-expanded-sixteen-mile-sports-complex/",
+      "published": "2026-06-02",
+      "retrieved": "2026-09-25"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Sixteen Mile Sports Complex opens doors to new aquatic centre July 20, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/sixteen-mile-sports-complex-opens-doors-to-new-aquatic-centre-july-20-2026/",
+      "published": "2026-07-17",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Sixteen Mile Sports Complex (oakville.ca project page)",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/park-planning-projects/sixteen-mile-sports-complex/",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "New Sixteen Mile Library Branch and Community Centre to open doors to the public on March 31",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/new-sixteen-mile-library-branch-and-community-centre-to-open-doors-to-the-public-on-march-31/",
+      "published": "2026-02-27",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "status": "complete",
+  "statusAsOf": "2026-05-30",
+  "keyDates": [
+    {
+      "date": "2026-05-30",
+      "precision": "day",
+      "label": "Expanded complex opens",
+      "detail": "Community centre and library branch at 3070 Neyagawa Boulevard.",
+      "kind": "milestone"
+    }
+  ],
+  "relatedStories": [
+    "sixteen-mile-sports-complex-aquatic-centre-opens-july-2026",
+    "oakville-u17-world-challenge-sixteen-mile-2026"
+  ]
+}

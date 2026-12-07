@@ -1,0 +1,121 @@
+{
+  "slug": "burlington-291-north-service-rd-asphalt-plant-holding-symbol-removal",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Burlington moves to lift the zoning hold on King Paving's approved asphalt plant at 291 North Service Rd.",
+  "dek": "A City notice says the Director of Community Planning intends to pass By-law 2020.530 on or after November 5, removing the holding symbol from 291 North Service Rd. so the site's previously approved zoning for an asphalt plant can take effect.",
+  "summary": "City to lift the holding symbol on a previously approved asphalt plant at 291 North Service Rd.",
+  "tldr": [
+    "By-law 2020.530 would remove the holding (H) symbol from 291 North Service Rd. in Ward 1; the City says it can be passed on or after November 5, 2026.",
+    "Lifting the hold lets the site's Business Corridor 2 zoning with Exception 547 take effect, for an asphalt manufacturing use with outdoor storage of aggregates.",
+    "The City lists King Paving & Construction Ltd.'s Official Plan and zoning amendment applications for the site as approved."
+  ],
+  "whyItMatters": "Removing the holding symbol is the step that lets the zoning already approved for an asphalt plant on North Service Road take effect.",
+  "publishedAt": "2026-11-05",
+  "author": "BurlingtonIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "development": "king-paving-construction-ltd-291-north-service-rd"
+      }
+    ]
+  },
+  "records": {
+    "development": [
+      "king-paving-construction-ltd-291-north-service-rd"
+    ]
+  },
+  "topic": "development",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-holding-symbol-removals-old-plains-maple-oct-2026",
+    "burlington-development-applications-how-they-work-and-how-to-comment"
+  ],
+  "seoTitle": "291 North Service Rd. asphalt plant: zoning hold to lift",
+  "seoDescription": "Burlington intends to lift the holding symbol on 291 North Service Rd. on or after Nov. 5, 2026, so approved zoning for an asphalt plant takes effect.",
+  "keyDates": [
+    {
+      "date": "2026-11-05",
+      "precision": "day",
+      "label": "Earliest date to pass By-law 2020.530 for 291 North Service Rd.",
+      "detail": "The Director of Community Planning intends to pass the by-law removing the holding symbol on or after this date, under delegated authority.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The notice",
+      "id": "the-notice"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington has posted a Notice of Intention to Remove a Holding (H) Symbol for 291 North Service Rd., dated November 5, 2026. It says the Director of Community Planning intends to pass amending By-law 2020.530 on or after November 5, using authority Council delegated under By-law 71-2023 to lift holding zones. The notice is given under section 36(4) of the Planning Act."
+    },
+    {
+      "kind": "p",
+      "text": "The by-law would remove the \"H\" prefix from the property's zoning in Zoning By-law 2020, so that the underlying Business Corridor 2 zone with site-specific Exception 547 (BC2-547) takes effect. The notice describes the approved development as an asphalt manufacturing use, with associated buildings and structures and outdoor open storage of aggregates."
+    },
+    {
+      "kind": "facts",
+      "caption": "291 North Service Rd., from the City's notice and project page",
+      "rows": [
+        {
+          "label": "By-law",
+          "value": "2020.530, removing the holding (H) symbol; can be passed on or after November 5, 2026"
+        },
+        {
+          "label": "Zoning that takes effect",
+          "value": "Business Corridor 2 with site-specific Exception 547 (BC2-547)"
+        },
+        {
+          "label": "Applicant",
+          "value": "King Paving & Construction Ltd. (representative: DeLoyde Development Solutions)"
+        },
+        {
+          "label": "Applications",
+          "value": "Official Plan Amendment 505-04/24 and Zoning By-law Amendment 520-09/24; listed by the City as approved"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 1"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What was approved",
+      "id": "what-was-approved"
+    },
+    {
+      "kind": "p",
+      "text": "The City's project page lists the King Paving applications with the status \"Approved\". It says they permit an asphalt plant with outdoor storage, a 232-square-metre operation building, unenclosed silos and a heated rotary drum, with six surface parking spaces. Vehicle access is proposed along the east side of the property, extending north to the existing landfill site. A virtual pre-application community meeting was held on January 20, 2022, the page says. Neither the page nor the notice gives the date the applications were approved."
+    },
+    {
+      "kind": "note",
+      "text": "The notice does not set out a comment period. It says more information is available during regular office hours from the Community Planning Department at City Hall, 426 Brant St., or from the planner named in the notice, Melissa Gasic, at 905-335-7600, ext. 7463."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Notice of Intention to Remove a Holding (H) Symbol for 291 North Service Rd.",
+      "url": "https://www.burlington.ca/news-and-notices/posts/public-notices/notice-of-intention-to-remove-a-holding-h-symbol-for-291-north-service-rd/",
+      "published": "2026-11-05",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "King Paving & Construction Ltd. - 291 North Service Rd.",
+      "url": "https://www.burlington.ca/en/news/current-development-projects/king-paving-construction-ltd-291-north-service-rd.aspx",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

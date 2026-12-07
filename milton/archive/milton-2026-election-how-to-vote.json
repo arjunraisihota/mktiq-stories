@@ -1,0 +1,162 @@
+{
+  "slug": "milton-2026-election-how-to-vote",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "How to vote in Milton's election: advance polls open October 12, Election Day is October 26",
+  "dek": "Milton voters can cast a ballot early at any of five advance locations from October 12 to 15, or at any polling station in their ward on October 26. Mailed vote-by-mail kits must be posted by October 15.",
+  "summary": "Advance voting runs October 12 to 15; Election Day is October 26.",
+  "tldr": [
+    "Advance voting runs October 12 to 15 at five locations; any voter can use any of them.",
+    "On Election Day, October 26, voters can use any polling station in their own ward, 10 a.m. to 8 p.m.",
+    "Vote-by-mail kits must be mailed by October 15, or dropped at Town Hall by 8 p.m. on October 26."
+  ],
+  "whyItMatters": "The dates, locations and deadlines decide whether a ballot counts, and two of them — the mail deadline and the last advance day — fall on October 15.",
+  "publishedAt": "2026-10-08",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "How to vote in Milton's 2026 municipal election",
+  "seoDescription": "Milton advance voting runs October 12 to 15 at five locations; Election Day is October 26. Vote-by-mail kits must be mailed by October 15.",
+  "keyDates": [
+    {
+      "date": "2026-10-12",
+      "precision": "day",
+      "label": "Advance voting opens",
+      "detail": "10 a.m. to 6 p.m. on Thanksgiving Monday; 10 a.m. to 8 p.m. October 13 to 15.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-15",
+      "precision": "day",
+      "label": "Last day of advance voting and to mail a vote-by-mail kit",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Election Day",
+      "detail": "Polls open 10 a.m. to 8 p.m. at any polling station in your ward.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Voting early",
+      "id": "voting-early"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton is holding advance voting for the 2026 municipal election from Monday, October 12 to Thursday, October 15. On October 12, which is Thanksgiving Day, polls are open from 10 a.m. to 6 p.m.; from October 13 to 15 they are open from 10 a.m. to 8 p.m. During advance voting, an eligible voter can cast a ballot at any of the five advance locations, regardless of ward."
+    },
+    {
+      "kind": "facts",
+      "caption": "Advance voting locations, October 12 to 15, as listed by the Town of Milton",
+      "rows": [
+        {
+          "label": "Beaty Branch Library",
+          "value": "945 Fourth Line"
+        },
+        {
+          "label": "Milton Leisure Centre",
+          "value": "1100 Main St. E."
+        },
+        {
+          "label": "Milton Sports Centre",
+          "value": "605 Santa Maria Blvd."
+        },
+        {
+          "label": "Nassagaweya Tennis Centre and Community Hall",
+          "value": "9267 Guelph Line"
+        },
+        {
+          "label": "Sherwood Community Centre",
+          "value": "6355 Main St. W."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Voting on Election Day",
+      "id": "election-day"
+    },
+    {
+      "kind": "p",
+      "text": "Election Day is Monday, October 26, with polls open from 10 a.m. to 8 p.m. This year voters can use any polling station within their own ward. The Town's voter-information page lists the Election Day locations ward by ward: seven in Ward 1 and six in each of Wards 2, 3 and 4. The Town's ward boundaries map shows which ward an address is in."
+    },
+    {
+      "kind": "p",
+      "text": "Voters will choose a Mayor, Regional Councillors, Town Councillors and English and/or French school board trustees. Which candidates appear on a ballot depends on the ward where the voter lives, owns property or rents property."
+    },
+    {
+      "kind": "section",
+      "heading": "Who can vote and what to bring",
+      "id": "eligibility-id"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "You must be a Canadian citizen and at least 18 years old.",
+        "You must live in Milton, or you or your spouse must own or rent property in Milton.",
+        "You must not be prohibited from voting by law, and you can vote only once no matter how many Milton properties you own or rent."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "If you are on the voters' list, bring one piece of identification showing your name and address; photo ID is not required. The Town also asks voters to bring their voter notification card, which it said would be mailed in late September, but an eligible voter without a card can still vote with acceptable ID. The online period for updating voters' list information has closed; changes can now be made at a voting location by showing ID with your name and Milton address."
+    },
+    {
+      "kind": "section",
+      "heading": "Vote by mail and by proxy",
+      "id": "mail-proxy"
+    },
+    {
+      "kind": "p",
+      "text": "Requests for vote-by-mail kits closed on September 28. Anyone who has a kit must mail it by October 15 for it to be returned through Canada Post. After that, the completed return envelope can be dropped off in person at Town Hall, 150 Mary St., until 8 p.m. on October 26."
+    },
+    {
+      "kind": "p",
+      "text": "A voter who cannot vote in person or by mail can appoint a proxy: another eligible Milton elector who votes on their behalf. The Voting Proxy Appointment Form (Form 3) must be signed by both people and certified in person by the Clerk at Town Hall before 5 p.m. on October 26. Both the voter and the proxy must be on the list of electors, and a proxy can vote for only one person unless voting for a relative."
+    },
+    {
+      "kind": "note",
+      "text": "Dates, hours and locations are as published by the Town of Milton. The Town says locations can change at the Town Clerk's direction, and its voter-information page will be updated if they do."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Voter information",
+      "url": "https://www.milton.ca/your-government/elections/2026-municipal-election/voter-information/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Municipal Election advance voting available Oct. 12 -15",
+      "url": "https://www.milton.ca/news/posts/municipal-election-advance-voting-available-oct-12-15/",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Get ready to vote in Milton’s 2026 Municipal Election",
+      "url": "https://www.milton.ca/news/posts/get-ready-to-vote-in-milton-s-2026-municipal-election/",
+      "published": "2026-08-31",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "relatedStories": [
+    "milton-2026-election-certified-candidates"
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-25",
+      "text": "This story said a proxy form must be certified before 4:30 p.m. on October 26. The Town of Milton's voter information page, rechecked on October 25, says the deadline is 5 p.m. on Election Day."
+    }
+  ]
+}

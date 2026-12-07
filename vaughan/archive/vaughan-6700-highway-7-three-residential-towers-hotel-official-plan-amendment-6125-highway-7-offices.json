@@ -1,0 +1,105 @@
+{
+  "slug": "vaughan-6700-highway-7-three-residential-towers-hotel-official-plan-amendment-6125-highway-7-offices",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Vaughan: three residential towers and a hotel proposed at 6700 Highway 7 in Ward 2, City record shows",
+  "dek": "An official plan amendment for 6700 Highway 7 was received Nov. 17, the same day as a site plan for three two-storey office buildings at 6125 Highway 7. Both files are in progress.",
+  "summary": "Three towers and a hotel are proposed at 6700 Highway 7 in Vaughan.",
+  "tldr": [
+    "The City lists an official plan amendment for 6700 Highway 7 in Ward 2, received Tuesday, November 17, described as three residential towers and a hotel.",
+    "A site plan received the same day for 6125 Highway 7 describes three two-storey office buildings totalling 2,608.34 square metres.",
+    "Both files are marked proposed and in progress; the records show no meeting date or decision."
+  ],
+  "whyItMatters": "Towers and a hotel would be a large change on Highway 7 in Ward 2, and the application is open with no decision on the City's record.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "07:35",
+  "eventDate": "2026-11-17",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "development": [
+      "6700-hwy-7-l4h-5c5"
+    ]
+  },
+  "seoTitle": "6700 Highway 7 Vaughan: three towers and a hotel proposed",
+  "seoDescription": "Vaughan lists an official plan amendment for three residential towers and a hotel at 6700 Highway 7, and a site plan for offices at 6125 Highway 7.",
+  "status": "proposed",
+  "statusAsOf": "2026-12-03",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was filed for 6700 Highway 7",
+      "id": "6700-highway-7"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan's active development applications record lists an official plan amendment for 6700 Highway 7 in Ward 2, file OP.26.009, received on Tuesday, November 17, 2026. The record describes the proposal in one line: three residential towers and a hotel."
+    },
+    {
+      "kind": "p",
+      "text": "The record does not give the height of the towers, the number of homes or hotel rooms, or the change to the official plan that is being requested. It lists no related zoning or site plan file for the address."
+    },
+    {
+      "kind": "facts",
+      "caption": "Files on the City record",
+      "rows": [
+        {
+          "label": "6700 Highway 7",
+          "value": "Official plan amendment OP.26.009, received November 17"
+        },
+        {
+          "label": "6125 Highway 7",
+          "value": "Site plan DA.26.042, received November 17"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 2 (both)"
+        },
+        {
+          "label": "Status",
+          "value": "Proposed (in progress)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Offices at 6125 Highway 7",
+      "id": "6125-highway-7"
+    },
+    {
+      "kind": "p",
+      "text": "A separate site plan file received the same day, DA.26.042, covers 6125 Highway 7, also in Ward 2. The City's record calls it a minor site development application for the final phase of a development there: three two-storey office buildings with a combined gross floor area of 2,608.34 square metres."
+    },
+    {
+      "kind": "p",
+      "text": "The record lists 76 surface parking spaces, 14 bicycle parking spaces and four accessible parking spaces, and says the buildings would use existing accesses, including two off Roybridge Gate, a right-in, right-out access off Highway 27 and one off West Royal Gate Boulevard."
+    },
+    {
+      "kind": "note",
+      "text": "The records cited here give no public meeting date, decision or construction schedule for either site. Filing an application is not an approval."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file OP.26.009 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27OP.26.009%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description&returnGeometry=false&f=html",
+      "retrieved": "2026-12-03",
+      "published": "2026-11-17"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file DA.26.042 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27DA.26.042%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description&returnGeometry=false&f=html",
+      "retrieved": "2026-12-03",
+      "published": "2026-11-17"
+    }
+  ]
+}

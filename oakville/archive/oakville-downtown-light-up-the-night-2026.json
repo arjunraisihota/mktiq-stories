@@ -1,0 +1,124 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-09"
+  },
+  "slug": "oakville-downtown-light-up-the-night-2026",
+  "headline": "Downtown Oakville's 'Light Up the Night' holiday kickoff returns November 20, closing Lakeshore Road East",
+  "dek": "The Downtown Oakville BIA's holiday-season kickoff is back at Towne Square on Friday, November 20, beginning at 5 p.m. The Town has posted road closures on Lakeshore Road East and George Street from 1 to 11 p.m., with no local access inside the closure.",
+  "summary": "Downtown Oakville's Light Up the Night is November 20, closing Lakeshore Road East 1 to 11 p.m.",
+  "tldr": [
+    "The Downtown Oakville BIA's Light Up the Night runs Friday, November 20, from 5 p.m. at Towne Square.",
+    "Lakeshore Road East and George Street close from 1 to 11 p.m., with no local access inside the closure.",
+    "The detour runs via Thomas, Church and Dunn streets; the BIA had not posted a full 2026 schedule when checked."
+  ],
+  "whyItMatters": "Anyone driving, parking or receiving deliveries in the downtown core has to plan around a ten-hour closure of its main street on November 20.",
+  "publishedAt": "2026-11-09",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "business",
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "old-oakville"
+  ],
+  "place": {
+    "focal": [
+      {
+        "park": "towne-square",
+        "label": "Towne Square"
+      }
+    ]
+  },
+  "seoTitle": "Light Up the Night: downtown Oakville closures, Nov 20",
+  "seoDescription": "Downtown Oakville's Light Up the Night holiday kickoff is November 20, 2026, at Towne Square, with Lakeshore Road East closed 1 to 11 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-11-20",
+      "precision": "day",
+      "time": "17:00",
+      "label": "Light Up the Night holiday kickoff and road closures, downtown Oakville",
+      "event": "downtown-oakville-light-up-the-night-2026",
+      "detail": "Event from 5 p.m. at Towne Square; Lakeshore Road East and George Street close 1 to 11 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Downtown Oakville BIA's Light Up the Night, the downtown's holiday-season kickoff, returns on Friday, November 20, 2026. The BIA's events listing has the event at Towne Square from 5 p.m. The Town of Oakville has posted the road closures that come with it in a November 6 service-disruption notice."
+    },
+    {
+      "kind": "section",
+      "heading": "The road closures",
+      "id": "closures"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says two streets close from 1 to 11 p.m. on November 20, and that local access will not be maintained within the closure limits, so anyone who lives, works or parks on those blocks should plan to be out before 1 p.m. or to walk in."
+    },
+    {
+      "kind": "facts",
+      "caption": "Downtown closures for Light Up the Night, November 20, 2026 (Town of Oakville)",
+      "rows": [
+        {
+          "label": "Lakeshore Road East",
+          "value": "Closed between Thomas Street and Dunn Street, 1 to 11 p.m."
+        },
+        {
+          "label": "George Street",
+          "value": "Closed between Church Street and Lakeshore Road East, 1 to 11 p.m."
+        },
+        {
+          "label": "Detour",
+          "value": "Thomas Street, Church Street and Dunn Street"
+        },
+        {
+          "label": "Local access",
+          "value": "Not maintained within the closure limits"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The event",
+      "id": "event"
+    },
+    {
+      "kind": "p",
+      "text": "Light Up the Night is the Downtown Oakville BIA's annual start to the holiday season in the Towne Square area. The BIA's listing gives the 2026 date and a 5 p.m. start but had not posted a detailed schedule for this year's edition, such as a tree-lighting time, when OakvilleIQ checked. Residents should treat the start time as the firm detail and watch the BIA's page for the full programme; it is separate from the Bronte Village tree lighting on November 21."
+    },
+    {
+      "kind": "note",
+      "text": "The event date, 5 p.m. start and Towne Square venue are from the Downtown Oakville BIA's events listing; the closures, times, detour and \"no local access\" note are from the Town of Oakville's November 6, 2026 service-disruption notice. Both were read November 9, 2026. If the programme or hours change, check the BIA and Town pages before you go."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closures for Downtown Oakville BIA Light Up the Night event on November 20, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closures-for-downtown-oakville-bia-light-up-the-night-event-on-november-20-2026/",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Downtown Oakville BIA",
+      "title": "Events: Light Up The Night 2026 (oakvilledowntown.com)",
+      "url": "https://www.oakvilledowntown.com/events",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "towne-square-construction-begins",
+    "oakville-bronte-village-tree-lighting-november-2026",
+    "oakville-santa-claus-parade-november-2026",
+    "oakville-closing-this-week-2026-11-05"
+  ]
+}

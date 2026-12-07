@@ -1,0 +1,123 @@
+{
+  "slug": "milton-noise-bylaw-review-survey",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Milton is updating its 2012 noise by-law, and the resident survey closes November 13",
+  "dek": "The Town of Milton is reviewing a noise by-law last updated in 2012 and is asking residents how loud their neighbourhoods are, what causes the noise and when it is worst. The online survey closes November 13, 2026.",
+  "summary": "Milton's noise by-law survey is open until November 13, 2026.",
+  "tldr": [
+    "Milton's Noise By-law was last updated in 2012; the Town is reviewing it to reflect the community's growth since then.",
+    "The Let's Talk Milton survey asks about neighbourhood noise levels, sources and the most disruptive times, and closes November 13, 2026.",
+    "Results will inform an updated by-law for Council's consideration; staff will also review how exemptions are handled."
+  ],
+  "whyItMatters": "The Town says the by-law weighs daily life, events and construction work against residents' right to a reasonable level of quiet, and the survey is residents' chance to shape it before a draft reaches Council.",
+  "publishedAt": "2026-10-08",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton noise by-law review: survey closes November 13",
+  "seoDescription": "The Town of Milton is updating its 2012 Noise By-law. Its Let's Talk Milton survey on neighbourhood noise closes November 13, 2026.",
+  "status": "open-for-comment",
+  "statusAsOf": "2026-10-08",
+  "keyDates": [
+    {
+      "date": "2026-11-13",
+      "precision": "day",
+      "label": "Noise By-law survey closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton is reviewing its Noise By-law, the rule that limits noise, and noisy activities, that can disturb residents at home and in their neighbourhoods. The by-law was last updated in 2012. The Town says Milton has grown significantly since then, with more homes, more residents and busier patterns of work and recreation, and it wants the updated by-law to reflect current community expectations while staying fair, reasonable and enforceable."
+    },
+    {
+      "kind": "section",
+      "heading": "What the survey asks",
+      "id": "survey"
+    },
+    {
+      "kind": "p",
+      "text": "Input is being collected through an online survey on Let's Talk Milton, open to all Milton residents until November 13, 2026. According to the Town, the survey's questions cover:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "How noisy residents find their neighbourhood overall.",
+        "What most often causes noise disturbances in their area.",
+        "The days and times when noise is most disruptive."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Participants are entered into a draw for a set of noise-cancelling headphones; the Town has posted contest rules on the project page."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The survey results will be used to shape proposed updates to the by-law, which will go to Council for consideration. The current by-law includes a process for granting exemptions, which the Town says are common at some times of the year, and staff will look at how exemptions are considered so the process stays consistent and transparent. If Council approves an updated by-law it would then be enacted; the Town says implementation timelines have not yet been set."
+    },
+    {
+      "kind": "facts",
+      "caption": "Noise By-law review, as described by the Town of Milton",
+      "rows": [
+        {
+          "label": "Current by-law last updated",
+          "value": "2012"
+        },
+        {
+          "label": "Survey announced",
+          "value": "June 9, 2026"
+        },
+        {
+          "label": "Survey closes",
+          "value": "November 13, 2026"
+        },
+        {
+          "label": "Who can respond",
+          "value": "All Milton residents"
+        },
+        {
+          "label": "Decision-maker",
+          "value": "Milton Council"
+        },
+        {
+          "label": "Implementation timeline",
+          "value": "Not yet determined"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Noise By-law Review",
+      "url": "https://www.letstalkmilton.ca/noise-by-law",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Town seeks input on updating Noise By-law",
+      "url": "https://www.milton.ca/news/posts/town-seeks-input-on-updating-noise-by-law/",
+      "published": "2026-06-09",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

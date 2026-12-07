@@ -1,0 +1,102 @@
+{
+  "slug": "winterlit-mountsberg-conservation-area-campbellville-december-31-2026-february-15-2027-tickets",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Winterlit returns to Mountsberg near Campbellville from Dec. 31 to Feb. 15, with tickets on sale",
+  "homeHeadline": "Winterlit returns to Mountsberg, Dec. 31 to Feb. 15; tickets on sale",
+  "dek": "Conservation Halton is adding guided lantern hikes, nature trivia, stargazing and hatchet throwing on select dates, and children 14 and under get in free over Family Day weekend.",
+  "summary": "Mountsberg's winter light event runs select evenings Dec. 31 to Feb. 15.",
+  "tldr": [
+    "Winterlit runs on select evenings from December 31, 2026, to February 15, 2027, at Mountsberg Conservation Area.",
+    "Tickets are required and are on sale now at conservationhalton.ca/winterlit/.",
+    "Children 14 and under are admitted free over Family Day weekend: February 12, 13 and 15."
+  ],
+  "whyItMatters": "Milton families can plan a winter evening close to home, but entry needs a ticket and the new activities run only on certain dates.",
+  "whatsNext": "Winterlit opens with a New Year's Eve Enchanted Evening on December 31, and Conservation Halton is encouraging visitors to book early.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "12:01",
+  "eventDate": "2026-12-02",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "campbellville"
+  ],
+  "seoTitle": "Winterlit at Mountsberg 2027: dates, tickets, what's new",
+  "seoDescription": "Winterlit returns to Mountsberg near Campbellville on select evenings from Dec. 31, 2026 to Feb. 15, 2027. Tickets are on sale; four new activities.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Winterlit opens with a New Year's Eve Enchanted Evening",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-15",
+      "precision": "day",
+      "label": "Last day of the Winterlit season",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Dates and tickets",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "Mountsberg Conservation Area in Campbellville will light up again this winter. Conservation Halton announced on Wednesday, December 2, that Winterlit returns on select evenings between December 31, 2026, and February 15, 2027. Tickets are required and are on sale at conservationhalton.ca/winterlit/."
+    },
+    {
+      "kind": "p",
+      "text": "Visitors walk two lit trails, the Illuminated Sugar Bush Trail and the Winterlit Trail, each about one kilometre long. Returning features on all evenings include maple syrup tastings, a wood-branded souvenir, the Book Nook for reading and board games, and The Den, where visitors can learn about animals that call Mountsberg home."
+    },
+    {
+      "kind": "section",
+      "heading": "What is new this season",
+      "id": "new"
+    },
+    {
+      "kind": "facts",
+      "caption": "New activities included with admission, on select dates",
+      "rows": [
+        {
+          "label": "Lantern hikes",
+          "value": "All evenings except Enchanted Evenings"
+        },
+        {
+          "label": "Nature Nerd Trivia",
+          "value": "Saturdays, except January 2"
+        },
+        {
+          "label": "Stargazing",
+          "value": "Enchanted Evenings only"
+        },
+        {
+          "label": "Hatchet throwing",
+          "value": "February 12 to 15"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Two Enchanted Evenings, on New Year's Eve and on Valentine's Day, February 14, add live music, a fire and glow show and a licensed bar, with an optional beeswax candle workshop. Children 14 and under are admitted free over Family Day weekend, on February 12, 13 and 15. Grilled cheese combos can be added to online bookings or bought at the event."
+    },
+    {
+      "kind": "note",
+      "text": "The release does not list ticket prices, nightly opening hours or the full calendar of open evenings. Check those on Conservation Halton's Winterlit page before booking."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Conservation Halton",
+      "title": "Light Up Your Nights at Mountsberg's Winterlit",
+      "url": "https://www.conservationhalton.ca/blog/light-up-your-nights-at-mountsbergs-winterlit/",
+      "retrieved": "2026-12-02",
+      "published": "2026-12-02"
+    }
+  ]
+}

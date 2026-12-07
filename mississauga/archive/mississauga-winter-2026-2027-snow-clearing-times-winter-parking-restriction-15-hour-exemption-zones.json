@@ -1,0 +1,102 @@
+{
+  "slug": "mississauga-winter-2026-2027-snow-clearing-times-winter-parking-restriction-15-hour-exemption-zones",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Mississauga's winter rules: citywide parking restrictions now cover 15-hour exemption zones, with a $150 fine and towing",
+  "dek": "From this winter, a Citywide Winter Parking Restriction also applies to cars parked in 15-hour parking exemption zones. The City says major roads are cleared within 12 to 24 hours of a snowfall ending and residential streets within 24 to 36 hours.",
+  "summary": "Winter parking restrictions now include 15-hour exemption zones; $150 fine and towing.",
+  "tldr": [
+    "Starting in winter 2026-2027, a Citywide Winter Parking Restriction also applies to vehicles parked in 15-hour parking exemption zones; vehicles left on the road face a $150 fine and may be towed.",
+    "Major roads, bus stops and priority sidewalks are cleared within 12 to 24 hours after a snowfall ends; residential roads and sidewalks within 24 to 36 hours.",
+    "Driveway windrow clearing continues citywide with no registration needed; crews leave at least a three-metre opening."
+  ],
+  "whyItMatters": "Residents who rely on a 15-hour parking exemption to park on the street now have to move their car when the City calls a winter parking restriction.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-04",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga winter parking restriction and snow clearing",
+  "seoDescription": "Mississauga's winter parking restrictions now cover 15-hour exemption zones, with a $150 fine and towing. How fast roads, sidewalks and windrows are cleared.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The parking change",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga may declare a Citywide Winter Parking Restriction to help crews clear snow. While one is in effect, parking on city streets is not allowed and temporary and residential paid parking permits are suspended. In its winter season notice of November 4, 2026, the City says that beginning this winter the restriction also applies to vehicles parked in 15-hour parking exemption zones. Vehicles left on the road are subject to a $150 fine and may be towed."
+    },
+    {
+      "kind": "p",
+      "text": "Parking on the lower boulevard is permitted during a restriction, but the City says a vehicle parked in the boulevard portion of a driveway means the windrow will not be cleared. Residents can sign up for parking restriction alerts and City notifications."
+    },
+    {
+      "kind": "section",
+      "heading": "How fast streets are cleared",
+      "id": "timing"
+    },
+    {
+      "kind": "facts",
+      "caption": "Mississauga winter maintenance service times after a snowfall ends, as the City states them",
+      "rows": [
+        {
+          "label": "Major roads, bus stops and priority sidewalks",
+          "value": "Within 12 to 24 hours"
+        },
+        {
+          "label": "Residential roads and sidewalks",
+          "value": "Within 24 to 36 hours"
+        },
+        {
+          "label": "Sidewalks in front of homes",
+          "value": "Cleared after the snowfall has stopped"
+        },
+        {
+          "label": "Major storms or back-to-back events",
+          "value": "May need longer"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says its crews look after more than 5,700 lane kilometres of roads, 1,550 kilometres of priority sidewalks, 900 kilometres of residential sidewalks, 3,300 bus stops, 27 kilometres of roadside multi-use trails and 73 kilometres of bike lanes. Major roads, high-use sidewalks, transit routes, bus stops, emergency routes and pedestrian crossings come first."
+    },
+    {
+      "kind": "section",
+      "heading": "Windrows and salt",
+      "id": "windrows"
+    },
+    {
+      "kind": "p",
+      "text": "Residential driveway windrow clearing continues across the city this winter for many homes. Crews clear a minimum three-metre opening in eligible windrows after the street's final round of plowing, and residents do not need to register; last winter about 134,000 were cleared. The City also plans to spread anti-icing brine to about 20 per cent more roads and to plow earlier on select major roads, measures it expects to cut road salt use by up to 4,100 tonnes a year."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Move parked vehicles off the road when a Citywide Winter Parking Restriction is declared.",
+        "If you park at the end of your driveway, move the car before windrow clearing and leave at least three metres clear.",
+        "Keep basketball nets and other obstructions away from roads and sidewalks, and place waste containers where they do not block snow clearing.",
+        "Follow crews on the City's Snow Plow Tracker, or call 311."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The City's notice does not say which homes are not eligible for windrow clearing, or how residents are told when a restriction is declared beyond the alerts sign-up."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Whatever winter sends our way, City crews are ready",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/whatever-winter-sends-our-way-city-crews-are-ready/",
+      "published": "2026-11-04",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

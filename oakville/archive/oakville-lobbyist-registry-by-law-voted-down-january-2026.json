@@ -1,0 +1,109 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "oakville-lobbyist-registry-by-law-voted-down-january-2026",
+  "headline": "Oakville Council voted 9–6 against bringing in a lobbyist registry by-law in January 2026 and asked for internal policies instead",
+  "dek": "On January 26, 2026, Council received a staff framework for a lobbyist and gift registry but defeated the direction to draft a by-law, asking only for internal accountability policies by 2027. A proposed ballot question was later withdrawn.",
+  "summary": "Council voted 9–6 against a lobbyist registry by-law and asked staff for internal policy changes by 2027.",
+  "tldr": [
+    "On January 26, 2026, a direction to draft a lobbyist registry by-law, to take full effect in Q3 2027, failed 6–9 at Oakville Council.",
+    "Council unanimously received the framework and asked for internal policy enhancements on accountability and transparency by Q2 2027.",
+    "A motion to put a lobbyist-registry question on the October 26, 2026 ballot was withdrawn on February 23."
+  ],
+  "whyItMatters": "Without a registry there is no public record of who lobbies Oakville councillors and staff, and whether to create one now falls to the Council elected in October 2026.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-01-26",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Council votes down lobbyist registry by-law",
+  "seoDescription": "On January 26, 2026, Oakville Council voted 9–6 against drafting a lobbyist and gift registry by-law and asked for internal policy changes by 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On January 26, 2026, Oakville Town Council considered a Clerk's department report, dated January 13, setting out a proposed Lobbyist and Gift Registry Framework and comparing practices at other Ontario municipalities. A lobbyist registry is a public record of who contacts councillors and staff to influence decisions, and on whose behalf. The motion before Council, moved by Councillor Duddeck and seconded by Councillor Elgar, had four parts."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Receive the framework for information.",
+        "Direct staff to report by Q2 2027 on internal policy enhancements to strengthen accountability and transparency in decision-making.",
+        "Direct staff to report by Q2 2026 with a Lobbyist Registry By-law to formally establish a lobbyist and gift registry, taking full effect in Q3 2027.",
+        "Add a $171,300 project to the 2026 capital budget, funded from the capital reserve, to implement the registry."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Council voted on the parts separately. The first two carried unanimously, 15 to 0. The by-law direction was defeated 6 to 9. The minutes record that the budget item, and an amendment that had carried earlier, were then ruled out of order. So Council received the framework and asked for internal policy changes, but did not ask for a registry by-law and did not fund one."
+    },
+    {
+      "kind": "facts",
+      "caption": "Recorded vote on drafting a lobbyist registry by-law (Council minutes, January 26, 2026)",
+      "rows": [
+        {
+          "label": "For (6)",
+          "value": "Councillors Duddeck, Elgar, Gittings, Haslett-Theall, Longo and McNeice"
+        },
+        {
+          "label": "Against (9)",
+          "value": "Mayor Burton; Councillors Adams, Chisholm, Grant, Knoll, Lishchyna, O'Meara, Nanda and Xie"
+        },
+        {
+          "label": "Result",
+          "value": "Lost; no by-law direction and no $171,300 budget item"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The debate along the way",
+      "id": "debate"
+    },
+    {
+      "kind": "p",
+      "text": "Before the final votes, Council passed an amendment 10 to 5 asking staff to include an option making councillors accountable for reporting their meetings with lobbyists. A motion to defer the whole item to the next cycle of Council failed 7 to 8. That accountability amendment was among the parts later ruled out of order, so it is not in the motion as carried."
+    },
+    {
+      "kind": "p",
+      "text": "Councillor Haslett-Theall, seconded by Councillor Elgar, also gave notice that night of a motion to put a question on the October 26, 2026 municipal election ballot: whether residents favoured the Town establishing a lobbyist registry to record lobbying activities and enhance transparency in municipal decision-making. When the motion came up at the February 23 meeting, she withdrew it, so Council never directed staff to prepare a ballot question."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 11, 2026, OakvilleIQ found no later Council decision to create a lobbyist registry in the 2026 Council minutes it reviewed through November 9. The direction that survived, a staff report on internal policy enhancements due by the second quarter of 2027, remains open and passes to the Council that takes office in November 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, January 26, 2026 (item 11.2, Lobbyist and Gift Registry Framework; item 14.1, Notice of Motion - Question on Ballot)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=3c1cbd0e-793c-47e5-97ca-1c2797387d85&Agenda=PostMinutes&lang=English",
+      "published": "2026-01-26",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, February 23, 2026 (item 11.2, Question on Ballot)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=6e625672-0ba8-4a1f-a917-0b9e942272c2&Agenda=PostMinutes&lang=English",
+      "published": "2026-02-23",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "oakville-council-tracking-list-october-2026-new-council-inherits",
+    "oakville-2026-election-results-jeff-knoll-mayor"
+  ]
+}

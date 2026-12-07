@@ -1,0 +1,133 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-10"
+  },
+  "slug": "halton-police-board-e-scooter-safety-priority-oakville",
+  "headline": "Halton Police Board makes e-scooter safety a regional priority and asks Oakville to tighten local rules",
+  "dek": "The board wants the police chief to report on e-scooter injuries and enforcement, and is asking Oakville and the other Halton towns to update by-laws and let their own officers enforce. E-scooters remain banned in Oakville while the Town studies the question.",
+  "summary": "Halton's police board asks Oakville to update e-scooter rules and enforcement; they remain banned here.",
+  "tldr": [
+    "On September 24 the Halton Police Board made e-scooter and powered-device safety a key regional priority and asked the chief to report back on injuries and enforcement.",
+    "It asks Oakville and the other Halton municipalities to update by-laws and signage and let municipal officers enforce local rules; Burlington endorsed it on September 29.",
+    "E-scooters are not allowed on Oakville's roads, sidewalks, trails or parks; a Town review of whether to join the provincial pilot is under way."
+  ],
+  "whyItMatters": "E-scooters cannot legally be ridden anywhere public in Oakville, and the board is asking the Town to take on enforcement its own officers cannot do today.",
+  "publishedAt": "2026-10-10",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit",
+    "schools"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton police board asks Oakville to act on e-scooters",
+  "seoDescription": "Halton Police Board made e-scooter safety a regional priority and asked Oakville to update by-laws and enforcement. E-scooters stay banned in Oakville.",
+  "keyDates": [
+    {
+      "date": "2026-09-24",
+      "precision": "day",
+      "label": "Halton Police Board passes its e-scooter safety motion",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-07",
+      "precision": "day",
+      "label": "Board and Burlington letters reach Oakville Council's information package",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the police board decided",
+      "id": "board-motion"
+    },
+    {
+      "kind": "p",
+      "text": "At its September 24, 2026 meeting, the Halton Police Board passed a motion designating the safety of electric kick scooters and other powered personal transportation devices, and injury prevention, as a key regional priority. The motion cites a significant increase in these devices among children and youth, and reports from pediatric hospitals and trauma centres of a rise in severe injuries. It notes that provincial rules (Ontario Regulation 389/19) bar riders under 16 and that the devices are banned in Oakville, Milton and Halton Hills and restricted in Burlington, and says police enforcement alone cannot resolve unlawful use."
+    },
+    {
+      "kind": "p",
+      "text": "The board asked the Chief of Police to strengthen a region-wide prevention, awareness and enforcement strategy and to report back with available data on collisions and injuries, complaints and calls for service, warnings and charges, recurring enforcement problems, gaps in municipal and provincial law, and difficulties officers face in telling whether a device is legal."
+    },
+    {
+      "kind": "section",
+      "heading": "What it asks of Oakville, the school boards and the province",
+      "id": "asks"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Municipalities (Burlington, Halton Hills, Milton and Oakville): work with police to update by-laws, public signage and policies for municipally owned property; authorize municipal enforcement officers to enforce local rules and refer cases to police; and harmonize definitions and enforcement across Halton.",
+        "The Halton District and Halton Catholic school boards: prohibit students from riding, parking or storing unlawful or age-prohibited devices on school grounds, consider a general e-scooter ban on school property, and tell families the rules while keeping accessibility exemptions.",
+        "Ontario's Minister of Education: set a province-wide standard requiring school boards to restrict age-prohibited devices."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Burlington City Council endorsed the board's motion on September 29. Its own resolution also asks the province to review retail and point-of-sale rules and to collect and publish standardized data on e-bike and e-scooter collisions and injuries, and asks Transport Canada to regulate the safety, batteries and labelling of the devices. Both letters were placed in Oakville Council's October 7 Council Information Package, which is circulated for information; a member of Council can ask to bring an item forward at a future meeting."
+    },
+    {
+      "kind": "section",
+      "heading": "Where Oakville stands",
+      "id": "oakville-rules"
+    },
+    {
+      "kind": "p",
+      "text": "According to the Town, e-scooters are not permitted on Oakville's roads, sidewalks, multi-use trails or parks. Oakville has not opted into Ontario's e-scooter pilot program, which runs until November 27, 2029 and is the only route by which a municipality can pass by-laws allowing them, and its traffic by-law does not mention e-scooters. Violations fall under the Highway Traffic Act and are enforced by Halton Regional Police; the Town says its Municipal Enforcement officers cannot stop riders to issue tickets and instead try to educate them."
+    },
+    {
+      "kind": "p",
+      "text": "Separately, the Town's e-Scooter Implementation Review, set out in its Transportation Master Plan, is looking at whether e-scooters could be allowed safely and where, including near schools, parks and transit, and at drafting a by-law. An online survey closed on July 20. When the Town opened the survey in June, it said a staff report with findings and a recommendation on joining the provincial pilot would go to Council later this year."
+    },
+    {
+      "kind": "note",
+      "text": "E-bikes are regulated differently from e-scooters under provincial rules; the Town's E-Scooters and E-bikes page sets out both. The injury trends described above are the police board's statements; neither letter gives Oakville-specific figures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Halton Police Board letter of October 1, 2026: Motion re Electric Kick Scooters and Powered Personal Transportation Devices (Council Information Package, October 7)",
+      "url": "https://pub-oakville.escribemeetings.com/filestream.ashx?DocumentId=103185",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "City of Burlington letter of October 1, 2026: resolution on electric kick scooters and powered personal transportation devices (Council Information Package, October 7)",
+      "url": "https://pub-oakville.escribemeetings.com/filestream.ashx?DocumentId=103188",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council Information Package - October 7, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=ce6b59ea-3318-44d1-874f-5a674c79f40c&Agenda=Agenda&lang=English",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "E-Scooters and E-bikes",
+      "url": "https://www.oakville.ca/transportation-roads/traffic-road-safety/electric-scooters-bikes/",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "E-Scooter Implementation Review Project",
+      "url": "https://www.oakville.ca/transportation-roads/transportation-roads-studies-and-plans/e-scooter-implementation-review-project/",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Have your say on e-Scooter use and regulations",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/have-your-say-on-e-scooter-use-and-regulations/",
+      "published": "2026-06-29",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

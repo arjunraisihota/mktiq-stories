@@ -1,0 +1,131 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-06"
+  },
+  "slug": "halton-265-kerr-street-supportive-housing",
+  "headline": "A 52-unit supportive-housing building opened on Kerr Street with a seniors' wellness hub",
+  "dek": "Halton Region's assisted and supportive-housing building at 265 Kerr Street opened in September 2025. The 52-unit building includes 22 dedicated supportive units and a Community Wellness Hub run by Links2Care, and all three levels of government paid for it.",
+  "summary": "A Halton Region supportive-housing building on Kerr Street, with 22 supportive units and a wellness hub.",
+  "tldr": [
+    "Halton Region opened a 52-unit assisted and supportive-housing building at 265 Kerr Street in Oakville's Kerr Village on 9 September 2025.",
+    "It includes 22 dedicated supportive-housing units and a Community Wellness Hub operated by Links2Care through the Connected Care Halton Ontario Health Team.",
+    "All three levels of government funded it: Halton Region $16.4 million, the province $14.9 million and the federal government $9.3 million."
+  ],
+  "whyItMatters": "Supportive housing is scarce in Oakville, and this adds 22 supportive units, with an on-site hub offering social, recreational and health-education services to help seniors stay healthy and independent.",
+  "publishedAt": "2026-10-06",
+  "updatedAt": "2026-10-11",
+  "eventDate": "2025-09-09",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "lat": 43.4425309,
+    "lon": -79.6791938,
+    "label": "265 Kerr Street"
+  },
+  "topic": "housing",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "kerr-village"
+  ],
+  "townWide": false,
+  "developments": [
+    "263-kerr-st"
+  ],
+  "seoTitle": "265 Kerr Street supportive housing opens in Oakville",
+  "seoDescription": "Halton Region's 52-unit assisted and supportive-housing building at 265 Kerr Street in Oakville opened in September 2025, with a Links2Care wellness hub.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region opened a new assisted and supportive-housing building at 265 Kerr Street in Oakville's Kerr Village on 9 September 2025. The 52-unit building includes 22 dedicated supportive-housing units — homes paired with on-site support for residents facing chronic health and mobility challenges — alongside a Community Wellness Hub."
+    },
+    {
+      "kind": "section",
+      "heading": "What is inside",
+      "id": "inside"
+    },
+    {
+      "kind": "p",
+      "text": "The Community Wellness Hub is operated by Links2Care through the Connected Care Halton Ontario Health Team. Halton Region says the hub provides social, recreational and health-education services intended to help seniors stay healthy and live independently."
+    },
+    {
+      "kind": "facts",
+      "caption": "265 Kerr Street, as stated by Halton Region",
+      "rows": [
+        {
+          "label": "Total units",
+          "value": "52"
+        },
+        {
+          "label": "Dedicated supportive-housing units",
+          "value": "22"
+        },
+        {
+          "label": "On site",
+          "value": "Community Wellness Hub, operated by Links2Care"
+        },
+        {
+          "label": "Opened",
+          "value": "9 September 2025"
+        },
+        {
+          "label": "Halton Region funding",
+          "value": "$16.4 million"
+        },
+        {
+          "label": "Provincial funding",
+          "value": "$14.9 million"
+        },
+        {
+          "label": "Federal funding",
+          "value": "$9.3 million (CMHC Rapid Housing Initiative)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville's housing debate is usually about market supply and height, but the hardest gap to close is supportive housing — homes with care attached for people who cannot live fully independently. Twenty-two such units is a small number against the need, yet each is a scarce, deeply affordable home in a central, walkable part of town, built with public money from all three levels of government. It is the kind of housing the Region's own reporting flags as chronically undersupplied."
+    },
+    {
+      "kind": "note",
+      "text": "The unit counts and funding figures above are as stated by Halton Region, which funded and built the project. Links2Care operates the on-site wellness hub."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-11",
+      "text": "An earlier version said the building offers on-site health services and that its wellness hub brings care to residents. Halton Region's news release says the hub provides social, recreational and health education services to help seniors stay healthy and independent."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Halton Region opens 52-unit assisted and supportive housing building in Oakville",
+      "url": "https://www.halton.ca/news/media-releases/2025/halton-region-opens-52-unit-assisted-and-supportiv",
+      "published": "2025-09-09",
+      "retrieved": "2026-10-06"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Getting Housing Built Fast: 265 Kerr Street officially opens",
+      "url": "https://www.halton.ca/news/halton-highlights/2025/getting-housing-built-fast-265-kerr-street-officia",
+      "retrieved": "2026-10-06"
+    }
+  ],
+  "relatedStories": [
+    "oakville-state-of-housing-report-2026",
+    "oakville-official-plan-housing-policies-opa78"
+  ]
+}

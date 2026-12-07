@@ -1,0 +1,87 @@
+{
+  "slug": "hamilton-police-drone-first-responder-pilot-286448-ontario-grant",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Hamilton Police get $286,448 in provincial money for a drone first-responder pilot",
+  "dek": "Ontario's Proceeds of Crime front-line policing grant will fund a Hamilton Police \"Drone as a First Responder\" pilot over three years, sending drones to high-risk incidents for real-time aerial information, according to the Province.",
+  "summary": "Ontario grants Hamilton Police $286,448 for a three-year drone first-responder pilot.",
+  "tldr": [
+    "Hamilton Police Service is receiving $286,448 over three years from Ontario's Proceeds of Crime – Front-Line Policing Grant for a Drone as a First Responder Pilot Program.",
+    "The Province says the drones are meant to give real-time aerial intelligence at high-risk incidents, improve response times and prevent escalation.",
+    "Hamilton Police had not published details such as a start date or flight rules as of November 5."
+  ],
+  "whyItMatters": "A drone sent to emergency calls would be a new tool for Hamilton Police, and the Province's description does not yet say when it starts or how it will be governed.",
+  "publishedAt": "2026-11-05",
+  "eventDate": "2026-11-04",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Police get $286,448 for a drone responder pilot",
+  "seoDescription": "Ontario's Proceeds of Crime grant gives Hamilton Police $286,448 over three years for a Drone as a First Responder pilot. What the Province says it does.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "On November 4, 2026, the Ontario government said it is investing $6 million over three years in crime prevention and community safety through the Proceeds of Crime – Front-Line Policing Grant, which is open to municipal and First Nations police services and to municipalities policed by the Ontario Provincial Police. The Ministry of the Solicitor General's list of recipients includes the Hamilton Police Service, with $286,448 for a Drone as a First Responder Pilot Program."
+    },
+    {
+      "kind": "facts",
+      "caption": "Hamilton's line in the Province's November 4 backgrounder",
+      "rows": [
+        {
+          "label": "Recipient",
+          "value": "Hamilton Police Service"
+        },
+        {
+          "label": "Amount",
+          "value": "$286,448, over the next three years"
+        },
+        {
+          "label": "Project",
+          "value": "Drone as a First Responder Pilot Program"
+        },
+        {
+          "label": "Grant",
+          "value": "Proceeds of Crime – Front-Line Policing Grant ($6 million province-wide over three years)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the pilot is for",
+      "id": "purpose"
+    },
+    {
+      "kind": "p",
+      "text": "The Province describes the project as a drone-assisted response program to provide real-time aerial intelligence for high-risk incidents and improve situational awareness. It says the initiative responds to rising call volumes and resource constraints, and aims to improve response times, prevent escalation and make better use of resources."
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton's amount, $286,448, is the same figure the backgrounder lists for many other services, including Barrie, Brantford, Cornwall and Durham Region. Several other recipients also plan to use drones, among them Barrie, as part of a community safety operations centre, and LaSalle, for a unit watching the Detroit River."
+    },
+    {
+      "kind": "note",
+      "text": "The backgrounder does not say when Hamilton's pilot will start, how many drones it will use, which calls they will be sent to or what privacy rules will apply. Hamilton Police had not published a release about the program as of November 5."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Protecting Ontario with Proceeds of Crime",
+      "url": "https://news.ontario.ca/en/release/1008234/protecting-ontario-with-proceeds-of-crime",
+      "published": "2026-11-04",
+      "retrieved": "2026-11-05"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-police-pause-crime-stoppers-tip-system-breach-how-to-report"
+  ]
+}

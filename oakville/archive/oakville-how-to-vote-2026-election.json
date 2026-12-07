@@ -1,0 +1,170 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-14"
+  },
+  "slug": "oakville-how-to-vote-2026-election",
+  "headline": "How to vote in Oakville's October 26 municipal election: advance polls, Election Day, proxy and curbside options",
+  "dek": "Advance voting runs at multiple locations across Oakville until October 18. On Election Day, Monday, October 26, voters can cast a ballot at any polling station in their ward. Curbside and proxy voting are also available.",
+  "summary": "How to vote in Oakville's 2026 election: advance polls until Oct. 18, Election Day Oct. 26, proxy and curbside options.",
+  "tldr": [
+    "Advance voting runs at multiple locations until Saturday, October 18; the Town's elections site lists locations and hours.",
+    "On Election Day, Monday, October 26, voters can vote at any location in their ward.",
+    "Curbside voting is available on Election Day and proxy voting requires a form certified by the Town Clerk."
+  ],
+  "whyItMatters": "Several voting options close before October 26, and voters who know the rules and deadlines can avoid a wasted trip.",
+  "publishedAt": "2026-10-14",
+  "updatedAt": "2026-10-27",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "How to vote in Oakville's 2026 election: polls and proxy",
+  "seoDescription": "Oakville 2026 election: advance polls until Oct. 18, Election Day Oct. 26 at any ward location, plus curbside and proxy voting. ID rules and results.",
+  "seeAlso": [
+    {
+      "lead": "See who is running in every race:",
+      "label": "Oakville 2026 election certified candidates",
+      "href": "/news/oakville-2026-municipal-election-candidates/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-10-18",
+      "precision": "day",
+      "label": "Advance voting ends",
+      "detail": "Multiple locations across Oakville; check elections.oakville.ca for addresses and hours.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "time": "20:00",
+      "label": "Election Day",
+      "detail": "Vote at any polling station in your ward. Unofficial results posted after polls close.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "New term of Council begins",
+      "event": "oakville-council-term-2026-begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What you are voting for",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says voters will elect a Mayor, Town Councillors, Town and Regional Councillors, and school board representatives on Monday, October 26, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Advance voting",
+      "id": "advance"
+    },
+    {
+      "kind": "p",
+      "text": "Advance voting runs at multiple locations across the Town until Saturday, October 18. The Town's October 13 release does not list specific addresses or hours on the page itself, directing voters instead to the Town's elections site for locations."
+    },
+    {
+      "kind": "section",
+      "heading": "Election Day",
+      "id": "election-day"
+    },
+    {
+      "kind": "p",
+      "text": "On Election Day, Monday, October 26, voters can cast a ballot at any polling station within their ward. The Town says voters must bring acceptable identification showing their name and address. A voter card is helpful but not required: eligible voters who do not have one can still vote."
+    },
+    {
+      "kind": "p",
+      "text": "Voters who are unsure which ward they live in can use the Town's \"Where Do I Vote\" tool to find their ward and assigned voting locations."
+    },
+    {
+      "kind": "section",
+      "heading": "Alternative ways to vote",
+      "id": "alternatives"
+    },
+    {
+      "kind": "facts",
+      "caption": "Alternative voting methods, as described by the Town",
+      "rows": [
+        {
+          "label": "Curbside voting",
+          "value": "Available on Election Day: a ballot is brought to the voter's vehicle"
+        },
+        {
+          "label": "Proxy voting",
+          "value": "A voter can appoint someone who is eligible to vote in Oakville; the proxy form must be certified by the Town Clerk before it can be used"
+        },
+        {
+          "label": "Other accommodations",
+          "value": "Contact the Elections team at 905-815-6015 or elections@oakville.ca"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who can vote",
+      "id": "eligibility"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "You must be a Canadian citizen and at least 18 years old.",
+        "You must be a resident of Oakville, or an owner or tenant of land in Oakville, or the spouse of an owner or tenant.",
+        "You must not be prohibited from voting by law.",
+        "The Town notes that permanent residents who are not Canadian citizens are not eligible to vote in the municipal election."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Results",
+      "id": "results"
+    },
+    {
+      "kind": "p",
+      "text": "Unofficial results will be posted at elections.oakville.ca after all voting locations close on October 26. Results will also be displayed live in the South Atrium at Town Hall, 1225 Trafalgar Road, and the public is welcome to attend. Official results will be posted after the Town Clerk certifies them."
+    },
+    {
+      "kind": "p",
+      "text": "The new term of Council begins on November 15, 2026, as the Municipal Elections Act sets; the Town's 2026 calendar marks Monday, November 16 for the new Council's inaugural meeting."
+    },
+    {
+      "kind": "note",
+      "text": "The Town's release links to its elections site, \"Know Before You Vote\" page, and \"Where Do I Vote\" tool for details this page does not include, such as advance voting locations and hours. Check those pages for the most current information."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Vote to shape Oakville’s future on October 26, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/vote-to-shape-oakville%E2%80%99s-future-on-october-26-2026/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-14"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Municipal Elections Act, 1996, S.O. 1996, c. 32 (s. 6(1))",
+      "url": "https://www.ontario.ca/laws/statute/96m32",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Mayor's Town of Oakville 2026 Calendar (PDF)",
+      "url": "https://www.oakville.ca/oakville/media/Documents/Town%20Hall/Calendar-2026.pdf",
+      "retrieved": "2026-10-27"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-27",
+      "text": "An earlier version said the new term of Council begins November 16, 2026, the date the Town's October 13 release gave. Under section 6(1) of the Municipal Elections Act, 1996, the term begins November 15, 2026. November 16 is the date of the new Council's inaugural meeting on the Town's 2026 calendar."
+    }
+  ]
+}

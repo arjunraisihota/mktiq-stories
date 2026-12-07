@@ -1,0 +1,131 @@
+{
+  "slug": "guelph-santa-claus-parade-december-5-2026-downtown-road-closures-bus-detours-seven-routes",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Guelph Santa Claus Parade Saturday, Dec. 5: downtown closures 3 to 9 p.m., seven bus routes detour",
+  "dek": "The parade starts at 5:30 p.m. Routes 3, 9, 10, 11, 20, 98 and 99 are detoured while downtown roads are closed, with several stops moved to Guelph Central Station platforms.",
+  "summary": "Downtown Guelph closures and bus detours for the December 5 Santa Claus Parade.",
+  "tldr": [
+    "The Guelph Santa Claus Parade is on Saturday, December 5, 2026, at 5:30 p.m. downtown.",
+    "The City says downtown road closures run from 3 p.m. to 9 p.m.",
+    "Routes 3 Westmount, 9 Waterloo, 10 Paisley, 11 Silvercreek, 20 Northwest Industrial, 98 Speedvale and 99 Mainline are detoured."
+  ],
+  "whyItMatters": "Bus riders may need to board at a different stop, and drivers should expect closed streets downtown from mid-afternoon.",
+  "whatsNext": "Downtown closures begin at 3 p.m. on Saturday, December 5, and the parade starts at 5:30 p.m.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:29",
+  "eventDate": "2026-12-01",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Guelph Santa Claus Parade Dec. 5: closures and bus detours",
+  "seoDescription": "Guelph Santa Claus Parade Dec. 5 at 5:30 p.m.: downtown road closures from 3 to 9 p.m. and detours on seven Guelph Transit routes.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Downtown road closures and bus detours begin",
+      "kind": "milestone",
+      "time": "15:00"
+    },
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Guelph Santa Claus Parade",
+      "kind": "milestone",
+      "time": "17:30"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Closures and parade time",
+      "id": "when"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph says downtown road closures for the Santa Claus Parade run on Saturday, December 5, 2026, starting at 3 p.m. and lasting until 9 p.m. The parade organizer lists the parade for 5:30 p.m. in downtown Guelph, with a Santa Run leaving the River Run Centre at 5 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Detoured routes",
+      "id": "routes"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "3 Westmount",
+        "9 Waterloo",
+        "10 Paisley",
+        "11 Silvercreek",
+        "20 Northwest Industrial",
+        "98 Speedvale",
+        "99 Mainline"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City advisory gives turn-by-turn detours and lists every closed stop with its alternate. Many alternates are platforms at Guelph Central Station."
+    },
+    {
+      "kind": "section",
+      "heading": "Examples of stop changes",
+      "id": "stops"
+    },
+    {
+      "kind": "facts",
+      "caption": "Some of the closures listed by the City",
+      "rows": [
+        {
+          "label": "9 Waterloo",
+          "value": "Wyndham at Fountain southbound and Macdonell at Wilson eastbound close; use Central Station Platform 6"
+        },
+        {
+          "label": "10 Paisley",
+          "value": "Paisley stops at Norfolk, Glasgow, Yorkshire and Harrison westbound close, among others; use Platform 19"
+        },
+        {
+          "label": "99 Mainline northbound",
+          "value": "Gordon, Norfolk and several Woolwich Street stops close; alternates are Platform 18 or Woodlawn Smart Centres, depending on the stop"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Check the full advisory for your stop before you travel. The Spirit of the Season festival, which includes the parade, also lists a special Route 99 shuttle for parade night, run with Guelph Transit."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Detour and Stop Closure Advisory: December 5 at 3 p.m. to 9 p.m., Santa Claus Parade",
+      "url": "https://guelph.ca/service-interruption/detour-and-stop-closure-advisory-santa-claus-parade/",
+      "retrieved": "2026-12-02",
+      "published": "2026-12-01"
+    },
+    {
+      "publisher": "Guelph Santa Claus Parade",
+      "title": "Guelph Santa Claus Parade (organizer home page)",
+      "url": "https://www.guelphsantaparade.com/",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Guelph Santa Claus Parade",
+      "title": "Santa Run",
+      "url": "https://www.guelphsantaparade.com/santa-run",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Guelph Santa Claus Parade",
+      "title": "Spirit of the Season: Getting here",
+      "url": "https://www.spiritoftheseasonguelph.com/gettinghere",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

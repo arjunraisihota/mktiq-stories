@@ -1,0 +1,117 @@
+{
+  "slug": "cambridge-winterfest-preston-tree-lighting-december-3-hespeler-music-and-lights-december-4-2026",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Cambridge Winterfest: Preston tree lighting Thursday, December 3; Hespeler Music and Lights Friday, December 4",
+  "dek": "The City says everyone is invited: the Preston tree lighting at Central Park runs 6 to 8 p.m., and Hespeler's event runs 6 to 8:30 p.m. across three locations on Tannery and Queen Streets.",
+  "summary": "Winterfest evenings in Preston (December 3) and Hespeler (December 4), with a Route 203 bus notice for December 4.",
+  "tldr": [
+    "Preston tree lighting: Thursday, December 3, 6 to 8 p.m., Central Park, 615 King St. E.",
+    "Music and Lights in the Village, Hespeler: Friday, December 4, 6 to 8:30 p.m., at three locations on Tannery St. E. and Queen St. E.",
+    "A Grand River Transit notice lists a one-day Route 203 detour on Friday, December 4, on Queen and Tannery Streets."
+  ],
+  "whyItMatters": "Anyone heading to either evening can plan the trip, and Route 203 riders near Tannery and Queen Streets should check the detour for December 4.",
+  "whatsNext": "The Preston tree lighting is Thursday, December 3, from 6 to 8 p.m.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-12-01",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Cambridge Winterfest: Preston Dec. 3, Hespeler Dec. 4",
+  "seoDescription": "Winterfest in Cambridge: Preston tree lighting December 3 at Central Park and Music and Lights in Hespeler December 4, plus a Route 203 detour notice.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Preston Tree Lighting, Central Park",
+      "detail": "6 to 8 p.m., 615 King St. E.",
+      "kind": "milestone",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Music and Lights in the Village, Hespeler",
+      "detail": "6 to 8:30 p.m. at three locations",
+      "kind": "milestone",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Grand River Transit Route 203 detour: Queen St. and Tannery St.",
+      "detail": "One-day closure listed by GRT",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Preston tree lighting, Thursday, December 3",
+      "id": "preston"
+    },
+    {
+      "kind": "p",
+      "text": "Winterfest continues this week with two evenings in Preston and Hespeler, the City of Cambridge said in a December 1 release. At Central Park in Preston, 615 King St. E., the community Christmas tree is lit on Thursday, December 3, from 6 to 8 p.m. The City lists live music and performances and light displays."
+    },
+    {
+      "kind": "section",
+      "heading": "Music and Lights in the Village, Friday, December 4",
+      "id": "hespeler"
+    },
+    {
+      "kind": "p",
+      "text": "The next evening the celebration moves to Hespeler for Music and Lights in the Village, from 6 to 8:30 p.m. The City lists a tree lighting ceremony, musical entertainment, crafts and more at three locations."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Cambridge Public Library Hespeler, 5 Tannery St. E.",
+        "Hespeler Town Hall, 11 Tannery St. E.",
+        "St Andrew's Hespeler Presbyterian Church, 73 Queen St. E."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Getting there",
+      "id": "getting-there"
+    },
+    {
+      "kind": "p",
+      "text": "A Grand River Transit notice posted December 2 lists a one-day detour for Route 203 on Friday, December 4, 2026. Queen Street from Tannery Street to Guelph Avenue and Tannery Street from Adam Street to Queen Street are listed as closed. For Route 203 buses outbound to Sportsworld Crossing and Conestoga College, the closed stop at Tannery and Queen is replaced by stops at Franklin and Adam and at Guelph and Sheffield. The notice does not say why the streets are closed."
+    },
+    {
+      "kind": "note",
+      "text": "The City's Winterfest page says evening events use lighting that may bother people who are sensitive to light, and that onsite staff can sign out a sensory kit. It points riders to the Grand River Transit website for routes and schedules. The full Winterfest list is at cambridge.ca/Winterfest."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Winterfest brings festive cheer to Preston and Hespeler this week",
+      "url": "https://www.cambridge.ca/news/posts/winterfest-brings-festive-cheer-to-preston-and-hespeler-this-week/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Cambridge",
+      "title": "Winterfest",
+      "url": "https://www.cambridge.ca/winterfest/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Grand River Transit",
+      "title": "Detour: Queen St – Tannery St to Guelph Ave, Adam St to Queen St - CLOSED",
+      "url": "https://www.grt.ca/alerts-and-detours/posts/detour-queen-st-tannery-st-to-guelph-ave-adam-st-to-queen-st-closed/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

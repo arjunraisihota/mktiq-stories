@@ -1,0 +1,102 @@
+{
+  "slug": "halton-hills-2027-building-permit-fees-public-meeting-november-9",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Halton Hills holds a public meeting November 9 on a proposed increase to 2027 building permit fees",
+  "dek": "The Town says the hybrid meeting, in person at Town Hall or on Zoom, will gather public comment on higher fees for building permits. Staff's report is due on the Town's municipal calendar on October 30.",
+  "summary": "Public meeting November 9 on proposed 2027 building permit fee increase; report due October 30.",
+  "tldr": [
+    "The Town of Halton Hills will hold a public meeting on Monday, November 9, 2026, on a proposed increase to its existing building permit fees for 2027.",
+    "People can attend in person at Town Hall or electronically by Zoom; the Town's notice carries the login details.",
+    "The report on the proposed 2027 fees is due to appear on the Town's municipal calendar on October 30, 2026."
+  ],
+  "whyItMatters": "Anyone planning to renovate, build an addition or build a new home or business in 2027 will pay building permit fees, and this is the Town's formal chance to hear comments before the fees are changed.",
+  "publishedAt": "2026-10-25",
+  "eventDate": "2026-10-19",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Hills 2027 building permit fees: Nov. 9 meeting",
+  "seoDescription": "Halton Hills will hold a public meeting on Monday, November 9, 2026, on a proposed increase to building permit fees for 2027. The report is due October 30.",
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "Report on proposed 2027 building permit fees due online",
+      "detail": "The Town says it will be available on its Municipal Calendar.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-09",
+      "precision": "day",
+      "label": "Public meeting on proposed 2027 building permit rates and fees",
+      "detail": "Hybrid: in person at Town Hall or by Zoom. The Town's notice gives no start time.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town announced",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "On October 19, the Town of Halton Hills gave notice of a public meeting on its proposed 2027 rates and fees for building permits, to take place on Monday, November 9, 2026. The Town says the purpose is to obtain public comments on a proposed increase to its existing building permit fees, and that the meeting is being held under Section 7 of the Building Code Act, 1992."
+    },
+    {
+      "kind": "p",
+      "text": "The notice does not say by how much fees would rise, and this story does not estimate a figure. The Town says the report on the proposed 2027 fees will be posted on the Town's Municipal Calendar on October 30, 2026, which is the first place the proposed amounts should appear."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "p",
+      "text": "The Town describes the November 9 session as a hybrid meeting. Members of the public can attend in person at Town Hall, 1 Halton Hills Drive, or join electronically by Zoom. The Zoom link, phone number and webinar ID are in the Town's notice. The notice does not state a start time. The Town's municipal calendar lists a regular Council meeting that day from 3 p.m. to 8 p.m. in Council Chambers, but the notice does not say the fee meeting is part of it, so anyone planning to attend should confirm the time with the Town. The Town's main number is 905-873-2600."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the current fees are",
+      "id": "current-fees"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's Building Permits page says permit fees are calculated from a preliminary review of the submitted application, and that additional fees may apply after a more detailed review. The current fee schedule is a separate PDF linked from that page, which is where readers can compare today's fees with the proposed 2027 ones once the report is posted."
+    },
+    {
+      "kind": "note",
+      "text": "Dates are as stated in the Town of Halton Hills' notice of October 19, 2026. The meeting time and any change to the schedule should be confirmed with the Town."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Notice of Public Meeting: Proposed 2027 Rates and Fees for Building Permits",
+      "url": "https://www.haltonhills.ca/town-hall/news/notice-of-public-meeting-proposed-2027-rates-and-fees-for-building-permits",
+      "published": "2026-10-19",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Building Permits",
+      "url": "https://www.haltonhills.ca/building-permits",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Municipal Calendar",
+      "url": "https://calendar.haltonhills.ca/meetings/Index",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

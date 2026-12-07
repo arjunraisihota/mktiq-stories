@@ -1,0 +1,131 @@
+{
+  "slug": "hamilton-major-transit-station-areas-official-plan",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton committee approves density rules for 19 station areas around GO stations and LRT stops, a step toward inclusionary zoning",
+  "dek": "Planning Committee approved official plan amendments setting boundaries and minimum densities for Major Transit Station Areas around Hamilton's three GO stations and 17 planned LRT stops. The core amendments go to the Province for approval.",
+  "summary": "Committee approves official plan rules for 19 transit station areas; Province has final say.",
+  "tldr": [
+    "The amendments delineate 19 Major Transit Station Areas and make all of them Protected Major Transit Station Areas with minimum densities.",
+    "Provincial targets are 160 residents and jobs per hectare near LRT stops and 150 near GO stations; no parking minimums apply in these areas.",
+    "Inclusionary Zoning can only be applied once the Minister of Municipal Affairs and Housing approves the amendments."
+  ],
+  "whyItMatters": "These station-area rules set minimum densities for new buildings near Hamilton's GO stations and future LRT stops, and the City cannot require affordable units through Inclusionary Zoning until the Province approves them.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-29",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "transit",
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "status": "recommended",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "Hamilton transit station areas: density rules advance",
+  "seoDescription": "Hamilton committee approved official plan amendments for 19 Major Transit Station Areas around GO stations and LRT stops. The Province has final say.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the committee approved",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton's Planning Committee voted 8 to 0 on September 29, 2026, after a statutory public meeting at which no members of the public spoke, to approve Report PED23105(b) and its draft official plan amendments for Major Transit Station Areas, according to the committee's minutes."
+    },
+    {
+      "kind": "p",
+      "text": "Staff say the amendments implement the Provincial Planning Statement (2024) and Planning Act requirements for Hamilton's three existing GO rail stations and 17 planned Light Rail Transit stops. They are split into two kinds: amendments under Section 26 of the Planning Act, which the Minister of Municipal Affairs and Housing must approve, and amendments under Section 17 with supporting transit-oriented policies that are not subject to provincial approval."
+    },
+    {
+      "kind": "facts",
+      "caption": "From staff Report PED23105(b) (September 29, 2026)",
+      "rows": [
+        {
+          "label": "Station areas",
+          "value": "19 Major Transit Station Areas, all proposed as Protected Major Transit Station Areas"
+        },
+        {
+          "label": "Minimum density targets",
+          "value": "160 residents and jobs per hectare around LRT stops; 150 around GO stations"
+        },
+        {
+          "label": "Downtown",
+          "value": "Higher targets for the James / Hamilton GO Centre and Mary station areas, matching the Urban Growth Centre target"
+        },
+        {
+          "label": "Parking",
+          "value": "No required parking minimums in any station area"
+        },
+        {
+          "label": "Plans amended",
+          "value": "Urban Hamilton Official Plan, and the former Region and former City of Hamilton plans for the West Harbour area"
+        },
+        {
+          "label": "Provincial review fee",
+          "value": "$14,065"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What changes for new buildings",
+      "id": "what-changes"
+    },
+    {
+      "kind": "p",
+      "text": "The Section 26 amendments add a table of minimum density targets for each station area, map their boundaries, and add maps for each protected area assigning minimum densities that individual development applications must meet. The Section 17 amendments support consolidating lots on the priority transit corridor and confirm there are no parking minimums in station areas; they are to be held in abeyance until the Minister approves the corresponding provincial-approval amendments."
+    },
+    {
+      "kind": "p",
+      "text": "A consultant's addendum report concluded all 19 station areas are expected to meet the provincial density targets at full build-out under existing permissions, so staff do not expect significant zoning changes. The zoning by-law must be updated within one year of provincial approval."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters for affordable housing",
+      "id": "inclusionary-zoning"
+    },
+    {
+      "kind": "p",
+      "text": "Under the Planning Act, Inclusionary Zoning policies can only apply in approved Protected Major Transit Station Areas. The report says Hamilton's Inclusionary Zoning framework cannot be implemented until the Minister approves the station-area amendments, and that community engagement on the market feasibility study is the next stage of that work."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Once Council adopts the amendments, the Section 26 amendments go to the Ministry of Municipal Affairs and Housing, which will seek public comment through the Environmental Registry of Ontario before deciding. The report notes the Minister can modify boundaries and densities. It says the Province has in most cases not modified such amendments where municipalities showed they meet the density targets, citing London and Kitchener, but points to Toronto, where the Province raised height and density permissions in some station areas by three or four times after about two and a half years of review."
+    },
+    {
+      "kind": "note",
+      "text": "This is a committee decision. Planning Committee's minutes were on the October 7, 2026, Council agenda, but Council's minutes were not yet posted when this story was written, so Council's adoption is not confirmed here."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Planning Committee Minutes PLC 26-013, September 29, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510412",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "PED23105(b) – Major Transit Station Areas and Protected Major Transit Station Areas – Draft Official Plan Amendments (City Wide)",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=509129",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-mid-rise-zones-additional-dwelling-units-zoning-changes",
+    "hamilton-hsr-next-fall-2027-proposed-changes"
+  ]
+}

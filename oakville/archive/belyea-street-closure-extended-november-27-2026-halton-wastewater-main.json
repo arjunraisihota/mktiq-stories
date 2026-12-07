@@ -1,0 +1,95 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-20"
+  },
+  "slug": "belyea-street-closure-extended-november-27-2026-halton-wastewater-main",
+  "headline": "Belyea Street closure between East River Street and East Street extended to November 27",
+  "dek": "The Town of Oakville says Belyea Street stays closed from East River Street to East Street until November 27, 2026 for Halton Region wastewater main replacement. The closure was previously scheduled to end on November 14.",
+  "summary": "Belyea Street stays closed from East River Street to East Street until November 27, 2026, the Town says.",
+  "tldr": [
+    "Belyea Street will continue to be closed from East River Street to East Street until November 27, 2026, the Town of Oakville says.",
+    "The closure is for Halton Region wastewater main replacement, has been in effect since May 2026 and was previously scheduled to end on November 14.",
+    "The detour is Sovereign Street, Bronte Road and Hixon Street. Local access will be maintained."
+  ],
+  "whyItMatters": "Drivers who use Belyea Street need to keep following the detour until November 27, the new scheduled end date.",
+  "publishedAt": "2026-11-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "bronte"
+  ],
+  "seoTitle": "Belyea Street closure extended to November 27, 2026",
+  "seoDescription": "Belyea Street in Oakville stays closed from East River Street to East Street until November 27, 2026 for wastewater main work. Detour and contact details.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town says",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "Belyea Street will continue to be closed from East River Street to East Street, the Town of Oakville said in a service disruption notice dated November 20, 2026. The closure is for Halton Region wastewater main replacement and has been extended until November 27, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The notice says the closure was previously scheduled to end on November 14, 2026 and has been in effect since May 2026. It does not give a reason for the extension."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting around it",
+      "id": "detour"
+    },
+    {
+      "kind": "facts",
+      "caption": "Belyea Street closure, from the Town's notice",
+      "rows": [
+        {
+          "label": "Closed",
+          "value": "Belyea Street from East River Street to East Street"
+        },
+        {
+          "label": "Now scheduled to end",
+          "value": "November 27, 2026"
+        },
+        {
+          "label": "Previous end date",
+          "value": "November 14, 2026"
+        },
+        {
+          "label": "In effect since",
+          "value": "May 2026"
+        },
+        {
+          "label": "Reason",
+          "value": "Halton Region wastewater main replacement"
+        },
+        {
+          "label": "Detour",
+          "value": "Sovereign Street, Bronte Road and Hixon Street"
+        },
+        {
+          "label": "Local access",
+          "value": "Will be maintained"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "From the Town of Oakville's notice of November 20, 2026, read the same day. The notice directs all inquiries to Access Halton at 905-825-6000."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Belyea Street extended to November 27, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-belyea-street-extended-to-november-27-2026/",
+      "published": "2026-11-20",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "relatedStories": [
+    "sherin-vickery-tennyson-drive-closures-extended-february-2027-halton-wastewater"
+  ]
+}

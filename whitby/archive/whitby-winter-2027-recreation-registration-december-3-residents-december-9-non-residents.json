@@ -1,0 +1,131 @@
+{
+  "slug": "whitby-winter-2027-recreation-registration-december-3-residents-december-9-non-residents",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Whitby winter 2027 recreation registration: residents sign up Thursday, Dec. 3 at 9 a.m., non-residents from Dec. 9",
+  "dek": "Aquatics registration for residents opened December 1 at 9 a.m. The Town's other winter recreation programs open to residents on Thursday, December 3 at 9 a.m., and all programs open to non-residents on Wednesday, December 9.",
+  "summary": "Whitby opens winter 2027 recreation registration for residents Dec. 3 and non-residents Dec. 9.",
+  "tldr": [
+    "Residents can register for winter 2027 recreation programs from 9 a.m. on Thursday, December 3, 2026, online or in person; aquatics opened for residents on December 1.",
+    "Registration for all programs opens to non-residents at 9 a.m. on Wednesday, December 9.",
+    "New users must visit a recreation desk in person to create an account; the Town's Winter 2027 Program Guide is available to browse offline."
+  ],
+  "whyItMatters": "Resident-only windows mean families who register in the first days get first pick of winter swim lessons and programs before non-residents can sign up.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby winter 2027 recreation registration dates",
+  "seoDescription": "Whitby winter 2027 recreation registration: aquatics Dec. 1, programs Dec. 3 (residents), all programs Dec. 9 (non-residents), 9 a.m. How to register.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Winter 2027 recreation programs open to Whitby residents",
+      "detail": "9 a.m., online and in person.",
+      "kind": "milestone",
+      "time": "09:00"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "All winter 2027 programs open to non-residents",
+      "detail": "9 a.m.",
+      "kind": "milestone",
+      "time": "09:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The dates",
+      "id": "dates"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Tuesday, December 1, 2026, 9 a.m.",
+          "value": "All aquatics programs, residents only (already open)."
+        },
+        {
+          "label": "Thursday, December 3, 2026, 9 a.m.",
+          "value": "Recreation programs, residents only."
+        },
+        {
+          "label": "Wednesday, December 9, 2026, 9 a.m.",
+          "value": "All program registration opens to non-residents."
+        }
+      ],
+      "caption": "Winter 2027 registration, per the Town of Whitby"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Whitby says information on winter 2027 programs went online on Wednesday, November 18, 2026, so programs could be added to a wish list ahead of registration. Categories include children's and preschool, youth, aquatic leadership, aquafit and adult swim, swim lessons (including private, semi-private and March Break lessons), adult, 55+ and Station Gallery programs. A Winter 2027 Program Guide can be downloaded to browse offline."
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "how"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Online: log in to your ActiveNet Whitby account. Payment online is by Visa, AMEX or Mastercard; the Town says it cannot process Visa Debit online. For help, call 905-655-2010 or 905-668-7765.",
+        "In person: bring photo ID and proof of address if you need a new account with a Whitby address. New users must visit a recreation desk to create an account. In-person payment is by cash, debit or credit.",
+        "If you registered for a program in the last two years and have an email on file, you can activate your account online with \"Forgot My Password\"."
+      ]
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Brooklin Community Centre and Library, 8 Vipond Rd.",
+          "value": "905-655-2010"
+        },
+        {
+          "label": "Iroquois Park Sports Centre, 500 Victoria St. W.",
+          "value": "905-668-7765"
+        },
+        {
+          "label": "Whitby Civic Recreation Complex, 555 Rossland Rd. E.",
+          "value": "905-666-1991"
+        },
+        {
+          "label": "Whitby 55+ Recreation Centre, 801 Brock St. S.",
+          "value": "905-668-1424"
+        },
+        {
+          "label": "Fieldgate Sports Complex, 2 Gathering Pl.",
+          "value": "905-655-2870"
+        }
+      ],
+      "caption": "In-person registration locations"
+    },
+    {
+      "kind": "section",
+      "heading": "Refunds",
+      "id": "refunds"
+    },
+    {
+      "kind": "p",
+      "text": "Under the Town's policy, a program cancelled by the Town before it starts is fully refunded. A participant who withdraws at least three business days before the start date is eligible for a refund or account credit less a $10 plus HST administrative fee. After the second class, refunds are not available unless supported by medical documentation or approved by a supervisor. Drop-in tickets and 10-pass packages are non-refundable."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Register for a Recreation Program",
+      "url": "https://www.whitby.ca/explore-and-enjoy/parks-and-recreation/register-for-a-recreation-program/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

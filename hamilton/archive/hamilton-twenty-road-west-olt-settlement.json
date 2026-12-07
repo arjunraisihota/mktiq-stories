@@ -1,0 +1,99 @@
+{
+  "slug": "hamilton-twenty-road-west-olt-settlement",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "City says land tribunal approved Twenty Road West settlement after ruling Hamilton's urban boundary should expand",
+  "dek": "On August 17 the Ontario Land Tribunal ruled that Hamilton's urban boundary should expand by at least 1,600 gross developable hectares. The City says the Tribunal then approved a Twenty Road West settlement with affordable-housing and infrastructure terms.",
+  "summary": "Tribunal approves Twenty Road West settlement; City still opposes boundary expansion.",
+  "tldr": [
+    "On August 17, 2026, the Ontario Land Tribunal determined Hamilton's urban boundary should expand by at least 1,600 gross developable hectares.",
+    "The City says the Tribunal has approved the settlement agreement Council conditionally approved for the Twenty Road West lands, and that it requires 10 per cent of new homes in the expansion area to be affordable.",
+    "The City says it still opposes urban boundary expansion and that the settlement does not determine its approach to the other boundary expansion appeals before the Tribunal."
+  ],
+  "whyItMatters": "The Tribunal has determined that Hamilton's urban boundary should expand, and this settlement's terms show what the City says it has secured for one expansion area.",
+  "publishedAt": "2026-10-08",
+  "eventDate": "2026-09-29",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "development": [
+      "twenty-road-west-multiple-addresses"
+    ]
+  },
+  "status": "approved",
+  "statusAsOf": "2026-10-08",
+  "seoTitle": "Hamilton's Twenty Road West settlement approved by OLT",
+  "seoDescription": "The OLT approved the Twenty Road West settlement after ruling Hamilton's urban boundary should expand by at least 1,600 hectares. What the City says it secures.",
+  "keyDates": [
+    {
+      "date": "2026-08-17",
+      "precision": "day",
+      "label": "Tribunal rules the urban boundary should expand",
+      "detail": "By at least 1,600 gross developable hectares, to meet projected residential needs.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "On August 17, 2026, the Ontario Land Tribunal (OLT) determined that Hamilton's urban boundary \"should expand by at least 1,600 gross developable hectares to meet projected residential needs\", according to a City of Hamilton statement issued September 29, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "Anticipating that the Tribunal might rule that more urban land was required, Council had approved a conditional settlement agreement for the Twenty Road West lands. Following a settlement hearing, the City says, the OLT has approved that settlement."
+    },
+    {
+      "kind": "p",
+      "text": "The City's statement says it continues to oppose urban boundary expansion and defended Council's No Urban Boundary Expansion position throughout the OLT process. It describes the settlement as a way to secure planning and community benefits in the circumstances created by the Tribunal's ruling."
+    },
+    {
+      "kind": "section",
+      "heading": "What the City says the settlement includes",
+      "id": "settlement-terms"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Affordable housing: one in ten new homes built in the expansion area is to be affordable housing.",
+        "Shops and services: land along the future Garth Street extension is to be set aside for commercial uses such as shops, businesses and services.",
+        "Employment land: about 250 hectares of employment land is to stay protected for future jobs.",
+        "Infrastructure first: the Twenty Road West improvements, the Garth Street extension and the Dickenson Trunk Sewer are to be built before development starts, and the proponent is to pay for a joint environmental assessment of that work."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What it does not decide",
+      "id": "what-it-does-not-decide"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the Twenty Road West settlement does not determine how it will approach the other urban boundary expansion appeals still before the OLT. According to the statement, each appeal will be judged on its own merits, and the City will back only outcomes that it considers responsible development with meaningful benefits for residents."
+    },
+    {
+      "kind": "note",
+      "text": "The City's statement links to the OLT's hearing and settlement materials for the Twenty Road West lands. This article relies on the City's statement; it does not report the Tribunal's own reasons."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "City’s statement on Twenty Road West OLT decision",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/citys-statement-twenty-road-west-olt-decision",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

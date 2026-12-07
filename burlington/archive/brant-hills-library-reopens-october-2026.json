@@ -1,0 +1,107 @@
+{
+  "slug": "brant-hills-library-reopens-october-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Brant Hills library branch is set to reopen October 15 after an extended closure",
+  "dek": "Burlington Public Library's Brant Hills Branch, closed since September 8 while the roof and HVAC at Brant Hills Community Centre are replaced, is now planned to reopen on Thursday, October 15. Loans from the branch are due that day.",
+  "summary": "Brant Hills Branch plans to reopen Thursday, October 15 after roof and HVAC work.",
+  "tldr": [
+    "Brant Hills Branch has been closed since September 8, including its book drop, while the roof and HVAC are replaced.",
+    "The library now plans to reopen the branch on Thursday, October 15, after extending the closure.",
+    "Due dates for items borrowed from Brant Hills have been extended to October 15."
+  ],
+  "whyItMatters": "Brant Hills users have been without their branch and its book drop since September 8, and both their loans and the branch's drop-in programs are tied to the October 15 reopening.",
+  "publishedAt": "2026-10-08",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "facilities": [
+      "brant-hills-community-centre"
+    ]
+  },
+  "seoTitle": "Brant Hills library branch set to reopen Oct. 15, 2026",
+  "seoDescription": "Burlington Public Library's Brant Hills Branch, closed since Sept. 8 for roof and HVAC replacement, is planned to reopen Thursday, Oct. 15, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-10-15",
+      "precision": "day",
+      "label": "Brant Hills Branch planned reopening",
+      "detail": "Loans from the branch are also due this day.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington Public Library says its Brant Hills Branch, at 2255 Brant Street inside Brant Hills Community Centre, is now planned to reopen on Thursday, October 15. The branch has been closed since September 8, book drop included, and the library says the closure was extended because of ongoing construction."
+    },
+    {
+      "kind": "p",
+      "text": "The work replaces the roof and the heating, ventilation and air-conditioning system at Brant Hills Community Centre, including the library. As of October 8, the library's locations page lists the branch as closed to October 14."
+    },
+    {
+      "kind": "facts",
+      "caption": "Brant Hills Branch closure",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "2255 Brant Street"
+        },
+        {
+          "label": "Closed",
+          "value": "September 8 to October 14, including the book drop"
+        },
+        {
+          "label": "Planned reopening",
+          "value": "Thursday, October 15"
+        },
+        {
+          "label": "Work",
+          "value": "Roof and HVAC replacement at Brant Hills Community Centre"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Loans and programs",
+      "id": "loans-and-programs"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Due dates for items borrowed from Brant Hills have been extended to Thursday, October 15. Items can also be returned to any other branch.",
+        "Drop-in programs at the branch, including Family Storytime, Knit 'n' Natter and Queer Peers, are paused and expected to restart October 15.",
+        "People registered for other affected programs are being contacted directly about changes in date or location.",
+        "The closest open branches are Tansley Woods (1996 Itabashi Way) and Alton (3040 Tim Dobbie Drive)."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The library describes October 15 as the anticipated reopening date, and the closure has already been extended. Check the library's website before visiting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Brant Hills Branch Plans to Reopen October 15",
+      "url": "https://www.bpl.on.ca/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Hours & Locations",
+      "url": "https://www.bpl.on.ca/about/locations-hours",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

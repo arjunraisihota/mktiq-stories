@@ -1,0 +1,113 @@
+{
+  "slug": "barrie-municipal-parking-strategy-survey-open-until-december-16-pop-ups",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Barrie asks residents about downtown, waterfront and permit parking for a new parking strategy; survey open until December 16",
+  "dek": "The City of Barrie has opened a survey and scheduled three in-person pop-ups on December 2, 3 and 8 to gather input for its next Municipal Parking Strategy, an update to the 2020 strategy that is to go to Council in 2027.",
+  "summary": "Barrie's parking strategy survey is open until December 16, with three pop-ups.",
+  "tldr": [
+    "The City's parking survey on buildingbarrie.ca is open until December 16, 2026.",
+    "Staff hold pop-ups at Peggy Hill Team Community Centre on December 2 and at the downtown and Painswick library branches on December 3 and 8.",
+    "The strategy reviews downtown, waterfront and on-street parking, permits and payment technology; the project page targets Council review in late 2027."
+  ],
+  "whyItMatters": "The strategy will shape how much and where people pay to park downtown and at the waterfront, and how permit programs work.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-25",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie parking strategy survey: open until December 16",
+  "seoDescription": "Barrie's Municipal Parking Strategy survey is open until December 16, 2026, with pop-ups on December 2, 3 and 8. What the review covers and when Council sees it.",
+  "keyDates": [
+    {
+      "date": "2026-12-02",
+      "time": "16:30",
+      "precision": "day",
+      "label": "Parking strategy pop-up, Peggy Hill Team Community Centre",
+      "detail": "171 Mapleton Ave., 4:30 to 8:30 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "09:30",
+      "precision": "day",
+      "label": "Parking strategy pop-up, Barrie Public Library downtown branch",
+      "detail": "60 Worsley St., 9:30 a.m. to 12:30 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "09:30",
+      "precision": "day",
+      "label": "Parking strategy pop-up, Barrie Public Library Painswick branch",
+      "detail": "48 Dean Ave., 9:30 a.m. to 12:30 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Municipal Parking Strategy survey closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City is asking",
+      "id": "asking"
+    },
+    {
+      "kind": "p",
+      "text": "On November 25, the City of Barrie asked residents, businesses and visitors to share feedback on municipal parking to help form its next Municipal Parking Strategy, which it says will guide how Barrie manages and improves its parking system as the city grows. The City points to changing travel patterns, new development, downtown growth, waterfront enhancements and new parking technology as reasons for the review."
+    },
+    {
+      "kind": "p",
+      "text": "According to the project page on the City's Building Barrie engagement site, the strategy updates the City's 2020 Parking Strategy and reviews downtown parking, waterfront parking, on-street parking, permit programs such as the digital waterfront parking permit, parking technology and payment systems, parking operations, and future opportunities and challenges."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Complete the parking survey on buildingbarrie.ca/parking, open until December 16, 2026.",
+        "Wednesday, December 2, 4:30 to 8:30 p.m.: pop-up at Peggy Hill Team Community Centre, 171 Mapleton Ave.",
+        "Thursday, December 3, 9:30 a.m. to 12:30 p.m.: pop-up at the Barrie Public Library downtown branch, 60 Worsley St.",
+        "Tuesday, December 8, 9:30 a.m. to 12:30 p.m.: pop-up at the Barrie Public Library Painswick branch, 48 Dean Ave."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The City's release says the strategy will be developed next year and presented to City Council for consideration. The project timeline lists public engagement through late fall 2026 and winter 2027, a draft strategy in spring 2027, and Council review and approval in late 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "City launches public engagement on parking",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/city-launches-public-engagement-parking",
+      "published": "2026-11-25",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Municipal Parking Strategy | Building Barrie",
+      "url": "https://www.buildingbarrie.ca/parking",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

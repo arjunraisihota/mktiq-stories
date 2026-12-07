@@ -1,0 +1,128 @@
+{
+  "slug": "burlington-rambo-creek-erosion-work-victoria-emerald",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Burlington schedules Rambo Creek bank repairs near Brant Plaza from this fall to May 2027",
+  "dek": "An eroding 180-metre stretch of Rambo Creek next to Brant Plaza is being stabilized with an armourstone wall, a reshaped channel and new plantings. The City's schedule starts with tree removals this fall and finishes in-water work by March 2027.",
+  "summary": "Rambo Creek erosion repairs near Brant Plaza; tree removals this fall, done by May 2027.",
+  "tldr": [
+    "Erosion on the west bank of Rambo Creek has brought the top of the bank within less than a metre of private structures in places, the City says.",
+    "Construction was scheduled to start with tree removals in September 2026, with in-water work done by March 2027 and everything complete by May 2027.",
+    "Crews will mainly use the municipal Green Parking Lot at 533 John St. for access."
+  ],
+  "whyItMatters": "The work protects homes, businesses and storm pipes along a central Burlington creek, and it will bring construction traffic and tree removals to the area through the winter.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-16",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Rambo Creek erosion repairs near Brant Plaza, Burlington",
+  "seoDescription": "Burlington's Rambo Creek erosion repairs between Victoria Ave. and Emerald Cres.: armourstone wall, tree removals, in-water work done by March 2027.",
+  "keyDates": [
+    {
+      "date": "2027-03-01",
+      "precision": "month",
+      "label": "Rambo Creek in-water work scheduled to finish",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-05-01",
+      "precision": "month",
+      "label": "Rambo Creek restoration and construction scheduled to be complete",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The problem",
+      "id": "problem"
+    },
+    {
+      "kind": "p",
+      "text": "A City-wide creek erosion assessment completed in 2020 and 2021 flagged the section of Rambo Creek between Victoria Avenue and Emerald Crescent as a priority. The study area runs about 180 metres from the Victoria Avenue culvert to Emerald Crescent, beside Brant Plaza. According to the City, the channel has widened on its west side, bringing the top of the bank to within less than one metre of private infrastructure, including a parking area with a wooden fence and a concrete barrier wall. Several small storm outfalls are in poor condition, and runoff from the adjacent parking lot is adding to the erosion. Photos in the City's presentation show over-steepened banks, leaning gabion baskets and a timber retaining wall."
+    },
+    {
+      "kind": "section",
+      "heading": "The fix",
+      "id": "fix"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Minor realignment of the low-flow channel and regrading of the bank, restored with native plantings.",
+        "Regrading the creek bed into a natural pattern of riffles and pools.",
+        "An armourstone wall with a vegetated buttress to protect the toe of the bank, with storm pipes built into the wall.",
+        "A vegetation restoration plan for the disturbed area."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The design was presented at a public information centre on September 16 at the Central Arena auditorium, and the slides are posted on the City's project page. The City lists Aquafor Beech Ltd. as its consultant on the project."
+    },
+    {
+      "kind": "section",
+      "heading": "Timing and access",
+      "id": "timing"
+    },
+    {
+      "kind": "stages",
+      "caption": "Rambo Creek erosion control, Victoria Avenue to Emerald Crescent",
+      "steps": [
+        {
+          "label": "Design and public information centre",
+          "detail": "Design completed; presented September 16, 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Tree removals and construction start",
+          "detail": "Scheduled to begin in September 2026.",
+          "state": "next"
+        },
+        {
+          "label": "In-water work complete",
+          "detail": "March 2027.",
+          "state": "next"
+        },
+        {
+          "label": "Restoration and construction complete",
+          "detail": "May 2027.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's slides say the main construction access is through the municipal Green Parking Lot at 533 John St., north lot, with secondary access from south of Victoria Avenue. Work hours are listed as Monday to Friday, 7 a.m. to 7 p.m. The plan includes erosion and sediment controls, managing creek flow during construction, removing fish from work areas, a tree preservation plan and monitoring after construction. Residents with questions can contact the City's project manager in Engineering Services through the project page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Rambo Creek Erosion Control Project between Victoria Avenue and Emerald Crescent",
+      "url": "https://www.burlington.ca/news-and-notices/posts/stormwater-management-projects/rambo-creek-erosion-control-project-between-victoria-avenue-and-emerald-crescent/",
+      "published": "2026-09-15",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Detailed Design for Erosion Control Works, Rambo Creek Between Victoria Avenue and Emerald Crescent: Public Information Centre (slides)",
+      "url": "https://www.burlington.ca/media/oenncn04/rambo-creek-at-victoria-ave-pic-slides.pdf",
+      "published": "2026-09-16",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Rambo Creek at Victoria Avenue Erosion Control: Notice of Public Information Centre",
+      "url": "https://www.burlington.ca/media/wbdfqt2y/rambo-at-victoria-pic-notice_08_2026.pdf",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

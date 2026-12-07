@@ -1,0 +1,119 @@
+{
+  "slug": "burlington-downtown-parking-trails-sport-consultations-fall-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Burlington is replacing downtown parking pay stations and signs; its survey, and two other City reviews, are open this fall",
+  "dek": "Burlington's survey on downtown parking payment and signs runs to December 31, draft trails strategies are posted for comment, and a review of how fields and arenas are allocated is being validated before reports to Council in 2027.",
+  "summary": "Downtown parking survey to Dec. 31; trails strategies and sport allocation review in progress.",
+  "tldr": [
+    "The City says it is time to replace downtown parking pay stations and directional signs; its survey closes December 31, 2026.",
+    "Draft strategies for the Community Trails Strategy Update are posted for comment, with adoption expected in early 2027.",
+    "The Sport Policy Review, covering how City facilities are allocated, is validating findings this fall ahead of reports to Council in 2027."
+  ],
+  "whyItMatters": "Each of these reviews will shape decisions the new Council makes in 2027, from how downtown visitors pay to park to who gets time on City fields and in arenas.",
+  "publishedAt": "2026-10-09",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-fall-winter-events-2026",
+    "burlington-2026-property-tax-and-2027-budget"
+  ],
+  "seoTitle": "Burlington downtown parking survey and fall consultations",
+  "seoDescription": "Burlington's downtown parking pay station and signage survey closes Dec. 31, 2026. Trails strategy drafts and a sport facility review are under way.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Downtown parking payment and wayfinding survey closes",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-01",
+      "precision": "month",
+      "label": "Trails strategy enters finalization and report to Council (November 2026 to March 2027)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "First Sport Policy Review report to Council (Q1 2027)",
+      "detail": "A final report and presentation to Council is listed for Q2 2027.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Downtown parking",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington says it is time to replace its downtown parking pay stations and directional signs, and it is asking residents, visitors and downtown users how parking could be easier to find, access and pay for. The Parking Payment and Wayfinding Survey on the City's Get Involved Burlington site opened July 1 and closes December 31, 2026. The City says responses will be reported only in de-identified, aggregate form and may be included in a report to Council. The survey is available in print, in alternative formats or with communication support by contacting getinvolved@burlington.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "Trails plan",
+      "id": "trails"
+    },
+    {
+      "kind": "p",
+      "text": "The Community Trails Strategy Update, which updates the City's first trails strategy from 2015, was originally scheduled to finish in 2025 but has been extended, with completion and adoption now expected by early 2027. The City is preparing six draft strategies built around what it calls good for statements, and has identified 10 trail focus areas where improvements are most needed. The first strategy, Good for the Future, was posted for review, and a draft strategy on new and emerging modes is also in the project's document library. According to the project timeline, September and October 2026 are for reviewing the draft strategies, followed by plan finalization and a report to Council between November 2026 and March 2027. The project also now includes an Indigenous trails framework developed with the Indigenous Advisory Circle to the Mayor and other partners."
+    },
+    {
+      "kind": "section",
+      "heading": "Who gets the fields and arenas",
+      "id": "sport-policy"
+    },
+    {
+      "kind": "p",
+      "text": "The Sport Policy Review is updating the City's Facility Allocation Policy and creating two new policies, an Affiliate Group Policy and an Exclusive Use of Amenities Policy, to govern how limited recreation space is shared. The community survey has closed, and the City says a What We Heard report will be posted. The project timeline lists a validation session with community and user groups in fall 2026, a report to Council, listed as a CIP report, and a second phase of engagement in the fourth quarter of 2026, a first report to Council in the first quarter of 2027 and a final report in the second quarter of 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Also coming to Council",
+      "id": "also"
+    },
+    {
+      "kind": "p",
+      "text": "The Burlington Transit Strategic Plan, which will guide transit service for 2026 to 2030, is listed for a final report to committee and Council in the first quarter of 2027, after public meetings and a survey in the fall of 2025."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Downtown Paid Parking",
+      "url": "https://www.getinvolvedburlington.ca/paidparking",
+      "published": "2026-06-30",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Community Trails Strategy Update",
+      "url": "https://www.getinvolvedburlington.ca/trailsstrategy",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Sports Policy and Allocation",
+      "url": "https://www.getinvolvedburlington.ca/sportspolicy",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington Transit Strategic Plan",
+      "url": "https://www.getinvolvedburlington.ca/btstrategicplan",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-18"
+  },
+  "slug": "towne-square-construction-pause-mid-december-2026-resumes-early-2027",
+  "headline": "Towne Square work to pause from mid-December, with fencing and equipment removed for the holidays",
+  "dek": "The Town says crews found unexpected conditions that need concrete slab repairs before waterproofing can go in. Construction is expected to resume in early 2027 and run to September 2027, and downtown shops stay open.",
+  "summary": "The Town plans to pause Towne Square construction from mid-December 2026 into early 2027.",
+  "tldr": [
+    "The Town of Oakville is planning a construction pause at Towne Square starting mid-December 2026 and continuing into early 2027.",
+    "During the pause, construction equipment, materials, fencing, decorative hoarding and wayfinding signage will be removed from the worksite.",
+    "Work is expected to resume in early 2027, weather permitting, and continue to September 2027, with the lawn closed in that period."
+  ],
+  "whyItMatters": "Downtown's central square will be clear of fencing for holiday shopping and events, then a work site again until September 2027.",
+  "publishedAt": "2026-11-18",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "park": "towne-square",
+        "label": "Towne Square"
+      }
+    ]
+  },
+  "topic": "town-hall",
+  "alsoIn": [
+    "business",
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "old-oakville"
+  ],
+  "seoTitle": "Towne Square construction pauses mid-December 2026",
+  "seoDescription": "Oakville plans to pause Towne Square construction from mid-December 2026 into early 2027 and remove fencing for the holidays. Work runs to September 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "month",
+      "label": "Towne Square construction pause begins (the Town says mid-December)",
+      "event": "towne-square-seasonal-pause-2026",
+      "detail": "Equipment, materials, fencing, hoarding and wayfinding signage are removed; the pause continues into early 2027.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-09-01",
+      "precision": "month",
+      "label": "Towne Square construction expected to finish",
+      "event": "towne-square-construction-complete-2027",
+      "detail": "The Town says work resumes in early 2027, weather permitting, and continues through to September 2027.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville is planning to pause construction at Towne Square starting in mid-December 2026 and continuing into early 2027. In a news release on November 18, the Town said timelines may change depending on weather and construction progress, and that downtown shops and restaurants will remain open and accessible."
+    },
+    {
+      "kind": "p",
+      "text": "During the pause, all construction equipment, materials and fencing will be removed from the worksite, the Town says. Decorative hoarding and wayfinding signage will also come down, which the release describes as creating a more open environment for the holiday season. Before the pause, temporary asphalt will be installed in completed areas so the square stays safe and accessible, including for people attending Downtown Oakville BIA events."
+    },
+    {
+      "kind": "section",
+      "heading": "What crews found",
+      "id": "found"
+    },
+    {
+      "kind": "p",
+      "text": "The release says construction began on September 30, 2026 and that crews have made steady progress on key infrastructure improvements. It also says they encountered unexpected conditions that require concrete slab repairs to walkways and to areas in front of businesses, and that this work must be done before the waterproofing can be installed."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says it is working with its contractor and business tenants to keep the project on schedule. The release does not give a cost for the slab repairs or say how long they will take."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens in 2027",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Construction is expected to resume in early 2027, weather permitting, and continue through to September 2027. During that time the Towne Square lawn will be closed to the public. The Town says a portion of George Street, between Lakeshore Road East and Church Street, will be closed until the end of construction to accommodate Downtown Oakville BIA and other downtown events and activities. Access to the CIBC parking lot and Municipal Lot 3 will remain open."
+    },
+    {
+      "kind": "facts",
+      "caption": "Towne Square timeline, as the Town describes it",
+      "rows": [
+        {
+          "label": "Construction began",
+          "value": "September 30, 2026"
+        },
+        {
+          "label": "Planned pause",
+          "value": "Starting mid-December 2026, continuing into early 2027"
+        },
+        {
+          "label": "During the pause",
+          "value": "Equipment, materials, fencing, decorative hoarding and wayfinding signage removed"
+        },
+        {
+          "label": "Work resumes",
+          "value": "Early 2027, weather permitting"
+        },
+        {
+          "label": "Work continues",
+          "value": "Through to September 2027"
+        },
+        {
+          "label": "George Street",
+          "value": "A portion between Lakeshore Road East and Church Street closed until the end of construction"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "When finished, the Town says, the square will have amphitheatre-style seating, a water feature, raised planters and seating areas, new trees, an updated central lawn, decorative lighting and new accessible paving. The Millennium Tower Clock was removed and placed in storage in early September 2026 and will be returned once the project is completed."
+    },
+    {
+      "kind": "note",
+      "text": "Dates are from the Town's November 18, 2026 release, which says they may change with weather and construction progress. The Town posts project updates at oakville.ca/towne-square; questions go to ServiceOakville at 905-845-6601."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Towne Square transformation continues as first phase of revitalization takes shape",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/towne-square-transformation-continues-as-first-phase-of-revitalization-takes-shape/",
+      "retrieved": "2026-11-18"
+    }
+  ],
+  "relatedStories": [
+    "towne-square-construction-begins",
+    "oakville-downtown-light-up-the-night-2026"
+  ]
+}

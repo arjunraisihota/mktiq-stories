@@ -1,0 +1,90 @@
+{
+  "slug": "hamilton-philharmonic-murdoch-mysteries-sugar-plum-concert-december-12-2026-firstontario-concert-hall",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Hamilton Philharmonic plays a Murdoch Mysteries holiday episode live on Saturday, December 12",
+  "dek": "The concert at FirstOntario Concert Hall pairs festive pieces, including music from The Nutcracker, with a full screening of the Season 19 episode Sugar Plum Murdoch while the orchestra performs the score.",
+  "summary": "The Hamilton Phil performs a Murdoch Mysteries episode's score live on December 12.",
+  "tldr": [
+    "Murdoch Mysteries: Sugar Plum Murdoch is on Saturday, December 12 at FirstOntario Concert Hall.",
+    "The first half is festive classics and Murdoch Mysteries music; after intermission a full episode is shown with the score played live.",
+    "The orchestra's announcement does not give a start time or ticket prices."
+  ],
+  "whyItMatters": "It is a holiday-season concert in Hamilton built around a CBC series that the orchestra says often films in the city.",
+  "whatsNext": "The concert is on Saturday, December 12 at FirstOntario Concert Hall.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:03",
+  "eventDate": "2026-11-30",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Phil Murdoch Mysteries concert Dec. 12",
+  "seoDescription": "The Hamilton Philharmonic performs a Murdoch Mysteries holiday episode live on Saturday, December 12 at FirstOntario Concert Hall.",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Murdoch Mysteries: Sugar Plum Murdoch concert",
+      "detail": "Hamilton Philharmonic Orchestra at FirstOntario Concert Hall.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The concert",
+      "id": "concert"
+    },
+    {
+      "kind": "p",
+      "text": "The Hamilton Philharmonic Orchestra will present Murdoch Mysteries: Sugar Plum Murdoch on Saturday, December 12 at FirstOntario Concert Hall. The orchestra says it is the first time works from Canadian composer Robert Carli's score for the television series will be performed live in Hamilton, alongside festive favourites."
+    },
+    {
+      "kind": "p",
+      "text": "The first half is a selection of festive classics, including pieces from Tchaikovsky's The Nutcracker and from Murdoch Mysteries. After intermission, the audience watches a full episode, Sugar Plum Murdoch, which originally aired on December 1, 2025 in the show's 19th season, while the orchestra performs the score in real time. The episode follows Detective William Murdoch's search for a diamond-encrusted tiara stolen from a Christmas event at a department store."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Hamilton Phil's announcement",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, December 12, 2026"
+        },
+        {
+          "label": "Venue",
+          "value": "FirstOntario Concert Hall"
+        },
+        {
+          "label": "Host",
+          "value": "Arwen Humphries, who plays Margaret Brackenreid on the series"
+        },
+        {
+          "label": "Guest conductor",
+          "value": "Lucas Waldin"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The announcement also notes that many episodes of the series feature Hamilton filming locations, including the city's preserved industrial-era architecture and historical buildings."
+    },
+    {
+      "kind": "note",
+      "text": "The announcement gives no start time or ticket prices. Check with the Hamilton Phil before you go."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Philharmonic Orchestra",
+      "title": "A Holiday Whodunit: CBC hit series Murdoch Mysteries comes to the Hamilton Phil",
+      "url": "https://www.hpo.org/news_item/a-holiday-whodunit-cbc-hit-series-murdoch-mysteries-comes-to-the-hamilton-phil/",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

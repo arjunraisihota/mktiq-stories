@@ -1,0 +1,108 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "3175-lakeshore-cudmore-house-heritage-repeal",
+  "headline": "Owner seeks to strip the heritage designation from 3175 Lakeshore's Cudmore House",
+  "dek": "At the owner's initiative, the Town has received an application to repeal the heritage designation of the Cudmore House at 3175 Lakeshore Road West, designated only in 2024. Heritage Oakville and Council will consider it.",
+  "summary": "The owner of the Cudmore House, 3175 Lakeshore West, has applied to repeal its heritage status.",
+  "tldr": [
+    "The owner of the Cudmore House at 3175 Lakeshore Road West has applied to repeal its heritage designation — granted only in 2024.",
+    "The repeal would undo by-law 2024-093 under Section 32 of the Ontario Heritage Act.",
+    "Heritage Oakville considered it July 28 and Council August 10, 2026; objections closed July 3."
+  ],
+  "whyItMatters": "It tests how durable a recent heritage designation is when the property owner wants it removed.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-06-03",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "seoTitle": "Repeal sought for Cudmore House heritage status",
+  "seoDescription": "An owner-initiated application would repeal the 2024 heritage designation of the Cudmore House, 3175 Lakeshore Road West, in Oakville.",
+  "keyDates": [
+    {
+      "date": "2026-07-03",
+      "precision": "day",
+      "label": "Deadline to object to the repeal",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-07-28",
+      "precision": "day",
+      "label": "Heritage Oakville Advisory Committee considers it",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-08-10",
+      "precision": "day",
+      "label": "Town Council considers it",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's proposed",
+      "id": "whats-proposed"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has received an application, at the initiation of the owner, to repeal the heritage designation of 3175 Lakeshore Road West — the Cudmore House — under Section 32 of the Ontario Heritage Act. The designation to be repealed is By-law 2024-093. The notice did not state the owner's reason."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-happens-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Heritage Oakville Advisory Committee was scheduled to consider the application on July 28, 2026, and Town Council on August 10, 2026. The deadline to object was July 3, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "The application",
+      "rows": [
+        {
+          "label": "Property",
+          "value": "Cudmore House, 3175 Lakeshore Road West"
+        },
+        {
+          "label": "Action",
+          "value": "Repeal of heritage designation (owner-initiated)"
+        },
+        {
+          "label": "By-law repealed",
+          "value": "2024-093"
+        },
+        {
+          "label": "Statute",
+          "value": "Ontario Heritage Act, Section 32"
+        },
+        {
+          "label": "Heritage Oakville / Council",
+          "value": "July 28 / August 10, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to object",
+      "id": "how-to-object"
+    },
+    {
+      "kind": "p",
+      "text": "Objections go to the Town Clerk by email at townclerk@oakville.ca or by mail to 1225 Trafalgar Road, Oakville, Ontario L6H 0H3. The contact is Heritage Planner Kristen McLaughlin, 905-845-6601 extension 3908."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of application to repeal designation at 3175 Lakeshore Road West",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-application-to-repeal-designation-at-3175-lakeshore-road-west/",
+      "published": "2026-06-03",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

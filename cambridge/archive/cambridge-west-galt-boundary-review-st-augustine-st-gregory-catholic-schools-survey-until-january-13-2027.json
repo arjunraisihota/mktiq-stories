@@ -1,0 +1,125 @@
+{
+  "slug": "cambridge-west-galt-boundary-review-st-augustine-st-gregory-catholic-schools-survey-until-january-13-2027",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Waterloo Catholic board starts West Galt boundary review for St. Augustine and St. Gregory schools",
+  "dek": "The review responds to enrolment pressure at St. Augustine Catholic Elementary School and funded permanent space at St. Gregory. Parent meetings are December 14, an open house follows January 12, 2027, and emailed comments are taken to February 8.",
+  "summary": "WCDSB's West Galt Boundary Review involves St. Augustine and St. Gregory; survey open until January 13, 2027.",
+  "tldr": [
+    "The Waterloo Catholic District School Board announced the West Galt Boundary Review on December 1, 2026, involving St. Augustine CES and St. Gregory CES.",
+    "Online survey: December 1 to January 13, 2027. Emailed comments: to February 8, 2027, at WestGalt@wcdsb.ca.",
+    "School community meetings are Monday, December 14, 2026, and a public open house is Tuesday, January 12, 2027."
+  ],
+  "whyItMatters": "Families at the two schools can give the board their views on enrolment pressure at St. Augustine and the space available at St. Gregory.",
+  "whatsNext": "School community meetings are Monday, December 14, 2026, at 6 p.m. (St. Gregory) and 7:30 p.m. (St. Augustine).",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-12-01",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "schools",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "West Galt boundary review: St. Augustine, St. Gregory",
+  "seoDescription": "WCDSB has started the West Galt Boundary Review for St. Augustine and St. Gregory schools. Survey to January 13, 2027; meetings December 14.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "St. Gregory CES school community meeting",
+      "detail": "Planning staff present the Initial Boundary Review Report",
+      "kind": "meeting",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "St. Augustine CES school community meeting",
+      "detail": "Planning staff present the Initial Boundary Review Report",
+      "kind": "meeting",
+      "time": "19:30"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "In-person drop-in public open house",
+      "detail": "Location to be provided in January",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Online survey closes",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-08",
+      "precision": "day",
+      "label": "Email feedback closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the board announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "The Waterloo Catholic District School Board (WCDSB) announced on December 1, 2026, that it has started the West Galt Boundary Review, which involves St. Augustine Catholic Elementary School and St. Gregory Catholic Elementary School. The board says the review aims to address current and projected enrolment pressure at St. Augustine and to make effective use of available and funded permanent space at St. Gregory."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "facts",
+      "caption": "Dates the board lists for the review",
+      "rows": [
+        {
+          "label": "Email feedback",
+          "value": "December 1, 2026, to February 8, 2027, at WestGalt@wcdsb.ca"
+        },
+        {
+          "label": "Online survey",
+          "value": "December 1, 2026, to January 13, 2027, on the board's Boundary Review webpage"
+        },
+        {
+          "label": "St. Gregory CES school community",
+          "value": "Monday, December 14, 2026, 6 p.m."
+        },
+        {
+          "label": "St. Augustine CES school community",
+          "value": "Monday, December 14, 2026, 7:30 p.m."
+        },
+        {
+          "label": "Public open house",
+          "value": "Tuesday, January 12, 2027, in person; location to be provided in January"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "At the December 14 meetings of each school's Catholic School Advisory Committee, the board says planning staff will present the Initial Boundary Review Report and gather input from the school communities. The open house on January 12 will present information from that report and give families a chance to ask questions and give feedback."
+    },
+    {
+      "kind": "note",
+      "text": "The board's announcement does not say which streets or attendance areas could change, and it does not describe any proposed boundary."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Waterloo Catholic District School Board",
+      "title": "West Galt Boundary Review",
+      "url": "https://www.wcdsb.ca/west-galt-boundary-review/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

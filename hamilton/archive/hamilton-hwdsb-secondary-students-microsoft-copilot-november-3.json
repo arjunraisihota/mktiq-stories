@@ -1,0 +1,134 @@
+{
+  "slug": "hamilton-hwdsb-secondary-students-microsoft-copilot-november-3",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-28"
+  },
+  "headline": "HWDSB secondary students get access to Microsoft Copilot starting November 3",
+  "dek": "The Hamilton-Wentworth District School Board says students in Grades 9 to 12 can use a student version of Microsoft Copilot from November 3, with teachers deciding when it may be used in class. Students in Kindergarten to Grade 8 will not have access.",
+  "summary": "HWDSB students in Grades 9 to 12 get a student version of Microsoft Copilot from November 3.",
+  "tldr": [
+    "From November 3, HWDSB students in Grades 9 to 12 can use Microsoft Copilot for Education through Microsoft 365, starting with its Study and Learn experience.",
+    "The board says teachers will decide when and how Copilot may be used in class; AI tools will not be available to Kindergarten to Grade 8 students.",
+    "HWDSB is holding MediaSmarts cyber-safety sessions for parents on November 4 at its Education Centre: elementary at 5 p.m., secondary at 7 p.m."
+  ],
+  "whyItMatters": "Every HWDSB secondary student is getting access to a generative AI tool for school work, and the board's framework says undisclosed use of AI may be treated as a breach of academic integrity.",
+  "publishedAt": "2026-10-28",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HWDSB Microsoft Copilot for secondary students from Nov. 3",
+  "seoDescription": "HWDSB Grades 9 to 12 students get a student version of Microsoft Copilot on November 3. What the board's AI rules say, and parent sessions on November 4.",
+  "keyDates": [
+    {
+      "date": "2026-11-03",
+      "precision": "day",
+      "label": "Microsoft Copilot available to HWDSB secondary students",
+      "detail": "Grades 9 to 12, starting with the Study and Learn experience.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-04",
+      "time": "17:00",
+      "precision": "day",
+      "label": "HWDSB MediaSmarts parent session: elementary",
+      "detail": "Getting a Good Start with Media and Technology Time, 5 to 6:30 p.m., Education Centre, 180A.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-11-04",
+      "time": "19:00",
+      "precision": "day",
+      "label": "HWDSB MediaSmarts parent session: secondary",
+      "detail": "Raising Digitally Resilient Teens, 7 to 8:30 p.m., Education Centre, 180A.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes on November 3",
+      "id": "november-3"
+    },
+    {
+      "kind": "p",
+      "text": "Beginning November 3, secondary students will have access to Microsoft Copilot for Education through Microsoft 365, the Hamilton-Wentworth District School Board (HWDSB) said in its October 28 Be.Connected newsletter. The board's page on its approach to AI says access is for students in Grades 9 to 12 only, through a student-focused experience called Study and Learn, and that AI tools, including Copilot, will not be available to students in Kindergarten to Grade 8."
+    },
+    {
+      "kind": "p",
+      "text": "In the newsletter, Chief Executive Officer and Chief Education Officer Sheryl Robinson Petrazzini wrote that the rollout reflects several years of planning and is guided by the board's framework for responsible use of generative AI. The board says Copilot is meant to help students explore ideas, ask questions and deepen their understanding rather than complete work on their behalf, and that educators will use their professional judgment to decide when and how it may be used in the classroom."
+    },
+    {
+      "kind": "section",
+      "heading": "What the board's rules say",
+      "id": "rules"
+    },
+    {
+      "kind": "p",
+      "text": "HWDSB's AI page links its Framework for Responsible Use of Gen AI. The document itself is titled Fostering Innovation: Teaching, Learning and Thinking with AI in HWDSB, Framework 1.0, and its version history lists it as published in March 2026. Its guidelines for students include these points."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Students must cite AI-generated content in submitted work and disclose how and when AI was used; undisclosed use may be considered a breach of academic integrity.",
+        "Students must avoid using AI to complete tasks meant to measure their own thinking, such as generating essays or solving assigned questions.",
+        "With teacher direction, students may use board-approved AI tools for things such as gathering research ideas, accessibility accommodations, translation and tutoring-style support.",
+        "Students must never enter personally identifying information, such as their Ontario Education Number, full name or address, into AI tools."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "On privacy, the board's AI page says Copilot use aligns with existing privacy standards, board policies and Ministry expectations, that the student version has additional components in place for student safety, and that information put into Copilot will not be used to train future models. It also reminds students and staff not to share private or personal information with AI."
+    },
+    {
+      "kind": "section",
+      "heading": "Sessions for parents on November 4",
+      "id": "parent-sessions"
+    },
+    {
+      "kind": "p",
+      "text": "HWDSB is hosting cyber-safety sessions for caregivers on November 4, 2026, led by Matthew Johnson, Director of Education for MediaSmarts, which the board describes as a Canadian registered charity focused on digital media literacy. The board lists the location as Education Centre, 180A."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Elementary parent session, Getting a Good Start with Media and Technology Time: 5 to 6:30 p.m.",
+        "Secondary parent session, Raising Digitally Resilient Teens: 7 to 8:30 p.m."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The board's notice does not say whether families need to register for the sessions. HWDSB's AI page links the framework and the related board policy and procedures; the board's main phone line is 905-527-5092."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "Be.Connected@HWDSB: October Edition",
+      "url": "https://www.hwdsb.on.ca/news/beconnectedhwdsb-october-edition",
+      "published": "2026-10-28",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "HWDSB's Responsible Approach to AI",
+      "url": "https://www.hwdsb.on.ca/artificial-intelligence-hwdsb",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "Fostering Innovation: Teaching, Learning and Thinking with AI in HWDSB (Framework 1.0)",
+      "url": "https://www.hwdsb.on.ca/sites/default/files/documents/2026-10/HWDSB%20Framework%20for%20Responsible%20Use%20of%20Gen%20AI.pdf",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "MediaSmarts Cybersafety Parent Sessions | November 4 & March 30",
+      "url": "https://www.hwdsb.on.ca/news/mediasmarts-cybersafety-parent-sessions-november-4-march-30",
+      "published": "2026-10-28",
+      "retrieved": "2026-10-28"
+    }
+  ]
+}

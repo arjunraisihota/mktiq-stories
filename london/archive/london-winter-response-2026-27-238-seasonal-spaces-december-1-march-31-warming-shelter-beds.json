@@ -1,0 +1,108 @@
+{
+  "slug": "london-winter-response-2026-27-238-seasonal-spaces-december-1-march-31-warming-shelter-beds",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "London's 2026/27 Winter Response adds 238 seasonal spaces a night from December 1 to March 31",
+  "dek": "The City says 121 warming spaces, 97 shelter beds and 20 resting spaces open with providers, plus 29 more when it is minus 15 or colder. London Cares takes calls at 519-667-2273.",
+  "summary": "238 seasonal winter spaces a night in London, December 1 to March 31.",
+  "tldr": [
+    "From December 1, 2026, to March 31, 2027, providers run 238 seasonal spaces nightly: 121 warming spaces, 97 emergency shelter beds and 20 resting and respite spaces.",
+    "Another 29 spaces open when it is minus 15 C or colder, or the wind chill is minus 20 or colder.",
+    "The approved budget is $5,784,775, with $3,632,500 from the City and $2,152,275 from the Government of Canada."
+  ],
+  "whyItMatters": "People who need a warm place to stay, or who want to help someone sleeping outdoors, can see where spaces are and who to call.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "eventDate": "2026-11-27",
+  "author": "LondonIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London Winter Response: 238 spaces, Dec. 1 to Mar. 31",
+  "seoDescription": "London's Winter Response runs December 1 to March 31 with 238 seasonal spaces a night and 29 more in extreme cold. Locations, hours and who to call.",
+  "keyDates": [
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "2026/27 Winter Response ends",
+      "detail": "Seasonal spaces run December 1 to March 31",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is available",
+      "id": "available"
+    },
+    {
+      "kind": "p",
+      "text": "The City of London said on November 27 that local service providers will operate 238 seasonal spaces each night from December 1, 2026, to March 31, 2027, as part of the 2026/27 Winter Response. They are 121 overnight warming spaces, 97 emergency shelter beds and 20 resting and respite spaces. A further 29 spaces open at some participating organizations' existing shelter sites when the temperature reaches minus 15 C or colder or the wind chill reaches minus 20 or colder."
+    },
+    {
+      "kind": "p",
+      "text": "The City says 419 year-round emergency shelter beds, respite beds and transitional housing spaces continue through the winter. With the seasonal spaces, that makes 657 overnight spaces this winter and 686 during extreme cold. Participating organizations named are London Cares, Ark Aid Street Mission, My Sisters' Place, Atlohsa Family Healing Services, The Salvation Army, Mission Services of London and Youth Opportunities Unlimited. Outreach teams will keep connecting with people sleeping outdoors and helping them reach available spaces."
+    },
+    {
+      "kind": "section",
+      "heading": "Warming spaces, as the City's winter spaces page lists them",
+      "id": "where"
+    },
+    {
+      "kind": "facts",
+      "caption": "Overnight warming spaces",
+      "rows": [
+        {
+          "label": "The Commons, 602 Queens Avenue",
+          "value": "30 spaces, 9 p.m. to 8 a.m.; walk-ins, subject to availability; adults, all genders"
+        },
+        {
+          "label": "Ark Aid Street Mission, 696 Dundas Street",
+          "value": "30 spaces, 9 p.m. to 9 a.m.; walk-ins accepted, call 519-860-0168 to check availability"
+        },
+        {
+          "label": "Cronyn-Warner, 442 William Street",
+          "value": "41 spaces, 9 p.m. to 9 a.m.; referral only, call 519-860-0168"
+        },
+        {
+          "label": "My Sisters' Place, 566 Dundas Street",
+          "value": "20 spaces, 10 p.m. to 9 a.m.; women-identifying people; first come, first served; you must be currently without housing"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The page also lists resting and respite spaces at My Sisters' Place and Wiigiwaaminaan Lodge, 550 Wellington Road, Building J, and emergency shelters including Cronyn-Warner, Centre of Hope at 281 Wellington Street, Men's Mission at 459 York Street and the YOU Youth Shelter at 585 Clarke Road. The City warns that spaces are limited and that hours, eligibility and intake arrangements vary by location, so it advises checking its listings or calling the provider before going. London Cares answers calls about winter support at 519-667-2273, 24 hours a day."
+    },
+    {
+      "kind": "section",
+      "heading": "Cost",
+      "id": "cost"
+    },
+    {
+      "kind": "p",
+      "text": "The approved budget for the 2026/27 Winter Response is $5,784,775. That is $3,632,500 in municipal funding and $2,152,275 from the Government of Canada's Unsheltered Homelessness and Encampments Initiative, the City says."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "City of London releases details of 2026/27 Winter Response to support people experiencing homelessness",
+      "url": "https://london.ca/newsroom/city-london-releases-details-202627-winter-response-support-people-experiencing",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of London",
+      "title": "Winter spaces and supports",
+      "url": "https://london.ca/WinterSpaces",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

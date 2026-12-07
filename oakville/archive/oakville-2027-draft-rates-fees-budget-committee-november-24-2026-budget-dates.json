@@ -1,0 +1,152 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-18"
+  },
+  "slug": "oakville-2027-draft-rates-fees-budget-committee-november-24-2026-budget-dates",
+  "headline": "Oakville's 2027 fees for transit, recreation, parking and permits go to Budget Committee on November 24",
+  "dek": "The committee meets at 9:30 a.m. at Town Hall to review draft 2027 rates and fees and receive the draft operating and capital budgets. Written comments are due to the Town Clerk by noon on November 23.",
+  "summary": "Oakville's Budget Committee reviews draft 2027 rates and fees on November 24 at 9:30 a.m.",
+  "tldr": [
+    "Oakville's Budget Committee meets Tuesday, November 24, 2026 at 9:30 a.m. in the Council Chamber at Town Hall, 1225 Trafalgar Road.",
+    "It will discuss proposed changes to fees including transit fares, recreation program fees, building and planning permit fees and parking rates.",
+    "Comments for the meeting can be emailed to the Town Clerk by noon on November 23; a 54-day consultation on the draft budget runs November 27 to January 20."
+  ],
+  "whyItMatters": "The fees residents pay for buses, recreation programs, parking and permits in 2027 are set through this process, and the draft amounts are posted on the meeting day.",
+  "publishedAt": "2026-11-18",
+  "eventDate": "2026-11-10",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville 2027 rates and fees: Budget Committee Nov. 24",
+  "seoDescription": "Oakville's Budget Committee reviews draft 2027 transit, recreation, parking and permit fees on Nov. 24 at 9:30 a.m. Comments are due by noon Nov. 23.",
+  "keyDates": [
+    {
+      "date": "2026-11-23",
+      "precision": "day",
+      "label": "Deadline to email comments on 2027 rates and fees to the Town Clerk",
+      "event": "oakville-2027-rates-fees-comments-deadline",
+      "detail": "Comments for the November 24 Budget Committee meeting go to townclerk@oakville.ca by noon.",
+      "kind": "deadline",
+      "time": "12:00"
+    },
+    {
+      "date": "2026-11-24",
+      "precision": "day",
+      "label": "Budget Committee reviews draft 2027 rates and fees",
+      "event": "oakville-budget-committee-2026-11-24",
+      "detail": "9:30 a.m., Council Chamber, Town Hall, 1225 Trafalgar Road; the committee also receives the draft 2027 operating and capital budgets.",
+      "kind": "meeting",
+      "time": "09:30"
+    },
+    {
+      "date": "2027-01-20",
+      "precision": "day",
+      "label": "Budget Committee's consultation on the draft 2027 budget ends",
+      "event": "oakville-2027-budget-consultation-closes",
+      "detail": "The Town lists November 27 to January 20 as the period in which the committee consults residents on the draft budget (54 days).",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-09",
+      "precision": "day",
+      "label": "Special Council meeting to consider the proposed 2027 budget",
+      "event": "oakville-special-council-2027-02-09-budget",
+      "detail": "The last of the 2027 budget key dates in the Town's notice.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The meeting",
+      "id": "meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville's Budget Committee will review the Town's draft 2027 rates and fees on Tuesday, November 24, 2026. The meeting starts at 9:30 a.m. in the Council Chamber at Town Hall, 1225 Trafalgar Road, and the Town says it will be live streamed on its Live Stream page and on the Town of Oakville YouTube channel."
+    },
+    {
+      "kind": "p",
+      "text": "According to the Town's public notice, dated November 10, the committee will discuss proposed changes to existing fees, and it gives transit fares, recreation program fees, building and planning permit fees and parking rates as examples. Also on the list: the estimated costs of administering and enforcing the Building Code Act and the Planning Act, and the rationale for imposing or changing fees."
+    },
+    {
+      "kind": "p",
+      "text": "The notice does not give any of the proposed amounts. It says the draft 2027 rates and fees will be available for review on November 24 on the Town's Rates and Fees page. It says they have been prepared with the Mayor's direction to increase user fees in line with the User Fee Policy, will be adopted as part of the 2027 budget process, and will be implemented upon Council approval."
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "comment"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone who wants to provide comments to the Budget Committee for the November 24 meeting can email the Town Clerk at townclerk@oakville.ca by noon on November 23, 2026, the notice says."
+    },
+    {
+      "kind": "section",
+      "heading": "The 2027 budget dates",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The committee will also receive the draft 2027 operating and capital budgets prepared by staff. The notice lists the key dates that follow, ending with a Special Council meeting on February 9 to consider the proposed budget."
+    },
+    {
+      "kind": "facts",
+      "caption": "2027 budget key dates, from the Town's notice",
+      "rows": [
+        {
+          "label": "November 24 and 26",
+          "value": "Staff present the draft budget to Budget Committee"
+        },
+        {
+          "label": "November 27 to January 20",
+          "value": "Budget Committee consults residents on the draft budget (54 days)"
+        },
+        {
+          "label": "Week of December 7",
+          "value": "Mayor, Councillors and staff budget consultation session or sessions"
+        },
+        {
+          "label": "January 12 and 14",
+          "value": "Budget Committee, for Councillors to receive public delegations and budget requests of staff"
+        },
+        {
+          "label": "January 21",
+          "value": "Budget Committee recommendations to the Mayor, including staff responses to requests"
+        },
+        {
+          "label": "January 28",
+          "value": "Special Council meeting for the Mayor to provide the proposed budget to Council and the public"
+        },
+        {
+          "label": "February 4",
+          "value": "Special Council meeting for public delegations on the Mayor's proposed budget"
+        },
+        {
+          "label": "February 9",
+          "value": "Special Council meeting to consider the proposed budget"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Dates, times and the list of fees under review are from the Town's notice of November 10, 2026, read on November 18. The notice gives no times or places for the meetings after November 24."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Review of 2027 draft rates and fees at the 2027 Budget Committee meeting on November 24, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-public-notices-archive/review-of-2027-draft-rates-and-fees-at-the-2027-budget-committee-meeting-on-november-24-2026/",
+      "retrieved": "2026-11-18"
+    }
+  ],
+  "relatedStories": [
+    "oakville-council-2027-budget-direction",
+    "oakville-council-meeting-calendar-nov-2026-jan-2027"
+  ]
+}

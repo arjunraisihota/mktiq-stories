@@ -1,0 +1,102 @@
+{
+  "slug": "newmarket-public-library-holiday-hours-closed-december-25-26-january-1-short-hours-december-24-31",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Newmarket Public Library holiday hours: closed Dec. 25 and 26 and Jan. 1, short days on Dec. 24 and 31",
+  "dek": "The library's hours page lists 9 a.m. to 1 p.m. on Christmas Eve and 9 a.m. to 3 p.m. on New Year's Eve at 438 Park Avenue; it does not print the year beside the holiday dates.",
+  "summary": "Library closed Christmas Day, Boxing Day and New Year's Day; short hours on Dec. 24 and 31.",
+  "tldr": [
+    "The Newmarket Public Library lists Christmas Eve, December 24, as 9 a.m. to 1 p.m. and New Year's Eve, December 31, as 9 a.m. to 3 p.m.",
+    "It lists Christmas Day, December 25, Boxing Day, December 26, and New Year's Day, January 1, as closed.",
+    "Regular hours are Monday 11 a.m. to 7 p.m., Tuesday to Thursday 9 a.m. to 9 p.m., Friday and Saturday 9 a.m. to 5 p.m., Sunday 1 to 5 p.m."
+  ],
+  "whyItMatters": "Anyone planning to borrow, return or use a computer around the holidays can check which days the branch is open.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:39",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket Public Library holiday hours, Dec. 24 to Jan. 1",
+  "seoDescription": "Newmarket Public Library is closed Dec. 25, 26 and Jan. 1, with short hours Dec. 24 and Dec. 31, per its hours page. Regular hours and the book drop.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Newmarket Public Library: Christmas Eve hours",
+      "detail": "9 a.m. to 1 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Newmarket Public Library: New Year's Eve hours",
+      "detail": "9 a.m. to 3 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Holiday hours",
+      "id": "holiday"
+    },
+    {
+      "kind": "p",
+      "text": "The Newmarket Public Library's location and hours page lists these holiday hours at its branch, 438 Park Avenue: Christmas Eve, December 24, 9 a.m. to 1 p.m.; Christmas Day, December 25, closed; Boxing Day, December 26, closed; New Year's Eve, December 31, 9 a.m. to 3 p.m.; and New Year's Day, January 1, closed."
+    },
+    {
+      "kind": "p",
+      "text": "The page prints the dates without a year, and its holiday list begins with Good Friday and Easter Sunday dates in April. Readers who want to be sure of a specific day can call the library at 905-953-5110."
+    },
+    {
+      "kind": "section",
+      "heading": "Regular hours and returns",
+      "id": "regular"
+    },
+    {
+      "kind": "facts",
+      "caption": "Regular hours, as the library lists them",
+      "rows": [
+        {
+          "label": "Monday",
+          "value": "11 a.m. to 7 p.m."
+        },
+        {
+          "label": "Tuesday, Wednesday, Thursday",
+          "value": "9 a.m. to 9 p.m."
+        },
+        {
+          "label": "Friday, Saturday",
+          "value": "9 a.m. to 5 p.m."
+        },
+        {
+          "label": "Sunday",
+          "value": "1 p.m. to 5 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Items are due by 12 a.m. on the due date, and a 24-hour return slot outside the library takes items after hours. The page also lists a book drop at Upper Canada Mall, on the lower level near Market and Co., which it says is collected twice a week and checked in at the library."
+    },
+    {
+      "kind": "p",
+      "text": "The library page lists parking for up to three hours in the lot on the east side, entered from Park Avenue or Botsford Street, and 15-minute parking in the west lot. It names YRT Route 54 Bayview, which stops a block south of the library at Botsford and Main streets."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Newmarket Public Library",
+      "title": "Location and Hours",
+      "url": "https://www.newmarketpl.ca/about-us/location-and-hours",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

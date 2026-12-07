@@ -1,0 +1,100 @@
+{
+  "slug": "hamilton-tariff-response-team-and-steelworker-training-funding",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Ontario funds a $588,000 Hamilton Tariff Response Team and training for 75 steel and manufacturing workers",
+  "dek": "Two provincial announcements this month put money into Hamilton's tariff response: more than $390,000 toward a City-run team for affected businesses, and more than $203,000 for training delivered by Learning Connections Hamilton.",
+  "summary": "Province backs a City tariff response team and retraining for 75 workers.",
+  "tldr": [
+    "The Province is giving the City of Hamilton more than $390,000 toward the Hamilton Tariff Response Team, a $588,000 initiative for tariff-affected businesses, especially in steel and manufacturing.",
+    "A separate Ontario-Canada investment of more than $203,000 will help 75 steel and manufacturing workers and jobseekers upgrade skills, through Learning Connections Hamilton.",
+    "Laid-off workers can also use the POWER Centre, formerly the United Steelworkers Action Centre, at 1031 Barton Street East (905-548-9197) and Better Jobs Ontario, which the Province says offers up to $35,000 for skills training."
+  ],
+  "whyItMatters": "Workers and owners of Hamilton businesses affected by U.S. tariffs now have named local programs and a contact point, although the announcements do not say how a business applies to the City's new team.",
+  "publishedAt": "2026-10-25",
+  "eventDate": "2026-10-20",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Tariff Response Team: $390,000 from Ontario",
+  "seoDescription": "Ontario is investing more than $390,000 in a City of Hamilton Tariff Response Team and more than $203,000 to train 75 steel and manufacturing workers. What is funded and where to get help.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The Hamilton Tariff Response Team",
+      "id": "response-team"
+    },
+    {
+      "kind": "p",
+      "text": "On October 20, 2026, the Government of Ontario announced an investment of more than $390,000 in the City of Hamilton through its Trade-Impacted Communities Program. The money supports the launch of the Hamilton Tariff Response Team, which the Province describes as a $588,000 strategic initiative to help tariff-affected businesses, particularly in the steel and manufacturing sectors, diversify supply chains, protect jobs and improve their resilience. The announcement does not say where the rest of the $588,000 comes from."
+    },
+    {
+      "kind": "p",
+      "text": "The Province says the City will administer the team through two streams. The first offers operational and administrative support so affected businesses can move into new markets, reconfigure supply chains and plan to keep and grow jobs. The second expands the City's data resources, giving businesses updated statistics and analysis, drawing on regional consultations and data bought from statistical agencies."
+    },
+    {
+      "kind": "section",
+      "heading": "Training for steel and manufacturing workers",
+      "id": "training"
+    },
+    {
+      "kind": "p",
+      "text": "An earlier announcement, on October 6, said Ontario and Canada are investing more than $203,000 through the Canada-Ontario Workforce Tariff Response to help 75 steel and manufacturing workers and jobseekers in the Hamilton area. Ontario will deliver the funding through Skills Advance Ontario; Learning Connections Hamilton will run it through its Skill Pathways for Work project. The Province says participants will get skills assessments, individual training plans, digital skills upgrading, training referrals, case management and help getting certifications and short-term training required for employment."
+    },
+    {
+      "kind": "facts",
+      "caption": "Provincial announcements, October 2026",
+      "rows": [
+        {
+          "label": "October 20: Hamilton Tariff Response Team",
+          "value": "More than $390,000 from the Trade-Impacted Communities Program to the City, for an initiative the Province puts at $588,000"
+        },
+        {
+          "label": "October 6: workforce training",
+          "value": "More than $203,000 through the Canada-Ontario Workforce Tariff Response for 75 workers and jobseekers, delivered by Learning Connections Hamilton"
+        },
+        {
+          "label": "Province-wide training program",
+          "value": "$228.8 million Canada-Ontario Workforce Tariff Response, which the Province says will expand supports for up to 27,000 workers"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Help available now",
+      "id": "help-now"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "POWER Centre, 1031 Barton Street East, 905-548-9197: the Province says the United Steelworkers Action Centre, open since August 2007, was converted to a POWER Centre on March 23, 2026 to give workers affected by layoffs, closures and downsizing employment assessments, job-search support, training opportunities and links to community services.",
+        "Better Jobs Ontario: the Province says eligible laid-off workers can receive up to $35,000 in financial support for skills training programs of up to two years.",
+        "Free employment services for workers affected by layoffs and economic disruption, covering job searches, career planning and skills development, according to the Province."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "These are announcements by the Government of Ontario. The sources we reviewed do not give application steps, eligibility rules or a start date for the Tariff Response Team, so businesses should ask the City's economic development staff or the program providers directly."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Investing More Than $390,000 to Protect Workers in Hamilton from U.S. Tariffs",
+      "url": "https://news.ontario.ca/en/release/1008166/ontario-investing-more-than-390000-to-protect-workers-in-hamilton-from-us-tariffs",
+      "published": "2026-10-20",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario and Canada Investing Over $203,000 to Protect Steel Workers in the Hamilton Area",
+      "url": "https://news.ontario.ca/en/release/1008101/ontario-and-canada-investing-over-203000-to-protect-steel-workers-in-the-hamilton-area",
+      "published": "2026-10-06",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

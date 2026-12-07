@@ -1,0 +1,96 @@
+{
+  "slug": "hamilton-public-health-fluzone-high-dose-flu-vaccine-out-of-stock-substitutes-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-18"
+  },
+  "headline": "Hamilton Public Health is out of the high-dose flu vaccine and says no more is coming this season",
+  "dek": "A November 17 medical advisory says Fluzone High-Dose stock across Ontario is depleted. Public Health names two approved substitutes and says flu shots for people over 65 should not be delayed.",
+  "summary": "Hamilton Public Health is out of Fluzone High-Dose flu vaccine and names two approved substitutes.",
+  "tldr": [
+    "Hamilton Public Health says it is out of stock of the Fluzone High-Dose flu vaccine and will receive no more from the Ministry of Health this season.",
+    "It says it has a small amount of Fluad Trivalent left and will then substitute Fluviral TIV or Fluzone Trivalent.",
+    "The advisory says not to delay giving flu vaccines to people over the age of 65: any available age-appropriate flu vaccine should be used."
+  ],
+  "whyItMatters": "Older adults who were expecting the high-dose shot may be offered a different flu vaccine, and Public Health's message is that the shot should not be put off.",
+  "publishedAt": "2026-11-18",
+  "eventDate": "2026-11-17",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton out of high-dose flu vaccine: what to know",
+  "seoDescription": "Hamilton Public Health is out of Fluzone High-Dose flu vaccine for 2026-27 and names substitutes. It says shots for people over 65 should not wait.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the advisory says",
+      "id": "advisory"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health is out of stock of the Fluzone High-Dose flu vaccine and will not receive any further stock from the Ministry of Health for the remainder of the 2026-2027 season, it said in a medical advisory published on November 17, 2026. The advisory says stock across the province of Ontario is depleted."
+    },
+    {
+      "kind": "p",
+      "text": "The advisory is an update on vaccine supply under the province's Universal Influenza Immunization Program and is addressed to those who have ordered the vaccine from Hamilton Public Health. It does not say how many doses or orders are affected, and it does not describe supply at pharmacies."
+    },
+    {
+      "kind": "section",
+      "heading": "What will be used instead",
+      "id": "substitutes"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health says it currently has a small amount of Fluad Trivalent available. Once that inventory has been distributed, it will substitute Fluviral TIV or Fluzone Trivalent. In alignment with the National Advisory Committee on Immunization, it recommends those two products as approved substitutes for the high-dose vaccine."
+    },
+    {
+      "kind": "facts",
+      "caption": "Flu vaccine supply at Hamilton Public Health, from the November 17 advisory",
+      "rows": [
+        {
+          "label": "Fluzone High-Dose",
+          "value": "Out of stock; no further stock this season"
+        },
+        {
+          "label": "Fluad Trivalent",
+          "value": "A small amount available"
+        },
+        {
+          "label": "Substitutes after that",
+          "value": "Fluviral TIV or Fluzone Trivalent"
+        },
+        {
+          "label": "Season covered",
+          "value": "2026-2027"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The message for people over 65",
+      "id": "over-65"
+    },
+    {
+      "kind": "p",
+      "text": "The advisory asks that flu vaccines for individuals over the age of 65 not be delayed. In the absence of a specific product, it says, any of the available age-appropriate influenza vaccines should be used, and vaccination should not be deferred or delayed."
+    },
+    {
+      "kind": "note",
+      "text": "Product names and supply details are from Hamilton Public Health's advisory of November 17, 2026, read on November 18. The advisory lists Dr. Brendan Lew, Associate Medical Officer of Health, as its contact."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Influenza Vaccine Supply Update: Fluzone High-Dose",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/influenza-vaccine-supply-update-fluzoner-high-dose",
+      "published": "2026-11-17",
+      "retrieved": "2026-11-18"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-fall-respiratory-vaccines-2026"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "brantford-new-splash-pad-design-princess-anne-park-survey-dec",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "New splash pad design for Princess Anne Park: survey Dec. 4",
+  "homeHeadline": "New splash pad design for Princess Anne Park: survey Dec. 4",
+  "dek": "City of Brantford has scheduled a survey on Friday, Dec. 4 for Princess Anne Park, 17 Helen Ave.",
+  "summary": "City of Brantford has scheduled a survey on Friday, Dec. 4 for Princess Anne Park, 17 Helen Ave.",
+  "tldr": [
+    "Comments are due Sunday, Jan. 3.",
+    "Where: LetsTalkBrantford.ca.",
+    "Questions: City of Brantford Communications Division 519-759-4150 | communications@brantford.ca."
+  ],
+  "whyItMatters": "Residents of Princess Anne Park, 17 Helen Ave. can still have a say.",
+  "publishedAt": "2026-12-06",
+  "publishedTime": "18:20",
+  "eventDate": "2026-12-04",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "seoTitle": "New splash pad design for Princess Anne Park: survey Dec. 4",
+  "seoDescription": "City of Brantford has scheduled a survey on Friday, Dec. 4 for Princess Anne Park, 17 Helen Ave.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "media release",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "survey closes",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Comments due",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford invites residents to help shape the design of a new splash pad planned for Princess Anne Park located at 17 Helen Ave."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can review the proposed splash pad designs and provide input at LetsTalkBrantford.ca until Sunday, January 3, 2027 at 11:59 p.m. Residents are encouraged to participate in the survey and vote for their favourite splash pad design at LetsTalkBrantford.ca/princess-anne-splashpad."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "What",
+          "value": "New splash pad design for Princess Anne Park"
+        },
+        {
+          "label": "Media release",
+          "value": "Friday, Dec. 4"
+        },
+        {
+          "label": "Survey closes",
+          "value": "Sunday, Jan. 3 at 11:59 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "LetsTalkBrantford.ca"
+        },
+        {
+          "label": "Area",
+          "value": "Princess Anne Park, 17 Helen Ave."
+        },
+        {
+          "label": "Comments due",
+          "value": "Sunday, Jan. 3"
+        },
+        {
+          "label": "Contact",
+          "value": "City of Brantford Communications Division 519-759-4150 | communications@brantford.ca"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Have your say on the new splash pad design planned for Brantford’s Princess Anne Park",
+      "url": "https://www.brantford.ca/news/posts/have-your-say-on-the-new-splash-pad-design-planned-for-brantfords-princess-anne-park/",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-04"
+    }
+  ]
+}

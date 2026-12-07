@@ -1,0 +1,121 @@
+{
+  "slug": "vaughan-11023-huntington-road-62-detached-80-townhouses-ward-1-subdivision-zoning-applications",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Vaughan Ward 1: applications propose 62 detached homes and 80 townhouses at 11023 Huntington Road",
+  "dek": "The City lists a draft plan of subdivision and a zoning by-law amendment for the site as received November 19. Both are marked proposed and in progress, with no decision recorded.",
+  "summary": "142 low-rise homes proposed at 11023 Huntington Road.",
+  "tldr": [
+    "Applications at 11023 Huntington Road describe a low-rise development of 62 single detached dwellings and 80 townhouse units.",
+    "The City lists a subdivision file, 19T-26V015, and a zoning amendment, Z.26.037, both received November 19.",
+    "Both files are marked proposed and in progress; the record shows no meeting date or decision."
+  ],
+  "whyItMatters": "Residents along Huntington Road in Ward 1 can ask about a 142-home proposal while it is still in progress.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:28",
+  "eventDate": "2026-11-19",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "development": [
+      "11023-huntington-road-l0j-1c0"
+    ]
+  },
+  "seoTitle": "11023 Huntington Road, Vaughan: 142 homes proposed",
+  "seoDescription": "Vaughan lists subdivision and zoning applications for 62 detached homes and 80 townhouses at 11023 Huntington Road in Ward 1, received Nov. 19.",
+  "status": "proposed",
+  "statusAsOf": "2026-12-02",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The proposal",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "A new low-rise housing proposal has appeared on Huntington Road in Ward 1. The City of Vaughan's active development applications record describes a development of 62 single detached dwellings and 80 townhouse units at 11023 Huntington Road, a total of 142 homes."
+    },
+    {
+      "kind": "facts",
+      "caption": "The two files",
+      "rows": [
+        {
+          "label": "Draft plan of subdivision",
+          "value": "19T-26V015"
+        },
+        {
+          "label": "Zoning by-law amendment",
+          "value": "Z.26.037"
+        },
+        {
+          "label": "Received",
+          "value": "Thursday, November 19, 2026"
+        },
+        {
+          "label": "Ward",
+          "value": "1"
+        },
+        {
+          "label": "Status",
+          "value": "Proposed (in progress)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The two files are listed as related to each other. Receiving the applications is not an approval: the City's record marks both as proposed and in progress."
+    },
+    {
+      "kind": "section",
+      "heading": "Another recent Ward 1 filing",
+      "id": "nearby-filing"
+    },
+    {
+      "kind": "p",
+      "text": "It is not the only sizeable low-rise file on the City's list from mid-November. File DA.26.044, received Tuesday, November 17, and listed under official plan amendment, describes a development application for 166 townhouse units at 9829 Highway 27, also in Ward 1: 63 front-loaded townhomes, 50 back-to-back townhomes and 53 dual-frontage townhomes. It is also marked proposed and in progress. The record does not link the two sites to each other."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents can do",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone who wants to follow the proposal can quote the two file numbers to the City's development planning staff. The record names a City planner for the files and gives the City's number as 905-832-2281, extension 8213."
+    },
+    {
+      "kind": "note",
+      "text": "The record cited here does not give building heights, lot sizes, road layout, a public meeting date or a construction schedule."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file 19T-26V015 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%2719T-26V015%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description,PlannerName,PlannerPhone&returnGeometry=false&f=html",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-19"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file Z.26.037 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.037%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description,PlannerName,PlannerPhone&returnGeometry=false&f=html",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-19"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file DA.26.044 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27DA.26.044%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description&returnGeometry=false&f=html",
+      "published": "2026-11-17",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

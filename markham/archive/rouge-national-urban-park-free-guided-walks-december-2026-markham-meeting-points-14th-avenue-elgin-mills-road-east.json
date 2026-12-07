@@ -1,0 +1,109 @@
+{
+  "slug": "rouge-national-urban-park-free-guided-walks-december-2026-markham-meeting-points-14th-avenue-elgin-mills-road-east",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Parks Canada lists free guided walks in Rouge National Urban Park through December, many starting in Markham",
+  "dek": "Walks start at 7277 14th Avenue or 7445 Elgin Mills Road East, from December 5 to 27; Parks Canada says walks may be cancelled without notice in bad weather.",
+  "summary": "Free Rouge National Urban Park guided walks run December 5 to 27, several from Markham.",
+  "tldr": [
+    "Parks Canada's December schedule lists walks on December 5, 12, 13, 19, 20, 26 and 27 that meet in Markham.",
+    "Meeting points are the oTENTik cabin at 7277 14th Avenue and the parking lot at 7445 Elgin Mills Road East.",
+    "Parks Canada says guided walks may be cancelled without notice in inclement weather."
+  ],
+  "whyItMatters": "The walks are free and cover wildlife, winter ecology and local farming history within the park's Markham lands.",
+  "whatsNext": "The first walk, Let's talk turkey, is Saturday, December 5 from 10 a.m. to noon.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-12-01",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "place": {
+    "focal": [
+      {
+        "lat": 43.863217,
+        "lon": -79.212206,
+        "label": "7277 14th Avenue"
+      }
+    ]
+  },
+  "seoTitle": "Rouge National Urban Park free walks, Markham, Dec. 2026",
+  "seoDescription": "Parks Canada lists free guided walks in Rouge National Urban Park from Markham meeting points, Dec. 5 to 27, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Rouge guided walk, Let's talk turkey",
+      "kind": "milestone",
+      "detail": "10 a.m. to noon, 7277 14th Avenue.",
+      "time": "10:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Walks that start in Markham",
+      "id": "walks"
+    },
+    {
+      "kind": "facts",
+      "caption": "December 2026 free guided walks with Markham meeting points",
+      "rows": [
+        {
+          "label": "Sat. Dec. 5, 10 a.m. to noon",
+          "value": "Let's talk turkey; 7277 14th Ave. (oTENTik); adults; moderate"
+        },
+        {
+          "label": "Sat. Dec. 12, 1 to 3 p.m.",
+          "value": "Predators and prey; 7445 Elgin Mills Rd. E. lot; families; easy"
+        },
+        {
+          "label": "Sun. Dec. 13, 10 a.m. to noon",
+          "value": "Rouge in winter: nature's survival secrets; 7277 14th Ave.; adults; moderate"
+        },
+        {
+          "label": "Sat. Dec. 19, 10 a.m. to noon",
+          "value": "Winter solstice reflections; 7277 14th Ave.; adults; easy"
+        },
+        {
+          "label": "Sun. Dec. 20, 1 to 3 p.m.",
+          "value": "Where do insects go in the winter; 7445 Elgin Mills Rd. E. lot; families; easy"
+        },
+        {
+          "label": "Sat. Dec. 26, 1 to 3 p.m.",
+          "value": "The hidden life of trees; 7277 14th Ave.; families; moderate"
+        },
+        {
+          "label": "Sun. Dec. 27, 10 a.m. to noon",
+          "value": "Agriculture past and present; 7445 Elgin Mills Rd. E. lot; adults; easy"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Parks Canada lists each walk as 3 to 8 kilometres, not transit accessible. The December 5 walk allows service dogs only; later walks list dogs as friendly or service dogs only, so check the listing for each. The page lists extra parking at 7535 Elgin Mills Road East and 10725 Reesor Road for the Elgin Mills walks. A December 6 walk meets in Scarborough and is not included above."
+    },
+    {
+      "kind": "p",
+      "text": "The City of Markham lists the December 5 walk in its events calendar at Bob Hunter Memorial Park, 7277 14th Avenue. Parks Canada's page also notes that access to the Twyn Rivers Day Use Area from Sheppard Avenue East in Toronto is closed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Parks Canada",
+      "title": "Free guided walks - December, Rouge National Urban Park",
+      "url": "https://parks.canada.ca/pn-np/on/rouge/activ/guide/2026-12",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Free Guided Walk at Rouge National Urban Park - Let's talk turkey",
+      "url": "https://www.markham.ca/about-city-markham/events/event-listings/free-guided-walk-rouge-national-urban-park-lets-talk-turkey-0",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

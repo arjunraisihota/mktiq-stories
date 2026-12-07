@@ -1,0 +1,133 @@
+{
+  "slug": "hamilton-city-enrichment-fund-2026-6-97-million-456-community-programs",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Hamilton's City Enrichment Fund gave $6.97 million to 456 community programs in 2026; the 2027 intake closes November 16",
+  "dek": "The City announced on June 10, 2026 that Council had approved $6,969,443 from the City Enrichment Fund for 456 programs run by non-profits, charities and grassroots groups, out of 565 applications seeking $12.6 million.",
+  "summary": "Council funded 456 community programs; applications for 2027 close November 16.",
+  "tldr": [
+    "Council approved $6,969,443 in 2026 City Enrichment Fund grants on June 3, the City announced on June 10.",
+    "There were 565 applications asking for $12,635,466; 456 programs were approved across seven sectors and all 15 wards.",
+    "Applications for 2027 funding are open until November 16, 2026 at 4 pm, with a later deadline for agriculture."
+  ],
+  "whyItMatters": "The fund pays for hundreds of arts, sport, environmental, agricultural and community-service programs residents use, and groups that want money for 2027 must apply by November 16.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-06-10",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "City Enrichment Fund 2026: $6.97M for 456 Hamilton programs",
+  "seoDescription": "Record of Hamilton's 2026 City Enrichment Fund grants, $6.97 million to 456 programs, and the 2027 application deadline of November 16.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was approved",
+      "id": "approved"
+    },
+    {
+      "kind": "p",
+      "text": "On June 10, 2026, the City of Hamilton announced that more than 450 community programs would share $6,969,443 in 2026 funding from the City Enrichment Fund, the City's main annual grant program for non-profit organizations, charities and grassroots groups. Council approved the 2026 allocations on June 3."
+    },
+    {
+      "kind": "facts",
+      "caption": "2026 City Enrichment Fund, from the City's release",
+      "rows": [
+        {
+          "label": "Funding approved",
+          "value": "$6,969,443"
+        },
+        {
+          "label": "Programs funded",
+          "value": "456"
+        },
+        {
+          "label": "Applications received",
+          "value": "565"
+        },
+        {
+          "label": "Amount requested",
+          "value": "$12,635,466"
+        },
+        {
+          "label": "Organizations on multi-year funding",
+          "value": "102"
+        },
+        {
+          "label": "Sectors",
+          "value": "Agriculture; Arts; Communities, Culture and Heritage; Community Services; Digital; Environment; Sport and Active Lifestyles"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The approved total is about 55 per cent of what applicants asked for. The City said every application is assessed by City staff, external adjudicators and community representatives against published criteria, and must meet a minimum score to be eligible. Programs in all 15 wards received funding."
+    },
+    {
+      "kind": "section",
+      "heading": "How the fund has grown",
+      "id": "growth"
+    },
+    {
+      "kind": "p",
+      "text": "According to the City, the fund has grown since 2015 from four sectors to seven and from about 290 applicants a year to 565, while annual funding has risen from $5.3 million to just under $7 million. Multi-year funding, introduced as a pilot in the 2025 cycle, lets returning groups with an A rating receive up to three years of support while still reporting each year; 102 organizations took part in 2026. The City's fund page says that if the pilot is continued, the next multi-year intake would be in October 2027 for funding starting in 2028."
+    },
+    {
+      "kind": "p",
+      "text": "Mayor Andrea Horwath said local organizations understand the needs of the people they serve. The City publishes the funding results through its Open Data portal and mapping tools."
+    },
+    {
+      "kind": "section",
+      "heading": "Who can apply and what is expected",
+      "id": "rules"
+    },
+    {
+      "kind": "p",
+      "text": "The fund is open to non-profit organizations, charities and grassroots groups delivering programs in Hamilton that line up with the City's Strategic Plan, Council priorities and 25-year community vision. Funded groups must report back on how the money was used, and the City's fund page asks grantees to credit the program publicly, including in speeches and at events. Agriculture has its own later deadline each year because the regular intake falls in the October and November harvest season, a change the City says it made after community feedback."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "As checked on November 10, 2026, the City Enrichment Fund page says the application intake for 2027 funding is open from October 1 at 9 am to November 16 at 4 pm. Agriculture applicants have a later deadline to fit around the harvest; the page does not give that date in its general section. A new Submission Standards and Accountability Framework applies to applicants for 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "More than 450 Hamilton community programs to share nearly $7M in 2026 funding",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/more-450-hamilton-community-programs-share-nearly-7m-2026",
+      "published": "2026-06-10",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "City Enrichment Fund",
+      "url": "https://www.hamilton.ca/people-programs/community-funding-grant-programs/city-enrichment-fund",
+      "published": "2026-10-01",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-11-16",
+      "precision": "day",
+      "label": "City Enrichment Fund 2027 applications close",
+      "detail": "Deadline for 2027 City Enrichment Fund applications, except the Agriculture program area, which has a later deadline.",
+      "kind": "deadline",
+      "time": "16:00"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-climate-ready-grant-pilot-2027"
+  ]
+}

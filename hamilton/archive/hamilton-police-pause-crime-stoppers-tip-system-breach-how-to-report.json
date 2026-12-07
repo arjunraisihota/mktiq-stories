@@ -1,0 +1,99 @@
+{
+  "slug": "hamilton-police-pause-crime-stoppers-tip-system-breach-how-to-report",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-01"
+  },
+  "headline": "Hamilton Police have paused their use of Crime Stoppers over a tip-system breach: how to report a crime now",
+  "dek": "Hamilton Police Service said on October 22 that it has paused its use of the Crime Stoppers program while it seeks more information about the security of the tip-management system after a reported cybersecurity breach. It had posted no update as of November 1.",
+  "summary": "Hamilton Police paused their use of Crime Stoppers on October 22 over a reported breach.",
+  "tldr": [
+    "Hamilton Police Service says it has paused its use of Crime Stoppers while it seeks information about the security of the tip-management system after a reported breach.",
+    "To report a crime or give information, call Hamilton Police at 905-546-4925; HPS says this does not offer the anonymity of Crime Stoppers. In an emergency, call 911.",
+    "Crime Stoppers operates independently of the police, HPS says, and questions about the breach go to the Canadian Crime Stoppers Association."
+  ],
+  "whyItMatters": "People who have used Crime Stoppers to pass on tips anonymously should know that Hamilton Police are not using the program for now, and that calling police directly is not anonymous.",
+  "publishedAt": "2026-11-01",
+  "eventDate": "2026-10-22",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Police pause Crime Stoppers: how to report a crime",
+  "seoDescription": "Hamilton Police paused use of Crime Stoppers October 22 after a reported tip-system breach. To report, call 905-546-4925; in an emergency, call 911.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Hamilton Police announced",
+      "id": "announcement"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Police Service said in an October 22, 2026 media release that it has paused its use of the Crime Stoppers program while it seeks further information about the security of the program's tip-management system and the measures taken after a reported cybersecurity breach. HPS says it has a longstanding partnership with Hamilton Crime Stoppers and has been working closely with the organization to understand the incident and its response."
+    },
+    {
+      "kind": "p",
+      "text": "In June, HPS says, it told the public that Crime Stoppers had made the service aware of a breach and had given assurances that steps were taken to mitigate the risk. HPS says it is now seeking more information to assess whether appropriate safeguards are in place before it resumes using the program, and that the pause reflects the importance of protecting confidential information and the anonymity of people who use Crime Stoppers."
+    },
+    {
+      "kind": "section",
+      "heading": "How to report now",
+      "id": "report"
+    },
+    {
+      "kind": "facts",
+      "caption": "From Hamilton Police Service's October 22, 2026 release",
+      "rows": [
+        {
+          "label": "An emergency or a crime in progress",
+          "value": "Call 911"
+        },
+        {
+          "label": "Report a crime or give information",
+          "value": "Call Hamilton Police at 905-546-4925; this is not anonymous"
+        },
+        {
+          "label": "Questions about the breach and what information may have been affected",
+          "value": "The Canadian Crime Stoppers Association; HPS says Crime Stoppers operates independently from the police service"
+        }
+      ]
+    },
+    {
+      "kind": "quote",
+      "text": "Reporting directly to police does not offer the anonymity associated with Crime Stoppers.",
+      "attribution": "Hamilton Police Service, October 22, 2026 media release"
+    },
+    {
+      "kind": "section",
+      "heading": "Where things stand",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "HPS says it will provide an update when further information is available. As of the morning of November 1, the service's media-release feed showed no update; its newest release was dated October 30. Many HPS releases before the pause asked people to share tips through Crime Stoppers; none of the eight releases dated October 23 to 30 mentions it."
+    },
+    {
+      "kind": "note",
+      "text": "This story is based on Hamilton Police Service's October 22 release and its media releases as of November 1, 2026. Crime Stoppers is a separate organization, and HPS directs questions about the breach to the Canadian Crime Stoppers Association."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Police Service",
+      "title": "Hamilton Police Pause Use of Crime Stoppers",
+      "url": "https://hamiltonpolice.on.ca/news/hamilton-police-pause-use-of-crime-stoppers/",
+      "published": "2026-10-22",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Hamilton Police Service",
+      "title": "Newsroom",
+      "url": "https://hamiltonpolice.on.ca/news/",
+      "retrieved": "2026-11-01"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-together-how-to-report-hate-and-get-support"
+  ]
+}

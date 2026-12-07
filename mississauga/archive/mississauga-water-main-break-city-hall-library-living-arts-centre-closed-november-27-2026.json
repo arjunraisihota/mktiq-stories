@@ -1,0 +1,127 @@
+{
+  "slug": "mississauga-water-main-break-city-hall-library-living-arts-centre-closed-november-27-2026",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Water main break downtown closes City Hall, Central Library and Living Arts Centre for the day; all reopen November 28",
+  "dek": "Peel Region crews repaired a significant water main break at Princess Royal Drive and Duke of York Boulevard on November 27. City Hall, the Central Library, the Living Arts Centre and IDEA Square One closed for the day and reopen November 28.",
+  "summary": "A downtown water main break closed four City buildings on Nov. 27; they reopen Nov. 28.",
+  "tldr": [
+    "Peel Region crews repaired a significant water main break at Princess Royal Drive and Duke of York Boulevard, in the downtown core, on November 27.",
+    "City Hall (including the Celebration Square ice rink), the Hazel McCallion Central Library, the Living Arts Centre and the IDEA Square One Entrepreneurship Hub were closed all day; programs that day were cancelled.",
+    "The City says all four reopen as usual on Saturday, November 28, with regular programming."
+  ],
+  "whyItMatters": "Anyone with a program, rental or library visit at these downtown buildings on November 27 lost it, and the City says it will reschedule or refund.",
+  "publishedAt": "2026-11-27",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Mississauga water main break closes City Hall, library",
+  "seoDescription": "A water main break at Princess Royal Drive and Duke of York Boulevard closed City Hall, the Central Library and the Living Arts Centre on November 27, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-11-28",
+      "precision": "day",
+      "label": "City Hall, Central Library, Living Arts Centre and IDEA Square One reopen",
+      "detail": "The City says the four buildings reopen as usual and regularly scheduled programming resumes.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Region said on November 27 that its crews were responding to a significant watermain break at Princess Royal Drive and Duke of York Boulevard in the downtown core. The Region said crews had been on site since the previous night and had to isolate the damaged section of pipe to repair it safely, which interrupted water service to several nearby properties and businesses, including Mississauga City Hall, the Hazel McCallion Library, Square One (Food District) and the Living Arts Centre."
+    },
+    {
+      "kind": "p",
+      "text": "In an update at 12:30 p.m., the Region said the repairs were complete and that water service was being restored, with pressure raised gradually because of the size of the outage."
+    },
+    {
+      "kind": "section",
+      "heading": "Which City buildings closed",
+      "id": "closures"
+    },
+    {
+      "kind": "facts",
+      "caption": "City facilities closed on Friday, November 27, 2026, as listed by the City",
+      "rows": [
+        {
+          "label": "City Hall",
+          "value": "Closed, including the Celebration Square ice rink"
+        },
+        {
+          "label": "Hazel McCallion Central Library",
+          "value": "Closed"
+        },
+        {
+          "label": "Living Arts Centre",
+          "value": "Closed"
+        },
+        {
+          "label": "IDEA Square One Entrepreneurship Hub",
+          "value": "Closed"
+        },
+        {
+          "label": "Reopening",
+          "value": "Saturday, November 28, as usual"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says every program scheduled at these facilities on November 27 was cancelled. Where possible, cancelled programs and rentals will be rescheduled; if one cannot be, a refund will be provided. The closure was limited to these buildings, and all other City facilities stayed open. Online services on mississauga.ca and 311 kept running."
+    },
+    {
+      "kind": "section",
+      "heading": "If your water looks cloudy",
+      "id": "cloudy-water"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Region says that as service returns, residents and businesses may notice cloudy water from their taps. It says this is caused by air in the water system, does not affect water quality, and that tap water remains safe to drink and use."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Run your taps for two to three minutes to help clear the air from the system, as the Region advises.",
+        "Questions or concerns about water can go to Peel Region's Water Quality and Compliance team at waterqualityinquiries@peelregion.ca.",
+        "Check the City's newsroom or social channels before visiting the downtown buildings, as the City asks."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Neither the Region nor the City says what caused the break or how many properties lost water. The Region's first notice gives the time of the break as 7:20 p.m. without stating the date; it says crews had been on site since the night before November 27."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Peel Region",
+      "title": "Watermain break at Princess Royal Drive and Duke of York Boulevard",
+      "url": "https://www.peelregion.ca/press-releases/watermain-break-princess-royal-drive-duke-york-boulevard",
+      "published": "2026-11-27",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Peel Region",
+      "title": "Repairs to the damaged watermain in Mississauga is complete",
+      "url": "https://www.peelregion.ca/press-releases/repairs-damaged-watermain-mississauga-complete",
+      "published": "2026-11-27",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "UPDATE: City Hall, Living Arts Centre, Hazel McCallion Central Library and the IDEA Square One Entrepreneurship Hub remain closed today due to a water main break",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/city-hall-living-arts-centre-and-hazel-mccallion-central-library-closed-today-due-to-a-water-main-break/",
+      "published": "2026-11-27",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

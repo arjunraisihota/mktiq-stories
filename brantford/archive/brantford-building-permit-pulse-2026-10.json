@@ -1,0 +1,104 @@
+{
+  "slug": "brantford-building-permit-pulse-2026-10",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Brantford issued 107 building permits in October, with 21 for new homes",
+  "dek": "The permits state $22 million in construction value and 31 dwelling units. October was busier than a year earlier, but the first ten months of 2026 trail 2025 by 11 per cent.",
+  "summary": "107 permits in October; year-to-date permits down 11 per cent.",
+  "tldr": [
+    "Brantford issued 107 building permits in October 2026, up from 93 in September and 92 in October 2025.",
+    "21 permits were for new homes, against 9 a year earlier; permits across all types created 31 dwelling units.",
+    "From January to October, 919 permits were issued, down from 1,036 in the same months of 2025."
+  ],
+  "whyItMatters": "Permit counts are an early, address-level sign of where homes and businesses are being allowed to build in the city.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "12:01",
+  "eventDate": "2026-10-31",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford building permits, October 2026: 107 issued",
+  "seoDescription": "Brantford issued 107 building permits in October 2026, 21 for new homes, with $22 million in stated construction value. Year to date is down 11%.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "October in numbers",
+      "id": "october"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford's open permit record shows 107 building permits issued in October 2026, 15 per cent more than September's 93 and 16 per cent more than the 92 issued in October 2025. Their stated construction value, which is the applicant's estimate of the cost of the work, adds up to about $22 million, below the $27.2 million recorded a year earlier."
+    },
+    {
+      "kind": "facts",
+      "caption": "October 2026 compared",
+      "rows": [
+        {
+          "label": "Permits",
+          "value": "107 (September: 93; October 2025: 92)"
+        },
+        {
+          "label": "New-home permits",
+          "value": "21 (September: 18; October 2025: 9)"
+        },
+        {
+          "label": "Dwelling units created, all permits",
+          "value": "31 (September: 12; October 2025: 20)"
+        },
+        {
+          "label": "Stated construction value",
+          "value": "$22 million (September: $9.5 million; October 2025: $27.2 million)"
+        },
+        {
+          "label": "Renovations and alterations",
+          "value": "31"
+        },
+        {
+          "label": "Second units and additional dwelling units",
+          "value": "9 (October 2025: 9)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The largest and the most homes",
+      "id": "notable"
+    },
+    {
+      "kind": "p",
+      "text": "The biggest permit by stated value was for a new commercial building, recorded as a hotel, at 20 Shellington Place, at $10.5 million. Next was a commercial alteration or repair at 385 St. Paul Avenue, at $700,000. A new single detached residential permit at 207 Clarence Street states $630,000 and three dwelling units."
+    },
+    {
+      "kind": "section",
+      "heading": "The longer view",
+      "id": "year"
+    },
+    {
+      "kind": "p",
+      "text": "Over January to October, Brantford issued 919 permits, 11 per cent fewer than the 1,036 in the same months of 2025. Dwelling units created fell from 651 to 492 and stated value from $523.1 million to $425.8 million, even as new-home permits rose from 115 to 128."
+    },
+    {
+      "kind": "p",
+      "text": "Second units show no change over a year: 101 permits in the twelve months to the end of October, the same as in the twelve months before."
+    },
+    {
+      "kind": "note",
+      "text": "A building permit is permission to build, counted on the date it was issued. It is not a housing start or a completion. Groupings of permit types are BrantfordIQ's, built on the City's own categories, and records can be revised after publication."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "City of Brantford Building Permits: public layer",
+      "url": "https://services.arcgis.com/aji2lCmjXt0KpGzI/arcgis/rest/services/City_of_Brantford_Building_Permits_view/FeatureServer/0",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

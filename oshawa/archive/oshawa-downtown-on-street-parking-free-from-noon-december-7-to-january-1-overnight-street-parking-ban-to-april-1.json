@@ -1,0 +1,128 @@
+{
+  "slug": "oshawa-downtown-on-street-parking-free-from-noon-december-7-to-january-1-overnight-street-parking-ban-to-april-1",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Oshawa downtown street parking free from noon Dec. 7 to Jan. 1; overnight street parking banned to April 1",
+  "dek": "The City says on-street parking downtown is free from noon daily from Monday, December 7, through Friday, January 1. The 2 a.m. to 6 a.m. street parking ban across Oshawa began December 1.",
+  "summary": "Downtown Oshawa street parking is free from noon Dec. 7 to Jan. 1; overnight ban runs to April 1.",
+  "tldr": [
+    "On-street parking in downtown Oshawa is free from noon each day from Monday, December 7, up to and including Friday, January 1; fees still apply from 8 a.m. to noon on weekdays.",
+    "Parking is free all day on December 25, December 26 and January 1.",
+    "Across Oshawa, street parking is not permitted from 2 a.m. to 6 a.m. from December 1 to April 1, and vehicles can be ticketed or towed."
+  ],
+  "whyItMatters": "Anyone shopping or dining downtown over the holidays can park on the street for free after noon, but a car left on any Oshawa street overnight can be ticketed or towed.",
+  "whatsNext": "Free afternoon parking starts Monday, December 7; the overnight street parking ban runs to April 1.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-12-02",
+  "author": "OshawaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa downtown free parking Dec. 7 to Jan. 1",
+  "seoDescription": "Downtown Oshawa on-street parking is free from noon daily Dec. 7 to Jan. 1, 2027. Street parking is banned 2 a.m. to 6 a.m. until April 1.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Free afternoon on-street parking in downtown Oshawa begins",
+      "detail": "From noon daily, up to and including Friday, January 1.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Last day of free afternoon on-street parking downtown",
+      "detail": "Free all day on January 1 because of the statutory holiday.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-04-01",
+      "precision": "day",
+      "label": "Overnight on-street parking ban on Oshawa streets ends",
+      "detail": "The 2 a.m. to 6 a.m. rule applies from December 1 to April 1.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Free afternoons downtown",
+      "id": "downtown"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Oshawa is offering free on-street parking in downtown Oshawa from noon daily, beginning Monday, December 7, and running up to and including Friday, January 1. The City says that because of statutory holidays, parking will be free all day on December 25, December 26 and January 1."
+    },
+    {
+      "kind": "p",
+      "text": "Weekday mornings are not covered: on-street meters still charge from 8 a.m. to noon, Monday to Friday. As usual, the City says, on-street parking costs nothing on weekday evenings from 6 p.m. and all day on weekends and statutory holidays. Paid parking is still required in the City's off-street municipal parking lots and garages."
+    },
+    {
+      "kind": "facts",
+      "caption": "Downtown on-street parking, as the City describes it",
+      "rows": [
+        {
+          "label": "Free from noon daily",
+          "value": "Monday, December 7, 2026, up to and including Friday, January 1, 2027"
+        },
+        {
+          "label": "Free all day",
+          "value": "December 25, December 26 and January 1"
+        },
+        {
+          "label": "Fees still apply",
+          "value": "8 a.m. to noon, Monday through Friday"
+        },
+        {
+          "label": "Off-street lots and garages",
+          "value": "Paid parking still required"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The overnight rule that applies everywhere",
+      "id": "winter"
+    },
+    {
+      "kind": "p",
+      "text": "Separately, the City reminded the community on November 25 that winter parking rules took effect on Tuesday, December 1, and last until April 1. On-street parking is not permitted on Oshawa streets between 2 a.m. and 6 a.m. in that period. The City says vehicles can be ticketed or towed during those hours regardless of snow clearing operations or weather conditions."
+    },
+    {
+      "kind": "p",
+      "text": "At any hour, vehicles parked on Oshawa streets while salting or snow clearing is under way may be ticketed or towed, whether that happens before December 1 or after April 1. The City adds that Occasional Use Parking Permits are not valid during salting and snow clearing, and that all previously arranged permits are suspended while that work is under way."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to check",
+      "id": "where"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The City's parking page is at oshawa.ca/Parking, and snow clearing responsibilities and resources are at oshawa.ca/Snow.",
+        "Parking issues and service requests can be reported through Service Oshawa Online, or by calling Service Oshawa at 905-436-3311."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Free afternoon on-street parking in downtown Oshawa this holiday season",
+      "url": "https://www.oshawa.ca/news/posts/free-afternoon-on-street-parking-in-downtown-oshawa-this-holiday-season/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Oshawa",
+      "title": "Winter parking takes effect on December 1",
+      "url": "https://www.oshawa.ca/news/posts/winter-parking-takes-effect-on-december-1-1/",
+      "published": "2026-11-25",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

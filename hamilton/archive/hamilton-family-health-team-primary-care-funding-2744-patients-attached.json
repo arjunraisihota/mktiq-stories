@@ -1,0 +1,107 @@
+{
+  "slug": "hamilton-family-health-team-primary-care-funding-2744-patients-attached",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Hamilton Family Health Team signed up 2,744 patients with $834,200 in provincial primary care funding, Ontario said in July 2026",
+  "dek": "On July 22, 2026, the Province said the Hamilton Family Health Team had attached more than 2,744 patients to care since August 2025 with $834,200 in new funding. An August list then set a further target of 9,903 patients for a Hamilton-led team expansion.",
+  "summary": "Provincial money connected thousands of Hamilton patients to a family doctor or team.",
+  "tldr": [
+    "The Hamilton Family Health Team received $834,200 in the 2025-26 round of Ontario's Primary Care Action Plan and had signed up more than 2,744 patients against a target of 2,275.",
+    "In the 2026-27 round, announced August 5, a team led by Family Health Team of Hamilton Inc. with Compass Community Health was given a target of 9,903 patients.",
+    "Residents without a family doctor or nurse practitioner are directed to register with Health Care Connect."
+  ],
+  "whyItMatters": "Hamilton residents without a family doctor are the people these teams are being paid to take on, and the targets show how many new patients the province expects local teams to absorb.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-07-22",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Family Health Team: $834,200, 2,744 new patients",
+  "seoDescription": "Record of Ontario's July 2026 primary care update for Hamilton: $834,200 to the Hamilton Family Health Team, 2,744 patients attached and new 2026-27 targets.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "On July 22, 2026, Ontario's Minister of Health visited the Hamilton Family Health Team, and the Province released figures on what its new primary care money had done locally. The team received $834,200 in the 2025-26 call for proposals under the Primary Care Action Plan, the Province's $3.4-billion program to connect everyone in Ontario to a family doctor or primary care team by 2029. The team began taking on new patients under that funding in August 2025."
+    },
+    {
+      "kind": "p",
+      "text": "By the time of the announcement, the Province said, the team had signed up more than 2,744 patients, against an original target of 2,275. The team's chief executive, quoted in the release, said the Province's recent investment of nearly $5 million, working with partners across the Greater Hamilton Health Network region, was reaching people who had waited years for a family doctor or nurse practitioner. The release does not break down how that larger figure was made up."
+    },
+    {
+      "kind": "facts",
+      "caption": "Hamilton figures in the two provincial releases",
+      "rows": [
+        {
+          "label": "2025-26 funding, Hamilton Family Health Team",
+          "value": "$834,200"
+        },
+        {
+          "label": "Patients attached since August 2025",
+          "value": "More than 2,744 (target 2,275)"
+        },
+        {
+          "label": "2026-27 target, Family Health Team of Hamilton Inc. with Compass Community Health",
+          "value": "9,903 patients"
+        },
+        {
+          "label": "2026-27 target, Centre de Santé Communautaire Hamilton Niagara Inc.",
+          "value": "3,100 patients"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The next round",
+      "id": "next-round"
+    },
+    {
+      "kind": "p",
+      "text": "On August 5, 2026, the Province published the 124 teams funded in the 2026-27 call for proposals, which together are expected to connect another 500,000 people. Two entries in the West region carry Hamilton in their names: an expansion led by Family Health Team of Hamilton Inc. with Compass Community Health as partner, with a target of 9,903 patients, and the francophone Centre de Santé Communautaire Hamilton Niagara, with a target of 3,100. The August table lists patient targets only; it does not give dollar amounts for each team."
+    },
+    {
+      "kind": "p",
+      "text": "Primary care teams bring doctors, nurse practitioners, nurses and allied professionals such as social workers, dietitians and physiotherapists together in one practice. The Province says nearly 90 per cent of Ontarians are now connected to a primary care provider. It tells people without one to register through Health Care Connect at Ontario.ca/healthcareconnect, which it calls the fastest way to be connected to a family doctor, nurse practitioner or team."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "When HamiltonIQ checked on November 10, 2026, the Ontario newsroom had published no updated patient count for the Hamilton teams since the July and August releases, so the 2,744 figure is the latest official number. The 2026-27 targets are goals for the coming funding year, not patients already attached."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Connecting More Patients to Primary Care in Hamilton",
+      "url": "https://news.ontario.ca/en/release/1007789/ontario-connecting-more-patients-to-primary-care-in-hamilton",
+      "published": "2026-07-22",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "New and Expanded Interprofessional Primary Care Teams Funding by Region",
+      "url": "https://news.ontario.ca/en/release/1007835/new-and-expanded-interprofessional-primary-care-teams-funding-by-region",
+      "published": "2026-08-05",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-general-hospital-emergency-department-expansion-groundbreaking-25-million",
+    "hamilton-fall-respiratory-vaccines-2026"
+  ]
+}

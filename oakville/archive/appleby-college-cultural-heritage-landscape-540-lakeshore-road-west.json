@@ -1,0 +1,119 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "appleby-college-cultural-heritage-landscape-540-lakeshore-road-west",
+  "headline": "Council recognized Appleby College as a cultural heritage landscape in March 2026 and started the path to designating the campus",
+  "dek": "On March 2, 2026, Planning and Development Council approved a heritage evaluation of the Appleby College campus at 540 Lakeshore Road West, recognized it as a cultural heritage landscape and moved it to the final phase: a designation by-law.",
+  "summary": "Council recognized Appleby College's campus as a cultural heritage landscape and moved toward a designation by-law.",
+  "tldr": [
+    "On March 2, 2026, Council approved the Cultural Heritage Evaluation Report for Appleby College, 540 Lakeshore Road West.",
+    "It recognized the campus as a cultural heritage landscape and moved it into Phase Three of the Town's strategy: protection measures and a designation by-law.",
+    "As of November 11, 2026, the property is still listed, not designated, on the Town's heritage register."
+  ],
+  "whyItMatters": "Designation would put future changes to the Appleby College campus on Lakeshore Road West, including its century-old buildings, under heritage approval.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-03-02",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "old-oakville"
+  ],
+  "townWide": false,
+  "seoTitle": "Appleby College named a cultural heritage landscape",
+  "seoDescription": "Oakville Council recognized Appleby College, 540 Lakeshore Road West, as a cultural heritage landscape on March 2, 2026 and moved toward designation.",
+  "seeAlso": [
+    {
+      "lead": "For the campus on the Town's heritage register:",
+      "label": "Appleby College, 540 Lakeshore Road West",
+      "href": "/heritage/540-lakeshore-rd-w/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On March 2, 2026, Oakville's Planning and Development Council approved the Cultural Heritage Evaluation Report for Appleby College, the independent school at 540 Lakeshore Road West in Ward 2. In the same motion it recognized the Appleby College campus as a cultural heritage landscape and moved it into Phase Three of the Town's Cultural Heritage Landscape Strategy: implementing protection measures and creating the associated designation by-law."
+    },
+    {
+      "kind": "p",
+      "text": "The motion was moved by Councillor Duddeck and seconded by Councillor Chisholm, the two Ward 2 councillors, and carried. The recommendation report was dated February 17, 2026, from the Planning and Development department."
+    },
+    {
+      "kind": "facts",
+      "caption": "The decision (Planning and Development Council minutes, March 2, 2026)",
+      "rows": [
+        {
+          "label": "Property",
+          "value": "Appleby College, 540 Lakeshore Road West, Ward 2"
+        },
+        {
+          "label": "Approved",
+          "value": "Cultural Heritage Evaluation Report (Appendix B to the February 17, 2026 report)"
+        },
+        {
+          "label": "Recognized as",
+          "value": "A cultural heritage landscape"
+        },
+        {
+          "label": "Next phase",
+          "value": "Phase Three: protection measures and a designation by-law"
+        },
+        {
+          "label": "Status on the register",
+          "value": "Listed, not designated (checked November 11, 2026)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town values on the campus",
+      "id": "values"
+    },
+    {
+      "kind": "p",
+      "text": "A cultural heritage landscape is an area valued as a whole, buildings, grounds, views and paths together, rather than a single building. The Town's heritage register already lists 540 Lakeshore Road West as having potential cultural heritage value as a landscape associated with a historic institution. Its entry names five buildings: Appleby Alumni House from about 1923, Colley House from about 1911, Appleby Memorial Chapel from about 1919, the Headmaster's House from about 1911 and the Old Barn from about 1913."
+    },
+    {
+      "kind": "p",
+      "text": "Listing on the register gives limited protection: an owner must give the Town notice before demolishing a listed building. Designation under the Ontario Heritage Act goes further, requiring heritage approval for changes to the attributes the by-law identifies. Phase Three is the step that would draft those attributes and bring a by-law to Council."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 11, 2026, the Town's heritage open data still lists 540 Lakeshore Road West as a listed property with no designation by-law, and OakvilleIQ found no notice of intention to designate the campus in the Town's 2026 heritage or planning notices. Under the Ontario Heritage Act, a designation starts with a public notice of intention, which opens a 30-day objection period before Council can pass the by-law."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council minutes, March 2, 2026 (item 8.1, Cultural Heritage Landscape Strategy – Appleby College Phase Two)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=d5785c13-7070-4971-ba93-d8531d9feb9e&Agenda=PostMinutes&lang=English",
+      "published": "2026-03-02",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Heritage Properties (Town of Oakville open data)",
+      "url": "https://maps.oakville.ca/oakgis/rest/services/ArcGISOnline/AGO_OpenData/MapServer/26?f=pjson",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "oakville-heritage-four-houses-designation-november-2026",
+    "meadowridge-park-heritage-designation"
+  ]
+}

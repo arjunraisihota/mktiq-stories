@@ -1,0 +1,136 @@
+{
+  "slug": "hamilton-legionellosis-outbreak-east-hamilton-stoney-creek-22-cases-declared-over",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "East Hamilton and Stoney Creek legionellosis outbreak: 22 people hospitalized in May 2026, declared over June 29 with no source found",
+  "dek": "Hamilton Public Health declared a legionellosis outbreak in East Hamilton and Stoney Creek over on June 29, 2026. Twenty-two laboratory-confirmed cases were reported between May 4 and May 26, all of them hospitalized, and no source was confirmed.",
+  "summary": "22 hospitalized in a May 2026 legionellosis outbreak; declared over June 29, source not found.",
+  "tldr": [
+    "22 laboratory-confirmed cases were reported between May 4 and May 26, 2026; every one resulted in hospitalization.",
+    "Public Health assessed nearby cooling towers and other possible sources but did not identify a confirmed source.",
+    "The outbreak was declared over on June 29, 2026, after no new cases were reported between May 26 and June 27."
+  ],
+  "whyItMatters": "The outbreak put 22 people from one part of the city in hospital within about three weeks, and it ended without investigators being able to say where the bacteria came from.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-06-29",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton legionellosis outbreak 2026: 22 cases, now over",
+  "seoDescription": "Record of the May 2026 legionellosis outbreak in East Hamilton and Stoney Creek: 22 confirmed cases, all hospitalized, declared over June 29, 2026.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "On June 29, 2026, Hamilton Public Health declared the outbreak of legionellosis in East Hamilton and Stoney Creek over. Between May 4 and May 26, 2026, 22 laboratory-confirmed cases associated with the outbreak were reported to the health unit. All 22 resulted in hospitalization. The people affected ranged in age from their late 30s to their early 90s."
+    },
+    {
+      "kind": "p",
+      "text": "Legionellosis is an infection caused by a bacterium found mainly in warm water environments. Public Health says it does not spread from person to person; people are infected by inhaling fine water droplets that contain the bacterium. It presents as pneumonia, with high fever, chills, cough and shortness of breath."
+    },
+    {
+      "kind": "section",
+      "heading": "How the outbreak unfolded",
+      "id": "timeline"
+    },
+    {
+      "kind": "stages",
+      "caption": "East Hamilton and Stoney Creek legionellosis outbreak, from Hamilton Public Health",
+      "steps": [
+        {
+          "label": "May 4, 2026",
+          "detail": "First cases in the cluster reported to Hamilton Public Health.",
+          "state": "done"
+        },
+        {
+          "label": "May 8, 2026",
+          "detail": "Public Health announces an investigation: 13 cases reported, focused on East Hamilton and Stoney Creek, no common source confirmed. Hospitals are alerted.",
+          "state": "done"
+        },
+        {
+          "label": "May 11 to 13, 2026",
+          "detail": "A medical advisory reports 19 cases as of May 11, all 19 hospitalized, and asks clinicians to test suspected cases.",
+          "state": "done"
+        },
+        {
+          "label": "May 26, 2026",
+          "detail": "Last case associated with the outbreak reported; the total reaches 22.",
+          "state": "done"
+        },
+        {
+          "label": "June 29, 2026",
+          "detail": "Outbreak declared over after no new cases between May 26 and June 27.",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The search for a source",
+      "id": "source"
+    },
+    {
+      "kind": "p",
+      "text": "Public Health said its investigation included an assessment of nearby cooling towers and other potential sources that can release fine water droplets into the outdoor air. No confirmed source was identified. The health unit said that is not unusual: in legionellosis outbreaks a specific source of exposure is not always found, even after extensive testing and a review of where people may have been exposed."
+    },
+    {
+      "kind": "p",
+      "text": "Although the source was not confirmed, Public Health said it followed up with the operators of cooling towers and other potential sources to remind them to keep their systems in proper working order and properly maintained. Hamilton has a Cooling Tower Registry that requires owners to register existing cooling towers, which the health unit says helps its staff locate those systems quickly and assess them."
+    },
+    {
+      "kind": "section",
+      "heading": "Who is most at risk",
+      "id": "risk"
+    },
+    {
+      "kind": "p",
+      "text": "According to Public Health, legionellosis occurs more often in people aged 50 and over, people with weakened immune systems such as organ transplant patients, people with lung conditions, cancer or diabetes, and smokers. Residents are reminded to regularly clean and maintain household water systems such as humidifiers and hot tubs. Anyone with fever, chills, cough and shortness of breath should follow up with a health care provider, and seek immediate care if severely unwell."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The outbreak remains closed. Public Health said the time elapsed without new cases suggests the risk of exposure has decreased, and that it will keep monitoring for and investigating reported cases and working with operators and with municipal and provincial partners. HamiltonIQ checked the City's news releases and medical advisories on November 9, 2026, and found no later notice of a new legionellosis cluster. The City's releases report hospitalizations; they do not report on patient outcomes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Public Health declares end of Legionellosis outbreak",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/public-health-declares-end-legionellosis-outbreak",
+      "published": "2026-06-29",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Public Health investigating confirmed Legionellosis cases",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/public-health-investigating-confirmed-legionellosis-cases",
+      "published": "2026-05-08",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Legionellosis Cluster Investigation",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/legionellosis-cluster-investigation-0",
+      "published": "2026-05-13",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-fall-respiratory-vaccines-2026"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "hamilton-westfield-heritage-village-christmas-in-the-woods-december-6-13-2026-reservations",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-23"
+  },
+  "headline": "Westfield Heritage Village's Christmas in the Woods is Sundays, December 6 and 13, by reservation only; A Christmas Carol is sold out",
+  "dek": "The Hamilton Conservation Authority says Christmas in the Woods at Westfield Heritage Village in Rockton runs 10 a.m. to 4 p.m. on December 6 and 13, in two-hour reserved time slots, with walk-ins turned away.",
+  "summary": "Westfield's Christmas in the Woods, December 6 and 13, needs a reservation; Christmas Carol sold out.",
+  "tldr": [
+    "Christmas in the Woods runs Sundays, December 6 and 13, from 10 a.m. to 4 p.m. at Westfield Heritage Village, 1049 Kirkwall Road, Rockton.",
+    "Every visitor, including HCA membership pass holders, needs a reservation for a two-hour slot; the last slot starts at 2 p.m. and bookings close at 9 a.m. on the day.",
+    "Every performance of A Christmas Carol at Westfield, December 18 to 20, is sold out, the HCA says."
+  ],
+  "whyItMatters": "The HCA says visitors without a reservation, and extra vehicles, will be turned away, so the event has to be booked ahead.",
+  "publishedAt": "2026-11-23",
+  "eventDate": "2026-11-09",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Westfield Christmas in the Woods, Dec. 6 and 13: how to go",
+  "seoDescription": "Christmas in the Woods at Westfield Heritage Village is December 6 and 13, 10 a.m. to 4 p.m., by reservation only. Fees, time slots and rules from the HCA.",
+  "keyDates": [
+    {
+      "date": "2026-12-06",
+      "time": "10:00",
+      "precision": "day",
+      "label": "Christmas in the Woods at Westfield Heritage Village",
+      "detail": "10 a.m. to 4 p.m.; reservation required; bookings close at 9 a.m. that day.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "10:00",
+      "precision": "day",
+      "label": "Christmas in the Woods at Westfield Heritage Village",
+      "detail": "10 a.m. to 4 p.m.; reservation required; bookings close at 9 a.m. that day.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Two Sundays in December",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "Westfield Heritage Village holds Christmas in the Woods on Sundays, December 6 and 13, from 10 a.m. to 4 p.m., the Hamilton Conservation Authority (HCA) announced on November 9, 2026, when it opened reservations. The HCA says the village, at 1049 Kirkwall Road in Rockton, will be decorated for the season with swags, greenery and old-fashioned decorations, with activities indoors and out."
+    },
+    {
+      "kind": "p",
+      "text": "The HCA lists Christmas baking, carol singing and a model train diorama, along with wagon rides, a scavenger hunt, a walk in the winter forest and an outdoor bonfire, and says to dress for the weather. It says the General Store and Gift Shop will be open and light refreshments will be available at the Ironwood."
+    },
+    {
+      "kind": "section",
+      "heading": "Reservations and fees",
+      "id": "reservations"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Advance reservations are required for all visitors, including HCA Membership Pass holders. The HCA says anyone without one will be turned away and no walk-in pedestrian traffic is permitted.",
+        "Each reservation is for a two-hour time slot and up to seven people. Slots start at 10 a.m. and the last one is at 2 p.m.; the program closes at 4 p.m.",
+        "One vehicle is allowed per reservation. Bringing two vehicles needs a second reservation, and the HCA says additional vehicles will be turned away.",
+        "Reservations can be made until 9 a.m. on the day of the visit, subject to availability."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Fees, as the HCA lists them",
+      "rows": [
+        {
+          "label": "HCA Membership Pass holders",
+          "value": "Free entry; $10.00 reservation fee"
+        },
+        {
+          "label": "Non-members",
+          "value": "$10.00 reservation fee, plus $11.00 vehicle fee and $5.50 per person"
+        },
+        {
+          "label": "Ages 5 and under",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "A Christmas Carol is sold out",
+      "id": "christmas-carol"
+    },
+    {
+      "kind": "p",
+      "text": "Westfield's other December program, A Christmas Carol at Westfield Heritage Village, is fully booked. The HCA describes it as an immersive, walking theatrical production presented with Penny & Pound Theatre Productions, with performances at 6 p.m. and 7:30 p.m. on Friday, December 18 and Saturday, December 19, and at 1 p.m. and 2:30 p.m. on Sunday, December 20. Its post says all performances are now sold out."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Conservation Authority",
+      "title": "Reservations now open for Westfield's Christmas in the Woods",
+      "url": "https://conservationhamilton.ca/westfield-christmas-2026/",
+      "published": "2026-11-09",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "Hamilton Conservation Authority",
+      "title": "Reserve now for A Christmas Carol at Westfield",
+      "url": "https://conservationhamilton.ca/christmas-carol-2026/",
+      "published": "2026-11-04",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "Hamilton Conservation Authority",
+      "title": "Westfield Heritage Village",
+      "url": "https://conservationhamilton.ca/conservation-areas/westfield-heritage-village/",
+      "retrieved": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "hamilton-fall-respiratory-vaccines-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-10"
+  },
+  "headline": "COVID-19 and flu vaccines open to the general public in Hamilton on October 26",
+  "dek": "Hamilton Public Health's fall advisories say COVID-19 and flu vaccines go to high-priority groups first and become available to the general public on October 26. The infant and high-risk children RSV program began October 1, pending supply.",
+  "summary": "Fall COVID-19, flu and RSV vaccine dates and eligibility in Hamilton.",
+  "tldr": [
+    "COVID-19 and flu vaccines are available to the general public from October 26, 2026; high-priority groups can get them as soon as supply arrives.",
+    "The infant and high-risk children RSV program began October 1, 2026, pending product availability, and runs until March 31, 2027.",
+    "The vaccines are offered through pharmacies and health care providers, with Hamilton Public Health clinics for people who have trouble getting them elsewhere."
+  ],
+  "whyItMatters": "The dates set when most residents can get a free COVID-19 or flu shot this season, and which infants, older adults and pregnant people qualify for RSV protection.",
+  "publishedAt": "2026-10-10",
+  "updatedAt": "2026-11-05",
+  "eventDate": "2026-10-07",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton fall vaccines: COVID-19 and flu from Oct. 26",
+  "seoDescription": "COVID-19 and flu vaccines open to Hamilton's general public on October 26, 2026. RSV program for infants began October 1. Who is eligible and where to go.",
+  "keyDates": [
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "label": "COVID-19 and flu vaccines available to the general public",
+      "detail": "Before this date, both are given to high-priority groups only.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Last day for fall COVID-19 doses and the infant RSV program",
+      "detail": "Unless the RSV season is announced as prolonged.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "COVID-19 and flu",
+      "id": "covid-flu"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health told health care providers in an October 5 advisory that the COVID-19 vaccine becomes available to the general public on October 26, 2026. High-priority groups could receive it from late September, as soon as vaccine arrived. A September 29 advisory gives the same October 26 date for the flu vaccine, and says that until then flu shots should go only to high-priority groups."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Adults 65 and older, and residents of long-term care homes, retirement homes and other congregate settings.",
+        "People 64 and younger with underlying medical conditions that put them at higher risk of severe COVID-19, including children with complex health needs.",
+        "Pregnant people, and people who identify as First Nations, Inuit or Métis and their non-Indigenous household members.",
+        "Health care workers, care providers and first responders, and members of underserved communities."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's public vaccine page says everyone six months and older is eligible for an annual COVID-19 vaccine and an annual flu vaccine. Fall COVID-19 doses can be given until March 31, 2027, and an additional spring dose for eligible high-risk people is planned for April to June 2027, according to the advisory."
+    },
+    {
+      "kind": "section",
+      "heading": "RSV",
+      "id": "rsv"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario's infant and high-risk children RSV program could begin on October 1, 2026, pending product availability, according to Hamilton Public Health's October 7 advisory. It covers infants born on or after April 1 who are under eight months old when immunized, children under 24 months who remain at increased risk after a discussion with their pediatric specialist, and, as an alternative, pregnant people between 28 and 36 weeks who are expected to deliver during the RSV season. The last day to give these products under the program is March 31, 2027, unless the season is announced as prolonged."
+    },
+    {
+      "kind": "p",
+      "text": "The older adult RSV vaccine can be given at any time of year. Eligible people include everyone 75 and older and adults 60 to 74 in specific groups, such as those living in long-term care or retirement homes, receiving dialysis or home oxygen, experiencing homelessness, or who identify as First Nations, Inuit or Métis. The City says booster doses are not currently recommended for people who have already had an RSV vaccine."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to get vaccinated",
+      "id": "where"
+    },
+    {
+      "kind": "p",
+      "text": "COVID-19, flu and RSV vaccines are available through participating pharmacies and health care providers, the City says. People who have trouble finding or getting a respiratory vaccine that way can book an appointment at a Hamilton Public Health vaccination clinic. For more information about the programs, the City lists Hamilton Public Health at 905-540-5250."
+    },
+    {
+      "kind": "note",
+      "text": "This story reports dates and eligibility as published by the City of Hamilton and is not medical advice. Ask a health care provider or pharmacist which vaccines are right for you."
+    },
+    {
+      "kind": "section",
+      "heading": "Update, November 5: hospital RSV clinic and urgent care",
+      "id": "update-november-5"
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 5: In a joint statement on November 4, Hamilton Health Sciences and St. Joseph's Healthcare Hamilton said eligible infants can get the RSV preventive medication nirsevimab (Beyfortus) from their family doctor or by booking an appointment at the RSV clinic at McMaster Children's Hospital. The hospitals say that since October 1, 2026, all babies born at McMaster Children's Hospital, West Lincoln Memorial Hospital and St. Joe's Hamilton are offered it in hospital during the viral season. Pregnant patients of either hospital's providers may be eligible for the RSVpreF vaccine (Abrysvo) instead, and should discuss the choice with their obstetric provider."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "St. Joe's offers flu and COVID-19 vaccines to the public, including visitors and outpatients, by appointment at the outpatient pharmacies at its Charlton and King campuses; bring an Ontario health card.",
+        "HHS's Urgent Care Centre at the West End Clinic is open daily from 10 a.m. to 9 p.m.",
+        "St. Joe's Urgent Care Centre at 2757 King Street East is open daily from 8 a.m. to 10 p.m.",
+        "For a medical emergency, call 9-1-1; Health811 offers a registered nurse 24/7 by phone or web chat."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "COVID-19 Vaccination Fall 2026/2027 Implementation Package",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/covid-19-vaccination-fall-20262027-implementation-package",
+      "published": "2026-10-05",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "RSV Prevention Programs 2026/2027 Implementation Package",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/rsv-prevention-programs-20262027-implementation-package",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Universal Influenza Immunization Program (UIIP) 2026/2027 Implementation Package",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/universal-influenza-immunization-program-uiip-20262027",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Respiratory Illnesses",
+      "url": "https://www.hamilton.ca/people-programs/public-health/vaccines-immunizations/respiratory-illnesses",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Hamilton Health Sciences",
+      "title": "As respiratory virus season begins, Hamilton health experts call for protection and prevention",
+      "url": "https://www.hamiltonhealthsciences.ca/share/news-viralseasonjoint-4nov26/",
+      "published": "2026-11-04",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

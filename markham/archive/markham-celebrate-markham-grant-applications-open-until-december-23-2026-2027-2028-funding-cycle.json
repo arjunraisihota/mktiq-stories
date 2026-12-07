@@ -1,0 +1,82 @@
+{
+  "slug": "markham-celebrate-markham-grant-applications-open-until-december-23-2026-2027-2028-funding-cycle",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Markham takes Celebrate Markham grant applications until Dec. 23 for the 2027-2028 funding cycle",
+  "dek": "The program funds not-for-profit groups' events and programs in four categories; the City says decisions can take up to six months.",
+  "summary": "Celebrate Markham grant intake runs November 23 to December 23.",
+  "tldr": [
+    "Application intake runs November 23 to December 23, 2026, for the April 1, 2027 to March 31, 2028 cycle.",
+    "Only not-for-profit organizations based in Markham are eligible; individuals and for-profit organizations are not.",
+    "The approval process from deadline to decision can take up to six months."
+  ],
+  "whyItMatters": "Community festivals, concerts, seniors' clubs and sports events in Markham can apply for City money once a year through this intake.",
+  "whatsNext": "Applications close December 23, and the City says late applications are not accepted.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-11-23",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Celebrate Markham grant: apply by Dec. 23",
+  "seoDescription": "Markham's Celebrate Markham grant for not-for-profit events takes applications until Dec. 23, 2026, for the 2027-2028 cycle.",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Celebrate Markham grant applications close",
+      "kind": "deadline",
+      "detail": "Applications are not accepted after the period closes."
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The intake",
+      "id": "intake"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Markham says applications for the Celebrate Markham Grant Program are open from November 23 to December 23, 2026, for the 2027-2028 funding cycle, which runs April 1, 2027 to March 31, 2028. Applications go through the Markham Grants portal, and the City says it will not accept applications after the period has closed."
+    },
+    {
+      "kind": "section",
+      "heading": "Who can apply",
+      "id": "who"
+    },
+    {
+      "kind": "p",
+      "text": "The grant is for not-for-profit organizations, incorporated or unincorporated, based in Markham, with events, activities or programs taking place in the city. A volunteer board or similar body must support the organization, and a majority of its directors must be Markham residents unless significant community benefit is shown. Only one grant is awarded per organization per cycle, and activities must not be eligible for other City funding."
+    },
+    {
+      "kind": "section",
+      "heading": "The four categories",
+      "id": "categories"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Cultural events: arts, heritage and culture projects open to residents.",
+        "Major community festivals: arts, heritage or culture events able to attract over 10,000 attendees, generally over several days.",
+        "Seniors' clubs: social, cultural, recreational and educational activities for senior residents.",
+        "Sports events: events hosted by community sport groups registered with a provincial or national sport organization. The page lists $10,000, and up to $20,000 for international or world-level events."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Selected applicants must provide proof of permits, approvals and insurance before funds are issued, and must file an outcome and financial report after the project. The City's page lists the general program guidelines as a PDF."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Celebrate Markham Grant",
+      "url": "https://www.markham.ca/about-the-city-of-markham/city-hall/awards-grants-funding/celebrate-markham-grant",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

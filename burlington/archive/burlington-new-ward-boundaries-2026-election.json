@@ -1,0 +1,133 @@
+{
+  "slug": "burlington-new-ward-boundaries-2026-election",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Burlington votes under new ward boundaries this fall. Four communities change wards",
+  "dek": "The ward map set by By-law 030-2025 is the one used in the October 26 election. North Tyandaga, Leighland, Palmer and Maple Beach each move to a different ward, and the new map formally takes effect November 16.",
+  "summary": "Four communities in Wards 1 to 4 switch wards for the October 26 vote.",
+  "tldr": [
+    "The 2026 municipal election uses the new ward boundaries in By-law 030-2025, passed by Council in May 2025.",
+    "North Tyandaga moves from Ward 1 to Ward 3, Leighland from Ward 2 to Ward 1, Palmer from Ward 4 to Ward 3, and Maple Beach from Ward 1 to Ward 2.",
+    "The boundaries officially take effect November 16, 2026, when the new Council is sworn in."
+  ],
+  "whyItMatters": "Your ward decides which council candidates appear on your ballot and where you can vote on October 26, so residents of the four moved communities may be voting in a different ward race than in 2022.",
+  "publishedAt": "2026-10-08",
+  "eventDate": "2026-08-20",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington's new ward boundaries for the 2026 election",
+  "seoDescription": "Burlington's 2026 election uses new ward boundaries (By-law 030-2025): North Tyandaga, Leighland, Palmer and Maple Beach change wards. Check yours by Oct. 26.",
+  "keyDates": [
+    {
+      "date": "2026-10-26",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Voting Day",
+      "detail": "The first election held on the new ward boundaries.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-16",
+      "precision": "day",
+      "label": "New ward boundaries take effect",
+      "detail": "The new Council is sworn in and the By-law 030-2025 ward structure officially comes into force.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is changing",
+      "id": "what-is-changing"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington's 2026 municipal election is being run on a new ward map. In May 2025, City Council passed By-law 030-2025, which makes what the City calls minor changes to Burlington's ward structure. According to the City's election site, the new boundaries are used for the October 26, 2026 vote and officially come into effect on Monday, November 16, 2026, the day the new Council is sworn in."
+    },
+    {
+      "kind": "p",
+      "text": "Burlington still has six wards. The changes touch Wards 1, 2, 3 and 4; Wards 5 and 6 are not affected. The City lists four communities that move:"
+    },
+    {
+      "kind": "facts",
+      "caption": "Communities moving wards under By-law 030-2025",
+      "rows": [
+        {
+          "label": "North Tyandaga",
+          "value": "Ward 1 to Ward 3"
+        },
+        {
+          "label": "Leighland",
+          "value": "Ward 2 to Ward 1"
+        },
+        {
+          "label": "Palmer",
+          "value": "Ward 4 to Ward 3"
+        },
+        {
+          "label": "Maple Beach",
+          "value": "Ward 1 to Ward 2"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the map was redrawn",
+      "id": "why-redrawn"
+    },
+    {
+      "kind": "p",
+      "text": "The changes came out of a Council Composition and Ward Boundary Review that the City ran in 2024 and 2025. The City says the previous review was completed in 2005, when Burlington had about 139,000 residents; the 2021 Census counted 186,948, and the City expects about 265,000 people by 2051. The City says the new structure is designed to accommodate population shifts over the next three municipal elections so that voters are represented equally."
+    },
+    {
+      "kind": "p",
+      "text": "The criteria the City lists for setting ward boundaries are representation by population, future population trends, communities of interest and geographic representation."
+    },
+    {
+      "kind": "section",
+      "heading": "What to do before you vote",
+      "id": "what-to-do"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Check your ward using the City's Find My Ward interactive map on the election site, or the new ward structure map (PDF) linked from the same page.",
+        "Your ward determines which City and Regional Councillor candidates you can vote for and, on Voting Day, which voting locations you can use: there are four in each ward.",
+        "At the advance polls on October 17 and 20, eligible voters can vote at any of the three advance locations, whatever their ward."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The ward you vote in this October is also the ward your councillor will represent for the 2026–2030 term, because the new boundaries take effect the day that Council is sworn in."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "New Voting Wards",
+      "url": "https://myvote.burlington.ca/for-voters/new-voting-wards/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "New ward boundaries in effect for the 2026 municipal election: Has your ward changed?",
+      "url": "https://myvote.burlington.ca/news/posts/new-ward-boundaries-in-effect-for-the-2026-municipal-election-has-your-ward-changed/",
+      "published": "2026-08-20",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Voting Locations",
+      "url": "https://myvote.burlington.ca/for-voters/voting-locations/",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

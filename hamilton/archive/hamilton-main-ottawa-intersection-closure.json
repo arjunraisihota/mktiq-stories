@@ -1,0 +1,123 @@
+{
+  "slug": "hamilton-main-ottawa-intersection-closure",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Main Street East and Ottawa Street North intersection fully closed since August 17 for about four months of pre-LRT work",
+  "dek": "The City closed the Main–Ottawa intersection on August 17 for watermain, sewer, road and utility work ahead of Hamilton LRT. The closure is expected to last about four months; HSR routes 1, 10 and 41 remained on detour as of October 8.",
+  "summary": "Main–Ottawa intersection closed since August 17 for about four months.",
+  "tldr": [
+    "The intersection of Main Street East and Ottawa Street North has been fully closed since August 17, 2026. The City now says it is scheduled to reopen to two-way traffic on Thursday, December 17, 2026.",
+    "Crews are installing large watermains and sewers, rebuilding the road and relocating Bell and Alectra utilities ahead of Hamilton LRT construction.",
+    "HSR Routes 1/1A King, 10 B-Line and 41 Mohawk are on detour, with several stops out of service."
+  ],
+  "whyItMatters": "Drivers and riders on three HSR routes through Main and Ottawa face detours and temporary stops until the intersection reopens.",
+  "publishedAt": "2026-10-08",
+  "updatedAt": "2026-11-23",
+  "eventDate": "2026-08-17",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Main and Ottawa closure: detours and HSR changes",
+  "seoDescription": "Main St E at Ottawa St N in Hamilton has been fully closed since August 17, 2026 for about four months of pre-LRT pipe and road work. Detours and HSR changes.",
+  "keyDates": [
+    {
+      "date": "2026-08-17",
+      "precision": "day",
+      "label": "Full intersection closure begins",
+      "detail": "Expected to last approximately four months, weather and logistics permitting.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "Main Street East and Ottawa Street North scheduled to reopen to two-way traffic",
+      "detail": "The City says some construction may continue in the area after this date.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what-is-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton fully closed the intersection of Main Street East and Ottawa Street North, in Wards 3 and 4, on Monday, August 17, 2026. The City expects the full closure to last approximately four months, weather and logistics permitting. Early construction in the area began on July 7 while the intersection was still open. The City's lane restrictions and road closures list, updated October 7, still showed the full closure in place."
+    },
+    {
+      "kind": "p",
+      "text": "The work includes large watermain and sewer installation, road reconstruction and resurfacing, and relocation of Bell and Alectra utilities. The City says it renews ageing municipal infrastructure and is part of a road improvement project to support future Hamilton LRT construction. Once the intersection reopens, the City says all major road works will be complete, though finishing work that does not affect road users may continue."
+    },
+    {
+      "kind": "note",
+      "text": "Update, November 23: The City's Main & Ottawa Closure Updates page, last modified November 18, now says the intersection of Main Street East and Ottawa Street North is scheduled to reopen to two-way traffic on Thursday, December 17, 2026. The City says some construction activities may continue in the area after that date, and asks motorists, cyclists and pedestrians to use caution and follow posted signage while the remaining work is completed. HSR's schedules and detours page, read the same day, still lists the detour of Routes 1/1A King, 10 B-Line and 41 Mohawk as running from Monday, August 17, 2026 to “mid-December 7, 2026”, and notes that the dates were subject to change pending construction progress. Neither page says when the HSR detours will end."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting around",
+      "id": "getting-around"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Westbound on Main Street: turn north onto Kenilworth Avenue, then west onto Cannon Street toward Gage Avenue.",
+        "Eastbound on Main Street: take King Street at the Delta, or use Gage Avenue to reach Cannon Street toward Kenilworth Avenue.",
+        "No vehicles may pass through the intersection, but side streets east and west of Ottawa Street North and north and south of Main Street East remain accessible.",
+        "Emergency services and residential waste collection are not affected, according to the City."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "HSR detours",
+      "id": "hsr-detours"
+    },
+    {
+      "kind": "p",
+      "text": "Three HSR routes are detoured around the closure, according to the City's closure-updates page. Route 1/1A King runs via Edgemont Street North and Dunsmure Road westbound, and via Ottawa Street South, Maple Avenue and Edgemont Street South eastbound. Route 10 B-Line runs via Kenilworth Avenue North, Cannon Street East and Gage Avenue North. Route 41 Mohawk runs via Gage Avenue North and Cannon Street East."
+    },
+    {
+      "kind": "p",
+      "text": "Stops near the intersection, including Main at Ottawa, Main at Kensington and Ottawa at Main, are out of service, and temporary stops are in place along the detour routes. The full stop-by-stop list is on the City's Main & Ottawa closure page and HSR's schedules and detours page."
+    },
+    {
+      "kind": "note",
+      "text": "For Hamilton LRT project questions, the City's page directs residents to the Metrolinx Hamilton community engagement team."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Full closure of Ottawa St. N at Main St. E begins August 17",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/full-closure-ottawa-st-n-main-st-e-begins-august-17",
+      "published": "2026-08-05",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Main & Ottawa Closure Updates",
+      "url": "https://www.hamilton.ca/city-council/plans-strategies/light-rail-transit-lrt/main-ottawa-closure-updates",
+      "published": "2026-11-18",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Lane Restrictions and Road Closures",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/driving-traffic/lane-restrictions-and-road-closures",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Schedules & Detours",
+      "url": "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours",
+      "retrieved": "2026-11-23"
+    }
+  ]
+}

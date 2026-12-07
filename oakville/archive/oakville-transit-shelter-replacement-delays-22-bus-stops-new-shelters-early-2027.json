@@ -1,0 +1,181 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-20"
+  },
+  "slug": "oakville-transit-shelter-replacement-delays-22-bus-stops-new-shelters-early-2027",
+  "headline": "Some Oakville bus stops will stay without shelters into 2027 as replacement work runs late",
+  "dek": "Oakville Transit says construction delays have pushed back new shelters at stops where the old ones were already removed. It lists 22 stops in its replacement program, seven of them on Trafalgar Road, and expects new shelters in early 2027.",
+  "summary": "Oakville Transit says delayed shelter replacements at 22 listed stops are now expected in early 2027.",
+  "tldr": [
+    "Oakville Transit says construction delays have left some bus stops without a shelter longer than originally anticipated.",
+    "Its November 19 update lists 22 shelter replacement locations, including seven on Trafalgar Road and two each on Third Line and Ford Drive.",
+    "Buses keep running on schedule and stops stay in service unless otherwise posted. New shelters are anticipated in early 2027."
+  ],
+  "whyItMatters": "Riders at the affected stops may be waiting without a shelter until new ones are installed in early 2027, although their buses and stops are unchanged.",
+  "publishedAt": "2026-11-20",
+  "eventDate": "2026-11-19",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Oakville bus shelter replacements delayed to early 2027",
+  "seoDescription": "Oakville Transit says delays have left some bus stops without shelters. See the 22 stops in the replacement program; new shelters expected in early 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Oakville Transit says",
+      "id": "update"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit is replacing shelters at select bus stops as part of its ongoing shelter replacement program, and some of that work is running late. In a service update dated November 19, 2026, the agency said existing shelters have been removed at some locations while improvements are completed, and that construction delays have affected the installation schedule for the replacements."
+    },
+    {
+      "kind": "p",
+      "text": "The result, it says, is that some locations are without a shelter longer than originally anticipated. The upgrades include new concrete pads and other site enhancements. New shelters are anticipated to be installed in early 2027, according to the text of the update. Its title refers to the program continuing in spring 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "What it means for riders",
+      "id": "riders"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Transit service will continue to operate as scheduled.",
+        "Bus stops will remain in service unless otherwise posted.",
+        "Customers may temporarily find stops without a shelter while improvement work is underway."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The 22 stops on the list",
+      "id": "stops"
+    },
+    {
+      "kind": "facts",
+      "caption": "Shelter replacement locations, as Oakville Transit lists them",
+      "rows": [
+        {
+          "label": "Stop #2430",
+          "value": "Third Line at Springdale Road"
+        },
+        {
+          "label": "Stop #2541",
+          "value": "Rebecca Street, east of Kerr Street"
+        },
+        {
+          "label": "Stop #2760",
+          "value": "White Oaks Boulevard at 1230 White Oaks Boulevard"
+        },
+        {
+          "label": "Stop #2852",
+          "value": "Upper Middle Road at Martindale Avenue"
+        },
+        {
+          "label": "Stop #2983",
+          "value": "Sixth Line at Elm Road"
+        },
+        {
+          "label": "Stop #3034",
+          "value": "Dundas Street West, west of Third Line"
+        },
+        {
+          "label": "Stop #3047",
+          "value": "Third Line, south of Glen Abbey Gate"
+        },
+        {
+          "label": "Stop #3055",
+          "value": "Cross Avenue, east of Lyons Lane"
+        },
+        {
+          "label": "Stop #3070",
+          "value": "Cornwall Road at Allan Street"
+        },
+        {
+          "label": "Stop #3093",
+          "value": "Ford Drive, south of Devon Road"
+        },
+        {
+          "label": "Stop #3094",
+          "value": "Ford Drive, north of Devon Road"
+        },
+        {
+          "label": "Stop #3139",
+          "value": "North Service Road at Lindsay Drive"
+        },
+        {
+          "label": "Stop #3140",
+          "value": "Trafalgar Road, south of Upper Middle Road East"
+        },
+        {
+          "label": "Stop #3143",
+          "value": "Trafalgar Road, north of Iroquois Shore Road"
+        },
+        {
+          "label": "Stop #3147",
+          "value": "Trafalgar Road, north of Marlborough Court"
+        },
+        {
+          "label": "Stop #3150",
+          "value": "Trafalgar Road, south of Glen Abbey Gate"
+        },
+        {
+          "label": "Stop #3151",
+          "value": "Trafalgar Road, north of Glenashton Drive"
+        },
+        {
+          "label": "Stop #3155",
+          "value": "Trafalgar Road, south of Briarhall Gate"
+        },
+        {
+          "label": "Stop #3224",
+          "value": "Trafalgar Road at Upper Middle Road East"
+        },
+        {
+          "label": "Stop #3230",
+          "value": "Kerr Street at 1100 Kerr Street"
+        },
+        {
+          "label": "Stop #3342",
+          "value": "Bristol Circle at 2300 Bristol Circle"
+        },
+        {
+          "label": "Stop #3435",
+          "value": "Dundas Street at Proudfoot Trail"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The stop numbers and locations above are as the update gives them."
+    },
+    {
+      "kind": "section",
+      "heading": "What the update does not say",
+      "id": "not-said"
+    },
+    {
+      "kind": "p",
+      "text": "The update does not say which of the 22 stops are without a shelter now and which still have their old one. It does not give the cause of the construction delays, a date for each location or the cost of the program."
+    },
+    {
+      "kind": "note",
+      "text": "From Oakville Transit's service update of November 19, 2026, read on November 20. Oakville Transit lists its phone number as 905-815-2020."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Transit Shelter Replacement Program starting continuing in spring 2027",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/transit-shelter-replacement-program-starting-continuing-in-spring-2027/",
+      "published": "2026-11-19",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "relatedStories": [
+    "oakville-transit-holiday-service-christmas-2026-new-years-day-2027-sunday-schedule",
+    "oakville-transit-november-1-2026-schedule-updates"
+  ]
+}

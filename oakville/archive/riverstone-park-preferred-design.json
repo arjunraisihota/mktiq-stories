@@ -1,0 +1,107 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "riverstone-park-preferred-design",
+  "headline": "Oakville's new Riverstone Park has a preferred design, construction eyed for 2027",
+  "dek": "The Town has a preferred concept for Riverstone Park, a 1.6-acre green space on Trafalgar Road in uptown Oakville, after two rounds of public input. A July 8 meeting presents the design, with construction tentatively set for April 2027.",
+  "summary": "Riverstone Park, a new 1.6-acre green space in uptown Oakville, has a preferred design.",
+  "tldr": [
+    "The Town has a preferred concept for Riverstone Park, a 1.6-acre green space on Trafalgar Road in uptown Oakville, after two rounds of public input.",
+    "A July 8, 2026 meeting presented the design; construction is tentatively set for April 2027."
+  ],
+  "whyItMatters": "It's a new neighbourhood park for a dense, growing part of uptown Oakville.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-06-24",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "uptown-core"
+  ],
+  "seoTitle": "Riverstone Park nears a final design",
+  "seoDescription": "Oakville's preferred design for Riverstone Park, a 1.6-acre green space on Trafalgar Road uptown, is set; construction is tentatively set for April 2027.",
+  "keyDates": [
+    {
+      "date": "2026-07-08",
+      "precision": "day",
+      "label": "Public meeting on the preferred design",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-04-01",
+      "precision": "month",
+      "label": "Construction tentatively begins",
+      "calendarLabel": "Riverstone Park construction tentatively begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "A new park uptown",
+      "id": "a-new-park-uptown"
+    },
+    {
+      "kind": "p",
+      "text": "Riverstone Park is a roughly 0.65-hectare (1.6-acre) green space planned along Trafalgar Road between Riverstone Drive and Rosegate Way in uptown Oakville. The Town has reached a preferred concept design for the site."
+    },
+    {
+      "kind": "section",
+      "heading": "How the design was shaped",
+      "id": "how-the-design-was-shaped"
+    },
+    {
+      "kind": "p",
+      "text": "The preferred concept follows two phases of public consultation in 2026: a Phase 1 public meeting on March 26 and an online questionnaire from March 27 to April 10, then a Phase 2 meeting on May 21 at which residents reviewed multiple proposed concept designs. The landscape architect on the project is Baker Turner Inc."
+    },
+    {
+      "kind": "facts",
+      "caption": "The project",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "Trafalgar Road between Riverstone Drive and Rosegate Way, uptown Oakville"
+        },
+        {
+          "label": "Size",
+          "value": "About 0.65 hectares (1.6 acres)"
+        },
+        {
+          "label": "Stage",
+          "value": "Preferred concept design"
+        },
+        {
+          "label": "Next meeting",
+          "value": "July 8, 2026, 7–9 p.m., Oakville Town Hall"
+        },
+        {
+          "label": "Construction",
+          "value": "Tentatively begins April 2027"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "A public meeting on July 8 at Oakville Town Hall presents the preferred design and gathers feedback, with construction scheduled to begin in April 2027 — timelines the Town notes are tentative and subject to change. The Town's announcement did not detail the specific amenities in the design."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Riverstone Park's design nears final vision",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/riverstone-park%E2%80%99s-design-nears-final-vision/",
+      "published": "2026-06-24",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

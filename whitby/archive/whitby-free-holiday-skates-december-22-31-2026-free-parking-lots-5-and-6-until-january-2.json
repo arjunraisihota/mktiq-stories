@@ -1,0 +1,136 @@
+{
+  "slug": "whitby-free-holiday-skates-december-22-31-2026-free-parking-lots-5-and-6-until-january-2",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Whitby holiday savings: free skates Dec. 22 to 31, free parking in Lots 5 and 6 until Jan. 2 and a $1.10 street rate",
+  "dek": "The Town lists five free sponsored holiday skates, from December 22 to January 3, and three paid holiday skates. Parking in Lots 5 and 6 is free from December 1 to January 2 and street parking is $1.10 an hour until the new year.",
+  "summary": "Whitby lists free holiday skates from Dec. 22 and free parking in Lots 5 and 6 through Jan. 2.",
+  "tldr": [
+    "Free sponsored skates: December 22 (Fieldgate), 23 (Iroquois Park), 29 (Fieldgate), 31 (Iroquois Park) and a January 3 skate at McKinney Centre; first-come, first-served.",
+    "Parking in Lots 5 and 6 is free from December 1 to January 2, and on-street parking is discounted to $1.10 an hour until the New Year.",
+    "The overnight parking ban on Town streets, 2 a.m. to 6 a.m. from November 1 to April 15, still applies."
+  ],
+  "whyItMatters": "Families can plan free skating over the school break and shoppers know which downtown parking is free or discounted, without being caught by the overnight parking rule.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "records": {
+    "facilities": [
+      "iroquois-park-sports-centre",
+      "fieldgate-sports-complex",
+      "mckinney-centre"
+    ]
+  },
+  "seoTitle": "Whitby free holiday skates and free parking to Jan. 2",
+  "seoDescription": "Whitby's free holiday skates (Dec. 22, 23, 29, 31 and Jan. 3), paid holiday skates, free parking in Lots 5 and 6 to Jan. 2 and the overnight parking rule.",
+  "keyDates": [
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Free holiday skate, Fieldgate Sports Complex",
+      "detail": "10 a.m. to noon, sponsored by OPG.",
+      "kind": "milestone",
+      "time": "10:00"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Free holiday skate, Iroquois Park Sports Centre",
+      "detail": "12:30 p.m. to 2:30 p.m., sponsored by CUPE.",
+      "kind": "milestone",
+      "time": "12:30"
+    },
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Free parking in Lots 5 and 6 ends",
+      "detail": "Free from December 1.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Free holiday skates",
+      "id": "free-skates"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Whitby lists these free holiday skates, which it says are free thanks to sponsors. Participation is first-come, first-served and capacity limits may be in effect."
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Tuesday, December 22, 10 a.m. to noon",
+          "value": "Fieldgate Sports Complex, sponsored by OPG"
+        },
+        {
+          "label": "Wednesday, December 23, 1 p.m. to 3 p.m.",
+          "value": "Iroquois Park Sports Centre, sponsored by OPG"
+        },
+        {
+          "label": "Tuesday, December 29, 2 p.m. to 4 p.m.",
+          "value": "Fieldgate Sports Complex, sponsored by OPG"
+        },
+        {
+          "label": "Thursday, December 31, 12:30 p.m. to 2:30 p.m.",
+          "value": "Iroquois Park Sports Centre, sponsored by CUPE"
+        },
+        {
+          "label": "Sunday, January 3, 11:15 a.m. to 1:15 p.m.",
+          "value": "McKinney Centre, sponsored by OPG (the Town's page prints the year as 2026; January 3, 2027 is a Sunday)"
+        }
+      ],
+      "caption": "Free sponsored holiday skates"
+    },
+    {
+      "kind": "p",
+      "text": "The Town also lists three recreational holiday skates at the regular drop-in fees: Monday, December 21, 11 a.m. to 1 p.m. and Monday, December 28, 1 p.m. to 3 p.m., both at Iroquois Park Sports Centre, and Wednesday, December 30, 1:30 p.m. to 3:30 p.m. at McKinney Centre. The Town does not rent skates at any arena."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday parking",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says it is offering discounted parking over the holidays: parking in Lots 5 and 6 is free from December 1 to January 2, and street parking is discounted to $1.10 an hour until the New Year. The Town's page lists regular metered street parking at $1.65 an hour with a two-hour maximum and municipal lots at $1.10 an hour. The Town's lot list puts Lot 5 at 138 Perry Street and Lot 6 at 306/312 Colborne Street West."
+    },
+    {
+      "kind": "section",
+      "heading": "The overnight rule still applies",
+      "id": "overnight"
+    },
+    {
+      "kind": "p",
+      "text": "Overnight parking on Town streets is prohibited from November 1 to April 15, between 2 a.m. and 6 a.m. During a winter snow event the Town asks drivers to move their vehicles off the road, and says parking that interferes with snow clearing is prohibited and may bring a ticket."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Skating Schedules and Arenas",
+      "url": "https://www.whitby.ca/explore-and-enjoy/parks-and-recreation/skating-schedules-and-arenas/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Whitby",
+      "title": "Parking",
+      "url": "https://www.whitby.ca/services-and-payments/parking-roads-and-transportation/parking/",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "relatedStories": [
+    "whitby-santa-claus-parade-saturday-december-5-2026-brock-street-road-closures-toy-drives"
+  ]
+}

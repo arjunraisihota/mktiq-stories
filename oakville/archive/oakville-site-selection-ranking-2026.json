@@ -1,0 +1,147 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-06"
+  },
+  "slug": "oakville-site-selection-ranking-2026",
+  "headline": "What Oakville's eighth investment ranking actually measures",
+  "dek": "The Town has again been named among Canada's top 20 locations for investment. The ranking counts corporate facility projects and the capital and jobs attached to them, not cost, workforce or quality of life.",
+  "summary": "A facility-project count, not a quality-of-life score. Eight years running.",
+  "tldr": [
+    "Oakville has again been named among Canada's top 20 locations for investment, its eighth straight year.",
+    "The ranking counts corporate facility projects and their capital and jobs — not cost, workforce or quality of life.",
+    "Named arrivals include a $70-million Siemens project backed by $23 million in federal funding."
+  ],
+  "whyItMatters": "It's a useful signal of business investment in Oakville, as long as you know it measures facility projects, not livability.",
+  "publishedAt": "2026-09-06",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "What Oakville's investment ranking really measures",
+  "seoDescription": "Oakville is on Site Selection's Canada's Best Locations list again. Here is what the ranking counts, and what it does not.",
+  "keyDates": [],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has been named among Canada's top 20 regions for investment for the eighth consecutive year, on the Canada's Best Locations list published by Site Selection, an international business magazine. The Town announced the result on 1 September 2026."
+    },
+    {
+      "kind": "p",
+      "text": "In the year the ranking covers, 1 June 2025 to 31 May 2026, the Town names four new company arrivals: Laurentis Energy Partners, Miura Canada, AFX Mixing and Pumping Technologies, and BorderWorx."
+    },
+    {
+      "kind": "section",
+      "heading": "What the ranking counts",
+      "id": "methodology"
+    },
+    {
+      "kind": "p",
+      "text": "This is the part worth reading, because the name of the list invites a broader reading than the method supports."
+    },
+    {
+      "kind": "p",
+      "text": "The rankings are determined from corporate end-user facility project data in Site Selection's own Conway Projects Database, which tracks facility projects against a set of criteria. Project activity, capital investment and job creation from qualifying projects are then evaluated both overall and per capita."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "It counts facility projects: a company building, expanding or opening somewhere.",
+        "It weighs the capital invested and the jobs created by those projects.",
+        "It normalises by population, which is how a town of Oakville's size places against a large city."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "What it does not measure is equally worth stating. It is not an assessment of business costs, commercial rents, tax competitiveness, workforce availability, commute times or quality of life. A place can rank well on this list in a year when several large projects happen to land, and less well in a year when they do not."
+    },
+    {
+      "kind": "section",
+      "heading": "The projects behind it",
+      "id": "projects"
+    },
+    {
+      "kind": "facts",
+      "caption": "As stated by the Town",
+      "rows": [
+        {
+          "label": "Ranking",
+          "value": "Top 20 in Canada, eighth consecutive year"
+        },
+        {
+          "label": "First placed",
+          "value": "2019"
+        },
+        {
+          "label": "Period assessed",
+          "value": "1 June 2025 to 31 May 2026"
+        },
+        {
+          "label": "New company arrivals named",
+          "value": "Four"
+        },
+        {
+          "label": "Federal investment in the Siemens project",
+          "value": "$23 million"
+        },
+        {
+          "label": "Value of that Siemens project",
+          "value": "$70 million"
+        },
+        {
+          "label": "Broader Siemens investment",
+          "value": "$150 million"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The largest single item the Town points to is in advanced manufacturing. In April 2026 the Government of Canada announced a $23 million investment toward a $70 million Siemens Canada project to scale up its global artificial intelligence manufacturing research and development centre for battery production in Oakville. The Town describes that project as part of a broader $150 million Siemens investment."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Rankings of this kind are usually reported as a verdict and are better read as a record. What the list actually shows is that qualifying facility projects have kept arriving in Oakville for eight years, at a rate that holds up when divided by the town's population."
+    },
+    {
+      "kind": "p",
+      "text": "That has a direct bearing on other things this publication follows. Facility projects need employment land, and Oakville's supply of it is finite and under pressure from two directions at once: Council rezoned an employment site beside Bronte GO Station for about 1,191 homes in August, and in the same month froze data centre applications across every employment designation in town for a year while it studies how to regulate them."
+    },
+    {
+      "kind": "note",
+      "text": "The figures above are as stated by the Town of Oakville. OakvilleIQ has not independently verified the company arrivals or the value of the Siemens project."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville earns eighth consecutive recognition as one of Canada's best locations to invest",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-earns-eighth-consecutive-recognition-as-one-of-canada%E2%80%99s-best-locations-to-invest/",
+      "published": "2026-09-01",
+      "retrieved": "2026-09-06"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Invest Oakville",
+      "url": "https://www.oakville.ca/business-development/business/invest-oakville/",
+      "retrieved": "2026-09-06"
+    }
+  ],
+  "relatedStories": [
+    "oakville-pauses-data-centre-applications",
+    "wyecroft-road-bronte-go-towers-approved"
+  ]
+}

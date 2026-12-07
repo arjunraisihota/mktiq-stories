@@ -1,0 +1,169 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-01"
+  },
+  "slug": "oakville-2026-election-results-by-location",
+  "headline": "Oakville's poll-by-poll results: Knoll led 41 of 57 tabulator counts, O'Meara 13 and Burton 2",
+  "dek": "The Town has posted 2026 results for every voting location and tabulator, and the ballots cast at each site. Here is where each mayoral candidate finished first, how the advance polls voted and which locations were busiest.",
+  "summary": "The Town's location tables show Knoll first at 41 of 57 tabulators, O'Meara at 13 and Burton at 2.",
+  "tldr": [
+    "Jeff Knoll had the most mayoral votes at 41 of the 57 tabulator counts in the Town's results by location; Sean O'Meara led 13, Rob Burton 2, and one was a tie.",
+    "In OakvilleIQ's reading of the Town's location codes, Knoll took 33.1% of the mayoral vote at the advance polls and 37.4% on Election Day.",
+    "The ballots table's 28 advance rows add to 14,788, one more than the Town's October 19 figure of 14,787; its total matches the official count of 60,638 ballots cast."
+  ],
+  "whyItMatters": "The tables show how each polling place in Oakville voted in the mayor's race and in every contested Council and school board race, not just the town-wide totals.",
+  "publishedAt": "2026-11-01",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville election 2026 results by polling location",
+  "seoDescription": "Oakville's 2026 poll-by-poll results: where Jeff Knoll, Sean O'Meara and Rob Burton led, advance versus Election Day, and ballots cast at each location.",
+  "seeAlso": [
+    {
+      "lead": "Every race, with town-wide vote counts:",
+      "label": "Oakville 2026 election results, race by race",
+      "href": "/election-2026/results/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town posted",
+      "id": "posted"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has added two pages to its 2026 Municipal Election page. \"2026 Municipal Election Results by Location\" gives every candidate's votes at every voting location and tabulator in all 18 contested races, and \"2026 Municipal Election Ballots Cast per Location\" gives the ballots cast at each site on each voting day. Neither page gives a posting date. By OakvilleIQ's check, every candidate's total in the location tables matches the Town Clerk's October 27 declaration of official results, and in every table the location rows add up to the stated total."
+    },
+    {
+      "kind": "section",
+      "heading": "Mayor: where each candidate led",
+      "id": "mayor"
+    },
+    {
+      "kind": "p",
+      "text": "The mayoral table has 57 rows: 49 for the 40 Election Day locations, some of which had two tabulators, and 8 for the seven advance polls, all held at buildings that were also Election Day locations. Jeff Knoll had the most votes in 41 rows, Sean O'Meara in 13 and Rob Burton in 2. Burton led at Dr. David R. Williams Public School, 287 to Knoll's 283, and at the Sixteen Mile Sports Complex advance poll, 425 to 405. At the Sixteen Mile Sports Complex's second Election Day tabulator, Burton and Knoll had 122 votes each. Julia Hanna and Arvind Choudhary did not finish first at any location."
+    },
+    {
+      "kind": "p",
+      "text": "O'Meara's 13 first-place rows were at Walton Memorial United Church (both tabulators), Eastview Public School, Queen Elizabeth Park Community and Cultural Centre, Sandman Hotel Oakville, the Central Branch of Oakville Public Library, Oakville Trafalgar High School (both tabulators) and Oakville Trafalgar Community Centre (both tabulators), and at three advance polls: Sir John Colborne Recreation Centre for Seniors, 438 to Knoll's 208; Queen Elizabeth Park, 408 to 214; and Oakville Trafalgar Community Centre, 414 to 364."
+    },
+    {
+      "kind": "section",
+      "heading": "By ward, in our reading of the codes",
+      "id": "wards"
+    },
+    {
+      "kind": "p",
+      "text": "The Town numbers each location with a code but does not explain the numbering. In OakvilleIQ's reading, the first digit is the ward: rows coded 1- appear only in Ward 1's council tables, rows coded 7- only in Ward 7's, and so on. Rows coded 9- are the advance polls, whose names match the advance entries in the ballots table, and 0-1 is Oakville Town Hall on Election Day. Town Hall and the advance polls appear in every ward's council table, so they took voters from any ward. The ward figures below therefore cover only each ward's own Election Day locations, not every voter in the ward."
+    },
+    {
+      "kind": "facts",
+      "caption": "Mayoral votes by group of locations (OakvilleIQ's grouping of the Town's location codes; shares of mayoral votes in those rows)",
+      "rows": [
+        {
+          "label": "Ward 1 Election Day (6 tabulators)",
+          "value": "O'Meara 2,939 (43.7%), Knoll 1,827 (27.2%). O'Meara led five; Knoll led Palermo Public School, 409 to 290."
+        },
+        {
+          "label": "Ward 2 Election Day (7)",
+          "value": "Knoll 2,692 (41.2%), O'Meara 1,475 (22.6%)"
+        },
+        {
+          "label": "Ward 3 Election Day (9)",
+          "value": "Knoll 1,941 (34.5%), O'Meara 1,643 (29.2%). O'Meara led five of the nine tabulators."
+        },
+        {
+          "label": "Ward 4 Election Day (7)",
+          "value": "Knoll 3,366 (36.6%), Burton 2,250 (24.4%)"
+        },
+        {
+          "label": "Ward 5 Election Day (7)",
+          "value": "Knoll 3,547 (53.0%), Hanna 1,140 (17.0%)"
+        },
+        {
+          "label": "Ward 6 Election Day (5)",
+          "value": "Knoll 2,085 (38.7%), Burton 1,200 (22.3%)"
+        },
+        {
+          "label": "Ward 7 Election Day (6)",
+          "value": "Knoll 1,033 (27.7%), Burton 948 (25.4%), Hanna 863 (23.2%)"
+        },
+        {
+          "label": "Oakville Town Hall, Election Day (2)",
+          "value": "Knoll 530 (31.3%), Burton 428 (25.3%)"
+        },
+        {
+          "label": "Advance polls (8 rows, 7 sites)",
+          "value": "Knoll 4,845 (33.1%), O'Meara 3,436 (23.5%), Burton 3,305 (22.6%), Hanna 2,577 (17.6%), Choudhary 483 (3.3%)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Taken together, the Election Day rows, including Town Hall, hold 45,570 mayoral votes: Knoll 37.4 per cent, O'Meara 22.2, Burton 19.6, Hanna 17.7 and Choudhary 3.1. The advance rows hold 14,646, and the two add up to the 60,216 votes cast in the mayor's race."
+    },
+    {
+      "kind": "section",
+      "heading": "Ballots cast by location",
+      "id": "ballots"
+    },
+    {
+      "kind": "p",
+      "text": "The ballots table lists 40 Election Day locations that took 45,850 ballots on October 26. The busiest were Glen Abbey Community Centre with 2,662, Trafalgar Park Community Centre with 2,558 and River Oaks Community Centre with 2,253; the quietest was St. Vincent Catholic Elementary School, with 281. At the advance polls, Oakville Town Hall is listed on all ten advance days, for 6,292 ballots, including 1,594 on the last day, Sunday, October 18. The six other advance sites are each listed on October 10, 14 and 17; Glen Abbey Community Centre took the most of them, 2,443."
+    },
+    {
+      "kind": "p",
+      "text": "The table's 28 advance rows add up to 14,788 ballots. That is one more than the 14,787 the Town reported in its October 19 release on advance voting. The Election Day rows add up to 45,850, and the table's stated total is 60,638, the Town's official ballot count. OakvilleIQ has not been able to resolve the one-ballot difference and reports both figures."
+    },
+    {
+      "kind": "p",
+      "text": "The results page also breaks down the 17 other contested races by location: Town Councillor in all seven wards, Town and Regional Councillor in Wards 2, 4, 5 and 7, and six school board trustee seats."
+    },
+    {
+      "kind": "note",
+      "text": "All counts are the Town of Oakville's, from its results-by-location and ballots-per-location pages read November 1, 2026. Leads, sums, shares and the ward grouping are OakvilleIQ's own arithmetic from those tables; the grouping is our reading of the Town's location codes, which the Town does not label."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "2026 Municipal Election Results by Location",
+      "url": "https://www.oakville.ca/town-hall/elections/past-elections/2026-municipal-election/2026-municipal-election-results-by-location/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "2026 Municipal Election Ballots Cast per Location",
+      "url": "https://www.oakville.ca/town-hall/elections/past-elections/2026-municipal-election/2026-municipal-election-ballots-cast-per-location/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "2026 Municipal Election",
+      "url": "https://www.oakville.ca/town-hall/elections/past-elections/2026-municipal-election/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Declaration of Municipal Election Results",
+      "url": "https://www.oakville.ca/getmedia/b8195118-c669-4d56-b0b3-afd7551e4a3c/2026-Election-Declaration-of-Official-Results.pdf",
+      "published": "2026-10-27",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Close to 15,000 ballots cast during advance voting for 2026 Municipal Election",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/close-to-15-000-ballots-cast-during-advance-voting-for-2026-municipal-election/",
+      "published": "2026-10-19",
+      "retrieved": "2026-11-01"
+    }
+  ],
+  "relatedStories": [
+    "oakville-2026-election-results-jeff-knoll-mayor",
+    "oakville-advance-voting-turnout-2026-election"
+  ]
+}

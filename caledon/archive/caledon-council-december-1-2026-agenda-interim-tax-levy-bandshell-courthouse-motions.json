@@ -1,0 +1,122 @@
+{
+  "slug": "caledon-council-december-1-2026-agenda-interim-tax-levy-bandshell-courthouse-motions",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Caledon Council's December 1 agenda: the 2027 interim tax levy, committee appointments and notices of motion on the Bolton bandshell and the courthouse",
+  "dek": "The first regular Council meeting of the 2026-2030 term, on December 1, takes up a 2027 interim property tax levy, next year's meeting schedule, committee appointments and four councillors' notices of motion.",
+  "summary": "December 1 agenda: a 2027 interim tax levy, appointments and four notices of motion.",
+  "tldr": [
+    "Caledon Council meets on Tuesday, December 1, 2026 at 10 a.m., in a hybrid meeting in the Council Chamber.",
+    "Staff reports include a 2027 interim property tax levy, the proposed 2027 meeting schedule, the acting mayor schedule and appointments to committees and outside boards.",
+    "Four notices of motion are listed, including requests to cancel the Bolton bandshell project and to review the Provincial Offences courthouse project."
+  ],
+  "whyItMatters": "The agenda carries the by-law for levying and collecting interim property taxes for 2027, and the notices of motion show issues the new Council may take up.",
+  "publishedAt": "2026-11-27",
+  "author": "CaledonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Caledon Council Dec. 1 agenda: tax levy, motions",
+  "seoDescription": "What is on Caledon Council's December 1, 2026 agenda: a 2027 interim property tax levy, committee appointments and four notices of motion from councillors.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Caledon Council meeting",
+      "detail": "Hybrid meeting in the Council Chamber: 2027 interim tax levy, appointments and notices of motion.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "When and where",
+      "id": "when-and-where"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's eSCRIBE calendar lists a Council Meeting on Tuesday, December 1, 2026, starting at 10 a.m., as a hybrid meeting in the Council Chamber. The agenda has a closed session in the morning and a recess until 1 p.m., when delegations, the public question period, staff reports, notices of motion and by-laws follow."
+    },
+    {
+      "kind": "p",
+      "text": "It is the first regular Council meeting on the calendar since the Inaugural Council Meeting on November 16, 2026. The agenda also asks Council to adopt the minutes of that meeting, of the November 25 General Committee workshop and of the November 26 special Council meeting."
+    },
+    {
+      "kind": "section",
+      "heading": "Taxes and the meeting calendar",
+      "id": "taxes-and-calendar"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Staff Report 2026-0632: 2027 Interim Property Tax Levy, with by-law BL-2026-096, a by-law to provide for the levy and collection of interim taxes for 2027.",
+        "Staff Report 2026-0602: delegation of authority under sections 354 and 359 of the Municipal Act, 2001, with by-law BL-2026-097.",
+        "Staff Report 2026-0606: the proposed 2027 Council and committee meeting schedule.",
+        "Staff Report 2026-0635: the acting mayor schedule, with by-law BL-2026-095 to appoint an acting mayor for the 2026-2030 term."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Appointments",
+      "id": "appointments"
+    },
+    {
+      "kind": "p",
+      "text": "Most of the remaining staff reports fill seats for the new term: the chair and vice-chair of General Committee and of the Planning and Development Committee, Audit Committee members and its chair and vice-chair, an alternate member for Peel Region, and Council appointments to Caledon Community Services, ecoCaledon and the South Western Integrated Fibre Technology (SWIFT) board. Separate reports propose reviewing the terms of the Transition, Governance Review and Golf Tournament committees and deferring their appointments."
+    },
+    {
+      "kind": "section",
+      "heading": "Notices of motion",
+      "id": "notices-of-motion"
+    },
+    {
+      "kind": "facts",
+      "caption": "Notices of motion listed on the December 1, 2026 agenda",
+      "rows": [
+        {
+          "label": "Councillor C. Napoli",
+          "value": "Request to cancel the Bolton bandshell project"
+        },
+        {
+          "label": "Councillor T. Rosa",
+          "value": "Request to provide funding to the Bolton BIA"
+        },
+        {
+          "label": "Councillor H. French",
+          "value": "Request to research best practices and regulatory frameworks for residential security cameras"
+        },
+        {
+          "label": "Councillor D. Sheen",
+          "value": "Request for a comprehensive review of the Provincial Offences courthouse project"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The four items are listed under the agenda's Notice of Motions heading; its separate Motions section lists no items. In a release dated October 7, 2026, the Town said it had broken ground on a new Provincial Offences Act courthouse southeast of Town Hall, a project it put at about $30 million."
+    },
+    {
+      "kind": "note",
+      "text": "This story is based on the published agenda listing. The staff reports and motions themselves are attached to the agenda as documents that could not be opened for this story, so it does not report the interim levy's amount or due dates, or what each motion asks Council to decide. Agendas can be revised before a meeting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Caledon",
+      "title": "Council Meeting agenda, December 1, 2026",
+      "url": "https://pub-caledon.escribemeetings.com/Meeting.aspx?Id=f8b27b81-2288-4725-8468-1a82a83b4abc&Agenda=Agenda&lang=English",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Town of Caledon",
+      "title": "Town of Caledon breaks ground on new Provincial Offences Courthouse",
+      "url": "https://www.caledon.ca/en/news/town-of-caledon-breaks-ground-on-new-provincial-offences-courthouse",
+      "published": "2026-10-07",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

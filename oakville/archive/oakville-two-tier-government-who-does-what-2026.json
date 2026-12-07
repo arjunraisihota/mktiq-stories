@@ -1,0 +1,370 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-21"
+  },
+  "slug": "oakville-two-tier-government-who-does-what-2026",
+  "headline": "Town, Region, school board or Province: who does what in Oakville, and who to ask",
+  "dek": "Oakville's garbage is collected by Halton Region, its buses run by the Town, its police by a regional force and its GO trains by the Province. A plain-language guide to which government answers for what, ahead of the new Council's first meeting on November 16.",
+  "summary": "A plain guide to which of the Town, Halton Region, school boards or Province handles each everyday service in Oakville.",
+  "tldr": [
+    "The Town runs local streets, parks, transit, by-laws, planning and fire; Halton Region runs waste collection, water, Regional roads, paramedics, public health and housing.",
+    "Police are a regional service, the school boards are separate bodies, and GO Transit and provincial highways such as the QEW answer to the Province.",
+    "One tax bill from the Town pays for Town, Region and school board services; the Town's ServiceOakville line is 905-845-6601 and the Region's is 311."
+  ],
+  "whyItMatters": "Knowing which government owns a problem is the fastest way to get it fixed, and the 2026 election will seat both the Town and Regional councillors who answer for it.",
+  "seeAlso": [
+    {
+      "lead": "Need a phone number?",
+      "label": "Who do I call in Oakville? Town, Region, hydro or 911",
+      "href": "/who-do-i-call/"
+    },
+    {
+      "lead": "Who represents you:",
+      "label": "Oakville Council and your ward councillors",
+      "href": "/wards-and-council/"
+    }
+  ],
+  "publishedAt": "2026-10-21",
+  "updatedAt": "2026-10-27",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Who does what in Oakville: Town, Region and Province",
+  "seoDescription": "Which government handles Oakville's roads, garbage, water, police, transit and schools? A plain guide to the Town, Halton Region and the Province.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Two councils, one address",
+      "id": "two-tiers"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville is governed in two tiers. The Town of Oakville is the local government. Above it sits the Regional Municipality of Halton, which Halton Region describes as made up of four municipalities: the City of Burlington and the Towns of Halton Hills, Milton and Oakville. Each tier has its own council, its own staff and its own list of services, and a resident can deal with both in a single morning without noticing."
+    },
+    {
+      "kind": "p",
+      "text": "The two councils overlap. Regional Council has 24 members, and for the 2023–2026 term Halton lists eight of them as coming from Oakville, including the Mayor. The Town's contact page likewise points residents to the \"local and regional\" councillors for their ward. Oakville voters therefore elect people who sit on both councils, which is one reason the same names turn up on Town and Regional agendas."
+    },
+    {
+      "kind": "p",
+      "text": "Two other kinds of body sit alongside the councils. School boards, whose trustees are chosen in the same municipal election, run the schools. And the Province of Ontario writes the rules both tiers work under: the Town's Committee of Adjustment, for example, makes its decisions under the Planning Act of Ontario, and the Province also runs services of its own, such as GO Transit through Metrolinx."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town of Oakville handles",
+      "id": "town"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's Find Town Services page is the closest thing to an official list. It groups building permits and inspections, planning and development applications, by-laws and enforcement, parking, parks and trails, recreation programs and facility rentals, trees, snow clearing, loose-leaf collection, the Fire Department, the Oakville Museum and Council meetings. Public transit within the Town is provided by Oakville Transit."
+    },
+    {
+      "kind": "facts",
+      "caption": "Delivered by the Town of Oakville",
+      "rows": [
+        {
+          "label": "Local roads, sidewalks and snow clearing",
+          "value": "Town. Report online through ServiceOakville or call 905-845-6601."
+        },
+        {
+          "label": "Traffic signals on Town roads",
+          "value": "Town (listed under the Town's roads and works services). Same ServiceOakville contacts."
+        },
+        {
+          "label": "Loose-leaf collection",
+          "value": "Town. Collection zones and dates are on the Town's loose-leaf page."
+        },
+        {
+          "label": "Parks, trails, recreation programs, facility rentals",
+          "value": "Town. Programs and bookings through the Town's online services."
+        },
+        {
+          "label": "Zoning, planning applications, building permits",
+          "value": "Town. Planning and Building pages on oakville.ca; ServiceOakville for general questions."
+        },
+        {
+          "label": "Parking permits and tickets, by-law enforcement",
+          "value": "Town. Municipal Enforcement Services through ServiceOakville."
+        },
+        {
+          "label": "Fire Department",
+          "value": "Town. Call 911 in an emergency; the Town's fire pages cover prevention and fees."
+        },
+        {
+          "label": "Oakville Transit and Care-A-Van",
+          "value": "Town. Oakville Transit's own website and service updates."
+        },
+        {
+          "label": "Public library",
+          "value": "Oakville Public Library, listed on the Town's services page and governed by its own board. Library website opl.ca."
+        },
+        {
+          "label": "Mayor and Council, agendas and meetings",
+          "value": "Town Clerk: townclerk@oakville.ca or 905-815-6015."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What Halton Region handles",
+      "id": "region"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region's About page says its programs include clean drinking water, wastewater treatment, waste management, Regional roads and transportation, paramedic services, public health, housing services, financial assistance, children's and seniors' services, emergency planning and business services. For most of these the Region, not the Town, is the one to contact, which surprises residents who assume anything that happens in their neighbourhood is a Town matter."
+    },
+    {
+      "kind": "p",
+      "text": "Roads are the most common confusion. Halton Region maintains Regional roads and says to report a problem on one by calling 311 or 866-442-5866; for a local road it sends residents to the local municipality, listing the Town of Oakville's roads, sidewalks and traffic request page. The Region's own construction pages list road projects on Dundas Street, on Trafalgar Road in Oakville and on Regional Road 25, which is Bronte Road, and the Region manages the signal timing at Regional Road traffic lights."
+    },
+    {
+      "kind": "p",
+      "text": "Garbage is the other classic. The Town's own garbage page states that waste collection in Oakville is provided by Halton Region, which handles curbside collection, bag tags and missed pickups. Even that has a wrinkle: the Town says the residential Blue Box program is managed by Circular Materials Ontario under Ontario's recycling regulation, while the Region still supplies Green Carts and wheeled garbage carts."
+    },
+    {
+      "kind": "facts",
+      "caption": "Delivered by Halton Region",
+      "rows": [
+        {
+          "label": "Regional roads (the Region's current projects include parts of Dundas Street, Trafalgar Road and Bronte Road / Regional Road 25)",
+          "value": "Region. Report problems on a Regional road by calling 311 or 866-442-5866; the Region's roads pages show which roads are Regional."
+        },
+        {
+          "label": "Garbage, green cart, yard waste, missed collection",
+          "value": "Region. 311, 905-825-6000, or halton.ca recycling and waste pages."
+        },
+        {
+          "label": "Drinking water, wastewater, water meters and bills, basement flooding information",
+          "value": "Region. Water and wastewater pages on halton.ca; 311."
+        },
+        {
+          "label": "Paramedic services",
+          "value": "Region. Call 911 for a life-threatening emergency; Halton Paramedics are dispatched by the Mississauga Central Ambulance Communications Centre."
+        },
+        {
+          "label": "Public health",
+          "value": "Region (Halton Region Health Department). Public Health pages on halton.ca."
+        },
+        {
+          "label": "Assisted housing, emergency shelter, outreach",
+          "value": "Region. outreach@halton.ca or 1-866-442-5866 for someone sleeping outside; COAST at 1-877-825-9011 for a mental health crisis."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Police, schools, GO trains and highways",
+      "id": "others"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Regional Police Service is one force for Burlington, Oakville, Milton and Halton Hills; its leadership page describes more than 800 uniformed officers and divides the service into districts, with 2 District covering Oakville. It is overseen by the Halton Police Board, a separate civilian body. Emergencies go to 911, and the service lists 905-825-4777 for its Oakville location on North Service Road West."
+    },
+    {
+      "kind": "p",
+      "text": "Public schools are the business of two boards, the Halton District School Board and the Halton Catholic District School Board, whose boundaries cover Oakville along with the rest of Halton. Neither is part of the Town or the Region. Boundary reviews, school openings and closures are their decisions, and OakvilleIQ tracks them under schools."
+    },
+    {
+      "kind": "p",
+      "text": "GO Transit is run by Metrolinx, which describes itself as an agency of the Government of Ontario and says it is responsible for operating GO Transit, UP Express and PRESTO. Provincial highways such as the QEW and Highway 403 belong to the Province too; the Ministry of Transportation's tow zone program lists both among the provincial highways it covers."
+    },
+    {
+      "kind": "facts",
+      "caption": "Delivered by other bodies",
+      "rows": [
+        {
+          "label": "Policing",
+          "value": "Halton Regional Police Service. 911 for emergencies; 905-825-4777 listed for its Oakville location."
+        },
+        {
+          "label": "Public and Catholic schools",
+          "value": "Halton District School Board (hdsb.ca) and Halton Catholic District School Board (hcdsb.org)."
+        },
+        {
+          "label": "GO trains and buses",
+          "value": "Metrolinx, an agency of the Government of Ontario. GO Transit's own channels."
+        },
+        {
+          "label": "QEW and Highway 403",
+          "value": "Province of Ontario (Ministry of Transportation). Call 511 for a tow in a restricted towing zone."
+        },
+        {
+          "label": "Power outages",
+          "value": "Oakville Hydro, which runs the local electricity network. Call it rather than the Town or the Region."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "One tax bill, three shares",
+      "id": "tax-bill"
+    },
+    {
+      "kind": "p",
+      "text": "The Town bills property tax, but the Town says taxes on its bill cover town, regional and educational services, and that the bill carries a breakdown of what is payable to the town, the region and the school boards. A resident who wants to complain about the size of a bill therefore has three possible addressees, depending on which line grew."
+    },
+    {
+      "kind": "section",
+      "heading": "A change at the top of the Region",
+      "id": "regional-chair"
+    },
+    {
+      "kind": "p",
+      "text": "One part of the two-tier picture is different this term. Halton Region's election page says that, following the adoption of the Better Regional Governance Act, 2026, the Halton Regional Chair is now a provincially appointed position and does not appear on the ballot. The Province's own Regional Head of Council page confirms that Halton is one of eight upper-tier governments where the Minister of Municipal Affairs and Housing may appoint the chair. Oakville voters on October 26 still elect their Mayor and ward councillors, who include the people who sit on Regional Council."
+    },
+    {
+      "kind": "note",
+      "text": "This guide describes who delivers each service as the Town, the Region, the school boards and the Province publish it as of October 21, 2026. A few services change hands over time: the Blue Box program is one example. When in doubt, ServiceOakville (905-845-6601) and the Region (311) will each say whose job it is."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Find Town Services",
+      "url": "https://www.oakville.ca/town-hall/contact-us/find-town-services/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Contact Us (ServiceOakville)",
+      "url": "https://www.oakville.ca/town-hall/contact-us/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Garbage and Recycling",
+      "url": "https://www.oakville.ca/home-environment/garbage-recycling/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Transit",
+      "url": "https://www.oakville.ca/transportation-roads/oakville-transit/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Understanding Your Tax Bill",
+      "url": "https://www.oakville.ca/home-environment/property-tax-assessments/understanding-your-tax-bill/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "About Halton Region",
+      "url": "https://www.halton.ca/The-Region/About-Halton-Region",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Halton Regional Council (2023-2026)",
+      "url": "https://www.halton.ca/the-region/regional-council-and-committees/halton-regional-council",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Regional Roads",
+      "url": "https://www.halton.ca/for-residents/regional-roads",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Road, Water, and Wastewater Construction",
+      "url": "https://www.halton.ca/for-residents/infrastructure-and-growth/road-water-wastewater-construction",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Recycling and Waste",
+      "url": "https://www.halton.ca/For-Residents/Recycling-Waste",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Water and Wastewater Services",
+      "url": "https://www.halton.ca/for-residents/water-and-wastewater-services",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Paramedic Services",
+      "url": "https://www.halton.ca/for-residents/paramedic-services",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Housing Supports and Services",
+      "url": "https://www.halton.ca/for-residents/housing-supports-and-services",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Public Health",
+      "url": "https://www.halton.ca/for-residents/public-health",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Municipal Elections (2026 Municipal Election)",
+      "url": "https://www.halton.ca/the-region/regional-council-and-committees/municipal-elections",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Regional Head of Council",
+      "url": "https://www.ontario.ca/page/regional-head-council",
+      "published": "2026-06-29",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Tow zone program",
+      "url": "https://www.ontario.ca/page/tow-zone-program",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Metrolinx",
+      "title": "About Metrolinx",
+      "url": "https://www.metrolinx.com/en/about-us",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Leadership and Districts",
+      "url": "https://www.haltonpolice.ca/about-us/leadership/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton District School Board",
+      "title": "Find your local school",
+      "url": "https://www.hdsb.ca/schools/find-local-school/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Halton Catholic District School Board",
+      "url": "https://www.hcdsb.org/",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Mayor's Town of Oakville 2026 Calendar (PDF)",
+      "url": "https://www.oakville.ca/oakville/media/Documents/Town%20Hall/Calendar-2026.pdf",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Municipal Elections Act, 1996, S.O. 1996, c. 32 (s. 6(1))",
+      "url": "https://www.ontario.ca/laws/statute/96m32",
+      "retrieved": "2026-10-27"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-27",
+      "text": "Clarification: an earlier version of the opening said this guide came ahead of the new Council on November 16. It now says November 16 is the new Council's first meeting, the date on the Town's 2026 calendar. The new term of Council begins November 15, 2026, under section 6(1) of the Municipal Elections Act, 1996."
+    }
+  ]
+}

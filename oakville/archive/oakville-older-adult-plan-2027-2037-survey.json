@@ -1,0 +1,111 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-03"
+  },
+  "slug": "oakville-older-adult-plan-2027-2037-survey",
+  "headline": "Oakville is writing its next 10-year plan for older adults, and the survey closes October 30",
+  "dek": "The Town is building a 2027–2037 Older Adult Plan to set its direction on seniors' programs, services and facilities, and it's asking anyone 50 and older who lives, works, volunteers or connects in Oakville to weigh in by October 30.",
+  "summary": "The Town's survey for its 2027–2037 Older Adult Plan is open to anyone 50 and older until October 30.",
+  "tldr": [
+    "The Town, with consultant Urban Metrics, is developing a 2027–2037 Older Adult Plan to guide seniors' programs, services and facilities.",
+    "Adults 50 and older can take a roughly 15-minute online survey, or fill out a paper copy at any Town community centre or older adults centre.",
+    "The survey closes Friday, October 30, 2026."
+  ],
+  "whyItMatters": "It sets the Town's priorities and spending on older-adult services for a decade, and the survey is residents' direct chance to shape it before it's written.",
+  "publishedAt": "2026-10-03",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Older Adult Plan 2027–2037: have your say",
+  "seoDescription": "Oakville is consulting on its 2027–2037 Older Adult Plan. Residents 50 and older can complete the survey online or on paper until October 30, 2026.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The plan",
+      "id": "the-plan"
+    },
+    {
+      "kind": "p",
+      "text": "The Town is preparing a new Older Adult Plan to cover 2027 to 2037, working with the consultant Urban Metrics. In the Town's words, the plan will establish a vision for seniors' services that responds to changing needs and interests, and supports inclusion, participation, wellbeing and community connection. It is the document the Town will point to when it decides which older-adult programs, services and facilities to fund over the next decade."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "A survey is open to anyone 50 or older who lives, works, volunteers, learns or connects in Oakville, and it takes about 15 minutes. Residents can complete it online, or pick up and return a paper copy at the front desk of any Town community centre or older adults centre. The survey closes on Friday, October 30, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "Have your say",
+      "rows": [
+        {
+          "label": "Who",
+          "value": "Adults 50 and older connected to Oakville"
+        },
+        {
+          "label": "How",
+          "value": "Online survey (about 15 minutes), or a paper copy at any community or older adults centre"
+        },
+        {
+          "label": "Deadline",
+          "value": "Friday, October 30, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the survey asks",
+      "id": "what-it-asks"
+    },
+    {
+      "kind": "p",
+      "text": "The questions cover how residents stay active and connected, which Town programs they take part in, how they find the Town's recreation facilities, what amenities and programs they would want in future, and how they prefer to hear from the Town. The responses feed directly into the priorities the final plan sets."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key details",
+      "rows": [
+        {
+          "label": "Plan",
+          "value": "2027–2037 Older Adult Plan"
+        },
+        {
+          "label": "Partner",
+          "value": "Urban Metrics"
+        },
+        {
+          "label": "Announced",
+          "value": "September 15, 2026"
+        },
+        {
+          "label": "Survey closes",
+          "value": "October 30, 2026"
+        }
+      ]
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "Older Adult Plan survey closes",
+      "detail": "Last day to complete the Town's survey online or on paper.",
+      "kind": "deadline"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Help shape the future of older adult services in Oakville",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/help-shape-the-future-of-older-adult-services-in-oakville/",
+      "published": "2026-09-15",
+      "retrieved": "2026-10-03"
+    }
+  ]
+}

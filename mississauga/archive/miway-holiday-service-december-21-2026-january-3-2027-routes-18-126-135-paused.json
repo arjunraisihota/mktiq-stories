@@ -1,0 +1,108 @@
+{
+  "slug": "miway-holiday-service-december-21-2026-january-3-2027-routes-18-126-135-paused",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "MiWay holiday service runs December 21 to January 3: routes 18, 126 and 135 off on weekdays, fewer trips on Route 44, school trips paused",
+  "dek": "From December 21, 2026 to January 3, 2027, MiWay runs reduced weekday service on select dates. Three routes do not run on weekdays, Route 44 has fewer trips and school trips pause. The next planned service change is January 4.",
+  "summary": "Reduced weekday MiWay service Dec. 21–Jan. 3; next service change Jan. 4, 2027.",
+  "tldr": [
+    "MiWay's holiday service is in effect from December 21, 2026 to January 3, 2027, with reduced weekday service on select dates.",
+    "Routes 18 Derry, 126 Burnhamthorpe Express and 135 Eglinton Express do not run on weekdays; Route 44 Mississauga Road has fewer trips; school routes and supplementary school trips are paused.",
+    "Extended late-night service runs on select routes after midnight on New Year's Eve, and the next planned service change is January 4, 2027."
+  ],
+  "whyItMatters": "Riders who use routes 18, 126, 135 or 44, or school trips, on weekdays over the holidays will need another way to travel or a different trip.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-10-19",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "MiWay holiday service Dec. 21 to Jan. 3: what changes",
+  "seoDescription": "MiWay runs reduced weekday holiday service from December 21, 2026 to January 3, 2027. Routes 18, 126 and 135 do not run on weekdays; school trips are paused.",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "MiWay holiday service begins",
+      "detail": "Reduced weekday service on select dates until January 3, 2027.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Last day of MiWay holiday service",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Next planned MiWay service change",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes over the holidays",
+      "id": "holiday-service"
+    },
+    {
+      "kind": "p",
+      "text": "In a notice posted October 19, 2026, the City of Mississauga says MiWay's holiday service is in effect from December 21, 2026 to January 3, 2027. During that period MiWay operates reduced weekday service on select dates to reflect lower demand over the holiday season."
+    },
+    {
+      "kind": "facts",
+      "caption": "MiWay holiday service, December 21, 2026 to January 3, 2027, as listed by the City",
+      "rows": [
+        {
+          "label": "Not operating on weekdays",
+          "value": "Routes 18 Derry, 126 Burnhamthorpe Express and 135 Eglinton Express"
+        },
+        {
+          "label": "Fewer trips",
+          "value": "Route 44 Mississauga Road"
+        },
+        {
+          "label": "Paused",
+          "value": "School routes and supplementary school trips, during the secondary school holiday break"
+        },
+        {
+          "label": "New Year's Eve",
+          "value": "Extended late-night service on select routes operating after midnight"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The October changes still in place",
+      "id": "october-changes"
+    },
+    {
+      "kind": "p",
+      "text": "The same notice set out adjustments that took effect on October 26 to improve operational efficiency, align service with demand and improve reliability. They touched routes 2, 5, 6, 14A, 15, 17, 20, 23, 30, 35, 38, 39, 45/45A, 90, 103 and 135; some on weekdays only and others on weekdays, Saturdays and Sundays."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Check the MiWay schedules page for your route's holiday times before you travel.",
+        "The City lists January 4, 2027 as MiWay's next planned service change."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The notice does not list which dates count as reduced weekday service, which routes get late-night trips on New Year's Eve, or what the January 4 change will include. Those details are on the route schedules."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "MiWay service changes start October 26 and holiday schedule begins December 21",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/miway-service-changes-start-october-26-and-holiday-schedule-begins-december-21/",
+      "published": "2026-10-19",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

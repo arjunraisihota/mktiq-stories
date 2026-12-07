@@ -1,0 +1,87 @@
+{
+  "slug": "barrie-mckay-road-huronia-road-intersection-closed-sanitary-sewer-mckay-road-east-october-2027",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "McKay Road and Huronia Road intersection closed for deep sewer work, with a partial reopening expected in January; McKay Road East closure extended to October 2027",
+  "dek": "The City of Barrie scheduled a full closure of the McKay Road and Huronia Road intersection from November 2 to install deep sanitary sewers, expecting a partial reopening in January 2027, and extended the McKay Road East closure to October 31, 2027.",
+  "summary": "McKay–Huronia intersection closed; partial reopening expected in January. McKay Road East closed to Oct. 2027.",
+  "tldr": [
+    "The McKay Road and Huronia Road intersection was scheduled to fully close on Monday, November 2, 2026, and is expected to partially reopen in January 2027.",
+    "The McKay Road East closure is extended to October 31, 2027, because of a change in the construction schedule.",
+    "The Lockhart Road and Huronia Road intersection reopened on October 29 after its work was finished first."
+  ],
+  "whyItMatters": "Drivers in south Barrie face signed detours through Innisfil Beach Road, Yonge Street and Lockhart Road for months while new sewers for planned growth go in.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-10-30",
+  "author": "BarrieIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Barrie McKay–Huronia closure: partial reopening in January",
+  "seoDescription": "Barrie closed the McKay Road and Huronia Road intersection on November 2 for deep sanitary sewers, with a partial reopening expected in January 2027. Detours.",
+  "keyDates": [
+    {
+      "date": "2026-11-02",
+      "precision": "day",
+      "label": "McKay Road and Huronia Road intersection fully closes",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "McKay and Huronia intersection expected to partially reopen",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-10-31",
+      "precision": "day",
+      "label": "Extended McKay Road East closure scheduled to end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "closed"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie announced on October 30 that the intersection of McKay Road and Huronia Road would fully close starting Monday, November 2, 2026, to allow for the installation of deep sanitary sewers. The intersection is expected to partially reopen in January 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The existing closure of McKay Road East is extended to October 31, 2027, for sanitary sewer installation, which the City attributes to a change in the construction schedule. Work at the Lockhart Road and Huronia Road intersection was done first to reduce traffic impacts, and that intersection reopened to traffic on Thursday, October 29."
+    },
+    {
+      "kind": "section",
+      "heading": "Detours",
+      "id": "detours"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "North and southbound traffic: Huronia Road / Sideroad 10, Innisfil Beach Road, Yonge Street and Lockhart Road.",
+        "East and westbound traffic: Victoria Street, Yonge Street, Innisfil Beach Road, and 5th Side Road / Veterans Drive to McKay Road West."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City asks drivers to plan ahead and follow posted signs. It says the work supports planned growth in south Barrie through new water and wastewater infrastructure, and posts updates at barrie.ca/roadwork."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "McKay Road and Huronia Road intersection to close as McKay Road East closure is extended",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/mckay-road-and-huronia-road-intersection-close-mckay-road-east-closure-extended",
+      "published": "2026-10-30",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

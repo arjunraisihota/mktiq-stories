@@ -1,0 +1,110 @@
+{
+  "slug": "hamilton-sunday-parking-enforcement-pilot-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Hamilton began a six-month Sunday parking enforcement pilot on March 29, 2026, with results due at Planning Committee",
+  "dek": "Starting March 29, 2026, Hamilton enforced parking rules on Sundays for the first time, from 5:45 a.m. to 10 p.m. and only in response to complaints. Staff are to report to Planning Committee in late 2026 on whether to enforce seven days a week.",
+  "summary": "Hamilton tested complaint-based Sunday parking enforcement for six months from March 29.",
+  "tldr": [
+    "Before the pilot, the City enforced parking only Monday to Saturday.",
+    "The six-month pilot ran Sundays from 5:45 a.m. to 10 p.m., with officers responding to resident complaints rather than ticketing proactively.",
+    "Findings and a recommendation on seven-day enforcement are to go to Planning Committee in late 2026."
+  ],
+  "whyItMatters": "The pilot's results will decide whether parking on Hamilton streets is enforced on Sundays permanently.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-03-23",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton's Sunday parking enforcement pilot, 2026",
+  "seoDescription": "Record of Hamilton's 2026 Sunday parking enforcement pilot: complaint-based, 5:45 a.m. to 10 p.m., from March 29, with a report to Planning Committee due.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City started",
+      "id": "pilot"
+    },
+    {
+      "kind": "p",
+      "text": "On March 23, 2026, the City of Hamilton announced that it would pilot Sunday parking enforcement starting March 29. Until then, the City says, its parking officers worked Monday through Saturday only, so Sunday parking complaints went unanswered. The City described the pilot as filling a long-standing gap in service."
+    },
+    {
+      "kind": "facts",
+      "caption": "The pilot, from the City's announcement",
+      "rows": [
+        {
+          "label": "Start",
+          "value": "Sunday, March 29, 2026"
+        },
+        {
+          "label": "Length",
+          "value": "Six months"
+        },
+        {
+          "label": "Hours",
+          "value": "Sundays, 5:45 a.m. to 10 p.m."
+        },
+        {
+          "label": "Approach",
+          "value": "Complaint-based: officers respond to residents' concerns rather than ticketing proactively"
+        },
+        {
+          "label": "How to report",
+          "value": "Call the City at 905-546-2489 (CITY)"
+        },
+        {
+          "label": "Background report",
+          "value": "PED25271, Enhanced Parking Enforcement Services, December 2, 2025"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the City tried it",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "The City listed three aims: keeping sidewalks, bike lanes and streets clear for pedestrians, cyclists, drivers and emergency vehicles; responding directly to residents' concerns; and collecting data on demand, costs, operations and community response to guide future decisions. Its parking enforcement page adds that clear sidewalks matter in particular for people using mobility devices and strollers."
+    },
+    {
+      "kind": "p",
+      "text": "The City said the complaint-based approach was chosen to let the community adjust, and that existing parking rules would continue to apply. In practice the pilot did not change any parking rule; it added a day on which existing rules could be enforced when someone called."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "Counted from March 29, a six-month pilot would have run to late September 2026. The City has said its staff would report findings and recommendations to Planning Committee in late 2026, to inform a decision on whether to enforce parking seven days a week."
+    },
+    {
+      "kind": "p",
+      "text": "When HamiltonIQ checked on November 11, 2026, the City's parking and parking enforcement pages still described the pilot in the same terms as the March announcement and reported no results, no extension and no end date. HamiltonIQ found no report on the pilot on a Planning Committee agenda so far, and the agenda for the committee's next scheduled meeting, on December 1, had not been posted. Until Council decides, there is no permanent change to Hamilton's Monday-to-Saturday enforcement schedule, and residents should check the City's parking pages before relying on Sunday enforcement."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "City of Hamilton pilots Sunday parking enforcement",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/city-hamilton-pilots-sunday-parking-enforcement",
+      "published": "2026-03-23",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Parking Enforcement",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/parking/parking-enforcement",
+      "retrieved": "2026-11-11"
+    }
+  ]
+}

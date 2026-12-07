@@ -1,0 +1,136 @@
+{
+  "slug": "halton-hills-truck-terminal-applications-illegal-truck-yards",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Halton Hills gets a new request for a temporary 210-space truck terminal on Eighth Line as it prosecutes illegal truck yards",
+  "dek": "A temporary-use rezoning filed September 10 would allow about 210 truck parking spaces for three years in the Premier Gateway. Another request, for 228 spaces at Steeles Avenue and Tenth Line, is under appeal, while the Town prosecutes illegal truck yards.",
+  "summary": "Two temporary truck-parking requests, and the Town's enforcement against illegal yards.",
+  "tldr": [
+    "A temporary-use rezoning received September 10 would allow a transport terminal with about 210 parking spaces at 0 Eighth Line for three years.",
+    "A separate request for 228 temporary truck and trailer spaces at Steeles Avenue and Tenth Line has been appealed to the Ontario Land Tribunal.",
+    "On June 6 the Town announced it had secured convictions against an illegal truck terminal operation on Eighth Line, with fines totalling $35,000 and a court order to stop the use and restore the property."
+  ],
+  "whyItMatters": "These applications and prosecutions decide where trucks may legally be kept in Halton Hills, and the Town says illegal truck yards add to congestion, hurt the look of what should be farmland and raise safety concerns.",
+  "publishedAt": "2026-10-09",
+  "updatedAt": "2026-10-11",
+  "eventDate": "2026-09-10",
+  "author": "HaltonHillsIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "development": "0-eighth-line"
+      }
+    ]
+  },
+  "topic": "town-hall",
+  "alsoIn": [
+    "business",
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "development": [
+      "0-eighth-line"
+    ]
+  },
+  "seoTitle": "Halton Hills truck terminal applications and truck yards",
+  "seoDescription": "A 210-space temporary truck terminal is proposed at 0 Eighth Line, Halton Hills; a 228-space plan is under appeal; the Town won $35,000 in fines.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The new application",
+      "id": "new-application"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's Development Applications map lists a Temporary Use Zoning By-law Amendment application (file D14ZBA26.005) at 0 Eighth Line in the Premier Gateway area, received September 10, 2026. The Town describes it as an application \"to permit the use of the lands as a transport terminal providing approximately 210 parking spaces for a period of 3 years.\" Its status is Under Review, and the Town has not posted a project page or public notice for it."
+    },
+    {
+      "kind": "p",
+      "text": "The application asks to allow the use for a limited period of three years. The Town's map shows other recent applications involving truck and transport uses:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Steeles Avenue and Tenth Line (Premier Gateway), file D14ZBA25.017, received December 1, 2025: 228 temporary truck and trailer spaces for up to three years. Status: Appealed to OLT.",
+        "282 Main Street North (Acton), file D11SPA26.001, received February 6, 2026: a site plan application for a transportation terminal. Status: Under Review."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Enforcement against illegal truck yards",
+      "id": "enforcement"
+    },
+    {
+      "kind": "p",
+      "text": "On June 6, 2026, the Town announced it had successfully prosecuted an illegal truck terminal operation on Eighth Line. A company, Nishan GTA Inc., and its director were each convicted of a zoning charge for illegal use and of site alteration charges. The fines totalled $35,000, and the court issued a prohibition order barring the illegal use from continuing and requiring the property to be restored. The release does not give the property's address."
+    },
+    {
+      "kind": "p",
+      "text": "The Town said it has been enforcing its Zoning By-law 2010-0050 against truck depots holding hundreds of illegally parked trucks, which it says add to traffic congestion, affect what should be farmland, and raise safety concerns because of the size of 40-foot tractor trailers. It also said the prosecution took considerable staff time and legal resources."
+    },
+    {
+      "kind": "section",
+      "heading": "Bill 119 and fines without a court case",
+      "id": "bill-119"
+    },
+    {
+      "kind": "p",
+      "text": "A staff memorandum to Council, PD-2026-004, says the Province released Bill 119, the Protecting Ontario's Streets and Communities Act, 2026, on May 25. It proposes Planning Act changes that would let municipalities use an Administrative Monetary Penalty system for zoning violations involving uses a property is not permitted to have. Penalties could not exceed what is reasonably needed to promote compliance, and a person could not be penalized twice for the same contravention."
+    },
+    {
+      "kind": "p",
+      "text": "Staff said such penalties would reduce or eliminate the time and high cost of prosecuting illegal truck terminals, give owners an immediate financial incentive to comply, and let unpaid fines be added to the property tax roll. Staff said they were generally supportive and would submit comments to the Province by June 25, 2026. Council received the memorandum on June 22, according to the meeting's minutes."
+    },
+    {
+      "kind": "p",
+      "text": "The Town's June 6 release said the bill had passed second reading and been referred to committee. If passed, it would give municipalities more enforcement tools against illegal land uses."
+    },
+    {
+      "kind": "note",
+      "text": "Nothing in the Town's documents links the September 10 application to the operation prosecuted in June. The status of Bill 119 is reported as the Town's June documents describe it."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-11",
+      "text": "An earlier version said the Town won $35,000 in fines and a restoration order in June, and that the Town says illegal truck yards damage land that should be farmland. The Town's June 6, 2026 news release announced the convictions without giving a court date, says the court issued a prohibition order that bars the illegal use and requires the property to be restored, and says the truck depots negatively impact the aesthetic of what should be farmland."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Development Applications (Town map service, layer 24)",
+      "url": "https://map.haltonhills.ca/awse/rest/services/eP/MapServer/24",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Town Secures Conviction Against Illegal Truck Depot Operator",
+      "url": "https://www.haltonhills.ca/town-hall/news/town-secures-conviction-against-illegal-truck-depot-operator",
+      "published": "2026-06-06",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Memorandum No. PD-2026-004: Provincial Bill 119 and Proposed Planning Act Changes",
+      "url": "https://pub-haltonhills.escribemeetings.com/filestream.ashx?DocumentId=33827",
+      "published": "2026-06-08",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Minutes, Council Meeting, June 22, 2026",
+      "url": "https://pub-haltonhills.escribemeetings.com/FileStream.ashx?DocumentId=34313",
+      "published": "2026-06-22",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "halton-hills-brownridge-premier-gateway-phase-3-west-secondary-plan"
+  ]
+}

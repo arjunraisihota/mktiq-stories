@@ -1,0 +1,124 @@
+{
+  "slug": "newmarket-17080-bathurst-street-zoning-amendment-commercial-zone-permitted-uses-committee-december-7",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Newmarket: staff recommend approving a zoning change to refine permitted uses at 17080 Bathurst Street",
+  "dek": "The Town's planning record describes an amendment to update and refine the uses allowed in the existing Commercial zone. The record lists a public meeting on September 14, and the Committee of the Whole considers it on December 7.",
+  "summary": "Committee considers a Commercial-zone permitted-uses amendment for 17080 Bathurst Street on Dec. 7.",
+  "tldr": [
+    "The December 7 Committee of the Whole agenda recommends approving a zoning by-law amendment for 17080 Bathurst Street.",
+    "The Town's planning record describes it as an amendment to update and refine the permitted uses within the existing Commercial zone.",
+    "If the committee agrees, staff would bring the by-law to Council for approval."
+  ],
+  "whyItMatters": "Residents and businesses along Bathurst Street can see that a change to the uses allowed on a commercial site is one vote away from a by-law at Council.",
+  "whatsNext": "If the Committee of the Whole approves, the agenda directs staff to bring the by-law forward to Council for approval.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:39",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [
+    "newmarket-clearmeadow-glenway"
+  ],
+  "place": {
+    "focal": [
+      {
+        "lat": 44.038713,
+        "lon": -79.501974,
+        "label": "17080 Bathurst Street"
+      }
+    ]
+  },
+  "seoTitle": "17080 Bathurst Street, Newmarket: zoning amendment, Dec. 7",
+  "seoDescription": "Newmarket staff recommend approving a zoning amendment to refine permitted uses in the Commercial zone at 17080 Bathurst Street. Committee meets Dec. 7.",
+  "status": "recommended",
+  "statusAsOf": "2026-12-03",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Committee of the Whole: zoning amendment, 17080 Bathurst Street",
+      "detail": "Consent item 7.5, 1 p.m., streamed live at newmarket.ca/meetings",
+      "kind": "meeting",
+      "time": "13:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is on the agenda",
+      "id": "agenda"
+    },
+    {
+      "kind": "p",
+      "text": "A zoning by-law amendment for 17080 Bathurst Street is on the consent agenda of the Town of Newmarket's Committee of the Whole for Monday, December 7, 2026. The item names Syban Industries Limited. The recommendations are that the report dated December 7 be received, that the zoning by-law amendment application be approved, and that staff bring the by-law forward to Council for approval."
+    },
+    {
+      "kind": "section",
+      "heading": "What the amendment would do",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's active planning applications record lists file PLN-OPZS-2025-015 for 17080 Bathurst Street, marked active, with an application status of Application Complete and a proposed land use of commercial. Its description says the amendment would update and refine the permitted uses within the existing Commercial zone. The record lists a public meeting date of September 14, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "Town records",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "17080 Bathurst Street"
+        },
+        {
+          "label": "Town file",
+          "value": "PLN-OPZS-2025-015"
+        },
+        {
+          "label": "Application",
+          "value": "Zoning by-law amendment"
+        },
+        {
+          "label": "Public meeting listed",
+          "value": "September 14, 2026"
+        },
+        {
+          "label": "Committee recommendation",
+          "value": "Approve the application and bring the by-law to Council"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is not stated",
+      "id": "gaps"
+    },
+    {
+      "kind": "p",
+      "text": "The agenda text and the Town's record do not say which uses would be added or changed, or what is planned for the site. Those details are in the staff report and attachments on the agenda item. The December 7 agenda lists no public hearing matters."
+    },
+    {
+      "kind": "note",
+      "text": "A committee recommendation is not an approval. A zoning amendment takes effect only after Council passes the by-law."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Committee of the Whole - Electronic - December 07, 2026 (agenda)",
+      "url": "https://pub-newmarket.escribemeetings.com/Meeting.aspx?Id=1ec7655a-2303-4627-9e33-ce58a19887d2&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Active Developments (Town of Newmarket open data), file PLN-OPZS-2025-015",
+      "url": "https://services3.arcgis.com/tSwsWwbYRimLwcCZ/arcgis/rest/services/OPENNewmarket_Active_Developments/FeatureServer/23/query?where=FILE_NUM%3D%27PLN-OPZS-2025-015%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

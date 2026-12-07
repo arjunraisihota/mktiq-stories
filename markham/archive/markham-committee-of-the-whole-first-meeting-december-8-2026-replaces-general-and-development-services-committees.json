@@ -1,0 +1,108 @@
+{
+  "slug": "markham-committee-of-the-whole-first-meeting-december-8-2026-replaces-general-and-development-services-committees",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Markham's new Committee of the Whole holds its first meeting Dec. 8, replacing two standing committees",
+  "dek": "The City lists a mayoral direction dated November 25 that dissolved General Committee and Development Services Committee; council meets on December 15.",
+  "summary": "Markham's Committee of the Whole meets for the first time on December 8.",
+  "tldr": [
+    "The City's mayoral decisions page lists a direction dated November 25, 2026 dissolving General Committee and Development Services Committee and establishing a Committee of the Whole.",
+    "Meeting number 1 is Tuesday, December 8, 2026, from 9:30 a.m. to 5 p.m., live streamed.",
+    "The agenda tells readers to bring it to the council meeting on December 15, 2026."
+  ],
+  "whyItMatters": "Reports that used to go to two separate committees now go to one, so the December 8 agenda mixes finance, planning and development items.",
+  "whatsNext": "Committee of the Whole meets December 8 and council meets December 15.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-11-25",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Markham Committee of the Whole first meeting Dec. 8",
+  "seoDescription": "Markham's new Committee of the Whole meets Dec. 8, 2026, after General and Development Services committees were dissolved.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Committee of the Whole, meeting 1",
+      "kind": "meeting",
+      "detail": "Live streamed, 9:30 a.m. to 5 p.m.",
+      "time": "09:30"
+    },
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Council meeting",
+      "kind": "meeting",
+      "detail": "The agenda asks readers to bring it to council on this date."
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Markham's mayoral decisions page lists, under Mayoral Decisions and Directions, item MDD-2026-01, dated November 25, 2026: \"Dissolution of General Committee & Development Services Committee and Establishment of Committee of the Whole.\" The same page explains that Ontario's Municipal Act gives the mayor powers to create committees of council and assign their functions, and says the mayor may delegate those powers."
+    },
+    {
+      "kind": "p",
+      "text": "The page lists the title only. This story does not describe the committee's terms of reference, membership or chair, because the page does not state them."
+    },
+    {
+      "kind": "section",
+      "heading": "The first meeting",
+      "id": "first"
+    },
+    {
+      "kind": "facts",
+      "caption": "Committee of the Whole, meeting number 1",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Tuesday, December 8, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "9:30 a.m. to 5 p.m."
+        },
+        {
+          "label": "Format",
+          "value": "Live streamed"
+        },
+        {
+          "label": "Council meeting",
+          "value": "December 15, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The agenda starts with minutes of the November 3 Development Services Committee and General Committee meetings. It then moves to a 2026 audit planning report prepared by KPMG LLP, Heritage Markham Committee minutes, servicing allocation and development charge items, and a revised proposal at 7079 Yonge Street. The agenda also lists closed-session items on land matters and two Ontario Land Tribunal appeals."
+    },
+    {
+      "kind": "p",
+      "text": "Markham's main council page says meetings are open to the public, either at the Markham Civic Centre or by listening live."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Mayoral decisions pursuant to the Municipal Act, 2001",
+      "url": "https://www.markham.ca/about-the-city-of-markham/city-hall/mayoral-decisions",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Committee of the Whole Meeting Agenda, December 8, 2026",
+      "url": "https://pub-markham.escribemeetings.com/Meeting.aspx?Id=1deb7a4e-2ea7-43c7-9dfc-b0e1bd858975&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

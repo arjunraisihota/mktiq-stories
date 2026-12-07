@@ -1,0 +1,91 @@
+{
+  "slug": "waterloo-region-water-supply-strategy-update-four-options-lake-erie-pipeline-grand-river-reservoir-survey",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Region of Waterloo seeks feedback on four long-term water supply options, including a Lake Erie pipeline",
+  "dek": "The Region's Water Supply Strategy Update looks ahead to 2051. Two short-term groundwater options and two long-term surface water options are on the short-list, and residents are asked to complete a survey.",
+  "summary": "Region of Waterloo asks residents to weigh four short-listed water supply options through to 2051.",
+  "tldr": [
+    "The Region of Waterloo is updating its Water Supply Strategy Update to ensure drinking water supply through to 2051.",
+    "Short-list: two groundwater options (conventional, or blended with mineralized groundwater) and two surface water options (Lake Erie pipeline, Grand River reservoir).",
+    "A preferred approach is to be developed in 2027, and residents are encouraged to complete the survey."
+  ],
+  "whyItMatters": "The Region's choice will guide the long-term drinking water supply for Waterloo Region, which has seven municipalities including Cambridge.",
+  "whatsNext": "The Region says feedback will help it develop a preferred approach in 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-12-01",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Waterloo Region water supply options: have your say",
+  "seoDescription": "The Region of Waterloo short-listed four water supply options to 2051, from groundwater to a Lake Erie pipeline, and asks residents to take a survey.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The short-listed options",
+      "id": "options"
+    },
+    {
+      "kind": "p",
+      "text": "The Region of Waterloo is updating its Water Supply Strategy Update (WSSU) to help ensure a safe, secure and reliable drinking water supply for Waterloo Region through to 2051, the Region said in a December 1, 2026, news release. The strategy examines existing sources, assesses future demand and explores potential new sources. The Region has now identified a short-list of alternatives to increase water supply capacity and is seeking further community feedback on them."
+    },
+    {
+      "kind": "facts",
+      "caption": "The four alternatives in the Region's release",
+      "rows": [
+        {
+          "label": "Short term, groundwater",
+          "value": "A conventional approach that expands supply through new and upgraded groundwater systems"
+        },
+        {
+          "label": "Short term, groundwater",
+          "value": "A blended approach combining conventional sources with mineralized groundwater"
+        },
+        {
+          "label": "Long term, surface water",
+          "value": "A Lake Erie pipeline that would support multiple communities"
+        },
+        {
+          "label": "Long term, surface water",
+          "value": "A Grand River reservoir with expanded water treatment infrastructure"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the Region is looking beyond groundwater",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Groundwater will continue to play an important role and will need to expand to support growth, the Region says. It adds that available groundwater capacity is expected to approach its limit around 2051, and that meeting longer-term demand will require additional infrastructure to secure surface water supply from outside Waterloo Region."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents can do",
+      "id": "feedback"
+    },
+    {
+      "kind": "p",
+      "text": "Two public engagement sessions were held in November, and residents are encouraged to complete a survey on the shortlisted alternatives. The feedback will help the Region evaluate the options and develop a preferred approach in 2027. More information is on the strategy's project page, which the release links."
+    },
+    {
+      "kind": "note",
+      "text": "The release does not give a closing date for the survey, costs for any option, or a location for the pipeline or reservoir."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Waterloo",
+      "title": "Have your say on the future of Waterloo Region’s water supply",
+      "url": "https://www.regionofwaterloo.ca/news-public-notices-and-council-info/posts/have-your-say-on-the-future-of-waterloo-region-s-water-supply/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

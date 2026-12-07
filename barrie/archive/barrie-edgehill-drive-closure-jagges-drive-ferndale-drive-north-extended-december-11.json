@@ -1,0 +1,88 @@
+{
+  "slug": "barrie-edgehill-drive-closure-jagges-drive-ferndale-drive-north-extended-december-11",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-28"
+  },
+  "headline": "Edgehill Drive closure between Jagges Drive and Ferndale Drive North extended to December 11",
+  "dek": "The City of Barrie has extended the full closure of Edgehill Drive between Jagges Drive and Ferndale Drive North, first planned to end on November 27, until Friday, December 11, 2026. Local traffic keeps access; through traffic is detoured.",
+  "summary": "Edgehill Drive stays closed between Jagges Drive and Ferndale Drive North until Dec. 11, two weeks longer than planned.",
+  "tldr": [
+    "Edgehill Drive is fully closed between Jagges Drive and Ferndale Drive North, and the closure has been extended from November 27 to Friday, December 11, 2026.",
+    "Local traffic keeps access; through traffic, including emergency vehicles, follows a signed detour."
+  ],
+  "whyItMatters": "Anyone who uses Edgehill Drive between Jagges Drive and Ferndale Drive North has two more weeks of detours than the City first planned.",
+  "publishedAt": "2026-11-28",
+  "author": "BarrieIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Barrie Edgehill Drive closure extended to December 11",
+  "seoDescription": "Barrie's full closure of Edgehill Drive between Jagges Drive and Ferndale Drive North, first set to end November 27, is extended to December 11, 2026. Local access kept.",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Extended Edgehill Drive closure scheduled to end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "changed"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie's road-closure record shows that the full closure of Edgehill Drive between Jagges Drive and Ferndale Drive North, initially planned to be completed by Friday, November 27, 2026, has been extended until Friday, December 11, 2026. The record gives November 18, 2026, as the closure's start date."
+    },
+    {
+      "kind": "p",
+      "text": "The work is being carried out by Aqua Tech Solutions Inc. and its subcontractors for the City of Barrie. The City's record does not say what the work is or why the closure was extended."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting around",
+      "id": "getting-around"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Access for local traffic is maintained throughout the closure.",
+        "Through traffic, including emergency vehicles, follows the designated detour route, marked by detour signs; the City's record does not list the streets the detour uses.",
+        "The City asks motorists to anticipate delays and says all timelines are subject to change based on weather conditions and unforeseen circumstances."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Edgehill Drive closure, as recorded by the City of Barrie",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Edgehill Drive, Jagges Drive to Ferndale Drive North"
+        },
+        {
+          "label": "Originally planned end",
+          "value": "Friday, November 27, 2026"
+        },
+        {
+          "label": "New scheduled end",
+          "value": "Friday, December 11, 2026"
+        },
+        {
+          "label": "Contractor",
+          "value": "Aqua Tech Solutions Inc., for the City of Barrie"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Road closures (City of Barrie public map layer), incident 234850: Edgehill Dr",
+      "url": "https://gispublic.barrie.ca/arcgis/rest/services/Public/RoadClosures_WA_Dynamic/MapServer/3/query?where=INCIDENT_ID%3D%27234850%27&outFields=*&f=json",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

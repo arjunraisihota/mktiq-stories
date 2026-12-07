@@ -1,0 +1,127 @@
+{
+  "slug": "hamilton-mountain-dental-clinic-upper-james-closed-until-november-20",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-28"
+  },
+  "headline": "Public Health's Mountain Dental Clinic on Upper James Street is closed until November 20",
+  "dek": "Hamilton Public Health's dental clinic at 891 Upper James Street is closed from October 20 to November 20, 2026 for concrete and flooring repairs. The City says booked clients will be moved to other clinics, and adult emergency visits have moved downtown.",
+  "summary": "Mountain Dental Clinic at 891 Upper James is closed October 20 to November 20; emergencies moved downtown.",
+  "tldr": [
+    "Hamilton Public Health's Mountain Dental Clinic, Unit 106 A-891 Upper James Street, is closed from October 20 to November 20, 2026 for flooring replacement.",
+    "Adult emergency dental visits have moved temporarily to the Downtown Dental Clinic in the Robert Thomson Building, 110 King Street West, 3rd floor.",
+    "The City says affected clients will be notified and their appointments moved to other Public Health dental clinics; questions go to 905-546-2424 ext. 3789."
+  ],
+  "whyItMatters": "The clinic is where Hamilton Public Health delivers the Ontario Seniors Dental Care Program five days a week, so low-income seniors and adults who use it will be served at other Public Health locations until it reopens.",
+  "publishedAt": "2026-10-28",
+  "eventDate": "2026-10-20",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mountain Dental Clinic, Upper James: closed to Nov. 20",
+  "seoDescription": "Hamilton Public Health's Mountain Dental Clinic at 891 Upper James is closed October 20 to November 20, 2026. Where adult emergency dental care has moved.",
+  "keyDates": [
+    {
+      "date": "2026-10-20",
+      "precision": "day",
+      "label": "Mountain Dental Clinic (891 Upper James Street) closes temporarily",
+      "detail": "Concrete remediation, flooring replacement and deep cleaning.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-20",
+      "precision": "day",
+      "label": "Mountain Dental Clinic closure scheduled to end",
+      "detail": "The City gives the closure as October 20 to November 20, 2026.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed and why",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health's Mountain Dental Clinic, at Unit 106 A-891 Upper James Street, is temporarily closed from October 20 to November 20, 2026, the City says. A communication update to the Board of Health and Council dated October 15 says the closure is for remediation of the concrete substrate, replacement of damaged flooring and deep cleaning of the site before it reopens. It says the flooring was installed in 2024 during renovations for the Ontario Seniors Dental Care Program, and that the replacement will be funded through the existing program budget."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the Upper James clinic normally offers, from the City's October 15 update",
+      "rows": [
+        {
+          "label": "Ontario Seniors Dental Care Program",
+          "value": "Five days a week"
+        },
+        {
+          "label": "Healthy Smiles Ontario",
+          "value": "Two days a week"
+        },
+        {
+          "label": "Adult emergency dental services",
+          "value": "Two days a week (Mondays and Tuesdays, on the City's emergency dental page)"
+        },
+        {
+          "label": "Closure",
+          "value": "October 20 to November 20, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to go during the closure",
+      "id": "where-to-go"
+    },
+    {
+      "kind": "p",
+      "text": "The City says clients affected by the closure will be notified and their appointments accommodated at other Hamilton Public Health dental clinic locations, and that clinic staff are being reassigned to the locations where services have moved. For adult emergencies, the City's emergency dental page says services have temporarily relocated to the Robert Thomson Building, 110 King Street West, 3rd floor, with the exception of the last Wednesday of the month."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Who can use emergency dental services: City of Hamilton residents who are considered low-income and have no dental insurance and no dental care program coverage.",
+        "How it works: same-day walk-in visits. Arrive at 8:30 a.m. to tell staff about your emergency; visit times go to the most severe emergencies, and you may not get a visit that day if times are filled.",
+        "The page also lists the Seniors Bus at Dominic Agostino Riverdale Community Centre, 150 Violet Drive, for emergency visits on the last Wednesday of each month."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other Public Health dental locations",
+      "id": "other-locations"
+    },
+    {
+      "kind": "p",
+      "text": "The October 15 update says Hamilton Public Health also delivers these programs at the Downtown Dental Clinic, the East End Dental Clinic and on the Seniors Dental Bus. The City's adult and senior dental page gives the Downtown clinic as 3rd floor, Jackson Square, 110 King Street West, and the East End clinic as 247 Centennial Parkway North, Unit 8. Clinic services other than emergencies are by appointment only."
+    },
+    {
+      "kind": "note",
+      "text": "For questions about Public Health dental programs, or to book at another clinic, the City lists 905-546-2424 ext. 3789."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Communication Update: Temporary Upper James Dental Clinic Closure",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-10/comm-update-Temporary-Upper-James-Dental-Clinic-Closure.pdf",
+      "published": "2026-10-15",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Emergency Dental Services",
+      "url": "https://www.hamilton.ca/people-programs/public-health/dental-health/emergency-dental-services",
+      "published": "2026-10-20",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Adult & Senior's Dental Health",
+      "url": "https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health",
+      "published": "2026-10-20",
+      "retrieved": "2026-10-28"
+    }
+  ]
+}

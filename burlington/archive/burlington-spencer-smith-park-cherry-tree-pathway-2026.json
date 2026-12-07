@@ -1,0 +1,136 @@
+{
+  "slug": "burlington-spencer-smith-park-cherry-tree-pathway-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Spencer Smith Park cherry tree pathway work is under way; 18 new trees are due in spring 2027",
+  "dek": "Burlington has started building a new accessible path beside the waterfront cherry trees and is removing invasive trees nearby. New cherry trees go in next spring so they can mature before the aging originals are replaced in 2031.",
+  "summary": "New waterfront path this fall; 18 cherry trees in spring 2027; old trees replaced in 2031.",
+  "tldr": [
+    "Construction of a new pathway in Spencer Smith Park was set to begin September 28 and finish by the end of fall 2026.",
+    "The City plans to plant 18 new cherry trees along the new path in spring 2027; the existing cherry trees stay for now.",
+    "The aging cherry trees and the original path are scheduled to be replaced in 2031."
+  ],
+  "whyItMatters": "The cherry blossoms are one of the waterfront's best-known sights, and the phasing is designed so that the park is not left without them when the original trees reach the end of their life.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-25",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "parks": [
+      "spencer-smith-park"
+    ]
+  },
+  "townWide": false,
+  "relatedStories": [
+    "burlington-fall-winter-events-2026",
+    "burlington-council-sept-29-2026-highlights"
+  ],
+  "seoTitle": "Burlington's Spencer Smith Park cherry tree path timeline",
+  "seoDescription": "Burlington's Spencer Smith Park cherry tree project: new path this fall, 18 new cherry trees in spring 2027, aging trees and old path replaced in 2031.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "month",
+      "label": "New Spencer Smith Park pathway expected to be complete",
+      "detail": "The City says pathway construction is expected to be completed by the end of fall 2026.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-04-01",
+      "precision": "month",
+      "label": "18 new cherry trees planted along the new path (spring 2027)",
+      "detail": "Planting is scheduled for spring to protect tree health and avoid summer events.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington's project page, updated in late September, says construction of a new pathway in Spencer Smith Park was expected to begin on Monday, September 28 and be finished by the end of the fall. Site preparation, including the removal of selected invasive or declining trees such as Tree of Heaven, mulberry and Norway maple, was to begin October 7 after a bird nest assessment confirmed there were no active nests. The City says the cherry trees themselves will remain."
+    },
+    {
+      "kind": "p",
+      "text": "The park stays open during the work. Only the areas under construction are fenced off, and the City asks visitors to stay clear of them."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the trees are being replaced",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "According to the City, the cherry trees are nearing the end of their natural lifespan. Ornamental cherry trees typically live about 20 to 25 years, and forestry staff have used pruning and the removal of overcrowded trees to extend their life. Some trees were already removed in 2024 for safety reasons. The original trees and the limestone walkway were donated in 1997 as a gift linked to Burlington's twinning with Itabashi, Japan, which dates to May 1989."
+    },
+    {
+      "kind": "p",
+      "text": "Rather than replacing all the trees at once, the City is planting new cherry trees first so they have time to grow and bloom before the older trees come out. Staff say there is limited room for broad public engagement because of underground utilities and other protected trees in the area, so consultation is targeted at utilities and major event organizers."
+    },
+    {
+      "kind": "stages",
+      "caption": "Spencer Smith Park cherry tree and pathway renewal",
+      "steps": [
+        {
+          "label": "Summer 2026",
+          "detail": "Tender and contract award.",
+          "state": "done"
+        },
+        {
+          "label": "Fall 2026",
+          "detail": "New pathway built; invasive trees removed.",
+          "state": "now"
+        },
+        {
+          "label": "Spring 2027",
+          "detail": "18 new cherry trees planted along the new path.",
+          "state": "next"
+        },
+        {
+          "label": "2031",
+          "detail": "Remaining aging cherry trees removed and replaced; existing path rebuilt.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City's July 9 announcement described the new path as a four-metre-wide concrete extension of the existing pathway, with 18 new cherry trees to be planted along it in spring 2027, timed to protect tree health and avoid disrupting summer events. Work was held until after Ribfest so that no summer events were affected. The City says it is exploring ways to commemorate the removed trees, but that wood from recent removals of similar trees has not been suitable for woodworking because of cracks and decay."
+    },
+    {
+      "kind": "note",
+      "text": "The City's documents differ on two details. The July 9 release says nine invasive trees will be removed and describes a concrete path; the project page's FAQ says eight invasive trees and refers to asphalt pathways. This story reports both and will be updated if the City clarifies."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Spencer Smith Park Cherry Tree Pathway Renewal",
+      "url": "https://www.burlington.ca/news-and-notices/posts/park-renewal-projects/spencer-smith-park-cherry-tree-pathway-renewal/",
+      "published": "2026-09-25",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "City moving forward with Spencer Smith Park cherry tree pathway renewal project",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-moving-forward-with-spencer-smith-park-cherry-tree-pathway-renewal-project/",
+      "published": "2026-07-09",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

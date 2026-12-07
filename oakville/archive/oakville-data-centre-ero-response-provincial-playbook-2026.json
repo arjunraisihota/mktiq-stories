@@ -1,0 +1,188 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-18"
+  },
+  "slug": "oakville-data-centre-ero-response-provincial-playbook-2026",
+  "headline": "Oakville tells the Province: add an environmental pillar and make municipal consultation mandatory in data centre rules",
+  "dek": "In a formal response to Ontario's Data Centre Playbook, the Town says the three-pillar framework lacks environmental accountability and asks that municipalities be recognized as critical partners — with the power to shape proposals before the Province decides.",
+  "summary": "The Town's response to Ontario's Data Centre Playbook asks for an environmental pillar and mandatory municipal consultation.",
+  "tldr": [
+    "Oakville has responded to the Province's Data Centre Playbook, which assesses proposals on three pillars: economic development, digital sovereignty and community investment.",
+    "The Town wants a fourth pillar — environmental sustainability and infrastructure resilience — covering energy, water, emissions, waste heat and land-use compatibility.",
+    "It also asks the Province to make municipal consultation mandatory and to set up a formal dispute resolution process."
+  ],
+  "whyItMatters": "The Province's Data Centre Playbook will set the rules for evaluating every data centre proposal in Ontario — including any future application in Oakville, where a one-year freeze is already in place.",
+  "publishedAt": "2026-10-18",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "town-hall",
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville seeks environmental pillar in data centre rules",
+  "seoDescription": "Oakville's response to Ontario's Data Centre Playbook asks for a fourth environmental pillar, mandatory municipal consultation and transparent decisions.",
+  "relatedStories": [
+    "oakville-data-centre-planning-review-advances-2026",
+    "oakville-data-centre-320-mw-grid",
+    "oakville-pauses-data-centre-applications"
+  ],
+  "keyDates": [
+    {
+      "date": "2027-08-11",
+      "precision": "day",
+      "label": "Oakville's interim control by-law expires",
+      "calendarLabel": "Oakville's data-centre interim control by-law expires",
+      "event": "oakville-data-centre-icbl-expires",
+      "detail": "The one-year freeze on data centre applications lapses unless Council extends or replaces it.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What this is",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario published a Data Centre Playbook through the Environmental Registry of Ontario, setting out how it plans to evaluate data centre proposals across the province. The framework uses three pillars — economic development, digital sovereignty and community investment — and gives the Minister of Energy and Mines final authority over large-load electricity connections."
+    },
+    {
+      "kind": "p",
+      "text": "In an October 14 memo to Council, the Town's Corporate Strategy and Government Relations department submitted Oakville's formal comments. The response, included in the October 15 Council Information Package, recommends significant changes to how data centre proposals are assessed."
+    },
+    {
+      "kind": "section",
+      "heading": "The Town's key recommendations",
+      "id": "recommendations"
+    },
+    {
+      "kind": "facts",
+      "caption": "What Oakville is asking the Province to change",
+      "rows": [
+        {
+          "label": "Recognize municipalities as critical partners",
+          "value": "Municipal technical analysis and planning considerations should be a mandatory component of the provincial assessment, particularly where projects create significant demands on local infrastructure, the natural environment or municipal services."
+        },
+        {
+          "label": "Add a fourth pillar",
+          "value": "A dedicated Environmental Sustainability and Infrastructure Resilience pillar, covering energy demand, water consumption, emissions, waste heat recovery and land-use compatibility."
+        },
+        {
+          "label": "Mandatory consultation and dispute resolution",
+          "value": "A formal process to ensure municipal concerns are fully considered before any provincial decision, with a transparent explanation of how municipal feedback influenced the outcome."
+        },
+        {
+          "label": "Measurable evaluation criteria",
+          "value": "A defined rubric and methodology for each pillar, with specific metrics for electricity demand, water consumption, wastewater, noise, backup-generator emissions and infrastructure capacity."
+        },
+        {
+          "label": "Community engagement as a requirement",
+          "value": "Each data centre proposal should include a community engagement component; comments received should be considered by the Province when assessing the proposal."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The proposed fourth pillar in detail",
+      "id": "fourth-pillar"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the three existing pillars appropriately emphasize economic development, digital sovereignty and community investment, but municipalities need assurance that local infrastructure capacity, water resources, electricity demand, environmental performance, noise impacts and community compatibility will be evaluated through a transparent provincial framework."
+    },
+    {
+      "kind": "list",
+      "ordered": false,
+      "items": [
+        "Energy demand and grid impacts: proponents must demonstrate consultation with the local electricity distributor, use of energy-efficient technologies, and incorporation of sustainable energy sources or carbon offsets.",
+        "Water consumption and resource management: preference for closed-loop, waterless or hybrid cooling; consideration of impacts on municipal water and wastewater systems, drought resilience, and local water and sanitary by-laws.",
+        "Emissions monitoring and reporting: assessment of emissions from backup generation and site-specific energy facilities, integration of low-carbon sources, carbon reporting requirements, and regulations around system flushing and contaminant release.",
+        "Waste heat recovery and circular economy: proponents must explore waste heat reuse and integration with district energy systems.",
+        "Consistency with the Provincial Planning Statement: demonstrating wise use and management of resources, including no negative impact on the natural heritage system or the water resource system."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Pillar weighting and trade-offs",
+      "id": "weighting"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says it is unclear whether the three existing pillars carry equal weight or whether economic development takes precedence. It asks the Province to clearly articulate how trade-offs will be evaluated — for example, how a proposal with significant economic benefits but limited community benefits or local environmental concerns would be assessed."
+    },
+    {
+      "kind": "p",
+      "text": "Oakville does not recommend that any single pillar be given priority, but says community and environmental impacts should be treated as fundamental factors alongside economic and strategic objectives. It also recommends minimum community benefit expectations, which could include workforce development and apprenticeship programs, local education partnerships, and support for district energy or waste heat recovery projects."
+    },
+    {
+      "kind": "section",
+      "heading": "Electricity rates for large data centres",
+      "id": "electricity-rates"
+    },
+    {
+      "kind": "p",
+      "text": "On the question of how data centres should pay for electricity, the Town says Ontario should adopt a system-impact approach. Any new rate class should apply only to facilities with peak demand of 60 megawatts or greater. Large data centres should be responsible for the incremental infrastructure and capacity costs they create, while protecting existing customers from stranded-asset risk. The framework should also encourage grid flexibility, demand management, energy storage and waste heat recovery."
+    },
+    {
+      "kind": "section",
+      "heading": "Where this fits in Oakville's data centre timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "stages",
+      "caption": "Data centre actions in Oakville",
+      "steps": [
+        {
+          "label": "Interim control by-law passed (August 11, 2026)",
+          "detail": "Council froze data centre applications on all employment land for one year.",
+          "state": "done"
+        },
+        {
+          "label": "Appeal period closed with no appeals (October 1)",
+          "detail": "The by-law stands unchallenged.",
+          "state": "done"
+        },
+        {
+          "label": "Town responds to provincial Data Centre Playbook (October 14)",
+          "detail": "Formal comments submitted through the Environmental Registry of Ontario.",
+          "state": "done"
+        },
+        {
+          "label": "Local policy review underway",
+          "detail": "Staff are studying land use compatibility, infrastructure capacity and environmental impacts.",
+          "state": "now"
+        },
+        {
+          "label": "By-law expires (August 11, 2027)",
+          "detail": "The freeze lapses unless Council extends or replaces it with permanent rules.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The same memo includes the Town's response to a separate Environmental Registry posting on conservation authority governance — the consolidation of Conservation Halton into a new Western Lake Ontario Regional Conservation Authority. That response is covered in a separate story."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Corporate Strategy and Government Relations — Responses to the Environmental Registry of Ontario: Conservation Authority Governance and Data Centre Playbook (Council Information Package, October 15, 2026)",
+      "url": "https://pub-oakville.escribemeetings.com/filestream.ashx?DocumentId=103385",
+      "published": "2026-10-14",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council Information Package — October 15, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=89d9f202-326e-453d-ac82-8a1ea8adefdd&Agenda=Agenda&lang=English",
+      "published": "2026-10-15",
+      "retrieved": "2026-10-18"
+    }
+  ]
+}

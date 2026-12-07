@@ -1,0 +1,165 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-10"
+  },
+  "slug": "oakville-2026-corporate-asset-management-plan-funding-gap",
+  "headline": "Oakville's 2026 asset plan values Town infrastructure at $4.9 billion and finds a $15 million-a-year funding gap",
+  "dek": "Council endorsed the 2026 Corporate Asset Management Plan on July 6, 2026. It rates more than 90 per cent of Town assets in fair or better condition, but says yearly capital spending is running ahead of what goes into reserves.",
+  "summary": "Council endorsed a 2026 asset plan on July 6 that finds a $15 million-a-year infrastructure funding gap.",
+  "tldr": [
+    "Council endorsed the 2026 Corporate Asset Management Plan on July 6, 2026; it covers roads, storm sewers, parks, facilities, fleet, equipment and IT.",
+    "The Town puts its assets at $4.9 billion to replace, with more than 90 per cent in fair or better condition.",
+    "The plan finds an average $15 million-a-year gap over ten years, and a further $5.9 million a year in years 11 to 25."
+  ],
+  "whyItMatters": "The gap between what Oakville's roads, buildings and pipes need and what is set aside for them is one of the pressures behind the capital levy on every tax bill.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-07-06",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville 2026 asset management plan: $15M yearly gap",
+  "seoDescription": "Oakville's 2026 Corporate Asset Management Plan, endorsed July 6, 2026, values Town infrastructure at $4.9 billion and finds a $15 million-a-year gap.",
+  "seeAlso": [
+    {
+      "lead": "For where the 2027 budget stands:",
+      "label": "Oakville's 2027 budget",
+      "href": "/town-hall/budget-2027/"
+    },
+    {
+      "lead": "For how the Town's levy reaches a tax bill:",
+      "label": "Property tax in Oakville",
+      "href": "/property-tax/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council endorsed",
+      "id": "what-council-endorsed"
+    },
+    {
+      "kind": "p",
+      "text": "On July 6, 2026, Oakville Town Council endorsed the 2026 Corporate Asset Management Plan, the Town's inventory of what it owns, what condition it is in and what it will cost to keep. The motion was moved by Councillor O'Meara and seconded by Councillor Adams, and the minutes record it as carried. Ontario Regulation 588/17 requires municipalities to prepare and update such plans."
+    },
+    {
+      "kind": "p",
+      "text": "The plan covers seven asset classes: the road network, the storm network, parks, facilities, licensed fleet, equipment and information technology. It estimates that replacing all of it today would cost $4.9 billion in 2025 dollars. Roads and storm infrastructure, which the plan treats as core assets, account for $3.3 billion of that, or 67 per cent: $2.1 billion for the road network and $1.2 billion for the storm network. Town buildings are the largest of the rest, at $1.1 billion."
+    },
+    {
+      "kind": "section",
+      "heading": "The condition of what the Town owns",
+      "id": "condition"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's release says more than 90 per cent of assets are rated in fair or better condition. By age, the plan puts 62 per cent of assets, measured by replacement value, in the early or middle part of their expected life and 38 per cent in late life. It cautions that late life is not the same as poor condition, because assets are kept on a maintenance programme meant to keep them performing through their lives."
+    },
+    {
+      "kind": "section",
+      "heading": "The funding gap",
+      "id": "funding-gap"
+    },
+    {
+      "kind": "facts",
+      "caption": "2026 Corporate Asset Management Plan (Town of Oakville release, July 7, 2026, and the plan)",
+      "rows": [
+        {
+          "label": "Replacement value",
+          "value": "$4.9 billion (2025 dollars)"
+        },
+        {
+          "label": "Condition",
+          "value": "More than 90 per cent of assets in fair or better condition"
+        },
+        {
+          "label": "Planned spending",
+          "value": "An average of $425.8 million a year over ten years on renewal, operations, growth and service improvements, according to the Town"
+        },
+        {
+          "label": "Funding gap, years 1 to 10",
+          "value": "An average of $15 million a year"
+        },
+        {
+          "label": "Funding gap, years 11 to 25",
+          "value": "A further $5.9 million a year"
+        },
+        {
+          "label": "Largest ten-year totals in the plan",
+          "value": "Road network $1,225 million; facilities $1,212 million; licensed fleet $767 million; parks $618 million"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The plan is specific about what the gap means. Reserves are forecast to be sufficient to pay for the capital programme through the ten-year window. But it says annual capital spending is consistently higher than the reserve and capital levy contributions coming in, so reserve balances decline, and that this level of spending is not sustainable beyond ten years. The $15 million is the yearly difference between average needs and average contributions."
+    },
+    {
+      "kind": "p",
+      "text": "The plan's own expenditure table totals $4,351 million over ten years in 2025 dollars, of which $1,965 million is operations, $1,497 million is growth and $888 million is renewal of existing assets. That works out slightly higher than the yearly average in the Town's release; neither document explains the difference."
+    },
+    {
+      "kind": "section",
+      "heading": "What the plan recommends",
+      "id": "recommendations"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Continue annual capital levy increases. The plan notes Council raised the dedicated capital levy from 1.0 per cent to 1.75 per cent in the 2026 budget, through 2030.",
+        "Increase transfers to reserves in line with forecast spending, and consider a dedicated Infrastructure Renewal Reserve.",
+        "Review service-level targets and put the most critical assets first where money is short.",
+        "Use debt for major projects, user rates and fees, and provincial and federal grants."
+      ]
+    },
+    {
+      "kind": "quote",
+      "text": "The plan's small shortfall is within the scope of the Regulation and Council's ability to manage timing of spending.",
+      "attribution": "Mayor Rob Burton, Town of Oakville release, July 7, 2026"
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 9, 2026, the 2026 plan is the current one posted on the Town's Asset Management page, alongside an executive summary. Endorsement did not itself change a tax rate or approve a project. Its recommendations are inputs to the budget, and the first budget to follow it is 2027's, which goes to the Council that takes office on November 15."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, July 6, 2026 (item 11.1, 2026 Corporate Asset Management Plan Update)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=21806c75-89ee-4cfb-a1c1-b663949f41d9&Agenda=PostMinutes&lang=English",
+      "published": "2026-07-06",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council endorses 2026 Corporate Asset Management Plan",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/council-endorses-2026-corporate-asset-management-plan/",
+      "published": "2026-07-07",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Corporate Asset Management Plan 2026",
+      "url": "https://www.oakville.ca/getmedia/246feba6-e4b8-4a88-a53a-7d22ad949438/town-hall-2026-corporate-asset-management-plan.pdf",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Asset Management (oakville.ca)",
+      "url": "https://www.oakville.ca/town-hall/budget-finances/asset-management/",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "oakville-council-2027-budget-direction",
+    "oakville-mid-year-finances-khalsa-gate-hydro-burial-dropped",
+    "oakville-2025-annual-report"
+  ]
+}

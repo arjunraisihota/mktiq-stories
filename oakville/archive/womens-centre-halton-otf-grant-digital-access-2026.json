@@ -1,0 +1,117 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-18"
+  },
+  "slug": "womens-centre-halton-otf-grant-digital-access-2026",
+  "headline": "Oakville's Women's Centre of Halton receives $76,000 provincial grant for laptops, cybersecurity and digital access",
+  "dek": "The Ontario Trillium Foundation awarded the 36-year-old centre a Seed grant to fund a laptop lending library, strengthen client data protection and run digital literacy workshops for women across Halton.",
+  "summary": "The Women's Centre of Halton received a $76,000 OTF Seed grant for laptops, cybersecurity and digital literacy programming.",
+  "tldr": [
+    "The Ontario Trillium Foundation awarded The Women's Centre of Halton a $76,000 Seed grant, announced in November 2025 and celebrated in October 2026.",
+    "The grant funded five new laptops for a lending library, organization-wide cybersecurity upgrades and improved client data protection."
+  ],
+  "whyItMatters": "Many women served by the centre lack reliable access to a computer at home, and the laptop library and digital workshops help bridge that gap.",
+  "publishedAt": "2026-10-18",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Women's Centre of Halton gets $76K OTF grant for laptops",
+  "seoDescription": "Oakville's Women's Centre of Halton received a $76,000 Ontario Trillium Foundation Seed grant for laptops, cybersecurity and digital literacy workshops.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "The Women's Centre of Halton, based in Oakville, received a $76,000 Seed grant from the Ontario Trillium Foundation, an agency of the Ontario government. The grant was awarded in November 2025 and the centre held a celebration event in October 2026, attended by a representative of Oakville MPP Stephen Crawford."
+    },
+    {
+      "kind": "p",
+      "text": "The funding paid for five new laptops added to the centre's Laptop Library — a lending program that lets clients borrow a computer — along with organization-wide cybersecurity improvements and stronger client data protection measures."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ontario Trillium Foundation grant to The Women's Centre of Halton",
+      "rows": [
+        {
+          "label": "Funder",
+          "value": "Ontario Trillium Foundation (OTF)"
+        },
+        {
+          "label": "Grant type",
+          "value": "Community Investments — Seed"
+        },
+        {
+          "label": "Amount",
+          "value": "$76,000"
+        },
+        {
+          "label": "Duration",
+          "value": "12 months"
+        },
+        {
+          "label": "Awarded",
+          "value": "November 2025"
+        },
+        {
+          "label": "What it funded",
+          "value": "Five laptops for the Laptop Library, cybersecurity upgrades and client data safety improvements"
+        },
+        {
+          "label": "Population served",
+          "value": "Adult women across Halton and Peel"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "About the centre",
+      "id": "about"
+    },
+    {
+      "kind": "p",
+      "text": "The Women's Centre of Halton was founded in 1989 and provides free programs and services to women experiencing crisis, transition or distress. Its Oakville office is at South Oakville Centre. The centre describes itself as offering barrier-free, confidential support including one-on-one counselling, coaching, workshops and the laptop lending program funded by this grant."
+    },
+    {
+      "kind": "p",
+      "text": "The Ontario Trillium Foundation invested nearly $107 million into 746 community projects across Ontario in 2025–26."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "The Women's Centre of Halton",
+      "title": "The Women's Centre of Halton Celebrates $76,000 OTF Grant from Ontario Government for Tech and Cybersecurity Upgrades",
+      "url": "https://www.globenewswire.com/news-release/2026/10/02/3374013/0/en/the-women-s-centre-of-halton-celebrates-76-000-otf-grant-from-ontario-government-for-tech-and-cybersecurity-upgrades.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "publisher": "Ontario Trillium Foundation",
+      "title": "The Women's Centre — Grant #172",
+      "url": "https://otf.ca/grants-awarded/172",
+      "retrieved": "2026-10-18"
+    }
+  ],
+  "relatedStories": [],
+  "keyDates": [
+    {
+      "date": "2025-11-01",
+      "precision": "month",
+      "label": "Grant awarded",
+      "detail": "$76,000 OTF Seed grant to The Women's Centre of Halton.",
+      "kind": "milestone"
+    }
+  ]
+}

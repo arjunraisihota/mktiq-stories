@@ -1,0 +1,159 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-23"
+  },
+  "slug": "reservoir-park-new-playground-design-concepts-public-meeting-december-8-2026-parkhill-road",
+  "headline": "Reservoir Park on Parkhill Road gets a new playground: Oakville shows design concepts at Town Hall on December 8",
+  "dek": "The Town, working with Halton Region, is designing a new playground, accessible pathways and amenities for Reservoir Park at 1185 Parkhill Road. Design concepts go to a public meeting at Town Hall on Tuesday, December 8, from 6:30 to 8:30 p.m.",
+  "summary": "Reservoir Park's new playground: design concepts at a Town Hall meeting on December 8, 6:30 p.m.",
+  "tldr": [
+    "The Town of Oakville, in partnership with Halton Region, is designing a new playground for Reservoir Park, 1185 Parkhill Road, in Ward 5.",
+    "A public meeting on design concepts is on December 8, 2026, 6:30 to 8:30 p.m., in the Oakville and Trafalgar rooms at Town Hall.",
+    "The Town's tentative timeline has detailed design and tendering from January to April 2027 and construction in summer or fall 2027."
+  ],
+  "whyItMatters": "Neighbours who use Reservoir Park can comment on the playground's design before it is finalized and tendered next year.",
+  "publishedAt": "2026-11-23",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "college-park"
+  ],
+  "place": {
+    "focal": [
+      {
+        "park": "reservoir-park",
+        "label": "Reservoir Park"
+      }
+    ]
+  },
+  "seoTitle": "Reservoir Park playground: Oakville meeting Dec 8",
+  "seoDescription": "Oakville shows design concepts for a new Reservoir Park playground, 1185 Parkhill Road, at a Town Hall public meeting on December 8, 2026, 6:30 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Reservoir Park public meeting on design concepts",
+      "detail": "6:30 to 8:30 p.m., Oakville and Trafalgar rooms, Town Hall, 1225 Trafalgar Road.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The meeting",
+      "id": "meeting"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville will present design concepts for the redevelopment of Reservoir Park at a public meeting on Tuesday, December 8, 2026, from 6:30 to 8:30 p.m. It is being held in person at Town Hall, 1225 Trafalgar Road, in the Oakville and Trafalgar rooms. The Town says residents will hear from staff about the project and can give feedback on the concepts."
+    },
+    {
+      "kind": "section",
+      "heading": "What is planned",
+      "id": "plan"
+    },
+    {
+      "kind": "p",
+      "text": "According to the project page, the Town is designing a new playground at Reservoir Park in partnership with the Region of Halton. The playground will include play equipment as well as accessible pathways and amenities. The Town says the design will be shaped through public engagement. The page does not say why Halton Region is a partner, and it gives no budget."
+    },
+    {
+      "kind": "facts",
+      "caption": "Reservoir Park (Town of Oakville project page)",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "1185 Parkhill Road"
+        },
+        {
+          "label": "Size",
+          "value": "0.51 hectares (1.26 acres)"
+        },
+        {
+          "label": "Classification",
+          "value": "Neighbourhood Park"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 5"
+        },
+        {
+          "label": "Partner",
+          "value": "Region of Halton"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the first round of feedback found",
+      "id": "phase-1"
+    },
+    {
+      "kind": "p",
+      "text": "In the first phase the Town held a public meeting on September 24, 2026, and ran an online questionnaire from August 24 to September 14. Among the findings it lists: 40 per cent of respondents visit the park weekly, 66 per cent get there on foot, and 75 per cent live within a five-minute walk. The top reasons for visiting were walking and exercise, the open lawn, and using the park to reach other parts of the neighbourhood. The Town lists the top three age groups visiting the park as 65 and older, 18 to 64, and 5 to 12."
+    },
+    {
+      "kind": "p",
+      "text": "The amenities respondents most wanted in the redevelopment were seating areas, open lawn for general use, shade elements, nature-based play features, pathway improvements and community gardens, the Town says. The page does not give the number of questionnaire responses."
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "stages",
+      "caption": "Reservoir Park Redevelopment (the Town says timelines are tentative and subject to change)",
+      "steps": [
+        {
+          "label": "August to September 2026",
+          "detail": "Project introduction, public engagement and community feedback.",
+          "state": "done"
+        },
+        {
+          "label": "October to December 2026",
+          "detail": "Concept development and public engagement, including the December 8 meeting.",
+          "state": "now"
+        },
+        {
+          "label": "January to April 2027",
+          "detail": "Detailed design and tender process.",
+          "state": "next"
+        },
+        {
+          "label": "May 2027",
+          "detail": "Awarding of tender.",
+          "state": "next"
+        },
+        {
+          "label": "Summer/fall 2027",
+          "detail": "Construction.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town plans to tender both the design and the construction, and says it will publish the names of the successful firms on the project page once contracts are awarded."
+    },
+    {
+      "kind": "note",
+      "text": "Meeting details, park facts, partnership, survey findings and the timeline are from the Town of Oakville's Reservoir Park Redevelopment page, read November 23, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Reservoir Park Redevelopment",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/park-planning-projects/reservoir-park-redevelopment/",
+      "retrieved": "2026-11-23"
+    }
+  ],
+  "relatedStories": [
+    "sunningdale-park-redevelopment-design-options-online-public-meeting-november-24-2026"
+  ]
+}

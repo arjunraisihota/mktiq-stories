@@ -1,0 +1,103 @@
+{
+  "slug": "oshawa-954-960-king-street-east-seven-storey-62-unit-apartment-official-plan-zoning-applications-complete",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Oshawa: revised plan for 954 and 960 King St. E. seeks a 7-storey, 62-unit apartment building",
+  "dek": "The City has found the official plan and zoning applications complete. They would allow up to 289 units per hectare, with reduced parking and yard depths. A Planning Act public meeting date has not been set.",
+  "summary": "A revised 7-storey, 62-unit apartment proposal at 954 and 960 King St. E. is complete, with no meeting date yet.",
+  "tldr": [
+    "The applicant now proposes a 7-storey, 62-unit apartment building on 954 and 960 King St. E., up from an earlier 5-storey, 32-unit proposal for 954 King St. E. alone.",
+    "The applications would add a site-specific density of 289 units per hectare and rezone the site to a site-specific R6-C zone with reduced parking, yard depths and landscaped open space.",
+    "The City says written comments can be provided at any time before the official plan amendment is adopted or the zoning by-law is passed."
+  ],
+  "whyItMatters": "Residents and neighbours who want a right to appeal a decision to the Ontario Land Tribunal need to make oral submissions at the public meeting or written submissions to the City before the decision.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-11-20",
+  "author": "OshawaIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "records": {
+    "development": [
+      "954-king-st-e"
+    ]
+  },
+  "place": {
+    "focal": [
+      {
+        "development": "954-king-st-e",
+        "label": "954 and 960 King St. E."
+      }
+    ]
+  },
+  "seoTitle": "954-960 King St. E. Oshawa: 7-storey, 62-unit plan",
+  "seoDescription": "Oshawa has found complete the official plan and zoning applications for a 7-storey, 62-unit apartment at 954 and 960 King St. E. Comments are open.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is proposed",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Oshawa says applications to amend the Oshawa Official Plan (file OPA-2025-03) and Zoning By-law 60-94 (file Z-2025-06) for lands at 954 and 960 King St. E. have been determined to be complete. According to the City's notice, the first proposal covered 954 King St. E. alone, with 32 apartments in five storeys. The revised applications take in 960 King St. E. as well and seek a seven-storey building of 62 apartments."
+    },
+    {
+      "kind": "facts",
+      "caption": "The two amendments being sought, as the City describes them",
+      "rows": [
+        {
+          "label": "Official Plan",
+          "value": "A policy for this site only, allowing up to 289 units per hectare"
+        },
+        {
+          "label": "Zoning By-law 60-94",
+          "value": "A site-specific R6-C (Residential) zone that would raise the density and lot coverage allowed and lower the parking, yard depth and landscaped open space required"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The notice says the Economic and Development Services Committee will consider the applications at a future Planning Act public meeting. It does not give a date. Council's committee of the same name met on November 30; the notice does not say whether these applications were before it."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "participate"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The City takes written comments until Council adopts the official plan amendment or passes the zoning amendment.",
+        "For more information, call the City contact named in the notice at 905-436-3311, extension 2243, or go to City Hall, 50 Centre St. S., on a weekday from 8:30 a.m. to 4:30 p.m.",
+        "Anyone who wants notice of the decision has to ask in writing; requests go to the Commissioner of the Economic and Development Services Department at 50 Centre St. S., Oshawa, Ontario L1H 3Z7."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Appeal rights",
+      "id": "appeal"
+    },
+    {
+      "kind": "p",
+      "text": "The notice also explains appeal rights. People and public bodies that do not speak at a public meeting or send the City written comments before the decision may lose the right to appeal to the Ontario Land Tribunal, or to join an appeal as a party. Once adopted, the official plan amendment goes to the Ministry of Municipal Affairs and Housing for approval unless it is exempt, and the zoning decision becomes final unless it is appealed within the statutory period."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Complete Applications - 954 and 960 King St. E.",
+      "url": "https://www.oshawa.ca/news/posts/complete-applications-954-and-960-king-st-e/",
+      "published": "2026-11-20",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

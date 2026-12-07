@@ -1,0 +1,78 @@
+{
+  "slug": "pickering-overnight-street-parking-ban-2-to-5-am-december-1-to-march-31-three-hour-limit",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Pickering's overnight street parking ban, 2 to 5 am, is in effect from December 1 to March 31",
+  "dek": "The City's Traffic and Parking By-law also bars parking during snow clearing and limits street parking to three hours unless signs say otherwise, with fines from $35 to $500.",
+  "summary": "Pickering's winter parking rules, in effect from December 1 to March 31, ban street parking from 2 am to 5 am and during snow clearing.",
+  "tldr": [
+    "From December 1 to March 31, parking on streets is not allowed from 2:00 am to 5:00 am.",
+    "Vehicles may not park on City streets during snow-clearing operations.",
+    "Parking is limited to three hours on City streets unless posted, at all hours year round; fines range from $35 to $500."
+  ],
+  "whyItMatters": "Drivers who leave a vehicle on the street overnight can be ticketed by Parking Control Officers.",
+  "whatsNext": "The overnight ban stays in effect until March 31.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pickering overnight street parking ban to March 31",
+  "seoDescription": "Pickering bans street parking from 2 to 5 am from December 1 to March 31 and during snow clearing; the three-hour limit applies year round.",
+  "keyDates": [
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Winter overnight parking ban ends",
+      "detail": "The 2:00 am to 5:00 am street parking ban applies from December 1 to March 31.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The rules",
+      "id": "rules"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Pickering's Traffic and Parking By-law 6604/05 is actively enforced by Parking Control Officers. Its highlights page says that from December 1 to March 31 there is no parking on streets from 2:00 am to 5:00 am."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "During snow-clearing operations, vehicles are not permitted to park on City streets or highways.",
+        "Apart from those two rules, parking is limited to a maximum of three hours on all City streets unless otherwise posted, in effect 24 hours a day, year round.",
+        "Fines for parking infractions can range from $35 to $500."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "If you get a ticket",
+      "id": "ticket"
+    },
+    {
+      "kind": "p",
+      "text": "The City says that if you do not act on one of the options within the timeframe shown on your parking ticket, you will be convicted and the fine will keep increasing as the ticket progresses to plate denial. Separately, the City's Toys 4 Tickets and Food 4 Fines program accepts donations in place of payment for tickets issued to December 15, except those for illegal parking in accessible spaces."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Parking",
+      "url": "https://www.pickering.ca/property-roads-safety/parking-roads-and-driveways/parking/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Pickering",
+      "title": "Pickering accepts toy and food donations in lieu of payment for parking tickets",
+      "url": "https://www.pickering.ca/news/posts/pickering-accepts-toy-and-food-donations-in-lieu-of-payment-for-parking-tickets/",
+      "published": "2026-11-23",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

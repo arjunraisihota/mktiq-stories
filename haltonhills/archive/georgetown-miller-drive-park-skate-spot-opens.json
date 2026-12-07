@@ -1,0 +1,143 @@
+{
+  "slug": "georgetown-miller-drive-park-skate-spot-opens",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Georgetown's new skate spot is open at Miller Drive Park",
+  "dek": "The Town has opened a small skate spot at 87 Miller Drive in Georgetown, designed for beginner and intermediate skateboarders, scooter riders, BMX riders and inline skaters after two rounds of neighbourhood consultation.",
+  "summary": "A neighbourhood skate spot for beginners and intermediates opens at 87 Miller Drive.",
+  "tldr": [
+    "The Town announced on November 3 that the new skate spot at Miller Drive Park, 87 Miller Drive in Georgetown, is open.",
+    "It is a small 'transition flow' skate spot for beginner and intermediate users, not a full skatepark.",
+    "The site came out of the 2017 Georgetown Action Sports Needs Assessment and two rounds of public consultation in 2023 and 2024."
+  ],
+  "whyItMatters": "Families in south Georgetown now have a skate spot they can walk or ride to, kept small on purpose so it serves the neighbourhood rather than drawing drive-in traffic.",
+  "publishedAt": "2026-11-05",
+  "eventDate": "2026-11-03",
+  "author": "HaltonHillsIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "park": "miller-drive-park"
+      }
+    ]
+  },
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "parks": [
+      "miller-drive-park"
+    ]
+  },
+  "townWide": false,
+  "seoTitle": "Miller Drive Park skate spot opens in Georgetown",
+  "seoDescription": "The Town of Halton Hills has opened a beginner and intermediate skate spot at Miller Drive Park, 87 Miller Drive in Georgetown. What was built and why.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What opened",
+      "id": "opened"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Halton Hills announced on November 3 that its new skate spot at Miller Drive Park, 87 Miller Drive in Georgetown, is open. The Town describes it as a local, walkable and rollable place for residents to build skills and be active close to home."
+    },
+    {
+      "kind": "quote",
+      "text": "I'm delighted that we have been able to provide another local recreational opportunity for our youth.",
+      "attribution": "Mayor Ann Lawlor, in the Town's November 3 release"
+    },
+    {
+      "kind": "p",
+      "text": "The skate spot was designed by NewLine Skateparks with input from the surrounding neighbourhood and the local skate community, and built by local contractor Grade Control Hardscapes Ltd., according to the release. The Town has not published what the project cost."
+    },
+    {
+      "kind": "facts",
+      "caption": "Miller Drive Park skate spot, per the Town's release and its Let's Talk project page",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "Miller Drive Park, 87 Miller Drive, Georgetown"
+        },
+        {
+          "label": "Park size",
+          "value": "About 3.15 hectares (7.78 acres)"
+        },
+        {
+          "label": "Style",
+          "value": "Transition flow skate spot, with small features"
+        },
+        {
+          "label": "Who it is for",
+          "value": "Beginner and intermediate skateboarders, scooter riders, BMX riders and inline skaters"
+        },
+        {
+          "label": "Designer",
+          "value": "NewLine Skateparks"
+        },
+        {
+          "label": "Builder",
+          "value": "Grade Control Hardscapes Ltd."
+        },
+        {
+          "label": "Opening announced",
+          "value": "November 3, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "A skate spot, not a skatepark",
+      "id": "size"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's project page is explicit that this is a 'skate spot', a cluster of small concrete features for the immediate neighbourhood, rather than a large skatepark. The features are low and cover a small area. The Town says that keeps the draw local and avoids encouraging people to drive to the park, which residents raised as a concern about traffic and parking."
+    },
+    {
+      "kind": "p",
+      "text": "Miller Drive Park is a neighbourhood park in Georgetown South beside St. Brigid Catholic Elementary School, within walking and riding distance of many children and youth, the Town says. The skate spot connects to the park's existing asphalt paths. Most of the central lawn stays open for informal games such as volleyball, and the plan adds trees for shade and benches."
+    },
+    {
+      "kind": "section",
+      "heading": "How it was designed",
+      "id": "consultation"
+    },
+    {
+      "kind": "p",
+      "text": "The 2017 Georgetown Action Sports Needs Assessment identified Miller Drive Park as a location for skateboard features. In a first round of consultation in spring 2023, residents said they valued the park's paths and its large circular lawn. They wanted something different from the skatepark at nearby Gellert Community Park and preferred transition and flow terrain. Some worried about how large the features would be, how much hard surface there would be, and road traffic and parking. A few did not want skate features at all."
+    },
+    {
+      "kind": "p",
+      "text": "The Town and the designer then drew up two options, and a second round of consultation in 2024 favoured the second, flow-style design, with requests for a rail or ledge and for elements that let riders progress. The project page had expected construction from mid-July to the end of August 2026. The Town announced the opening on November 3."
+    },
+    {
+      "kind": "note",
+      "text": "The Town's release links to its action sports facilities page for other places to skate in Halton Hills. The Town's project page also points to the skate spot at Jubilee Park, 194 Niagara Trail, Georgetown."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Town Announces Opening of Miller Drive Park Skate Spot",
+      "url": "https://www.haltonhills.ca/town-hall/news/town-announces-opening-of-miller-drive-park-skate-spot",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Miller Drive Park - Skate Features (Let's Talk Halton Hills)",
+      "url": "https://letstalkhaltonhills.ca/miller-drive-park",
+      "retrieved": "2026-11-05"
+    }
+  ],
+  "relatedStories": [
+    "halton-hills-recreation-roadmap-acton-pool-gellert-expansion",
+    "acton-prospect-park-leash-free-area-rebuild"
+  ]
+}

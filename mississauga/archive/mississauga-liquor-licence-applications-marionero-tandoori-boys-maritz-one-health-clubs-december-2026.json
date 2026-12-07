@@ -1,0 +1,125 @@
+{
+  "slug": "mississauga-liquor-licence-applications-marionero-tandoori-boys-maritz-one-health-clubs-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Four Mississauga spots seek new liquor licences, with objection deadlines from Dec. 3 to Dec. 25",
+  "dek": "Maritz Event Space, Tandoori Boys, Marionero and One Health Clubs are on the AGCO's public notice list. Only people who live in Mississauga can object, and anonymous objections are not accepted.",
+  "summary": "Four new liquor licence applications are open to objections from residents.",
+  "tldr": [
+    "The Alcohol and Gaming Commission of Ontario lists new liquor sales licence applications for four Mississauga addresses.",
+    "Objection deadlines are December 3, 16, 20 and 25, 2026, depending on the application.",
+    "An application is not an approval, and the list does not say when or whether any business will open or begin serving."
+  ],
+  "whyItMatters": "Mississauga residents with concerns about alcohol service at one of these addresses have only until the listed date to tell the provincial regulator.",
+  "whatsNext": "The first of the four deadlines, for Maritz Event Space on Courtneypark Drive West, is Thursday, December 3, 2026.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:01",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "New Mississauga liquor licence applications: deadlines",
+  "seoDescription": "Maritz Event Space, Tandoori Boys, Marionero and One Health Clubs seek liquor licences in Mississauga. Objection deadlines run Dec. 3 to 25.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Objection deadline: Maritz Event Space liquor licence application",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Objection deadline: Tandoori Boys liquor licence application",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Objection deadline: Marionero liquor licence application",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Objection deadline: One Health Clubs liquor licence application",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The four applications",
+      "id": "applications"
+    },
+    {
+      "kind": "p",
+      "text": "Four Mississauga premises appear as new applications for a liquor sales licence on the Alcohol and Gaming Commission of Ontario's list of applications undergoing public notice, as read on Wednesday, December 2, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "AGCO list of applications undergoing public notice, December 2, 2026",
+      "rows": [
+        {
+          "label": "Maritz Event Space, 75 Courtneypark Drive West, Unit 2a-1",
+          "value": "Indoor area. Objections by December 3. File 3985619."
+        },
+        {
+          "label": "Tandoori Boys, 3221 Derry Road West, Unit 21",
+          "value": "Indoor area. Objections by December 16. File 3985754."
+        },
+        {
+          "label": "Marionero, 347 Lakeshore Road East, Suites 2 and 3",
+          "value": "Indoor and outdoor area. Objections by December 20. File 3767349."
+        },
+        {
+          "label": "One Health Clubs, 2021 Cliff Road",
+          "value": "Indoor area. Objections by December 25. File 3903431."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The same list also carries a change application for a licensed lounge at the airport's Terminal 3, 5980 Airport Road, with a December 2 deadline."
+    },
+    {
+      "kind": "section",
+      "heading": "How to object",
+      "id": "object"
+    },
+    {
+      "kind": "p",
+      "text": "The AGCO says a person may object to an application if they live in the municipality where the proposed establishment is located. Objections can be filed through its iAGCO online portal by searching for applications undergoing public notice and opening the file number."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Include the name and address of the proposed licensed establishment, and your own name, address and phone number.",
+        "State the basis for the objection, tied to the effect of the sale and service of liquor, and whether you would attend a meeting or hearing.",
+        "Anonymous objections are not possible; the AGCO says its process lets applicants contact objectors to understand their concerns and work toward a solution.",
+        "For parking or garbage problems linked to a new bar or restaurant, the AGCO directs residents to their local municipal office."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "A public notice means an application has been made. It does not mean a licence has been granted, and the list does not give opening dates, hours or capacity."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice (open data file)",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Object to a proposed application for a new licensed location for liquor sales",
+      "url": "https://www.agco.ca/en/general/object-proposed-application-new-licensed-location-liquor-sales",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

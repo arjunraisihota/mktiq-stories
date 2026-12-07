@@ -1,0 +1,114 @@
+{
+  "slug": "whitby-tournament-of-heroes-december-4-6-2026-parking-skating-cancellations-fieldgate-iroquois-mckinney",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Tournament of Heroes fills three Whitby arenas Dec. 4 to 6: parking limited and some public skates cancelled",
+  "dek": "The Town of Whitby says more than 13,000 people are expected at its facilities across two hockey tournaments, the second being the Tournament of Heroes from December 4 to 6, 2026. Several recreational skates and stick-and-puck sessions are cancelled.",
+  "summary": "Tournament of Heroes games run Dec. 4 to 6 at Fieldgate, Iroquois Park and McKinney; parking is limited.",
+  "tldr": [
+    "The Tournament of Heroes runs December 4 to 6, 2026, at Fieldgate Sports Complex, Iroquois Park Sports Centre and McKinney Centre, the Town says.",
+    "The Town expects more than 13,000 visitors across the Silver Stick tournament (November 26 to 29) and this one, so parking will be limited and visitors should arrive early.",
+    "Aquafit and recreational swimming continue, but the skating schedule lists cancellations on December 4, 5 and 6."
+  ],
+  "whyItMatters": "Anyone heading to a Whitby arena or pool this weekend should expect full parking lots and may find a regular public skate or stick-and-puck session cancelled.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "facilities": [
+      "iroquois-park-sports-centre",
+      "fieldgate-sports-complex",
+      "mckinney-centre"
+    ]
+  },
+  "seoTitle": "Whitby Tournament of Heroes Dec. 4-6: parking, closures",
+  "seoDescription": "Whitby's Tournament of Heroes runs Dec. 4 to 6, 2026 at Fieldgate, Iroquois Park and McKinney. Parking is limited and some public skates are cancelled.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Tournament of Heroes begins in Whitby",
+      "detail": "December 4 to 6, 2026, at Fieldgate Sports Complex, Iroquois Park Sports Centre and McKinney Centre.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town says",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "In a notice dated November 23, 2026, the Town of Whitby said it will welcome thousands of visitors for two hockey tournaments: the International Silver Stick Tournament, November 26 to 29, and the Tournament of Heroes, December 4 to 6. Games take place at the new Fieldgate Sports Complex, Iroquois Park Sports Centre and McKinney Centre."
+    },
+    {
+      "kind": "p",
+      "text": "The Town expects more than 13,000 people at its facilities across the tournaments, which it says will generate about $6 million in local economic impact over the two weekends. Because of that, parking will be limited on event days, and the Town asks visitors to arrive early and allow extra time. A guide to getting to Fieldgate and where to park is at whitby.ca/SportsComplex."
+    },
+    {
+      "kind": "section",
+      "heading": "Cancelled skates, December 4 to 6",
+      "id": "cancellations"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's skating schedule lists these cancellations on the tournament weekend. Check whitby.ca/Skate for the full schedule and any later changes."
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Fieldgate Sports Complex",
+          "value": "Recreational public skate, Saturday 8 p.m. to 10 p.m. (December 5). Also cancelled December 5: adult shinny (5 p.m. to 6:45 p.m.) and youth shinny for ages 8 to 10 (7 p.m. to 8 p.m.)."
+        },
+        {
+          "label": "Iroquois Park Sports Centre",
+          "value": "Recreational public skate, Friday 8 p.m. to 9:45 p.m. (December 4) and Saturday 12:30 p.m. to 2:15 p.m. (December 5). Family stick and puck for ages 8 to 12 (Sunday 3:45 p.m. to 4:45 p.m.) and youth shinny for ages 11 to 14 (Sunday 4:45 p.m. to 6:15 p.m.) are cancelled December 6."
+        },
+        {
+          "label": "McKinney Centre",
+          "value": "Family stick and puck on Saturday, December 5: ages 7 and under (4:15 p.m. to 6 p.m.) and ages 8 to 12 (6 p.m. to 7:45 p.m.)."
+        }
+      ],
+      "caption": "Cancellations in the Town's schedule"
+    },
+    {
+      "kind": "section",
+      "heading": "What stays open",
+      "id": "open"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Recreation programming, including aquafit and recreational swimming, continues at Town facilities; the Town suggests arriving early to find parking.",
+        "Food and drinks are sold at concession snack bars at all three arenas and at BarDown Gastropub in Iroquois Park Sports Centre; the Hemy Hockey pro shop at Iroquois Park offers skate sharpening.",
+        "Pets should stay home. Service animals are welcome."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Notice Of Upcoming Hockey Tournament and Town Impacts",
+      "url": "https://www.whitby.ca/news/posts/notice-of-upcoming-hockey-tournament-and-town-impacts/",
+      "published": "2026-11-23",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Whitby",
+      "title": "Skating Schedules and Arenas",
+      "url": "https://www.whitby.ca/explore-and-enjoy/parks-and-recreation/skating-schedules-and-arenas/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "oakville-transit-fares-july-2026",
+  "headline": "Oakville Transit's new fares: $3.50 adult PRESTO, free for youth and seniors",
+  "dek": "As of July 1, an adult PRESTO fare on Oakville Transit is $3.50 and cash is $4, while seniors, youth and children ride free with a PRESTO card. A monthly adult pass is $147.",
+  "summary": "From July 1, adult PRESTO is $3.50; seniors, youth and children ride free.",
+  "tldr": [
+    "As of July 1, 2026, an adult PRESTO fare on Oakville Transit is $3.50 and cash is $4; a monthly adult pass is $147.",
+    "Seniors (65+), youth (13–19) and children (12 and under) ride free with a PRESTO card.",
+    "The GO co-fare is free."
+  ],
+  "whyItMatters": "The fares set what every Oakville Transit rider pays, and free rides for seniors, youth and children change the math for many households.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-06-18",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Transit's July 2026 fares",
+  "seoDescription": "Oakville Transit fares from July 1, 2026: $3.50 adult PRESTO, $4 cash, $147 monthly pass; seniors, youth and children ride free with a PRESTO card.",
+  "keyDates": [
+    {
+      "date": "2026-07-01",
+      "precision": "day",
+      "label": "New fares take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The new fares",
+      "id": "the-new-fares"
+    },
+    {
+      "kind": "p",
+      "text": "Effective July 1, 2026, Oakville Transit's adult PRESTO fare is $3.50 and the cash fare is $4, with an adult monthly pass priced at $147. The Town's notice did not state the previous fare amounts or a reason for the change."
+    },
+    {
+      "kind": "facts",
+      "caption": "Oakville Transit fares, from July 1, 2026",
+      "rows": [
+        {
+          "label": "Adult PRESTO",
+          "value": "$3.50"
+        },
+        {
+          "label": "Cash",
+          "value": "$4"
+        },
+        {
+          "label": "Adult monthly pass",
+          "value": "$147"
+        },
+        {
+          "label": "Seniors (65+)",
+          "value": "Free with a valid PRESTO card"
+        },
+        {
+          "label": "Youth (13–19)",
+          "value": "Free with a valid PRESTO card"
+        },
+        {
+          "label": "Children (12 and under)",
+          "value": "Free with a valid PRESTO card"
+        },
+        {
+          "label": "GO co-fare",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who rides free",
+      "id": "who-rides-free"
+    },
+    {
+      "kind": "p",
+      "text": "Seniors aged 65 and over, youth aged 13 to 19, and children 12 and under travel free with a valid PRESTO card, and the GO co-fare is free. The fare changes therefore affect adult riders paying by PRESTO, by cash, or with a monthly pass."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Oakville Transit Adult PRESTO fare increase effective July 1, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/oakville-transit-adult-presto-fare-increase-effective-july-1-2026/",
+      "published": "2026-06-18",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "samuel-martha-adams-memorial-burnet-park-unveiled-february-2026",
+  "headline": "Oakville unveiled a Burnet Park memorial to Samuel and Martha Adams, built with stones from their family home's foundation",
+  "dek": "On February 21, 2026, the Town unveiled a permanent art installation in Burnet Park honouring Samuel Adams, a free African American blacksmith who settled in Oakville in the 1850s, and his family, with stones from the Adams home at 104 Burnet Street.",
+  "summary": "A permanent Burnet Park memorial to Samuel and Martha Adams uses stones from their family home.",
+  "tldr": [
+    "The Town unveiled the Samuel and Martha Adams Memorial at Burnet Park on February 21, 2026, during Black History Month.",
+    "Iron benches honour Samuel Adams's work as a blacksmith, and stones from the foundation of the family home at 104 Burnet Street are built into it.",
+    "The memorial was designed by SOCA, a Black-owned Toronto architecture studio; a new plaque was promised for later in 2026."
+  ],
+  "whyItMatters": "It gives the story of Oakville's 19th-century Black community a permanent public memorial in Old Oakville, made from the family's own home.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-02-21",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "old-oakville"
+  ],
+  "townWide": false,
+  "place": {
+    "focal": [
+      {
+        "park": "burnet-park",
+        "label": "Burnet Park"
+      }
+    ]
+  },
+  "seoTitle": "Samuel and Martha Adams memorial unveiled at Burnet Park",
+  "seoDescription": "Oakville unveiled a Burnet Park memorial to Samuel and Martha Adams on February 21, 2026, built with stones from the Adams home at 104 Burnet Street.",
+  "seeAlso": [
+    {
+      "lead": "For the park where the memorial stands:",
+      "label": "Burnet Park",
+      "href": "/parks/burnet-park/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was unveiled",
+      "id": "unveiled"
+    },
+    {
+      "kind": "p",
+      "text": "On February 21, 2026, the Town of Oakville unveiled the Samuel and Martha Adams Memorial at Burnet Park, a permanent art installation honouring an Oakville Black family of the 19th century. Mayor Rob Burton and Ward 2 Councillor Cathy Duddeck were joined by other members of Council, Town staff, guests from the Canadian Caribbean Association of Halton and descendants of Oakville's free African American settlers."
+    },
+    {
+      "kind": "p",
+      "text": "The installation includes sculptured iron benches that pay tribute to Samuel Adams's trade as a blacksmith. Stones salvaged from the foundation of the Adams family home, which stood at 104 Burnet Street, are built directly into the piece. It was designed by the Studio of Contemporary Architecture (SOCA), a Black-owned architecture and urban design studio in Toronto led by Shane Laptiste and Tura Cousins Wilson."
+    },
+    {
+      "kind": "facts",
+      "caption": "The memorial (Town of Oakville, February 21, 2026)",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Burnet Park, Old Oakville (Ward 2)"
+        },
+        {
+          "label": "Honours",
+          "value": "Samuel and Martha Adams and the Adams family"
+        },
+        {
+          "label": "Design",
+          "value": "Studio of Contemporary Architecture (SOCA), Toronto"
+        },
+        {
+          "label": "Features",
+          "value": "Sculptured iron benches; stones from the foundation of 104 Burnet Street"
+        },
+        {
+          "label": "Still to come",
+          "value": "A new interpretive plaque, promised for later in 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who the Adams family were",
+      "id": "history"
+    },
+    {
+      "kind": "p",
+      "text": "According to the Town, Samuel Adams was a free African American who moved from Baltimore, Maryland to Oakville's Bronte area in the 1850s and became a prominent member of the town's Black community. The house at 104 Burnet Street was later owned by his son, Jeremiah Adams. Mayor Burton said Samuel and Martha Adams exemplified the compassion and entrepreneurial spirit that helped build Oakville."
+    },
+    {
+      "kind": "p",
+      "text": "The memorial follows earlier steps. In 2016 the Town received a heritage assessment of the property at 104 Burnet Street. It found the Adams home historically significant and worth commemorating, but said fire damage and deterioration made conserving the structure virtually impossible. The house was demolished in 2017, and elements of it were salvaged; they are now part of the memorial. In November 2019 a commemorative plaque was installed at Burnet Park telling the story of Samuel Adams and the house, and of Oakville's role as an official port of entry into Canada on the Underground Railroad."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The memorial is in place in Burnet Park and open to visit. The Town said in February that a new plaque about the installation and its history would be added in the coming months; as of November 11, 2026, OakvilleIQ found no Town notice confirming it had been installed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Town honours Samuel and Martha Adams with memorial art installation at Burnet Park during Black History Month",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/town-honours-samuel-and-martha-adams-with-memorial-art-installation-at-burnet-park/",
+      "published": "2026-02-21",
+      "retrieved": "2026-11-11"
+    }
+  ]
+}

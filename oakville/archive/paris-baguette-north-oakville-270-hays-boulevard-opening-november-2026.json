@@ -1,0 +1,84 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-12"
+  },
+  "slug": "paris-baguette-north-oakville-270-hays-boulevard-opening-november-2026",
+  "headline": "Paris Baguette is opening a north Oakville bakery-café at 270 Hays Boulevard, its 10th in Ontario",
+  "dek": "The Korean-French bakery-café chain has listed an Oakville café near Trafalgar Road and Dundas Street as under construction with a November 2026 opening, and trade press reports a grand-opening ribbon-cutting for Friday, November 14.",
+  "summary": "Paris Baguette has listed a north Oakville café at 270 Hays Boulevard, with a November 2026 opening reported.",
+  "tldr": [
+    "Paris Baguette Canada lists an Oakville café at 270 Hays Boulevard, Unit 4 as under construction with a November 2026 opening.",
+    "Trade press reports a grand opening on Friday, November 14, 2026, with a noon ribbon-cutting and a free small coffee with any purchase that day.",
+    "It would be the chain's 10th Ontario location, in the same north Oakville plaza area as the incoming Shake Shack at 275 Hays Boulevard."
+  ],
+  "whyItMatters": "Another national bakery-café in the Trafalgar and Dundas retail district adds to a fast-growing cluster of food and retail that north Oakville residents are watching take shape.",
+  "publishedAt": "2026-11-12",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Paris Baguette opening at 270 Hays Blvd, Oakville",
+  "seoDescription": "Paris Baguette has listed a north Oakville café at 270 Hays Blvd as under construction, with trade press reporting a November 14, 2026 grand opening.",
+  "keyDates": [
+    {
+      "date": "2026-11-14",
+      "precision": "day",
+      "label": "Reported grand opening for Paris Baguette Oakville (270 Hays Blvd)",
+      "calendarLabel": "Paris Baguette grand opening (reported), 270 Hays Blvd",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is confirmed",
+      "id": "confirmed"
+    },
+    {
+      "kind": "p",
+      "text": "Paris Baguette Canada has listed an Oakville café at 270 Hays Boulevard, Unit 4, in a SmartCentres plaza near Trafalgar Road and Dundas Street in north Oakville, as under construction with a projected November 2026 opening. The chain is known for a Korean-French bakery-café format that pairs a bakery counter with coffee and prepared food."
+    },
+    {
+      "kind": "p",
+      "text": "By the chain's own count, the Oakville café would be its 10th location in Ontario. Paris Baguette Canada has said its opening team is drawing on staff from an existing Ontario café."
+    },
+    {
+      "kind": "section",
+      "heading": "The reported grand opening",
+      "id": "opening"
+    },
+    {
+      "kind": "p",
+      "text": "Trade press reports a soft opening in mid-November and a grand opening on Friday, November 14, 2026, with a ribbon-cutting at noon and a free small coffee with any purchase that day. OakvilleIQ has not been able to confirm the exact date with Paris Baguette directly, so the dates here are as reported and may change."
+    },
+    {
+      "kind": "section",
+      "heading": "A growing north Oakville food cluster",
+      "id": "cluster"
+    },
+    {
+      "kind": "p",
+      "text": "The café would sit on the same stretch of Hays Boulevard as the incoming Shake Shack at 275 Hays Boulevard, part of a cluster of new restaurants and shops filling in around the Trafalgar Road and Dundas Street growth area in north Oakville."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "1851 Franchise",
+      "title": "Paris Baguette Canada — Franchise Expansion, Q3 2026",
+      "url": "https://1851franchise.com/parisbaguettecanada/franchise-expansion-q3-2026-2733392",
+      "retrieved": "2026-11-12"
+    },
+    {
+      "publisher": "QSR Magazine",
+      "title": "Paris Baguette to Open New Unit in Ontario",
+      "url": "https://www.qsrmagazine.com/news/paris-baguette-to-open-new-unit-in-ontario/",
+      "retrieved": "2026-11-12"
+    }
+  ],
+  "relatedStories": [
+    "shake-shack-oakville-275-hays-boulevard-opening-november-2026"
+  ]
+}

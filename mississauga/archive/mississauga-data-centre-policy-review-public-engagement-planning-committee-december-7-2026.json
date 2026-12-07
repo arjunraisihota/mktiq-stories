@@ -1,0 +1,134 @@
+{
+  "slug": "mississauga-data-centre-policy-review-public-engagement-planning-committee-december-7-2026",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Mississauga opens public input on its data centre review; scope report goes to Planning and Development Committee December 7",
+  "dek": "Large new data centres are paused in Mississauga while the City studies where they should go and how they affect power, water and neighbours. A report on the review's scope goes to committee on December 7; sessions are planned for January.",
+  "summary": "Data centre review opens to input; scope report Dec. 7, virtual sessions planned for January.",
+  "tldr": [
+    "On September 16, 2026, Council passed an Interim Control By-law pausing major data centres with a peak power demand of 10 megawatts or more for up to one year; the City says it may be extended for a further year.",
+    "The City launched public engagement on its Data Centre Policy Review on November 23, with information videos and an online question forum.",
+    "An initial report on the study's scope and timelines goes to Planning and Development Committee on December 7; the first sessions are planned for January 2027."
+  ],
+  "whyItMatters": "The review will decide where data centres can be built in Mississauga and what rules they must meet on power, water, noise and traffic.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-23",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga data centre review: have your say",
+  "seoDescription": "Mississauga has paused large data centres for up to a year while it reviews its rules. A scope report goes to Planning and Development Committee on December 7.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Data centre review scope report at Planning and Development Committee",
+      "detail": "An initial report outlining the study scope and timelines.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "First data centre review sessions planned",
+      "detail": "The City plans virtual open houses (described in its release as town hall meetings) for January 2027.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City is reviewing",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "On November 23, 2026, the City of Mississauga invited residents to learn about and take part in its Data Centre Policy Review. The City says demand for data centres is growing quickly, and that large facilities can affect electricity demand, water use, noise, air quality, jobs and nearby land uses. Council asked staff to review how to assess and plan for future data centre projects."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Location and design: where data centres should be allowed and how they fit their surroundings.",
+        "Power and water: effects on electricity demand, the power grid, water use and stormwater.",
+        "Environment: noise, heat, emissions and climate impacts.",
+        "Community: jobs, traffic, construction, emergency response and possible community benefits."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The pause already in place",
+      "id": "pause"
+    },
+    {
+      "kind": "p",
+      "text": "On September 16, 2026, City Council approved an Interim Control By-law, a provincial planning tool that lets a municipality temporarily pause a type of development while it is studied. For up to one year, it prohibits new major digital infrastructure facilities, including conversions or expansions of existing ones, with a total peak power demand of 10 megawatts or more. The City's engagement page says the by-law may be extended for an additional year."
+    },
+    {
+      "kind": "facts",
+      "caption": "Data centres in Mississauga's planning rules today, as the City describes them",
+      "rows": [
+        {
+          "label": "Official Plan",
+          "value": "Classified as \"Warehousing, Distribution and Wholesaling\""
+        },
+        {
+          "label": "Zoning By-law",
+          "value": "Classified as \"Warehouse/Distribution\" or \"Science and Technology Facilities\""
+        },
+        {
+          "label": "Existing facilities",
+          "value": "Several data centres are already permitted or operating"
+        },
+        {
+          "label": "Pending application",
+          "value": "A rezoning application to permit a data centre in the Meadowvale Business Park"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "p",
+      "text": "The City's engagement site at yoursay.mississauga.ca/data-centre-policy-review has three short videos on how the development process, the Official Plan and the Zoning By-law apply to data centres and how different levels of government are involved. Residents can ask the project team a question (an account is required) and follow the project to be told when registration opens for sessions. Information is also available through 311, with multilingual support."
+    },
+    {
+      "kind": "p",
+      "text": "An initial report outlining the study scope and timelines is scheduled for Planning and Development Committee on December 7. The City's release says the first set of town hall meetings is planned for January; its engagement page describes them as virtual open houses in January 2027. Staff will bring recommendations to Council once the review is complete."
+    },
+    {
+      "kind": "note",
+      "text": "The City has not said when the review will finish, and its release and engagement page do not say how the pause applies to the pending Meadowvale Business Park application."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Mississauga kicks-off public engagement process for data centre review",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/mississauga-kicks-off-public-engagement-process-for-data-centre-review/",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Data Centre Policy Review",
+      "url": "https://yoursay.mississauga.ca/data-centre-policy-review",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Mississauga approves temporary pause for large-scale data centre development",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/mississauga-approves-temporary-pause-for-large-scale-data-centre-development/",
+      "published": "2026-09-16",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

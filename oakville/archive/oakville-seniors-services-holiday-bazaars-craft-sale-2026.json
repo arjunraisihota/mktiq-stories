@@ -1,0 +1,97 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-25"
+  },
+  "slug": "oakville-seniors-services-holiday-bazaars-craft-sale-2026",
+  "headline": "Oakville's Seniors Services holiday bazaars and craft sale run November 7, 15 and 28 at three community centres",
+  "dek": "The Town's Seniors Services holiday sales are the Hidden Treasures Bazaar on November 7, the Christmas at Colborne Craft Sale on November 15 and the Trafalgar Park Christmas Bazaar on November 28. Times, places and what is on offer.",
+  "summary": "Oakville Seniors Services holds three holiday sales this November: November 7, 15 and 28, with times and locations.",
+  "tldr": [
+    "Hidden Treasures Bazaar: Saturday, November 7, 10 a.m. to 1 p.m., Iroquois Ridge Community Centre, 1051 Glenashton Drive.",
+    "Christmas at Colborne Craft Sale: Sunday, November 15, 12 to 3 p.m., Sir John Colborne Recreation Centre for Seniors, 1565 Old Lakeshore Road.",
+    "Trafalgar Park Christmas Bazaar: Saturday, November 28, 9 a.m. to 12:30 p.m., Trafalgar Park Community Centre, 133 Rebecca Street."
+  ],
+  "whyItMatters": "The Town says proceeds support its seniors programs, services and activities, and shoppers are asked to bring their own reusable bags.",
+  "publishedAt": "2026-10-25",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville seniors holiday bazaars: Nov 7, 15 and 28, 2026",
+  "seoDescription": "Oakville Seniors Services holds three holiday sales: Hidden Treasures Bazaar Nov. 7, Colborne Craft Sale Nov. 15, Trafalgar Park Bazaar Nov. 28.",
+  "keyDates": [
+    {
+      "date": "2026-11-07",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Hidden Treasures Bazaar",
+      "detail": "10 a.m. to 1 p.m. at Iroquois Ridge Community Centre, 1051 Glenashton Drive.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "time": "12:00",
+      "label": "Christmas at Colborne Craft Sale",
+      "detail": "12 to 3 p.m. at Sir John Colborne Recreation Centre for Seniors, 1565 Old Lakeshore Road.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-28",
+      "precision": "day",
+      "time": "09:00",
+      "label": "Trafalgar Park Christmas Bazaar",
+      "detail": "9 a.m. to 12:30 p.m. at Trafalgar Park Community Centre, 133 Rebecca Street.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Three sales, three dates",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville announced on October 23 that its Seniors Services team will hold its annual holiday bazaars and craft sale this November, at three Town facilities. The release says proceeds support the Town's seniors programs, services and activities, and asks attendees to bring their own reusable shopping bags."
+    },
+    {
+      "kind": "facts",
+      "caption": "Seniors Services holiday sales, November 2026 (Town of Oakville)",
+      "rows": [
+        {
+          "label": "Hidden Treasures Bazaar",
+          "value": "Saturday, November 7, 10 a.m. to 1 p.m., Iroquois Ridge Community Centre, 1051 Glenashton Drive. Gently loved and handmade items including books, jewelry, home décor, children's items and crafts, plus locally baked goods."
+        },
+        {
+          "label": "Christmas at Colborne Craft Sale",
+          "value": "Sunday, November 15, 12 to 3 p.m., Sir John Colborne Recreation Centre for Seniors, 1565 Old Lakeshore Road. Handcrafted jewelry, knitting and crafts, with the Lucky Loonie activity, Claxton Fruit Cake, and café scones and hot beverages."
+        },
+        {
+          "label": "Trafalgar Park Christmas Bazaar",
+          "value": "Saturday, November 28, 9 a.m. to 12:30 p.m., Trafalgar Park Community Centre, 133 Rebecca Street. Handcrafted knitting, gifts from the Treasure Room, silent auction items, and snacks and refreshments at the Bistro."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town does not say",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The release does not list an admission fee, prices or payment methods. The Town's general contact line is 905-845-6601, and more information is on the Seniors Services page at oakville.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Get ready for the holidays at Oakville's Seniors Services annual bazaars and craft sale",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/get-ready-for-the-holidays-at-oakville%E2%80%99s-seniors-services-annual-bazaars-and-craft-sale/",
+      "published": "2026-10-23",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

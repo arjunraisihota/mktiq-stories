@@ -1,0 +1,139 @@
+{
+  "slug": "burlington-nelson-quarry-legal-challenge",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "records": {
+    "development": [
+      "burlington-nelson-quarry-extension"
+    ]
+  },
+  "headline": "Burlington moves to challenge the Nelson Quarry expansion approval at the Tribunal and in court",
+  "dek": "The Ontario Land Tribunal approved Nelson Aggregate Co.'s expansion at Mount Nemo on August 18. On September 15 the City said it would request a review of that decision and apply for judicial review at the Divisional Court before the September 17 deadline.",
+  "summary": "City seeks Tribunal review and judicial review of the Mount Nemo quarry approval.",
+  "tldr": [
+    "The Ontario Land Tribunal released its decision allowing Nelson Aggregate Co.'s quarry expansion appeals on August 18, 2026.",
+    "The City said on September 15 it would request a review by the Tribunal and apply for judicial review at the Divisional Court before the September 17 deadline.",
+    "The City lists the expansion as approved and says it will not comment on its legal arguments."
+  ],
+  "whyItMatters": "The expansion would extend quarrying at Mount Nemo onto a golf course and farm and residential land, and these two proceedings are the remaining legal routes the City says are available to contest it.",
+  "publishedAt": "2026-10-08",
+  "eventDate": "2026-09-15",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "status": "approved",
+  "statusAsOf": "2026-10-08",
+  "seoTitle": "Burlington seeks review of Nelson Quarry approval",
+  "seoDescription": "The OLT approved Nelson Aggregate's Mount Nemo quarry expansion on Aug. 18, 2026. Burlington said it would seek a Tribunal review and judicial review in court.",
+  "keyDates": [
+    {
+      "date": "2026-08-18",
+      "precision": "day",
+      "label": "Ontario Land Tribunal decision",
+      "detail": "The Tribunal allowed Nelson Aggregate Co.'s appeals for the quarry expansion.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-09-17",
+      "precision": "day",
+      "label": "Deadline to seek review",
+      "detail": "Last day to request a Tribunal review or apply for judicial review.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "The Ontario Land Tribunal ruled for Nelson Aggregate Co. on August 18, 2026, allowing the company's appeals over its proposed expansion of the existing quarry at Mount Nemo in Ward 3. The City's project page now lists the application's status as approved."
+    },
+    {
+      "kind": "p",
+      "text": "On September 15, the City announced that it would file a request for review of the decision and an application for judicial review with the Divisional Court, both before the September 17, 2026 deadline. The City says its legal counsel identified issues with the decision that warrant further consideration, and that it is pursuing both processes to keep its legal options open within the required timelines."
+    },
+    {
+      "kind": "section",
+      "heading": "The two routes",
+      "id": "two-routes"
+    },
+    {
+      "kind": "p",
+      "text": "According to the City, the applicable legislation gives no right of appeal from this Tribunal decision. Parties can instead ask the Tribunal's Chair to review it, and can apply to the Divisional Court for judicial review. Both must be started within 30 days of the decision, which set the September 17 deadline. Because the matters will be before the Tribunal and the Court, the City says it will not comment on its specific legal grounds."
+    },
+    {
+      "kind": "section",
+      "heading": "The proposal",
+      "id": "the-proposal"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington Nelson Quarry proposed to expand west onto lands that now hold the Burlington Springs Golf Club and south onto agricultural and residential lands. The site addresses listed by the City are 5235 Cedar Springs Road and a series of properties on No. 2 Side Road. The expansion needed approvals under the Aggregate Resources Act, the Planning Act and the Niagara Escarpment Planning and Development Act."
+    },
+    {
+      "kind": "facts",
+      "caption": "Nelson Quarry expansion at a glance",
+      "rows": [
+        {
+          "label": "Applicant",
+          "value": "Nelson Aggregate Co."
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 3"
+        },
+        {
+          "label": "City file number",
+          "value": "505-04/20"
+        },
+        {
+          "label": "Tribunal decision",
+          "value": "August 18, 2026"
+        },
+        {
+          "label": "City status",
+          "value": "Approved"
+        },
+        {
+          "label": "City's stated response (Sept. 15)",
+          "value": "Request for review and application for judicial review"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How the City could act now",
+      "id": "delegated-authority"
+    },
+    {
+      "kind": "p",
+      "text": "The City said on September 15 that Council is subject to the restricted-acts provisions of section 275 of the Municipal Act, 2001, which apply because fewer than three-quarters of current members will form the next Council. During that period Council cannot authorize an unbudgeted expenditure or incur another liability over $50,000. The City says its Commissioner of Legal and Legislative Services/City Solicitor instead exercised delegated authority, granted before the restricted period began, to commence the proceedings."
+    },
+    {
+      "kind": "note",
+      "text": "The City says it will give further updates as the legal processes proceed. As of October 8, 2026, the City had not posted an update confirming the filings or any outcome."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington taking further legal action on Nelson Quarry decision",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-taking-further-legal-action-on-nelson-quarry-decision/",
+      "published": "2026-09-15",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington Nelson Quarry Extension",
+      "url": "https://www.burlington.ca/en/news/current-development-projects/burlington-nelson-quarry-extension.aspx",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

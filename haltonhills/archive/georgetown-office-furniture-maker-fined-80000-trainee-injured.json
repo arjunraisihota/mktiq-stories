@@ -1,0 +1,110 @@
+{
+  "slug": "georgetown-office-furniture-maker-fined-80000-trainee-injured",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Georgetown office furniture maker fined $80,000 after a trainee was injured by machine blades on the first day of work",
+  "dek": "BRC Business Enterprises Ltd., which makes office furniture at 24 Armstrong Avenue in Georgetown, pleaded guilty to failing to warn a new trainee about the cutting hazard on an edge banding machine. The Province announced the $80,000 fine on May 25, 2026.",
+  "summary": "A Georgetown furniture maker was fined $80,000 after a trainee was hurt by machine blades.",
+  "tldr": [
+    "BRC Business Enterprises Ltd. of 24 Armstrong Avenue, Georgetown, was fined $80,000 plus a 25% victim fine surcharge after pleading guilty under the Occupational Health and Safety Act.",
+    "A trainee on the first day of work in July 2023 reached into an opening on an edge banding machine to clear debris and was injured by its blades; the company had not warned the trainee about the blades.",
+    "The conviction was entered on April 27, 2026 in Provincial Offences Court in Burlington; the company has since posted a cleaning procedure and trained operators."
+  ],
+  "whyItMatters": "A Georgetown employer was convicted because a new trainee was never warned about a machine's blades, which shows what Ontario's safety law expects from a worker's first day.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-05-25",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Georgetown furniture maker fined $80,000 over worker injury",
+  "seoDescription": "BRC Business Enterprises of 24 Armstrong Ave., Georgetown, was fined $80,000 after a trainee was injured by edge banding machine blades in 2023.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The conviction",
+      "id": "conviction"
+    },
+    {
+      "kind": "p",
+      "text": "BRC Business Enterprises Ltd., a company that manufactures office furniture at 24 Armstrong Avenue in Georgetown, was fined $80,000 after pleading guilty to a workplace safety offence, the Government of Ontario announced on May 25, 2026. The conviction was entered on April 27, 2026 in the Provincial Offences Court in Burlington. The court also imposed the 25 per cent victim fine surcharge required by the Provincial Offences Act, which goes to a provincial fund that assists victims of crime."
+    },
+    {
+      "kind": "p",
+      "text": "The offence was a failure to acquaint a worker with the cutting hazard associated with the maintenance and cleaning of a machine, contrary to section 25(2)(d) of the Occupational Health and Safety Act."
+    },
+    {
+      "kind": "facts",
+      "caption": "The case, per the Province's court bulletin of May 25, 2026",
+      "rows": [
+        {
+          "label": "Company",
+          "value": "BRC Business Enterprises Ltd., office furniture manufacturer"
+        },
+        {
+          "label": "Workplace",
+          "value": "24 Armstrong Avenue, Georgetown"
+        },
+        {
+          "label": "Date of offence",
+          "value": "July 25, 2023"
+        },
+        {
+          "label": "Date of conviction",
+          "value": "April 27, 2026, on a guilty plea"
+        },
+        {
+          "label": "Court",
+          "value": "Provincial Offences Court, Burlington"
+        },
+        {
+          "label": "Penalty",
+          "value": "$80,000 fine plus a 25% victim fine surcharge"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "According to the bulletin, a worker started with the company on July 25, 2023 as a trainee operator, with a three-week training period. After an onboarding session and a plant tour, the trainee began helping two other workers on an edge banding machine, which puts a finished edge on boards that become desks and tables. When a board is in the machine, its internal parts are blocked off; when none is present, an opening beside the conveyor gives access to the blades that cut and trim the board edges."
+    },
+    {
+      "kind": "p",
+      "text": "The trainee saw one of the other workers reach into the slot several times and believed it was to clear debris. Without being told to, the trainee reached in to help and was injured by the blades. A Ministry of Labour, Immigration, Training and Skills Development investigation found that warning labels were posted above the slot and a guard was in place, and that the trainee had been warned about the conveyor belt and the machine's heaters, but not about the blades. The other workers expected the trainee only to watch."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The case is closed with the conviction and fine. After the incident the ministry ordered better instruction, supervision and safe procedures for cleaning and lockout, and the bulletin says the company complied by writing a procedure, posting it on the machine and training operators on it."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Workplace Injury Results in $80,000 Fine for Manufacturing Company",
+      "url": "https://news.ontario.ca/en/bulletin/1007498/workplace-injury-results-in-80000-fine-for-manufacturing-company",
+      "published": "2026-05-25",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+      "url": "https://www.ontario.ca/laws/statute/90o01",
+      "retrieved": "2026-11-11"
+    }
+  ]
+}

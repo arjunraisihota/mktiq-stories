@@ -1,0 +1,112 @@
+{
+  "slug": "hamilton-woodward-wastewater-plant-suspended-solids-limit-red-hill-creek-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Hamilton's Woodward wastewater plant was over its suspended-solids limit for Red Hill Creek from December 2025 into spring 2026",
+  "dek": "The City told Council in July 2026 that the Woodward wastewater plant had exceeded its monthly limit for suspended solids in its discharge to Red Hill Creek every month from December 2025 to May 2026. It expects compliance by the end of 2026.",
+  "summary": "Woodward wastewater plant ran over its solids limit from December 2025 into spring.",
+  "tldr": [
+    "The plant's limit is a monthly average of 10 milligrams per litre of total suspended solids; it measured from 10.22 in December 2025 to 13.82 in March 2026.",
+    "Staff blame early degradation of the tertiary filters' media, made worse by cold weather; new media began going in in May 2026.",
+    "The City has asked the Province about relief from the limit while a permanent fix is found, and expects compliance by the end of 2026."
+  ],
+  "whyItMatters": "The limit governs the treated wastewater the plant releases into Red Hill Creek, and fixing the problem may add costs to the 2027 operating budget.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-07-13",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Woodward wastewater plant over its solids limit in 2025-26",
+  "seoDescription": "Record of the City's July 2026 report that Hamilton's Woodward wastewater plant has exceeded its suspended-solids limit since December 2025, and the fix.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City reported",
+      "id": "reported"
+    },
+    {
+      "kind": "p",
+      "text": "In a communication update to Council dated July 13, 2026, Hamilton Water reported that the Woodward Avenue Wastewater Treatment Plant had been out of compliance since December 2025 with the limit on total suspended solids (TSS), the fine particles left in treated wastewater, for its discharges to Red Hill Creek. The limit is set in the plant's Environmental Compliance Approval from the Province."
+    },
+    {
+      "kind": "p",
+      "text": "The plant's new tertiary treatment facility, commissioned between late October 2022 and fall 2024, brought tighter limits: the monthly average for TSS dropped from 25 to 10 milligrams per litre, and an annual limit of 6 milligrams per litre was added. Staff said the filters performed well for their first three years, but in 2025 they saw the filter media degrading faster than expected and solids building up across the plant's processes. When temperatures fell in December 2025, the plant could not meet the 10-milligram limit, and it stayed above the limit through the winter and into spring."
+    },
+    {
+      "kind": "facts",
+      "caption": "Monthly total suspended solids in final effluent, mg/L (limit 10), from the City's Table 1",
+      "rows": [
+        {
+          "label": "April to November 2025",
+          "value": "Between 5.04 and 7.00 each month"
+        },
+        {
+          "label": "December 2025",
+          "value": "10.22"
+        },
+        {
+          "label": "January 2026",
+          "value": "11.97"
+        },
+        {
+          "label": "February 2026",
+          "value": "12.01"
+        },
+        {
+          "label": "March 2026",
+          "value": "13.82"
+        },
+        {
+          "label": "April 2026",
+          "value": "11.30"
+        },
+        {
+          "label": "May 2026",
+          "value": "11.26"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it happened and the fix",
+      "id": "fix"
+    },
+    {
+      "kind": "p",
+      "text": "Staff said the root cause was still uncertain, but that one contributing factor is apparent: the filters capture small particles that are then recirculated to the start of the treatment process, building up solids in the plant, which in turn wears out the filter media faster. Hamilton Water bought new filter media, and installation began in May 2026. Because the plant has to keep running, staff said, the work is complex and would take several months, with effluent quality expected to improve as each filter returns to service."
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Water is also working with the tertiary facility's original design consultant and the filter supplier on short- and long-term solutions for the recycled solids. Short-term options under review include adding chemicals at points in the process to help solids settle; staff said the cost of any short-term measures would go into the 2027 operating budget submission."
+    },
+    {
+      "kind": "section",
+      "heading": "The Province, and where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "Staff met the Ministry of the Environment, Conservation and Parks on March 4, 2026 to explain the problem and the first short-term measures, and planned a follow-up in the third quarter of 2026 to present preliminary findings and to explore some form of relief from the TSS limit until a permanent solution is in place. The update said compliance with the effluent limits is expected by the end of 2026. As of November 11, 2026, HamiltonIQ found no later public update from the City on the plant's compliance, the outcome of the ministry meeting or the filter replacement."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Communication Update: Woodward Wastewater Treatment Plant - Effluent Compliance (HW2604)",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-07/Comm-update-WWTP-Effluent-Compliance-%28HW2604%29.pdf",
+      "published": "2026-07-13",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-woodward-primary-clarifiers-contract",
+    "hamilton-2026-water-rate-budget-7-32-per-cent-increase"
+  ]
+}

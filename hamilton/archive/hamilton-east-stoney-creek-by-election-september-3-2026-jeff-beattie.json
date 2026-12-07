@@ -1,0 +1,138 @@
+{
+  "slug": "hamilton-east-stoney-creek-by-election-september-3-2026-jeff-beattie",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Jeff Beattie won the Hamilton East–Stoney Creek provincial by-election on September 3, 2026 by 1,614 votes",
+  "dek": "Elections Ontario's official tabulation of the September 3, 2026 by-election in Hamilton East–Stoney Creek gave Jeff Beattie 10,500 votes to Monique Taylor's 8,886 and Heino Doessing's 6,334, out of 27,011 ballots marked for a candidate.",
+  "summary": "Jeff Beattie won the Hamilton East–Stoney Creek seat at Queen's Park in September.",
+  "tldr": [
+    "The Province issued the writ on August 5, 2026, and voting day was September 3.",
+    "Jeff Beattie received 10,500 votes, Monique Taylor 8,886 and Heino Doessing 6,334; three other candidates shared 1,291.",
+    "The official tabulation was printed on September 5, and an October 30 provincial release identifies Beattie as the MPP for Hamilton East–Stoney Creek."
+  ],
+  "whyItMatters": "Residents of Hamilton East–Stoney Creek chose who represents them at Queen's Park for the rest of the provincial term.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-09-03",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Hamilton East–Stoney Creek by-election: official results",
+  "seoDescription": "Record of the September 3, 2026 provincial by-election in Hamilton East–Stoney Creek: Jeff Beattie won with 10,500 votes in Elections Ontario's official count.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "How the by-election was called",
+      "id": "called"
+    },
+    {
+      "kind": "p",
+      "text": "On August 5, 2026, the Province announced that a writ had been issued for by-elections in three provincial electoral districts: Scarborough Southwest, York—Simcoe and Hamilton East—Stoney Creek. Ontario's Election Act requires a by-election to be called on a Wednesday and held on the fifth Thursday after the writ is issued, which set voting day at September 3, 2026. The Province's release did not give the reason for the vacancy in the Hamilton riding."
+    },
+    {
+      "kind": "section",
+      "heading": "The result",
+      "id": "result"
+    },
+    {
+      "kind": "p",
+      "text": "Elections Ontario's official tabulation report for electoral district 037, Hamilton East—Stoney Creek, printed on September 5, 2026, shows Jeff Beattie with the most votes. His margin over the second-place candidate, Monique Taylor, was 1,614 votes. Six candidates were on the ballot. The tabulation report records votes for each candidate by poll, including advance polls, but does not list candidates' party affiliations."
+    },
+    {
+      "kind": "facts",
+      "caption": "Official tabulation, Hamilton East—Stoney Creek (037)",
+      "rows": [
+        {
+          "label": "Jeff Beattie",
+          "value": "10,500"
+        },
+        {
+          "label": "Monique Taylor",
+          "value": "8,886"
+        },
+        {
+          "label": "Heino Doessing",
+          "value": "6,334"
+        },
+        {
+          "label": "Pascale Marchand",
+          "value": "719"
+        },
+        {
+          "label": "Wieslawa Derlatka",
+          "value": "318"
+        },
+        {
+          "label": "Heather Curnew",
+          "value": "254"
+        },
+        {
+          "label": "Ballots marked for a candidate",
+          "value": "27,011"
+        },
+        {
+          "label": "Rejected / unmarked / declined",
+          "value": "86 / 43 / 15"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Beattie took about 39 per cent of the ballots marked for a candidate, Taylor about 33 per cent and Doessing about 23 per cent; the other three candidates together received under 5 per cent. The report does not give the number of eligible electors, so turnout cannot be calculated from it."
+    },
+    {
+      "kind": "section",
+      "heading": "What the official count means",
+      "id": "official"
+    },
+    {
+      "kind": "p",
+      "text": "Elections Ontario explains that unofficial results are posted on election night as returning officers report them, and that the returning officer then conducts the official tabulation a few days later. Once the Chief Electoral Officer receives that report, the results are declared official and a Return of Members notice naming the elected member is published in the Ontario Gazette. A judicial recount can happen only on an application to a judge of the Ontario Court of Justice, under sections 69 to 79 of the Election Act."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "When HamiltonIQ checked on November 10, 2026, Elections Ontario's results page carried the official tabulation for the riding, and the Province's October 30, 2026 release on the new Highway 5 and 6 interchange in Waterdown quoted Jeff Beattie as the MPP for Hamilton East–Stoney Creek. HamiltonIQ found no published recount. The seat is a provincial one at Queen's Park and is separate from the City council elected in the October 26 municipal election."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Provincial By-elections Called in Scarborough Southwest, York—Simcoe and Hamilton East—Stoney Creek",
+      "url": "https://news.ontario.ca/en/release/1007831/provincial-by-elections-called-in-scarborough-southwest-york-simcoe-and-hamilton-east-stoney-creek",
+      "published": "2026-08-05",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "Elections Ontario",
+      "title": "Vote Totals Report from Official Tabulation - Hamilton East—Stoney Creek 037",
+      "url": "https://www.elections.on.ca/content/dam/NGW/sitecontent/2026/results/Vote%20Totals%20Report%20from%20Official%20Tabulation%20-%20Hamilton%20East%E2%80%94Stoney%20Creek%20037.pdf",
+      "published": "2026-09-05",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "Elections Ontario",
+      "title": "Election results",
+      "url": "https://www.elections.on.ca/en/resource-centre/elections-results.html",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Starting Construction on New Interchange in Waterdown",
+      "url": "https://news.ontario.ca/en/release/1008227/ontario-starting-construction-on-new-interchange-in-waterdown",
+      "published": "2026-10-30",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-highway-5-6-interchange-waterdown-construction-starts",
+    "hamilton-2026-election-results-keanin-loomis-mayor"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "milton-derry-bronte-grocery-store-application",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "A grocery store, gym and new shops are proposed at Milton's Derry Road and Bronte Street corner",
+  "dek": "A rezoning application for 6901-6951 Derry Road, at the northwest corner of Derry Road and Bronte Street South in Milton, proposes a two-storey building with a grocery store and fitness centre and a one-storey retail building on the west side of the site.",
+  "summary": "Grocery store, fitness centre and retail building proposed at Derry Road and Bronte Street South.",
+  "tldr": [
+    "The application proposes two new buildings on the west side of 6901-6951 Derry Road, at the northwest corner of Derry and Bronte.",
+    "Building F, about 7,223 m² over two storeys, would hold a grocery store and a fitness centre; Building A, about 826 m², would hold shops.",
+    "No decision has been made, and the Town will give notice of a statutory public meeting later."
+  ],
+  "whyItMatters": "A new grocery store and fitness centre at Derry Road and Bronte Street South would add everyday shopping and services in Ward 1, and residents will have a chance to speak at a statutory public meeting before Council decides.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-07-10",
+  "author": "MiltonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Grocery store and gym proposed at Derry Rd and Bronte St",
+  "seoDescription": "A Milton rezoning application for 6901-6951 Derry Road proposes a grocery store, fitness centre and retail building at Derry Road and Bronte Street South.",
+  "status": "under-review",
+  "statusAsOf": "2026-10-09",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is proposed",
+      "id": "proposed"
+    },
+    {
+      "kind": "p",
+      "text": "FCHT Holdings (Ontario) Corp has applied to the Town of Milton for a zoning by-law amendment (Town file Z-07/26) for 6901-6951 Derry Road, at the northwest corner of Derry Road West and Bronte Street South. The proposal would add two buildings on the west side of the site, with surface parking, and realign the drive-through lane of the existing Tim Hortons restaurant on the property."
+    },
+    {
+      "kind": "facts",
+      "caption": "6901-6951 Derry Road, from the Town of Milton's notice",
+      "rows": [
+        {
+          "label": "Building F",
+          "value": "Two storeys, multi-tenant: grocery (food) store and fitness centre; about 7,223.40 m² gross floor area"
+        },
+        {
+          "label": "Building A",
+          "value": "One storey, multi-tenant retail stores; about 826.17 m² gross floor area"
+        },
+        {
+          "label": "Also proposed",
+          "value": "Surface parking; realigned drive-through lane for the existing restaurant"
+        },
+        {
+          "label": "Application",
+          "value": "Zoning By-law Amendment, file Z-07/26"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 1"
+        },
+        {
+          "label": "Notice date",
+          "value": "July 10, 2026"
+        },
+        {
+          "label": "Decision",
+          "value": "None made"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Supporting studies",
+      "id": "studies"
+    },
+    {
+      "kind": "p",
+      "text": "The applicant submitted a planning justification report, architectural plans and elevations, a site plan and landscape plan, a functional servicing report, a groundwater monitoring report, a traffic impact study, a noise and vibration study, an environmental site assessment and record of site condition, a retail impact study, arborist and tree protection reports, a topographic survey and a draft zoning by-law."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The application has been circulated to Town departments and agencies for technical review, and the Town says no decision has been made. As of October 9, the Town's Ward 1 Development Applications page said notice of the statutory public meeting would be given at a later date. At that meeting, members of the public can make a verbal presentation or written submission. Questions and written comments can be sent now to the Town's Development Services Department."
+    },
+    {
+      "kind": "note",
+      "text": "The Town's notice does not name the proposed grocery or fitness tenants."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Notice of Complete Application: 6901-6951 Derry Rd.",
+      "url": "https://www.milton.ca/news/posts/notice-of-complete-application-6901-6951-derry-rd/",
+      "published": "2026-07-10",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Ward 1 Development Applications",
+      "url": "https://www.milton.ca/business-development/planning-and-development/development-applications/ward-1-development-applications/",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "burlington-significant-tree-maintenance-rebate-permanent-50000-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Burlington made its rebate for maintaining large private trees permanent in April 2026 and doubled the budget to $50,000",
+  "dek": "The program pays half the cost of approved care for a tree at least 75 cm across, up to $1,000 per property. Council made the 2025 pilot permanent on April 21, 2026; this year's applications are now closed.",
+  "summary": "Burlington's big-tree care rebate is permanent, with $50,000 a year.",
+  "tldr": [
+    "On April 21, 2026, Council made the Significant Tree Maintenance Rebate permanent and doubled its annual funding from $25,000 to $50,000.",
+    "It covers 50 per cent of approved maintenance on one tree of 75 cm or more in diameter per property, up to $1,000, inside the urban boundary.",
+    "The City's program page, checked November 11, 2026, says applications are closed; first-time applicants get preference."
+  ],
+  "whyItMatters": "Owners of large trees in Burlington's urban area can get up to $1,000 toward caring for one, and the help is now a permanent program rather than a one-year trial.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-04-21",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington tree rebate: $1,000 for big trees, now permanent",
+  "seoDescription": "Burlington's Significant Tree Maintenance Rebate became permanent in April 2026 with $50,000 a year: 50% of care costs, up to $1,000, for trees 75 cm or wider.",
+  "relatedStories": [
+    "burlington-spencer-smith-park-cherry-tree-pathway-2026"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "From pilot to permanent",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On April 21, 2026, Burlington City Council approved expanding the Significant Tree Maintenance Rebate and making it a permanent program. The rebate began as a pilot announced on March 10, 2025, with a $25,000 budget and applications taken from March 31 to April 25, 2025 on a first-come, first-served basis. The City said a post-pilot survey in fall 2025 showed strong support. The permanent program has $50,000 a year, double the pilot, paid from the Tree Establishment and Enhancement Reserve Fund."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the goal is to encourage owners to maintain mature trees instead of removing them, supporting its target of 35 per cent tree canopy cover by 2060. A significant tree, under Burlington's private tree by-law, is one 75 centimetres or more in diameter, about 2.5 feet."
+    },
+    {
+      "kind": "facts",
+      "caption": "The rebate, from the City's April 22, 2026 announcement and program page",
+      "rows": [
+        {
+          "label": "Rebate",
+          "value": "50 per cent of the pre-tax cost of approved work, up to $1,000 per tree per property"
+        },
+        {
+          "label": "Eligible trees",
+          "value": "One significant tree (75 cm diameter or more) per residential property; a shared boundary tree needs both owners' consent"
+        },
+        {
+          "label": "Where",
+          "value": "Residential properties inside the urban boundary, where the private tree by-law applies"
+        },
+        {
+          "label": "Annual budget",
+          "value": "$50,000, up from $25,000 in the 2025 pilot"
+        },
+        {
+          "label": "Priority",
+          "value": "Applicants who have not received a significant tree rebate before"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What work qualifies",
+      "id": "work"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Crown reduction or retrenchment, removing deadwood and pruning for clearance.",
+        "Installing cables or braces to support the tree.",
+        "Soil and root treatments: deep-root fertilizing, vertical mulching, radial trenching and compost tea.",
+        "A Level 3 risk assessment, such as resistance drilling, sonic tomography or a pull test."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The work must be planned, not already done, and approved by the City before it starts, and the City advises owners to get a qualified tree professional's assessment first. Topping and pollarding do not qualify. A property can collect the rebate once per program year."
+    },
+    {
+      "kind": "section",
+      "heading": "Where things stand on November 11, 2026",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The program page, read on November 11, 2026, says applications for this round are closed and that successful applicants have been emailed instructions and deadlines for their payment requests. It does not give dates for the next intake; the City points residents to its forestry newsletter at getinvolvedburlington.ca/forestry for updates."
+    },
+    {
+      "kind": "note",
+      "text": "From the City of Burlington's announcements of March 10, 2025 and April 22, 2026 and its Significant Tree Maintenance Rebate Program page, all read on November 11, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "City expands and permanently adopts Significant Tree Maintenance Rebate Program",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-expands-and-permanently-adopts-significant-tree-maintenance-rebate-program/",
+      "published": "2026-04-22",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Significant Tree Maintenance Rebate Program",
+      "url": "https://www.burlington.ca/home-property-and-environment/forestry/forest-protection-and-tree-permits/significant-tree-maintenance-rebate-program/",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington launches Significant Tree Maintenance Rebate pilot to preserve trees",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-launches-significant-tree-maintenance-rebate-pilot-to-preserve-trees/",
+      "published": "2025-03-10",
+      "retrieved": "2026-11-11"
+    }
+  ]
+}

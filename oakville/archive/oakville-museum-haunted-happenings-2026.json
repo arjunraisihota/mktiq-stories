@@ -1,0 +1,128 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-10"
+  },
+  "slug": "oakville-museum-haunted-happenings-2026",
+  "headline": "Haunted Happenings at the Oakville Museum: free Halloween tours, candlelight evenings and a Pumpkin Parade",
+  "dek": "Through October the Oakville Museum at Erchless Estate is running Halloween-themed tours, from free afternoon visits to ticketed candlelight tours and a family day on October 24, ending with a free Pumpkin Parade on November 1.",
+  "summary": "The Oakville Museum's Halloween season: free tours, candlelight evenings, an October 24 family day.",
+  "tldr": [
+    "Free Halloween-themed guided tours run Tuesday to Sunday, 1 to 4 p.m., until October 31 at Erchless Estate, 8 Navy Street.",
+    "Candlelight tours on October 16, 17, 29 and 30 cost $7.31 plus tax; the October 24 family day costs $15 plus tax. Both need pre-registration.",
+    "The free Pumpkin Parade is on Sunday, November 1, from 5 to 7 p.m.: bring a carved pumpkin."
+  ],
+  "whyItMatters": "Two of the four Haunted Happenings events are free, while the candlelight tours and the October 24 family day run in set sessions that must be booked ahead.",
+  "publishedAt": "2026-10-10",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Museum Haunted Happenings 2026: dates, tickets",
+  "seoDescription": "Halloween at the Oakville Museum: free tours to October 31, candlelight tours, an October 24 family day and the November 1 Pumpkin Parade.",
+  "keyDates": [
+    {
+      "date": "2026-10-24",
+      "precision": "day",
+      "label": "Haunted Happenings: Tricks, Treats and Traditions family day",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "label": "One Last Glow: Pumpkin Parade at the Oakville Museum",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what-is-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville's museum is marking the season with Haunted Happenings, a series of Halloween events at Erchless Estate, the museum's home at 8 Navy Street. The Town announced the program on October 7. Museum guides cover where Halloween customs came from, including Victorian mourning traditions, fortune-telling, witches, jack-o'-lanterns and old superstitions."
+    },
+    {
+      "kind": "facts",
+      "caption": "Haunted Happenings 2026, as published by the Town of Oakville",
+      "rows": [
+        {
+          "label": "Guided tours",
+          "value": "October 6 to 31, Tuesday to Sunday, 1 to 4 p.m. — all ages, free"
+        },
+        {
+          "label": "Candlelight Tour",
+          "value": "October 16, 17, 29 and 30, 7 to 7:30 p.m. and 8 to 8:30 p.m. — ages 7 and up, $7.31 plus tax per person, pre-registration required"
+        },
+        {
+          "label": "Tricks, Treats and Traditions",
+          "value": "Saturday, October 24, sessions at 10 a.m., 12:15 p.m., 2:30 p.m. and 5 p.m. — all ages, $15 plus tax per person, pre-registration required"
+        },
+        {
+          "label": "One Last Glow: Pumpkin Parade",
+          "value": "Sunday, November 1, 5 to 7 p.m. — all ages, free"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The events",
+      "id": "the-events"
+    },
+    {
+      "kind": "p",
+      "text": "The regular afternoon guided tours take a Halloween theme for the whole of October and are free. The candlelight tour is an after-hours visit to the house with Victorian traditions, folklore and a themed scavenger hunt; visitors who solve the final riddle take home a Halloween treat, and the Town promises no jump scares."
+    },
+    {
+      "kind": "p",
+      "text": "Tricks, Treats and Traditions on October 24 turns the whole museum into a family Halloween event. Children follow a passport through activities, crafts, outdoor games, classic film shorts and a gingerbread cottage with a friendly witch. The museum's program page lists four sessions, each capped at 50 people. Costumes are encouraged."
+    },
+    {
+      "kind": "p",
+      "text": "The season closes with the annual Pumpkin Parade on the evening of November 1, when carved pumpkins light up the museum grounds. Visitors are invited to bring their own carved pumpkin, and costumes are encouraged."
+    },
+    {
+      "kind": "section",
+      "heading": "How to book",
+      "id": "how-to-book"
+    },
+    {
+      "kind": "p",
+      "text": "The candlelight tours and the October 24 family day must be booked in advance through the ticket links on the Town's news release and the Oakville Museum's Programs and Events page. The afternoon tours and the Pumpkin Parade are free and the Town lists no registration for them. The museum can be reached at 905-338-4400."
+    },
+    {
+      "kind": "note",
+      "text": "Dates, times and prices are as published by the Town of Oakville on October 7, 2026 and on the Oakville Museum's Programs and Events page, read on October 10, 2026."
+    }
+  ],
+  "notDevelopments": [
+    "8-navy-st"
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Haunted Happenings at the Oakville Museum",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/haunted-happenings-at-the-oakville-museum/",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Museum Programs and Events",
+      "url": "https://www.oakville.ca/parks-recreation-culture/arts-culture/oakville-museum/programs-events/",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Museum",
+      "url": "https://www.oakville.ca/parks-recreation-culture/arts-culture/oakville-museum/",
+      "retrieved": "2026-10-10"
+    }
+  ],
+  "relatedStories": [
+    "oakville-santa-claus-parade-2026"
+  ]
+}

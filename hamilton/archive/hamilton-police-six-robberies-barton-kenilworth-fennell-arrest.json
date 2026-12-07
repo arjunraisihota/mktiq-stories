@@ -1,0 +1,103 @@
+{
+  "slug": "hamilton-police-six-robberies-barton-kenilworth-fennell-arrest",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-09"
+  },
+  "headline": "Hamilton police charge a man in six lower-city robberies on Barton, Kenilworth and Fennell",
+  "dek": "A 38-year-old man has been charged after a Hamilton Police BEAR Unit investigation into six robberies in September and October, four in the Barton Street and Kenilworth Avenue area and two on Fennell Avenue. The charges have not been proven in court.",
+  "summary": "Police charge a 38-year-old man after six robberies on Barton, Kenilworth and Fennell.",
+  "tldr": [
+    "Hamilton Police say a BEAR Unit investigation links six robberies in September and October 2026 to one accused.",
+    "Four happened in the Barton Street and Kenilworth Avenue area and two on Fennell Avenue; in three, the suspect referred to or showed what was described as a black handgun, though no firearm was found.",
+    "A 38-year-old man was arrested November 6 and charged; he was held for a bail hearing. The charges have not been proven in court."
+  ],
+  "whyItMatters": "The robberies struck commercial areas of the lower city over several weeks, and police say they are now before the courts following an arrest.",
+  "publishedAt": "2026-11-09",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Man charged in six Hamilton lower-city robberies",
+  "seoDescription": "Hamilton Police charged a 38-year-old man after a BEAR Unit investigation into six robberies on Barton, Kenilworth and Fennell in September and October 2026.",
+  "keyDates": [
+    {
+      "date": "2026-11-06",
+      "precision": "day",
+      "label": "Arrest made near Centre Mall, approximately 12:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What police reported",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Police announced on November 9, 2026, that a 38-year-old man has been charged following a BEAR Unit investigation into a series of six robberies committed in September and October 2026. Police say they were able to link the robberies through the investigation."
+    },
+    {
+      "kind": "p",
+      "text": "According to the Service, four of the robberies happened in the area of Barton Street and Kenilworth Avenue, on September 6, 17, 18 and 25. The other two happened on Fennell Avenue on October 10, at approximately 8:20 p.m. and 8:50 p.m. In three of the robberies, police say the suspect referred to or showed part of what was described as a black handgun; no firearm or imitation firearm was recovered."
+    },
+    {
+      "kind": "section",
+      "heading": "The arrest and charges",
+      "id": "charges"
+    },
+    {
+      "kind": "p",
+      "text": "Police say the man was arrested at a residence near Centre Mall at approximately 12:30 a.m. on November 6, 2026. He was held for a bail hearing."
+    },
+    {
+      "kind": "facts",
+      "caption": "Charges laid, per Hamilton Police Service",
+      "rows": [
+        {
+          "label": "Robbery",
+          "value": "6 counts"
+        },
+        {
+          "label": "Disguise with intent",
+          "value": "4 counts"
+        },
+        {
+          "label": "Use of an imitation firearm",
+          "value": "3 counts"
+        },
+        {
+          "label": "Fail to comply with probation",
+          "value": "9 counts"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "An accused person is presumed innocent, and the charges described here are allegations that have not been proven in court. This report does not name the accused."
+    },
+    {
+      "kind": "section",
+      "heading": "How to contact police",
+      "id": "contact"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone with information is asked to contact Detective Constable Victoria Przerwa at 905-546-3880, or Staff Sergeant David Brewster at 905-546-2991."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Police Service",
+      "title": "Hamilton Police Charge Man in Six Robberies",
+      "url": "https://hamiltonpolice.on.ca/news/hamilton-police-charge-man-in-six-robberies/",
+      "published": "2026-11-09",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-police-commercial-break-enter-bear-unit-arrests-november-2026"
+  ]
+}

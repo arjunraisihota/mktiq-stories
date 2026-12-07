@@ -1,0 +1,203 @@
+{
+  "slug": "milton-2026-election-poll-by-poll-results-voting-places",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-30"
+  },
+  "headline": "Milton's 2026 poll-by-poll results break down every race by voting place",
+  "dek": "The Town of Milton's poll-by-poll file breaks down every race by voting place: 25 Election Day voting places, six retirement and long-term care residences, the hospital, five advance polls and mail. About a third of mayoral votes came from advance polls.",
+  "summary": "The Town's poll-by-poll file breaks down every 2026 race by voting place; 34.6% of mayoral votes came from advance polls.",
+  "tldr": [
+    "The Town links a poll-by-poll results file from its 2026 Official Election Results page, covering the Mayor, Council and school board trustee races.",
+    "For Mayor, 28,821 votes were cast at the 25 Election Day voting places, 188 at six retirement and long-term care residences and the hospital, 15,513 at advance polls, 303 by mail.",
+    "MiltonIQ checked the file against the results the Town Clerk certified on October 28: every candidate's total matches."
+  ],
+  "whyItMatters": "The file is the most detailed public record of the October 26 vote, showing how many votes each candidate received at each voting place, at advance polls and by mail.",
+  "publishedAt": "2026-10-30",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "milton-2026-election-results-george-minakakis-mayor",
+    "milton-2026-election-day-polling-places-by-ward",
+    "milton-council-inaugural-meeting-november-16-firstontario-arts-centre"
+  ],
+  "seoTitle": "Milton 2026 election poll-by-poll results by voting place",
+  "seoDescription": "Milton's 2026 poll-by-poll results: votes for Mayor, Council and trustees at each voting place, advance poll and by mail, in the Town's file.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town published",
+      "id": "file"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton's 2026 Official Election Results page, where the Town says the Town Clerk certified the October 26 results on October 28, links to the 2026 poll-by-poll election results. The 10-page file, headed \"Town of Milton Results Per Poll\", gives the votes each candidate received in every race at each voting place. Its printed timestamp is election night, October 26 at 10:06 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "Each race has a row for every voting place that served it, one for each of the five advance polls, one for vote by mail and a total. The mayoral race, which covers the whole town, has 32 voting places. Twenty-five are the Election Day voting places the Town listed in its October 19 notice, in schools, community centres and other public buildings: seven in Ward 1 and six in each of Wards 2 to 4. The other seven are six retirement and long-term care residences and Milton District Hospital, which the file lists without a ward; neither the file nor the notice gives a date for the votes taken there. The five advance polls were at Sherwood Community Centre, the Nassagaweya Tennis Centre and Community Hall, Milton Leisure Centre, Beaty Branch Library and Milton Sports Center."
+    },
+    {
+      "kind": "section",
+      "heading": "The mayoral race, by how people voted",
+      "id": "mayor-method"
+    },
+    {
+      "kind": "facts",
+      "caption": "Votes for Mayor by voting method (MiltonIQ's sums of the rows in the Town's poll-by-poll file)",
+      "rows": [
+        {
+          "label": "Election Day voting places (25)",
+          "value": "28,821 votes, 64.3%"
+        },
+        {
+          "label": "Retirement and long-term care residences (6) and Milton District Hospital",
+          "value": "188 votes, 0.4%"
+        },
+        {
+          "label": "Advance polls (5)",
+          "value": "15,513 votes, 34.6%"
+        },
+        {
+          "label": "Vote by mail",
+          "value": "303 votes, 0.7%"
+        },
+        {
+          "label": "Total",
+          "value": "44,825 votes"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Each mayoral candidate's votes at the 32 voting places (the 25 Election Day voting places, the six residences and the hospital), at the five advance polls and by mail, in the alphabetical order the file uses, with the certified total in brackets:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Maliha K. Ahmed: 317 at the 32 voting places, 219 at advance polls, 0 by mail (536)",
+        "Nadeem Akbar: 1,387 at the 32 voting places, 757 at advance polls, 16 by mail (2,160)",
+        "Abdulkareem Akbik: 42 at the 32 voting places, 30 at advance polls, 0 by mail (72)",
+        "Sameera Ali: 2,366 at the 32 voting places, 1,131 at advance polls, 43 by mail (3,540)",
+        "Chéz Amun: 103 at the 32 voting places, 31 at advance polls, 1 by mail (135)",
+        "Zainab Azim: 4,422 at the 32 voting places, 1,748 at advance polls, 33 by mail (6,203)",
+        "Arjun Joshi: 220 at the 32 voting places, 122 at advance polls, 2 by mail (344)",
+        "Asif Khan: 126 at the 32 voting places, 47 at advance polls, 2 by mail (175)",
+        "Gord Krantz: 7,631 at the 32 voting places, 3,680 at advance polls, 87 by mail (11,398)",
+        "George Minakakis: 12,395 at the 32 voting places, 7,748 at advance polls, 119 by mail (20,262)"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where the votes for Mayor were cast",
+      "id": "mayor-places"
+    },
+    {
+      "kind": "facts",
+      "caption": "Votes for Mayor at the 32 voting places, by ward (MiltonIQ's sums of the Town's rows)",
+      "rows": [
+        {
+          "label": "Ward 1 (7 Election Day voting places, 2 residences)",
+          "value": "6,454 votes"
+        },
+        {
+          "label": "Ward 2 (6 Election Day voting places, 1 residence)",
+          "value": "8,140 votes"
+        },
+        {
+          "label": "Ward 3 (6 Election Day voting places)",
+          "value": "7,480 votes"
+        },
+        {
+          "label": "Ward 4 (6 Election Day voting places, 3 residences)",
+          "value": "6,926 votes"
+        },
+        {
+          "label": "Milton District Hospital",
+          "value": "9 votes"
+        }
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Votes for Mayor at the five advance polls (Town of Milton poll-by-poll file)",
+      "rows": [
+        {
+          "label": "Sherwood Community Centre",
+          "value": "3,271 votes"
+        },
+        {
+          "label": "Nassagaweya Tennis Centre and Community Hall",
+          "value": "895 votes"
+        },
+        {
+          "label": "Milton Leisure Centre",
+          "value": "3,441 votes"
+        },
+        {
+          "label": "Beaty Branch Library",
+          "value": "3,170 votes"
+        },
+        {
+          "label": "Milton Sports Center",
+          "value": "4,736 votes"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Election Day voting place with the most votes for Mayor was Milton Leisure Centre in Ward 2, with 2,465. The file's rows for the advance polls and vote by mail are not broken down by ward in the mayoral race, so the ward figures above leave out advance polls and vote by mail."
+    },
+    {
+      "kind": "section",
+      "heading": "Council and trustee races",
+      "id": "ward-races"
+    },
+    {
+      "kind": "p",
+      "text": "Each Council race in the file has rows for that ward's Election Day voting places and any residences in the ward, the hospital, the five advance polls and vote by mail. By MiltonIQ's sums, advance polls accounted for between 32.8 and 37.9 per cent of the votes in each of the eight Regional and Town Councillor races; Ward 1 had the highest advance share in both of its races, at 37.9 per cent."
+    },
+    {
+      "kind": "p",
+      "text": "The four English-language trustee races are broken down the same way, across the voting places in each pair of wards. The two French-language trustees, for Conseil scolaire Viamonde and Conseil scolaire catholique MonAvenir, were acclaimed, and the file shows no votes in those races."
+    },
+    {
+      "kind": "section",
+      "heading": "How the file was checked",
+      "id": "checks"
+    },
+    {
+      "kind": "p",
+      "text": "MiltonIQ added up every row in the file. In every race, the rows add up to the file's own total row, and every candidate's total in the file is the same as the count on the Town's certified results page. The file reports where votes were cast, not who cast them."
+    },
+    {
+      "kind": "note",
+      "text": "Figures in this story are MiltonIQ's sums of the rows in the Town of Milton's poll-by-poll file, read October 30, 2026. Percentages are shares of all votes cast in that race. Election Day voting places are as listed in the Town's October 19 notice. The Town's certified results page is the official record of each candidate's total."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "2026 Official Election Results",
+      "url": "https://www.milton.ca/your-government/elections/2026-municipal-election/2026-official-election-results/",
+      "published": "2026-10-28",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Town of Milton Results Per Poll, 2026 Municipal Election",
+      "url": "https://www.milton.ca/media/qh1p52th/resultsperprecinct_results-per-poll.pdf",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Municipal Election: Cast your vote on Oct. 26",
+      "url": "https://www.milton.ca/news/posts/municipal-election-cast-your-vote-on-oct-26/",
+      "published": "2026-10-19",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

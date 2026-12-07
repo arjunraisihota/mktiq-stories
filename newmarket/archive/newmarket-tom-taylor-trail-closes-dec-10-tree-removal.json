@@ -1,0 +1,74 @@
+{
+  "slug": "newmarket-tom-taylor-trail-closes-dec-10-tree-removal",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "Tom Taylor Trail closes Dec. 10 for tree removal",
+  "homeHeadline": "Tom Taylor Trail closes Dec. 10 for tree removal",
+  "dek": "Town of Newmarket says Tom Taylor Trail between AOK Play Park and Concession Street closes on Thursday, Dec. 10 from 7 a.m. to 2 p.m.",
+  "summary": "Town of Newmarket says Tom Taylor Trail between AOK Play Park and Concession Street closes on Thursday, Dec. 10 from 7",
+  "tldr": [
+    "Questions: info@newmarket.ca or 905-895-5193."
+  ],
+  "whyItMatters": "Anyone who uses Tom Taylor Trail needs another way around on Thursday, Dec. 10.",
+  "publishedAt": "2026-12-06",
+  "publishedTime": "18:44",
+  "eventDate": "2026-12-04",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "seoTitle": "Tom Taylor Trail closes Dec. 10 for tree removal",
+  "seoDescription": "Town of Newmarket says Tom Taylor Trail between AOK Play Park and Concession Street closes on Thursday, Dec. 10 from 7 a.m. to 2 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Tom Taylor Trail closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The closure is for tree removal."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Tom Taylor Trail between AOK Play Park and Concession Street"
+        },
+        {
+          "label": "Starts",
+          "value": "Thursday, Dec. 10"
+        },
+        {
+          "label": "Reason",
+          "value": "Tree removal"
+        },
+        {
+          "label": "Contact",
+          "value": "info@newmarket.ca or 905-895-5193"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Portion of Tom Taylor Trail closed on December 10 from 7 a.m. to 2 p.m. for tree removal",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-12-04-portion-tom-taylor-trail-closed-december-10-7-am-2-pm-tree",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-04"
+    }
+  ]
+}

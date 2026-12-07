@@ -1,0 +1,147 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-17"
+  },
+  "slug": "sixteen-mile-creek-heritage-trail-slope-remediation",
+  "headline": "Trail along Sixteen Mile Creek closed for slope stabilization, reopening expected fall 2026",
+  "dek": "The Town is engineering a fix for the eroding west embankment at Fourth Line and Dundas, where rock falls and downed trees have shut a section of the Heritage Trail since the slope failures began.",
+  "summary": "Sixteen Mile Creek Heritage Trail closed at Fourth Line and Dundas for slope repairs expected to finish in fall 2026.",
+  "tldr": [
+    "The Heritage Trail just south of Dundas and east of Fourth Line is closed after the west embankment eroded, sending rock and shale onto the pathway and toppling trees.",
+    "WSP is designing the stabilization. Geotechnical investigation, slope stability assessment and environmental fieldwork are complete; detailed design is underway.",
+    "Construction timing must avoid nesting and breeding periods for sensitive species. The Town targets the project for completion by fall 2026."
+  ],
+  "whyItMatters": "The Heritage Trail is a main walking route through the Sixteen Mile Creek valley, and its closure cuts a connection between neighbourhoods on either side of the creek.",
+  "publishedAt": "2026-10-17",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Sixteen Mile Creek Heritage Trail closed for slope repair",
+  "seoDescription": "The Sixteen Mile Creek Heritage Trail at Fourth Line and Dundas is closed while Oakville stabilizes a failing slope. Reopening is expected in fall 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "month",
+      "label": "Tendering targeted for end of 2025",
+      "detail": "The Town's project page targets tendering by the end of 2025. The current status says detailed design is underway.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-31",
+      "precision": "month",
+      "label": "Construction completion targeted for fall 2026",
+      "calendarLabel": "Sixteen Mile Creek trail slope stabilization: completion targeted for fall 2026",
+      "detail": "Subject to species-at-risk construction windows set by the Ministry of Natural Resources and Forestry and Conservation Halton.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened to the trail",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Sixteen Mile Creek Heritage Trail runs along the west embankment of the Sixteen Mile Creek valley. The Town of Oakville says the slope has had repeated failures, mostly in its upper section between the trail and Fourth Line. Natural erosion has sent rock and shale fragments onto the pathway, and fallen trees and vegetation have blocked it."
+    },
+    {
+      "kind": "p",
+      "text": "The Town closed the trail segment just south of Dundas Road and east of Fourth Line due to safety concerns. The closure remains in effect while remediation is designed and built."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town is doing",
+      "id": "project"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's project goal is to stabilize the slope with an engineered design and reopen the Heritage Trail. The project area covers about 1.0 hectare (2.47 acres). WSP is the consultant."
+    },
+    {
+      "kind": "facts",
+      "caption": "Project status",
+      "rows": [
+        {
+          "label": "Geotechnical investigation",
+          "value": "Complete"
+        },
+        {
+          "label": "Slope stability assessment",
+          "value": "Complete — the Town evaluated retaining walls, retained soil systems and regrading, and selected a preferred option"
+        },
+        {
+          "label": "Environmental fieldwork",
+          "value": "Complete — ecological land classification, vegetation surveys, Species at Risk surveys and habitat screening"
+        },
+        {
+          "label": "Tree inventory",
+          "value": "Complete"
+        },
+        {
+          "label": "Detailed design",
+          "value": "Underway"
+        },
+        {
+          "label": "Tendering",
+          "value": "Targeted for end of 2025"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Environmental constraints",
+      "id": "environment"
+    },
+    {
+      "kind": "p",
+      "text": "Construction must avoid critical nesting and breeding periods for sensitive local species, per Ministry of Natural Resources and Forestry and Conservation Halton requirements. The project also requires environmental permits and approvals under the Conservation Authorities Act and the Endangered Species Act."
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's project page targets completion by fall 2026. The tendering step was targeted for the end of 2025. The page does not state a construction start date."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key details",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "Fourth Line and Dundas Street West, Ward 4"
+        },
+        {
+          "label": "Project area",
+          "value": "About 1.0 hectare (2.47 acres)"
+        },
+        {
+          "label": "Consultant",
+          "value": "WSP"
+        },
+        {
+          "label": "Completion target",
+          "value": "Fall 2026"
+        },
+        {
+          "label": "Contact",
+          "value": "ServiceOakville: 905-845-6601 or service@oakville.ca"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Sixteen Mile Creek Heritage Trail Slope Remediation",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/park-planning-projects/sixteen-mile-creek-heritage-trail-slope-remediation/",
+      "retrieved": "2026-10-17"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "hamilton-heritage-register-january-1-2027-listed-properties",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Hamilton's listed heritage properties face a January 1, 2027 cut-off: what it means for owners",
+  "dek": "Under Ontario law, properties listed on Hamilton's Municipal Heritage Register before 2023 come off it on January 1, 2027 unless Council has issued a notice of intention to designate them. The City says removed properties stay on its Inventory.",
+  "summary": "Hamilton's pre-2023 listed heritage properties come off the register on January 1, 2027 unless designated.",
+  "tldr": [
+    "Properties listed before January 1, 2023 must be removed from the register on January 1, 2027 unless Council has issued a notice of intention to designate them.",
+    "A removed property cannot be relisted for five years, and the City says it stays on its Inventory of Heritage Properties, which carries no legal restrictions.",
+    "The City's open data shows 2,271 properties with the status Registered Non-Designated on October 25; it does not say how many were listed before 2023."
+  ],
+  "whyItMatters": "The City says listing gives interim protection from demolition. Once a property is off the register that protection ends, and a property that was not listed when certain development applications began cannot be designated until they are complete.",
+  "publishedAt": "2026-10-25",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "neighbourhoods",
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "records": {
+    "heritageRegister": true
+  },
+  "seoTitle": "Hamilton heritage register: the January 1, 2027 cut-off",
+  "seoDescription": "Listed heritage properties on Hamilton's register must be removed on January 1, 2027 unless designated. What listing means, what removal changes and how to check.",
+  "keyDates": [
+    {
+      "date": "2026-11-27",
+      "precision": "day",
+      "label": "Hamilton Municipal Heritage Committee meeting",
+      "detail": "12 p.m., Room 264, City Hall (hybrid), per the City's eScribe calendar; dates are subject to change.",
+      "kind": "meeting",
+      "time": "12:00"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Pre-2023 listed properties must come off the Municipal Heritage Register",
+      "detail": "Unless Council has issued a notice of intention to designate them; the City's page says January 1, 2027 or such later date as may be prescribed.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The short version",
+      "id": "short-version"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton's Municipal Heritage Register has two kinds of entries: properties designated under the Ontario Heritage Act, and non-designated properties, called listed properties, that Council has identified as having cultural heritage value or interest. Ontario law limits how long a property can stay listed without being designated. For properties listed before January 1, 2023, the City's register page gives the automatic removal date as January 1, 2027 \"or such later date as may be prescribed\", citing section 27(18) of the Act."
+    },
+    {
+      "kind": "p",
+      "text": "The Province's guidance calls these legacy listed properties: ones on a municipal register as of December 31, 2022. It says that if council has not issued a notice of intention to designate, known as a NOID, by January 1, 2027, the property must be removed and cannot be put back on the register as a non-designated property for five years. Properties listed on or after January 1, 2023 get two years from the date they were added."
+    },
+    {
+      "kind": "facts",
+      "caption": "Listing, designation and the Inventory, as the City describes them",
+      "rows": [
+        {
+          "label": "Listed (non-designated)",
+          "value": "On the Register; not subject to heritage permits; does not restrict zoned use or prevent alterations, additions or demolition; owners must give the City 60 days' notice before demolishing or removing a building"
+        },
+        {
+          "label": "Designated (Part IV or V)",
+          "value": "By by-law; alterations affecting heritage attributes need a heritage permit and Council's permission is needed to demolish a designated structure"
+        },
+        {
+          "label": "Inventory of Heritage Properties",
+          "value": "Properties believed to have heritage value; no legal restrictions; not subject to heritage permits"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where the date comes from",
+      "id": "where-from"
+    },
+    {
+      "kind": "p",
+      "text": "The January 1, 2027 date comes from Schedule 2 of Bill 200, the Homeowner Protection Act, 2024, which received Royal Assent on June 6, 2024. The Province's Environmental Registry decision on that bill says the changes took effect on Royal Assent and gave municipalities until January 1, 2027 to issue a NOID for legacy listed properties. It says any property removed because no NOID was issued cannot be relisted for five years starting January 1, 2027, that is, not until January 1, 2032. It also says the bill gave regulation-making authority to amend these dates in future, before they expire."
+    },
+    {
+      "kind": "p",
+      "text": "As of October 25, 2026, the City's register page and the Province's guidance both give January 1, 2027. This story reports the date those pages state."
+    },
+    {
+      "kind": "section",
+      "heading": "What a notice of intention to designate involves",
+      "id": "noid"
+    },
+    {
+      "kind": "p",
+      "text": "The City says staff research and evaluate a property against the provincial criteria in Ontario Regulation 9/06, then prepare a draft by-law and report for the Hamilton Municipal Heritage Committee, which forwards them with advice to Planning Committee and Council. If Council agrees, a NOID is served on the owner and published in the local newspaper and on the City's website. The City's notices say anyone who objects has 30 days after publication to object to the proposed designation."
+    },
+    {
+      "kind": "p",
+      "text": "Recent notices show the process at work. The City published NOIDs for 103 Kenilworth Avenue North on October 7 and for 265 and 280 Wilson Street East in Ancaster on October 22, and Planning Committee backed NOIDs for two groups of downtown properties at King Street East and James Street North on September 29."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The City's eScribe calendar lists the Hamilton Municipal Heritage Committee for Friday, November 27, 2026 at 12 p.m. in Room 264 at City Hall (hybrid).",
+        "It lists Council for Wednesday, November 18, 2026, with the time and location still to be determined, and Planning Committee for Tuesday, December 1 at 9:30 a.m. in Council Chambers.",
+        "Meeting dates are subject to change; check the calendar for agendas as they are posted."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What changes when a property comes off",
+      "id": "after-removal"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Demolition notice. The City describes the 60-day notice of intent to demolish as a requirement for owners of listed properties; a property that is no longer listed is not in that group.",
+        "Relisting. Section 27(18) bars Council from relisting the property for five years after legislated removal. The City says that does not stop Council from designating a property outside a prescribed event.",
+        "Planning applications. The City explains that a prescribed event is notice of a request for an Official Plan Amendment, an application for a Zoning By-law Amendment or an application for a Plan of Subdivision. Council may issue a NOID within 90 days of the event only if the property is listed when the event happens. If it is not listed at the time, the City says Council cannot designate it until the event is completed.",
+        "The Inventory. The City says properties that come off the Register are still believed to have heritage value and will be included in its Inventory of Heritage Properties, where no legal restrictions apply."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How many properties are involved",
+      "id": "how-many"
+    },
+    {
+      "kind": "p",
+      "text": "The City's open-data Heritage Properties layer, last edited October 24, 2026, showed on October 25 a total of 2,271 properties with the status Registered Non-Designated, which the City's metadata defines as listed on the Municipal Heritage Register. It also showed 1,036 Designated and 6,966 Inventoried. The layer does not record when a property was listed, and the City's register page does not give a count, so how many of the 2,271 were listed before 2023, and so face the January 1, 2027 date, is not stated in the sources read."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to check and who to ask",
+      "id": "check"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The City's interactive cultural heritage resource mapping shows designated and non-designated properties. Staff can supply excerpts from the Register, with notice and any applicable photocopying cost.",
+        "An owner can object to a property being included on the Register under section 27(7) of the Act by serving a written notice on the City Clerk with the reasons and relevant facts. Council must consider it.",
+        "Anyone can ask the City to consider designating a property. The City says there is no fee for a designation request.",
+        "Questions about the register or a specific property can go to the City's Cultural Heritage Planning staff at CulturalHeritagePlanning@hamilton.ca."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Municipal Heritage Register",
+      "url": "https://www.hamilton.ca/build-invest-grow/planning-development/heritage-properties/municipal-heritage-register",
+      "published": "2025-10-08",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Heritage Designation Process",
+      "url": "https://www.hamilton.ca/build-invest-grow/planning-development/heritage-properties/heritage-designation-process",
+      "published": "2026-10-22",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Heritage property evaluation: 3. Municipal register of heritage properties",
+      "url": "https://www.ontario.ca/document/heritage-property-evaluation/3-municipal-register-heritage-properties",
+      "published": "2026-04-10",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Proposed Amendments to the Ontario Heritage Act, Schedule 2 of the Proposed Homeowner Protection Act, 2024 (ERO 019-8738), decision",
+      "url": "https://ero.ontario.ca/notice/019-8738",
+      "published": "2024-06-21",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Heritage Properties (open data layer)",
+      "url": "https://open.hamilton.ca/datasets/hamilton::heritage-properties",
+      "published": "2026-10-24",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "eSCRIBE published meetings calendar",
+      "url": "https://pub-hamilton.escribemeetings.com/?Year=2026",
+      "retrieved": "2026-10-25"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-king-james-downtown-heritage-designations",
+    "hamilton-ancaster-wilson-street-east-heritage-designation-notices",
+    "hamilton-kenilworth-library-heritage-designation"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "hamilton-waterdown-bypass-archaeology-facilitator",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton committee approves up to $250,000 for a facilitator to restart stalled talks with First Nations on the Waterdown By-Pass",
+  "dek": "Archaeological fieldwork on the Avonsyde Boulevard to Centre Road section of Waterdown's East West Road Corridor has been stopped since 2022. Public Works Committee has backed hiring a facilitator experienced in Indigenous relations.",
+  "summary": "Committee backs a facilitator to restart talks on archaeology for the Waterdown By-Pass.",
+  "tldr": [
+    "Fieldwork on the Avonsyde Boulevard to Centre Road segment stopped in July 2022 when archaeological sites were found to extend beyond the road allowance.",
+    "The motion says talks with the four Indigenous nations and councils involved on a strategy to restart the fieldwork have stalled.",
+    "Committee approved hiring a facilitator, at an upset limit of $250,000 from the project's budget."
+  ],
+  "whyItMatters": "The motion describes the corridor as important for relieving gridlock in Waterdown, and the remaining segment cannot move ahead until archaeological fieldwork restarts.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-10-02",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods",
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "status": "recommended",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "Waterdown By-Pass: facilitator for stalled Nations talks",
+  "seoDescription": "Hamilton's Public Works Committee backs up to $250,000 for a facilitator to restart stalled talks on archaeology for the Waterdown By-Pass.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the committee approved",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton's Public Works Committee voted 8 to 0 on October 2, 2026, to authorize and direct the General Manager of Public Works to retain a qualified facilitator or organization with experience in Indigenous relations to help move discussions with the Nations forward on the East West Road Corridor, also known as the Waterdown By-Pass, according to the committee's minutes."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the motion approved by Public Works Committee (October 2, 2026)",
+      "rows": [
+        {
+          "label": "Project",
+          "value": "East West Road Corridor (Waterdown By-Pass)"
+        },
+        {
+          "label": "Segment",
+          "value": "Avonsyde Boulevard to Centre Road"
+        },
+        {
+          "label": "Facilitation cost",
+          "value": "Upset limit of $250,000, including contingency"
+        },
+        {
+          "label": "Funded from",
+          "value": "East-West Corridor Waterdown project account 4031380390"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How the project stalled",
+      "id": "background"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The Class Environmental Assessment for the corridor was completed in April 2012, and portions of the road were built through developers.",
+        "Detailed design of the Avonsyde Boulevard to Centre Road segment began in July 2019, and property acquisition was completed in 2020.",
+        "Archaeological fieldwork has been under way since 2021.",
+        "In July 2022, excavation showed archaeological sites could extend well beyond the road allowance into adjacent private properties, and fieldwork was stopped until an acceptable strategy was developed."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The motion says fieldwork stopped at the request of the Mississaugas of the Credit First Nation, the Haudenosaunee Confederacy Chiefs Council as represented by the Haudenosaunee Development Institute, Six Nations of the Grand River Elected Council and the Huron-Wendat Nation. The City has discussed a staged approach with them since 2022, including short-term mitigation and a long-term strategy."
+    },
+    {
+      "kind": "p",
+      "text": "The City and the Nations have already agreed to an expanded range for archaeological excavation extending 10 metres outside the boundary of the planned roadway, the motion says, but talks to reach consensus on a strategy to restart the fieldwork stalled."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The motion also authorizes the General Manager and the City Clerk to sign any agreements needed to retain the facilitator. It does not set a timeline for the talks or for construction of the segment."
+    },
+    {
+      "kind": "note",
+      "text": "This is a committee decision. The committee's minutes were on the October 7, 2026, Council agenda, but Council's minutes were not yet posted when this story was written, so Council's approval is not confirmed here."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Public Works Committee Minutes PWC 26-012, October 2, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510431",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Request to Appoint a Facilitator to Improve the Discussions with the Nations for the East West Road Corridor (Waterdown By-Pass)",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=509590",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-562-dundas-street-east-waterdown-subdivision"
+  ]
+}

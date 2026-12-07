@@ -1,0 +1,159 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-25"
+  },
+  "slug": "oakville-official-plan-housing-policies-opa78",
+  "headline": "Oakville adopted new housing policies for its Official Plan. Here is what OPA 78 changes",
+  "dek": "On 20 April 2026 Council adopted Official Plan Amendment 78, a new housing section for the Livable Oakville Plan built around four objectives that every future development application will be read against.",
+  "summary": "Council adopted OPA 78, a new housing section of the Official Plan, on 20 April 2026.",
+  "tldr": [
+    "Council adopted Official Plan Amendment 78 on April 20, 2026, a new housing section of the Livable Oakville Plan.",
+    "It sets four objectives — a range of housing types, complete communities, protecting rental housing, and long-term affordability — that future applications are read against."
+  ],
+  "whyItMatters": "It's the housing lens every future Oakville development proposal will be judged by.",
+  "publishedAt": "2026-09-25",
+  "eventDate": "2026-04-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "development",
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "OPA 78: Oakville’s new Official Plan housing rules",
+  "seoDescription": "Council adopted Official Plan Amendment 78 on 20 April 2026, a new housing section of the Livable Oakville Plan built on four objectives.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "On 20 April 2026 Oakville Council adopted Official Plan Amendment 78, a rewrite of the housing policies in the Livable Oakville Plan, the Town's Official Plan for the area south of Dundas Street and north of the QEW to the lake. The Town announced the decision the following day."
+    },
+    {
+      "kind": "p",
+      "text": "An Official Plan sets the policy framework a municipality uses to judge every rezoning and development application. Changing the housing section changes the words a planner, a council and, on appeal, the Ontario Land Tribunal will weigh when they decide what can be built and where."
+    },
+    {
+      "kind": "p",
+      "text": "The Town frames the amendment around four objectives: to support a range of housing types, to encourage livable and complete communities, to protect existing rental housing, and to support affordability over the long term."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Official Plan Amendment 78, as adopted",
+      "rows": [
+        {
+          "label": "Instrument",
+          "value": "Official Plan Amendment 78 (OPA 78) to the Livable Oakville Plan"
+        },
+        {
+          "label": "Adopted by Council",
+          "value": "20 April 2026"
+        },
+        {
+          "label": "Scope",
+          "value": "Town-wide housing policy"
+        },
+        {
+          "label": "Objective 1",
+          "value": "Support a range of housing types"
+        },
+        {
+          "label": "Objective 2",
+          "value": "Encourage livable, complete communities"
+        },
+        {
+          "label": "Objective 3",
+          "value": "Protect rental housing"
+        },
+        {
+          "label": "Objective 4",
+          "value": "Support affordability over the long term"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Policy in an Official Plan is not the same as a rule in a zoning by-law, but it is upstream of it. Zoning has to conform to the Official Plan, and when an application is contested the tribunal reads the plan's policies to decide whether a proposal is consistent with the municipality's intent. A housing section that names rental protection and long-term affordability as objectives gives the Town language to lean on in exactly those arguments."
+    },
+    {
+      "kind": "p",
+      "text": "The amendment also sits alongside two other 2026 housing moves in Oakville: the inclusionary-zoning framework Council approved in May for the Midtown and Bronte GO station areas, and the four provincial Minister's Zoning Orders in Midtown that override municipal policy on those specific sites. OPA 78 is the ordinary-process backdrop against which those exceptions are measured."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "How the housing policies took effect",
+      "steps": [
+        {
+          "label": "Public engagement",
+          "detail": "A housing needs assessment and a statutory public meeting informed the policies.",
+          "state": "done"
+        },
+        {
+          "label": "Council adoption",
+          "detail": "OPA 78 adopted 20 April 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Implementing by-laws",
+          "detail": "Zoning and community-planning-permit by-laws that carry the detailed rules.",
+          "state": "now"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Adoption by Council is the municipal step. The policies guide how the Town evaluates applications from here; the detailed regulations that implement them, including any inclusionary-zoning requirements, arrive through separate zoning and community-planning-permit by-laws that the Town has said are in progress."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council adopts updated housing policies to guide Oakville's growth",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/council-adopts-updated-housing-policies-to-guide-oakville%E2%80%99s-growth/",
+      "published": "2026-04-21",
+      "retrieved": "2026-09-25"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Official Plan Review",
+      "url": "https://www.oakville.ca/business-development/planning-development/official-plan/official-plan-review/",
+      "retrieved": "2026-09-25"
+    }
+  ],
+  "relatedStories": [
+    "oakville-inclusionary-zoning-go-stations",
+    "midtown-oakville-zoning-orders-38-storeys"
+  ],
+  "status": "approved",
+  "statusAsOf": "2026-04-20",
+  "keyDates": [
+    {
+      "date": "2026-04-20",
+      "precision": "day",
+      "label": "Council adopts OPA 78",
+      "detail": "The new housing section of the Livable Oakville Plan.",
+      "kind": "milestone"
+    }
+  ]
+}

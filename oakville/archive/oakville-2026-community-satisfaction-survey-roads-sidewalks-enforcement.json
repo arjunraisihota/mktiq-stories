@@ -1,0 +1,125 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "oakville-2026-community-satisfaction-survey-roads-sidewalks-enforcement",
+  "headline": "Oakville's 2026 resident survey found 90% satisfied with Town services, with roads, sidewalks and by-law enforcement the weak spots",
+  "dek": "The Town's biennial Community Satisfaction Survey, received by Council on April 27, 2026, found high marks for parks, fire and library services, and named Town roads and sidewalks and Municipal Enforcement Services as the areas most in need of improvement.",
+  "summary": "Oakville's 2026 survey: 90% satisfied with services; roads, sidewalks and by-law enforcement need work.",
+  "tldr": [
+    "In the Town's 2026 phone survey of 808 residents, 90% were satisfied with the quality of Town services and 82% with the Town government.",
+    "Parks and green spaces, fire services and the public library were the top-rated services.",
+    "Town roads and sidewalks, and Municipal Enforcement Services, were named as the main areas for improvement."
+  ],
+  "whyItMatters": "The Town says it uses these results in decisions such as the annual budget review, and residents rated roads, sidewalks and by-law enforcement lowest.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-04-27",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville 2026 resident survey: 90% satisfied, roads lag",
+  "seoDescription": "Oakville's 2026 Community Satisfaction Survey found 90% of residents satisfied with services; roads, sidewalks and by-law enforcement scored weakest.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the survey found",
+      "id": "findings"
+    },
+    {
+      "kind": "p",
+      "text": "On April 27, 2026, Oakville Town Council received the results of the Town's 2026 Community Satisfaction Survey, and the Town published the headline findings the next day. In the telephone sample, 90 per cent of residents said they were satisfied with the quality of Town services, and 82 per cent agreed that Oakville is a better place to live than most areas in the Greater Toronto Area."
+    },
+    {
+      "kind": "facts",
+      "caption": "Headline results, telephone survey (Town of Oakville, April 28, 2026)",
+      "rows": [
+        {
+          "label": "Satisfied with quality of Town services",
+          "value": "90%"
+        },
+        {
+          "label": "Positive, respectful experience with Town employees",
+          "value": "91%"
+        },
+        {
+          "label": "Satisfied with the Town government",
+          "value": "82%"
+        },
+        {
+          "label": "Oakville better than most GTA areas to live",
+          "value": "82%"
+        },
+        {
+          "label": "Satisfied with sense of belonging",
+          "value": "86%"
+        },
+        {
+          "label": "Top-rated services",
+          "value": "Parks and green spaces; fire services; public library"
+        },
+        {
+          "label": "Areas for improvement",
+          "value": "Town roads and sidewalks; Municipal Enforcement Services"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town said Oakville scored higher than most comparator municipalities on overall satisfaction with the quality of services and on value for tax dollars. Its release does not give the value-for-money figure itself or name the comparators."
+    },
+    {
+      "kind": "section",
+      "heading": "Where residents want better",
+      "id": "improvement"
+    },
+    {
+      "kind": "p",
+      "text": "Alongside the strengths, the survey identified two areas of opportunity: the condition and service of Town roads and sidewalks, and Municipal Enforcement Services, the Town's by-law enforcement department. Mayor Rob Burton said the feedback would help Council and staff focus on what matters most to residents."
+    },
+    {
+      "kind": "section",
+      "heading": "How the survey was done",
+      "id": "method"
+    },
+    {
+      "kind": "p",
+      "text": "Forum Research ran the survey between February 2 and February 24, 2026. Residents were called at random and 808 completed the telephone survey, which the Town says is accurate to within plus or minus 3.45 percentage points. A further 590 residents completed an open online version. The Town reports the online results separately because people chose to take part, which can skew the results, so the headline figures come from the telephone sample only."
+    },
+    {
+      "kind": "p",
+      "text": "The Town runs the survey every two years to measure satisfaction with its programs and services, spot emerging issues and guide priorities. It says the 2026 results will support decisions including the annual budget review and recommendations."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The results were received for information; Council took no separate decision on them. A separate Nanos Research survey on 2027 budget priorities went to Council in September 2026, as OakvilleIQ has reported. On the Town's stated two-year cycle, the next Community Satisfaction Survey would be in 2028."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville scores high in Community Satisfaction Survey",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-scores-high-in-community-satisfaction-survey/",
+      "published": "2026-04-28",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, April 27, 2026 (item 11.1, 2026 Community Satisfaction Survey)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=76145d73-bc44-4669-9733-ac511e7bce02&Agenda=PostMinutes&lang=English",
+      "published": "2026-04-27",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "oakville-2026-resident-survey-budget",
+    "oakville-council-2027-budget-direction"
+  ]
+}

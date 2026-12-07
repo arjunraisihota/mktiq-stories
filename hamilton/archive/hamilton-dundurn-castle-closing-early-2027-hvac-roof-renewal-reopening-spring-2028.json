@@ -1,0 +1,117 @@
+{
+  "slug": "hamilton-dundurn-castle-closing-early-2027-hvac-roof-renewal-reopening-spring-2028",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Dundurn Castle will close in early 2027 for HVAC, tower and roof work, and is expected to reopen in spring 2028",
+  "dek": "The City of Hamilton told Council the castle at Dundurn National Historic Site will shut for a renewal that replaces its 1967 heating and cooling system. Outdoor programs, the Military Museum, the kitchen garden, the gift shop and the grounds stay open.",
+  "summary": "Dundurn Castle (610 York Blvd.) closes in early 2027 for HVAC replacement, tower structural repairs, roof replacement and interior work; reopening anticipated spring 2028; grounds and other services stay open.",
+  "tldr": [
+    "The castle at Dundurn National Historic Site, 610 York Boulevard, will close in early 2027 for a capital renewal project, the City of Hamilton told Council in a communication update dated November 19, 2026.",
+    "The work replaces the castle's HVAC system, installed in 1967, and includes tower structural repairs, roof replacement and interior improvements; the City anticipates reopening in spring 2028.",
+    "Outdoor programming, the Hamilton Military Museum, Dundurn's Historic Kitchen Garden, the Museum Gift Shop and the parkland remain open during the closure."
+  ],
+  "whyItMatters": "Anyone planning a tour, school visit or event inside Dundurn Castle in 2027 will find the building closed for more than a year, although the rest of the site stays open.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-19",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Dundurn Castle closing in early 2027, reopening spring 2028",
+  "seoDescription": "Hamilton's Dundurn Castle closes in early 2027 to replace its 1967 HVAC system and repair the tower and roof. The City expects it to reopen in spring 2028.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Dundurn Castle closes (early 2027)",
+      "detail": "The City says construction is scheduled to begin in early 2027; it has not given an exact closing date.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closing, and when",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "Dundurn Castle, the house at the centre of Dundurn National Historic Site at 610 York Boulevard in Ward 1, will close in early 2027 for a major capital renewal project. City of Hamilton staff in the Tourism and Culture Division told the mayor and Council in a communication update dated November 19, 2026, that the castle is anticipated to reopen in spring 2028."
+    },
+    {
+      "kind": "p",
+      "text": "The update says pre-work has already started and construction is scheduled to begin in early 2027. It does not give an exact closing date or a reopening date, and it does not state what the project costs. It says the project was identified through previous capital budget processes."
+    },
+    {
+      "kind": "section",
+      "heading": "The work",
+      "id": "work"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Replacement and modernization of the castle's heating, ventilation and air-conditioning (HVAC) system, which the City says was installed in 1967 and is at the end of its life.",
+        "Structural repairs to the tower and roof replacement.",
+        "Interior capital improvements, which the update says include painting the floors and installing new carpet."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Because of the scope of the work, the City says a full closure is needed for the safety of visitors, staff and contractors and to protect the City's cultural and heritage assets, and that doing everything at once will keep service disruptions to a minimum. It also says the project will improve environmental conditions inside and protect historic artifacts."
+    },
+    {
+      "kind": "p",
+      "text": "According to the update, this is the first closure of Dundurn Castle for a major capital improvement in more than 50 years."
+    },
+    {
+      "kind": "section",
+      "heading": "What stays open",
+      "id": "open"
+    },
+    {
+      "kind": "facts",
+      "caption": "Open during the castle closure, according to the City",
+      "rows": [
+        {
+          "label": "Outdoor programming",
+          "value": "Continues at the site"
+        },
+        {
+          "label": "Hamilton Military Museum",
+          "value": "Open"
+        },
+        {
+          "label": "Dundurn's Historic Kitchen Garden",
+          "value": "Open"
+        },
+        {
+          "label": "Museum Gift Shop",
+          "value": "Open"
+        },
+        {
+          "label": "Parkland",
+          "value": "Open"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The update describes the project as part of a preventative maintenance program run by the Tourism and Culture Division, which looks after 39 historic buildings, including the Hamilton Civic Museum properties. Questions go to the City's Manager of Museums and Heritage, Planning and Economic Development, through the City's main line at 905-546-2424."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Communication Update: Temporary Closure of Dundurn Castle for Major Capital Renewal (November 19, 2026)",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-11/comm-update-Temporary-Closure-of-Dundurn-Castle-for-Major-Capital-Renewal..pdf",
+      "published": "2026-11-19",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

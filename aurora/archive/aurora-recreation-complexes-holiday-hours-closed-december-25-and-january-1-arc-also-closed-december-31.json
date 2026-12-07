@@ -1,0 +1,128 @@
+{
+  "slug": "aurora-recreation-complexes-holiday-hours-closed-december-25-and-january-1-arc-also-closed-december-31",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora recreation complexes close Dec. 25 and Jan. 1; the Recreation Complex is also closed Dec. 31",
+  "dek": "The Town's winter holiday schedule runs Saturday, Dec. 19 to Friday, Jan. 1. The Family Leisure Complex stays open on Dec. 31, with free skating and swimming that morning.",
+  "summary": "Aurora's holiday schedule for its two recreation complexes runs December 19 to January 1.",
+  "tldr": [
+    "Both the Aurora Family Leisure Complex and the Aurora Recreation Complex are closed on Friday, December 25, 2026 and Friday, January 1, 2027.",
+    "The Aurora Recreation Complex is also closed on Thursday, December 31; the Family Leisure Complex is open that day from 5:45 a.m. to 5 p.m.",
+    "Both close earlier on Thursday, December 24: customer service hours end at 12 p.m."
+  ],
+  "whyItMatters": "Holiday hours differ from the regular seasonal schedule, so check the Town's schedule before heading to a swim, skate, gym or fitness class during the break.",
+  "whatsNext": "The holiday schedule begins Saturday, December 19.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-11-25",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora recreation holiday hours Dec. 19 to Jan. 1",
+  "seoDescription": "Aurora's recreation complexes close Dec. 25 and Jan. 1; the Aurora Recreation Complex also closes Dec. 31. Holiday customer service hours.",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Winter holiday schedule begins at Aurora's recreation complexes",
+      "detail": "Runs to Friday, January 1, 2027",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Aurora Family Leisure Complex and Aurora Recreation Complex closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Aurora Recreation Complex closed; Family Leisure Complex open 5:45 a.m. to 5 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Aurora Family Leisure Complex and Aurora Recreation Complex closed",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Closures",
+      "id": "closures"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora has posted its winter holiday schedule for Saturday, December 19, 2026 to Friday, January 1, 2027. The two complexes are the Aurora Family Leisure Complex (A.F.L.C.), 135 Industrial Parkway North, and the Aurora Recreation Complex (A.R.C.), 1400 Wellington Street East. The Town says holiday schedules may differ from the regular seasonal schedules."
+    },
+    {
+      "kind": "facts",
+      "caption": "Closures",
+      "rows": [
+        {
+          "label": "Friday, December 25, 2026",
+          "value": "A.F.L.C. and A.R.C. closed"
+        },
+        {
+          "label": "Thursday, December 31, 2026",
+          "value": "A.R.C. closed"
+        },
+        {
+          "label": "Friday, January 1, 2027",
+          "value": "A.F.L.C. and A.R.C. closed"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Customer service hours on key days",
+      "id": "hours"
+    },
+    {
+      "kind": "facts",
+      "caption": "Customer service hours, as the Town lists them",
+      "rows": [
+        {
+          "label": "Thursday, December 24",
+          "value": "A.F.L.C. 5:45 a.m. to 12 p.m.; A.R.C. 7:30 a.m. to 12 p.m."
+        },
+        {
+          "label": "Saturday, December 26",
+          "value": "A.F.L.C. 6:30 a.m. to 5 p.m.; A.R.C. 8:30 a.m. to 2 p.m."
+        },
+        {
+          "label": "Thursday, December 31",
+          "value": "A.F.L.C. 5:45 a.m. to 5 p.m.; A.R.C. closed"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Free skating and swimming on December 31",
+      "id": "free"
+    },
+    {
+      "kind": "p",
+      "text": "As part of Family First Night, the Town lists free skating and swimming at the A.F.L.C. on Thursday, December 31: public skate from 10 a.m. to 11 a.m., leisure swim from 10:30 a.m. to 12 p.m. and a second public skate from 11:30 a.m. to 12:30 p.m."
+    },
+    {
+      "kind": "note",
+      "text": "The Town's page carries the full holiday timetable for drop-ins, fitness classes and swim times at each complex and notes it reserves the right to cancel, amend or change activities. It says the schedules were updated on November 25, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Holiday Schedules",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/holiday-schedules/",
+      "retrieved": "2026-12-03",
+      "published": "2026-11-25"
+    }
+  ]
+}

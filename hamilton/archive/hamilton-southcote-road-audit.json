@@ -1,0 +1,119 @@
+{
+  "slug": "hamilton-southcote-road-audit",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Auditor General finds informal oversight on Southcote Road project that ended $2.5 million over its contract",
+  "dek": "Hamilton's Office of the Auditor General says the Southcote Road reconstruction in Ancaster, awarded at $13.32 million, finished at $15.82 million, and that informal governance and weak cost tracking contributed. It made 10 recommendations.",
+  "summary": "Audit: Southcote Road project rose 19% to $15.82 million; 10 recommendations.",
+  "tldr": [
+    "The Southcote Road contract was awarded in August 2022 for $13.32 million and completed in 2024 at $15.82 million, an increase of $2.5 million (19 per cent).",
+    "The Auditor General found governance and oversight were informal and immature, and that budget monitoring and job-cost reporting were inadequate.",
+    "The audit makes 10 recommendations on capital project oversight."
+  ],
+  "whyItMatters": "The findings and 10 recommendations bear on how the City oversees and tracks costs on its capital projects.",
+  "publishedAt": "2026-10-08",
+  "eventDate": "2026-10-01",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Southcote Road audit finds $2.5 million over contract",
+  "seoDescription": "Hamilton's Auditor General audited the Southcote Road project in Ancaster: awarded at $13.32 million, completed at $15.82 million. 10 recommendations.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the audit found",
+      "id": "what-the-audit-found"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's Office of the Auditor General has completed an audit of the Southcote Road capital project contract. According to the City, the contract was awarded in August 2022 for $13.32 million and the project was completed in 2024 at a final cost of $15.82 million, an increase of $2.5 million, or 19 per cent."
+    },
+    {
+      "kind": "p",
+      "text": "The Auditor General found that the project's governance and oversight processes were \"informal and immature\", which contributed to poor management of scope, changes and contingency planning. The audit says inadequate budget monitoring and job-cost reporting limited the City's ability to spot and respond to rising costs."
+    },
+    {
+      "kind": "p",
+      "text": "The audit also identified significant communication gaps within Public Works, and between Public Works and Procurement, which the City says led to an avoidable error in the tendering process. Auditor General Charles Brown said: \"Management has already taken steps to strengthen how infrastructure projects are delivered.\""
+    },
+    {
+      "kind": "facts",
+      "caption": "Southcote Road capital project, as reported by the Office of the Auditor General",
+      "rows": [
+        {
+          "label": "Contract awarded",
+          "value": "August 2022, $13.32 million"
+        },
+        {
+          "label": "Completed",
+          "value": "2024"
+        },
+        {
+          "label": "Final cost",
+          "value": "$15.82 million"
+        },
+        {
+          "label": "Increase",
+          "value": "$2.5 million (19 per cent)"
+        },
+        {
+          "label": "Scope",
+          "value": "About 1.5 km of the Southcote Road–Garner Road corridor to Highway 403, Ancaster"
+        },
+        {
+          "label": "Recommendations",
+          "value": "10"
+        },
+        {
+          "label": "Report",
+          "value": "AUD26008"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The project",
+      "id": "the-project"
+    },
+    {
+      "kind": "p",
+      "text": "The work reconstructed and serviced roughly 1.5 kilometres of the Southcote Road–Garner Road corridor to Highway 403 in Ancaster, including roadworks, a new watermain and stormwater infrastructure. The City says its management asked the Auditor General for an independent review of how the project evolved and whether it delivered value for money."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Office of the Auditor General made 10 recommendations aimed at strengthening project oversight, accountability and value for money on capital projects. The report, AUD26008, was listed on the agenda of the Audit, Finance and Administration Committee's October 1, 2026 meeting, where part of it, a confidential appendix, was listed for closed session."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Office of the Auditor General completes Audit of the Southcote Road Capital Project",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/office-auditor-general-completes-audit-southcote-road",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Audit, Finance and Administration Committee — Meeting AFA 26-012 (Revised Agenda)",
+      "url": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=5f716091-ed96-4329-b90f-3eb40b44bb8a&Agenda=Agenda&lang=English",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-auditor-general-barton-tiffany-temporary-shelter-audit-11-recommendations",
+    "hamilton-auditor-general-hr-investigations-audit-76-per-cent-substantiation-rate"
+  ]
+}

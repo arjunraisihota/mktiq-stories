@@ -1,0 +1,210 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-06"
+  },
+  "slug": "dundas-urban-core-six-storey-minimum",
+  "headline": "Oakville has banned houses on its busiest transit corridor",
+  "dek": "A Town-initiated amendment sets a six-storey minimum and permits only apartment, mixed-use and commercial buildings within 50 metres of Dundas Street, to protect the corridor for bus rapid transit.",
+  "summary": "Within 50 metres of Dundas Street, six storeys is now the floor and townhouses are out.",
+  "tldr": [
+    "A Town-initiated amendment sets a six-storey minimum within 50 metres of Dundas Street and allows only apartment, mixed-use and commercial buildings.",
+    "Townhouses and detached houses are no longer permitted in that strip, to protect the corridor for bus rapid transit.",
+    "The adopting by-law (2026-105) was issued July 17, 2026; appeals closed August 6."
+  ],
+  "whyItMatters": "It locks in dense, transit-oriented building along Oakville's busiest bus corridor and rules out low-rise housing there.",
+  "publishedAt": "2026-09-06",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "line": {
+      "reference": "dundas-street",
+      "label": "Dundas Street"
+    }
+  },
+  "topic": "development",
+  "alsoIn": [
+    "housing",
+    "transit",
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "glenorchy",
+    "palermo",
+    "joshua-creek"
+  ],
+  "townWide": false,
+  "status": "approved",
+  "statusAsOf": "2026-09-06",
+  "trackerItems": [
+    "dundas-urban-core"
+  ],
+  "seoTitle": "Oakville sets a six-storey minimum on Dundas Street",
+  "seoDescription": "Official Plan Amendment 341 permits only apartment, mixed-use and commercial buildings within 50 metres of Dundas Street, with six storeys minimum.",
+  "keyDates": [
+    {
+      "date": "2026-07-17",
+      "precision": "day",
+      "label": "Notice of adoption issued",
+      "detail": "Official Plan Amendment 341 and Zoning By-law Amendment 2026-106.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-08-06",
+      "precision": "day",
+      "label": "Last day to appeal the Dundas amendment",
+      "detail": "Appeals to the Ontario Land Tribunal, filed with the Town Clerk.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Council has adopted a Town-initiated amendment that changes what may be built along the north side of Dundas Street. By-law 2026-105 adopts Official Plan Amendment 341, and Zoning By-law Amendment 2026-106 implements it, both under the Planning Act. The lands affected are in the Dundas Urban Core area, in wards 6 and 7."
+    },
+    {
+      "kind": "p",
+      "text": "The amendment does two things. Within 50 metres of the Dundas Street right of way, the only building types permitted are apartment buildings, mixed-use buildings and commercial buildings. And any building on those lands containing a residential use must be at least six storeys."
+    },
+    {
+      "kind": "p",
+      "text": "The Town's stated purpose is to support bus rapid transit along Dundas Street. The amendment clarifies a policy introduced through an earlier amendment, Official Plan Amendment 321, which had said that stand-alone townhouses would not be permitted next to Dundas Street, and adds the height floor that the earlier policy left unstated."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Official Plan Amendment 341 and Zoning By-law Amendment 2026-106",
+      "rows": [
+        {
+          "label": "Adopting by-law",
+          "value": "2026-105"
+        },
+        {
+          "label": "Zoning amendment",
+          "value": "2026-106"
+        },
+        {
+          "label": "File",
+          "value": "42.15.74"
+        },
+        {
+          "label": "Applicant",
+          "value": "Town-initiated"
+        },
+        {
+          "label": "Wards",
+          "value": "6 and 7"
+        },
+        {
+          "label": "Area affected",
+          "value": "Within 50 m of the Dundas Street right of way"
+        },
+        {
+          "label": "Building types permitted",
+          "value": "Apartment, mixed-use, commercial"
+        },
+        {
+          "label": "Minimum height where residential",
+          "value": "Six storeys"
+        },
+        {
+          "label": "Notice issued",
+          "value": "17 July 2026"
+        },
+        {
+          "label": "Last day to appeal",
+          "value": "6 August 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Municipalities usually regulate the maximum a builder may put on a site. This does the opposite. It sets a floor, and on a strip of land 50 metres deep it removes the ground-related housing types that most of Oakville is built from. A builder who owns land facing Dundas Street can no longer propose townhouses there at all."
+    },
+    {
+      "kind": "p",
+      "text": "The reason is the road. Dundas Street is one of two corridors Oakville Transit has identified for a future Frequent Transit Network at 15-minute headways or better, and the Town's amendment names bus rapid transit as its purpose. Transit of that kind needs riders within walking distance of the stop, and a townhouse frontage produces a fraction of the households an apartment frontage does on the same land."
+    },
+    {
+      "kind": "p",
+      "text": "The Town also frames the change as conformity with the Provincial Planning Statement, 2024, which directs planning authorities to accommodate significant growth in strategic growth areas, support the transit network, and identify the appropriate type and scale of development in those areas."
+    },
+    {
+      "kind": "note",
+      "text": "The amendment governs building type and minimum height. It does not by itself approve any development, and every individual proposal still goes through the Town's normal planning process."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "Where this file sits",
+      "steps": [
+        {
+          "label": "Earlier policy",
+          "detail": "Official Plan Amendment 321 established that stand-alone townhouses would not be permitted next to Dundas Street.",
+          "state": "done"
+        },
+        {
+          "label": "Council adopted the amendment",
+          "detail": "By-law 2026-105 adopting Official Plan Amendment 341, with Zoning By-law Amendment 2026-106.",
+          "state": "done"
+        },
+        {
+          "label": "Notice issued",
+          "detail": "The Town issued public notice on 17 July 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Appeal window",
+          "detail": "Closed 6 August 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Applied to new proposals",
+          "detail": "Development applications on the affected lands are now assessed against the new building types and minimum height.",
+          "state": "now"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The practical test will be what arrives at the Town on those lands next. The North Oakville Secondary Plans Review is where the Town publishes the supporting material for this change, and the Town's active development application pages are where any proposal on the corridor will appear."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of Adoption of an Official Plan Amendment and Passing of Zoning By-law Amendment, Town-initiated, 42.15.74",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-adoption-of-opa-and-passing-of-zba-town-initiated-42-15-74/",
+      "published": "2026-07-17",
+      "retrieved": "2026-09-06"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "North Oakville Secondary Plans Review",
+      "url": "https://www.oakville.ca/business-development/planning-development/official-plan/north-oakville-secondary-plans-review/",
+      "retrieved": "2026-09-06"
+    }
+  ],
+  "relatedStories": [
+    "westerkirk-trafalgar-burnhamthorpe-6420-homes",
+    "oakville-transit-september-2026-service-changes"
+  ]
+}

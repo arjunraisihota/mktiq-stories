@@ -1,0 +1,122 @@
+{
+  "slug": "cambridge-stuff-a-cruiser-toy-drive-pinebush-road-december-5-12-13-hespeler-road-december-19-2026",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Stuff-a-Cruiser toy drive in Cambridge: Pinebush Road December 5, 12 and 13; Hespeler Road December 19",
+  "dek": "Waterloo Regional Police are collecting new, unwrapped toys in the campaign's 17th year, in partnership with the Knights of Columbus. Toys can also be dropped at any WRPS division until December 20.",
+  "summary": "Stuff-a-Cruiser stops in Cambridge: Canadian Tire on Pinebush Road and a Hespeler Road jeweller.",
+  "tldr": [
+    "WRPS's 17th annual Stuff-a-Cruiser campaign collects new, unwrapped toys for children across Waterloo Region.",
+    "Cambridge stops: 65 Pinebush Road on December 5, 12 and 13, 10 a.m. to 4 p.m.; 299 Hespeler Road on December 19, noon to 2 p.m.",
+    "Toys can also be dropped at any WRPS division until December 20."
+  ],
+  "whyItMatters": "Cambridge residents have four dated chances close to home to donate a toy for local families.",
+  "whatsNext": "The first Cambridge stop is Saturday, December 5, 10 a.m. to 4 p.m., at Canadian Tire, 65 Pinebush Road.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-12-02",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Stuff-a-Cruiser Cambridge: toy drive dates and places",
+  "seoDescription": "Waterloo police's Stuff-a-Cruiser toy drive stops in Cambridge on December 5, 12, 13 and 19, 2026. New, unwrapped toys; division drop-off to December 20.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Stuff-a-Cruiser, Canadian Tire, 65 Pinebush Road, Cambridge",
+      "detail": "10 a.m. to 4 p.m.",
+      "kind": "milestone",
+      "time": "10:00"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Stuff-a-Cruiser, Canadian Tire, 65 Pinebush Road, Cambridge",
+      "detail": "10 a.m. to 4 p.m.",
+      "kind": "milestone",
+      "time": "10:00"
+    },
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "Stuff-a-Cruiser, Canadian Tire, 65 Pinebush Road, Cambridge",
+      "detail": "10 a.m. to 4 p.m.",
+      "kind": "milestone",
+      "time": "10:00"
+    },
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Stuff-a-Cruiser, Raffi Jewellers, 299 Hespeler Road, Cambridge",
+      "detail": "Noon to 2 p.m.",
+      "kind": "milestone",
+      "time": "12:00"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Last day to drop toys at any WRPS division",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The campaign",
+      "id": "campaign"
+    },
+    {
+      "kind": "p",
+      "text": "The Waterloo Regional Police Service has launched its annual Stuff-a-Cruiser campaign, which collects new, unwrapped toys for children across Waterloo Region this holiday season, WRPS said in a release posted December 2, 2026. Now in its 17th year, it is a partnership between WRPS and the Knights of Columbus' New Toys for Needy Kids campaign. WRPS says the campaign has collected more than 96,000 toys and $116,305 in donations. Collected toys are distributed through local community agencies to families across the region."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to give in Cambridge",
+      "id": "cambridge"
+    },
+    {
+      "kind": "facts",
+      "caption": "Cambridge collection times in WRPS's release",
+      "rows": [
+        {
+          "label": "Saturday, December 5",
+          "value": "10 a.m. to 4 p.m., Canadian Tire, 65 Pinebush Road"
+        },
+        {
+          "label": "Saturday, December 12 and Sunday, December 13",
+          "value": "10 a.m. to 4 p.m., Canadian Tire, 65 Pinebush Road"
+        },
+        {
+          "label": "Saturday, December 19",
+          "value": "Noon to 2 p.m., Raffi Jewellers, 299 Hespeler Road"
+        },
+        {
+          "label": "Any day to December 20",
+          "value": "Any WRPS division"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The same release lists December 12 and 13 stops at Walmart stores at Sunrise Shopping Centre and The Boardwalk in Kitchener and at St. Jacobs in Waterloo, and a December 20 stop at the Walmart at Fairview Park Mall in Kitchener. WRPS says updated event dates, times and locations are posted on the Stuff-a-Cruiser page of its website."
+    },
+    {
+      "kind": "note",
+      "text": "The release does not list which WRPS divisions accept toys or their hours."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Waterloo Regional Police Service",
+      "title": "Waterloo Regional Police Kicks Off 17th Year of Stuff-a-Cruiser Campaign",
+      "url": "https://www.wrps.on.ca/news/waterloo-regional-police-kicks-17th-year-stuff-cruiser-campaign",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

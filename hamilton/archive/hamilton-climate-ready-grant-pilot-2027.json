@@ -1,0 +1,122 @@
+{
+  "slug": "hamilton-climate-ready-grant-pilot-2027",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton's first climate adaptation small-grant program, offering resident groups $500 to $7,500, is set to launch in early 2027",
+  "dek": "Hamilton's General Issues Committee voted 9–1 to launch the Climate Ready Hamilton Grant Program in the first quarter of 2027, a $100,000 pilot giving groups of at least three residents $500 to $7,500 for neighbourhood climate projects.",
+  "summary": "Climate Ready Hamilton pilot to offer resident groups $500–$7,500 for climate projects from Q1 2027.",
+  "tldr": [
+    "Groups of at least three residents from different households can apply for $500 to $7,500 per project; businesses and registered entities cannot.",
+    "The pilot is funded with $100,000 from the City's Climate Change Reserve and is set to open in the first quarter of 2027.",
+    "Up to four non-profit trustee organizations will handle the money, with priority for groups from frontline communities."
+  ],
+  "whyItMatters": "It is the City's first grant aimed directly at residents preparing their own streets and neighbourhoods for extreme weather, and applications are expected to open in early 2027.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-28",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "status": "recommended",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "Climate Ready Hamilton grants: $500–$7,500 for residents",
+  "seoDescription": "Hamilton plans a Climate Ready Hamilton Grant pilot in early 2027, offering resident groups $500 to $7,500 for neighbourhood climate projects.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Climate Ready Hamilton Grant pilot planned to launch (Q1 2027)",
+      "detail": "Applications accepted until the funds are fully disbursed.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was approved",
+      "id": "what-was-approved"
+    },
+    {
+      "kind": "p",
+      "text": "On September 28, 2026, Hamilton's General Issues Committee voted 9–1 to approve staff Report PED26190, launching the Climate Ready Hamilton Grant Program in the first quarter of 2027 as the pilot stage of what the report calls Hamilton's first climate adaptation small grant program. The committee authorized the Director of the Office of Climate Change Initiatives to run the program and to set up a selection committee to choose recipients."
+    },
+    {
+      "kind": "facts",
+      "caption": "The pilot as described in Report PED26190",
+      "rows": [
+        {
+          "label": "Grant size",
+          "value": "$500 to $7,500 per project"
+        },
+        {
+          "label": "Total funding",
+          "value": "$100,000 from the Climate Change Reserve, allocated in November 2025"
+        },
+        {
+          "label": "Who can apply",
+          "value": "Groups of at least three residents living in different households"
+        },
+        {
+          "label": "Not eligible",
+          "value": "Registered entities and for-profit businesses"
+        },
+        {
+          "label": "Eligible projects",
+          "value": "Climate change education, mitigation and adaptation"
+        },
+        {
+          "label": "Launch",
+          "value": "Q1 2027; applications accepted until funds are fully disbursed"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How it would work",
+      "id": "how-it-works"
+    },
+    {
+      "kind": "p",
+      "text": "The City plans to partner with up to four trustee organizations, registered not-for-profits based in different parts of Hamilton, which would be paired with approved groups and issue their funds. Trustees would receive an administration fee of 15 to 20 per cent of the funds they disburse, capped at $9,999 each. Each funded group would sign a recipient agreement with the City committing to complete the activities in its application. Staff are developing five or six modules of project ideas, with core activities and eligible expenses, to guide applicants."
+    },
+    {
+      "kind": "p",
+      "text": "The report says priority will go to groups who self-identify as part of a frontline community, which the City's Climate Justice Framework describes as residents most affected by climate change and with the least means to prepare, including seniors, people with disabilities, low-income households, renters and newcomers. Staff say the program is modelled on similar small grants in Toronto and Edmonton and does not duplicate the City Enrichment Fund. Funded projects would be listed by title, ward and planned activities on the Office of Climate Change Initiatives website."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "p",
+      "text": "Staff will evaluate the pilot afterwards, including the number of applications, average award, ward distribution, residents engaged and effect on climate readiness, and recommend whether to continue it. The report says there are no additional budget or staffing costs beyond the funding already allocated. The committee's recommendation went to Council on October 7, 2026."
+    },
+    {
+      "kind": "note",
+      "text": "Council's minutes for October 7, 2026 had not been published when this story was prepared. Application forms and guidelines had not yet been released; the report says they are being developed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "PED26190 Climate Ready Hamilton Grant Program",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=509083",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "General Issues Committee Minutes GIC 26-013, September 28, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510411",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

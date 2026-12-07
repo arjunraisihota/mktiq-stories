@@ -1,0 +1,128 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-06"
+  },
+  "slug": "downtown-oakville-heritage-conservation-district-plan",
+  "headline": "Oakville adopted an updated heritage plan for its downtown — here is what changed",
+  "dek": "Council adopted a refreshed Heritage Conservation District plan for downtown Oakville on 23 March 2026, closing a review of the Lakeshore Road corridor. It sharpens the rules and updates property inventories, but changes no property's heritage status.",
+  "summary": "Council refreshed downtown Oakville's heritage plan, updating the rules and inventories but no heritage statuses.",
+  "tldr": [
+    "Oakville Council adopted an updated Downtown Heritage Conservation District Plan and Guidelines on 23 March 2026, completing a review of the 2013 district.",
+    "The downtown district — the Lakeshore Road corridor and adjacent George and Thomas Streets — is the town's only commercial heritage conservation district.",
+    "Property inventory sheets were updated to meet Ontario Regulation 9/06, but no property's heritage status changed as a result."
+  ],
+  "whyItMatters": "The plan governs what owners may build and alter along Oakville's historic main street, so its rules shape the look and the economics of the downtown for years.",
+  "publishedAt": "2026-10-06",
+  "updatedAt": "2026-10-11",
+  "eventDate": "2026-03-23",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "lat": 43.4461898,
+    "lon": -79.6690503,
+    "label": "Downtown Oakville Heritage Conservation District"
+  },
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "old-oakville"
+  ],
+  "townWide": false,
+  "seoTitle": "Oakville updates its downtown heritage district plan",
+  "seoDescription": "Oakville Council adopted a refreshed Downtown Heritage Conservation District plan on 23 March 2026, updating its rules and property inventories.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "At its meeting on 23 March 2026, Oakville Council adopted a revised Downtown Oakville Heritage Conservation District Plan and Guidelines, including updated property inventory sheets. The decision closes a comprehensive review of the district, which was established in 2013 under section 41 of the Ontario Heritage Act and is the town's only commercial heritage conservation district."
+    },
+    {
+      "kind": "section",
+      "heading": "What the review found",
+      "id": "findings"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the original plan has performed well, with 77 per cent of its 15 objectives met: 10 were fully met, four partially met and one remains unmet. The refresh is meant to improve clarity for property owners, staff and the public, align the plan's terminology with current legislation, and bring the property inventory into line with provincial rules."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The plan and guidelines were revised for clarity and to match current heritage legislation and practice; the Town says the review found that only minor revisions were required.",
+        "Property inventory sheets were updated to satisfy Ontario Regulation 9/06, which requires at least 25 per cent of properties in a district to meet two or more of the nine heritage criteria; each sheet now names the criteria that property meets.",
+        "No property's heritage status changed because of the update."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Downtown Oakville Heritage Conservation District",
+      "rows": [
+        {
+          "label": "Adopted",
+          "value": "23 March 2026"
+        },
+        {
+          "label": "District established",
+          "value": "2013 (Ontario Heritage Act, s. 41)"
+        },
+        {
+          "label": "Extent",
+          "value": "Lakeshore Road corridor and adjacent George and Thomas Streets"
+        },
+        {
+          "label": "Objectives met",
+          "value": "77% (10 of 15 fully, 4 partially)"
+        },
+        {
+          "label": "Heritage statuses changed",
+          "value": "None"
+        },
+        {
+          "label": "Next comprehensive review",
+          "value": "Anticipated in five to eight years"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Downtown Oakville's shops, restaurants and streetscape are a big part of why the town reads the way it does, and the heritage district is the instrument that protects that character. For an owner on Lakeshore Road, the plan is the rulebook for signs, façades, additions and new buildings. Updating it quietly — tightening the language and the inventory without reclassifying any property — keeps that rulebook current without reopening every designation, which is exactly the low-drama outcome a settled main street wants."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-11",
+      "text": "An earlier version said the plan and guidelines were rewritten. The Town's Downtown Oakville Heritage Conservation District Review page says the review concluded that only minor revisions were required."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council adopts updated Downtown Heritage Conservation District Plan",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/council-adopts-updated-downtown-heritage-conservation-district-plan/",
+      "published": "2026-03-24",
+      "retrieved": "2026-10-06"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Downtown Oakville Heritage Conservation District Review",
+      "url": "https://www.oakville.ca/business-development/planning-development/planning-studies/downtown-oakville-heritage-conservation-district-review",
+      "retrieved": "2026-10-06"
+    }
+  ],
+  "relatedStories": [
+    "maple-grove-school-heritage-amendment",
+    "3175-lakeshore-cudmore-house-heritage-repeal"
+  ]
+}

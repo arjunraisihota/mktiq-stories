@@ -1,0 +1,154 @@
+{
+  "slug": "burlington-central-park-cricket-pitch-reopening-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Burlington's rebuilt Central Park cricket pitch is set to reopen after Thanksgiving, with permit-only play until Nov. 1",
+  "dek": "City staff expect the relocated Central Park cricket pitch to reopen in mid-October once new sod takes. Play will be by permit only, at set times, until November 1, and casual play without a permit is allowed from November 2.",
+  "summary": "Central Park cricket pitch reopens after Thanksgiving; permit-only play to Nov. 1.",
+  "tldr": [
+    "Staff anticipate reopening the rebuilt Central Park cricket pitch in mid-October, after Thanksgiving, weather and turf permitting.",
+    "Until Nov. 1, play is by permit only: Wednesday and Friday 5 to 8 p.m., Saturday and Sunday 9 a.m. to 5 p.m., never on holidays.",
+    "From Nov. 2, casual cricket without a permit is allowed in regular park hours while the field is open; a wider cricket report is due in December."
+  ],
+  "whyItMatters": "Central Park holds Burlington's only cricket field, so the reopening rules decide when players can use it this fall and when neighbours can expect play.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-10-05",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "parks": [
+      "central-park"
+    ]
+  },
+  "townWide": false,
+  "seoTitle": "Central Park cricket pitch reopening: Burlington rules",
+  "seoDescription": "Burlington's rebuilt Central Park cricket pitch reopens after Thanksgiving: permit-only play to Nov. 1, casual play from Nov. 2, report in December.",
+  "keyDates": [
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "label": "Last day of permit-only cricket at Central Park",
+      "detail": "Until this date, cricket at Central Park is allowed only by permit, Wednesday and Friday 5 to 8 p.m. and Saturday and Sunday 9 a.m. to 5 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-02",
+      "precision": "day",
+      "label": "Casual cricket without a permit allowed at Central Park",
+      "detail": "Unpermitted play is allowed during regular park hours, provided the field is open.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-01",
+      "precision": "month",
+      "label": "Staff report on cricket infrastructure, including Sherwood Forest Park",
+      "detail": "A fuller response to Council's June direction on cricket is anticipated in December 2026.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Construction of the new cricket pitch at Central Park is nearing completion, according to a City staff memo (CSS-23-26) in Council's October 2 information package. Work over the summer moved the pitch further into the park and made other improvements intended to better separate cricket from surrounding properties and other park uses. New sod has been installed and needs time to establish before the field can take play."
+    },
+    {
+      "kind": "p",
+      "text": "In an update posted on Get Involved Burlington on October 5, the City said staff anticipate reopening in mid-October, after Thanksgiving, weather and turf conditions permitting. The field stays closed until staff confirm it is ready, the reopening will be announced through park signage and City communications, and the field may close again if weather or turf conditions require it."
+    },
+    {
+      "kind": "section",
+      "heading": "The rules from reopening to November 1",
+      "id": "rules-to-nov-1"
+    },
+    {
+      "kind": "p",
+      "text": "The memo says the City would normally stop issuing permits for the field after Thanksgiving. Because of the late reopening, staff will run a short permit-only period through November 1, 2026, at the hours shared at the City's June public information centre."
+    },
+    {
+      "kind": "facts",
+      "caption": "Central Park cricket, reopening to November 1, 2026 (City of Burlington)",
+      "rows": [
+        {
+          "label": "Wednesday and Friday",
+          "value": "5 to 8 p.m., by permit only"
+        },
+        {
+          "label": "Saturday and Sunday",
+          "value": "9 a.m. to 5 p.m., by permit only"
+        },
+        {
+          "label": "Holidays",
+          "value": "No permitted play"
+        },
+        {
+          "label": "Unpermitted play",
+          "value": "Not allowed in this period; By-law staff will educate players, ask for proof of permits and enforce outside permitted times"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "From November 2",
+      "id": "from-nov-2"
+    },
+    {
+      "kind": "p",
+      "text": "Starting Monday, November 2, the City says casual cricket without a permit will be allowed during regular park hours, provided the field is open, which it describes as consistent with other parks and sports. By-law will continue to deal with amplified sound and play outside regular park hours. The City says sounds that come with play, such as cheering, bat-on-ball contact and conversation, are not violations, and asks residents to call By-law at 905-335-7777 with enforcement concerns rather than approach players."
+    },
+    {
+      "kind": "section",
+      "heading": "What comes next",
+      "id": "what-comes-next"
+    },
+    {
+      "kind": "p",
+      "text": "The memo is an interim update on Council's June 23, 2026 direction on cricket in Central Park (COW-15-26). A fuller response, including planning for future cricket facilities and work related to Sherwood Forest Park, is anticipated to come to Council in December 2026. A new Parks By-law (By-law 40-2026), passed as of July 21, 2026, is intended to help with enforcement."
+    },
+    {
+      "kind": "p",
+      "text": "The City's project page says Central Park remains Burlington's only cricket field and that the 2024 Live and Play Plan identifies the need for three new cricket facilities by 2051. Separately, the City is in early planning to renew the west side of Sherwood Forest Park with a new playground, cricket pitch and splash pad, with more extensive public engagement planned for early 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Central Park Cricket Pitch Construction and Reopening Update (CSS-23-26)",
+      "url": "https://burlingtonpublishing.escribemeetings.com/filestream.ashx?DocumentId=99330",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Council Information Package, October 2, 2026",
+      "url": "https://burlingtonpublishing.escribemeetings.com/Meeting.aspx?Id=562fb84b-bdfe-4f82-adc8-e3d55372748a&Agenda=Agenda&lang=English",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Cricket | Get Involved Burlington",
+      "url": "https://www.getinvolvedburlington.ca/cricket",
+      "published": "2026-10-05",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Sherwood Park- West Side Revitalization | Get Involved Burlington",
+      "url": "https://www.getinvolvedburlington.ca/sherwoodpark",
+      "published": "2026-09-17",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

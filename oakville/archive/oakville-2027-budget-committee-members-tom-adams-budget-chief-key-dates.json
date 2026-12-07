@@ -1,0 +1,182 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-18"
+  },
+  "slug": "oakville-2027-budget-committee-members-tom-adams-budget-chief-key-dates",
+  "headline": "Oakville names its 2027 Budget Committee: Tom Adams is Budget Chief and staff present the budget November 24 and 26",
+  "dek": "Mayor Jeff Knoll has set up a seven-member Budget Committee and appointed Ward 6 Councillor Tom Adams as its chair for the 2026-2030 term. Residents can speak to the committee on January 12 and 14.",
+  "summary": "Oakville's Mayor has named a seven-member Budget Committee, with Ward 6 Councillor Tom Adams as Budget Chief.",
+  "tldr": [
+    "Mayor Jeff Knoll has appointed Tom Adams, Ward 6 Town and Regional Councillor, as Budget Committee Chair for the 2026-2030 Council term, with the title Budget Chief.",
+    "The committee has seven members: the Mayor, the Budget Chief and one councillor each from Wards 2, 3, 4, 5 and 7.",
+    "Staff present the budget on November 24 and 26; the committee hears public delegations on January 12 and 14; Council considers the Mayor's budget on February 9."
+  ],
+  "whyItMatters": "The committee is the body that reviews the 2027 budget, hears from residents and advises the Mayor before he presents his proposed budget on January 28.",
+  "publishedAt": "2026-11-18",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville 2027 budget: committee members and key dates",
+  "seoDescription": "Oakville's 2027 Budget Committee has seven members, with Tom Adams as Budget Chief. Staff present Nov. 24 and 26; delegations Jan. 12 and 14.",
+  "keyDates": [
+    {
+      "date": "2026-11-24",
+      "precision": "day",
+      "label": "First of two staff-prepared 2027 budget presentations",
+      "detail": "The Town lists November 24 and 26, 2026 for the staff-prepared budget presentations.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Budget Committee receives public delegations",
+      "detail": "The Town lists January 12 and 14, 2027 for the committee to receive public delegations and provide budget requests to staff.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-28",
+      "precision": "day",
+      "label": "Mayor provides his proposed 2027 budget",
+      "detail": "A Special Council meeting for the Mayor to provide his proposed budget to Council and the public.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-02-09",
+      "precision": "day",
+      "label": "Special Council meeting to consider the Mayor's proposed 2027 budget",
+      "detail": "The last of the key dates in the Town's release; public delegations on the proposed budget are listed for February 4.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Who is on the committee",
+      "id": "committee"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville's 2027 budget will be reviewed by a seven-member Budget Committee chaired by Tom Adams, the Ward 6 Town and Regional Councillor. In a release on November 18, 2026, the Town said Mayor Jeff Knoll has established the committee and appointed Adams as Budget Committee Chair for the 2026-2030 Council term, a role that carries the title Budget Chief."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the Mayor acted in line with the provisions of the Municipal Act, 2001, and that Council endorsed the arrangement at its meeting on November 16, 2026, the day the new Council was inaugurated. According to the release, the Budget Chief will support the Mayor and the committee throughout development of the annual budget and help facilitate Council's review of budget priorities."
+    },
+    {
+      "kind": "facts",
+      "caption": "Members of the 2027 Budget Committee, as listed by the Town of Oakville",
+      "rows": [
+        {
+          "label": "Jeff Knoll",
+          "value": "Mayor"
+        },
+        {
+          "label": "Tom Adams",
+          "value": "Budget Chief; Ward 6 Town and Regional Councillor"
+        },
+        {
+          "label": "Ray Chisholm",
+          "value": "Ward 2 Town Councillor"
+        },
+        {
+          "label": "Morgan Elliott",
+          "value": "Ward 3 Town Councillor"
+        },
+        {
+          "label": "Peter Longo",
+          "value": "Ward 4 Town Councillor"
+        },
+        {
+          "label": "Audrey Wubbenhorst",
+          "value": "Ward 5 Town Councillor"
+        },
+        {
+          "label": "Nav Nanda",
+          "value": "Ward 7 Town and Regional Councillor"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The release describes the committee's job as reviewing budget information, receiving public input and providing advice throughout the budget development process. It points to a report on the November 16 Council agenda, titled Budget Committee of Council and Budget Chief, for further details."
+    },
+    {
+      "kind": "section",
+      "heading": "The schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "The process begins with a staff-prepared budget presentation, after which the newly elected Council reviews budget priorities and considers public feedback, the Town says. The release lists these key dates and gives no times or locations for them."
+    },
+    {
+      "kind": "facts",
+      "caption": "2027 budget key dates, from the Town's November 18 release",
+      "rows": [
+        {
+          "label": "November 24 and 26, 2026",
+          "value": "Staff-prepared budget presentations"
+        },
+        {
+          "label": "November 2026 to January 2027",
+          "value": "Public consultation and Budget Committee review"
+        },
+        {
+          "label": "January 12 and 14, 2027",
+          "value": "Budget Committee receives public delegations and provides budget requests to staff"
+        },
+        {
+          "label": "January 21, 2027",
+          "value": "Budget Committee provides recommendations to the Mayor"
+        },
+        {
+          "label": "January 28, 2027",
+          "value": "Special Council meeting for the Mayor to provide his proposed budget to Council and the public"
+        },
+        {
+          "label": "February 4, 2027",
+          "value": "Public delegations on the Mayor's proposed budget"
+        },
+        {
+          "label": "February 9, 2027",
+          "value": "Special Council meeting to consider the Mayor's proposed budget"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How residents can take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "p",
+      "text": "The Town encourages residents to review budget materials, attend public meetings, take part in consultation and share feedback throughout the process. Questions and comments can be sent to budget@oakville.ca. The release directs residents to the Town's Annual Budget page for the full 2027 schedule and the ways to participate."
+    },
+    {
+      "kind": "quote",
+      "text": "Public feedback is an important part of the budget process.",
+      "attribution": "Tom Adams, Budget Chief and Ward 6 Town and Regional Councillor, in the Town's November 18 release"
+    },
+    {
+      "kind": "note",
+      "text": "Names, roles and dates are from the Town of Oakville's release of November 18, 2026, read the same day. The release contains no budget figures and no proposed tax change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Get ready for the 2027 Town budget",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/get-ready-for-the-2027-town-budget/",
+      "published": "2026-11-18",
+      "retrieved": "2026-11-18"
+    }
+  ],
+  "relatedStories": [
+    "oakville-2027-draft-rates-fees-budget-committee-november-24-2026-budget-dates",
+    "oakville-new-council-inaugural-meeting-november-16-2026",
+    "oakville-council-2027-budget-direction"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "newmarket-1195-davis-drive-zoning-amendment-restaurant-automotive-commercial-zone-committee-december-7",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Newmarket: staff recommend approving a zoning change at 1195 Davis Drive to allow a restaurant",
+  "dek": "The amendment would add a restaurant to the permitted uses in the Automotive Commercial zone and set site-specific standards for redevelopment. The Committee of the Whole takes it up on Monday, December 7.",
+  "summary": "A restaurant use and site standards for redevelopment at 1195 Davis Drive go to Committee Dec. 7.",
+  "tldr": [
+    "The December 7 Committee of the Whole agenda recommends approving a zoning by-law amendment for 1195 Davis Drive.",
+    "The Town's planning record says it would update the permitted uses for the Automotive Commercial zone to include a restaurant and add site-specific standards to facilitate redevelopment.",
+    "If the committee agrees, staff would bring the by-law to Council for approval."
+  ],
+  "whyItMatters": "Neighbours of the Davis Drive site can see that a zoning change for a restaurant is moving to a committee vote, and the agenda shows the next step is a by-law at Council.",
+  "whatsNext": "If the Committee of the Whole approves, the agenda directs staff to bring the by-law forward to Council for approval.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:39",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [
+    "newmarket-leslie-valley"
+  ],
+  "place": {
+    "focal": [
+      {
+        "lat": 44.067376,
+        "lon": -79.427062,
+        "label": "1195 Davis Drive"
+      }
+    ]
+  },
+  "seoTitle": "1195 Davis Drive, Newmarket: zoning change for a restaurant",
+  "seoDescription": "Newmarket staff recommend approving a zoning amendment at 1195 Davis Drive to add a restaurant to the Automotive Commercial zone. Committee meets Dec. 7.",
+  "status": "recommended",
+  "statusAsOf": "2026-12-03",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Committee of the Whole: zoning amendment, 1195 Davis Drive",
+      "detail": "Consent item 7.4, 1 p.m., streamed live at newmarket.ca/meetings",
+      "kind": "meeting",
+      "time": "13:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is on the agenda",
+      "id": "agenda"
+    },
+    {
+      "kind": "p",
+      "text": "A zoning by-law amendment for 1195 Davis Drive is on the consent agenda of the Town of Newmarket's Committee of the Whole for Monday, December 7, 2026. The item is titled Zoning By-law Amendment – 1195 Davis Drive and names Suncor Energy Inc. The recommendations are that the report dated December 7 be received, that the zoning by-law amendment application be approved, and that staff bring the by-law forward to Council for approval."
+    },
+    {
+      "kind": "section",
+      "heading": "What the amendment would do",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's active planning applications record lists file PLN-OPZS-2026-004 for 1195 Davis Drive, marked active, with a proposed land use of commercial. Its description says the application would update the permitted uses for the Automotive Commercial zone to include a restaurant, and introduce site-specific standards to facilitate redevelopment of the site."
+    },
+    {
+      "kind": "facts",
+      "caption": "Town records",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "1195 Davis Drive"
+        },
+        {
+          "label": "Town file",
+          "value": "PLN-OPZS-2026-004"
+        },
+        {
+          "label": "Application",
+          "value": "Zoning by-law amendment"
+        },
+        {
+          "label": "Proposed land use",
+          "value": "Commercial"
+        },
+        {
+          "label": "Committee recommendation",
+          "value": "Approve the application and bring the by-law to Council"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is not stated",
+      "id": "gaps"
+    },
+    {
+      "kind": "p",
+      "text": "Neither the agenda text nor the Town's record says what is on the site now, what building or restaurant is planned, or when work might start. The Town's record gives no public meeting date for this file, and the December 7 agenda lists no public hearing matters. The staff report and its attachments are attached to the agenda item."
+    },
+    {
+      "kind": "note",
+      "text": "A committee recommendation is not an approval. A zoning amendment takes effect only after Council passes the by-law."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Committee of the Whole - Electronic - December 07, 2026 (agenda)",
+      "url": "https://pub-newmarket.escribemeetings.com/Meeting.aspx?Id=1ec7655a-2303-4627-9e33-ce58a19887d2&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Active Developments (Town of Newmarket open data), file PLN-OPZS-2026-004",
+      "url": "https://services3.arcgis.com/tSwsWwbYRimLwcCZ/arcgis/rest/services/OPENNewmarket_Active_Developments/FeatureServer/23/query?where=FILE_NUM%3D%27PLN-OPZS-2026-004%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

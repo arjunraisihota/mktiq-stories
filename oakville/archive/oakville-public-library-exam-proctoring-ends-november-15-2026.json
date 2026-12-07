@@ -1,0 +1,73 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-30"
+  },
+  "slug": "oakville-public-library-exam-proctoring-ends-november-15-2026",
+  "headline": "Oakville Public Library is ending its exam proctoring service on November 15",
+  "dek": "The library says it is discontinuing exam proctoring effective November 15, 2026, and will honour appointments already booked until then. It says academic institutions are generally best placed to manage exams and invigilation themselves.",
+  "summary": "Oakville Public Library stops supervising exams after November 15; booked appointments until then are honoured.",
+  "tldr": [
+    "Oakville Public Library is discontinuing its exam proctoring service effective November 15, 2026, according to a notice on its website.",
+    "Appointments already booked will be honoured up to November 15, and the library says it will connect customers with other resources."
+  ],
+  "whyItMatters": "Anyone who has relied on the library to supervise an exam will need to arrange invigilation another way after November 15.",
+  "publishedAt": "2026-10-30",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville library ends exam proctoring Nov. 15, 2026",
+  "seoDescription": "Oakville Public Library is discontinuing its exam proctoring service on Nov. 15, 2026. Appointments already booked will be honoured until then.",
+  "keyDates": [
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "Oakville Public Library's exam proctoring service ends",
+      "event": "opl-exam-proctoring-ends-2026",
+      "detail": "Existing appointments are honoured up to this date.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is changing",
+      "id": "change"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Public Library has posted an Exam Proctoring Service Notice on its website saying it is discontinuing the service effective November 15, 2026. The library says that as academic institutions continue to change how they administer exams, they are generally best positioned to manage examination requirements and invigilation directly."
+    },
+    {
+      "kind": "p",
+      "text": "Existing appointments will be honoured up until November 15, the notice says, and the library will continue to connect customers with other resources that can help. The notice does not say when it was posted or name other places that supervise exams."
+    },
+    {
+      "kind": "section",
+      "heading": "Other library service alerts",
+      "id": "other-alerts"
+    },
+    {
+      "kind": "p",
+      "text": "The library's site alerts also say 3D printing is currently unavailable at the Iroquois Ridge and Woodside branches, and that parking at the Sixteen Mile branch may be limited from October 30 to November 7 during the U17 World Hockey Challenge at the Sixteen Mile Sports Complex."
+    },
+    {
+      "kind": "note",
+      "text": "From Oakville Public Library's website alerts, read October 30, 2026. Anyone with a proctored exam booked should confirm the arrangements with the library or with their institution."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Public Library",
+      "title": "Alerts: Exam Proctoring Service Notice (opl.ca)",
+      "url": "https://opl.ca/",
+      "retrieved": "2026-10-30"
+    }
+  ],
+  "relatedStories": [
+    "oakville-u17-world-challenge-sixteen-mile-2026",
+    "oakville-public-library-fall-2026-programs-kids-families"
+  ]
+}

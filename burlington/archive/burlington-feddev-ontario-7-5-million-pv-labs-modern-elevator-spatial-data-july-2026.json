@@ -1,0 +1,114 @@
+{
+  "slug": "burlington-feddev-ontario-7-5-million-pv-labs-modern-elevator-spatial-data-july-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Ottawa put $7.5 million into three Burlington companies: PV Labs, Modern Elevator Innovations and Spatial Data Analytics",
+  "dek": "On July 27, 2026, FedDev Ontario announced $5 million for PV Labs' defence imaging expansion, $1 million for Modern Elevator Innovations' plant upgrades and $1.5 million for Spatial Data Analytics' infrastructure-inspection software.",
+  "summary": "FedDev Ontario announced $7.5 million for three Burlington companies on July 27, 2026.",
+  "tldr": [
+    "FedDev Ontario announced a combined $7.5 million for three Burlington-based businesses on July 27, 2026.",
+    "PV Labs received $5 million toward a $14-million project, Spatial Data Analytics $1.5 million toward an almost $4-million project, and Modern Elevator Innovations $1 million.",
+    "The release gives no job numbers or timelines, and no later federal update on the three projects was found as of November 10, 2026."
+  ],
+  "whyItMatters": "The $7.5 million backs expansion at three Burlington employers, in defence imaging, elevator manufacturing and infrastructure-inspection software.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-07-27",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-tempel-canada-132-million-transformer-core-plant-august-2026",
+    "burlington-celeros-clyde-union-darlington-smr-pump-contract-november-2026"
+  ],
+  "seoTitle": "FedDev Ontario's $7.5M for three Burlington companies",
+  "seoDescription": "On July 27, 2026, FedDev Ontario announced $7.5 million for PV Labs, Modern Elevator Innovations and Spatial Data Analytics, all based in Burlington.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The July 27 announcement",
+      "id": "announcement"
+    },
+    {
+      "kind": "p",
+      "text": "On July 27, 2026, the federal government announced a combined $7.5 million for three Burlington-based companies. Karina Gould, the Member of Parliament for Burlington, made the announcement in the city on behalf of Evan Solomon, the minister responsible for the Federal Economic Development Agency for Southern Ontario (FedDev Ontario). The agency said the money is meant to help the companies scale up in the defence, manufacturing and telecommunications sectors."
+    },
+    {
+      "kind": "facts",
+      "caption": "The three contributions, from FedDev Ontario's July 27, 2026 release",
+      "rows": [
+        {
+          "label": "PV Labs",
+          "value": "$5 million toward a $14-million project, through the Regional Defence Investment Initiative"
+        },
+        {
+          "label": "Spatial Data Analytics",
+          "value": "$1.5 million toward an almost $4-million project, through the Regional Artificial Intelligence Initiative"
+        },
+        {
+          "label": "Modern Elevator Innovations",
+          "value": "$1 million, through the Regional Tariff Response Initiative; no total project cost is given"
+        },
+        {
+          "label": "Combined",
+          "value": "$7.5 million"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What each company is doing with it",
+      "id": "projects"
+    },
+    {
+      "kind": "p",
+      "text": "PV Labs, founded in 2004, designs aerial imaging systems used for intelligence, surveillance and reconnaissance. The largest of the three contributions is to expand domestic manufacturing of its aerial stabilization and imaging systems. Mark Chamberlain, the company's president and founder, said in the release that the investment lets PV Labs \"expand Canadian manufacturing capacity\" and speed up development of what he called next-generation EO/IR technologies."
+    },
+    {
+      "kind": "p",
+      "text": "Modern Elevator Innovations, founded in 2002, designs, engineers and fabricates custom elevator systems and components. Its $1 million is for facility upgrades, including modernizing equipment and processes to increase what it can fabricate. David Lewis, the company's senior vice-president of manufacturing, said the money will help it invest in manufacturing capability and \"create jobs for the region.\""
+    },
+    {
+      "kind": "p",
+      "text": "Spatial Data Analytics, founded in 2021, combines artificial intelligence, machine learning and geospatial technology. Its contribution is to commercialize and scale software that supports the inspection and management of utility and telecommunications infrastructure. Its president, Douglas Culbert, said the funding will help the company hire and expand into new markets."
+    },
+    {
+      "kind": "section",
+      "heading": "The programs behind the money",
+      "id": "programs"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Regional Tariff Response Initiative: a $1.95-billion federal program to help businesses raise productivity, lower costs and find new markets, according to the release.",
+        "Regional Defence Investment Initiative: a $379.2-million program delivered by Canada's regional development agencies. FedDev Ontario says it is adding existing resources to bring its defence support to nearly $200 million.",
+        "Regional Artificial Intelligence Initiative: backed by a $500-million national investment. The release says the program is not currently accepting applications."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where things stand on November 10, 2026",
+      "id": "current-status"
+    },
+    {
+      "kind": "p",
+      "text": "The release remains the federal government's only published account of the three contributions. A check of the Government of Canada's website on November 10, 2026 found the July 27 release unchanged and no later announcement about any of the three projects. The release does not say how many jobs each project is expected to create, when the work will be finished, where each company's facility is, or whether the contributions must be repaid."
+    },
+    {
+      "kind": "note",
+      "text": "From the Federal Economic Development Agency for Southern Ontario news release of July 27, 2026, re-read on November 10, 2026. Dollar figures are the agency's."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Canada",
+      "title": "Government of Canada supports growth and competitiveness of three Burlington businesses",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-growth-and-competitiveness-of-three-burlington-businesses.html",
+      "published": "2026-07-27",
+      "retrieved": "2026-11-10"
+    }
+  ]
+}

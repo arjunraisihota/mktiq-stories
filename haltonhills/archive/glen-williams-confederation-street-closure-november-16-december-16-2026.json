@@ -1,0 +1,110 @@
+{
+  "slug": "glen-williams-confederation-street-closure-november-16-december-16-2026",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-17"
+  },
+  "headline": "Confederation Street in Glen Williams to be closed between Main Street and Mountain Street from November 16 to December 16",
+  "dek": "A Town notice sets a full closure of Confederation Street between Main Street and Mountain Street from November 16 to December 16 for development-related construction. Detours use Main Street and Mountain Street; residents inside keep access.",
+  "summary": "Full closure of Confederation Street, Main Street to Mountain Street, November 16 to December 16.",
+  "tldr": [
+    "The Town's notice closes Confederation Street in Glen Williams between Main Street and Mountain Street from November 16 to December 16, 2026.",
+    "The Town calls it a full road closure, with signed detours along Main Street and Mountain Street.",
+    "Residents within the closed stretch keep access, coordinated with the contractor as the work progresses."
+  ],
+  "whyItMatters": "The closure is scheduled to last a month and is a full road closure, so drivers who use this stretch of Confederation Street need the signed detour until December 16.",
+  "publishedAt": "2026-11-17",
+  "eventDate": "2026-11-11",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Confederation Street closure, Glen Williams: to Dec. 16",
+  "seoDescription": "Town notice: Confederation Street in Glen Williams fully closed between Main Street and Mountain Street, Nov. 16 to Dec. 16, 2026. Detour and access.",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Confederation Street closure in Glen Williams scheduled to end",
+      "detail": "Full closure between Main Street and Mountain Street, scheduled from November 16.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "Confederation Street in Glen Williams will be temporarily closed between Main Street and Mountain Street from November 16 to December 16, 2026, the Town of Halton Hills said in a notice dated November 11. The Town describes it as a temporary closure to accommodate development-related construction work, and as a full road closure."
+    },
+    {
+      "kind": "facts",
+      "caption": "The closure, per the Town of Halton Hills notice of November 11, 2026",
+      "rows": [
+        {
+          "label": "Road",
+          "value": "Confederation Street, Glen Williams"
+        },
+        {
+          "label": "Closed section",
+          "value": "Between Main Street and Mountain Street"
+        },
+        {
+          "label": "Dates",
+          "value": "November 16 to December 16, 2026"
+        },
+        {
+          "label": "Type",
+          "value": "Full road closure"
+        },
+        {
+          "label": "Detour",
+          "value": "Signed, via Main Street and Mountain Street"
+        },
+        {
+          "label": "Residents in the closed section",
+          "value": "Access maintained, coordinated with the contractor"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Getting around it",
+      "id": "detour"
+    },
+    {
+      "kind": "p",
+      "text": "Detour signs will direct motorists, with traffic routed by Main Street and Mountain Street. For people who live within the closed section, the Town says access will be maintained and coordinated with the contractor as construction progresses."
+    },
+    {
+      "kind": "section",
+      "heading": "What the notice does not say",
+      "id": "not-stated"
+    },
+    {
+      "kind": "p",
+      "text": "The notice does not name the development the construction is for or describe the work. It gives no working hours, does not say whether pedestrians and cyclists can pass through, and does not say whether the December 16 end date could change. As of November 17, the Town's news page carried no further notice about the closure. Questions about the project go to the Town's Supervisor of Development Construction at 905-873-2600, ext. 2311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Notice of Temporary Road Closure - Confederation Street, Glen Williams",
+      "url": "https://www.haltonhills.ca/Town-Hall/News/Notice-of-Temporary-Road-Closure-Confederation-Street,-Glen-Williams",
+      "published": "2026-11-11",
+      "retrieved": "2026-11-17"
+    }
+  ],
+  "relatedStories": [
+    "halton-hills-fall-2026-road-closures",
+    "halton-hills-roads-2026-resurfacing-reconstruction-contracts",
+    "halton-hills-hamlet-character-preservation-motion"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "hamilton-woodward-primary-clarifiers-contract",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton committee backs a $39.9 million contract to rebuild 1964 clarifiers at the Woodward wastewater plant, $6.6 million over budget",
+  "dek": "Public Works Committee voted to add $6,552,966 from the water reserve so the City can award a $39.9 million contract to Maple Reinders Constructors Ltd. to upgrade eight original primary clarifiers and the scum building at the Woodward plant.",
+  "summary": "Committee backs extra $6.6 million to award a $39.9 million Woodward plant upgrade.",
+  "tldr": [
+    "The lowest compliant bid, from Maple Reinders Constructors Ltd., was $39,911,359, against a budget of $35,358,393.",
+    "Committee backed $6,552,966 more from the Waterworks Capital Reserve, including $2 million of extra contingency.",
+    "Bidders' 90-day commitment to hold their prices ends October 18, 2026."
+  ],
+  "whyItMatters": "The clarifiers are original 1964 equipment at the Woodward plant, and staff say delaying the work would raise the risk to the plant's compliance with its environmental approval and add costs.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-10-02",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "status": "recommended",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "Woodward wastewater plant clarifiers: $39.9M contract",
+  "seoDescription": "Hamilton committee backs adding $6.6 million to award a $39.9 million contract to rebuild 1964 clarifiers at the Woodward Wastewater Treatment Plant.",
+  "keyDates": [
+    {
+      "date": "2026-10-18",
+      "precision": "day",
+      "label": "Woodward clarifier tender: bid irrevocability period ends",
+      "detail": "The 90-day period during which bidders must hold their prices on Contract C13-12-26 ends October 18, 2026.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the committee approved",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton's Public Works Committee voted 8 to 0 on October 2, 2026, to approve an additional $6,552,966 in capital funding from Waterworks Capital Reserve #108005 and to direct the General Manager of Public Works to award Contract C13-12-26 to Maple Reinders Constructors Ltd., according to the committee's minutes. The contract covers upgrades to Primary Clarifiers (Galleries 1-8) and the Scum Building at the Woodward Wastewater Treatment Plant."
+    },
+    {
+      "kind": "facts",
+      "caption": "From staff Report PW26093 (October 2, 2026)",
+      "rows": [
+        {
+          "label": "Lowest compliant bid",
+          "value": "$39,911,359 (Maple Reinders Constructors Ltd.)"
+        },
+        {
+          "label": "Second-lowest bid",
+          "value": "$39,991,212, a difference of $79,853 or 0.2%"
+        },
+        {
+          "label": "Bids received",
+          "value": "3"
+        },
+        {
+          "label": "Approved budget",
+          "value": "$35,358,393"
+        },
+        {
+          "label": "Additional funding",
+          "value": "$6,552,966, including $2 million more contingency"
+        },
+        {
+          "label": "New total budget requirement",
+          "value": "$41,911,359"
+        },
+        {
+          "label": "Reserve balance",
+          "value": "$16.1 million before the draw"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the work is needed",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "The report says the eight primary clarifiers and the scum building were built as part of the original plant in 1964, and a condition assessment found rehabilitation and repair needs. Hatch Ltd. was retained in 2023 for engineering. Staff say rehabilitating the clarifiers and replacing end-of-life sludge and scum removal equipment maintains reliable primary treatment and protects water quality in Hamilton Harbour and Lake Ontario."
+    },
+    {
+      "kind": "p",
+      "text": "The tender was issued in May 2026 and closed on July 20, 2026. Staff said the low bid came in above the estimate for pre-construction items, concrete and electrical work, and included added scope issued by addenda. With the extra money, total contingency would be 11% of the budget; the report says up to 15% is typical for complex refurbishments at an operating plant."
+    },
+    {
+      "kind": "section",
+      "heading": "The alternatives staff rejected",
+      "id": "alternatives"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Negotiating a smaller scope, which staff said risked process upsets at the plant.",
+        "Cancelling and re-tendering, which staff said would raise compliance risk under the plant's Environmental Compliance Approval because these areas are end-of-life, and add costs.",
+        "Asking bidders to hold prices past October 18, 2026, until the 2027 water budget, which staff said bidders were not obliged to accept."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The report says the funding comes from the reserve and avoids new debt or pressure on water rates. This is a committee decision; the committee's minutes were on the October 7, 2026, Council agenda, but Council's minutes were not yet posted when this story was written, so Council's approval is not confirmed here."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Public Works Committee Minutes PWC 26-012, October 2, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510431",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "PW26093 – Primary Clarifiers (Galleries 1-8) & Scum Building Upgrades, Woodward Wastewater Treatment Plant",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=509588",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-burlington-wentworth-sewage-leak-conviction"
+  ]
+}

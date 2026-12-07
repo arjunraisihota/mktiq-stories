@@ -1,0 +1,120 @@
+{
+  "slug": "pickering-chestnut-hill-recreation-complex-pool-swims-cancelled-december-4-to-6-closed-december-14-to-27-2026",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Chestnut Hill pool: swims cancelled from 2 pm Friday, December 4, then closed December 14 to 27",
+  "dek": "A swim meet cancels public swims and programs from Friday afternoon to Sunday, and annual maintenance closes the main pool and tot pool for two weeks before reopening December 28.",
+  "summary": "Pickering's Chestnut Hill Developments Recreation Complex pool cancels swims for a meet from December 4 to 6 and closes for maintenance from December 14 to 27.",
+  "tldr": [
+    "All public swims and swim programs are cancelled from 2:00 pm Friday, December 4, through Sunday, December 6, for a swim meet.",
+    "The main pool and tot pool close for annual maintenance from Monday, December 14, to Sunday, December 27.",
+    "Both pools reopen Monday, December 28."
+  ],
+  "whyItMatters": "Anyone who swims or has a child in lessons at the Chestnut Hill complex will need another day or another pool for these dates.",
+  "whatsNext": "The pools reopen on Monday, December 28, 2026.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "records": {
+    "facilities": [
+      "chestnut-hill-developments-recreation-complex"
+    ]
+  },
+  "place": {
+    "focal": [
+      {
+        "facility": "chestnut-hill-developments-recreation-complex"
+      }
+    ]
+  },
+  "seoTitle": "Pickering Chestnut Hill pool closures, Dec 4 to 28",
+  "seoDescription": "Chestnut Hill Developments Recreation Complex pool in Pickering: swims cancelled December 4 to 6 for a meet, closed December 14 to 27 for maintenance.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Swims cancelled from 2 pm",
+      "detail": "Public swims and swim programs cancelled to December 6 for a swim meet.",
+      "kind": "milestone",
+      "time": "14:00"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Pool closes for annual maintenance",
+      "detail": "Main pool and tot pool closed to December 27.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "Pool reopens",
+      "detail": "Main pool and tot pool reopen after maintenance.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Swim meet, December 4 to 6",
+      "id": "meet"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Pickering says all public swims and swim programs at the Chestnut Hill Developments Recreation Complex pool will be cancelled beginning at 2:00 pm on Friday, December 4, 2026, until Sunday, December 6, inclusive, for a swim meet."
+    },
+    {
+      "kind": "section",
+      "heading": "Annual maintenance, December 14 to 27",
+      "id": "maintenance"
+    },
+    {
+      "kind": "p",
+      "text": "In a notice dated December 2, the City says both the pool and the tot pool at the complex will close for annual maintenance from Monday, December 14, until Sunday, December 27, 2026, inclusive. The main pool and tot pool reopen on Monday, December 28."
+    },
+    {
+      "kind": "facts",
+      "caption": "Dates at a glance",
+      "rows": [
+        {
+          "label": "Friday, December 4, from 2:00 pm, to Sunday, December 6",
+          "value": "Public swims and swim programs cancelled (swim meet)"
+        },
+        {
+          "label": "Monday, December 14, to Sunday, December 27",
+          "value": "Main pool and tot pool closed (annual maintenance)"
+        },
+        {
+          "label": "Monday, December 28",
+          "value": "Main pool and tot pool reopen"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's Service Disruption Line is 1.866.278.9993. The notices do not say which other pools residents could use during the closures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Closure - Chestnut Hill Developments Recreation Complex Pool",
+      "url": "https://www.pickering.ca/news/posts/notice-of-closure-chestnut-hill-developments-recreation-complex-pool/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Cancellation - CHDRC Pool",
+      "url": "https://www.pickering.ca/news/posts/notice-of-cancellation-chdrc-pool-1/",
+      "published": "2026-11-04",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

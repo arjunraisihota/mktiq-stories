@@ -1,0 +1,98 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "infrastructure-ontario-science-lab-glenorchy",
+  "headline": "Province plans a science lab near Oakville's hospital in a four-storey building",
+  "dek": "Infrastructure Ontario wants a new provincial science facility — environmental and radiological laboratory services — in a four-storey building off William Halton Parkway, with a subdivision creating three lots and a new road link to Hospital Gate.",
+  "summary": "The Province wants a four-storey science lab near Oakville's hospital in Glenorchy.",
+  "tldr": [
+    "Infrastructure Ontario wants to build a four-storey provincial science lab — environmental and radiological testing — off William Halton Parkway near the hospital.",
+    "A subdivision would create three lots and a new road link to Hospital Gate.",
+    "A statutory public meeting was held July 7, 2026."
+  ],
+  "whyItMatters": "It would bring a provincial lab and jobs to the Glenorchy area near Oakville Trafalgar Memorial Hospital.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-06-16",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [
+    "glenorchy"
+  ],
+  "seoTitle": "Provincial science lab proposed by Oakville hospital",
+  "seoDescription": "Infrastructure Ontario proposes a four-storey provincial science lab near Oakville's hospital off William Halton Parkway, with a three-lot subdivision.",
+  "keyDates": [
+    {
+      "date": "2026-07-07",
+      "precision": "day",
+      "label": "Statutory public meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's proposed",
+      "id": "whats-proposed"
+    },
+    {
+      "kind": "p",
+      "text": "Infrastructure Ontario — His Majesty the King in right of Ontario, through Ontario Infrastructure and Lands Corporation — has applied for an Official Plan Amendment and Zoning By-law Amendment (files OPA1326.06 and Z.1326.06) to permit a new provincial science facility providing environmental and radiological laboratory services. The site is on the north side of William Halton Parkway, east of Hospital Gate and west of Glenorchy Road, in Ward 7."
+    },
+    {
+      "kind": "section",
+      "heading": "What the applications would change",
+      "id": "what-would-change"
+    },
+    {
+      "kind": "p",
+      "text": "The amendments would allow the facility in a four-storey building rather than the minimum six storeys, set site-specific urban design guidelines, and remove the Hold 'H22' symbol from the eastern development block. A related plan of subdivision (24T-26003/1326) would create three lots and extend a road connecting Glenorchy Road to Hospital Gate."
+    },
+    {
+      "kind": "facts",
+      "caption": "The proposal",
+      "rows": [
+        {
+          "label": "Applicant",
+          "value": "Infrastructure Ontario"
+        },
+        {
+          "label": "Use",
+          "value": "Provincial environmental and radiological laboratory"
+        },
+        {
+          "label": "Height",
+          "value": "Four storeys"
+        },
+        {
+          "label": "Files",
+          "value": "OPA1326.06; Z.1326.06; subdivision 24T-26003/1326"
+        },
+        {
+          "label": "Ward",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to weigh in",
+      "id": "how-to-weigh-in"
+    },
+    {
+      "kind": "p",
+      "text": "The statutory public meeting was held July 7, 2026, at 6:30 p.m. in the Council Chamber at Town Hall. Written submissions go to the Town Clerk at townclerk@oakville.ca, and the planner on the file is Catherine Buckerfield, 905-845-6601 extension 2084."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of complete application and statutory public meeting for Infrastructure Ontario on July 7, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-complete-application-and-statutory-public-meeting-for-infrastructure-ontario-on-july-7-20/",
+      "published": "2026-06-16",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

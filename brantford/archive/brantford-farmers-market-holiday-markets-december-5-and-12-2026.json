@@ -1,0 +1,99 @@
+{
+  "slug": "brantford-farmers-market-holiday-markets-december-5-and-12-2026",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Brantford Farmers' Market holds Holiday Markets with Santa on Saturdays, December 5 and 12",
+  "dek": "The Brantford Farmers' Market at 79 Icomm Drive will host its 2026 Holiday Market on two Saturdays, December 5 and 12, from 7 a.m. to 2 p.m., with Santa Claus visiting from 10 a.m. to noon both days.",
+  "summary": "Holiday Markets Dec. 5 and 12 at the Brantford Farmers' Market, with Santa from 10 a.m. to noon.",
+  "tldr": [
+    "Holiday Markets run on Saturday, December 5 and Saturday, December 12, from 7 a.m. to 2 p.m., at 79 Icomm Drive.",
+    "Santa Claus will be there from 10 a.m. to 12 p.m. both days for photos and questions about the North Pole.",
+    "Free candy canes and a holiday scavenger hunt for children are planned, alongside local vendors."
+  ],
+  "publishedAt": "2026-11-27",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford Farmers' Market Holiday Markets: Dec. 5 and 12",
+  "seoDescription": "The Brantford Farmers' Market hosts Holiday Markets on Saturdays, December 5 and 12, 2026, 7 a.m. to 2 p.m., with Santa Claus from 10 a.m. to noon.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "time": "07:00",
+      "precision": "day",
+      "label": "Holiday Market at the Brantford Farmers' Market",
+      "detail": "7 a.m. to 2 p.m.; Santa 10 a.m. to noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "07:00",
+      "precision": "day",
+      "label": "Second Holiday Market at the Brantford Farmers' Market",
+      "detail": "7 a.m. to 2 p.m.; Santa 10 a.m. to noon",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Two Saturdays in December",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford is inviting residents and visitors to the 2026 Holiday Market at the Brantford Farmers' Market, 79 Icomm Drive, on Saturday, December 5, and Saturday, December 12, from 7 a.m. to 2 p.m. Santa Claus will appear at both from 10 a.m. to 12 p.m. to greet guests, pose for photos and answer questions about the North Pole, the City said in a release on November 27."
+    },
+    {
+      "kind": "facts",
+      "caption": "As the City lists it",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Brantford Farmers' Market, 79 Icomm Drive"
+        },
+        {
+          "label": "When",
+          "value": "Saturdays, December 5 and 12, 2026, 7 a.m. to 2 p.m."
+        },
+        {
+          "label": "Santa Claus",
+          "value": "10 a.m. to 12 p.m. both days"
+        },
+        {
+          "label": "For children",
+          "value": "Free candy canes and a holiday scavenger hunt"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's on offer",
+      "id": "vendors"
+    },
+    {
+      "kind": "p",
+      "text": "Local vendors will sell holiday gifts, fresh produce, baked goods, handmade crafts and prepared meals, the City says. The market has served Brantford and area since 1848 and, according to the City, draws between 1,500 and 3,500 people a week, with regular offerings that include meat, dairy, flowers and a breakfast and lunch counter."
+    },
+    {
+      "kind": "note",
+      "text": "The release is from the City's Communications and Community Engagement office, 519-759-4150. More market information is at Brantford.ca/FarmersMarket."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Brantford Farmers' Market to host Holiday Markets on December 5 and 12",
+      "url": "https://www.brantford.ca/news/posts/brantford-farmers-market-to-host-holiday-markets-on-december-5-and-12/",
+      "published": "2026-11-27",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

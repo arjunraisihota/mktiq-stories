@@ -1,0 +1,329 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-20"
+  },
+  "slug": "oakville-closing-this-week-2026-10-20",
+  "headline": "Closing this week in Oakville, October 20 to 26: the voters' list, Bronte Beach Park, a pool, two roads and Election Day",
+  "dek": "Seven days of deadlines and closures: voters' list changes end Friday at noon, Glen Abbey pool shuts for a day, Bronte Beach Park closes for the boat lift, Margaret Drive reopens, and Monday brings Election Day, the first leaf pickup and a parade cut-off.",
+  "summary": "This week's Oakville deadlines and closures, October 20 to 26, from the voters' list cut-off to Election Day.",
+  "tldr": [
+    "Friday, October 23 at noon is the last chance to add or change your name on the voters' list online; Margaret Drive and Elmwood Road are due to reopen the same day.",
+    "Glen Abbey pool is closed Wednesday, October 21 from 7:30 a.m. to 4 p.m.; Bronte Beach Park is closed Saturday and Sunday, October 24 and 25, for the boat lift.",
+    "Monday, October 26 is Election Day (10 a.m. to 8 p.m.), the first day of loose leaf collection, the start of a Spruce Street closure and the parade volunteer deadline."
+  ],
+  "whyItMatters": "Most of these dates cannot be recovered once they pass: a missed voters' list change means voting with ID, a missed parade application means waiting a year, and a closed park or pool means a changed plan.",
+  "publishedAt": "2026-10-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "schools",
+    "transit",
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "bronte",
+    "glen-abbey",
+    "old-oakville"
+  ],
+  "townWide": true,
+  "seoTitle": "Closing this week in Oakville: Oct 20–26, 2026",
+  "seoDescription": "Oakville deadlines and closures, Oct 20–26, 2026: voters' list cut-off Oct 23, Glen Abbey pool Oct 21, Bronte Beach Park Oct 24–25, Election Day Oct 26.",
+  "seeAlso": [
+    {
+      "lead": "Before Monday:",
+      "label": "How to vote in Oakville's 2026 election",
+      "href": "/election-2026/how-to-vote/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-10-21",
+      "precision": "day",
+      "time": "07:30",
+      "label": "Glen Abbey pool closed for maintenance",
+      "detail": "7:30 a.m. to 4 p.m.; aquatic programs cancelled.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-22",
+      "precision": "day",
+      "time": "18:30",
+      "label": "HCDSB Kindergarten open house, St. Andrew C.E.S.",
+      "detail": "6:30 to 7:30 p.m., 145 Millbank Drive.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-10-23",
+      "precision": "day",
+      "time": "12:00",
+      "label": "Voters' list changes close (Am I On the List)",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-23",
+      "precision": "day",
+      "label": "Margaret Drive and Elmwood Road closures scheduled to end",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-24",
+      "precision": "day",
+      "label": "Bronte Beach Park closed for boat lift operations",
+      "detail": "Saturday and Sunday, October 24 and 25.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "time": "20:00",
+      "label": "Election Day: voting locations close",
+      "detail": "40 locations open 10 a.m. to 8 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "time": "23:59",
+      "label": "Santa Claus Parade volunteer applications close",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "label": "Loose leaf collection begins; Spruce Street closes",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-27",
+      "precision": "day",
+      "time": "12:00",
+      "label": "Comments due for the October 28 Committee of Adjustment hearing",
+      "event": "coa-2026-10-28-comment-deadline",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "This is the first issue of a weekly OakvilleIQ list: the deadlines, closures and public meetings that fall in the next seven days, each with the Town or board notice behind it. It is deliberately short. Anything already reported on OakvilleIQ is linked at the foot of the page rather than retold here."
+    },
+    {
+      "kind": "section",
+      "heading": "Day by day",
+      "id": "day-by-day"
+    },
+    {
+      "kind": "facts",
+      "caption": "October 20 to 26, 2026, in date order (Town of Oakville notices unless stated)",
+      "rows": [
+        {
+          "label": "Tuesday, October 20",
+          "value": "Heritage Oakville Advisory Committee, 9:30 a.m.: cancelled, per the Town's published-meetings listing. No Council or Planning and Development Council meeting is scheduled this week."
+        },
+        {
+          "label": "Wednesday, October 21",
+          "value": "Glen Abbey pool closed 7:30 a.m. to 4 p.m. for maintenance on the dehumidification system; all aquatic programs in that window cancelled."
+        },
+        {
+          "label": "Thursday, October 22",
+          "value": "Halton Catholic District School Board Kindergarten open house for Oakville families, 6:30 to 7:30 p.m., St. Andrew Catholic Elementary School, 145 Millbank Drive."
+        },
+        {
+          "label": "Friday, October 23, noon",
+          "value": "Last day to add your name, update your address or check school support on the voters' list through the Town's Am I On the List tool. After this, additions are made at the voting location with identification."
+        },
+        {
+          "label": "Friday, October 23",
+          "value": "Margaret Drive (Elmwood Road to Mary Street) and Elmwood Road (Margaret Drive to Slater Crescent) closures for site servicing are scheduled to end; they were extended from October 9."
+        },
+        {
+          "label": "Saturday and Sunday, October 24 and 25",
+          "value": "Bronte Beach Park closed at the entrance driveway for boat lift operations: park and green space, playground, parking lot and boat ramp all unavailable."
+        },
+        {
+          "label": "Sunday, October 25",
+          "value": "Bronte Farmers' Market's Haunts and Harvest fall edition, the last market of the season (Bronte Village BIA)."
+        },
+        {
+          "label": "Monday, October 26, 10 a.m. to 8 p.m.",
+          "value": "Election Day. Forty voting locations; vote at any location in your ward. Unofficial results on elections.oakville.ca after all locations close."
+        },
+        {
+          "label": "Monday, October 26",
+          "value": "Fall loose leaf collection begins in designated neighbourhoods and runs to December 4; leaves out by 7 a.m. on the first day of your zone's week, and not more than seven days early."
+        },
+        {
+          "label": "Monday, October 26",
+          "value": "Spruce Street closes from Reynolds Street to Allan Street until November 20 for site servicing; detour via Reynolds Street, Maple Avenue and Allan Street, local access maintained, driveway access limited."
+        },
+        {
+          "label": "Monday, October 26, 11:59 p.m.",
+          "value": "Applications close for Santa Claus Parade volunteers (costumed characters and more). Float, walking group and band applications stay open until November 1."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Already in effect",
+      "id": "in-effect"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Advance voting ended Sunday, October 18 with 14,787 ballots cast, 8.35 per cent of Oakville's electors. There is no further advance voting; the next chance to vote is Election Day.",
+        "The Oakville Museum's free Haunted Happenings guided tours continue Tuesday to Sunday, 1 to 4 p.m., to October 31; the ticketed family day is Saturday, October 24 and needs pre-registration.",
+        "The Older Adult Plan survey for residents 50 and over stays open until Friday, October 30, online or on paper at any Town community centre or older adults centre."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Next week, for the diary",
+      "id": "next-week"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Tuesday, October 27: Inglehart Street North closes from Trafalgar Road to Cornwall Road until November 24 for Halton Region watermain and wastewater main work; detour via Trafalgar Road, Cornwall Road, Reynolds Street and Spruce Street. Also noon on October 27 is the cut-off for written comments and requests to speak at the next day's Committee of Adjustment hearing (coarequests@oakville.ca).",
+        "Wednesday, October 28, 7 p.m.: Committee of Adjustment, virtual, with six minor variance applications on the published agenda, including 160 Trafalgar Road, 624 Third Line and 80 Second Street.",
+        "Friday, October 30: Older Adult Plan survey closes.",
+        "Saturday, October 31, 5 to 10 p.m.: sections of Douglas Avenue (Macdonald Road to Galt Avenue, and Sheddon Avenue to Palmer Avenue) close for two street parties, with no local access through the closed sections.",
+        "Monday, November 9, 6:30 p.m.: a Special Council meeting is listed in the Council Chamber, the first Council meeting on the Town's calendar after the election."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Every item above links to a Town, school board or BIA notice in the sources list. If a date here is wrong or has moved, tell us and we will correct it and say so. The next issue covers October 27 to November 2."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "eSCRIBE Published Meetings — upcoming meetings",
+      "url": "https://pub-oakville.escribemeetings.com/?FillWidth=1",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Glen Abbey pool will be closed on October 21, 2026 from 7:30 a.m. to 4 p.m. for maintenance",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/glen-abbey-pool-will-be-closed-on-october-21-2026-for-maintenance/",
+      "published": "2026-10-14",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Journey into Kindergarten with HCDSB! Explore Fall Open Houses",
+      "url": "https://www.hcdsb.org/2026/09/journey-into-kindergarten-with-hcdsb-explore-fall-open-houses/",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Voters' List Information",
+      "url": "https://www.oakville.ca/town-hall/elections/voters/voters-list-information/",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closures on Margaret Drive and Elmwood Road extended to October 23, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closures-on-margaret-drive-and-elmwood-road-starting-october-5-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Bronte Beach Park roadway will be closed October 24 and 25, 2026 for boat lift operations",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/bronte-beach-park-roadway-will-be-closed-october-24-and-25-2026-for-boat-lift-operations/",
+      "published": "2026-10-15",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Bronte Village BIA",
+      "title": "The Bronte Farmers' Market: A Summer of Local Finds, Village Connections and Community Impact",
+      "url": "https://bronte-village.ca/the-bronte-farmers-market-a-summer-of-local-finds-village-connections-and-community-impact/",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Close to 15,000 ballots cast during advance voting for 2026 Municipal Election",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/close-to-15-000-ballots-cast-during-advance-voting-for-2026-municipal-election/",
+      "published": "2026-10-19",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Vote to shape Oakville's future on October 26, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/vote-to-shape-oakville%E2%80%99s-future-on-october-26-2026/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "The Town of Oakville's 2026 fall Loose Leaf Collection Program starts Monday, October 26",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/the-town-of-oakville-2026-fall-loose-leaf-collection-program-starts-monday-october-26/",
+      "published": "2026-10-08",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Spruce Street from Reynolds Street to Allan Street starting October 26, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-spruce-street-from-reynolds-street-to-allan-street-starting-october-26-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Get involved in Oakville's 2026 Santa Claus Parade",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/get-involved-in-oakville%E2%80%99s-2026-santa-claus-parade/",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Haunted Happenings at the Oakville Museum",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/haunted-happenings-at-the-oakville-museum/",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Help shape the future of older adult services in Oakville",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/help-shape-the-future-of-older-adult-services-in-oakville/",
+      "published": "2026-09-15",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Inglehart Street starting October 27, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-inglehart-street-starting-october-27-2026/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Committee of Adjustment - October 28, 2026 (agenda)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=5613b27d-211b-44cf-87ca-088ddea2ed29&Agenda=Agenda&lang=English",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closures on Douglas Avenue for street parties on October 31, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closures-on-douglas-avenue-for-street-parties-on-october-31-2026/",
+      "published": "2026-10-15",
+      "retrieved": "2026-10-20"
+    }
+  ],
+  "relatedStories": [
+    "oakville-advance-voting-turnout-2026-election",
+    "oakville-how-to-vote-2026-election",
+    "oakville-october-2026-road-closures",
+    "oakville-fall-loose-leaf-collection-2026",
+    "oakville-santa-claus-parade-november-2026",
+    "oakville-kindergarten-2027-registration-open-houses",
+    "oakville-bronte-farmers-market-2026-season-summary",
+    "oakville-committee-of-adjustment-october-28-2026",
+    "oakville-inglehart-street-closure-trafalgar-watermain-2026",
+    "oakville-older-adult-plan-2027-2037-survey",
+    "oakville-museum-haunted-happenings-2026"
+  ]
+}

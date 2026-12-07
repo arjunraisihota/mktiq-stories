@@ -1,0 +1,109 @@
+{
+  "slug": "durham-district-school-board-kindergarten-online-registration-opens-january-5-2027-for-2027-2028-school-year",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "DDSB kindergarten online registration for 2027/2028 opens Jan. 5, 2027; the board urges signing up by June 1",
+  "dek": "The Durham District School Board says all new kindergarten students register online at their designated home school. Children must turn 4 or 5 by December 31 of the year they start.",
+  "summary": "DDSB online kindergarten registration for 2027/2028 opens January 5, 2027, at the home school.",
+  "tldr": [
+    "The Durham District School Board says online registration for the 2027/2028 school year opens on January 5, 2027.",
+    "Junior Kindergarten requires a child to be 4 by December 31 of the current year; Senior Kindergarten requires 5 by that date.",
+    "The board encourages registering before June 1; families who register after that are contacted during the last week of August."
+  ],
+  "whyItMatters": "Families in the DDSB, which serves Oshawa, need to register at the designated home school and can find it with the board's school locator tool.",
+  "whatsNext": "Online registration opens Monday, January 5, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "author": "OshawaIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "DDSB kindergarten registration opens Jan. 5, 2027",
+  "seoDescription": "The Durham District School Board says online kindergarten registration for 2027/2028 opens Jan. 5, 2027, at your designated home school. Sign up by June 1.",
+  "keyDates": [
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "DDSB online kindergarten registration opens",
+      "detail": "For the 2027/2028 school year.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-06-01",
+      "precision": "day",
+      "label": "DDSB's suggested registration date",
+      "detail": "Registering before June 1 lets families connect with the school team; later registrants are contacted in the last week of August.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the board says",
+      "id": "board"
+    },
+    {
+      "kind": "p",
+      "text": "The Durham District School Board (DDSB) requires online registration for all new students entering kindergarten. Its Kindergarten page says online registration for the 2027/2028 school year will open on January 5, 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "Age and school rules on the DDSB page",
+      "rows": [
+        {
+          "label": "Junior Kindergarten",
+          "value": "The child must be 4 years old by December 31 in the current year"
+        },
+        {
+          "label": "Senior Kindergarten",
+          "value": "The child must be 5 years old by December 31 in the current year"
+        },
+        {
+          "label": "Which school",
+          "value": "All kindergarten students must register at their designated home school; the board points to a school locator tool"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "how"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Use the school locator tool to find the school designated as the home school for your address.",
+        "Create a parent account or log in to an existing one.",
+        "Online help is through the office staff of the school you are registering for; school contact details are in the board's school directory at schooldirectory.ddsb.ca."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The page also says to select the 2026-2027 school year once the parent account has been created. It does not explain the difference from the 2027/2028 year in the opening line, so families who are unsure which year to pick should ask their school."
+    },
+    {
+      "kind": "section",
+      "heading": "Timing and French Immersion",
+      "id": "timing"
+    },
+    {
+      "kind": "p",
+      "text": "The board encourages families to register before June 1 so they can connect with the school team and prepare for the first day in September. DDSB schools are closed in July and August, and families who register after June 1 are contacted in the last week of August."
+    },
+    {
+      "kind": "p",
+      "text": "Kindergarten is no longer offered at single-track French Immersion schools. A child interested in French Immersion registers at the designated home school and can transfer to the closest single-track French Immersion school in the spring before Grade One, the board says."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham District School Board",
+      "title": "Kindergarten",
+      "url": "https://www.ddsb.ca/families/early-years/kindergarten/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

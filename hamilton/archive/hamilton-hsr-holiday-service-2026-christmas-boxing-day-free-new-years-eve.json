@@ -1,0 +1,132 @@
+{
+  "slug": "hamilton-hsr-holiday-service-2026-christmas-boxing-day-free-new-years-eve",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-17"
+  },
+  "headline": "HSR holiday service 2026: last Christmas Day buses leave downtown about 9 p.m., and rides are free after 6 p.m. on New Year's Eve",
+  "dek": "The City's HSR holiday table lists a later start and last downtown trips at about 9 p.m. on Christmas Day, a mix of Saturday and Sunday schedules on Boxing Day, and weekday service with free rides after 6 p.m. on New Year's Eve.",
+  "summary": "HSR's Christmas Day, Boxing Day and New Year's Eve service for 2026, with free rides after 6 p.m. on December 31.",
+  "tldr": [
+    "Christmas Day, Friday, December 25: buses start slightly later than usual and the last trips leave downtown at approximately 9 p.m.",
+    "Boxing Day, Saturday, December 26: Routes 1, 2, 16, 21, 25, 26, 41 and 43 run a Saturday schedule; all other routes that normally run on Sundays run a Sunday schedule.",
+    "New Year's Eve, Thursday, December 31: buses run a weekday schedule, with free service after 6 p.m."
+  ],
+  "whyItMatters": "The last buses from downtown on Christmas Day leave at about 9 p.m., Boxing Day service depends on the route, and HSR service is free after 6 p.m. on New Year's Eve.",
+  "publishedAt": "2026-11-17",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HSR holiday schedule 2026: Christmas, free New Year's Eve",
+  "seoDescription": "HSR's 2026 holiday service: last Christmas Day trips leave downtown about 9 p.m., a split Boxing Day schedule, and free rides after 6 p.m. New Year's Eve.",
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Christmas Day HSR service",
+      "detail": "Buses start slightly later than usual; last trips leave downtown at approximately 9 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "Boxing Day HSR service",
+      "detail": "Routes 1, 2, 16, 21, 25, 26, 41 and 43 on a Saturday schedule; other Sunday routes on a Sunday schedule.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve: HSR free after 6 p.m.",
+      "detail": "Buses operate on a weekday service schedule.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Christmas Day and Boxing Day",
+      "id": "christmas-boxing-day"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's HSR Holiday Schedules page sets out the level of service that will operate on each 2026 holiday. On Christmas Day, Friday, December 25, buses will start slightly later than usual and the last trips leaving downtown will be at approximately 9 p.m. The page does not give first-trip times for individual routes."
+    },
+    {
+      "kind": "p",
+      "text": "On Boxing Day, Saturday, December 26, Routes 1, 2, 16, 21, 25, 26, 41 and 43 will operate on a Saturday service schedule. All other routes that normally operate on Sundays will run on a Sunday schedule."
+    },
+    {
+      "kind": "facts",
+      "caption": "HSR service on the remaining 2026 holidays, as listed by the City of Hamilton",
+      "rows": [
+        {
+          "label": "Friday, December 25 (Christmas Day)",
+          "value": "Buses start slightly later than usual; last trips leave downtown at approximately 9 p.m. Customer service closed."
+        },
+        {
+          "label": "Saturday, December 26 (Boxing Day)",
+          "value": "Routes 1, 2, 16, 21, 25, 26, 41 and 43 on a Saturday schedule; all other routes that normally operate on Sundays on a Sunday schedule. Customer service closed."
+        },
+        {
+          "label": "Thursday, December 31 (New Year's Eve)",
+          "value": "Weekday service schedule; free service after 6 p.m. Customer service open."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "New Year's Eve",
+      "id": "new-years-eve"
+    },
+    {
+      "kind": "p",
+      "text": "On New Year's Eve, Thursday, December 31, buses will operate on a weekday service schedule, and the table lists free service after 6 p.m. The page does not give an end time for the free service. HSR's customer service is listed as open that day."
+    },
+    {
+      "kind": "section",
+      "heading": "What a Sunday schedule means",
+      "id": "sunday-schedule"
+    },
+    {
+      "kind": "p",
+      "text": "Where a holiday runs on a Sunday schedule, the City says TransCab service will align with HSR Sunday schedules and two routes do not provide service: 12 Wentworth and 42 Mohawk East. Unless otherwise specified, the last trips leave downtown at approximately midnight."
+    },
+    {
+      "kind": "section",
+      "heading": "Customer service and what is not listed",
+      "id": "customer-service"
+    },
+    {
+      "kind": "p",
+      "text": "HSR's Customer Service Centre at 36 Hunter Street East will be closed on holidays, the page says, and the table shows it closed on Christmas Day and Boxing Day. Phone service is available daily, including holidays, from 7:30 a.m. to 8 p.m. at 905-546-2489."
+    },
+    {
+      "kind": "p",
+      "text": "The table is headed 2026 Holidays and its last row is New Year's Eve. It has no row for Christmas Eve, and it does not yet list New Year's Day 2027. The City says the information is subject to change based on seasonal schedules. The page was last modified on February 6, 2026."
+    },
+    {
+      "kind": "note",
+      "text": "Service levels are as listed on the City of Hamilton's HSR Holiday Schedules page on November 17, 2026. The page points riders to HSR's schedules for the Sunday timetable on each route; check it again closer to the holidays, since the City says the information can change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "HSR Holiday Schedules",
+      "url": "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/hsr-holiday-schedules",
+      "published": "2026-02-06",
+      "retrieved": "2026-11-17"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-holiday-garbage-collection-christmas-2026-christmas-tree-pickup-january",
+    "hamilton-hsr-explained-fares-transfers-service-alerts",
+    "hamilton-hsr-detours-into-december-2026"
+  ]
+}

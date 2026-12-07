@@ -1,0 +1,123 @@
+{
+  "slug": "pickering-2027-budget-virtual-presentation-thursday-december-10-survey-closes-friday-december-11-2026",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Pickering's 2027 budget: virtual Q&A Thursday, December 10; survey closes Friday, December 11",
+  "dek": "The City will post its draft 2027 Capital Budget on Monday, December 7, hold a livestreamed question session on December 10 and take survey answers to December 11.",
+  "summary": "Pickering residents can comment on the 2027 budget through a survey to December 11 and a virtual presentation on December 10; the draft capital budget is posted December 7.",
+  "tldr": [
+    "The Senior Staff Recommended Draft 2027 Capital Budget and Forecast is to be posted on Monday, December 7.",
+    "A virtual presentation and question session with the Director, Finance and Treasurer runs Thursday, December 10, from 7 to 8 pm.",
+    "The 2027 Budget Priorities Survey closes Friday, December 11."
+  ],
+  "whyItMatters": "Residents can ask questions and give input before the Mayor's proposed 2027 budgets are posted on January 29, 2027.",
+  "whatsNext": "The Mayor's Proposed 2027 Capital Budget and Forecast and the 2027 Current Budget are to be posted on January 29, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "PickeringIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pickering 2027 budget: Dec 10 Q&A, survey to Dec 11",
+  "seoDescription": "Pickering's 2027 budget calendar: draft capital budget posted December 7, virtual Q&A December 10 at 7 pm, survey closes December 11.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Draft 2027 Capital Budget posted",
+      "detail": "Senior Staff Recommended Draft 2027 Capital Budget and Forecast goes on the City website.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Virtual 2027 budget presentation",
+      "detail": "Livestream with the Director, Finance and Treasurer, 7 to 8 pm.",
+      "kind": "meeting",
+      "time": "19:00"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "2027 Budget Priorities Survey closes",
+      "detail": "Deadline for the City's budget survey.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-29",
+      "precision": "day",
+      "label": "Mayor's proposed 2027 budgets posted",
+      "detail": "Capital Budget and Forecast and Current Budget go on the City website.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The dates",
+      "id": "dates"
+    },
+    {
+      "kind": "facts",
+      "caption": "Pickering 2027 budget calendar",
+      "rows": [
+        {
+          "label": "Monday, December 7, 2026",
+          "value": "Senior Staff Recommended Draft 2027 Capital Budget and Forecast posted for public review and feedback"
+        },
+        {
+          "label": "Thursday, December 10, 2026, 7 to 8 pm",
+          "value": "Virtual presentation and question session with the Director, Finance and Treasurer"
+        },
+        {
+          "label": "Friday, December 11, 2026",
+          "value": "2027 Budget Priorities Survey closes (it opened November 18)"
+        },
+        {
+          "label": "Friday, January 29, 2027",
+          "value": "Mayor's Proposed 2027 Capital Budget and Forecast and 2027 Current Budget posted"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City of Pickering announced the opportunities on November 18. The December 10 session will be livestreamed on the City's Facebook page (Facebook.com/CityofPickering) and YouTube channel (YouTube.com/@CityPickering). Residents can ask questions during the stream or send them in advance to socialmedia@pickering.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "What the survey does",
+      "id": "survey"
+    },
+    {
+      "kind": "p",
+      "text": "Feedback from the survey goes to the City's Director, Finance and Treasurer and the Mayor for consideration as the 2027 budget is developed. A separate review of the Draft 2027 User Fees closed on November 30."
+    },
+    {
+      "kind": "section",
+      "heading": "Where property tax dollars go",
+      "id": "tax"
+    },
+    {
+      "kind": "p",
+      "text": "The City's Let's Talk Pickering budget page says 58.38 per cent of property tax dollars go to the Region of Durham, 30.18 per cent to the City of Pickering and 11.44 per cent to the boards of education. It lists City services such as fire, recreation programs, animal services, libraries, road maintenance, parks and streetlights, and Region services such as police, major roads, transit and waste management."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Help Shape Pickering's 2027 Budget",
+      "url": "https://www.pickering.ca/news/posts/help-shape-pickering-s-2027-budget/",
+      "published": "2026-11-19",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Pickering",
+      "title": "Planning Pickering's Budget (Let's Talk Pickering)",
+      "url": "https://letstalkpickering.ca/budget",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

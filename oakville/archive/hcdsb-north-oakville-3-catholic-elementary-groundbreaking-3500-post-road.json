@@ -1,0 +1,212 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-05"
+  },
+  "slug": "hcdsb-north-oakville-3-catholic-elementary-groundbreaking-3500-post-road",
+  "headline": "Construction starts on north Oakville's next Catholic elementary school, a 671-student building at 3500 Post Road",
+  "dek": "The Halton Catholic District School Board broke ground on November 3 on North Oakville #3 Catholic Elementary School, near Burnhamthorpe Road West and Sixth Line. The Province is paying $32.7 million; the board has not given an opening date.",
+  "summary": "HCDSB breaks ground on a 671-student Catholic school at 3500 Post Road, with a child care centre.",
+  "tldr": [
+    "The Halton Catholic District School Board held its groundbreaking and blessing on Tuesday, November 3, marking the start of construction at 3500 Post Road.",
+    "North Oakville #3 Catholic Elementary School is planned for 671 students, with a five-room child care centre the MPP says will hold 88 licensed spaces.",
+    "The Province is funding it with $32.7 million; the board has not published an opening date or a permanent name."
+  ],
+  "whyItMatters": "It is the second new elementary school to start construction in Glenorchy since September, adding Catholic school places and child care where new subdivisions are filling.",
+  "publishedAt": "2026-11-05",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "schools",
+  "alsoIn": [
+    "development",
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "glenorchy"
+  ],
+  "trackerItems": [
+    "north-oakville-3-ces"
+  ],
+  "developments": [
+    "3500-post-rd"
+  ],
+  "place": {
+    "focal": [
+      {
+        "development": "3500-post-rd",
+        "label": "3500 Post Road"
+      }
+    ],
+    "nearby": [
+      {
+        "development": "settler-road-west-and-preserve-drive",
+        "label": "Oakville #5 PS, 3490 Preserve Drive"
+      }
+    ]
+  },
+  "seoTitle": "3500 Post Road: HCDSB breaks ground on new Oakville school",
+  "seoDescription": "HCDSB began building North Oakville #3 Catholic Elementary at 3500 Post Road on Nov. 3: 671 students, 88 child-care spaces, $32.7M from the Province.",
+  "seeAlso": [
+    {
+      "lead": "Every new school being built in Oakville, by stage:",
+      "label": "New schools in Oakville",
+      "href": "/trackers/new-schools/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Catholic District School Board held a groundbreaking and blessing ceremony on Tuesday, November 3, 2026 at the site of its new North Oakville #3 Catholic Elementary School, 3500 Post Road, near Burnhamthorpe Road West and Sixth Line. In a release the next day, the board said the ceremony marked the beginning of construction on a school meant to meet the needs of Oakville's growing Catholic school community."
+    },
+    {
+      "kind": "p",
+      "text": "Board Chair Marvin Duarte and Chief Executive Officer and Chief Education Officer John Klein attended, along with Mayor-elect Jeff Knoll, who is still the Ward 5 Town and Regional Councillor until the new term begins, and Ward 7 councillors Nav Nanda and Scott Xie. Reverend Jerry Punnassery of Mary Mother of God Catholic Church in Oakville blessed the site."
+    },
+    {
+      "kind": "section",
+      "heading": "The school",
+      "id": "the-school"
+    },
+    {
+      "kind": "facts",
+      "caption": "North Oakville #3 Catholic Elementary School, as described by the board and the Town",
+      "rows": [
+        {
+          "label": "Site",
+          "value": "3500 Post Road, near Burnhamthorpe Road West and Sixth Line (Ward 7, Glenorchy)"
+        },
+        {
+          "label": "Students",
+          "value": "671 elementary pupil places"
+        },
+        {
+          "label": "Child care",
+          "value": "A five-room child care centre; 88 licensed spaces, according to the MPP"
+        },
+        {
+          "label": "Provincial funding",
+          "value": "$32.7 million, according to the MPP"
+        },
+        {
+          "label": "Construction start marked",
+          "value": "November 3, 2026"
+        },
+        {
+          "label": "Opening date",
+          "value": "Not published"
+        },
+        {
+          "label": "Permanent name",
+          "value": "Not announced; North Oakville #3 CES is the planning name"
+        },
+        {
+          "label": "Town site plan file",
+          "value": "1315.005/01, with plans submitted in March and July 2026"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The board's release describes a three-storey building. The Town's public site plan file for the same address describes a two-storey elementary school with a child care centre to be run by a third-party provider. The board's school-planning page says it was approved for Ministry of Education capital funding through the 2024-25 Capital Priorities Program."
+    },
+    {
+      "kind": "quote",
+      "text": "With $32.7 million in provincial funding, this new Catholic elementary school will create 671 student spaces and 88 licensed childcare spaces, giving local families greater access to quality education and childcare close to home.",
+      "attribution": "Effie Triantafilopoulos, MPP for Oakville North-Burlington, in a statement quoted in the board's release"
+    },
+    {
+      "kind": "p",
+      "text": "In the same statement, the MPP said the Province has approved six new schools and one school expansion in Oakville North-Burlington since 2018, creating 5,400 student spaces and 440 child-care spaces. That figure covers the whole riding, which includes part of Burlington, not Oakville alone."
+    },
+    {
+      "kind": "section",
+      "heading": "Nearby: the HDSB's Oakville #5 PS",
+      "id": "nearby"
+    },
+    {
+      "kind": "p",
+      "text": "Less than a kilometre to the south, by the Town planning layer's coordinates for the two sites, is the Halton District School Board's Oakville #5 Public School at 3490 Preserve Drive, which broke ground on September 10 and which that board expects to open in fall 2028 with 926 student places and 88 licensed child-care spaces. The two projects together add close to 1,600 elementary places in one corner of Glenorchy."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "Where North Oakville #3 CES stands",
+      "steps": [
+        {
+          "label": "Provincial funding",
+          "detail": "Approved through the 2024-25 Capital Priorities Program.",
+          "state": "done"
+        },
+        {
+          "label": "Site plan",
+          "detail": "Plans filed with the Town in March 2026 and resubmitted in July 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Groundbreaking",
+          "detail": "Ceremony and blessing on November 3, 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Construction",
+          "detail": "Under way; the board says it will post construction reports monthly on its school-planning page.",
+          "state": "now"
+        },
+        {
+          "label": "Name and attendance area",
+          "detail": "Not yet announced.",
+          "state": "next"
+        },
+        {
+          "label": "Opening",
+          "detail": "No date published.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For families, the questions that matter most, which streets the school will serve and when it opens, have not been answered yet. The board sets attendance areas through its own boundary review process, and has published neither an opening year nor a name for the school."
+    },
+    {
+      "kind": "note",
+      "text": "Facts are from the Halton Catholic District School Board's November 4 release and its North Oakville #3 CES planning page, and the Town of Oakville's site plan file, all read November 5, 2026. Funding and child-care figures are the MPP's, as quoted by the board."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "HCDSB Celebrates Groundbreaking and Blessing of New North Oakville #3 Catholic Elementary School",
+      "url": "https://www.hcdsb.org/2026/11/hcdsb-celebrates-groundbreaking-and-blessing-of-new-north-oakville-3-catholic-elementary-school/",
+      "published": "2026-11-04",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "North Oakville #3 Catholic Elementary School",
+      "url": "https://schoolplanning.hcdsb.org/north-oakville-3-ces",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "North Oakville # 3 Catholic Elementary School - 3500 Post Road - 1315.005/01",
+      "url": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-7-development-and-site-plan-applications/north-oakville-3-catholic-elementary-school-3500-post-road-1315-005-01/",
+      "retrieved": "2026-11-05"
+    }
+  ],
+  "relatedStories": [
+    "oakville-elementary-school-groundbreaking",
+    "oakville-kindergarten-2027-registration-open-houses",
+    "new-oakville-secondary-school-name",
+    "hdsb-november-3-2026-oakville-high-school-name-falgarwood-boundary"
+  ]
+}

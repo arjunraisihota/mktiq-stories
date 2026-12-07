@@ -1,0 +1,64 @@
+{
+  "slug": "aurora-committee-of-the-whole-agenda-2026-12-08",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "Aurora committee of the whole agenda Dec. 8: 3 items",
+  "dek": "The Dec. 8 committee of the whole agenda published by Town of Aurora lists 3 items, including FIN26-042 - Budget Principles Policy.",
+  "summary": "Aurora committee of the whole meets Tuesday, Dec. 8: 3 agenda items.",
+  "tldr": [
+    "The Aurora committee of the whole meets Tuesday, Dec. 8.",
+    "3 items are on the agenda."
+  ],
+  "publishedAt": "2026-12-06",
+  "publishedTime": "18:00",
+  "eventDate": "2026-12-06",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora committee of the whole agenda Dec. 8",
+  "seoDescription": "3 items on the Aurora committee of the whole agenda for Dec. 8: FIN26-042 - Budget Principles Policy.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Aurora committee of the whole",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Town of Aurora has published the agenda for the committee of the whole on Tuesday, Dec. 8."
+    },
+    {
+      "kind": "section",
+      "heading": "On the agenda",
+      "id": "agenda"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "FIN26-042 - Budget Principles Policy",
+        "PDS26-094 - Extension of Approval to Draft Plan of Subdivision…",
+        "PDS26-103 - Transfer of Yonge Street Watermain from York Region to Town of Aurora"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "These are agenda titles only. Nothing has been decided; a later story reports decisions once the minutes or results are published."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Aurora committee of the whole agenda Dec. 8",
+      "url": "https://pub-auroraon.escribemeetings.com/Meeting.aspx?Id=a45ffd9a-173f-4c54-b01a-c9260c2df60f&Agenda=Agenda&lang=English&Item=32&Tab=attachments",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-06"
+    }
+  ]
+}

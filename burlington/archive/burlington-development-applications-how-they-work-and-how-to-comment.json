@@ -1,0 +1,263 @@
+{
+  "slug": "burlington-development-applications-how-they-work-and-how-to-comment",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "How development applications work in Burlington, where to see their status and how to have your say",
+  "dek": "Burlington follows a ten-step process under Ontario's Planning Act, from a pre-consultation to a Council decision and a 20-day appeal period. What each step and status label means, and how residents can take part.",
+  "summary": "The City's ten-step planning process, its status labels, and how to comment, speak or appeal.",
+  "tldr": [
+    "Every Official Plan or zoning amendment follows the City's ten steps: pre-consultation, a developer-hosted community meeting, application, neighbour notice, agency review, one or two committee reports, Council, notice of decision and a 20-day appeal period.",
+    "The City's Current Development Projects page lists each file by ward and status (Pre-Application, Received, Under Review, On Hold, Approved, Refused or Appealed).",
+    "Written comments, a delegation at committee or Council, or a request to join a mailing list all keep you informed; the City's notices say taking part before the decision matters for later appeal rights."
+  ],
+  "whyItMatters": "Most decisions on height, density and land use are made at a handful of public meetings, and the appeal window is only 20 days, so knowing where a file sits and how to take part early is what makes a comment count.",
+  "publishedAt": "2026-10-25",
+  "updatedAt": "2026-10-29",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-plains-road-millcroft-appeal-deadline-oct-2026",
+    "burlington-800-burloak-dr-eight-storey-application",
+    "burlington-committee-of-adjustment-minor-variances-and-severances"
+  ],
+  "seoTitle": "Burlington development applications: how to comment",
+  "seoDescription": "Burlington's ten-step planning process, what each application status means, how to comment or speak at a meeting, and the 20-day appeal period to the Ontario Land Tribunal.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What counts as a development application",
+      "id": "what-counts"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario's Planning Act lets any property owner propose a building or land use that does not match the City's Official Plan or Zoning By-law. Those requests are called amendments. City planners review them alongside technical studies, such as traffic, noise and shadow, and gather public input before Council decides."
+    },
+    {
+      "kind": "facts",
+      "caption": "Application types listed on the City's Development Applications page",
+      "rows": [
+        {
+          "label": "Official Plan amendment",
+          "value": "Changes the Official Plan, because the community has changed or an owner asks for it"
+        },
+        {
+          "label": "Zoning by-law amendment",
+          "value": "Needed when a project does not comply with the Zoning By-law"
+        },
+        {
+          "label": "Site plan application",
+          "value": "Controls most new developments, additions and some renovations; approval is needed before a building permit"
+        },
+        {
+          "label": "Plan of subdivision",
+          "value": "Creates new lots and streets in a larger area"
+        },
+        {
+          "label": "Minor variance and consent (severance)",
+          "value": "Decided by the Committee of Adjustment, not Council; see our separate guide"
+        },
+        {
+          "label": "Other approvals",
+          "value": "Part lot control, site alteration permits, zoning clearance certificates, grading and drainage clearance and demolition permits"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The ten steps",
+      "id": "ten-steps"
+    },
+    {
+      "kind": "p",
+      "text": "The City describes its planning process in ten steps. Not every file uses all of them, and a file can loop back through steps if the applicant revises the proposal."
+    },
+    {
+      "kind": "list",
+      "ordered": true,
+      "items": [
+        "Technical pre-consultation: the owner meets City and Halton Region staff, who say which applications and studies are needed. No public comments are taken at this stage.",
+        "Pre-application community meeting: the owner hosts a meeting for residents and businesses nearby and mails notices of it in advance.",
+        "Application submitted: the owner files with fees and studies. Once the City deems it complete, a sign describing the proposal must go up on the property.",
+        "Notification: the City mails a letter to properties within 120 metres of the site (300 metres in a rural area) and asks for written comments. People can ask to be added to a mailing list.",
+        "Circulation: the assigned planner sends the application to agencies, such as Conservation Halton, and to City departments, and may ask the applicant for more information.",
+        "Statutory public meeting and Recommendation Report #1: required by the Planning Act. Staff present the application and comments to the Committee of the Whole, and the public may speak.",
+        "Recommendation Report #2, if needed: after revisions, staff bring a final report recommending approval, modification or refusal to a second public committee meeting.",
+        "Council meeting: Council decides. Council meetings are public and delegations are allowed.",
+        "Notice of Council decision: everyone who commented, spoke or asked to be on the mailing list is mailed a letter that explains how to appeal.",
+        "Appeal period: within 20 days of the date of the notice, an applicant or individual may appeal to the Ontario Land Tribunal."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the status labels mean",
+      "id": "status-labels"
+    },
+    {
+      "kind": "p",
+      "text": "Each file on the City's Current Development Projects page carries one of seven status labels, which link to the City's explanation of the planning process. The stages grouped under each label are the City's own."
+    },
+    {
+      "kind": "facts",
+      "caption": "Development application statuses, as grouped on the City's planning process page",
+      "rows": [
+        {
+          "label": "Pre-Application",
+          "value": "The application is not yet complete or received; the owner may be holding a community meeting. The City takes no public comments yet, but you can speak to the applicant"
+        },
+        {
+          "label": "Received",
+          "value": "A new application: public notification and a neighbourhood meeting"
+        },
+        {
+          "label": "Under Review",
+          "value": "Technical circulation, the statutory public meeting, any further reports, and the Council meeting"
+        },
+        {
+          "label": "On Hold",
+          "value": "Waiting for additional materials from the applicant"
+        },
+        {
+          "label": "Appealed",
+          "value": "A Council decision has been appealed to the Ontario Land Tribunal"
+        },
+        {
+          "label": "Approved",
+          "value": "Approved by City Council or the Ontario Land Tribunal"
+        },
+        {
+          "label": "Refused",
+          "value": "Refused by City Council or the Ontario Land Tribunal"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to see a file's status",
+      "id": "where-to-look"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Current Development Projects (burlington.ca): each entry shows the address, ward, status, public engagement details, file numbers and the planner on the file. Entries can be filtered by ward, searched by address or date, and viewed on a citywide map.",
+        "News and notices: the City posts statutory notices, including notices of decision, on its news pages, and residents can subscribe for updates.",
+        "Calendar subscriptions at events.burlington.ca: the City sends updates on development application meetings, engagement opportunities, public information sessions and surveys.",
+        "Staff reports: planning reports are posted one week before a Committee of the Whole meeting, online or in person at Service Burlington.",
+        "The sign on the property and the mailed notice: each gives the file number, the address and the planner's contact details. Keep them, because they are the quickest way to find the right file."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to have your say",
+      "id": "have-your-say"
+    },
+    {
+      "kind": "p",
+      "text": "The City says all written comments are considered as part of its review. You can email the planner named on the notice or sign, or your ward councillor, or write to the Community Planning Department at 426 Brant St., P.O. Box 5013, Burlington, ON L7R 3Z6. Quote the file number and property address."
+    },
+    {
+      "kind": "p",
+      "text": "To speak at a meeting, register as a delegation on the City's Speak at a Meeting page by noon on the business day before the meeting (for a Monday meeting, noon the Friday before). A delegation has 10 minutes at a standing committee and 5 minutes at Council. A delegation that spoke at committee and speaks again at Council is asked to present only new information. Meetings are held in person at City Hall, 426 Brant St., and remote participation by Zoom has to be arranged in advance. If you do not want to speak, you can email comments to Legislative Services, who circulate them to committee members before the meeting. What is shared becomes part of the public record."
+    },
+    {
+      "kind": "section",
+      "heading": "Appeals to the Ontario Land Tribunal",
+      "id": "appeals"
+    },
+    {
+      "kind": "p",
+      "text": "Any decision of City Council on an Official Plan or zoning amendment is subject to appeal to the Ontario Land Tribunal (OLT), the independent tribunal that decides land use planning matters. The City's notice of decision sets out the exact last day to appeal, counted from the date of the notice, and who is allowed to appeal that particular decision."
+    },
+    {
+      "kind": "p",
+      "text": "Who can appeal depends on the decision. In the City's notices of October 8, 2026, for example, a refused zoning amendment could be appealed only by the applicant and the Minister, while an approved Official Plan amendment could also be appealed by a specified person or public body under the Planning Act and by registered owners of the affected land who made submissions before it was passed. The same notices say no one can be added as a party to a hearing unless they made oral submissions at a public meeting or written submissions to Council before the decision, or the Tribunal finds reasonable grounds. In those notices, appeals are filed with the City Clerk, through the Tribunal's e-file service or by mail, by 4:30 p.m. on the last day, with a fee of $1,100. Check the notice for the file you care about, because fees and rules are set by the Tribunal and can change."
+    },
+    {
+      "kind": "note",
+      "text": "The City's notices for Official Plan decisions and for some subdivision decisions state that the decision is final if no notice of appeal is received by the last day of appeal. Anyone unsure whether they are eligible to appeal should check with the City Clerk or the Ontario Land Tribunal before the deadline."
+    },
+    {
+      "kind": "section",
+      "heading": "Where things stand and what to check",
+      "id": "status-and-checks"
+    },
+    {
+      "kind": "p",
+      "text": "As of October 25, 2026, the process above is the one published on the City's Burlington Planning Process page, and the City's Current Development Projects page lists active files across all six wards. The process is set by the Planning Act, but committee names, meeting times and fees can change, and the new Council's term begins on November 15, with members sworn in on November 16. The City's meeting calendar and the notice for a given file are always the authority."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Find the file: Current Development Projects on burlington.ca, or call 905-335-7777 and ask for the planner named on the notice.",
+        "Find the meeting: the City meetings calendar at events.burlington.ca, then pre-register to speak.",
+        "Find the appeal deadline: the notice of decision posted under the City's news and notices, which gives the last day of appeal.",
+        "Questions about the Tribunal's own process: contact the Ontario Land Tribunal directly."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington Planning Process",
+      "url": "https://www.burlington.ca/en/planning-and-development/burlington-planning-process.aspx",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Development Applications",
+      "url": "https://www.burlington.ca/en/planning-and-development/development-applications.aspx",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Current Development Projects",
+      "url": "https://www.burlington.ca/Modules/News/en/Development",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Speak at a Meeting",
+      "url": "https://www.burlington.ca/en/council-and-city-administration/speak-at-a-meeting.aspx",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Notice of Decision of Refusal for 1376 and 1382 Plains Rd. E",
+      "url": "https://www.burlington.ca/news-and-notices/posts/public-notices/notice-of-decision-of-refusal-for-1376-and-1382-plains-rd-e/",
+      "published": "2026-10-08",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Ontario Land Tribunal",
+      "title": "About the Ontario Land Tribunal",
+      "url": "https://olt.gov.on.ca/about-olt/",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "City of Burlington announces official results from 2026 municipal and school board election",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-of-burlington-announces-official-results-from-2026-municipal-and-school-board-election/",
+      "published": "2026-10-28",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Municipal Elections Act, 1996",
+      "url": "https://www.ontario.ca/laws/statute/96m32",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-29",
+      "text": "An earlier version said a new Council takes office on November 16. The City's October 28 release gives the four-year term of office as November 15, 2026, to November 14, 2030 (the Municipal Elections Act, 1996 sets the November 15 start); November 16 is the day the City says members are sworn in."
+    }
+  ]
+}

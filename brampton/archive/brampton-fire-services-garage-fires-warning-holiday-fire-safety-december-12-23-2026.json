@@ -1,0 +1,88 @@
+{
+  "slug": "brampton-fire-services-garage-fires-warning-holiday-fire-safety-december-12-23-2026",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Brampton fire officials warn of rising garage fires ahead of Dec. 12 to 23 holiday safety campaign",
+  "dek": "Brampton Fire and Emergency Services is telling residents not to cook in garages, including on propane burners and barbecues, and to test smoke and carbon monoxide alarms monthly.",
+  "summary": "Brampton fire officials report more garage fires and urge residents not to cook in them.",
+  "tldr": [
+    "Brampton Fire and Emergency Services said on Wednesday, December 2, 2026, that garage fires are an increasing concern in the city.",
+    "It asks residents not to cook in garages, including with propane burners or barbecues, and to store gasoline, paint and other flammables safely.",
+    "The campaign is part of the Ontario Fire Marshal's 12 Days of Holiday Fire Safety, December 12 to 23."
+  ],
+  "whyItMatters": "The fire chief says garage fires in Brampton can cause extensive damage and sometimes the loss of a whole home.",
+  "whatsNext": "The 12 Days of Holiday Fire Safety initiative runs from December 12 to 23.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "15:39",
+  "author": "BramptonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton garage fires: holiday fire safety warning",
+  "seoDescription": "Brampton Fire says garage fires are rising. What it asks residents to do about cooking, batteries, lights and alarms before the holidays.",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "12 Days of Holiday Fire Safety begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "12 Days of Holiday Fire Safety ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The warning about garages",
+      "id": "garages"
+    },
+    {
+      "kind": "p",
+      "text": "Brampton Fire and Emergency Services is urging residents to take precautions this holiday season, and is pointing in particular to what it calls a concerning rise in garage fires across the city. The City's release, dated Wednesday, December 2, 2026, does not say how many garage fires there have been or over what period."
+    },
+    {
+      "kind": "p",
+      "text": "Residents are asked not to cook in garages, including with propane burners, barbecues and other cooking appliances. The department says garages often contain flammable materials such as gasoline, paint and household products, which can help a fire spread quickly. It says to store those materials safely, away from heat sources, and to keep garages free of unnecessary clutter."
+    },
+    {
+      "kind": "quote",
+      "text": "We are seeing a concerning increase in garage fires across Brampton, and the consequences can be devastating.",
+      "attribution": "Andy Glynn, Fire Chief, Brampton Fire and Emergency Services, in the City release"
+    },
+    {
+      "kind": "section",
+      "heading": "Other precautions the department lists",
+      "id": "precautions"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Lithium-ion batteries, including in e-bikes and e-scooters: follow the manufacturer's charging and storage instructions, use the supplied or a certified compatible charger, never use a damaged battery, and do not leave portable devices charging unattended or overnight.",
+        "Cooking: stay in the kitchen while using the stove. The release says unattended cooking is the leading cause of home fires in Ontario.",
+        "Holiday lights: check for frayed wires, broken bulbs and loose connections, discard damaged sets, use outdoor-rated lights outside and do not overload outlets.",
+        "Alarms: smoke and carbon monoxide alarms should be installed on every storey and outside sleeping areas, and tested monthly.",
+        "Escape plan: identify two ways out of each room where possible and a safe meeting place outside. In a fire, get out, stay out and call 911."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The release also says the Ontario Office of the Fire Marshal does not recommend fire blankets for consumers as a primary fire safety measure. More information is at bramptonfire.com."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Brampton Fire and Emergency Services reminds residents to stay fire-safe this holiday season",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/News-Release.aspx/1758",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "london-covent-garden-market-holly-jolly-holiday-market-december-4-20-2026-ferris-wheel-tree-lighting",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Covent Garden Market's Holly Jolly Holiday Market runs December 4 to 20 with a ferris wheel and tree lighting",
+  "dek": "The free market opens Friday, December 4, with the Market Square tree lighting at 7:45 p.m. Hours differ by day, and there is a farmers market every Saturday morning.",
+  "summary": "Holly Jolly Holiday Market runs December 4 to 20 at Covent Garden Market.",
+  "tldr": [
+    "The market runs from Friday, December 4, to Sunday, December 20, 2026, and is free, Covent Garden Market says.",
+    "Hours are 4 to 10 p.m. Fridays, 10 a.m. to 9 p.m. Saturdays and 10 a.m. to 5 p.m. Sundays, outdoors and on the upstairs mezzanine.",
+    "The tree is lit at 7:45 p.m. on opening night, and a ferris wheel operates for all three weeks."
+  ],
+  "whyItMatters": "Anyone planning a downtown holiday outing can see the hours, the opening-night schedule and what is on offer before they go.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "eventDate": "2026-12-02",
+  "author": "LondonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "seoTitle": "Holly Jolly Holiday Market London: Dec. 4 to 20 hours",
+  "seoDescription": "Covent Garden Market's free Holly Jolly Holiday Market runs December 4 to 20, with a ferris wheel and a 7:45 p.m. tree lighting on opening night.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Holly Jolly Holiday Market opens; tree lighting",
+      "detail": "Tree lighting at 7:45 p.m.",
+      "kind": "milestone",
+      "time": "19:45"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Last day of the Holly Jolly Holiday Market",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Dates and hours",
+      "id": "hours"
+    },
+    {
+      "kind": "p",
+      "text": "Covent Garden Market's own event page lists the fifth Holly Jolly Holiday Market from Friday, December 4, 2026, to Sunday, December 20, 2026, at the market, with free admission. Outdoor and upstairs mezzanine hours are 4 p.m. to 10 p.m. on Fridays, 10 a.m. to 9 p.m. on Saturdays and 10 a.m. to 5 p.m. on Sundays. The market says that on Fridays and Saturdays after 7 p.m. visitors should use the Talbot Street or King Street elevator or stairwell to reach the upstairs vendors, washrooms, live music, pictures with Santa, workshops and indoor seating."
+    },
+    {
+      "kind": "section",
+      "heading": "Opening night, Friday, December 4",
+      "id": "opening"
+    },
+    {
+      "kind": "facts",
+      "caption": "Opening-night schedule, as the market lists it",
+      "rows": [
+        {
+          "label": "Ferris wheel, and carousel on Jubilee Square",
+          "value": "4 p.m. to 10 p.m."
+        },
+        {
+          "label": "The Alpine Merry Sheep Choir (outdoors)",
+          "value": "6:30 p.m. to 7:30 p.m."
+        },
+        {
+          "label": "Tree lighting",
+          "value": "7:45 p.m."
+        },
+        {
+          "label": "Horse and carriage rides",
+          "value": "6 p.m. to 9:30 p.m."
+        },
+        {
+          "label": "Pictures with Santa and kids craft corner (upstairs)",
+          "value": "Pictures 4 p.m. to 10 p.m.; crafts 4 p.m. to 8 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What else is on",
+      "id": "extras"
+    },
+    {
+      "kind": "p",
+      "text": "The market's December 2 newsletter says the ferris wheel is the first the market has had on Rotary Square and will operate for all three weeks. The event page also lists a Christmas cocktail garden on Market Square, horse and carriage rides, holiday workshops in the upstairs kids area, live music and food and artisan vendors, with daily performer line-ups for each weekend. The outdoor Farmers Market continues every Saturday from 9 a.m. to 1 p.m."
+    },
+    {
+      "kind": "note",
+      "text": "The market says it sells a limited run of 500 Holly Jolly tote bags for $5 each at the market office, open 9 a.m. to 5 p.m. Tuesday to Friday, and at participating vendors during market hours."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Covent Garden Market",
+      "title": "Holly Jolly Holiday Market",
+      "url": "https://coventmarket.com/event/holly-jolly-holiday-market/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Covent Garden Market",
+      "title": "Hello Holly Jolly",
+      "url": "https://coventmarket.com/hello-holly-jolly/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

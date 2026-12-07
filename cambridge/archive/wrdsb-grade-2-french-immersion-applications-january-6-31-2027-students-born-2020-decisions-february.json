@@ -1,0 +1,92 @@
+{
+  "slug": "wrdsb-grade-2-french-immersion-applications-january-6-31-2027-students-born-2020-decisions-february",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "WRDSB Grade 2 French Immersion applications open January 6 and close January 31, 2027, for students born in 2020",
+  "dek": "Waterloo Region District School Board families with a Grade 1 child can stay in Core French or apply for immersion. The board says it will decide in February 2027 which schools offer Grade 2 French Immersion.",
+  "summary": "WRDSB's Grade 2 French Immersion application window runs January 6 to 31, 2027.",
+  "tldr": [
+    "Grade 2 French Immersion applications for 2027-2028 open January 6, 2027, and close January 31, 2027, for students born in 2020.",
+    "All WRDSB students start Core French in Grade 1; immersion is by application.",
+    "Which schools will offer Grade 2 French Immersion will be decided in February 2027."
+  ],
+  "whyItMatters": "A family that wants Grade 2 French Immersion for 2027-2028 has to apply within a window of less than four weeks, and the school may not offer it.",
+  "whatsNext": "Applications open January 6, 2027; the board decides in February 2027 which schools offer Grade 2 French Immersion.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-11-30",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "WRDSB Grade 2 French Immersion applications, Jan. 6-31",
+  "seoDescription": "WRDSB Grade 2 French Immersion applications for 2027-2028 open January 6 and close January 31, 2027, for students born in 2020. Decisions in February.",
+  "keyDates": [
+    {
+      "date": "2027-01-06",
+      "precision": "day",
+      "label": "Grade 2 French Immersion application opens (students born in 2020)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-31",
+      "precision": "day",
+      "label": "Grade 2 French Immersion application closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The application window",
+      "id": "window"
+    },
+    {
+      "kind": "p",
+      "text": "The Waterloo Region District School Board (WRDSB) says families of current Grade 1 students should start planning for Grade 2 French programs in 2027-2028, in a post dated November 30, 2026. For students born in 2020, the French Immersion application opens January 6, 2027, and closes January 31, 2027. Families do not need to speak French at home for a child to be successful in French Immersion, the board says."
+    },
+    {
+      "kind": "section",
+      "heading": "Core French and French Immersion",
+      "id": "programs"
+    },
+    {
+      "kind": "facts",
+      "caption": "The two programs, as the board describes them",
+      "rows": [
+        {
+          "label": "Core French",
+          "value": "Available to all students; every student is automatically enrolled from Grade 1; at least 600 hours of French instruction by the end of Grade 8"
+        },
+        {
+          "label": "French Immersion, Grades 2 to 6",
+          "value": "58% of the school day in French"
+        },
+        {
+          "label": "French Immersion, Grades 7 and 8",
+          "value": "50% of the school day in French; at least 3,800 hours of French by the end of Grade 8"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The board says it regularly reviews where French Immersion is offered, based on factors such as enrolment projections and the ability to sustain a program. Projections may show too few students to offer Grade 2 French Immersion at a particular school. In that case a student may continue in Core French at the designated school or, subject to availability and a lottery process, attend another WRDSB school that offers immersion. For 2027-28, decisions about which schools offer Grade 2 French Immersion will be made in February 2027."
+    },
+    {
+      "kind": "note",
+      "text": "The post points families to wrdsb.ca/french for more on the program pathways. It does not list which schools currently offer immersion."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Waterloo Region District School Board",
+      "title": "Grade 1 Students – Start Planning for Grade 2 French Programs in 2027-2028",
+      "url": "https://www.wrdsb.ca/blog/2026/11/30/grade-1-students-start-planning-for-grade-2-french-programs-in-2027-2028/",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

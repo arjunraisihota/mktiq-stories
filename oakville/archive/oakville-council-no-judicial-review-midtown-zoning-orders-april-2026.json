@@ -1,0 +1,148 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "oakville-council-no-judicial-review-midtown-zoning-orders-april-2026",
+  "headline": "Oakville Council voted 9–6 not to seek a judicial review of the Province's Midtown zoning orders on April 27, 2026",
+  "dek": "Eighteen days after Ontario issued four Minister's Zoning Orders for the Oakville GO station lands, Council decided a court challenge could not reach the merits of the orders and turned instead to Ottawa, asking for federal limits on building heights.",
+  "summary": "Council voted 9–6 not to challenge the Midtown zoning orders in court and asked Ottawa to act on airspace.",
+  "tldr": [
+    "On April 27, 2026, Council voted 9–6 to instruct staff not to apply for a judicial review of the four Midtown Minister's Zoning Orders issued April 9.",
+    "The motion said a review would be limited to procedural and jurisdictional issues and could not challenge the merits of the decision.",
+    "In a 15–0 vote the same night, Council asked the federal Transport Minister to act on building heights that could affect aircraft over Oakville."
+  ],
+  "whyItMatters": "The vote closed off a court challenge to the orders that allow towers up to 56 storeys beside Oakville GO, leaving negotiation and the federal airspace route as the Town's remaining levers.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-04-27",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "midtown-oakville"
+  ],
+  "townWide": false,
+  "place": {
+    "focal": [
+      {
+        "reference": "go-oakville",
+        "label": "Oakville GO Station"
+      }
+    ]
+  },
+  "seoTitle": "Oakville Council rejects court challenge to Midtown MZOs",
+  "seoDescription": "On April 27, 2026, Oakville Council voted 9–6 not to seek judicial review of the four Midtown zoning orders and asked Ottawa to act on airspace.",
+  "seeAlso": [
+    {
+      "lead": "For the Midtown plan, the orders and what is approved:",
+      "label": "Midtown Oakville development",
+      "href": "/development/midtown/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On April 27, 2026, Oakville Town Council decided not to go to court over the four Minister's Zoning Orders the Province had issued for the lands around Oakville GO Station 18 days earlier. After meeting in closed session to receive a confidential Legal Department memo dated April 23, titled Application for Judicial Review – Midtown TOC Ministers Zoning Orders, Council returned to open session and voted on a motion moved by Councillor Knoll and seconded by Councillor Lishchyna."
+    },
+    {
+      "kind": "p",
+      "text": "The motion instructed staff not to proceed with an application for judicial review. It gave the reason in its own words: the scope of such a review would be limited to procedural and jurisdictional issues and would not provide an opportunity to challenge the merits of the decision. It carried 9 to 6 on a recorded vote."
+    },
+    {
+      "kind": "facts",
+      "caption": "The recorded vote on not seeking judicial review (Council minutes, April 27, 2026)",
+      "rows": [
+        {
+          "label": "For (9)",
+          "value": "Mayor Burton; Councillors Adams, Chisholm, Grant, Knoll, Lishchyna, Longo, Nanda and Xie"
+        },
+        {
+          "label": "Against (6)",
+          "value": "Councillors Duddeck, Elgar, Gittings, Haslett-Theall, O'Meara and McNeice"
+        },
+        {
+          "label": "Result",
+          "value": "Carried; staff instructed not to apply for judicial review"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The turn to Ottawa",
+      "id": "airspace"
+    },
+    {
+      "kind": "p",
+      "text": "The same two councillors then moved that Council urgently ask the federal Minister of Transport and Transport Canada to take the actions needed to control building heights, structures and other land uses that could affect navigable airspace or the safe operation of aircraft in the parts of Oakville that may be affected. That motion carried unanimously, 15 to 0."
+    },
+    {
+      "kind": "p",
+      "text": "Mayor Rob Burton wrote to the federal minister on May 7. The replies that followed, and the Town's later request to the Greater Toronto Airports Authority, are covered in OakvilleIQ's earlier reporting on the airspace request."
+    },
+    {
+      "kind": "section",
+      "heading": "The orders in question",
+      "id": "orders"
+    },
+    {
+      "kind": "p",
+      "text": "The Province announced the four orders on April 9, 2026 under its Transit-Oriented Communities programme. Its release said they would help deliver more than 6,800 homes near Oakville GO, and that it was working with the Town on refinements that would bring building heights to 38 storeys while keeping the number of homes. As issued, the orders permit 11 buildings of up to 56 storeys, as OakvilleIQ has reported. A Minister's zoning order cannot be appealed to the Ontario Land Tribunal, so an application to the courts for judicial review was the legal route Council considered."
+    },
+    {
+      "kind": "p",
+      "text": "Council had already set out its objections. On January 26, 2026, it unanimously endorsed a staff response to the Province's Environmental Registry posting on the orders, and the Mayor undertook to send it directly to three provincial ministers."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "Council's April 27 direction was not reversed in any of the 2026 Council minutes OakvilleIQ reviewed through November 9. On September 28, 2026, Council received an update from the Mayor's office on the discussions, attaching the federal correspondence and the Province's April 9 release, and it also received confidential updates on the transit-oriented community. The orders remain in force; where the 38-storey refinements stand is tracked in OakvilleIQ's Midtown zoning orders story."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, April 27, 2026 (item 12.1 and recorded votes)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=76145d73-bc44-4669-9733-ac511e7bce02&Agenda=PostMinutes&lang=English",
+      "published": "2026-04-27",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Building More Homes Near Oakville GO Station",
+      "url": "https://news.ontario.ca/en/release/1007271/ontario-building-more-homes-near-oakville-go-station",
+      "published": "2026-04-09",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, January 26, 2026 (item 11.4, Oakville Transit Oriented Community (TOC) Update)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=3c1cbd0e-793c-47e5-97ca-1c2797387d85&Agenda=PostMinutes&lang=English",
+      "published": "2026-01-26",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, September 28, 2026 (item 11.3, Update on Minister's Zoning Orders Discussions)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=PostMinutes&lang=English",
+      "published": "2026-09-28",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "midtown-oakville-zoning-orders-38-storeys",
+    "oakville-midtown-mzo-federal-airspace-request-declined",
+    "pearson-gtaa-responds-oakville-midtown-airspace-request-2026"
+  ]
+}

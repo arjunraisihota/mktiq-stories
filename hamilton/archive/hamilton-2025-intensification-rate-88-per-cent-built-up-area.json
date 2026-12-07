@@ -1,0 +1,116 @@
+{
+  "slug": "hamilton-2025-intensification-rate-88-per-cent-built-up-area",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "88 per cent of the homes Hamilton approved in 2025 were inside its existing built-up area, above the City's 80 per cent target",
+  "dek": "Hamilton planners told Council in March 2026 that 2,898 of the 3,297 homes approved in 2025, or 88 per cent, were within the built-up area, beating the 80 per cent intensification target the City adopted in 2022 when it chose not to expand its urban boundary.",
+  "summary": "Hamilton approved 88 per cent of 2025's new homes inside its existing built-up area.",
+  "tldr": [
+    "In 2025, 2,898 of 3,297 approved dwelling units, 88 per cent, were in the built-up area.",
+    "The rate was 90 per cent in 2023 and 68 per cent in 2024, for a 2023-2025 average of about 84 per cent.",
+    "The 80 per cent target dates from 2022, when Council chose a growth strategy without urban boundary expansion."
+  ],
+  "whyItMatters": "The rate measures whether Hamilton is housing its growth through infill in existing neighbourhoods, as its no-boundary-expansion strategy requires, rather than on new land at the edge.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-03-30",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton's 2025 intensification rate: 88 per cent",
+  "seoDescription": "Record of Hamilton's 2025 intensification rate: 2,898 of 3,297 approved homes, 88%, were in the built-up area, against the 80% target set in 2022.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the figure shows",
+      "id": "figure"
+    },
+    {
+      "kind": "p",
+      "text": "In a communication update to Council dated March 30, 2026, Hamilton's acting chief planner reported the City's intensification rate for 2025. Of the 3,297 dwelling units approved in 2025, 2,898 were located within the built-up area, the part of the city that was already developed, for an intensification rate of 88 per cent."
+    },
+    {
+      "kind": "facts",
+      "caption": "Residential intensification, from the City's March 30, 2026 update",
+      "rows": [
+        {
+          "label": "Target",
+          "value": "80 per cent (raised from 40 per cent in 2022)"
+        },
+        {
+          "label": "2023",
+          "value": "90 per cent"
+        },
+        {
+          "label": "2024",
+          "value": "68 per cent"
+        },
+        {
+          "label": "2025",
+          "value": "88 per cent: 2,898 of 3,297 approved units in the built-up area"
+        },
+        {
+          "label": "2023-2025 average",
+          "value": "About 84 per cent"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why there is a target",
+      "id": "target"
+    },
+    {
+      "kind": "p",
+      "text": "Staff said the Urban Hamilton Official Plan was amended in 2022, when Council approved a growth strategy with no urban boundary expansion, to raise the City's residential intensification target from 40 per cent to 80 per cent. The higher target took effect in November 2022. Under that strategy, most new homes are meant to be built through infill, redevelopment and higher density within existing neighbourhoods rather than on new land outside the urban boundary. The staff update describes the rate as trending upward, despite the dip in 2024."
+    },
+    {
+      "kind": "p",
+      "text": "The figure counts approved dwelling units, not homes completed or occupied, so it measures where new housing is being permitted rather than where people have moved in."
+    },
+    {
+      "kind": "section",
+      "heading": "The growth it is meant to absorb",
+      "id": "growth"
+    },
+    {
+      "kind": "p",
+      "text": "In a later update dated July 20, 2026, the chief planner reported that the Ontario Ministry of Finance now projects Hamilton's population to reach 840,808 by 2051, down 12,322 from the ministry's 2025 projection, mainly because of a short-term drop in non-permanent residents. The City's official plan still uses the provincial Growth Plan forecast of 820,000 people and 360,000 jobs by 2051, about 2.5 per cent below the new projection. Staff said a new city-wide official plan review, with an urban growth phase beginning in 2027, will revisit those forecasts."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The March update said the 2025 figure would be part of the City's annual Market and Land Supply Monitoring Report, targeted for the May 5, 2026 Planning Committee. As of November 11, 2026, the 88 per cent figure is the latest annual intensification rate HamiltonIQ found published by the City. Where proposals to expand the urban boundary stand is covered in HamiltonIQ's separate record on the Elfrida lands."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Communication Update: City Wide 2025 Intensification Rate",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-04/comm-update-PED-city-wide-2025-intensification-rate.pdf",
+      "published": "2026-03-30",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Communication Update: Updated Ministry of Finance Population Projections for the City of Hamilton to the Year 2051",
+      "url": "https://www.hamilton.ca/sites/default/files/2026-09/comm-update-2026-Ministry-of-Finance-Population-Projections.pdf",
+      "published": "2026-07-20",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-urban-boundary-expansion-elfrida-where-it-stands",
+    "hamilton-mid-rise-zones-additional-dwelling-units-zoning-changes"
+  ]
+}

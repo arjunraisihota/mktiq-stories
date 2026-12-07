@@ -1,0 +1,111 @@
+{
+  "slug": "newmarket-committee-of-adjustment-december-16-three-applications-eastman-crescent-leslie-street-plantation-gate",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Newmarket Committee of Adjustment meets Dec. 16: files on Eastman Crescent, Leslie Street, Plantation Gate",
+  "dek": "The 9:30 a.m. meeting is electronic by Zoom, and the agenda says anyone who wants to take part should email or call the Town the Friday before, December 11.",
+  "summary": "Three applications on Eastman Crescent, Leslie Street and Plantation Gate are on the Dec. 16 agenda.",
+  "tldr": [
+    "The Committee of Adjustment meets Wednesday, December 16, from 9:30 to 11 a.m., electronically by Zoom.",
+    "The agenda lists three applications: MV-2026-036 at 20 Eastman Crescent (Ward 3), MV-2026-040 at 17435 Leslie Street (Ward 2) and MV-2026-041 at 579 Plantation Gate (Ward 6).",
+    "To take part, email or call the Town the Friday before the meeting, according to the agenda."
+  ],
+  "whyItMatters": "Neighbours of the three addresses can read the notices of application and take part before the committee decides.",
+  "whatsNext": "The Committee of Adjustment meets on Wednesday, December 16, 2026, at 9:30 a.m.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:39",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "place": {
+    "focal": [
+      {
+        "lat": 44.066412,
+        "lon": -79.440731,
+        "label": "20 Eastman Crescent"
+      },
+      {
+        "lat": 44.064076,
+        "lon": -79.430827,
+        "label": "17435 Leslie Street"
+      },
+      {
+        "lat": 44.034112,
+        "lon": -79.490317,
+        "label": "579 Plantation Gate"
+      }
+    ]
+  },
+  "seoTitle": "Newmarket Committee of Adjustment, Dec. 16: three files",
+  "seoDescription": "Newmarket's Committee of Adjustment meets Dec. 16 on applications at 20 Eastman Crescent, 17435 Leslie Street and 579 Plantation Gate. How to take part.",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Contact the Town to take part in the Committee of Adjustment meeting",
+      "detail": "Email or call 905-895-5193 ext. 2458 the Friday before the meeting, per the agenda",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Committee of Adjustment meeting",
+      "detail": "Electronic by Zoom, 9:30 to 11 a.m.",
+      "kind": "meeting",
+      "time": "09:30"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The meeting",
+      "id": "meeting"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket's Committee of Adjustment meets on Wednesday, December 16, 2026, from 9:30 to 11 a.m. The agenda says the meeting is held electronically by Zoom and links to a login guide. It lists three items."
+    },
+    {
+      "kind": "facts",
+      "caption": "Applications on the December 16 agenda",
+      "rows": [
+        {
+          "label": "MV-2026-036",
+          "value": "20 Eastman Crescent (Ward 3)"
+        },
+        {
+          "label": "MV-2026-040",
+          "value": "17435 Leslie Street (Ward 2)"
+        },
+        {
+          "label": "MV-2026-041",
+          "value": "579 Plantation Gate (Ward 6)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Each item has a notice of application attached to the agenda. The agenda page itself does not say what each applicant is asking for or what by-law provision is involved; that is in the notices."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "participate"
+    },
+    {
+      "kind": "p",
+      "text": "The agenda's public notice says anyone who wants to take part should email the Town or call 905-895-5193 ext. 2458 the Friday before the meeting. The Friday before Wednesday, December 16 is December 11."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Committee of Adjustment - December 16, 2026 (agenda)",
+      "url": "https://pub-newmarket.escribemeetings.com/Meeting.aspx?Id=ae2b93d8-1d2b-4851-917c-d30789fb1edb&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

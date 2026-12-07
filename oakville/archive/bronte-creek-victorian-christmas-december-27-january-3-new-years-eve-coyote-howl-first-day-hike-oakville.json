@@ -1,0 +1,124 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-12-02"
+  },
+  "slug": "bronte-creek-victorian-christmas-december-27-january-3-new-years-eve-coyote-howl-first-day-hike-oakville",
+  "headline": "Bronte Creek's Victorian Christmas runs December 27 to 30 and January 2 and 3 at the Oakville park",
+  "dek": "The farmhouse program costs nothing beyond the park's daily vehicle permit, Ontario Parks says. The park also lists a New Year's Eve coyote howl and a January 1 hike.",
+  "summary": "Bronte Creek Provincial Park lists Victorian Christmas, New Year's Eve and First Day Hike dates.",
+  "tldr": [
+    "Victorian Christmas is listed from 10 a.m. to 4 p.m. on December 27, 28, 29 and 30 and January 2 and 3.",
+    "There is no extra charge beyond a daily vehicle permit; food and drinks cost extra.",
+    "The park lists early closing on December 24, closure on December 25, a December 31 coyote howl and a January 1 First Day Hike."
+  ],
+  "whyItMatters": "Families looking for something to do over the school holiday can plan around dated sessions at a park in Oakville.",
+  "whatsNext": "The first listed in-person Victorian Christmas session is Sunday, December 27.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:14",
+  "eventDate": "2026-11-29",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Bronte Creek Victorian Christmas 2026 dates",
+  "seoDescription": "Bronte Creek Provincial Park's Victorian Christmas: December 27 to 30 and January 2 and 3, plus New Year's Eve and January 1 events.",
+  "keyDates": [
+    {
+      "date": "2026-12-27",
+      "precision": "day",
+      "label": "Victorian Christmas sessions begin",
+      "detail": "10 a.m. to 4 p.m., December 27 to 30.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve Coyote Howl",
+      "detail": "Listed 6 to 8 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "First Day Hike at Bronte Creek",
+      "detail": "Self-guided on the park's trails.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Last listed Victorian Christmas session",
+      "detail": "10 a.m. to 4 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Victorian Christmas",
+      "id": "victorian-christmas"
+    },
+    {
+      "kind": "p",
+      "text": "Bronte Creek Provincial Park, 1219 Burloak Drive in Oakville, lists its Victorian Christmas holiday program from 10 a.m. to 4 p.m. on December 27, 28, 29 and 30, 2026 and on January 2 and January 3, 2027. Ontario Parks says visitors step back to 1899 to see how an early settler family marked the season, with house tours, crafts, refreshments, music and story time, and suggests planning about two hours."
+    },
+    {
+      "kind": "p",
+      "text": "There is no additional charge to take part after buying a daily vehicle permit for the park; food and drinks are extra. An Ontario Parks Blog post dated November 29 says the visit includes tours of the decorated Spruce Lane Farmhouse. The listing warns that dates and times may change because of weather or health rules."
+    },
+    {
+      "kind": "section",
+      "heading": "Other holiday dates at the park",
+      "id": "other-dates"
+    },
+    {
+      "kind": "facts",
+      "caption": "From the park's events list",
+      "rows": [
+        {
+          "label": "December 24",
+          "value": "Park gates close early"
+        },
+        {
+          "label": "December 25",
+          "value": "Park closed; reopens December 26, weather permitting"
+        },
+        {
+          "label": "December 31, 2026",
+          "value": "Coyote Howl, listed 6 to 8 p.m., program from 6:30; no registration, no dogs"
+        },
+        {
+          "label": "January 1, 2027",
+          "value": "First Day Hike on 13 km of multi-use trails"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For the New Year's Eve program, the park says to dress for the weather, that the ground may be snowy, icy or muddy, and that you may want to reserve a daily vehicle permit. For the January 1, 2027 hike, it suggests starting at parking lot A in the day-use area or the campground main lot."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Ontario Parks",
+      "title": "Bronte Creek Provincial Park: Events List",
+      "url": "https://www.ontarioparks.ca/park/brontecreek/events",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Ontario Parks",
+      "title": "Victorian Christmas at Bronte Creek Provincial Park",
+      "url": "https://blog.ontarioparks.ca/victorian-christmas-bronte-creek/",
+      "published": "2026-11-29",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Ontario Parks",
+      "title": "Bronte Creek Provincial Park",
+      "url": "https://www.ontarioparks.ca/park/brontecreek",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

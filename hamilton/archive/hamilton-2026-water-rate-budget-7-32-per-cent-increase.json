@@ -1,0 +1,109 @@
+{
+  "slug": "hamilton-2026-water-rate-budget-7-32-per-cent-increase",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Hamilton's 2026 water rates rose 7.32 per cent after Council raised the mayor's proposed 5.82 per cent in December 2025",
+  "dek": "Hamilton's 2026 Water (Rate) Budget, amended and adopted at the December 10, 2025 General Issues Committee, raised water, wastewater and stormwater rates 7.32 per cent, about $77.65 a year for an average household, over the mayor's objection.",
+  "summary": "Council set a 7.32 per cent water rate rise for 2026, above the mayor's 5.82 per cent.",
+  "tldr": [
+    "The adopted increase was 7.32 per cent, up from the mayor's proposed 5.82 per cent and down from a forecast 10 per cent.",
+    "For a household using 200 cubic metres a year, the City estimated $6.47 more a month, or $77.65 a year.",
+    "The budget funds about $252 million of water infrastructure in 2026 and a $4.59-billion ten-year plan."
+  ],
+  "whyItMatters": "Every Hamilton household on City water pays these rates, and the City forecast increases of about 7 per cent a year through 2033.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2025-12-10",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton 2026 water rates up 7.32 per cent",
+  "seoDescription": "Record of Hamilton's 2026 Water (Rate) Budget: a 7.32% increase, about $77.65 a year for an average home, $252M of 2026 capital, stormwater fee delay.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton's General Issues Committee amended and adopted the 2026 Water (Rate) Budget on December 10, 2025, the City said in a December 22 release. Mayor Andrea Horwath had proposed a 5.82 per cent increase under a mayoral directive; the committee raised it to 7.32 per cent. The City noted that the adopted figure was still below the 10 per cent it had first forecast for 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The mayor said in the release that she disagreed with the majority's decision to raise the rate and was disappointed by what she called the absence of a fairer, more progressive approach to funding water, wastewater and stormwater infrastructure, but that the decision would stand. The same meeting deferred the start of the separate Stormwater Management Fee from July 1, 2026 to January 1, 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "The 2026 Water (Rate) Budget, from the City's release",
+      "rows": [
+        {
+          "label": "Rate increase",
+          "value": "7.32 per cent (proposed 5.82 per cent; initial forecast 10 per cent)"
+        },
+        {
+          "label": "Average household impact",
+          "value": "About $6.47 a month, or $77.65 a year, at 200 cubic metres of water a year"
+        },
+        {
+          "label": "Saving against the forecast",
+          "value": "About $2.41 a month, or $28.90 a year"
+        },
+        {
+          "label": "2026 capital",
+          "value": "About $252 million"
+        },
+        {
+          "label": "Ten-year capital plan",
+          "value": "$4.59 billion"
+        },
+        {
+          "label": "Forecast increases",
+          "value": "About 7 per cent a year from 2027 to 2033, then about 5 per cent in 2034 and 2035"
+        },
+        {
+          "label": "Rates effective",
+          "value": "January 1, 2026 (fixed daily charges and tiered consumption rates)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the money pays for",
+      "id": "spending"
+    },
+    {
+      "kind": "p",
+      "text": "The City said the budget advances multi-year projects at the Woodward Water Treatment Plant, the Woodward Wastewater Treatment Plant and the Dundas Water Treatment Plant, along with renewal of water and wastewater pipes across the city. Hamilton manages $14.6 billion in water, wastewater and stormwater assets, including 5,266 kilometres of pipe and more than 250 facilities, according to the release. It said long-term financing would rely on a balance of debt, reserve contributions and staged rate increases."
+    },
+    {
+      "kind": "section",
+      "heading": "What has happened since",
+      "id": "since"
+    },
+    {
+      "kind": "p",
+      "text": "The stormwater fee timeline set in December did not hold: as HamiltonIQ has reported, the General Issues Committee later voted to defer the stormwater fee again, to January 1, 2028, and the City's fee page now says it starts in 2028. Hamilton's 2027 budget forecast reflects a 5.48 per cent combined water, wastewater and stormwater rate increase for 2027. That is a forecast, not a decision; the 2027 water budget is set through the budget process that runs into early 2027. As of November 11, 2026, the 7.32 per cent increase is the rate in force for 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "City Adopts 2026 Water (Rate) Budget",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/city-adopts-2026-water-rate-budget",
+      "published": "2025-12-22",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-stormwater-fee-deferred-to-2028",
+    "hamilton-2027-budget-forecast",
+    "hamilton-2026-tax-budget-adopted-3-87-per-cent-property-tax-increase"
+  ]
+}

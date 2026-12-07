@@ -1,0 +1,83 @@
+{
+  "slug": "markham-december-8-committee-of-the-whole-agenda-dorsay-circa-1161-units-berczy-elgin-16-8-million-credits-7079-yonge-523-units",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Markham agenda asks for servicing for 1,161 units at Circa and Highway 7 and $16.8 million in Berczy credits",
+  "dek": "Staff recommendations on the December 8 Committee of the Whole agenda also cover a revised 523-unit proposal at 7079 Yonge Street.",
+  "summary": "Dec. 8 Markham agenda has servicing for 1,161 units and $16.8 million in development charge credits.",
+  "tldr": [
+    "A December 1 memo recommends servicing allocation for up to 1,161 residential units at Circa Drive and Highway 7 (Dorsay, SPC 23 121041).",
+    "A report recommends city-wide hard development charge credits of up to $16,808,376 for water works serving the Berczy Glen area.",
+    "A memo on 7079 Yonge Street recommends approving the applications and assigning servicing for 523 units."
+  ],
+  "whyItMatters": "Servicing allocation is the City's step that lets a development move toward permits, and development charge credits are money the City owes a builder for infrastructure the builder constructs.",
+  "whatsNext": "Committee of the Whole considers the items on December 8, and the agenda points to the December 15 council meeting.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-12-01",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Markham Dec. 8 agenda: 1,161 units, $16.8M credits",
+  "seoDescription": "Markham's Dec. 8 Committee of the Whole agenda recommends servicing for 1,161 units at Circa and Highway 7 and $16.8M in credits.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Committee of the Whole considers these items",
+      "kind": "meeting",
+      "time": "09:30"
+    },
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Dorsay, Circa phase 3",
+      "id": "dorsay"
+    },
+    {
+      "kind": "p",
+      "text": "A memo dated December 1, 2026, \"Request for Servicing Allocation for Dorsay Circa Phase 3,\" recommends that council assign servicing allocation for a maximum of 1,161 residential units for the site plan control application by Dorsay Developments Corporation at Circa Drive and Highway 7 (file SPC 23 121041). The recommendation says the City may revoke or reallocate the allocation if the development does not proceed within three years of the date council assigns it, and that York Region be advised."
+    },
+    {
+      "kind": "section",
+      "heading": "Berczy water infrastructure credits",
+      "id": "berczy"
+    },
+    {
+      "kind": "p",
+      "text": "A report on development charge credits recommends that council authorize city-wide hard development charge credits or reimbursement of $16,808,376, or the actual cost of construction if lower, to Berczy Elgin Holdings Inc. The works named are a water booster pumping station on its lands, a 600 mm watermain on the proposed Thomas Lynch Street from Elgin Mills Road East, and a 600 mm watermain on the proposed Stony Hill Boulevard and Warden Avenue to the existing main at Vine Cliff Boulevard. The works serve lands in the Berczy Glen Secondary Plan area, including lands north of Elgin Mills Road."
+    },
+    {
+      "kind": "p",
+      "text": "The report also recommends a further $778,151, or actual cost if lower, for the part of the Thomas Lynch Street right-of-way wider than 23 metres. The amounts exclude HST and interest and are indexed under the City's credit and reimbursement policy."
+    },
+    {
+      "kind": "section",
+      "heading": "7079 Yonge Street",
+      "id": "yonge"
+    },
+    {
+      "kind": "p",
+      "text": "A December 1 memo on a revised proposal by 2627597 Ontario Inc. at 7079 Yonge Street (Ward 1, file PLAN 24 197157) recommends approving the official plan amendment and zoning by-law amendment applications, with the final documents brought to a future council meeting. It also recommends assigning servicing allocation for 523 dwelling units, with the same right to revoke or reallocate if the project does not proceed in a timely manner. The agenda attaches a conceptual site plan and elevations; this story does not describe the building because the agenda text does not."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Committee of the Whole Meeting Agenda, December 8, 2026",
+      "url": "https://pub-markham.escribemeetings.com/Meeting.aspx?Id=1deb7a4e-2ea7-43c7-9dfc-b0e1bd858975&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

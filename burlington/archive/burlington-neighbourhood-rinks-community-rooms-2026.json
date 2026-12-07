@@ -1,0 +1,130 @@
+{
+  "slug": "burlington-neighbourhood-rinks-community-rooms-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Want a backyard-style rink in your Burlington park? Neighbourhood rink applications are due Dec. 1",
+  "dek": "Burlington's volunteer-run neighbourhood rink program is taking applications for winter 2027 until December 1. The City is also offering free and pay-what-you-can weekday community rooms, and Santa Claus Parade entries close October 16.",
+  "summary": "Neighbourhood rink applications by Dec. 1; free weekday rooms; parade entries close Oct. 16.",
+  "tldr": [
+    "Groups of at least six adults can apply by December 1, 2026 to run a free outdoor rink in a City park for winter 2027.",
+    "Community rooms at Alton, Brant Hills and Tansley Woods are free on the spot or pay-what-you-can on weekdays, 8:30 a.m. to 5 p.m.",
+    "Applications to enter the December 6 Santa Claus Parade close October 16; the parade runs 2 to 4 p.m."
+  ],
+  "whyItMatters": "These programs cost little or nothing to use, but each has a sign-up window or set of rules that residents need to know in advance.",
+  "publishedAt": "2026-10-09",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-fall-winter-events-2026",
+    "burlington-windrow-clearing-registration-2026"
+  ],
+  "seoTitle": "Burlington neighbourhood rink applications due Dec. 1",
+  "seoDescription": "Apply by Dec. 1 for a Cogeco Neighbourhood Rink in a Burlington park. Plus free weekday community rooms and Santa Claus Parade entries closing Oct. 16.",
+  "keyDates": [
+    {
+      "date": "2026-10-16",
+      "precision": "day",
+      "label": "Santa Claus Parade participant applications close",
+      "detail": "For community groups, businesses and organizations entering the December 6 parade.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Neighbourhood rink applications for winter 2027 due",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-06",
+      "precision": "day",
+      "label": "Santa Claus Parade, 2 to 4 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Neighbourhood rinks",
+      "id": "rinks"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington's Cogeco Neighbourhood Rink Program lets residents run a free outdoor skating rink in a City-owned park. Applications for winter 2027 are open until December 1, 2026, through an online form on the City's website. The rinks are unsupervised and natural, and the City says the season usually runs from January to March, depending on the weather."
+    },
+    {
+      "kind": "facts",
+      "caption": "Who does what, according to the City",
+      "rows": [
+        {
+          "label": "Volunteers",
+          "value": "A team of at least six adults (one lead plus five or more local residents over 18); complete training; supply water where the park has no City source; build, flood and inspect the rink daily; store the liner off-season."
+        },
+        {
+          "label": "City",
+          "value": "Approves the site; trains volunteers; covers liability insurance when the agreement is followed; provides hose, liner, perimeter boards, a picnic table and rules and open/closed signs."
+        },
+        {
+          "label": "Rules",
+          "value": "Skating only, no hockey; helmets recommended; any lighting must be City-approved, temporary and removed by 10 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says it installs boards and picnic tables at approved sites in December or January, and recommends building ice over several days of consistently cold weather, around minus 5 degrees Celsius."
+    },
+    {
+      "kind": "section",
+      "heading": "Free and pay-what-you-can rooms",
+      "id": "rooms"
+    },
+    {
+      "kind": "p",
+      "text": "From September to June, the community rooms at Alton, Brant Hills and Tansley Woods community centres can be used for free or for what you can pay during non-prime hours, generally Monday to Friday from 8:30 a.m. to 5 p.m. Residents can walk in and use an available room for free for up to 90 minutes, or book up to seven days ahead and pay any amount plus a minimum insurance fee of $4, which one section of the City's page describes as $4 per hour. Rooms are for personal and community use only; commercial and for-profit activities are not allowed, and the program is not available on school breaks or PA days."
+    },
+    {
+      "kind": "section",
+      "heading": "Santa Claus Parade entries",
+      "id": "parade"
+    },
+    {
+      "kind": "p",
+      "text": "The City's October recreation newsletter says applications from community groups, businesses and organizations to take part in the December 6 Santa Claus Parade close on October 16. The City's parade page lists the parade from 2 to 4 p.m. on Sunday, December 6, and invites floats, walking groups, bands and volunteers."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Neighbourhood Rinks",
+      "url": "https://www.burlington.ca/en/community-supports/neighbourhood-rinks.aspx",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Recreation Newsletter - October 2026",
+      "url": "https://www.burlington.ca/news-and-notices/posts/recreation-community-and-culture-newsletter/recreation-newsletter-october-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Rent a Facility or Park",
+      "url": "https://www.burlington.ca/en/parks-facilities-and-rentals/rent-a-facility-or-park.aspx",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Santa Claus Parade",
+      "url": "https://www.burlington.ca/en/news/festivals-and-events/santa-claus-parade.aspx",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

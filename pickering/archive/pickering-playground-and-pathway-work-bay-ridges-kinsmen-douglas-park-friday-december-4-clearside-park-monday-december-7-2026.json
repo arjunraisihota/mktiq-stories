@@ -1,0 +1,111 @@
+{
+  "slug": "pickering-playground-and-pathway-work-bay-ridges-kinsmen-douglas-park-friday-december-4-clearside-park-monday-december-7-2026",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Pickering park work: Bay Ridges Kinsmen and Douglas Park to December 4, Clearside Park to December 7",
+  "dek": "Two playgrounds are closed for reconstruction and a Douglas Park pathway is being replaced, with the City warning that weather and contractor timing can move the dates.",
+  "summary": "Pickering notices list playground reconstruction at Bay Ridges Kinsmen Park (to December 4) and Clearside Park (to December 7) and pathway paving at Douglas Park (to December 4).",
+  "tldr": [
+    "Bay Ridges Kinsmen Park's playground is closed for reconstruction through Friday, December 4.",
+    "Clearside Park's playground is closed through Monday, December 7.",
+    "Paving to finish the Douglas Park pathway is scheduled through Friday, December 4."
+  ],
+  "whyItMatters": "Families who use these parks should expect closed play areas and pathway work until the dates below, which the City says are estimates.",
+  "whatsNext": "The first of the scheduled end dates is Friday, December 4, 2026.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "records": {
+    "parks": [
+      "bay-ridges-kinsmen-park",
+      "douglas-park"
+    ]
+  },
+  "seoTitle": "Pickering playground closures: Bay Ridges, Clearside",
+  "seoDescription": "Playground reconstruction at Bay Ridges Kinsmen Park and Clearside Park and a Douglas Park pathway project in Pickering run to December 4 and 7, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Bay Ridges Kinsmen playground and Douglas Park pathway work scheduled to end",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Clearside Park playground work scheduled to end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Three sites",
+      "id": "sites"
+    },
+    {
+      "kind": "facts",
+      "caption": "Scheduled work, from City of Pickering notices",
+      "rows": [
+        {
+          "label": "Bay Ridges Kinsmen Park playground",
+          "value": "Closed for reconstruction, Monday, October 19, to Friday, December 4, 2026 (extended)"
+        },
+        {
+          "label": "Clearside Park playground",
+          "value": "Closed for reconstruction, Monday, November 16, to Monday, December 7, 2026"
+        },
+        {
+          "label": "Douglas Park pathway",
+          "value": "Pathway replacement and addition; paving remains, Friday, November 27, to Friday, December 4, 2026 (extended)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "At Bay Ridges Kinsmen Park, the City says the reconstruction includes new playground equipment with rubberized safety surfacing and new swing equipment with new engineered wood fibre surfacing. At Clearside Park, the work includes new play equipment and replacement of the existing engineered wood fibre surfacing."
+    },
+    {
+      "kind": "p",
+      "text": "At Douglas Park, the notice says construction of the pathway has been extended, with paving work remaining to complete the project."
+    },
+    {
+      "kind": "section",
+      "heading": "Dates can change",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The City says project dates and timelines are carefully developed estimates and may be adjusted because of weather, contractor and material availability, and unforeseen site conditions found during excavation. Its Service Disruption Line is 1.866.278.9993."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Extension - Bay Ridges Kinsmen Park Playground",
+      "url": "https://www.pickering.ca/news/posts/notice-of-extension-bay-ridges-kinsmen-park-playground/",
+      "published": "2026-11-26",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Construction - Clearside Park Playground",
+      "url": "https://www.pickering.ca/news/posts/notice-of-construction-clearside-park-playground/",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Extension - Douglas Park",
+      "url": "https://www.pickering.ca/news/posts/notice-of-extension-douglas-park/",
+      "published": "2026-11-17",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

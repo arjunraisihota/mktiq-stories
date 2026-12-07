@@ -1,0 +1,94 @@
+{
+  "slug": "brampton-transit-service-changes-november-2-2026-route-54-county-court-havelock-drive",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Brampton Transit changed schedules on 15 routes on November 2, and Route 54 County Court now serves Havelock Drive",
+  "dek": "Since Monday, November 2, Brampton Transit has run adjusted weekday schedules on 14 routes, including 511 Züm Steeles, plus Saturday and Sunday changes on a few, to improve reliability. Route 54 County Court was realigned to serve Havelock Drive.",
+  "summary": "New weekday times on 14 routes, weekend changes on four, and a Route 54 realignment to Havelock Drive.",
+  "tldr": [
+    "Brampton Transit's service changes took effect Monday, November 2, 2026, for operational changes, reliability and ridership, the City says.",
+    "Weekday schedules changed on 14 routes, among them 511 Züm Steeles, 2 Main, 4/4C Chinguacousy and 5/5A Bovaird.",
+    "Route 54 County Court was realigned to serve Havelock Drive; routes 23, 35, 52 and 54 also have new Saturday times, and 35, 52 and 54 new Sunday times."
+  ],
+  "whyItMatters": "If you ride one of these routes, your bus may now leave at a different time than it did in October.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-10-16",
+  "author": "BramptonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton Transit schedule changes from November 2, 2026",
+  "seoDescription": "Brampton Transit adjusted schedules on 15 routes from November 2, 2026, including 511 Züm Steeles, and realigned Route 54 County Court to Havelock Drive.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "In a service update posted October 16, 2026, the City of Brampton said that from Monday, November 2, Brampton Transit would change schedules on a set of routes to adjust for operational changes, update schedules, improve service reliability or align with ridership demand. The update lists one routing change and schedule changes by day of the week."
+    },
+    {
+      "kind": "facts",
+      "caption": "Brampton Transit changes effective November 2, 2026, as listed by the City",
+      "rows": [
+        {
+          "label": "Routing change",
+          "value": "54 County Court: realigned to serve Havelock Drive"
+        },
+        {
+          "label": "Weekday schedules",
+          "value": "511 Züm Steeles, 2 Main, 4/4C Chinguacousy, 5/5A Bovaird, 26 Mount Pleasant, 29 Williams, 35 Clarkway, 50/50A Gore Road, 52 McMurchy, 53 Ray Lawson, 54 County Court, 58 Financial, 60 Mississauga Road, 104 Chinguacousy Express"
+        },
+        {
+          "label": "Saturday schedules",
+          "value": "23 Sandalwood, 35 Clarkway, 52 McMurchy, 54 County Court"
+        },
+        {
+          "label": "Sunday schedules",
+          "value": "35 Clarkway, 52 McMurchy, 54 County Court"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to check your trip",
+      "id": "check-your-trip"
+    },
+    {
+      "kind": "p",
+      "text": "The update does not give the new departure times, so riders need to look up their own route and stop. The City points riders to bramptontransit.com to plan a trip, to its call centre at 905-874-2999, and to @BramptonTransit on X for service updates."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Check the current schedule for your stop before you travel, especially on routes 35, 52 and 54, which changed on weekdays and weekends.",
+        "If you transfer between routes, compare both connections: 14 weekday schedules moved at once."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The City's update does not say how far any trip time moved or which part of Havelock Drive Route 54 now serves. Separately, the Heart Lake Bus Terminal on Conestoga Drive was to close for improvements from October 5, with routes 2, 7/7A, 28/28A and school specials using temporary stops on Conestoga Drive east of Somerset Drive; the City said in September that it expected the work to be finished by the end of the year."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Changes to Brampton Transit service effective November 2",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Service-and-Information-Update.aspx/695",
+      "published": "2026-10-16",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Brampton",
+      "title": "Brampton Transit temporary service changes during Heart Lake Bus Terminal construction",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Service-and-Information-Update.aspx/692",
+      "published": "2026-09-21",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

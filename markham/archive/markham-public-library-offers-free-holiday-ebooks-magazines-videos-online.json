@@ -1,0 +1,71 @@
+{
+  "slug": "markham-public-library-offers-free-holiday-ebooks-magazines-videos-online",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Markham Public Library offers free holiday eBooks, magazines and videos online",
+  "dek": "Residents with a library card can use holiday eBooks, eAudiobooks, e-magazines and DIY craft videos at no cost.",
+  "summary": "Library card holders get free holiday eBooks, eAudiobooks, magazines and DIY craft videos online.",
+  "tldr": [
+    "A Markham Public Library card gives free access to thousands of digital titles at any time.",
+    "The OverDrive/Libby Holiday Readings collection gathers well-liked eBooks and eAudiobooks for the season.",
+    "hoopla's DIY Holidays with Craftsy BingePass offers videos on handmade gifts, décor and homemade treats."
+  ],
+  "whyItMatters": "Residents can find holiday reading, magazines and craft videos from home using the library card they already have.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "13:11",
+  "eventDate": "2026-12-01",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Markham Public Library free holiday eBooks and videos",
+  "seoDescription": "Use your Markham Public Library card for free holiday eBooks, eAudiobooks, magazines and DIY craft videos online.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A Markham Public Library card gives residents access to thousands of digital titles for free, at any time and from any location. The library has gathered holiday entertainment into several online collections for the season."
+    },
+    {
+      "kind": "p",
+      "text": "The OverDrive/Libby Holiday Readings collection gathers well-liked eBooks and eAudiobooks tied to the season. Readers can try a new title or return to a favourite they already know."
+    },
+    {
+      "kind": "p",
+      "text": "A second OverDrive/Libby collection, Holiday Magazines, offers holiday-themed e-magazines on cooking, holiday movies, home decorating, plant-based recipes and crafts."
+    },
+    {
+      "kind": "p",
+      "text": "hoopla's DIY Holidays with Craftsy BingePass features videos on handmade gifts, festive décor and homemade treats. One borrow gives unlimited seven-day access to every video in the pass."
+    },
+    {
+      "kind": "facts",
+      "caption": "Holiday collections at a glance",
+      "rows": [
+        {
+          "label": "Holiday Readings",
+          "value": "Popular eBooks and eAudiobooks on OverDrive/Libby"
+        },
+        {
+          "label": "Holiday Magazines",
+          "value": "E-magazines on cooking, movies, decorating, recipes and crafts"
+        },
+        {
+          "label": "DIY Holidays BingePass",
+          "value": "Handmade gifts, festive décor and homemade treats on hoopla"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Markham Public Library",
+      "title": "Holiday Entertainment Guide at MPL!",
+      "url": "https://markhampubliclibrary.ca/blogs/post/holiday-entertainment-guide-at-mpl/",
+      "retrieved": "2026-12-03",
+      "published": "2026-12-01"
+    }
+  ]
+}

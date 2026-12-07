@@ -1,0 +1,65 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-12-02"
+  },
+  "slug": "halton-police-attempted-armed-home-invasion-pebbleridge-place-oakville-november-24-2026",
+  "headline": "Halton police seek information on a Nov. 24 attempted armed home invasion on Pebbleridge Place in Oakville",
+  "dek": "Police say a car connected to the case was recovered in Mississauga and is also connected to a deadly Nov. 25 home invasion in Toronto. They do not believe the Oakville home was targeted.",
+  "summary": "Police want information on an attempted armed home invasion in Oakville on November 24.",
+  "tldr": [
+    "Halton police say a lone suspect with a handgun tried to force the front door of a home on Pebbleridge Place at about 3:25 a.m. on Tuesday, November 24, 2026.",
+    "The door held and the suspect fled in a waiting grey four-door Honda Civic. The home was occupied and there was no confrontation.",
+    "Anyone with information can call the 2 District Criminal Investigations Bureau at 905-825-4777 ext. 2216."
+  ],
+  "whyItMatters": "Police are asking anyone with information about the incident or the car's occupants to contact them.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "15:39",
+  "eventDate": "2026-12-01",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Oakville attempted home invasion: police appeal",
+  "seoDescription": "Halton police seek information on an attempted armed home invasion on Pebbleridge Place in Oakville on Nov. 24, linked by car to a Toronto case.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What police say happened",
+      "id": "incident"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Regional Police Service says that at about 3:25 a.m. on Tuesday, November 24, 2026, a lone suspect armed with a handgun approached a home on Pebbleridge Place in Oakville and attempted to force entry through the front door. The suspect could not breach the door and quickly fled into a waiting grey four-door Honda Civic. The home was occupied at the time, and police say there was no confrontation."
+    },
+    {
+      "kind": "p",
+      "text": "Investigators do not believe the home or its residents were specifically targeted."
+    },
+    {
+      "kind": "section",
+      "heading": "The link to a Toronto case",
+      "id": "toronto"
+    },
+    {
+      "kind": "p",
+      "text": "In the release, dated Tuesday, December 1, police say the Honda Civic has since been recovered in Mississauga, and investigators confirm the vehicle is connected to a deadly home invasion in Toronto on November 25. Halton investigators are trying to identify the suspect and any other occupants of the car, and are working with the Toronto Police Service to determine whether there are further connections between the two investigations."
+    },
+    {
+      "kind": "p",
+      "text": "The release does not report an arrest or charges. Anyone with information is asked to contact the 2 District Criminal Investigations Bureau at 905-825-4777 ext. 2216."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Attempted Home Invasion in Oakville",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/attempted-home-invasion-in-oakville/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

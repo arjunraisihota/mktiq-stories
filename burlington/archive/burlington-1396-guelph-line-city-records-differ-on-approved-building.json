@@ -1,0 +1,120 @@
+{
+  "slug": "burlington-1396-guelph-line-city-records-differ-on-approved-building",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "1396 Guelph Line: the City's records describe the approved apartment building two ways, 11 storeys and 236 units or 12 storeys and 287",
+  "dek": "The City's project page describes an 11-storey, 236-unit building at 1396 Guelph Line, while its Official Plan register, for amendment No. 168, describes 12 storeys and 287 units. Both list the proposal as approved, and neither explains the gap.",
+  "summary": "Two City pages give different sizes for the approved 1396 Guelph Line apartment building.",
+  "tldr": [
+    "The project page lists an 11-storey apartment building with 236 units, last posted September 10, 2026, with the status Approved.",
+    "The Official Plan register lists amendment No. 168 for a 12-storey building with 287 units and a floor area ratio of 5.83:1, status \"Approved – In Principle\".",
+    "Neither page gives a decision date or explains the difference, so check the numbers with Community Planning before relying on either."
+  ],
+  "whyItMatters": "A difference of one storey and 51 homes is the kind of figure neighbours quote and compare, and the City's own pages do not agree on which is the approved building.",
+  "publishedAt": "2026-10-25",
+  "author": "BurlingtonIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "development": "infinity-development-group-1396-guelph-line"
+      }
+    ]
+  },
+  "records": {
+    "development": [
+      "infinity-development-group-1396-guelph-line"
+    ]
+  },
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-development-applications-how-they-work-and-how-to-comment"
+  ],
+  "seoTitle": "1396 Guelph Line: 11 or 12 storeys? City records differ",
+  "seoDescription": "The City lists 1396 Guelph Line as approved but describes 11 storeys and 236 units on one page and 12 storeys and 287 units on another. What each says.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Two pages, two buildings",
+      "id": "two-pages"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington keeps two public records of the apartment proposal at 1396 Guelph Line, in Ward 3, by Infinity Development Group. Both describe a residential apartment building and both show the proposal as approved. They give different dimensions."
+    },
+    {
+      "kind": "facts",
+      "caption": "1396 Guelph Line as each City page describes it (both retrieved October 25, 2026)",
+      "rows": [
+        {
+          "label": "Development project page",
+          "value": "11-storey residential apartment building, 236 dwelling units, density of 566 units per hectare, floor area ratio 4.02:1; 236 parking spaces, 8 at grade and 228 in a 3-level underground garage; status \"Approved\""
+        },
+        {
+          "label": "Official Plan register (amendment No. 168)",
+          "value": "12-storey residential mixed-use building plus a mezzanine level and mechanical penthouse, 287 residential units, 5,503 square metres of amenity area, 3 levels of underground parking, maximum floor area ratio of 5.83:1; status \"Approved – In Principle\""
+        },
+        {
+          "label": "Files on the project page",
+          "value": "Official Plan Amendment 505-03/22; Zoning By-law Amendment 520-04/22"
+        },
+        {
+          "label": "Public meetings on the project page",
+          "value": "Pre-application community meeting March 23, 2022; statutory public meeting September 13, 2022, 6:30 p.m.; \"None scheduled at this time\""
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What each page tells you",
+      "id": "what-each-says"
+    },
+    {
+      "kind": "p",
+      "text": "The project page was last posted on September 10, 2026. It describes an 11-storey building. It lists the applications as approved but does not give a decision date, a by-law number or any mention of the Ontario Land Tribunal."
+    },
+    {
+      "kind": "p",
+      "text": "The Official Plan amendments register lists the amendment as No. 168 and links an Ontario Land Tribunal case file for it. Its description is of a larger building. The City's pages do not say why the register's figures differ from the project page's, whether the building changed during the approval process, or which description is the one now approved."
+    },
+    {
+      "kind": "section",
+      "heading": "How to check before you quote a number",
+      "id": "how-to-check"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Ask Community Planning at 905-335-7777 or city@burlington.ca which unit count, storeys and floor area ratio are the approved ones, quoting the file numbers 505-03/22 and 520-04/22 and amendment No. 168.",
+        "Open the Official Plan amendments register on burlington.ca and follow the \"OLT Case\" link beside amendment No. 168 for the Tribunal's own record of the case.",
+        "Subscribe to updates through subscribe.burlington.ca, which the project page links, so you see any change the City makes to either record."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "This story reports the two descriptions as the City publishes them. It does not say which is right. If the City corrects either page, this story will be updated."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Infinity Development Group - 1396 Guelph Line",
+      "url": "https://www.burlington.ca/en/news/current-development-projects/infinity-development-group-1396-guelph-line.aspx",
+      "published": "2026-09-10",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Official Plan Amendments",
+      "url": "https://www.burlington.ca/planning-and-development/official-plan/official-plan-amendments/",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

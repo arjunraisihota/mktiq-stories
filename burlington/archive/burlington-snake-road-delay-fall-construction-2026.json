@@ -1,0 +1,165 @@
+{
+  "slug": "burlington-snake-road-delay-fall-construction-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Snake Road rebuild now runs to the end of 2026, with speed tables added; where else Burlington is digging this fall",
+  "dek": "The City has pushed Snake Road's reconstruction from November to the end of 2026 and added concrete speed tables. Upper Middle Road watermain work is due to start this fall, and the New Street bridge at Tuck Creek is set to finish in November.",
+  "summary": "Snake Road work extended to year-end; Burlington's fall construction schedule.",
+  "tldr": [
+    "Snake Road reconstruction, Old York Road to the CN bridge, is now expected to finish at the end of 2026 instead of November, after unexpected delays.",
+    "Concrete speed tables are being added on the upper part of Snake Road in response to residents' concerns about speeding.",
+    "Halton's Upper Middle Road watermain is scheduled for fall 2026 to spring 2027, with new sidewalks and cycle tracks in 2027."
+  ],
+  "whyItMatters": "These schedules set when drivers, cyclists and nearby households can expect lane restrictions, closures and detours over the rest of the year and into 2027.",
+  "publishedAt": "2026-10-09",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "spruce-avenue-closure-extended-roadwork-2027"
+  ],
+  "seoTitle": "Snake Road work to year-end; Burlington fall roadwork",
+  "seoDescription": "Burlington's Snake Road rebuild now runs to the end of 2026, with speed tables. Plus Upper Middle Road, New Street bridge and Prospect Street timelines.",
+  "keyDates": [
+    {
+      "date": "2026-11-01",
+      "precision": "month",
+      "label": "New Street bridge replacement at Tuck Creek scheduled to finish",
+      "detail": "The City's tentative schedule runs June 2025 to November 2026.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-01",
+      "precision": "month",
+      "label": "Snake Road and Prospect Street area projects expected to finish",
+      "detail": "Snake Road completion is now expected at the end of 2026; the Prospect Street area project is scheduled to finish in December 2026.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Waterfront Parking Garage elevator expected back in service",
+      "detail": "Elevator replacement at 414 Locust St. is expected to be completed by December 31, 2026.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-04-01",
+      "precision": "month",
+      "label": "Upper Middle Road surface work begins",
+      "detail": "South-side resurfacing, sidewalks, median and trees are scheduled for spring to summer 2027; north side and cycle tracks summer to fall 2027.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Snake Road",
+      "id": "snake-road"
+    },
+    {
+      "kind": "p",
+      "text": "Rankin Construction has been working on Snake Road, from Old York Road to the CN Rail bridge at the city limit, since the end of July, replacing the asphalt, steel beam guide rail and storm culverts in poor condition, with isolated curb repairs. The City's July project update gave the schedule as May to November 2026. Its October update says that, due to unexpected delays, the expected completion date has been extended to the end of 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The October update also adds traffic calming: concrete speed tables will be installed at strategic locations on the upper portion of Snake Road. The project page says this responds to local residents' concerns about vehicle speed and safety. Lane restrictions and short-term road closures remain in place during construction, with access to homes maintained; construction hours are Monday to Friday, 7 a.m. to 6:30 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Other City projects this fall",
+      "id": "other-projects"
+    },
+    {
+      "kind": "facts",
+      "caption": "Schedules as posted on the City's construction pages, retrieved October 9, 2026; the City describes them as tentative",
+      "rows": [
+        {
+          "label": "Upper Middle Road, Mountain Grove Avenue to Guelph Line (City and Halton Region)",
+          "value": "Halton Region watermain, including night work across the Guelph Line intersection, listed for fall 2026 to spring 2027 (the project text says fall/winter 2026); south-side resurfacing, widened sidewalks, a tree-lined median from Mountain Grove to the M.M. Robinson High School entrance, spring to summer 2027; north side with new cycle tracks, summer to fall 2027. Lane restrictions during the work."
+        },
+        {
+          "label": "New Street bridge at Tuck Creek",
+          "value": "Bridge replacement, stormwater improvements and resurfacing, June 2025 to November 2026. One lane is kept open in each direction, with signed pedestrian detours."
+        },
+        {
+          "label": "Prospect Street area (City and Halton Region)",
+          "value": "Project scheduled to finish in December 2026. Resurfacing of South Service Road from Billings Court to Harvester Road and full-depth asphalt replacement on Fraser Drive are listed for fall 2026."
+        },
+        {
+          "label": "Britannia Road culvert, about 750 metres west of Walkers Line",
+          "value": "Replacement with a concrete box culvert, scheduled July to October 2026, with a full road closure and a signed detour via Britannia Road, Guelph Line and Derry Road."
+        },
+        {
+          "label": "Waterfront Parking Garage, 414 Locust St.",
+          "value": "Elevator replacement from September 14 to December 31, 2026; the elevator is out of service and parking levels are reachable only by the stairs."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For the Upper Middle Road project, the City's schedule listed tendering in July and August and contract award in August and September; the project page had not yet named a contractor or a day-to-day site contact as of October 9. The City says more information on lane restrictions will follow once a contractor is hired and the schedule is finalized."
+    },
+    {
+      "kind": "note",
+      "text": "The City posts updates on each project's construction page and on its road closure newsfeed. Spruce Avenue, closed between Shoreacres Road and Goodram Drive until Halton Region's watermain work is done, is covered in a separate story."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Snake Road Minor Reconstruction",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/snake-road-minor-reconstruction/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Snake Road Minor Reconstruction, Project Update – October 2026",
+      "url": "https://www.burlington.ca/media/zh1j5rfq/es-26-04-project-update-2_october-2026.pdf",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Snake Road Minor Reconstruction Project Update – July 2026",
+      "url": "https://www.burlington.ca/media/azhdsybw/es-26-04-project-update-july-2026.pdf",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Upper Middle Road Phase One Minor Reconstruction and Watermain Installation",
+      "url": "https://www.burlington.ca/en/news/current-city-projects-and-construction/upper-middle-road-phase-one-minor-reconstruction-and-watermain-installation.aspx",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "New Street Bridge Replacement at Tuck Creek",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/new-street-bridge-replacement-at-tuck-creek/",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Prospect Street Area Minor Reconstruction, Watermain and Waste Watermain Installation",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/prospect-street-area-minor-reconstruction-watermain-and-waste-watermain-installation/",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Walkers Line and Britannia Road Culvert Replacements",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/walkers-line-and-britannia-road-culvert-replacements/",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Waterfront Parking Garage Elevator Replacement Project",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/waterfront-parking-garage-elevator-replacement-project/",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

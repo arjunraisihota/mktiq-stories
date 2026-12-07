@@ -1,0 +1,103 @@
+{
+  "slug": "st-jean-de-brebeuf-hamilton-frozen-musical-december-10-12-2026-acadia-drive-tickets",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "St. Jean de Brébeuf students stage Frozen on Hamilton's Acadia Drive December 10 to 12",
+  "dek": "Four performances run in the school auditorium at 200 Acadia Drive. Tickets are $15 and children five and younger get in free, according to the Catholic school board.",
+  "summary": "St. Jean de Brébeuf Catholic Secondary School stages Frozen December 10 to 12.",
+  "tldr": [
+    "St. Jean de Brébeuf's drama and musical theatre classes present Frozen from December 10 to 12.",
+    "Shows are Thursday and Friday at 7 p.m. and Saturday at 2 p.m. and 7 p.m.",
+    "Tickets are $15, with free admission for children five and younger."
+  ],
+  "whyItMatters": "It is a low-cost family show the public can buy tickets for, at a Hamilton high school.",
+  "whatsNext": "The first performance is Thursday, December 10 at 7 p.m.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:03",
+  "eventDate": "2026-12-01",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "schools",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "schools": [
+      "st-jean-de-brebeuf-catholic-secondary-school"
+    ]
+  },
+  "seoTitle": "St. Jean de Brébeuf Frozen musical, Dec. 10-12",
+  "seoDescription": "Frozen at St. Jean de Brébeuf, 200 Acadia Drive, Hamilton: December 10, 11 and 12. Tickets $15; ages five and under free.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Frozen opens at St. Jean de Brébeuf",
+      "detail": "7 p.m. in the school auditorium, 200 Acadia Drive.",
+      "kind": "milestone",
+      "time": "19:00"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Final Frozen performances",
+      "detail": "2 p.m. and 7 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The production",
+      "id": "production"
+    },
+    {
+      "kind": "p",
+      "text": "Students in the Drama in the Community and Musical Theatre classes at St. Jean de Brébeuf Catholic Secondary School are presenting a production of Frozen in the school auditorium at 200 Acadia Drive in Hamilton, the Hamilton-Wentworth Catholic District School Board says."
+    },
+    {
+      "kind": "facts",
+      "caption": "Performances",
+      "rows": [
+        {
+          "label": "Thursday, December 10",
+          "value": "7 p.m."
+        },
+        {
+          "label": "Friday, December 11",
+          "value": "7 p.m."
+        },
+        {
+          "label": "Saturday, December 12",
+          "value": "2 p.m. and 7 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Tickets",
+      "id": "tickets"
+    },
+    {
+      "kind": "p",
+      "text": "Tickets are $15 each, with free admission for children five years old and younger. The board's post says they can be bought through the link on that page or at the door."
+    },
+    {
+      "kind": "p",
+      "text": "Doors open half an hour before showtime and concessions are available for purchase."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton-Wentworth Catholic District School Board",
+      "title": "SJB's Drama Classes Present \"Frozen\"",
+      "url": "https://www.hwcdsb.ca/cms/One.aspx?portalId=370250&pageId=1082798",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

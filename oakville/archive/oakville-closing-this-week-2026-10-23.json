@@ -1,0 +1,449 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-23"
+  },
+  "slug": "oakville-closing-this-week-2026-10-23",
+  "headline": "Closing this week in Oakville, October 23 to November 1: Election Day, proxy and comment cut-offs, a leaf-pickup start and three road closures",
+  "dek": "Election Day is Monday, and so are the 4:30 p.m. proxy deadline and the first leaf pickup. Spruce and Inglehart streets close, a Committee of Adjustment hearing follows on Wednesday, and Halloween brings a Douglas Avenue closure.",
+  "summary": "Oakville's dates for October 23 to November 1, from Election Day and the proxy cut-off to Halloween closures.",
+  "tldr": [
+    "Monday, October 26: Election Day (10 a.m. to 8 p.m., 40 locations), the 4:30 p.m. proxy deadline, the first loose leaf pickups and the free flu and COVID-19 vaccine start.",
+    "Tuesday, October 27 at noon is the cut-off to comment on the October 28 Committee of Adjustment agenda; Inglehart Street North also closes that day.",
+    "Friday, October 30: the Older Adult Plan survey closes, and HDSB's APEX applications open; Santa Claus Parade float entries close Sunday, November 1."
+  ],
+  "whyItMatters": "Most of these cut-offs cannot be recovered once they pass: an unappointed proxy cannot vote for you, a missed written comment is not on the Committee's file, and a closed street or park means a changed plan.",
+  "publishedAt": "2026-10-23",
+  "updatedAt": "2026-10-27",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "schools",
+    "transit",
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "bronte",
+    "old-oakville"
+  ],
+  "townWide": true,
+  "seoTitle": "Closing this week in Oakville: Oct 23 to Nov 1, 2026",
+  "seoDescription": "Oakville dates for Oct 23 to Nov 1, 2026: Election Day Oct 26, proxy deadline, leaf pickup, Committee of Adjustment Oct 28, Halloween road closure.",
+  "seeAlso": [
+    {
+      "lead": "Before Monday:",
+      "label": "How to vote in Oakville's 2026 election",
+      "href": "/election-2026/how-to-vote/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-10-23",
+      "precision": "day",
+      "time": "12:00",
+      "label": "Voters' list changes close (Am I On the List)",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-23",
+      "precision": "day",
+      "label": "Margaret Drive and Elmwood Road closures scheduled to end",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-24",
+      "precision": "day",
+      "label": "Bronte Beach Park closed for boat lift operations",
+      "detail": "Saturday and Sunday, October 24 and 25.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-25",
+      "precision": "day",
+      "label": "Bronte Farmers' Market: Haunts and Harvest, final market of 2026",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "time": "16:30",
+      "label": "Last time to appoint a voting proxy (certified Form 3)",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "time": "20:00",
+      "label": "Election Day: voting locations close",
+      "detail": "40 locations open 10 a.m. to 8 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "label": "Loose leaf collection begins; Spruce Street closes",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "time": "23:59",
+      "label": "Santa Claus Parade volunteer applications close",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-27",
+      "precision": "day",
+      "time": "12:00",
+      "label": "Comments due for the October 28 Committee of Adjustment hearing",
+      "event": "coa-2026-10-28-comment-deadline",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-27",
+      "precision": "day",
+      "label": "Inglehart Street North closes for watermain work",
+      "event": "inglehart-street-north-closure-2026",
+      "detail": "Trafalgar Road to Cornwall Road, until November 24.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-28",
+      "precision": "day",
+      "time": "19:00",
+      "label": "Committee of Adjustment hearing (virtual)",
+      "event": "coa-2026-10-28-hearing",
+      "detail": "Six minor variance applications on the agenda.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "Older Adult Plan survey closes",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "HDSB Special Education Advisory Committee expressions of interest due",
+      "event": "hdsb-seac-2026-applications",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-31",
+      "precision": "day",
+      "time": "17:00",
+      "label": "Douglas Avenue closed for two street parties",
+      "detail": "5 to 10 p.m. in two sections.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "time": "23:59",
+      "label": "Santa Claus Parade float, band and walking-group applications close",
+      "event": "santa-claus-parade-2026-entries",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "This is the second weekly OakvilleIQ list of the deadlines, closures and public meetings in the next ten days, each tied to the Town, school board or Provincial notice behind it. Anything already reported on OakvilleIQ is linked at the foot of the page rather than retold here."
+    },
+    {
+      "kind": "section",
+      "heading": "Day by day",
+      "id": "day-by-day"
+    },
+    {
+      "kind": "facts",
+      "caption": "October 23 to November 1, 2026, in date order (Town of Oakville notices unless stated)",
+      "rows": [
+        {
+          "label": "Friday, October 23, noon",
+          "value": "Last day to add your name, update your address or check your school support on the voters' list through the Town's Am I On the List tool. After that, a voter who is not listed can still vote by showing identification with their name and qualifying address."
+        },
+        {
+          "label": "Friday, October 23",
+          "value": "Margaret Drive (Elmwood Road to Mary Street) and Elmwood Road (Margaret Drive to Slater Crescent) closures for site servicing are scheduled to end; the Town extended them once, from October 9, and has posted no further extension."
+        },
+        {
+          "label": "Saturday and Sunday, October 24 and 25",
+          "value": "Bronte Beach Park is closed at the entrance driveway for boat lift operations: the beach, park and green space, playground, parking lot and boat ramp are all unavailable."
+        },
+        {
+          "label": "Saturday, October 24",
+          "value": "Oakville Museum family day, Haunted Happenings: Tricks, Treats and Traditions, in multiple time slots; $15 plus tax per person, pre-registration required."
+        },
+        {
+          "label": "Sunday, October 25",
+          "value": "Haunts and Harvest, the Bronte Village BIA's fall edition of the Bronte Farmers' Market and the last one announced for this year."
+        },
+        {
+          "label": "Monday, October 26, 10 a.m. to 8 p.m.",
+          "value": "Election Day. Vote at any voting location in your ward; the Town lists 40 across seven wards. Unofficial results are posted on elections.oakville.ca after all locations close, and shown live in the South Atrium at Town Hall."
+        },
+        {
+          "label": "Monday, October 26, 4:30 p.m.",
+          "value": "Deadline to appoint a voting proxy: the appointment form must be certified by the Town Clerk by 4:30 p.m. on voting day. The proxy must be eligible to vote in Oakville and bring the certified form and identification."
+        },
+        {
+          "label": "Monday, October 26",
+          "value": "Fall loose leaf collection begins in designated neighbourhoods and runs to December 4. Zones 1, 2, 3 and 7 are first; leaves go out by 7 a.m. on the first day of your zone's week, and not more than seven days early."
+        },
+        {
+          "label": "Monday, October 26",
+          "value": "Spruce Street closes from Reynolds Street to Allan Street until November 20 for site servicing; the detour is Reynolds Street, Maple Avenue and Allan Street, with local access kept and driveway access limited."
+        },
+        {
+          "label": "Monday, October 26",
+          "value": "Ontario's free flu and COVID-19 vaccines open to anyone six months and older who lives, works or goes to school in the province (Government of Ontario). Also on the 26th: the Halton District School Board's APEX virtual information session, and the 11:59 p.m. close of Santa Claus Parade volunteer applications."
+        },
+        {
+          "label": "Tuesday, October 27, noon",
+          "value": "Cut-off to email or call the Committee of Adjustment's Secretary-Treasurer (905-845-6601, ext. 1829) with written comments or to take part in the next evening's hearing; the agenda states the deadline as noon the day before."
+        },
+        {
+          "label": "Tuesday, October 27",
+          "value": "Inglehart Street North closes from Trafalgar Road to Cornwall Road until November 24 for Halton Region watermain and wastewater main work; the detour is Trafalgar Road, Cornwall Road, Reynolds Street and Spruce Street, and local access is maintained."
+        },
+        {
+          "label": "Wednesday, October 28, 7 p.m.",
+          "value": "Committee of Adjustment, virtual. The published agenda lists six minor variance applications: 1562 Venetia Drive (deferred from April 1), 177 Woodhaven Park Drive, 624 Third Line, 1247 Crawford Court, 80 Second Street and 160 Trafalgar Road."
+        },
+        {
+          "label": "Thursday, October 29, and Friday, October 30",
+          "value": "Oakville Museum Haunted Happenings candlelight tours, 7 to 7:30 p.m. and 8 to 8:30 p.m.; ages 7 and up, $7.31 plus tax per person, pre-registration required."
+        },
+        {
+          "label": "Friday, October 30",
+          "value": "The Town's Older Adult Plan survey (residents 50 and over) closes. The Halton District School Board's deadline for community expressions of interest in its Special Education Advisory Committee is also October 30, and APEX applications open the same day."
+        },
+        {
+          "label": "Saturday, October 31, 5 to 10 p.m.",
+          "value": "Douglas Avenue closes in two sections for street parties, between Macdonald Road and Galt Avenue and between Sheddon Avenue and Palmer Avenue; local access through the closed sections is not maintained."
+        },
+        {
+          "label": "Sunday, November 1, 11:59 p.m.",
+          "value": "Applications for floats, walking groups and marching bands close for the Santa Claus Parade on Saturday, November 14 at 9 a.m."
+        },
+        {
+          "label": "Sunday, November 1, 5 to 7 p.m.",
+          "value": "One Last Glow: Pumpkin Parade at the Oakville Museum; free, all ages. Bring a carved pumpkin."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Already in effect",
+      "id": "in-effect"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Advance voting ended Sunday, October 18. The next chance to vote is Election Day, and the term of the new Council begins November 15; the Town's calendar marks November 16 for its inaugural meeting.",
+        "The Oakville Museum's free Haunted Happenings guided tours continue Tuesday to Sunday, 1 to 4 p.m., through October 31.",
+        "Flags are lowered to half-mast at all Town facilities until further notice, to mark the tragedy at Canadian Forces Base Wainwright in Alberta on October 17."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Just past the window",
+      "id": "next-week"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Monday, November 2, 4 p.m.: the Santa Claus Parade Colouring Contest closes; entries go to events@oakville.ca.",
+        "Monday, November 9, 6:30 p.m.: a Special Council meeting in the Council Chamber, the first Council meeting on the Town's calendar after the election.",
+        "Wednesday, November 11, 7 p.m.: the next Committee of Adjustment hearing; its agenda lists four minor variance applications so far, with notice documents not yet attached."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Every item above links to a Town, school board, Provincial or BIA notice in the sources list. If a date here is wrong or has moved, tell us and we will correct it and say so. The next issue covers November 2 to 8."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-27",
+      "text": "An earlier version said the new term of Council begins November 16, 2026, the date the Town's October 13 release gave. Under section 6(1) of the Municipal Elections Act, 1996, the term begins November 15, 2026. November 16 is the date of the new Council's inaugural meeting on the Town's 2026 calendar."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Voters' List Information",
+      "url": "https://www.oakville.ca/town-hall/elections/voters/voters-list-information/",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Where to Vote",
+      "url": "https://www.oakville.ca/town-hall/elections/voters/where-to-vote/",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Proxy Voting",
+      "url": "https://www.oakville.ca/town-hall/elections/voters/proxy-voting/",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Vote to shape Oakville's future on October 26, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/vote-to-shape-oakville%E2%80%99s-future-on-october-26-2026/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closures on Margaret Drive and Elmwood Road extended to October 23, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closures-on-margaret-drive-and-elmwood-road-starting-october-5-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Bronte Beach Park roadway will be closed October 24 and 25, 2026 for boat lift operations",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/bronte-beach-park-roadway-will-be-closed-october-24-and-25-2026-for-boat-lift-operations/",
+      "published": "2026-10-15",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Haunted Happenings at the Oakville Museum",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/haunted-happenings-at-the-oakville-museum/",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Bronte Village BIA",
+      "title": "The Bronte Farmers' Market: A Summer of Local Finds, Village Connections and Community Impact",
+      "url": "https://bronte-village.ca/the-bronte-farmers-market-a-summer-of-local-finds-village-connections-and-community-impact/",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "The Town of Oakville's 2026 fall Loose Leaf Collection Program starts Monday, October 26",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/the-town-of-oakville-2026-fall-loose-leaf-collection-program-starts-monday-october-26/",
+      "published": "2026-10-08",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Loose Leaf Collection",
+      "url": "https://www.oakville.ca/transportation-roads/roads-sidewalks/loose-leaf-collection/",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Spruce Street from Reynolds Street to Allan Street starting October 26, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-spruce-street-from-reynolds-street-to-allan-street-starting-october-26-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Flu facts",
+      "url": "https://www.ontario.ca/page/flu-facts",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Halton District School Board",
+      "title": "Halton District School Board launches new regional sports program – Academy for Athletic Performance & Excellence",
+      "url": "https://www.hdsb.ca/news-spotlight-on-schools/posts/halton-district-school-board-launches-new-regional-sports-program-academy-for-athletic-performance-excellence/",
+      "published": "2026-09-10",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Halton District School Board",
+      "title": "HDSB Advisory Committees",
+      "url": "https://www.hdsb.ca/our-board/hdsb-advisory-committees/",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Get involved in Oakville's 2026 Santa Claus Parade",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/get-involved-in-oakville%E2%80%99s-2026-santa-claus-parade/",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Inglehart Street starting October 27, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-inglehart-street-starting-october-27-2026/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Committee of Adjustment - October 28, 2026 (agenda)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=5613b27d-211b-44cf-87ca-088ddea2ed29&Agenda=Agenda&lang=English",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Committee of Adjustment - November 11, 2026 (agenda)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=4162e72f-daa8-4252-bfd5-fd54f125ebe4&Agenda=Agenda&lang=English",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Help shape the future of older adult services in Oakville",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/help-shape-the-future-of-older-adult-services-in-oakville/",
+      "published": "2026-09-15",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closures on Douglas Avenue for street parties on October 31, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closures-on-douglas-avenue-for-street-parties-on-october-31-2026/",
+      "published": "2026-10-15",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "eSCRIBE Published Meetings — upcoming meetings",
+      "url": "https://pub-oakville.escribemeetings.com/?FillWidth=1&Year=2026&Month=10",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Flags lowered to half-mast at all town facilities to mark the tragedy that occurred at Canadian Forces Base Wainwright, in Alberta on October 17, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-public-notices-archive/flags-lowered-to-half-mast-at-all-town-facilities-to-mark-the%C2%A0tragedy-that-occurred-at-canadian-forc/",
+      "published": "2026-10-19",
+      "retrieved": "2026-10-23"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Municipal Elections Act, 1996, S.O. 1996, c. 32 (s. 6(1))",
+      "url": "https://www.ontario.ca/laws/statute/96m32",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Mayor's Town of Oakville 2026 Calendar (PDF)",
+      "url": "https://www.oakville.ca/oakville/media/Documents/Town%20Hall/Calendar-2026.pdf",
+      "retrieved": "2026-10-27"
+    }
+  ],
+  "relatedStories": [
+    "oakville-closing-this-week-2026-10-20",
+    "oakville-how-to-vote-2026-election",
+    "oakville-election-night-what-to-watch-2026",
+    "oakville-fall-loose-leaf-collection-2026",
+    "oakville-october-2026-road-closures",
+    "oakville-bronte-farmers-market-2026-season-summary",
+    "oakville-committee-of-adjustment-october-28-2026-preview",
+    "oakville-inglehart-street-closure-trafalgar-watermain-2026",
+    "oakville-older-adult-plan-2027-2037-survey",
+    "oakville-museum-haunted-happenings-2026",
+    "oakville-santa-claus-parade-november-2026",
+    "oakville-apex-athletic-academy",
+    "halton-school-boards-advisory-committees-recruiting-2026",
+    "ontario-flu-covid-vaccines-everyone-october-26-2026"
+  ]
+}

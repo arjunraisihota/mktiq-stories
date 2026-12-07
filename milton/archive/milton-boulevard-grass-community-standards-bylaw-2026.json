@@ -1,0 +1,121 @@
+{
+  "slug": "milton-boulevard-grass-community-standards-bylaw-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Milton homeowners must now keep the grass on the boulevard in front of their homes under 20 centimetres",
+  "dek": "Milton Council approved changes to the Community Standards By-law on April 13, 2026 that make property owners responsible for cutting the boulevard beside their lot. A first fine is $300, and the Town can mow and bill the owner.",
+  "summary": "Since April 2026, Milton owners must keep the boulevard beside their property cut to under 20 cm.",
+  "tldr": [
+    "Council approved boulevard maintenance rules on April 13, 2026, adding them to the Community Standards By-law.",
+    "Owners must keep grass and weeds on the boulevard next to their front or side yard under 20 centimetres, about 8 inches.",
+    "There is no exemption for pollinator gardens on boulevards; enforcement starts with education and warnings, then a $300 penalty."
+  ],
+  "whyItMatters": "The grass strip between a lawn and the road is now explicitly the property owner's to maintain, and ignoring a Town notice can mean a fine or a mowing bill.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-04-13",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton boulevard grass rule: owners must mow under 20 cm",
+  "seoDescription": "Since April 2026, Milton property owners must keep boulevard grass beside their lot under 20 cm. What the rule covers, the $300 penalty and the exemptions.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "change"
+    },
+    {
+      "kind": "p",
+      "text": "On April 13, 2026, Milton Council received staff report CORS-010-26 and approved bringing forward amendments to the Town's Community Standards By-law on boulevard maintenance. By-law 024-2026, listed in the minutes as the Community Standards By-law, was among the by-laws passed at the end of that meeting. Until then, the Town had no specific rule requiring owners to look after vegetation on the boulevard beside their property."
+    },
+    {
+      "kind": "p",
+      "text": "The report defines the adjacent boulevard as the part of the road allowance immediately beside a property's front or side yard that is not used as travelled road or shoulder: in most neighbourhoods, the grass strip between the sidewalk or lawn and the curb. The new provision says every owner shall maintain the adjoining boulevard at their own expense and keep grass cut to no more than 20 centimetres. The Town's Be a Good Neighbour page now tells residents that grass and weeds on their lawn and boulevard must be shorter than 8 inches (20.32 cm)."
+    },
+    {
+      "kind": "facts",
+      "caption": "The rule, from staff report CORS-010-26",
+      "rows": [
+        {
+          "label": "Applies to",
+          "value": "The boulevard beside a property's front or side yard"
+        },
+        {
+          "label": "Maximum height",
+          "value": "20 centimetres (about 8 inches)"
+        },
+        {
+          "label": "Who pays",
+          "value": "The property owner"
+        },
+        {
+          "label": "Exemptions",
+          "value": "None for pollinator gardens or special landscaping on boulevards"
+        },
+        {
+          "label": "First penalty",
+          "value": "$300 administrative penalty for not complying with a notice, reducible by up to 75% by a screening officer"
+        },
+        {
+          "label": "Other remedy",
+          "value": "The Town can have a contractor mow, at the owner's cost"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the Town did it",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Council asked for the rule on July 14, 2025, after a growing number of complaints about unkempt boulevards. It also asked staff to look at exemptions for approved pollinator gardens, Town-managed spaces and special landscaping. Staff recommended none: planting on boulevards is not an approved use, they wrote, because it can interfere with road maintenance and sightlines, and an exemption permit system would need staff to run it. The by-law still allows naturalized areas on private property. The report notes Oakville and Burlington already require owners to maintain boulevards, commonly to a 20-centimetre limit."
+    },
+    {
+      "kind": "p",
+      "text": "Enforcement runs through the Town's seasonal Be a Good Neighbour program, which starts with education and a warning, often a door-hanger translated into Urdu, Spanish, Punjabi, Chinese and Arabic, before any penalty. Staff said the program dealt with 743 community standards and road fouling matters in 2025 and achieved 83% voluntary compliance, 60% within 48 hours. Repeat non-compliance brings escalating penalties."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 11, 2026, the Town's Be a Good Neighbour page lists the boulevard among the areas owners must keep cut. The consolidated Community Standards By-law posted on milton.ca has not yet been updated to show the amendment. One clerical point: the resolution in the April 13 minutes passing the night's by-laws cites by-law numbers 017 to 020, while the by-laws listed beneath it, including 024-2026, are numbered 021 to 027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "CORS-010-26: Boulevard Maintenance",
+      "url": "https://www.milton.ca/media-manager/media-pages/2026-staff-reports/corporate-services-reports/cors-010-26_boulevard-maintenance/",
+      "published": "2026-04-13",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Council Minutes, April 13, 2026 (CORS-010-26, Res. 061-26; By-law 024-2026)",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=5b99fc35-85c3-4f65-8e40-b1282272baa3&Agenda=PostMinutes&lang=English",
+      "published": "2026-04-13",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Be a Good Neighbour",
+      "url": "https://www.milton.ca/home-property/be-a-good-neighbour/",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "milton-bylaw-enforcement-weekend-staffing",
+    "milton-snow-clearing-priorities-sidewalk-rules-2026-27"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "slug": "milton-2026-election-certified-candidates",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Ten candidates are certified for Milton mayor, among 56 on the Town's 2026 list",
+  "dek": "The Town of Milton's certified list for the October 26 election names 10 mayoral candidates, including Mayor Gord Krantz and two sitting councillors, plus 15 for regional councillor, 20 for town councillor and 11 for public and Catholic school trustee.",
+  "summary": "56 certified candidates, 10 for mayor; the Halton Regional Chair is not on the ballot.",
+  "tldr": [
+    "The Town of Milton lists 56 certified candidates: 10 for mayor, 15 for regional councillor, 20 for town councillor and 11 for HDSB and HCDSB trustee.",
+    "The mayoral field includes Mayor Gord Krantz, Ward 4 Regional Councillor Sameera Ali and Ward 1 Town Councillor George Minakakis.",
+    "The Halton Regional Chair is now provincially appointed and will not appear on the ballot."
+  ],
+  "whyItMatters": "With 10 people running for mayor and at least two candidates in every ward council race, the October 26 vote will set who leads Milton and represents it at Halton Region for the next term.",
+  "publishedAt": "2026-10-08",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton 2026 election: the certified candidates",
+  "seoDescription": "Milton's certified list for the October 26, 2026 election: 10 for mayor, 15 for regional councillor, 20 for town councillor and 11 for school trustee.",
+  "keyDates": [
+    {
+      "date": "2026-10-26",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Election Day",
+      "detail": "Milton votes for mayor, regional and town councillors, and school trustees.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The field",
+      "id": "the-field"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton's list of certified candidates for the October 26, 2026 municipal election names 56 people across five races: mayor, regional councillor, town councillor, and trustee for the Halton District School Board (HDSB) and the Halton Catholic District School Board (HCDSB). The Town adds candidates once the Elections Team has reviewed their nomination papers, and updates the page only during Town Hall business hours."
+    },
+    {
+      "kind": "facts",
+      "caption": "Certified candidates by race, as listed by the Town of Milton on October 8, 2026",
+      "rows": [
+        {
+          "label": "Mayor",
+          "value": "10 candidates"
+        },
+        {
+          "label": "Regional Councillor",
+          "value": "15 candidates (Ward 1: 2; Ward 2: 4; Ward 3: 4; Ward 4: 5)"
+        },
+        {
+          "label": "Town Councillor",
+          "value": "20 candidates (Ward 1: 5; Ward 2: 7; Ward 3: 2; Ward 4: 6)"
+        },
+        {
+          "label": "HDSB Trustee",
+          "value": "7 candidates (Wards 1 and 2: 2; Wards 3 and 4: 5)"
+        },
+        {
+          "label": "HCDSB Trustee",
+          "value": "4 candidates (Wards 1 and 4: 2; Wards 2 and 3: 2)"
+        },
+        {
+          "label": "Total",
+          "value": "56 candidates"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The race for mayor",
+      "id": "mayor"
+    },
+    {
+      "kind": "p",
+      "text": "The 10 certified mayoral candidates are Maliha K. Ahmed, Nadeem Akbar, Abdulkareem Akbik, Sameera Ali, Chéz Amun, Zainab Azim, Arjun Joshi, Asif Khan, Gord Krantz and George Minakakis. The Town's council pages identify Gordon A. Krantz as the current Mayor, Sameera Ali as the current Ward 4 Regional Councillor and George Minakakis as the current Ward 1 Town Councillor."
+    },
+    {
+      "kind": "p",
+      "text": "Milton's Mayor also sits on Halton Regional Council. According to Halton Region, voters in each local municipality elect two people to Regional Council: their Mayor and the Regional Councillor for their ward."
+    },
+    {
+      "kind": "section",
+      "heading": "Council races by ward",
+      "id": "council"
+    },
+    {
+      "kind": "facts",
+      "caption": "Regional Councillor candidates, as certified",
+      "rows": [
+        {
+          "label": "Ward 1",
+          "value": "Colin Best, Sajid Chaudhry"
+        },
+        {
+          "label": "Ward 2",
+          "value": "John Challinor, Galen Naidoo Harris, Syed Naqvi, Yagya Paudel"
+        },
+        {
+          "label": "Ward 3",
+          "value": "Rick Di Lorenzo, Sammy Ijaz, Haris Iqbal, Salman Zafar"
+        },
+        {
+          "label": "Ward 4",
+          "value": "Adejisola Atiba, Khurshid Khan, Sarah Marshall, Syed Raza, Youssef Roshdy"
+        }
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Town Councillor candidates, as certified",
+      "rows": [
+        {
+          "label": "Ward 1",
+          "value": "Nabil Ahmed, Rahul Chaudhari, Donna Danielli, Owen Gray, Gourav Suri"
+        },
+        {
+          "label": "Ward 2",
+          "value": "Arthur Amadi, Melissa Cassells, Lori Foster, Ahmad Jamal, Shan Jayatilake, Patrick Murphy, Tanya Sethi"
+        },
+        {
+          "label": "Ward 3",
+          "value": "Sanjay Gupta, Adil Khalqi"
+        },
+        {
+          "label": "Ward 4",
+          "value": "Naveed Ahmed, Zaheer Ashraf, Tahira Haroon, Ginni Malik, Ada Nwosu, Giles Vanderholt"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "School board trustees",
+      "id": "trustees"
+    },
+    {
+      "kind": "facts",
+      "caption": "School trustee candidates, as certified",
+      "rows": [
+        {
+          "label": "HDSB, Wards 1 and 2",
+          "value": "Khdiga R. Metwally, Andrew J. Wood"
+        },
+        {
+          "label": "HDSB, Wards 3 and 4",
+          "value": "Abdulillah Faruqi, Letitia Henry, Yasar Shaikh, Malih Siddiqi, Has Sleiman"
+        },
+        {
+          "label": "HCDSB, Wards 1 and 4",
+          "value": "Joseph Brendan, Juan Cumming"
+        },
+        {
+          "label": "HCDSB, Wards 2 and 3",
+          "value": "Joseph Adams, Cecil Young"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town does not list candidates for the two French-language boards on its own page. It directs voters to the City of Hamilton's website for Conseil scolaire Viamonde candidates and to the Town of Oakville's website for Conseil scolaire catholique MonAvenir candidates."
+    },
+    {
+      "kind": "section",
+      "heading": "Not on the ballot: the Regional Chair",
+      "id": "regional-chair"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region says the Better Regional Governance Act, 2026 made the Regional Chair a post the Province appoints, so it is not on this year's ballot and the Region cannot take nominations for it."
+    },
+    {
+      "kind": "section",
+      "heading": "Withdrawals",
+      "id": "withdrawals"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's page also lists five withdrawn candidates: one for mayor, one for Ward 1 town councillor, one for HDSB trustee in Wards 3 and 4, and two for HCDSB trustee in Wards 1 and 4. Certified lists can change before a vote, so the Town's page is the authority on who is running."
+    },
+    {
+      "kind": "note",
+      "text": "As listed on October 8, the withdrawn list includes a Cecil Young (HCDSB trustee, Wards 1 and 4, withdrawn August 21, 2026), while a Cecil Young also appears as a certified HCDSB candidate for Wards 2 and 3. This story reports both entries as the Town shows them. The certified-candidates page carries no last-updated date."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "2026 Certified Candidates",
+      "url": "https://www.milton.ca/your-government/elections/2026-municipal-election/2026-certified-candidates/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Mayor of Milton",
+      "url": "https://www.milton.ca/your-government/mayor-and-council/meet-the-mayor-and-council/mayor-of-milton/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Ward 1 Councilors",
+      "url": "https://www.milton.ca/your-government/mayor-and-council/meet-the-mayor-and-council/ward-1-councilors/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Ward 4 Councilors",
+      "url": "https://www.milton.ca/your-government/mayor-and-council/meet-the-mayor-and-council/ward-4-councilors/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Municipal Elections",
+      "url": "https://www.halton.ca/the-region/regional-council-and-committees/municipal-elections",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "relatedStories": [
+    "milton-2026-election-how-to-vote"
+  ]
+}

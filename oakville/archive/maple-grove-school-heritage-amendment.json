@@ -1,0 +1,130 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "maple-grove-school-heritage-amendment",
+  "headline": "Oakville moves to extend Maple Grove School's heritage protection to its 1934 wing",
+  "dek": "Council has given notice it will amend the 1993 heritage designation of Maple Grove School, at 288 Maple Grove Drive, to cover the 1934 addition alongside the original 1872 schoolhouse and to modernize the by-law. Objections close November 2.",
+  "summary": "The Town is widening Maple Grove School's heritage designation to cover its 1934 addition.",
+  "tldr": [
+    "Council will amend Maple Grove School's 1993 heritage designation (288 Maple Grove Drive) to cover its 1934 addition alongside the original 1872 schoolhouse.",
+    "The amendment also modernizes the wording of by-law 1993-055.",
+    "Objections close November 2, 2026."
+  ],
+  "whyItMatters": "Widening the designation extends heritage protection to more of the building, and residents can object before it takes effect.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-09-28",
+  "updatedAt": "2026-12-03",
+  "updatedTime": "07:28",
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "time": "07:28",
+      "text": "By-law 2026-151, a by-law to amend By-law 1993-055, which designates the Old Maple Grove School (original building) and the 1934 Molesworth addition at 288 Maple Grove Drive, is listed for passing on the agenda of the Planning and Development Council meeting on Monday, December 7, 2026. The meeting is scheduled for 6:30 p.m. in the Council Chamber at Town Hall."
+    }
+  ],
+  "whatsNext": "Planning and Development Council is scheduled to consider passing amending By-law 2026-151 on Monday, December 7, 2026.",
+  "socialType": "photo",
+  "socialHeadline": "Protecting a piece of 1872 Oakville",
+  "socialCategory": "Heritage",
+  "socialDek": "The Town is extending Maple Grove School's heritage protection to its 1934 wing. Objections close Nov. 2.",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "seoTitle": "Maple Grove School heritage listing to expand",
+  "seoDescription": "Oakville will amend Maple Grove School's 1993 heritage by-law to add the 1934 wing beside the 1872 schoolhouse at 288 Maple Grove Drive. Object by Nov 2.",
+  "keyDates": [
+    {
+      "date": "2026-09-28",
+      "precision": "day",
+      "label": "Council directs the amendment notice",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-02",
+      "precision": "day",
+      "label": "Deadline to object to the amendment",
+      "calendarLabel": "Deadline to object to the Maple Grove School heritage amendment",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Council considers the amending by-law (By-law 2026-151)",
+      "calendarLabel": "Council considers the Maple Grove School heritage amendment by-law",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's changing",
+      "id": "whats-changing"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has published a notice of its intention to amend heritage By-law 1993-055 for Maple Grove School, at 288 Maple Grove Drive, under the Ontario Heritage Act. The notice was published on October 2, 2026, following Council's direction on September 28."
+    },
+    {
+      "kind": "section",
+      "heading": "What the amendment adds",
+      "id": "what-the-amendment-adds"
+    },
+    {
+      "kind": "p",
+      "text": "The amendment would expand the designation to include the 1934 Molesworth addition alongside the original 1872 schoolhouse, clarify the statement explaining the property's cultural heritage value, update the description of its heritage attributes, and revise the language of the by-law to current standards."
+    },
+    {
+      "kind": "facts",
+      "caption": "The proposed amendment",
+      "rows": [
+        {
+          "label": "Property",
+          "value": "Maple Grove School, 288 Maple Grove Drive"
+        },
+        {
+          "label": "Legal description",
+          "value": "Part of Lot 6, Concession 3 Trafalgar SDS (Part 1, Plan 20R-23283; PIN 24798-0049)"
+        },
+        {
+          "label": "By-law amended",
+          "value": "1993-055"
+        },
+        {
+          "label": "Directed by Council",
+          "value": "September 28, 2026"
+        },
+        {
+          "label": "Notice published",
+          "value": "October 2, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to object, and by when",
+      "id": "how-to-object"
+    },
+    {
+      "kind": "p",
+      "text": "Any person may object to the amendment in writing no later than November 2, 2026, to the Town Clerk — townclerk@oakville.ca or 1225 Trafalgar Road, Oakville, Ontario L6H 0H3 — setting out the reasons and all relevant facts. Questions can go to Heritage Planner Kristen McLaughlin at 905-845-6601, extension 3908, or kristen.mclaughlin@oakville.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of intention to amend designation by-law 1993-055",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-heritage-notices-archive/notice-of-intention-to-amend-designation-by-law-1993-055/",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-02"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council agenda, December 7, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=7318ddb6-a5dc-4922-a419-070308ea7822&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "schlegel-village-of-heritage-trails-640-bed-long-term-care-2165-dundas",
+  "headline": "Construction began on two 320-bed Schlegel long-term care homes at 2165 Dundas Street West, with first residents expected in 2028",
+  "dek": "On August 25, 2026, the Province marked the start of construction on The Village of Heritage Trails, two connected ten-storey long-term care homes in north Oakville with 640 beds, built on surplus provincial land and run by Schlegel Villages.",
+  "summary": "Ontario broke ground on two Schlegel long-term care homes at 2165 Dundas St. W., with 640 beds due in 2028.",
+  "tldr": [
+    "On August 25, 2026, Ontario marked the start of construction of The Village of Heritage Trails, two 320-bed long-term care homes in Oakville.",
+    "The 640 spaces are 554 new and 86 upgraded; the Town's file places the two ten-storey homes at 2165 Dundas Street West in Ward 7.",
+    "The Province expects the first residents in summer 2028; Schlegel also intends to add retirement housing on the site later."
+  ],
+  "whyItMatters": "The homes will add 554 new long-term care spaces in Oakville, a lasting change in where local seniors who need full-time care can live.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-08-25",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [
+    "sixteen-hollow"
+  ],
+  "townWide": false,
+  "developments": [
+    "2165-dundas-st-w-schlegel-villages"
+  ],
+  "place": {
+    "focal": [
+      {
+        "development": "2165-dundas-st-w-schlegel-villages",
+        "label": "2165 Dundas Street West"
+      }
+    ]
+  },
+  "seoTitle": "640-bed Schlegel long-term care homes begin in Oakville",
+  "seoDescription": "Construction began in August 2026 on The Village of Heritage Trails, two 320-bed Schlegel long-term care homes at 2165 Dundas Street West in Oakville.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "On August 25, 2026, the Ontario government marked the start of construction on two new long-term care homes in Oakville to be operated by Schlegel Villages Inc. Together they will be called The Village of Heritage Trails and will house 640 residents in two 320-bed homes. The Province said 554 of the spaces are new and 86 are upgraded."
+    },
+    {
+      "kind": "p",
+      "text": "The homes are being built on unused provincial land through Ontario's Surplus Lands program, which the Province uses to place long-term care beds where land is scarce and costly. Natalia Kusendova-Bashta, the Minister of Long-Term Care, called the groundbreaking a significant milestone for the Schlegel projects in Oakville. The Province expects the first residents to move in during summer 2028."
+    },
+    {
+      "kind": "facts",
+      "caption": "The Village of Heritage Trails (Government of Ontario, August 25, 2026; Town of Oakville file 1327.002/01)",
+      "rows": [
+        {
+          "label": "Operator",
+          "value": "Schlegel Villages Inc."
+        },
+        {
+          "label": "Beds",
+          "value": "640 in two 320-bed homes (554 new, 86 upgraded)"
+        },
+        {
+          "label": "Buildings",
+          "value": "Two ten-storey homes, connected on the first floor"
+        },
+        {
+          "label": "Address (Town file)",
+          "value": "2165 Dundas Street West, Ward 7"
+        },
+        {
+          "label": "First residents",
+          "value": "Expected summer 2028"
+        },
+        {
+          "label": "Jobs",
+          "value": "About 1,000 once open; about 700 in construction (Province's estimate)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How the homes are designed",
+      "id": "design"
+    },
+    {
+      "kind": "p",
+      "text": "According to the Province, each home will be divided into 10 resident home areas of up to 32 people, each with its own dining and activity spaces and bedrooms. The two buildings will be joined on the first floor by a main street with a library, spiritual centre, café and common program areas, along with a health centre, spa, corner store and pharmacy. Schlegel also intends to build retirement housing on the site in a later phase, which would give seniors more options in one place."
+    },
+    {
+      "kind": "section",
+      "heading": "The Town's planning file",
+      "id": "planning"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville's site plan file for Schlegel Village Inc. at 2165 Dundas Street West, number 1327.002/01, describes the project as phase one of an integrated seniors' campus of care: two ten-storey long-term care homes with a total of 640 beds. The application was made in early 2024, and the plans went through four submissions between February 2024 and January 2025. The Town development data OakvilleIQ tracks shows the site plan at final approval, with the approval issued on January 14, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 11, 2026, OakvilleIQ found no later provincial or Town update on the project, so the Province's August target of first residents in summer 2028 stands. The later retirement-housing phase has no application in the Town development data OakvilleIQ tracks."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Breaks Ground on Two Long-Term Care Homes in Oakville",
+      "url": "https://news.ontario.ca/en/release/1007933/ontario-breaks-ground-on-two-long-term-care-homes-in-oakville",
+      "published": "2026-08-25",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Schlegel Village Inc. - 2165 Dundas Street West - 1327.002/01",
+      "url": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-7-development-and-site-plan-applications/schlegel-village-inc-2165-dundas-street-west-1327-002-01/",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "oakville-trafalgar-memorial-hospital-111-bed-expansion-spring-2028"
+  ]
+}

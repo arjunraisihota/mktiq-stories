@@ -1,0 +1,85 @@
+{
+  "slug": "markham-winter-parking-rules-november-15-to-april-15-no-parking-during-snow-clearing-windrow-program-over-60-or-disability",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Markham winter parking rules run to April 15: no street parking during snow clearing, odd side otherwise",
+  "dek": "The City's winter road page also sets plow triggers of 7.5 cm on local roads and describes a windrow clearing program for residents 60 and over or with a disability.",
+  "summary": "Markham's winter parking and plowing rules apply from November 15 to April 15.",
+  "tldr": [
+    "Seasonal parking restrictions apply from November 15, 2026 to April 15, 2027.",
+    "All parking on both sides of City streets is prohibited during snow clearing, and permits and overnight exemptions are not valid then.",
+    "Local roads are plowed once snow reaches 7.5 centimetres."
+  ],
+  "whyItMatters": "A car left on the street during clearing can block plows, and the City's page says permits do not exempt it.",
+  "whatsNext": "The restrictions stay in effect until April 15, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Markham winter parking rules to April 15",
+  "seoDescription": "Markham bans street parking during snow clearing and allows odd-side parking otherwise, Nov. 15 to Apr. 15. Plow triggers explained.",
+  "keyDates": [
+    {
+      "date": "2027-04-15",
+      "precision": "day",
+      "label": "Seasonal parking restrictions end",
+      "kind": "milestone",
+      "detail": "Restrictions began November 15, 2026."
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Parking",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Markham's Winter Road Services page says all parking on both sides of all City streets is prohibited during snow clearing operations, and that existing parking permits and overnight exemptions are not valid then. Clearing begins at the start of any snowfall and can continue for up to the next 24 hours. The City directs residents to its Winter Operations webpage to see when clearing has started and ended."
+    },
+    {
+      "kind": "p",
+      "text": "Between November 15 and April 15, and only when clearing is not in effect, vehicles may be parked only on the odd-numbered side of City streets unless posted signs say otherwise. The page also asks residents to keep bins and parked vehicles off the road and snow on their own property."
+    },
+    {
+      "kind": "section",
+      "heading": "When plows go out",
+      "id": "plows"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Arterial and primary roads are salted or plowed until bare, 24 hours a day.",
+        "Secondary roads are cleared as required from 7 a.m. to 6 p.m.",
+        "Local roads and lanes are plowed only when snow reaches or exceeds 7.5 centimetres, and the page says normal plowing may take about 16 hours.",
+        "Sidewalks are plowed within 24 hours of the end of a snowfall of 5 centimetres or more, according to the standards section. Another summary on the same page says sidewalks may take several days to clear."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Windrow assistance",
+      "id": "windrow"
+    },
+    {
+      "kind": "p",
+      "text": "The City's Snow Windrow Removal Assistance Program clears one car width of the snow windrow at the base of a driveway after a snowfall of 7.5 centimetres or more, within four hours of the street plow passing. To qualify, everyone in the household must be 60 or older, or a household member aged 12 to 60 must provide a doctor's certificate that they are physically unable to clear snow. Homes with rear lanes and homes on private roadways, including condominiums, do not qualify. Applications go through a markham.ca account, and questions go to customerservice@markham.ca or 905-477-5530."
+    },
+    {
+      "kind": "p",
+      "text": "The City says its Winter Parks Pathway Maintenance Program covers 25.3 kilometres of hard-surface park pathways, cleared within 24 to 48 hours after a winter event."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Winter Road Services",
+      "url": "https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

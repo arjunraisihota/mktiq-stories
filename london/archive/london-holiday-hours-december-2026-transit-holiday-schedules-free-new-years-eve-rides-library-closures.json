@@ -1,0 +1,112 @@
+{
+  "slug": "london-holiday-hours-december-2026-transit-holiday-schedules-free-new-years-eve-rides-library-closures",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "London holiday hours 2026: transit holiday schedules, free New Year's Eve rides from 8 p.m., library closures",
+  "dek": "London Transit runs holiday schedules on December 25, 26 and 31 and January 1, and rides are free from 8 p.m. on December 31. Library branches close December 25 and 26 and January 1.",
+  "summary": "London transit and library holiday hours, December 24 to January 1.",
+  "tldr": [
+    "London Transit runs holiday schedules on December 25, 26 and 31 and January 1, and returns to regular service on January 2, 2027.",
+    "On December 31, transit is free for everyone from 8 p.m. to the end of service.",
+    "All London Public Library locations close at 12:30 p.m. on December 24 and 31, and are closed December 25, 26 and January 1."
+  ],
+  "whyItMatters": "Anyone planning trips, returns or errands over the holidays can see when buses run on holiday schedules and when library branches are closed.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "eventDate": "2026-11-18",
+  "author": "LondonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London holiday hours 2026: LTC, free NYE rides, library",
+  "seoDescription": "London Transit runs holiday schedules December 25, 26, 31 and January 1, with free rides from 8 p.m. December 31. Library closures too.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "London Public Library closes at 12:30 p.m.",
+      "detail": "Closed December 25 and 26; closes 12:30 p.m. again December 31",
+      "kind": "milestone",
+      "time": "12:30"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Free London Transit service from 8 p.m. to end of service",
+      "kind": "milestone",
+      "time": "20:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "London Transit",
+      "id": "ltc"
+    },
+    {
+      "kind": "p",
+      "text": "London Transit said on November 18 that it will operate on holiday schedules on December 25, 26 and 31 and January 1. Special holiday schedules are in effect on December 25, 26 and 31 and are on its Routes and Schedules page. December 24 runs on regular weekday schedules, December 27 on regular Sunday schedules and December 28 on weekday schedules, with regular service until December 30. Service returns to regular transit service and operational hours on January 2, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "On New Year's Eve, from 8 p.m. to the end of service, conventional and specialized transit is free for everyone, the commission says, so people have a safe ride home. Specialized Transit operates on trip bookings over the holidays, and the commission points riders to its portal or the booking line at 519-453-3444."
+    },
+    {
+      "kind": "facts",
+      "caption": "London Transit customer service and ticket sales, as the commission lists them",
+      "rows": [
+        {
+          "label": "December 24",
+          "value": "Customer service 7 a.m. to 9 p.m.; downtown ticket office 7:30 a.m. to 7 p.m.; 450 Highbury office 8 a.m. to 9 p.m."
+        },
+        {
+          "label": "December 25 and 26",
+          "value": "Customer service and ticket sales 8:30 a.m. to noon and 1 p.m. to 4:30 p.m.; downtown ticket office closed"
+        },
+        {
+          "label": "December 28",
+          "value": "Customer service and ticket sales 8:30 a.m. to noon and 1 p.m. to 4:30 p.m.; downtown ticket office 7:30 a.m. to 7 p.m."
+        },
+        {
+          "label": "December 31",
+          "value": "Customer service 7 a.m. to 9 p.m.; downtown ticket office 7:30 a.m. to 7 p.m.; 450 Highbury office 8 a.m. to 9 p.m."
+        },
+        {
+          "label": "January 1",
+          "value": "Customer service and ticket sales 8:30 a.m. to noon and 1 p.m. to 4:30 p.m.; downtown ticket office closed"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "London Public Library",
+      "id": "lpl"
+    },
+    {
+      "kind": "p",
+      "text": "The library's holiday closures page says all locations close at 12:30 p.m. on Thursday, December 24, are closed on Friday, December 25, and Saturday, December 26, close at 12:30 p.m. on Thursday, December 31, and are closed on Friday, January 1, 2027. The Digital Library is always open, and the library offers a temporary card for people who do not have one. The next closure after that is Family Day, Monday, February 15, 2027."
+    },
+    {
+      "kind": "note",
+      "text": "The library also publishes a page of detailed holiday hours for 2026, which is separate from the closures list used here."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London Transit Commission",
+      "title": "Holiday Hours & Schedules – December 2026",
+      "url": "https://www.londontransit.ca/2026/11/18/holiday-hours-schedules-december-2026/",
+      "published": "2026-11-18",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "London Public Library",
+      "title": "Library holiday closures",
+      "url": "https://www.lpl.ca/library-holiday-closures",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

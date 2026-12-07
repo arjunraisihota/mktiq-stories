@@ -1,0 +1,110 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-19"
+  },
+  "slug": "halton-police-oakville-armed-carjacking-dundas-street-bank-robbery-sheridan-garden-drive-november-19-2026",
+  "headline": "Halton police seek suspects after an armed car-jacking on Dundas Street and an armed bank robbery on Sheridan Garden Drive",
+  "dek": "Halton police say a man with a handgun took a Mercedes SUV from a driver in a Tim Hortons parking lot at about 5 a.m. on November 19, and a man with a handgun robbed the National Bank at 2680 Sheridan Garden Drive at about 10:30 a.m. No injuries were reported.",
+  "summary": "Police are looking for suspects in an armed car-jacking and an armed bank robbery in Oakville on November 19.",
+  "tldr": [
+    "Halton police say a lone man with a handgun took a Mercedes SUV from a driver in the Tim Hortons parking lot at 494 Dundas Street at about 5 a.m. on November 19, 2026.",
+    "At about 10:30 a.m. the same day, police say, a lone man armed with a handgun robbed the National Bank at 2680 Sheridan Garden Drive and fled on foot with cash.",
+    "No physical injuries were reported in either case. Anyone with information or video is asked to call 905-825-4777 ext. 2216."
+  ],
+  "whyItMatters": "Police are asking anyone who was near either location at the time, or who has security or dash cam footage, to come forward.",
+  "publishedAt": "2026-11-19",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Oakville car-jacking, bank robbery: police seek suspects",
+  "seoDescription": "Halton police are looking for suspects after an armed car-jacking at 494 Dundas Street and an armed bank robbery at 2680 Sheridan Garden Drive on Nov. 19.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The car-jacking on Dundas Street",
+      "id": "car-jacking"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Regional Police Service is searching for a man after what it calls an early morning car-jacking in Oakville. Police say that at about 5 a.m. on November 19, 2026, an adult man was seated in his Mercedes SUV in the Tim Hortons parking lot at 494 Dundas Street when a lone man with a handgun approached him."
+    },
+    {
+      "kind": "p",
+      "text": "According to the release, the suspect demanded the keys to the Mercedes, ordered the man out and fled with the vehicle in an unknown direction. Police say the victim was not physically injured. The release does not give the vehicle's model, colour or licence plate."
+    },
+    {
+      "kind": "section",
+      "heading": "The bank robbery on Sheridan Garden Drive",
+      "id": "bank-robbery"
+    },
+    {
+      "kind": "p",
+      "text": "In a separate release, police say a lone man armed with a handgun entered the National Bank at 2680 Sheridan Garden Drive at about 10:30 a.m. on November 19, 2026. Police say he demanded and received an undisclosed amount of cash and quickly fled on foot. No physical injuries were reported."
+    },
+    {
+      "kind": "p",
+      "text": "Police have not announced an arrest or any charges in either case. The two releases do not say whether investigators believe the incidents are connected."
+    },
+    {
+      "kind": "section",
+      "heading": "The descriptions police released",
+      "id": "descriptions"
+    },
+    {
+      "kind": "facts",
+      "caption": "Suspect descriptions (Halton Regional Police Service releases on the November 19, 2026 incidents)",
+      "rows": [
+        {
+          "label": "Car-jacking, 494 Dundas Street",
+          "value": "Male, black, 20 to 30 years of age, wearing all black clothing and a face covering"
+        },
+        {
+          "label": "Bank robbery, 2680 Sheridan Garden Drive",
+          "value": "Male, black, 35 to 45 years of age, wearing an orange vest with yellow tape, a grey jacket, a black hat, black sunglasses and a blue surgical mask"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Police say photos of the bank robbery suspect have been added to that release, which can be seen on the police service's news releases page."
+    },
+    {
+      "kind": "section",
+      "heading": "How to contact police",
+      "id": "contact"
+    },
+    {
+      "kind": "p",
+      "text": "In both cases, police ask anyone with information, anyone who witnessed the incident and anyone with security or dash cam footage from the area around the time to call the 2 District Criminal Investigations Bureau at 905-825-4777, ext. 2216. It is the only tip line the releases list."
+    },
+    {
+      "kind": "note",
+      "text": "This account is the Halton Regional Police Service's, from its two releases on the November 19, 2026 incidents, read November 19, 2026. The releases do not report an arrest or charges. OakvilleIQ does not name victims."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Male Sought in Oakville Car-jacking",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/male-sought-in-oakville-car-jacking/",
+      "published": "2026-11-19",
+      "retrieved": "2026-11-19"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Male Sought in Oakville Bank Robbery",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/male-sought-in-oakville-bank-robbery/",
+      "published": "2026-11-19",
+      "retrieved": "2026-11-19"
+    }
+  ],
+  "relatedStories": [
+    "halton-police-kerr-street-attempted-bicycle-robbery-suspect-appeal-2026",
+    "halton-police-mid-year-2026-crime-oakville-district"
+  ]
+}

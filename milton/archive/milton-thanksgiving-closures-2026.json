@@ -1,0 +1,129 @@
+{
+  "slug": "milton-thanksgiving-closures-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Thanksgiving Monday in Milton: Town Hall and transit closed, advance polls open",
+  "dek": "Town Hall and Town administrative services are closed and Milton Transit is not running on Monday, October 12. Advance voting in the municipal election is open that day from 10 a.m. to 6 p.m., and the Halton Waste Management Site is closed.",
+  "summary": "What is closed and what is open in Milton on Thanksgiving Monday, October 12.",
+  "tldr": [
+    "Town Hall and Town administrative services are closed on Monday, October 12, and Milton Transit does not operate.",
+    "Advance voting is open on Thanksgiving Monday from 10 a.m. to 6 p.m. at any of five advance locations.",
+    "Halton Region's Waste Management Site on Regional Road 25 is closed for Thanksgiving Day."
+  ],
+  "whyItMatters": "Thanksgiving Monday is also the first day of advance voting, so residents planning errands, a bus trip or an early ballot on October 12 need to know which services are running.",
+  "publishedAt": "2026-10-09",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Thanksgiving closures: Monday, October 12, 2026",
+  "seoDescription": "Milton Town Hall is closed and Milton Transit is not running on Thanksgiving Monday, Oct. 12. Advance voting is open 10 a.m. to 6 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-10-12",
+      "precision": "day",
+      "label": "Thanksgiving: Town Hall closed, no Milton Transit service",
+      "detail": "Advance voting is open 10 a.m. to 6 p.m. Regular transit schedules resume Tuesday, October 13.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "closed"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton says Town Hall and its administrative services will be closed on Monday, October 12, for Thanksgiving. Milton Transit will not operate that day, and regular schedules resume on Tuesday, October 13."
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region's Waste Management Site, at 5400 Regional Road 25 in Milton, is closed on Thanksgiving Day, according to the Region. On other days it is open Monday to Saturday from 8 a.m. to 4:30 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "What is open: advance voting",
+      "id": "advance-voting"
+    },
+    {
+      "kind": "p",
+      "text": "Thanksgiving Monday is the first day of advance voting in Milton's municipal election. On October 12, advance polls are open from 10 a.m. to 6 p.m.; from October 13 to 15 they are open from 10 a.m. to 8 p.m. During advance voting, voters can cast a ballot at any of the five advance locations, regardless of ward."
+    },
+    {
+      "kind": "facts",
+      "caption": "Advance voting locations, October 12 to 15, as listed by the Town of Milton",
+      "rows": [
+        {
+          "label": "Beaty Branch Library",
+          "value": "945 Fourth Line"
+        },
+        {
+          "label": "Milton Leisure Centre",
+          "value": "1100 Main St. E."
+        },
+        {
+          "label": "Milton Sports Centre",
+          "value": "605 Santa Maria Blvd."
+        },
+        {
+          "label": "Nassagaweya Tennis Centre and Community Hall",
+          "value": "9267 Guelph Line"
+        },
+        {
+          "label": "Sherwood Community Centre",
+          "value": "6355 Main St. W."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Garbage and recycling",
+      "id": "waste"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's Thanksgiving notice does not mention curbside collection, which is run by Halton Region. Halton's online waste collection tool shows the garbage, Green Cart, recycling, yard waste and bulk collection schedule for each address, and can send reminders by email or phone."
+    },
+    {
+      "kind": "note",
+      "text": "Closures and hours are as published by the Town of Milton and Halton Region. Check the Town's news page and Halton's waste tool for any change before Monday."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Thanksgiving closures - Oct. 12",
+      "url": "https://www.milton.ca/news/posts/thanksgiving-closures-oct-12/",
+      "published": "2026-10-08",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Voter information",
+      "url": "https://www.milton.ca/your-government/elections/2026-municipal-election/voter-information/",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Halton Waste Management Site",
+      "url": "https://www.halton.ca/for-residents/recycling-waste/halton-waste-management-site",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Waste Collection Schedule and Reminders",
+      "url": "https://www.halton.ca/for-residents/recycling-waste/waste-collection-schedule",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-2026-election-how-to-vote"
+  ]
+}

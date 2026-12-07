@@ -1,0 +1,143 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-25"
+  },
+  "slug": "northwest-oakville-elementary-boundary-review-expanded",
+  "headline": "Halton's northwest Oakville elementary boundary review just got bigger",
+  "dek": "On 2 June 2026 HDSB trustees expanded the Northwest Oakville Elementary Boundary Review to include two more schools, a sign of the capacity pressure spreading across the area's elementary catchments.",
+  "summary": "HDSB expanded its northwest Oakville elementary boundary review on 2 June 2026 to add two schools.",
+  "tldr": [
+    "HDSB trustees expanded the Northwest Oakville Elementary Boundary Review on June 2, 2026 to add Sunningdale PS and Dr. David R. Williams.",
+    "The expansion reflects capacity pressure spreading across the area's elementary catchments.",
+    "The board expects to finish by winter 2026, with the earliest change in September 2027, possibly phased."
+  ],
+  "whyItMatters": "It signals which northwest Oakville elementary catchments could be redrawn as the area fills in.",
+  "publishedAt": "2026-09-25",
+  "eventDate": "2026-06-02",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "schools",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Northwest Oakville elementary boundary review expanded",
+  "seoDescription": "On 2 June 2026 HDSB expanded its Northwest Oakville elementary boundary review to add Sunningdale PS and Dr. David R. Williams.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "At its 2 June 2026 meeting the Halton District School Board expanded the Northwest Oakville Elementary Boundary Review, adding Sunningdale Public School and Dr. David R. Williams to the schools in the study area. The board's page for the review is marked with a 2 June 2026 update."
+    },
+    {
+      "kind": "p",
+      "text": "A boundary review decides which homes are assigned to which school. Expanding the study area partway through means the board has concluded the pressure it is trying to relieve reaches further than the review first assumed."
+    },
+    {
+      "kind": "note",
+      "text": "This is a review in progress, not a decision. No family's school has changed yet; the board sets new boundaries only when it approves the review."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Northwest Oakville Elementary Boundary Review",
+      "rows": [
+        {
+          "label": "Board",
+          "value": "Halton District School Board"
+        },
+        {
+          "label": "Review expanded",
+          "value": "2 June 2026"
+        },
+        {
+          "label": "Schools added",
+          "value": "Sunningdale PS, Dr. David R. Williams"
+        },
+        {
+          "label": "Expected completion",
+          "value": "Winter 2026 (board's wording)"
+        },
+        {
+          "label": "Earliest implementation",
+          "value": "September 2027, possibly phased"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Northwest Oakville is one of the fastest-growing parts of town, and new subdivisions arrive faster than school capacity. When a board widens a boundary review after it has started, more families move into scope: a household that was outside the original study area can find its school assignment on the table."
+    },
+    {
+      "kind": "p",
+      "text": "The board's own timing is deliberately soft. It describes completion as \"winter 2026\" and implementation as possible \"as early as September 2027,\" with multi-year phasing. Those qualifiers matter: a family reading this should treat the September 2027 date as the earliest possibility, not a commitment."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "Where the review sits",
+      "steps": [
+        {
+          "label": "Review underway",
+          "detail": "Northwest Oakville elementary catchments under study.",
+          "state": "done"
+        },
+        {
+          "label": "Study area expanded",
+          "detail": "Sunningdale PS and Dr. David R. Williams added, 2 June 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Recommendation and decision",
+          "detail": "Board approves new boundaries; completion targeted for winter 2026.",
+          "state": "now"
+        },
+        {
+          "label": "Implementation",
+          "detail": "New boundaries take effect, as early as September 2027, possibly phased.",
+          "state": "next"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton District School Board",
+      "title": "Northwest Oakville Elementary Boundary Review",
+      "url": "https://www.hdsb.ca/schools/accommodation-planning-school-boundary-reviews/current-boundary-reviews/northwest-oakville-elementary-boundary-review/",
+      "retrieved": "2026-09-25"
+    }
+  ],
+  "relatedStories": [
+    "falgarwood-joshua-creek-boundary-review"
+  ],
+  "status": "under-review",
+  "statusAsOf": "2026-06-02",
+  "keyDates": [
+    {
+      "date": "2026-06-02",
+      "precision": "day",
+      "label": "Review expanded",
+      "detail": "Two schools added to the study area.",
+      "kind": "milestone"
+    }
+  ]
+}

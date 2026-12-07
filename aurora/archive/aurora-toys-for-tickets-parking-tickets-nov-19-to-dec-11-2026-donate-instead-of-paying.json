@@ -1,0 +1,121 @@
+{
+  "slug": "aurora-toys-for-tickets-parking-tickets-nov-19-to-dec-11-2026-donate-instead-of-paying",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora Toys for Tickets: parking tickets issued Nov. 19 to Dec. 11 can be paid with a donation",
+  "dek": "Donations go to Aurora Town Hall, 100 John West Way, until Friday, Dec. 11. Cash is not accepted and the donation must match or exceed the ticket, with the original receipt.",
+  "summary": "Aurora parking tickets can be paid with a donation to the police holiday drive until Dec. 11.",
+  "tldr": [
+    "Parking tickets issued from November 19 to December 11, 2026 can be paid by donating a new, unwrapped toy, a gift card or non-perishable food worth at least the fine.",
+    "Drop donations at Access Aurora on the first floor of Town Hall, 100 John West Way; the Town says none are accepted after Friday, December 11.",
+    "Original receipts are required and cash is not accepted; donations support York Regional Police's Holiday Heroes campaign and local families."
+  ],
+  "whyItMatters": "If you get a parking ticket in the next week and a half, the Town says you can choose to donate instead of paying the fine, as long as you meet its rules.",
+  "whatsNext": "The Town stops accepting Toys for Tickets donations after Friday, December 11.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-11-19",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Toys for Tickets 2026: rules and Dec. 11 deadline",
+  "seoDescription": "Aurora parking tickets issued Nov. 19 to Dec. 11, 2026 can be paid with a new toy, gift card or food donation of equal or greater value.",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Last day Aurora accepts Toys for Tickets donations",
+      "detail": "Access Aurora, first floor, Town Hall, 100 John West Way",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "York Regional Police Holiday Heroes campaign ends",
+      "detail": "Donations also accepted at police headquarters, 47 Don Hillock Drive, Aurora",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "How Toys for Tickets works",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "Aurora Bylaw Services has again partnered with York Regional Police on Toys for Tickets. The Town says a parking ticket issued from November 19 to December 11, 2026 can be paid by donating a new, unwrapped toy, a gift card or a non-perishable food donation of equal or greater value to the penalty on the ticket, instead of paying the fine."
+    },
+    {
+      "kind": "facts",
+      "caption": "The Town's rules",
+      "rows": [
+        {
+          "label": "Toys",
+          "value": "New, unwrapped and in original packaging, with a receipt showing a value equal to or greater than the fine"
+        },
+        {
+          "label": "Food",
+          "value": "Unopened, non-perishable items, with a receipt showing a value equal to or greater than the fine"
+        },
+        {
+          "label": "Gift cards",
+          "value": "Accepted, with a receipt showing a value equal to or greater than the fine"
+        },
+        {
+          "label": "Cash",
+          "value": "Not accepted"
+        },
+        {
+          "label": "Receipts",
+          "value": "Original receipts only; photocopied or emailed receipts are not accepted"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "A donation worth less than the ticket does not clear it: the Town says you must pay the remaining balance. Donations that match the early payment amount are accepted only within the early payment period."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to drop off, and by when",
+      "id": "where"
+    },
+    {
+      "kind": "p",
+      "text": "Donations are accepted at Aurora Town Hall, Access Aurora, first floor, 100 John West Way. The Town says donations will not be accepted after Friday, December 11, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the donations go",
+      "id": "goes"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says all toys, food donations and gift cards are collected for York Regional Police's Holiday Heroes campaign, and that donations support that program, the Aurora Food Pantry and families in need throughout Aurora and Newmarket. York Regional Police's own release says the 30th annual Holiday Heroes campaign runs from November 14 to December 18, 2026, and that donations can also be dropped off at police headquarters at 47 Don Hillock Drive in Aurora."
+    },
+    {
+      "kind": "note",
+      "text": "Neither page states the amount of a parking fine. The ticket itself shows what is owing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Parking (Toys for Tickets)",
+      "url": "https://www.aurora.ca/town-services/parking/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "York Regional Police",
+      "title": "2026 Annual Holiday Heroes Toy and Food Drive",
+      "url": "https://www.yrp.ca/news/2026-annual-holiday-heroes-toy-and-food-drive",
+      "retrieved": "2026-12-03",
+      "published": "2026-11-13"
+    }
+  ]
+}

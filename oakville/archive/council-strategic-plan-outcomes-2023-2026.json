@@ -1,0 +1,102 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "council-strategic-plan-outcomes-2023-2026",
+  "headline": "Oakville takes stock of its 2023–2026 term with 17 community indicators",
+  "dek": "Council has received an outcomes report on its 2023–2026 Strategic Plan, tracking 17 Key Community Indicators that are each either improving, holding steady, or moving the wrong way — with the next four-year plan due in spring 2027.",
+  "summary": "Council reviewed its 2023–2026 term against 17 Key Community Indicators.",
+  "tldr": [
+    "Council received an outcomes report on its 2023–2026 Strategic Plan, tracking 17 Key Community Indicators across the term.",
+    "Each indicator is rated improving, holding steady, or moving the wrong way, for the period 2023 to 2025.",
+    "The next plan, for 2026–2030, is anticipated in spring 2027."
+  ],
+  "whyItMatters": "The report is Council's own scorecard on whether the town is improving on the priorities it set, and it shapes the plan coming next year.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-09-29",
+  "socialType": "signal",
+  "socialStat": "17",
+  "socialHeadline": "How Oakville is measuring itself",
+  "socialCategory": "Town Hall",
+  "socialDek": "Council's 2023–2026 report card tracks 17 community indicators — each improving, holding steady, or slipping.",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville reviews its 2023–2026 Strategic Plan",
+  "seoDescription": "Council received an outcomes report tracking 17 Key Community Indicators across four priorities for 2023–2025; the 2026–2030 plan is due in spring 2027.",
+  "keyDates": [
+    {
+      "date": "2026-09-28",
+      "precision": "day",
+      "label": "Council receives the outcomes report",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council received",
+      "id": "what-council-received"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Town Council has received an outcomes report on its 2023–2026 Council Strategic Plan, considered at Council on September 28 and announced on September 29. The Town says the report was prepared in response to Council's own direction to provide enhanced performance measures showing progress on the term's four strategic priorities, and it covers the years 2023 through 2025."
+    },
+    {
+      "kind": "section",
+      "heading": "How the progress is measured",
+      "id": "how-measured"
+    },
+    {
+      "kind": "p",
+      "text": "The report scores progress using 17 Key Community Indicators, plus additional performance measures. Each measure is reported as moving in the desired direction, remaining stable, or not moving in the desired direction. The full outcomes report and the 2023–2026 Strategic Plan itself are posted with the September 28 Council agenda."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Report",
+          "value": "2023–2026 Council Strategic Plan outcomes"
+        },
+        {
+          "label": "Received by Council",
+          "value": "September 28, 2026"
+        },
+        {
+          "label": "Period covered",
+          "value": "2023 to 2025"
+        },
+        {
+          "label": "Measures",
+          "value": "17 Key Community Indicators, plus additional performance measures"
+        },
+        {
+          "label": "Next plan",
+          "value": "2026–2030 Strategic Plan, anticipated spring 2027"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters and what comes next",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The report is the outgoing Council's self-assessment, published weeks before the October municipal election that will choose the next Council. That incoming Council's own 2026–2030 Strategic Plan is anticipated to be completed in spring 2027, meaning the indicators in this report set the baseline the new term will be measured against."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Town Council receives 2023-2026 Council Strategic Plan outcomes report",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-town-council-receives-2023-2026-council-strategic-plan-outcomes-report/",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

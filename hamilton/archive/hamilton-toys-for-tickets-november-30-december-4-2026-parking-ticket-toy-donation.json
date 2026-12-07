@@ -1,0 +1,136 @@
+{
+  "slug": "hamilton-toys-for-tickets-november-30-december-4-2026-parking-ticket-toy-donation",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-23"
+  },
+  "headline": "Hamilton's Toys for Tickets returns November 30 to December 4: pay a City parking ticket with a new, unwrapped toy",
+  "dek": "From November 30 to December 4, 2026, the City of Hamilton will accept a new, unwrapped toy worth at least the amount owing on a City-issued parking ticket, at a Municipal Service Centre, with the receipt and the ticket.",
+  "summary": "Toys for Tickets runs November 30 to December 4: a new toy, receipt and ticket clear a City parking ticket.",
+  "tldr": [
+    "From Monday, November 30 to Friday, December 4, 2026, a new, unwrapped toy worth at least the outstanding amount can be used instead of money to pay a City-issued parking ticket.",
+    "Bring the toy, its purchase receipt and the ticket to a City of Hamilton Municipal Service Centre; hours vary, and the Dundas and Flamborough centres list Monday to Thursday hours.",
+    "The toys go to United Way Halton and Hamilton; last year, the City says, 99 tickets turned into $6,200 in toy donations."
+  ],
+  "whyItMatters": "Anyone with an unpaid City parking ticket can clear it with a toy donation that week, but only at a Municipal Service Centre and only with the receipt.",
+  "publishedAt": "2026-11-23",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Toys for Tickets 2026: Nov. 30 to Dec. 4",
+  "seoDescription": "Pay a City of Hamilton parking ticket with a new, unwrapped toy from November 30 to December 4, 2026. What to bring, where to go and the hours.",
+  "keyDates": [
+    {
+      "date": "2026-11-30",
+      "precision": "day",
+      "label": "Toys for Tickets begins at City of Hamilton Municipal Service Centres",
+      "detail": "Runs to Friday, December 4, 2026; hours vary by centre.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Last day of Toys for Tickets",
+      "detail": "The Dundas and Flamborough Municipal Service Centres are listed as closed on Fridays, except before a property tax instalment due date.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City is offering",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's Toys for Tickets program returns from November 30 to December 4, 2026, the City announced on November 23. During that week, residents with a City-issued parking ticket can pay it by donating a new, unwrapped toy with a value equal to or greater than the amount still owing on the ticket, instead of paying with money."
+    },
+    {
+      "kind": "p",
+      "text": "All donated toys go to United Way Halton and Hamilton for its work with children and families, the City says. Last year, according to the City, 99 parking tickets were turned into $6,200 in toy donations."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Buy a new, unwrapped toy worth at least the current outstanding amount of your parking ticket.",
+        "Keep the purchase receipt; the City uses it as proof of the toy's value.",
+        "Bring the toy, the receipt and the parking ticket to a City of Hamilton Municipal Service Centre between November 30 and December 4, 2026.",
+        "Only City-issued parking tickets are eligible, the City says. Questions go to the contact on the City's Toys for Tickets page."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to drop off",
+      "id": "where"
+    },
+    {
+      "kind": "p",
+      "text": "The City says hours vary by location and points residents to its Municipal Service Centres page, which lists six locations. As that page gives them, the Dundas and Flamborough centres are open Monday to Thursday and closed on Fridays, except Fridays before a property tax instalment due date, so check before going on Friday, December 4."
+    },
+    {
+      "kind": "facts",
+      "caption": "Municipal Service Centres, as the City lists them",
+      "rows": [
+        {
+          "label": "Hamilton City Hall",
+          "value": "71 Main Street West; Monday to Friday, 8:30 a.m. to 4:30 p.m."
+        },
+        {
+          "label": "Ancaster",
+          "value": "300 Wilson Street East; Monday to Friday, 8:30 a.m. to 4:30 p.m."
+        },
+        {
+          "label": "Glanbrook",
+          "value": "4280 Binbrook Road; Monday to Friday, 8:30 a.m. to 4:30 p.m."
+        },
+        {
+          "label": "Stoney Creek",
+          "value": "777 Highway No. 8; Monday to Friday, 8:30 a.m. to 4:30 p.m."
+        },
+        {
+          "label": "Dundas",
+          "value": "60 Main Street; Monday to Thursday, 8:30 a.m. to 4:30 p.m."
+        },
+        {
+          "label": "Flamborough",
+          "value": "163 Dundas Street East; Monday to Thursday, 8:30 a.m. to 4:30 p.m."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Turn a parking ticket into a holiday gift for a local child",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/turn-parking-ticket-holiday-gift-local-child",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Toys for Tickets",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/parking/toys-tickets",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Municipal Service Centres",
+      "url": "https://www.hamilton.ca/city-council/contact-us/municipal-service-centres",
+      "retrieved": "2026-11-23"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-december-2026-holiday-events-markets-tree-lightings-santa-parades-toy-drive"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "halton-hills-strong-mayor-powers-explained",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "What the Halton Hills Mayor can do under strong mayor powers, and how Council can push back, as a new term begins November 15",
+  "dek": "Since October 31, 2023 the Mayor has held Ontario's strong mayor powers: appointing the CAO, proposing the budget and vetoing some by-laws. Council can override a veto with a two-thirds vote, and the Town publishes each written decision.",
+  "summary": "Halton Hills' Mayor can propose the budget and veto some by-laws; two-thirds of Council can override.",
+  "tldr": [
+    "The Mayor can appoint the CAO, propose the budget and veto by-laws that could interfere with a provincial priority; two-thirds of all Council members can override.",
+    "The Town's public table lists 48 written Mayoral decisions since November 2023, mostly approvals of by-laws passed at Council meetings; the latest is dated June 22, 2026.",
+    "Under the Town's timetable the Mayor tables the 2027 budget on January 4, 2027, and Budget Committee meets February 1 and 2."
+  ],
+  "whyItMatters": "Anyone who follows a Halton Hills by-law or the 2027 budget will see a Mayor's written decision as well as a Council vote, and the time limits for a veto and an override are short.",
+  "publishedAt": "2026-10-25",
+  "updatedAt": "2026-11-01",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Hills strong mayor powers: budget, veto, override",
+  "seoDescription": "How Ontario's strong mayor powers work in Halton Hills: the budget, by-law vetoes, the two-thirds override, time limits and where the Town posts decisions.",
+  "keyDates": [
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "New term of Council begins",
+      "detail": "The date the Town lists for the start of the new term; the powers pass to whoever holds the office of Mayor.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-16",
+      "time": "19:00",
+      "precision": "day",
+      "label": "Inaugural meeting of the new Council",
+      "detail": "Set by the Town's Procedure By-law for the third Monday of November at 7 p.m.; no location posted as of November 1.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Mayor tables the 2027 budget",
+      "detail": "Under the Town's budget timetable; budget documents are due to be posted the same day.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-01",
+      "precision": "day",
+      "label": "Budget Committee and Special Council meetings begin",
+      "detail": "Scheduled for February 1 and 2, 2027.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Where the powers come from",
+      "id": "source"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the Ontario government expanded strong mayor powers to Halton Hills on October 31, 2023, through Ontario Regulation 530/22. The powers sit in Part VI.1 of the Municipal Act, 2001 and are meant to support provincial priorities. The Province's councillor's guide names two: building 1.5 million new homes by December 31, 2031, and building and maintaining infrastructure that supports housing, such as transit, roads, utilities and servicing."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Mayor can do",
+      "id": "powers"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Appoint the Chief Administrative Officer, hire certain department heads and set or reorganize the Town's departments. The Mayor may delegate these.",
+        "Create committees of Council, assign their functions and appoint their chairs and vice-chairs. The Mayor may delegate this too.",
+        "Propose the municipal budget, which Council can amend, subject to a Mayoral veto of amendments and a Council override.",
+        "Veto certain by-laws if the Mayor believes all or part of them could interfere with a provincial priority. Only by-laws under the Municipal Act, 2001, the Planning Act and section 2 of the Development Charges Act, 1997 can be vetoed, according to the Province.",
+        "Propose certain by-laws and bring forward matters that could advance a provincial priority. Council votes on a proposed by-law, and it passes if more than one-third of all Council members vote for it."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Mayor must use these powers in writing and make them available to the public, subject to the Municipal Freedom of Information and Protection of Privacy Act, the Town says. The Province adds that the Mayor must give the Clerk and Council written documentation of each use by the next business day."
+    },
+    {
+      "kind": "section",
+      "heading": "How a by-law veto and override work",
+      "id": "veto"
+    },
+    {
+      "kind": "stages",
+      "caption": "Time limits for a by-law veto, per the Province's councillor's guide",
+      "steps": [
+        {
+          "label": "Council passes a by-law",
+          "detail": "The clock starts with the Council vote.",
+          "state": "next"
+        },
+        {
+          "label": "Notice of intent: within 2 days",
+          "detail": "The Mayor must give written notice on or before two days after the vote.",
+          "state": "next"
+        },
+        {
+          "label": "Veto: within 14 days",
+          "detail": "The decision and a written veto document go to the Clerk, who shares it with Council by the next business day and makes it public.",
+          "state": "next"
+        },
+        {
+          "label": "Override: within 21 days",
+          "detail": "Council can override if two-thirds of all its members vote to do so. The Mayor remains a voting member.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Both the two-thirds and the one-third thresholds count every member of Council, whether or not present, the Province's guide says. Procedure by-laws are excluded from the Mayor's by-law proposal power."
+    },
+    {
+      "kind": "section",
+      "heading": "The budget",
+      "id": "budget"
+    },
+    {
+      "kind": "stages",
+      "caption": "Annual budget steps for a strong mayor municipality, per the Province's councillor's guide",
+      "steps": [
+        {
+          "label": "Mayor proposes the budget",
+          "detail": "By February 1, and shares it with Council, the Clerk and the public. If no proposal is made, Council must prepare and adopt the budget.",
+          "state": "next"
+        },
+        {
+          "label": "Council amends: 30 days",
+          "detail": "Council has a 30-day review period to amend the Mayor's proposal.",
+          "state": "next"
+        },
+        {
+          "label": "Mayor vetoes amendments: 10 days",
+          "detail": "The Mayor has 10 days to veto any amendment.",
+          "state": "next"
+        },
+        {
+          "label": "Council overrides: 15 days",
+          "detail": "Council can override a veto by a two-thirds vote; the resulting budget is then deemed adopted.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Province's guide says review, veto and override periods can be shortened, and that special rules apply to the budget proposal in the year after an election. The Town's 2027 timetable has the Mayor's budget direction to staff expected on November 17, a report to Council on December 14, the Mayor tabling the budget on January 4, 2027, and Budget Committee and Special Council meetings on February 1 and 2. The Town says approval will come in early 2027 and gives no approval date."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 1: the Town's Procedure By-law sets the new Council's inaugural meeting for the third Monday of November at 7 p.m., which is Monday, November 16, 2026. The Town's 2026 Council calendar marks November 16 as the inaugural meeting of the 2026-2030 Council and November 17 to 20 as orientation dates. The Town's 2027 Budget page, re-read on November 1, still says the Mayor's budget direction to staff is anticipated on November 17."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town publishes",
+      "id": "published"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's Strong Mayor Powers page carries a table of Mayoral decisions. It lists 48 decisions between November 7, 2023 and June 22, 2026: five in 2023, 17 in 2024, 18 in 2025 and eight in 2026. Most are described as a decision to give written approval of the by-laws passed at a named Council meeting. The rest are delegations of Mayoral power, such as the November 7, 2023 delegations on the organizational structure, the CAO and directing staff on the 2024 budget, and decisions on budget veto periods on May 28, 2024 and December 3, 2025. None of the table's entries is described as a veto of a by-law."
+    },
+    {
+      "kind": "note",
+      "text": "The table as read on October 25, 2026 ends with a June 22, 2026 decision. The decision documents themselves were not reviewed for this story. The powers described are the Province's; the Town's page confirms they apply in Halton Hills. This page does not discuss any candidate or the October 26 vote."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Strong Mayor Powers (with Mayoral decisions 2023 to 2026)",
+      "url": "https://www.haltonhills.ca/strong-mayor-powers",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "The Ontario municipal councillor's guide, 10. Strong mayor powers and duties",
+      "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/10-strong-mayor-powers-and-duties",
+      "published": "2023-07-07",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "2027 Budget (Let's Talk Halton Hills): key dates",
+      "url": "https://letstalkhaltonhills.ca/2027-budget",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "By-law No. 2023-0026 (Procedure By-law)",
+      "url": "https://www.haltonhills.ca/getContentAsset/8b1a117e-9c65-4777-a112-8f4fe8039f73/5765e65f-0e8b-4885-a5ce-2084ab89c9fb/BY-LAW-NO-2023-0026.pdf?language=en",
+      "published": "2023-04-17",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "2026 Council Calendar (Town of Halton Hills 2026 Council Meetings)",
+      "url": "https://www.haltonhills.ca/getContentAsset/35aa3732-cc2c-4ec4-beb4-dfa3f85c5e4a/5765e65f-0e8b-4885-a5ce-2084ab89c9fb/Calendar-Council2026.pdf?language=en",
+      "retrieved": "2026-11-01"
+    }
+  ],
+  "relatedStories": [
+    "halton-hills-2027-budget-timeline",
+    "halton-hills-council-inaugural-meeting-november-16-2026"
+  ]
+}

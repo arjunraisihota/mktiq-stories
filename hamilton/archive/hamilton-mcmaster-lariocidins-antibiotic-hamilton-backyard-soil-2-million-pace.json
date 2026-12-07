@@ -1,0 +1,105 @@
+{
+  "slug": "hamilton-mcmaster-lariocidins-antibiotic-hamilton-backyard-soil-2-million-pace",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-24"
+  },
+  "headline": "Antibiotics found in Hamilton backyard soil get nearly $2 million to move McMaster's lariocidins toward the clinic",
+  "dek": "Gerry Wright's McMaster lab, which discovered a new class of antibiotics called lariocidins in soil from a local backyard, has nearly $2 million from the U.K. initiative PACE to push them toward the final stages of preclinical development.",
+  "summary": "McMaster gets nearly $2 million to develop lariocidins, antibiotics discovered in Hamilton backyard soil.",
+  "tldr": [
+    "McMaster says Professor Gerry Wright's team has nearly $2 million from PACE, a U.K. public-private initiative, to advance lariocidins toward the final stages of preclinical development.",
+    "Wright's team discovered the antibiotics in soil from a local backyard; McMaster says they attack a site on the bacterial ribosome that no existing drug targets.",
+    "Wright's group is working with McMaster Innovation Park to set up a start-up, Hammer Therapeutics, to develop them."
+  ],
+  "whyItMatters": "A potential new class of antibiotics against drug-resistant bacteria is being developed from a Hamilton discovery, with a new Hamilton start-up planned around it.",
+  "publishedAt": "2026-11-26",
+  "eventDate": "2026-11-23",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Hamilton-found antibiotics get nearly $2M at McMaster",
+  "seoDescription": "McMaster's Gerry Wright gets nearly $2 million from PACE to develop lariocidins, a new class of antibiotics discovered in Hamilton backyard soil.",
+  "relatedStories": [
+    "hamilton-mcmaster-innovation-showcase-2026-139-million-startups"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The funding",
+      "id": "funding"
+    },
+    {
+      "kind": "p",
+      "text": "A new class of antibiotics discovered in a Hamilton backyard is getting nearly $2 million in research support, McMaster University said on November 23, 2026. The money comes from PACE, which the university describes as one of the U.K.'s largest public-private initiatives targeting early-stage antimicrobial drug and diagnostic discovery."
+    },
+    {
+      "kind": "p",
+      "text": "McMaster says the funding will help advance the drugs, called lariocidins, toward the final stages of preclinical development, which it says paves the way for eventual human trials. The article does not give a timeline for those trials."
+    },
+    {
+      "kind": "facts",
+      "caption": "From McMaster's November 23, 2026 article",
+      "rows": [
+        {
+          "label": "Researcher",
+          "value": "Professor Gerry Wright, Department of Biochemistry and Biomedical Sciences"
+        },
+        {
+          "label": "Funding",
+          "value": "Nearly $2 million from PACE (U.K.)"
+        },
+        {
+          "label": "Drug class",
+          "value": "Lariocidins, discovered in soil from a local backyard"
+        },
+        {
+          "label": "Goal",
+          "value": "A strong lead candidate and up to two backups within two years, Wright anticipates"
+        },
+        {
+          "label": "Start-up",
+          "value": "Hammer Therapeutics, being set up with McMaster Innovation Park"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the drugs are different",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "Wright first described lariocidins in a Nature paper last year, after his team found them in soil collected from a local backyard, the university says. In early laboratory tests, the team showed the antibiotics target a unique site on the bacterial ribosome, the machinery bacteria use to make proteins, shutting down a process the bacteria need to grow and survive. McMaster says that lets the class side-step most known mechanisms of drug resistance."
+    },
+    {
+      "kind": "quote",
+      "text": "We have already demonstrated that lariocidins are effective against otherwise drug-resistant bacteria, and our early testing suggests that the compounds have a promising safety profile.",
+      "attribution": "Gerry Wright, McMaster University"
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Support from PACE will help Wright's group optimize the molecules for potency, safety and other drug-like properties. If all goes well, Wright anticipates the team will have a strong lead candidate and up to two strong backups within two years, the article says."
+    },
+    {
+      "kind": "p",
+      "text": "The group is working with experts at McMaster Innovation Park to establish Hammer Therapeutics, a start-up that will focus first on developing lariocidins, with a longer-term goal of broader antibiotic discovery and development."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "McMaster University",
+      "title": "McMaster research team gets nearly $2M to advance Hamilton-found antibiotics toward the clinic",
+      "url": "https://news.mcmaster.ca/mcmaster-research-team-gets-nearly-2m-to-advance-lariocidins-development/",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-24"
+    }
+  ]
+}

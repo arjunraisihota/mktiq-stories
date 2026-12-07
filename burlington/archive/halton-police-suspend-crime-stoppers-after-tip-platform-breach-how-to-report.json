@@ -1,0 +1,93 @@
+{
+  "slug": "halton-police-suspend-crime-stoppers-after-tip-platform-breach-how-to-report",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Halton police have stopped using Crime Stoppers after a breach of its tip platform; here is how to report instead",
+  "dek": "Halton Regional Police say some Halton data was included in a breach of the third-party platform Crime Stoppers organizations use, and suspended their use of the program on October 22. Police ask people to contact them directly, which is not anonymous.",
+  "summary": "Halton police suspended use of Crime Stoppers after a tip-platform breach; report directly instead.",
+  "tldr": [
+    "On October 22, Halton Regional Police said some Halton data was included in a breach of the platform Crime Stoppers organizations use, and suspended their use of Crime Stoppers.",
+    "Police ask people with information to contact them directly, and say this does not offer the anonymity of Crime Stoppers. No resumption had been announced as of November 5.",
+    "Emergencies go to 9-1-1; non-emergencies to 905-825-4777; some crimes in Burlington can be reported online."
+  ],
+  "whyItMatters": "Burlington residents who would have given a tip anonymously through Crime Stoppers now have only direct, named ways to reach Halton police while the suspension lasts.",
+  "publishedAt": "2026-11-05",
+  "eventDate": "2026-10-22",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton police suspend Crime Stoppers: how to report now",
+  "seoDescription": "Halton police suspended their use of Crime Stoppers after a tip-platform breach included Halton data. How Burlington residents can report a crime now.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What police said",
+      "id": "what-police-said"
+    },
+    {
+      "kind": "p",
+      "text": "In a statement on October 22, the Halton Regional Police Service said it is aware of a reported cybersecurity incident involving the third-party platform used by Crime Stoppers organizations, and that it has been told some data related to Halton was included in the breach. Police said they had suspended their use of Crime Stoppers while they await further information on the scope and impact of the breach."
+    },
+    {
+      "kind": "p",
+      "text": "Police stressed that Halton Crime Stoppers operates independently of the police service and that its tip-management platform is not connected to the service's internal systems. HRPS said it is investigating and assessing any effect on police operations, and directed questions about the breach, the information affected and the response to the Canadian Crime Stoppers Association."
+    },
+    {
+      "kind": "quote",
+      "text": "While this does not provide the anonymity associated with the Crime Stoppers program, it will ensure information is received directly by investigators.",
+      "attribution": "Halton Regional Police Service, on reporting to police directly, October 22, 2026"
+    },
+    {
+      "kind": "section",
+      "heading": "How to report now",
+      "id": "how-to-report"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Emergencies, including a crime in progress or one that has just happened: call 9-1-1.",
+        "Non-emergencies: call Halton police at 905-825-4777. People who are deaf, deafened or hard of hearing can use TDD at 1-800-990-8199.",
+        "Some crimes that happened in Halton, including Burlington, can be reported through HRPS's Online Crime Report Tool on haltonpolice.ca. Police say online reports are reviewed within two to four business days.",
+        "Information about a specific case: police appeals name the investigating unit and its phone number or email."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "As of November 5, Halton police had not posted any notice that they had resumed using Crime Stoppers, and none of their releases since October 22 has pointed tipsters to Crime Stoppers."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Halton Regional Police Service Statement on Crime Stoppers",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/halton-regional-police-service-statement-on-crime-stoppers/",
+      "published": "2026-10-22",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Media Releases",
+      "url": "https://www.haltonpolice.ca/news-releases/media-releases/",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Calling Police",
+      "url": "https://www.haltonpolice.ca/reporting/calling-police/",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Report a Crime",
+      "url": "https://www.haltonpolice.ca/reporting/report-a-crime/",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

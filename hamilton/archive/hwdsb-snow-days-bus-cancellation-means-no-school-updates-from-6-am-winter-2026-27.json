@@ -1,0 +1,103 @@
+{
+  "slug": "hwdsb-snow-days-bus-cancellation-means-no-school-updates-from-6-am-winter-2026-27",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-20"
+  },
+  "headline": "Hamilton public schools: a bus cancellation means no school, with snow-day updates from 6 a.m.",
+  "dek": "The Hamilton-Wentworth District School Board has set out how it handles winter weather: who checks the roads, when families are told and what to do if schools stay open but a child stays home.",
+  "summary": "Hamilton's public school board says a bus cancellation means no school, with updates shared from 6 a.m.",
+  "tldr": [
+    "The Hamilton-Wentworth District School Board's general rule is that a bus cancellation means no school.",
+    "Beginning at 6 a.m., the board shares updates on its website, social media and School Messenger.",
+    "If schools stay open in bad weather and a child stays home, the board asks families to record the absence in Safe Arrival."
+  ],
+  "whyItMatters": "Families at Hamilton's public schools need to know where to look from 6 a.m. on a snowy morning and that cancelled buses mean closed schools.",
+  "publishedAt": "2026-11-20",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HWDSB snow days: bus cancellation means no school",
+  "seoDescription": "Hamilton's public school board says a bus cancellation means no school. Snow-day updates start at 6 a.m. on its website, social media and School Messenger.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The rule",
+      "id": "rule"
+    },
+    {
+      "kind": "p",
+      "text": "The Hamilton-Wentworth District School Board has published its winter weather procedures for families in a news post dated November 20, 2026. Its general rule is short: a bus cancellation means no school. If buses cannot run safely, the post says, the CEO will close schools and administrative offices."
+    },
+    {
+      "kind": "p",
+      "text": "In the case of heavy snowfall and other winter inclement weather, families may experience delayed transportation services, the board says."
+    },
+    {
+      "kind": "section",
+      "heading": "When and where families are told",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "If Environment Canada issues a proactive winter weather advisory and indicates a potential significant weather event is on the way, the board says it will let families know it is monitoring the situation. The next day, beginning at 6 a.m., it will tell families the status of the school day."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The HWDSB website",
+        "Social media",
+        "School Messenger"
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "How the board says a snow-day decision is made",
+      "rows": [
+        {
+          "label": "Around 4:00 a.m.",
+          "value": "The Transportation team checks the weather and road conditions"
+        },
+        {
+          "label": "5:00 a.m.",
+          "value": "The Communications team is up to share information on the board's channels"
+        },
+        {
+          "label": "Beginning at 6 a.m.",
+          "value": "Updates shared on the website, social media and School Messenger"
+        },
+        {
+          "label": "General rule",
+          "value": "Bus cancellation = no school"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "If schools are open and your child stays home",
+      "id": "safe-arrival"
+    },
+    {
+      "kind": "p",
+      "text": "If the board remains open during inclement weather but a child will be staying home, it asks families to record the absence in Safe Arrival so the school knows the child is safe and accounted for."
+    },
+    {
+      "kind": "note",
+      "text": "Procedures are from the Hamilton-Wentworth District School Board's post of November 20, 2026, read the same day. It applies to the public board's schools only."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "Snow Days at HWDSB: What You Need to Know!",
+      "url": "https://www.hwdsb.on.ca/news/snow-days-hwdsb-what-you-need-know",
+      "published": "2026-11-20",
+      "retrieved": "2026-11-20"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-catholic-schools-snow-days-bus-cancellations-announced-by-6-30-am-winter-2026-27"
+  ]
+}

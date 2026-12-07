@@ -1,0 +1,69 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-12-02"
+  },
+  "slug": "oakville-speed-skating-club-six-skaters-qualify-canadian-neo-junior-short-track-gloucester-december-12-13",
+  "headline": "Six Oakville speed skaters qualify for the Canadian Neo Junior Short Track Championship on Dec. 12 and 13",
+  "dek": "The Oakville Speed Skating Club says its qualifiers make up a large share of the 22 Ontario skaters headed to the meet in Gloucester, with two more club skaters listed as alternates.",
+  "summary": "Six Oakville Speed Skating Club skaters qualified for a Canadian junior short track championship.",
+  "tldr": [
+    "The Oakville Speed Skating Club announced on November 25, 2026, that six of its skaters qualified for the Canadian Neo Junior Short Track Championship.",
+    "The championship is in Gloucester on December 12 and 13.",
+    "The club says 22 Ontario skaters are taking part and lists two Oakville alternates."
+  ],
+  "whyItMatters": "A local club accounts for six of the Ontario skaters going to a national championship this month.",
+  "whatsNext": "The championship takes place in Gloucester on December 12 and 13.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "15:39",
+  "eventDate": "2026-11-25",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville speed skaters qualify for junior championship",
+  "seoDescription": "Six Oakville Speed Skating Club skaters qualified for the Canadian Neo Junior Short Track Championship in Gloucester, December 12 and 13.",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Canadian Neo Junior Short Track Championship begins in Gloucester",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "Championship concludes",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Who qualified",
+      "id": "qualifiers"
+    },
+    {
+      "kind": "p",
+      "text": "Six skaters from the Oakville Speed Skating Club have qualified for the Canadian Neo Junior Short Track Championship, the club said in a post dated Wednesday, November 25, 2026. The championship is being held in Gloucester on December 12 and 13."
+    },
+    {
+      "kind": "p",
+      "text": "According to the club, 22 Ontario skaters are participating in total, and it puts the Oakville share of qualifiers at 36 per cent. The post also lists two club skaters as alternates."
+    },
+    {
+      "kind": "note",
+      "text": "The post does not give the venue in Gloucester, a schedule or whether spectators can attend."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Speed Skating Club",
+      "title": "Neo Junior Short Track Championship",
+      "url": "https://oakvillespeedskating.ca/neo-junior-short-track-championship/",
+      "published": "2026-11-25",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-05"
+  },
+  "slug": "oakville-week-of-1-september-2026",
+  "headline": "What changed in Oakville: the week of 1 September",
+  "dek": "A school year starts, transit routes change, a downtown square closes for a year, and a 6,420-home proposal reaches its first public meeting. Plus the dates that matter this autumn.",
+  "summary": "Transit changes, a square closing, a school groundbreaking, and the dates that matter.",
+  "tldr": [
+    "A roundup of the week of September 1: the school year starts, four transit routes change, and Towne Square closes for a year-long rebuild.",
+    "A 6,420-home Westerkirk proposal reaches its first public meeting, and autumn deadlines land — tax instalment Sept 25, data-centre appeal Oct 1."
+  ],
+  "whyItMatters": "It's a quick scan of the week's practical changes and the dates residents need to track.",
+  "publishedAt": "2026-09-05",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "development",
+    "schools",
+    "transit"
+  ],
+  "neighbourhoods": [
+    "bronte",
+    "old-oakville",
+    "glenorchy"
+  ],
+  "townWide": true,
+  "seoTitle": "What changed in Oakville: the week of 1 September 2026",
+  "seoDescription": "Oakville's week in brief: transit changes on 6 September, the Towne Square rebuild, a 6,420-home public meeting and the autumn election dates.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A weekly digest of what actually moved in Oakville, with the primary document behind each item. This week is unusually front-loaded: several things that have been in process for months all land in the same fortnight."
+    },
+    {
+      "kind": "section",
+      "heading": "Now in effect",
+      "id": "now"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Oakville Transit's autumn service change takes effect on 6 September. Route 1 Trafalgar gains a Kerr Street connection to downtown, Route 14/14A returns to Reynolds Street, Route 37 Glenorchy extends to King's Christian Collegiate on bell-time trips, and a new Route 80N carries north Oakville students to Holy Trinity Catholic Secondary School.",
+        "Belyea Street in Bronte remains closed between East River Street and East Street. The closure began on 18 May for Halton Region wastewater main replacement and has been extended to 30 September.",
+        "The Halton District School Board's school year starts on 8 September. School offices are open for registration now."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Happening in the next fortnight",
+      "id": "next-fortnight"
+    },
+    {
+      "kind": "facts",
+      "caption": "Dates to hold",
+      "rows": [
+        {
+          "label": "8 September, 6:30 p.m.",
+          "value": "Statutory public meeting on the 6,420-home Westerkirk proposal at Trafalgar and Burnhamthorpe"
+        },
+        {
+          "label": "10 September, 1 p.m.",
+          "value": "Groundbreaking for Oakville #5 PS on Preserve Drive"
+        },
+        {
+          "label": "13 September",
+          "value": "Deadline to suggest a name for the new secondary school at 4020 Sixth Line"
+        },
+        {
+          "label": "Week of 14 September",
+          "value": "Towne Square construction begins in downtown Oakville"
+        },
+        {
+          "label": "25 September",
+          "value": "Second final property tax instalment due"
+        },
+        {
+          "label": "30 September",
+          "value": "Belyea Street closure scheduled to end"
+        },
+        {
+          "label": "1 October",
+          "value": "Last day to appeal the data centre interim control by-law"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Still open",
+      "id": "open"
+    },
+    {
+      "kind": "p",
+      "text": "Three files have no resolution date and are worth watching rather than acting on. Official Plan Amendment 70, the Town's own framework for Midtown Oakville, remains with the Minister of Municipal Affairs and Housing with no decision issued. The Falgarwood and Joshua Creek boundary review is expected to reach a decision in winter 2026. And the 2027 budget, opening at a preliminary 4.97 per cent overall tax increase, will be considered in early 2027 by a Council that has not been elected yet."
+    },
+    {
+      "kind": "section",
+      "heading": "The autumn election",
+      "id": "election"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville's municipal election is on Monday 26 October 2026, with advance voting on 7 to 10 October and 13 to 18 October. The Town publishes voters' list, voting location and certified candidate information, and runs an Am I On the List tool for checking or updating your registration, which is what determines whether a voter card reaches you by mail."
+    },
+    {
+      "kind": "note",
+      "text": "This roundup links to the primary document behind every item. If something here is wrong, tell us and we will correct it and say so."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Oakville Transit to add more service on key routes starting September 6, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/oakville-transit-to-add-more-service-on-key-routes-starting-september-6-2026/",
+      "published": "2026-08-10",
+      "retrieved": "2026-09-04"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Belyea Street extended to September 30, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-belyea-street-extended-to-september-30-2026/",
+      "published": "2026-09-02",
+      "retrieved": "2026-09-04"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Elections",
+      "url": "https://www.oakville.ca/town-hall/elections/",
+      "retrieved": "2026-09-04"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Understanding Your Tax Bill",
+      "url": "https://www.oakville.ca/home-environment/property-tax-assessments/understanding-your-tax-bill/",
+      "retrieved": "2026-09-04"
+    },
+    {
+      "publisher": "Halton District School Board",
+      "title": "Register for School",
+      "url": "https://www.hdsb.ca/students-families/register-for-school/",
+      "retrieved": "2026-09-04"
+    }
+  ],
+  "relatedStories": [
+    "westerkirk-trafalgar-burnhamthorpe-6420-homes",
+    "towne-square-construction-begins",
+    "oakville-transit-september-2026-service-changes"
+  ],
+  "keyDates": [
+    {
+      "date": "2026-09-25",
+      "precision": "day",
+      "label": "Second final property tax instalment due",
+      "detail": "On or about this date.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-09-30",
+      "precision": "day",
+      "label": "Belyea Street closure scheduled to end",
+      "detail": "Halton Region wastewater main replacement.",
+      "kind": "milestone"
+    }
+  ]
+}

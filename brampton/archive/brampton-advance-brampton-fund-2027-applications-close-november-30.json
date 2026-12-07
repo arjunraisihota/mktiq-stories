@@ -1,0 +1,101 @@
+{
+  "slug": "brampton-advance-brampton-fund-2027-applications-close-november-30",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Advance Brampton Fund: applications for 2027 community grants of up to $25,000 close November 30",
+  "dek": "Non-profits and registered charities with 2027 arts and culture, community safety or recreation projects in Brampton have until Monday, November 30 to apply to the Advance Brampton Fund for grants of up to $5,000, $12,500 or $25,000.",
+  "summary": "Applications for the City's 2027 community grants close Monday, Nov. 30.",
+  "tldr": [
+    "The 2027 Advance Brampton Fund accepts applications from November 2 to November 30, 2026, for projects running January 1 to December 31, 2027.",
+    "Three streams: New and Small Projects (up to $5,000), Developing (up to $12,500 in matching funds) and Amplifying (up to $25,000 in matching funds).",
+    "The 2027 program is subject to Council approving the City's 2027 budget, the City says."
+  ],
+  "whyItMatters": "The fund is the City's main grant program for community groups, and the 2027 intake closes on Monday.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-10-19",
+  "author": "BramptonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Advance Brampton Fund 2027: apply by November 30",
+  "seoDescription": "Brampton's 2027 Advance Brampton Fund closes November 30: grants of up to $5,000, $12,500 or $25,000 for arts, community safety and recreation projects.",
+  "keyDates": [
+    {
+      "date": "2026-11-30",
+      "precision": "day",
+      "label": "2027 Advance Brampton Fund applications close",
+      "detail": "For projects taking place January 1 to December 31, 2027.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Who can apply, and by when",
+      "id": "who-when"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brampton opened applications for the 2027 Advance Brampton Fund on November 2, 2026, and will accept them until November 30, it said in an update on October 19. The fund is the City's community grant program for charitable and non-profit organizations delivering projects that benefit residents in three priority areas: arts and culture, community safety and recreation. Projects must take place between January 1 and December 31, 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "2027 Advance Brampton Fund streams, as described by the City",
+      "rows": [
+        {
+          "label": "New and Small Projects",
+          "value": "Up to $5,000, for new or existing initiatives with smaller funding needs"
+        },
+        {
+          "label": "Developing",
+          "value": "Up to $12,500 in matching funds, for projects that have run at least once in Brampton"
+        },
+        {
+          "label": "Amplifying",
+          "value": "Up to $25,000 in matching funds, for large projects that have run at least twice in Brampton"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Subject to the 2027 budget",
+      "id": "budget"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the 2027 program is subject to Council approval of the City's 2027 budget. Since 2020, it says, the Advance Brampton Fund has invested $7.7 million in more than 700 community projects."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Program details, the 2027 guidelines (which the City says have been updated) and the application portal are at brampton.ca/abf.",
+        "The City's information sessions (November 2, 10 and 14) and its workshops with Toronto Metropolitan University on grant writing, marketing and financial management (November 3, 12 and 17) have all taken place."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The City's update does not give a closing time on November 30, the total amount available for 2027 or how many grants will be awarded. The fund's own page, read November 27, says applications are open from November 2 to November 30, 2026, but a section lower on the same page reads \"Applications are Currently Closed\"; applicants can confirm with the City at abf@brampton.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "City of Brampton opens applications for 2027 Advance Brampton Fund",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Service-and-Information-Update.aspx/696",
+      "published": "2026-10-19",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Brampton",
+      "title": "Advance Brampton Fund",
+      "url": "https://www.brampton.ca/EN/City-Hall/grants/Pages/Advance-Brampton-Fund.aspx",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

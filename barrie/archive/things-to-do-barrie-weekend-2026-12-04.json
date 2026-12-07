@@ -1,0 +1,110 @@
+{
+  "slug": "things-to-do-barrie-weekend-2026-12-04",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Things to do in Barrie this weekend, Dec. 4 to 6: SPICE holiday market, Barrie Fire open house, choir concerts",
+  "dek": "The City of Barrie's events listings for Friday, Dec. 4 to Sunday, Dec. 6 include the 13th annual SPICE Handmade Holiday Market, a free Barrie Fire open house on Saturday, Dec. 5, two choir concerts and the indoor farmers' market at City Hall.",
+  "summary": "Barrie events Dec. 4 to 6: a holiday market, a fire open house and choir concerts.",
+  "tldr": [
+    "SPICE Handmade Holiday Market: Friday, Dec. 4, 6 to 9 p.m. and Saturday, Dec. 5, 10 a.m. to 4 p.m., at the General John Hayter Southshore Community Centre.",
+    "Saturday, Dec. 5: Barrie Fire's Happy HALL-idays open house, 10 a.m. to noon at Station 1, 155 Dunlop St. W., listed as free.",
+    "Two choir concerts are listed for Saturday afternoon, Dec. 5, at Burton Avenue United Church and Collier Street United Church."
+  ],
+  "whyItMatters": "The City's listings give the day, time, venue and, where the organizer states it, the cost, so families can plan the weekend in one read.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "15:34",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie this weekend: Dec. 4 to 6, 2026",
+  "seoDescription": "Barrie events Dec. 4 to 6, 2026: SPICE Handmade Holiday Market, Barrie Fire open house, City Hall farmers' market and two choir concerts.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "SPICE Handmade Holiday Market opens, 6 to 9 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Barrie Fire open house, SPICE market, Barrie Farmers' Market and two choir concerts",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed on the City of Barrie's community events pages for Friday, Dec. 4 to Sunday, Dec. 6, 2026. Each page was re-opened on Thursday, Dec. 3 to check the date, time and venue. Listings for venues outside Barrie are left out."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 4",
+      "id": "friday"
+    },
+    {
+      "kind": "p",
+      "text": "SPICE Handmade Holiday Market. 6 to 9 p.m., General John Hayter Southshore Community Centre, 205 Lakeshore Drive. The listing gives the cost as pay what you may to enter, with kids under 12 free."
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 5",
+      "id": "saturday"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Barrie Farmers' Market (Indoors). 9 a.m. to 1 p.m., Barrie City Hall Rotunda, 70 Collier Street.",
+        "Happy HALL-idays Barrie Fire Open House. 10 a.m. to noon, Barrie Fire Station 1, 155 Dunlop St. W. The listing gives the cost as free and mentions fire trucks, meeting firefighters, activities for kids and fire safety tips.",
+        "SPICE Handmade Holiday Market. 10 a.m. to 4 p.m., General John Hayter Southshore Community Centre, 205 Lakeshore Drive.",
+        "Our Gift of Peace, Lyrica Chamber Choir. 2:30 to 3:30 p.m., Burton Avenue United Church, 37 Burton Ave. The listing gives the cost as $25 to $30.",
+        "King Edward Choir, \"This Shining Night\". 3 to 4:45 p.m., Collier Street United Church, 112 Collier Street. The listing gives adults $30 and students $15."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Before you go",
+      "id": "before-you-go"
+    },
+    {
+      "kind": "p",
+      "text": "Times and details can change. Check each organizer's page, linked below, before heading out. Where a listing does not state a cost or registration requirement, this roundup does not either."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "SPICE Handmade Holiday Market",
+      "url": "https://www.barrie.ca/community-recreation-environment/community-events/spice-handmade-holiday-market",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Barrie Farmers' Market (Indoors)",
+      "url": "https://www.barrie.ca/community-recreation-environment/community-events/barrie-farmers-market-indoors",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Happy HALL-idays Barrie Fire Open House",
+      "url": "https://www.barrie.ca/community-recreation-environment/community-events/happy-hall-idays-barrie-fire-open-house",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Our Gift of Peace",
+      "url": "https://www.barrie.ca/community-recreation-environment/community-events/our-gift-peace",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "King Edward Choir - \"This Shining Night\"",
+      "url": "https://www.barrie.ca/community-recreation-environment/community-events/king-edward-choir-shining-night",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

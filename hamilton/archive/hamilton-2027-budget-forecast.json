@@ -1,0 +1,146 @@
+{
+  "slug": "hamilton-2027-budget-forecast",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Hamilton's early 2027 budget forecast shows an 8.2% average residential tax impact",
+  "dek": "The City's 2027 budget forecast reflects an 8.2% average residential tax impact and a 5.48% combined water, wastewater and stormwater rate increase. The City stresses it is a forecast, not a final tax decision; the 2026 budget was adopted at 3.87%.",
+  "summary": "The 2027 forecast shows 8.2% average residential impact; not a final decision.",
+  "tldr": [
+    "The City's 2027 budget forecast puts the average residential tax impact at 8.2%, reflecting a forecast $127.9 million rise in the net levy for tax-supported services.",
+    "The forecast includes a 5.48% combined rate increase for water, wastewater and stormwater services.",
+    "The City says the figure is a forecast, not a final tax increase; the 2026 tax budget was adopted at 3.87%, about $209 for the average home."
+  ],
+  "whyItMatters": "The forecast is the first step in setting next year's property taxes and water rates, and the City's budget timeline runs from November 2026 to February 2027.",
+  "publishedAt": "2026-10-08",
+  "eventDate": "2026-09-02",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton 2027 forecast: 8.2% average residential tax impact",
+  "seoDescription": "Hamilton's 2027 budget forecast: an 8.2% average residential tax impact and a 5.48% combined water, wastewater and stormwater rate rise. Not a final decision.",
+  "keyDates": [
+    {
+      "date": "2026-11-01",
+      "precision": "month",
+      "label": "Mayor's Water Budget expected",
+      "detail": "The Mayor's Water Budget, including the Mayor's Memo, is listed for November 2026.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-01",
+      "precision": "month",
+      "label": "2027 tax budget adoption expected",
+      "detail": "The City lists February 2027 for Council to consider and adopt the tax-supported budget. Dates are subject to change.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The forecast",
+      "id": "the-forecast"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's 2027 Budget Forecast reflects an 8.2% average residential tax impact. The City's budget page says that figure rests on a $127.9 million increase in the net levy for tax-supported services, alongside a 5.48% combined increase in water, wastewater and stormwater rates."
+    },
+    {
+      "kind": "p",
+      "text": "The City is explicit that this is not a tax decision. Its 2027 budget page describes the forecast as a starting point, says the 8.2% figure \"is an average based on current forecasts and is not a final tax increase\", and notes that the impact on individual properties will vary with assessed value. The forecast is expected to change as Council weighs options and trade-offs."
+    },
+    {
+      "kind": "facts",
+      "caption": "2027 Budget Forecast (Report FCS26060), as summarised by the City",
+      "rows": [
+        {
+          "label": "Average residential tax impact",
+          "value": "8.2% (forecast, not final)"
+        },
+        {
+          "label": "Net levy increase, tax-supported services",
+          "value": "$127.9 million"
+        },
+        {
+          "label": "Combined water, wastewater and stormwater rate increase",
+          "value": "5.48%"
+        },
+        {
+          "label": "2026 adopted residential increase, for comparison",
+          "value": "3.87% (about $209 for the average home)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The pressures the City names",
+      "id": "pressures"
+    },
+    {
+      "kind": "p",
+      "text": "The City says its forecast has improved but that significant pressures remain. It lists these:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Maintaining current service levels",
+        "Inflation and rising operating costs",
+        "Replacing and repairing aging infrastructure",
+        "Addressing housing and homelessness pressures",
+        "Community well-being and public safety priorities"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How 2026 turned out",
+      "id": "how-2026-turned-out"
+    },
+    {
+      "kind": "p",
+      "text": "For context, Mayor Andrea Horwath's proposed 2026 tax budget, released January 20, 2026, carried a 4.25 per cent residential tax increase. The City adopted the 2026 tax budget on February 24, 2026 with a 3.87 per cent residential increase, which the City puts at about $209 for the average home."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City's timeline, which it says is subject to change, lists the Mayor's Water Budget and Mayor's Memo for November 2026, a staff-proposed tax-supported budget and Council approval of the rate-supported (water) budget in December 2026, the Mayor's tax-supported budget in January 2027, and Council consideration and adoption of the tax budget in February 2027. The City says details on public delegations will be posted when available."
+    },
+    {
+      "kind": "p",
+      "text": "The term of the council elected on October 26, 2026 begins on November 15, 2026, so the Council budget decisions the City lists for December 2026 onward fall within the new council's term."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "2027 Tax & Water (Rate) Budget",
+      "url": "https://www.hamilton.ca/city-council/city-administration/city-budget/2027-tax-water-rate-budget",
+      "published": "2026-09-02",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "2026 Tax & Water (Rate) Budget",
+      "url": "https://www.hamilton.ca/city-council/city-administration/city-budget/2026-tax-water-rate-budget",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Municipal Election",
+      "url": "https://www.hamilton.ca/city-council/municipal-election",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-2026-tax-budget-adopted-3-87-per-cent-property-tax-increase"
+  ]
+}

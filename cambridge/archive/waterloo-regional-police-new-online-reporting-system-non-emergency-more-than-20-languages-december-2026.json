@@ -1,0 +1,85 @@
+{
+  "slug": "waterloo-regional-police-new-online-reporting-system-non-emergency-more-than-20-languages-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Waterloo police launch new online reporting system for non-emergency incidents in more than 20 languages",
+  "dek": "Eligible reports include driving complaints, theft under $5,000, mischief, fraud and lost property. The service says reports can be saved and finished later, and photos, video and documents can be uploaded securely.",
+  "summary": "WRPS's new online system takes eligible non-emergency reports from any device in more than 20 languages.",
+  "tldr": [
+    "The Waterloo Regional Police Service launched a new online reporting system for eligible non-emergency incidents, announced December 2, 2026.",
+    "It works on phones, tablets and computers, supports more than 20 languages and lets users save a report and return later.",
+    "Emergencies still go to 9-1-1; the non-emergency line is 519-570-9777."
+  ],
+  "whyItMatters": "Residents with an eligible non-emergency matter, such as a minor theft or lost property, can report it online instead of calling or going in person.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-12-02",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Waterloo police online reporting: what you can report",
+  "seoDescription": "Waterloo Regional Police's new online reporting system covers eligible non-emergency incidents, in more than 20 languages, from any device.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "change"
+    },
+    {
+      "kind": "p",
+      "text": "The Waterloo Regional Police Service (WRPS) has launched a new online reporting system designed to make it easier to report eligible non-emergency incidents online, the service said in a release posted December 2, 2026. WRPS describes it as an alternative to reporting in person or by phone when an incident is eligible."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the new system offers, as WRPS lists it",
+      "rows": [
+        {
+          "label": "Devices",
+          "value": "Smartphones, tablets and computers"
+        },
+        {
+          "label": "Guidance",
+          "value": "Step-by-step help to select the appropriate report type"
+        },
+        {
+          "label": "Languages",
+          "value": "More than 20"
+        },
+        {
+          "label": "Uploads",
+          "value": "Secure uploading of photos, videos and supporting documents"
+        },
+        {
+          "label": "Save and return",
+          "value": "Reports can be saved and completed later"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What can be reported online",
+      "id": "eligible"
+    },
+    {
+      "kind": "p",
+      "text": "WRPS says online reporting is available for a variety of non-emergency incidents. The eligible incidents it names include driving complaints, theft and theft from a vehicle under $5,000, damage or mischief to property, fraud and lost property. Residents can learn more and check whether an incident is eligible at wrps.ca."
+    },
+    {
+      "kind": "note",
+      "text": "For an emergency, call 9-1-1. WRPS lists its non-emergency number as 519-570-9777."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Waterloo Regional Police Service",
+      "title": "Waterloo Regional Police Service Launches New Online Reporting System",
+      "url": "https://www.wrps.on.ca/news/waterloo-regional-police-service-launches-new-online-reporting-system",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

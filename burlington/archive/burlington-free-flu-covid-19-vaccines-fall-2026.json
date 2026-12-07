@@ -1,0 +1,106 @@
+{
+  "slug": "burlington-free-flu-covid-19-vaccines-fall-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-28"
+  },
+  "headline": "Free flu and COVID-19 shots are now open to everyone 6 months and older: where Burlington residents can get them",
+  "dek": "On October 26, Ontario said everyone 6 months and older can now get free flu and COVID-19 vaccines. Halton Region points Burlington residents to doctors, nurse practitioners and pharmacies; children under 2 get flu shots from a doctor or nurse practitioner.",
+  "summary": "Free flu and COVID-19 shots are open to everyone 6 months and older at pharmacies and doctors' offices.",
+  "tldr": [
+    "The Province says everyone 6 months and older can now get free flu and COVID-19 vaccines at participating pharmacies, public health units and doctor and nurse practitioner offices.",
+    "Halton Region says children from 6 months to 2 years must get their flu shot from a doctor or nurse practitioner; pharmacy COVID-19 shots for children under 5 vary.",
+    "The Province says getting both vaccines at one visit is safe and recommended, and adult RSV vaccines are recommended for everyone 75 and older."
+  ],
+  "whyItMatters": "Halton Region says the flu shot takes about two weeks to take full effect and advises getting it as soon as it is available to you, which it now is.",
+  "publishedAt": "2026-10-28",
+  "eventDate": "2026-10-26",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free flu and COVID-19 shots in Burlington: who and where",
+  "seoDescription": "Free flu and COVID-19 shots are open to all 6 months and older in Burlington, at pharmacies, doctors and nurse practitioners. What to know for young kids.",
+  "keyDates": [
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "label": "Free flu and COVID-19 vaccines open to everyone 6 months and older",
+      "detail": "Announced by the Province of Ontario; available at participating pharmacies, public health units and doctor and nurse practitioner offices.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Who can get them",
+      "id": "who-can-get-them"
+    },
+    {
+      "kind": "p",
+      "text": "On October 26, the Province of Ontario said everyone six months and older can now get free flu and COVID-19 vaccines at participating pharmacies, public health units and doctor and nurse practitioner offices across Ontario. Halton Region Public Health's flu page says the flu shot is free for people who live, work or attend school in Ontario, and its COVID-19 vaccine page says anyone 6 months of age and older who lives, works or goes to school in Ontario can get the COVID-19 vaccine."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to get a shot in Burlington",
+      "id": "where"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Flu shot: Halton Region says to visit a doctor or nurse practitioner, or a participating pharmacy. Its flu page links to a list of participating pharmacies in Burlington.",
+        "Young children: the Region says children from 6 months to 2 years of age must visit a doctor or nurse practitioner for a flu shot.",
+        "COVID-19 vaccine: the Region says to check with your local pharmacy on availability and which products it has, and to book with the pharmacy directly. Some primary care offices also offer it. Pharmacy COVID-19 shots for children 6 months to 4 years vary, so contact the pharmacy first.",
+        "The Province's pharmacy finder is at ontario.ca/vaccine-locations, and the Province advises calling ahead because availability varies across providers.",
+        "Homebound residents: Halton Region Public Health no longer offers its COVID-19 vaccination service for homebound residents. It encourages homebound people to get the COVID-19 vaccine from the same provider who gives them their flu shot."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Doses and timing",
+      "id": "doses-and-timing"
+    },
+    {
+      "kind": "p",
+      "text": "The Province says getting the COVID-19 and flu vaccines at the same time is safe and recommended, to avoid multiple trips. Halton Region says the flu shot takes about two weeks to take full effect, and that children from 6 months to under 9 years who have never had a flu shot should get two doses at least four weeks apart. The Region also says people with a higher chance of getting COVID-19 disease should also get a dose of the COVID-19 vaccine in the spring, and that people 6 months and older who are moderately to severely immunocompromised are recommended to get additional doses in the fall and spring."
+    },
+    {
+      "kind": "section",
+      "heading": "RSV vaccines for older adults and infants",
+      "id": "rsv"
+    },
+    {
+      "kind": "p",
+      "text": "The Province says the adult RSV vaccines, Abrysvo or Arexvy, are also available and recommended for everyone 75 and older. Its RSV programs also cover certain high-risk adults aged 60 to 74, such as residents of long-term care or retirement homes, infants up to eight months old born on or after April 1, 2026, and high-risk children under 24 months. The Province says pregnant women can also choose to get the Abrysvo vaccine, which can help protect infants at birth."
+    },
+    {
+      "kind": "note",
+      "text": "Halton Region's flu and COVID-19 vaccine pages list doctors, nurse practitioners, pharmacies and primary care offices as places to get vaccinated and do not list any public health clinic dates. For questions about COVID-19 vaccines, the Region says to email accesshalton@halton.ca or call 311 to speak with a public health nurse. The Province says Health811 (call 811) offers health advice 24 hours a day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Providing Free Flu and COVID-19 Vaccines Across the Province",
+      "url": "https://news.ontario.ca/en/release/1008197/ontario-providing-free-flu-and-covid-19-vaccines-across-the-province",
+      "published": "2026-10-26",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Influenza (the Flu)",
+      "url": "https://www.halton.ca/for-residents/immunizations-preventable-disease/diseases-infections/influenza-(the-flu)",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "COVID-19 Vaccines",
+      "url": "https://www.halton.ca/for-residents/immunizations-preventable-disease/immunization/covid-19-vaccines",
+      "retrieved": "2026-10-28"
+    }
+  ]
+}

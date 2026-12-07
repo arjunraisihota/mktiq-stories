@@ -1,0 +1,89 @@
+{
+  "slug": "st-josephs-hamilton-expired-allergen-extracts-skin-tests-374-patients-notified",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "St. Joe's Hamilton notifies 374 allergy patients after skin tests used expired allergen extracts",
+  "dek": "St. Joseph's Healthcare Hamilton says some results may not have been accurate, but that the risk a patient's allergy was missed is very low. Patients who got no letter this week do not need to do anything further.",
+  "summary": "St. Joe's has notified 374 patients about allergy skin tests done with expired extracts.",
+  "tldr": [
+    "St. Joe's says some patients' allergy skin tests at its Firestone Allergy Testing Clinic used allergen extracts past their expiry date.",
+    "It has notified 374 patients who may wish to have a follow-up appointment and further testing if necessary.",
+    "Anyone who had a skin test there and did not receive a letter this week does not need to take further action, the hospital says."
+  ],
+  "whyItMatters": "A skin test done with a weakened extract may have come back negative even though an allergy was present, according to the hospital.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:03",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "St. Joe's allergy tests: 374 Hamilton patients notified",
+  "seoDescription": "St. Joseph's Healthcare Hamilton has notified 374 patients after some allergy skin tests used expired extracts. What the hospital says to do.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "St. Joseph's Healthcare Hamilton says some patients' allergy skin tests were done using allergen extracts that had passed their expiry date. In an update from its Firestone Allergy Testing Clinic, listed December 2, 2026, the hospital says it found this in a recent review and that it was the result of a process error in how expiry dates were tracked."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital says it is possible the results from those patients' skin tests were not accurate, because the expired extracts may have been too weak to cause a positive result even though an allergy may have been present. It also says skin tests are only one part of a multi-step process for diagnosing allergies, which includes symptom tracking, patient history and, where necessary, oral food challenges, and that the risk a patient's allergy was missed is very low."
+    },
+    {
+      "kind": "section",
+      "heading": "Who was notified and what to do",
+      "id": "what-to-do"
+    },
+    {
+      "kind": "p",
+      "text": "According to St. Joe's, its allergists carried out an extensive review and determined that most patients had received follow-up testing to confirm their diagnosis, and that others did not require it to support the accuracy of their diagnosis. Out of an abundance of caution, the hospital says, it has notified 374 patients who may wish to have a follow-up appointment and further testing if necessary."
+    },
+    {
+      "kind": "facts",
+      "caption": "What St. Joseph's Healthcare Hamilton says",
+      "rows": [
+        {
+          "label": "Patients notified",
+          "value": "374"
+        },
+        {
+          "label": "Had a skin test there but got no letter this week",
+          "value": "No further action needed"
+        },
+        {
+          "label": "Questions or concerns",
+          "value": "Contact your care provider, or email patientrelations@stjoes.ca"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the hospital says it has changed",
+      "id": "changes"
+    },
+    {
+      "kind": "p",
+      "text": "St. Joe's apologized for the incident and for any concern it may cause patients and families, and says it has put revised processes in place to strengthen how allergen extract expiry dates are tracked and monitored."
+    },
+    {
+      "kind": "note",
+      "text": "The update does not say when the affected tests were done, how long the extracts had been expired or which allergens were involved."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "St. Joseph's Healthcare Hamilton",
+      "title": "Update from the Firestone Allergy Testing Clinic at St. Joseph's Healthcare Hamilton",
+      "url": "https://www.stjoes.ca/our-stories/news/~2657-update-from-the-firestone-allergy-testing-clinic-at-st-joseph-s-healthcare-hamilton",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

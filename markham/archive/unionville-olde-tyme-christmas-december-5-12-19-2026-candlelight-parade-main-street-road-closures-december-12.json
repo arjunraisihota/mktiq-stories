@@ -1,0 +1,104 @@
+{
+  "slug": "unionville-olde-tyme-christmas-december-5-12-19-2026-candlelight-parade-main-street-road-closures-december-12",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Unionville's Olde Tyme Christmas returns on three Saturdays, with Main Street closures for the Dec. 12 parade",
+  "dek": "The tree lighting is December 5 at 6 p.m., the candlelight parade starts at 6:30 p.m. on December 12, and the program runs again December 19.",
+  "summary": "Olde Tyme Christmas runs December 5, 12 and 19 on Main Street Unionville.",
+  "tldr": [
+    "Dates are Saturdays, December 5, 12 and 19, 2026.",
+    "The tree lighting is listed for 6 to 6:30 p.m. on December 5.",
+    "Temporary road closures on Main Street Unionville and side streets apply on December 12 for the Candlelight Parade."
+  ],
+  "whyItMatters": "Main Street and nearby side streets close on December 12, so visitors and residents need to plan travel and parking.",
+  "whatsNext": "The first weekend is December 5; the Unionville BIA says public notices on road closures will be posted on unionville.ca.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-12-02",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "unionville"
+  ],
+  "townWide": false,
+  "seoTitle": "Unionville Olde Tyme Christmas Dec. 5, 12, 19",
+  "seoDescription": "Olde Tyme Christmas on Main Street Unionville runs Dec. 5, 12 and 19, 2026, with road closures for the Dec. 12 parade.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Olde Tyme Christmas, tree lighting ceremony",
+      "kind": "milestone",
+      "detail": "Listed 6 to 6:30 p.m. at the Crosby Arena cenotaph.",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Candlelight Parade and Main Street closures",
+      "kind": "milestone",
+      "detail": "Parade listed from 6:30 p.m.; temporary closures on Main Street Unionville and side streets.",
+      "time": "18:30"
+    },
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Olde Tyme Christmas, third weekend",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Three weekends",
+      "id": "weekends"
+    },
+    {
+      "kind": "p",
+      "text": "The Unionville Business Improvement Area's page says Olde Tyme Christmas returns to Historic Main Street Unionville across three weekends in December, with the Candlelight Parade as its centrepiece. It describes the parade as a local tradition tracing its roots back more than half a century. The City of Markham lists the December 5 tree lighting ceremony in its events calendar at Crosby Memorial Community Centre, 210 Main Street."
+    },
+    {
+      "kind": "section",
+      "heading": "What is listed on each Saturday",
+      "id": "schedule"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "December 5: carollers and a photo booth on Main Street from 1 p.m., photos with Santa at 176 Main Street from 2 p.m., Glisse On Ice shows at 3 and 5 p.m. at the Bandstand, and the tree lighting from 6 to 6:30 p.m. at the Crosby Arena cenotaph.",
+        "December 12: carollers from 4 p.m., a hot chocolate station by the 1st Unionville Scout Group, the Olde Tyme Christmas Parade from 6:30 p.m. on Main Street, photos with Santa from 7:30 p.m. and a free family skate from 8 p.m. at the Crosby Community Centre. The parade lineup page shows a 6:30 to 8:30 p.m. window, while the schedule table lists 6:30 to 7:30 p.m.",
+        "December 19: carollers and a photo booth from 1 p.m., and photos with Santa from 2 p.m."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The page says the schedule is subject to change."
+    },
+    {
+      "kind": "section",
+      "heading": "Road closures",
+      "id": "closures"
+    },
+    {
+      "kind": "p",
+      "text": "The page says temporary road closures will be in effect on Saturday, December 12 along Main Street Unionville and surrounding side streets, and asks attendees to watch for notifications on unionville.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Unionville BIA",
+      "title": "Olde Tyme Christmas on Main Street Unionville",
+      "url": "https://unionville.ca/olde-tyme-christmas-on-main-street-unionville/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Olde Tyme Christmas - Tree Lighting Ceremony",
+      "url": "https://www.markham.ca/about-city-markham/events/event-listings/olde-tyme-christmas-tree-lighting-ceremony",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

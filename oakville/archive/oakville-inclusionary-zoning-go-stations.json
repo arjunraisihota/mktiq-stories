@@ -1,0 +1,169 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-25"
+  },
+  "slug": "oakville-inclusionary-zoning-go-stations",
+  "headline": "Oakville can now require affordable units near two GO stations. Here is what inclusionary zoning does",
+  "dek": "On 19 May 2026 Council approved Official Plan Amendment 77, the framework that lets the Town require a share of affordable units in new buildings around the Midtown Oakville and Bronte GO station areas.",
+  "summary": "Council approved the inclusionary-zoning framework (OPA 77) for the Midtown and Bronte GO areas on 19 May 2026.",
+  "tldr": [
+    "Council approved Official Plan Amendment 77 on May 19, 2026, letting the Town require affordable units in new buildings around the Midtown and Bronte GO areas.",
+    "It applies to buildings of 10 or more units, requiring up to 5 per cent affordable to moderate-income households for up to 25 years."
+  ],
+  "whyItMatters": "It's Oakville's first tool to require — not just request — affordable homes in its biggest transit-growth areas.",
+  "publishedAt": "2026-09-25",
+  "eventDate": "2026-05-19",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "reference": "go-oakville",
+        "label": "Oakville GO"
+      },
+      {
+        "reference": "go-bronte",
+        "label": "Bronte GO"
+      }
+    ]
+  },
+  "topic": "housing",
+  "alsoIn": [
+    "development",
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "midtown-oakville",
+    "bronte"
+  ],
+  "townWide": false,
+  "seoTitle": "Inclusionary zoning near Oakville’s GO stations",
+  "seoDescription": "Council approved OPA 77 on 19 May 2026, enabling inclusionary zoning around Midtown and Bronte GO: up to 5% affordable units in buildings of 10 or more.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "On 19 May 2026, at its Planning and Development meeting, Oakville Council approved Official Plan Amendment 77, which enables inclusionary zoning in the Town's protected major transit station areas. The two areas it names are Midtown Oakville, around Oakville GO, and the Bronte GO station area."
+    },
+    {
+      "kind": "p",
+      "text": "Inclusionary zoning is a planning tool that lets a municipality require a share of the units in a new residential development to be affordable, rather than only asking for it. Ontario allows it only inside a protected major transit station area, which is why OPA 77 is tied to the two GO-station areas and not applied town-wide."
+    },
+    {
+      "kind": "note",
+      "text": "OPA 77 is the enabling framework. The specific requirement takes legal effect through implementing by-laws; the Town has said a Midtown community-planning-permit by-law carrying inclusionary-zoning provisions is being drafted."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Inclusionary zoning, as the Town describes it once by-laws are in force",
+      "rows": [
+        {
+          "label": "Instrument",
+          "value": "Official Plan Amendment 77 (OPA 77)"
+        },
+        {
+          "label": "Approved by Council",
+          "value": "19 May 2026"
+        },
+        {
+          "label": "Where it applies",
+          "value": "Midtown Oakville and Bronte GO protected major transit station areas"
+        },
+        {
+          "label": "Affordable share",
+          "value": "Up to 5% of units"
+        },
+        {
+          "label": "Applies to buildings of",
+          "value": "10 or more units"
+        },
+        {
+          "label": "Affordability period",
+          "value": "Up to 25 years"
+        },
+        {
+          "label": "Affordable to",
+          "value": "Moderate-income households"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "This is the first time Oakville can compel, rather than negotiate for, affordable units inside new private buildings. The scope is deliberately narrow: it is capped at up to 5% of units, runs for up to 25 years, and only in buildings of ten units or more inside the two GO-station areas. Those are the areas where the Town expects the most high-density housing this decade, including the Midtown towers."
+    },
+    {
+      "kind": "p",
+      "text": "The qualifier matters. \"Up to 5%\" and \"up to 25 years\" are ceilings set by the framework, not fixed requirements; the figures that actually bind a given site come from the implementing by-law for that area. Until those by-laws are in force, no project is yet subject to a numeric inclusionary-zoning obligation."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "From framework to requirement",
+      "steps": [
+        {
+          "label": "Enabling amendment approved",
+          "detail": "OPA 77, approved by Council 19 May 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Implementing by-laws",
+          "detail": "Zoning and community-planning-permit by-laws that set the binding figures.",
+          "state": "now"
+        },
+        {
+          "label": "Requirement applies",
+          "detail": "New qualifying developments in the two GO areas must include affordable units.",
+          "state": "next"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Inclusionary Zoning",
+      "url": "https://www.oakville.ca/business-development/planning-development/housing/inclusionary-zoning/",
+      "retrieved": "2026-09-25"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Midtown Oakville Growth Area Review",
+      "url": "https://www.oakville.ca/business-development/planning-development/official-plan/official-plan-review/growth-area-reviews/midtown-oakville-growth-area-review/",
+      "retrieved": "2026-09-25"
+    }
+  ],
+  "relatedStories": [
+    "oakville-official-plan-housing-policies-opa78",
+    "midtown-oakville-zoning-orders-38-storeys"
+  ],
+  "status": "approved",
+  "statusAsOf": "2026-05-19",
+  "keyDates": [
+    {
+      "date": "2026-05-19",
+      "precision": "day",
+      "label": "Council approves OPA 77",
+      "detail": "Inclusionary-zoning framework for the Midtown and Bronte GO areas.",
+      "kind": "milestone"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "hamilton-birch-transit-centre-opens-390-million-hsr-bus-facility",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Birch Transit Centre, HSR's $390.4 million second bus garage, opened in June 2026 with indoor storage for 200 buses",
+  "dek": "The City announced the opening of the Birch Transit Centre on June 23, 2026. The $390.4 million maintenance and storage facility, funded by all three levels of government, gives Hamilton Street Railway a second garage after its existing one reached capacity.",
+  "summary": "HSR's $390.4 million Birch Transit Centre opened in June 2026 with storage for 200 buses.",
+  "tldr": [
+    "The Birch Transit Centre cost $390.4 million: $142.8 million from Canada, $92.6 million from Ontario and $155 million from the City.",
+    "Construction ran from 2023 to 2026; the City says it stores 200 buses with room to add 100 more.",
+    "The building includes bus washing systems, administrative space and infrastructure for future battery-electric buses."
+  ],
+  "whyItMatters": "The City says HSR's one existing garage had reached capacity, and that the second facility is what enables the transit expansion planned under HSR Next.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-06-23",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Birch Transit Centre opens: HSR's $390.4M bus garage",
+  "seoDescription": "Record of the June 2026 opening of Hamilton's Birch Transit Centre, a $390.4 million HSR bus maintenance and storage facility for 200 buses.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What opened",
+      "id": "opened"
+    },
+    {
+      "kind": "p",
+      "text": "On June 23, 2026, the City of Hamilton announced the opening of the Birch Transit Centre, a new maintenance and storage facility for Hamilton Street Railway buses. The City put the project cost at $390.4 million. Construction began in 2023 and, according to the City, is complete."
+    },
+    {
+      "kind": "p",
+      "text": "The facility gives HSR a second garage. The City's release says that as HSR added buses to meet demand, its existing maintenance and storage facility reached capacity; with Birch open, the fleet is supported from two locations. The City's page for the facility says it has storage for 200 buses, with the capacity to add a further 100 spaces, and the caption on a City construction video places it at 281 Birch."
+    },
+    {
+      "kind": "facts",
+      "caption": "Birch Transit Centre, from the City's release and project page",
+      "rows": [
+        {
+          "label": "Project cost",
+          "value": "$390.4 million"
+        },
+        {
+          "label": "Government of Canada",
+          "value": "$142.8 million"
+        },
+        {
+          "label": "Government of Ontario",
+          "value": "$92.6 million"
+        },
+        {
+          "label": "City of Hamilton",
+          "value": "$155 million"
+        },
+        {
+          "label": "Construction",
+          "value": "Began 2023; completed 2026"
+        },
+        {
+          "label": "Bus storage",
+          "value": "200 buses indoors, with capacity for 100 more"
+        },
+        {
+          "label": "Also includes",
+          "value": "Bus washing systems, administrative space, infrastructure for future battery-electric buses"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why a second garage matters",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "A bus system can only run as many buses as it can park, fuel, wash and repair overnight. The City describes the centre as a key component of HSR Next, its multi-year plan to expand and redesign the transit network, and says the building will help keep buses maintained, protected from the weather and available for service. The release also says the centre is built with the infrastructure to support battery-electric buses in future; it does not say when electric buses will be bought or how many."
+    },
+    {
+      "kind": "p",
+      "text": "The release does not say how many buses moved to Birch on opening, how many staff work there, or whether the final cost matched the approved budget."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The City's Birch Transit Centre web page, read on November 9, 2026, describes the facility as completed in 2026 and in use for storing and maintaining buses. The service changes the added capacity is meant to support are still ahead: HSR's proposed fall 2027 network changes went to public consultation in 2026, and a report titled HSR 2027 Annual Service Plan was on the General Issues Committee agenda on September 28, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "New maintenance and storage facility strengthens transit capacity and supports expanded service",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/new-maintenance-and-storage-facility-strengthens-transit",
+      "published": "2026-06-23",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Birch Transit Centre",
+      "url": "https://www.hamilton.ca/home-neighbourhood/hsr/hsr-next/birch-transit-centre",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-hsr-next-fall-2027-proposed-changes",
+    "hamilton-hsr-explained-fares-transfers-service-alerts"
+  ]
+}

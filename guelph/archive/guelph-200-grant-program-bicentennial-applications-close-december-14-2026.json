@@ -1,0 +1,111 @@
+{
+  "slug": "guelph-200-grant-program-bicentennial-applications-close-december-14-2026",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Guelph 200 grants of up to $8,000 for bicentennial projects: applications close December 14",
+  "dek": "The City of Guelph is taking applications until December 14, 2026, for its Guelph 200 Grant Program, one-time funds for projects marking the city's bicentennial. Not-for-profits can ask for up to $8,000; groups and individuals up to $2,000.",
+  "summary": "Guelph 200 bicentennial grant applications are open until December 14; up to $8,000.",
+  "tldr": [
+    "Applications for the Guelph 200 Grant Program opened November 16 and are due December 14, 2026.",
+    "Not-for-profit and charitable organizations can apply for up to $8,000; unincorporated community groups and individuals for up to $2,000.",
+    "The program awards $75,000 in 2026 and another $75,000 in 2027 for events, programs and legacy projects."
+  ],
+  "whyItMatters": "Local groups and residents planning something for Guelph's 200th year have until December 14 to ask the City for funding.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-20",
+  "author": "GuelphIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph 200 grants: up to $8,000, apply by December 14",
+  "seoDescription": "Guelph 200 Grant Program: one-time bicentennial grants of up to $8,000 for not-for-profits and $2,000 for groups and individuals. Apply by December 14.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "time": "15:00",
+      "precision": "day",
+      "label": "Guelph 200 grant in-person office hours",
+      "detail": "3 to 5 p.m., Guelph Civic Museum, 52 Norfolk Street; no registration",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Guelph 200 Grant Program applications due",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the grants are for",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph is accepting applications to its Guelph 200 Grant Program until December 14, 2026, it announced on November 20. The program gives one-time funds to not-for-profit and charitable organizations, unincorporated community-led groups and individuals to support and enhance the city's bicentennial commemorations. The City's program page says applications opened on November 16."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Commemorate Guelph's history: the last 200 years of the city's founding, evolution and heritage, and Indigenous presence on the land since time immemorial.",
+        "Celebrate present-day Guelph: its identity, diversity, creativity and strengths.",
+        "Build legacy and inspire future action: initiatives with a lasting impact and long-term commitments to an inclusive, healthy and thriving Guelph."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How much and how to apply",
+      "id": "amounts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Guelph 200 Grant Program, as the City describes it",
+      "rows": [
+        {
+          "label": "Not-for-profit and charitable organizations",
+          "value": "Up to $8,000"
+        },
+        {
+          "label": "Unincorporated community-led groups and individuals",
+          "value": "Up to $2,000"
+        },
+        {
+          "label": "Total awarded",
+          "value": "$75,000 in 2026 and $75,000 in 2027"
+        },
+        {
+          "label": "Applications",
+          "value": "November 16 to December 14, 2026, through the Decision Hub online platform"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City held an online information session on November 24 and in-person office hours on November 26. One more drop-in session is on Tuesday, December 1, from 3 to 5 p.m. at the Guelph Civic Museum, 52 Norfolk Street, with no registration required. Applicants can also book a call, online appointment or meeting with the City's Guelph 200 events supervisor."
+    },
+    {
+      "kind": "note",
+      "text": "The program page already lists 17 grant recipients for 2027 initiatives, from $1,000 to $8,000 each, and three partnership agreements, including one with the Guelph Indigenous Community Council to support Indigenous People's Day celebrations."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Apply now to the Guelph 200 Grant Program",
+      "url": "https://guelph.ca/2026/11/guelph-200-grant-program-applications-now-open/",
+      "published": "2026-11-20",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Guelph",
+      "title": "Guelph 200 Grant Program",
+      "url": "https://guelph.ca/living/arts-and-culture/guelph-200/guelph-200-grant-program/",
+      "published": "2026-11-13",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

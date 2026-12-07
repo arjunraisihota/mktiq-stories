@@ -1,0 +1,143 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-10"
+  },
+  "slug": "oakville-transit-october-2026-detours-delays",
+  "headline": "Oakville Transit: Route 11 detours off Macdonald Road from October 19, and Glenashton Drive roadwork may slow three routes",
+  "dek": "Route 11 – Linbrook will skip seven stops while Macdonald Road is closed between Reynolds and Allan streets. Single-lane traffic on Glenashton Drive from October 13 may delay Routes 19, 71 and 190, and a Bronte Road stop has moved.",
+  "summary": "Route 11 detour from Oct. 19, possible delays on three routes, and a relocated Bronte Road stop.",
+  "tldr": [
+    "From October 19, Route 11 – Linbrook detours around roadwork on Macdonald Road between Reynolds and Allan streets, and seven stops will not be served.",
+    "From October 13, Glenashton Drive between Sixth Line and Central Park Drive is down to one lane for both directions, so Routes 19, 71 and 190 may be delayed.",
+    "Stop #2864 at Bronte Road and Wyecroft Road is out of service until November 20; a temporary stop is 160 metres north."
+  ],
+  "whyItMatters": "Riders who board at the closed stops need to walk to the detour route or the temporary stop, and the changes last for weeks.",
+  "publishedAt": "2026-10-10",
+  "updatedAt": "2026-10-11",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "old-oakville",
+    "uptown-core",
+    "river-oaks"
+  ],
+  "seoTitle": "Oakville Transit detours and delays, October 2026",
+  "seoDescription": "Oakville Transit Route 11 detour from October 19, delays on Routes 19, 71 and 190 from October 13, and stop #2864 relocated on Bronte Road to November 20.",
+  "keyDates": [
+    {
+      "date": "2026-10-13",
+      "precision": "day",
+      "label": "Glenashton Drive lane reduction begins; delays possible on Routes 19, 71 and 190",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-19",
+      "precision": "day",
+      "label": "Route 11 detour begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-20",
+      "precision": "day",
+      "label": "Stop #2864 scheduled to return to service",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Route 11 – Linbrook: detour from October 19",
+      "id": "route-11"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit said on October 9 that Route 11 – Linbrook will be detoured from Monday, October 19 because of roadwork on Macdonald Road between Reynolds Street and Allan Street, and that the detour will last for the duration of the project. The Town's road closure notice for that block of Macdonald Road, for final asphalt restoration, runs from October 19 to October 30. The following stops will not be served while the detour is in place:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Stops #2600 and #2601 — Macdonald Road and Watson Avenue",
+        "Stops #2566 and #2567 — Macdonald Road and Reynolds Street",
+        "Stops #2513 and #2565 — Reynolds Street and Spruce Street",
+        "Stop #2512 — Reynolds Street south of Cornwall Road"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Glenashton Drive: possible delays from October 13",
+      "id": "glenashton"
+    },
+    {
+      "kind": "p",
+      "text": "Road work on Glenashton Drive between Sixth Line and Central Park Drive starts on Tuesday, October 13. Traffic will be reduced to a single lane for both directions, with temporary traffic signals managing alternating traffic for the duration of the work. Oakville Transit says riders on Route 19 – River Oaks, Route 71 – White Oaks School Special and Route 190 – River Oaks Express may experience delays. The notices do not give an end date."
+    },
+    {
+      "kind": "section",
+      "heading": "Bronte Road: stop #2864 moved until November 20",
+      "id": "bronte-road"
+    },
+    {
+      "kind": "p",
+      "text": "Stop #2864 at Bronte Road and Wyecroft Road has been out of service since Monday, October 5 because of construction on Bronte Road, and is scheduled to stay closed until November 20, 2026. A temporary stop is on Bronte Road 160 metres north of the regular one. Route 6 – Upper Middle, Route 13 – Westoak Trails and Route 34 – Pine Glen are affected."
+    },
+    {
+      "kind": "note",
+      "text": "Dates and stops are as posted on Oakville Transit's service updates page, read on October 10, 2026; detour maps are on each notice. Road closures in the same area are listed in OakvilleIQ's fall road closures story."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-11",
+      "text": "An earlier version said Glenashton Drive would be reduced to one lane in each direction. Oakville Transit's service notices say traffic will be reduced to a single lane for both directions, with temporary traffic signals managing alternating traffic."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Route 11 detour starting October 19, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/route-11-detour-starting-october-19-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Oakville Transit",
+      "title": "Possible delays on Route 19 starting October 13, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/possible-delays-on-route-19-starting-october-13-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Oakville Transit",
+      "title": "Possible delays on Route 71 starting October 13, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/possible-delays-on-route-71-starting-october-13-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Oakville Transit",
+      "title": "Possible delays on Route 190 starting October 13, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/possible-delays-on-route-190-starting-october-13-2026/",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Oakville Transit",
+      "title": "Bus stop 2864 at Bronte Road and Wyecroft Road temporarily relocated, effective Monday, October 5, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/bus-stop-2864-at-bronte-road-and-wyecroft-road-temporarily-relocated-effective-october-5/",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Macdonald Road between Reynolds Street and Allan Street, starting October 19, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-macdonald-road-between-reynolds-street-and-allan-street-starting-october-19-2026/",
+      "published": "2026-10-05",
+      "retrieved": "2026-10-10"
+    }
+  ],
+  "relatedStories": [
+    "oakville-october-2026-road-closures"
+  ]
+}

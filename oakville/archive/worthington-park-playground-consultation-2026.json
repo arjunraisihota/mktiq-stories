@@ -1,0 +1,144 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-17"
+  },
+  "slug": "worthington-park-playground-consultation-2026",
+  "headline": "Residents push back on proposed Worthington Park playground, citing safety and drainage",
+  "dek": "A September public meeting drew mostly concerned feedback. Neighbours flagged vehicle safety near the parking lot, wet ground after rain and questioned whether a new playground is needed. A report goes to the 2027 Budget Committee.",
+  "summary": "Worthington Park playground proposal in Bronte drew safety and drainage concerns in September; a report goes to Budget Committee.",
+  "tldr": [
+    "The Town is reviewing whether to build a playground at Worthington Park in Bronte. A public meeting on September 17 drew mostly concerned feedback.",
+    "Residents raised vehicle and e-scooter safety near the parking lot, wet ground after rain, parking pressure, privacy for adjacent homes and whether nearby playgrounds suffice.",
+    "A report to the 2027 Budget Committee will summarize the consultation and include costs and a conceptual design. No decision has been made."
+  ],
+  "whyItMatters": "Whether the park stays green space or gets a playground affects families and neighbours in Bronte, and the budget decision will set a precedent for other small park sites.",
+  "publishedAt": "2026-10-17",
+  "eventDate": "2026-09-17",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "bronte"
+  ],
+  "seoTitle": "Worthington Park playground: Bronte residents respond",
+  "seoDescription": "A proposed Worthington Park playground in Bronte drew safety, drainage and need concerns at a September 2026 meeting; a report goes to Budget Committee.",
+  "keyDates": [
+    {
+      "date": "2026-09-17",
+      "precision": "day",
+      "label": "Public meeting held",
+      "detail": "In-person meeting at Sir John Colbourne Recreation Centre for Seniors.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-15",
+      "precision": "day",
+      "label": "Feedback deadline",
+      "detail": "The Town accepted feedback until this date.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town proposed",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville is reviewing whether to develop a playground at Worthington Park, a 0.18-hectare neighbourhood park in Bronte, Ward 1. The park currently has no playground, no facilities and no listed amenities. It sits about 160 metres from the waterfront."
+    },
+    {
+      "kind": "p",
+      "text": "The Town held a public meeting on September 17, 2026, at Sir John Colbourne Recreation Centre for Seniors and accepted written feedback until October 15. The project page says no decision has been made."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents said",
+      "id": "feedback"
+    },
+    {
+      "kind": "p",
+      "text": "Most feedback was concerned. The meeting notes record questions about whether a new playground is needed, with residents citing nearby playgrounds they consider underused. Some preferred keeping the site as green space and asked for demographic studies."
+    },
+    {
+      "kind": "facts",
+      "caption": "Main concerns raised at the September 17 meeting",
+      "rows": [
+        {
+          "label": "Safety",
+          "value": "The most common concern: proximity to the parking lot, vehicle speeds, children crossing between playground and parking, e-scooters, and possible youth gatherings"
+        },
+        {
+          "label": "Drainage",
+          "value": "The green space is reportedly very wet after rain; residents asked whether a playground could change drainage or cause flooding on neighbouring properties"
+        },
+        {
+          "label": "Parking and traffic",
+          "value": "Possible overflow parking, existing neighbourhood parking pressure, and more traffic and pedestrians"
+        },
+        {
+          "label": "Privacy",
+          "value": "Adjacent homes and condo units would be close to the playground, raising concerns about noise and users looking into homes"
+        },
+        {
+          "label": "Condo board",
+          "value": "Raised liability, informal access points, parking enforcement, and opposition to construction; suggested funding go to enhancements at other nearby locations"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Support",
+      "id": "support"
+    },
+    {
+      "kind": "p",
+      "text": "A couple of residents supported the project, citing better recreation for children and families, difficulty reaching nearby playgrounds safely on foot because of busy roads, and a community gathering space. One noted that some opposition appeared to focus on the presence of children rather than the project itself."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "A report will go to the 2027 Budget Committee summarizing the consultation and whether a playground is a community desire. The report will include costs and a conceptual design. The public may delegate to the Budget Committee on the item; the date has not been set."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key details",
+      "rows": [
+        {
+          "label": "Park",
+          "value": "Worthington Park, Bronte (Ward 1)"
+        },
+        {
+          "label": "Size",
+          "value": "0.18 hectares (neighbourhood park)"
+        },
+        {
+          "label": "Current amenities",
+          "value": "None"
+        },
+        {
+          "label": "Decision",
+          "value": "2027 Budget Committee (date TBA)"
+        },
+        {
+          "label": "Contact",
+          "value": "Sara Stekar, sara.stekar@oakville.ca"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Worthington Park Playground (Proposed)",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/park-planning-projects/worthington-park-playground/",
+      "retrieved": "2026-10-17"
+    }
+  ]
+}

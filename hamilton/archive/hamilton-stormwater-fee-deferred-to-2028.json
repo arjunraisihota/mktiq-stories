@@ -1,0 +1,134 @@
+{
+  "slug": "hamilton-stormwater-fee-deferred-to-2028",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton's separate stormwater fee pushed back a year to January 2028, with school boards to be left out",
+  "dek": "Hamilton's General Issues Committee voted 11–0 to defer the dedicated stormwater utility fee from January 1, 2027 to January 1, 2028 and to exclude the four public school boards. The City's stormwater fee page now says the fee will start in 2028.",
+  "summary": "Hamilton's dedicated stormwater fee moves to 2028; school boards to be excluded.",
+  "tldr": [
+    "A committee voted to move the fee's start from January 1, 2027 to January 1, 2028; the City's fee page now says 2028.",
+    "Staff estimate that new farm exemptions and leaving out school boards remove about $2.83 million a year from the fee base.",
+    "That could raise the single-family charge from about $200.75 to about $210.07 a year; staff report back by Q3 2027."
+  ],
+  "whyItMatters": "The fee will appear as its own line on every developed property's utility bill, and the review will reset what homeowners pay once it starts.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-28",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "status": "recommended",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "Hamilton stormwater fee deferred to January 2028",
+  "seoDescription": "Hamilton's dedicated stormwater utility fee is deferred from January 2027 to January 2028, and public school boards are to be excluded. What it means.",
+  "relatedStories": [
+    "hamilton-2027-budget-forecast"
+  ],
+  "keyDates": [
+    {
+      "date": "2027-07-01",
+      "precision": "month",
+      "label": "Staff report on the stormwater fee framework due (by Q3 2027)",
+      "detail": "Report to the General Issues Committee by the third quarter of 2027 on 2028 rates and fee structure.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2028-01-01",
+      "precision": "day",
+      "label": "Dedicated stormwater fee takes effect",
+      "detail": "Deferred from January 1, 2027.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was decided",
+      "id": "what-was-decided"
+    },
+    {
+      "kind": "p",
+      "text": "On September 28, 2026, Hamilton's General Issues Committee voted 11–0 to approve the recommendations in staff Report FCS26071: defer implementation of the City's dedicated Stormwater Utility Fee from January 1, 2027 to January 1, 2028, and exclude all four publicly funded district school boards in Hamilton from the fee framework and future rate modelling. The City's stormwater fee webpage now states that the City will implement the fee in 2028."
+    },
+    {
+      "kind": "p",
+      "text": "Under the framework Council approved in 2023, stormwater costs now recovered through wastewater rates and the tax levy would instead be billed as a separate charge based on the load each property places on the stormwater system. The City says wastewater customers can expect their wastewater rate to be restated, a reduction of about 20 per cent on average, when the fee starts, and that properties that do not pay for water or wastewater today will begin receiving a stormwater bill."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it was delayed again",
+      "id": "why-delayed"
+    },
+    {
+      "kind": "p",
+      "text": "Council had already moved the start from July 1, 2026 to January 1, 2027 so staff could focus on the launch of Hamilton Utilities Billing, which went live on April 13, 2026. Report FCS26071 says two changes have since altered the assumptions behind the fee. Amendments to Ontario Regulation 584/06, in force July 16, 2026, limit municipal authority to charge stormwater fees to farm and managed forest properties not directly connected to a municipal storm sewer. And staff recommend excluding school boards after reviewing section 58 of the Education Act, which the report says prohibits municipalities from imposing fees and charges on publicly funded school boards, subject to limited exceptions."
+    },
+    {
+      "kind": "facts",
+      "caption": "Estimated effect on the fee base (staff estimates from the approved 2025 model)",
+      "rows": [
+        {
+          "label": "Farm and managed forest exemption",
+          "value": "About 5,600 billable units; $1.13M a year; about +$4.00 on the single-family charge"
+        },
+        {
+          "label": "School boards excluded",
+          "value": "About 8,502 billable units; $1.70M a year; about +$5.32 on the single-family charge"
+        },
+        {
+          "label": "Combined",
+          "value": "About 14,102 billable units; $2.83M a year; about +$9.32"
+        },
+        {
+          "label": "Single-family charge",
+          "value": "About $200.75 a year could rise to about $210.07"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The report says the school board figures break down to about $1.04 million for the Hamilton-Wentworth District School Board, $0.63 million for the Hamilton-Wentworth Catholic District School Board, and smaller amounts for the two French-language boards."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "p",
+      "text": "Staff are to use one full year of Hamilton Utilities Billing data to reassess the framework and report back to the General Issues Committee by the third quarter of 2027, including the implications for 2028 stormwater rates and the fee structure. The City's fee page notes that the rate is set by Council each fall. The committee's recommendations went to Council's October 7, 2026 meeting as part of the committee's report."
+    },
+    {
+      "kind": "note",
+      "text": "The figures above are staff estimates and the report says actual impacts will be reassessed with updated modelling. Council's minutes for October 7, 2026 had not been published when this story was prepared; the 2028 start date is confirmed by the City's stormwater fee page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "FCS26071 Stormwater Utility Fee Implementation Review and Funding Framework Reassessment",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=509097",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "General Issues Committee Minutes GIC 26-013, September 28, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510411",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Stormwater Fee",
+      "url": "https://www.hamilton.ca/home-neighbourhood/home-property/home-water-services/water-rates/stormwater-fee",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

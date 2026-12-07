@@ -1,0 +1,108 @@
+{
+  "slug": "vaughan-85-105-125-bass-pro-mills-drive-official-plan-zoning-applications-five-towers-site",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Vaughan: new planning applications at 85-125 Bass Pro Mills Drive, where five towers are proposed",
+  "dek": "Official plan and zoning amendments received Nov. 26 are tied to an earlier site plan file describing five residential towers of 18 to 27 storeys beside Vaughan Mills.",
+  "summary": "New amendments filed for a five-tower site on Bass Pro Mills Drive.",
+  "tldr": [
+    "The City lists an official plan amendment and a zoning amendment for 85, 105 and 125 Bass Pro Mills Drive, both received Thursday, November 26.",
+    "A related site plan file describes five residential towers of 18 to 27 storeys above a mixed-use podium.",
+    "All are marked proposed and in progress; the record shows no meeting date or decision."
+  ],
+  "whyItMatters": "A cluster of towers is proposed on the west side of Jane Street in Ward 4, and the planning files are still open.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:28",
+  "eventDate": "2026-11-26",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "development": [
+      "85-105-and-125-bass-pro-mills-drive-l4k-5w4-op-26-010-85-105-and-125-bass-pro-mills-drive-l4k-5w4",
+      "85-105-and-125-bass-pro-mills-drive-l4k-5w4-z-26-038-85-105-and-125-bass-pro-mills-drive-l4k-5w4"
+    ]
+  },
+  "seoTitle": "85-125 Bass Pro Mills Drive: Vaughan tower applications",
+  "seoDescription": "New official plan and zoning applications at 85, 105 and 125 Bass Pro Mills Drive, tied to a site plan for five towers of 18 to 27 storeys.",
+  "status": "proposed",
+  "statusAsOf": "2026-12-02",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The new filings",
+      "id": "filings"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan's active development applications record shows two new files for 85, 105 and 125 Bass Pro Mills Drive in Ward 4, both received on Thursday, November 26, 2026: an official plan amendment and a zoning by-law amendment."
+    },
+    {
+      "kind": "facts",
+      "caption": "Files on the City record",
+      "rows": [
+        {
+          "label": "Official plan amendment",
+          "value": "OP.26.010, received November 26"
+        },
+        {
+          "label": "Zoning by-law amendment",
+          "value": "Z.26.038, received November 26"
+        },
+        {
+          "label": "Site plan",
+          "value": "DA.26.029"
+        },
+        {
+          "label": "Status",
+          "value": "Proposed (in progress)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the related site plan describes",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "The amendments are listed as related to site plan file DA.26.029. That file places the lands on the west side of Jane Street, directly south of Vaughan Mills Circle, north of Bass Pro Mills Drive and west of the future Romina Drive extension, and describes five residential towers ranging from 18 to 27 storeys above a mixed-use podium with commercial and retail uses."
+    },
+    {
+      "kind": "p",
+      "text": "The two new amendment records themselves give only the addresses. They do not say what changes to the official plan or zoning are requested, or whether the tower proposal has changed."
+    },
+    {
+      "kind": "note",
+      "text": "The records cited here give no unit count, public meeting date or construction schedule. Filing an application is not an approval."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file OP.26.010 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27OP.26.010%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description&returnGeometry=false&f=html",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-26"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file Z.26.038 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.038%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description&returnGeometry=false&f=html",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-26"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file DA.26.029 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27DA.26.029%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description&returnGeometry=false&f=html",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

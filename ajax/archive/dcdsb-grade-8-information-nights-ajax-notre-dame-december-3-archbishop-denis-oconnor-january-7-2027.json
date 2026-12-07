@@ -1,0 +1,114 @@
+{
+  "slug": "dcdsb-grade-8-information-nights-ajax-notre-dame-december-3-archbishop-denis-oconnor-january-7-2027",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Catholic Grade 8 information nights in Ajax: Notre Dame on Dec. 3, Archbishop Denis O'Connor on Jan. 7",
+  "dek": "The Durham Catholic District School Board's two Ajax secondary schools host Grade 8 parent information nights, Notre Dame Catholic Secondary School on December 3 and Archbishop Denis O'Connor Catholic High School on January 7, 2027.",
+  "summary": "Two Ajax Catholic high schools host Grade 8 information nights this winter.",
+  "tldr": [
+    "Notre Dame Catholic Secondary School, 1375 Harwood Avenue North: Thursday, December 3, 2026, 6:30 to 8 p.m.",
+    "Archbishop Denis O'Connor Catholic High School, 80 Mandrake Street: Thursday, January 7, 2027, 6 to 8 p.m.",
+    "The Board says every one of its secondary schools hosts a night, and the last is January 20, 2027."
+  ],
+  "whyItMatters": "Families of Grade 8 students who are choosing a high school can meet staff, see the building and ask questions before applications and course selection.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:45",
+  "author": "AjaxIQ Newsroom",
+  "topic": "schools",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "records": {
+    "schools": [
+      "notre-dame-catholic-secondary-school",
+      "archbishop-denis-o-connor-catholic-high-school"
+    ]
+  },
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The two Ajax nights",
+      "id": "ajax"
+    },
+    {
+      "kind": "p",
+      "text": "The Durham Catholic District School Board (DCDSB) says all of its secondary schools will host Grade 8 Parent Information Nights to help families prepare for the move to high school. According to the Board, the nights are a chance to meet school administrators and staff, learn about academic and extracurricular programs, explore the school facilities and have questions answered."
+    },
+    {
+      "kind": "facts",
+      "caption": "DCDSB secondary schools in Ajax",
+      "rows": [
+        {
+          "label": "Notre Dame Catholic Secondary School",
+          "value": "Thursday, December 3, 2026, 6:30 to 8 p.m., 1375 Harwood Avenue North, Ajax"
+        },
+        {
+          "label": "Archbishop Denis O'Connor Catholic High School",
+          "value": "Thursday, January 7, 2027, 6 to 8 p.m., 80 Mandrake Street, Ajax"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The rest of the Board's schedule",
+      "id": "rest"
+    },
+    {
+      "kind": "p",
+      "text": "The Board's notice, published November 16, lists the other nights. Two have already taken place: Monsignor Paul Dwyer Catholic High School in Oshawa on November 26 and All Saints Catholic Secondary School in Whitby on December 2. Still ahead are:"
+    },
+    {
+      "kind": "facts",
+      "caption": "Other DCDSB Grade 8 nights still ahead",
+      "rows": [
+        {
+          "label": "Father Leo J. Austin Catholic Secondary School",
+          "value": "Thursday, December 3, 2026, 6 to 8 p.m., 1020 Dryden Boulevard, Whitby"
+        },
+        {
+          "label": "St. Mary Catholic Secondary School",
+          "value": "Tuesday, January 12, 2027, 6:30 to 8 p.m., 1918 Whites Road, Pickering"
+        },
+        {
+          "label": "Monsignor John Pereyma Catholic Secondary School",
+          "value": "Wednesday, January 20, 2027, 5:30 to 9 p.m., 316 Conant Street, Oshawa"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The Board's notice does not say whether registration is needed. Contact the school to ask. Which school a student attends depends on the Board's own admission and boundary rules, which this story does not cover."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Catholic District School Board",
+      "title": "Grade 8 Parent Information Night at DCDSB Secondary Schools",
+      "url": "https://www.dcdsb.ca/news/posts/grade-8-parent-information-night-at-dcdsb-secondary-schools/",
+      "published": "2026-11-16",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "seoTitle": "Ajax Catholic Grade 8 information nights: dates",
+  "seoDescription": "Durham Catholic Grade 8 information nights: Notre Dame in Ajax on Dec. 3, Archbishop Denis O'Connor in Ajax on Jan. 7, 2027, and other schools' dates.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Grade 8 parent information night, Notre Dame Catholic Secondary School",
+      "detail": "1375 Harwood Avenue North, Ajax, 6:30 to 8 p.m.",
+      "kind": "milestone",
+      "time": "18:30"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Grade 8 parent information night, Archbishop Denis O'Connor Catholic High School",
+      "detail": "80 Mandrake Street, Ajax, 6 to 8 p.m.",
+      "kind": "milestone",
+      "time": "18:00"
+    }
+  ]
+}

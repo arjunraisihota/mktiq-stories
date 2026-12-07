@@ -1,0 +1,113 @@
+{
+  "slug": "barrie-bradford-street-closed-simcoe-street-vespra-street-until-december-23-detour",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-28"
+  },
+  "headline": "Bradford Street closed between Simcoe Street and Vespra Street until December 23 for Bell Canada work; local access kept",
+  "dek": "Bradford Street in downtown Barrie is fully closed between Simcoe Street and Vespra Street from November 23 until 5 p.m. on December 23, 2026, for work by Avertex Utility Solutions on behalf of Bell Canada and the City. Through traffic follows a signed detour.",
+  "summary": "Downtown Bradford Street is closed from Simcoe to Vespra until Dec. 23; detour via Victoria Street and Lakeshore Drive.",
+  "tldr": [
+    "Bradford Street is fully closed between Simcoe Street and Vespra Street from 6 a.m. on November 23 until 5 p.m. on December 23, 2026, according to the City of Barrie.",
+    "Local traffic keeps access; other traffic, including emergency vehicles, follows a detour via Victoria Street, Lakeshore Drive, Toronto Street and Simcoe Street.",
+    "The work is by Avertex Utility Solutions on behalf of Bell Canada and the City, and the City says timelines may change with weather."
+  ],
+  "whyItMatters": "Drivers who use Bradford Street downtown between Simcoe Street and Vespra Street have to follow the signed detour until December 23 unless they are local traffic.",
+  "publishedAt": "2026-11-28",
+  "eventDate": "2026-11-23",
+  "author": "BarrieIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "downtown"
+  ],
+  "seoTitle": "Barrie Bradford Street closed until Dec. 23: detour",
+  "seoDescription": "Bradford Street in Barrie is closed between Simcoe Street and Vespra Street until December 23, 2026, for Bell Canada work. Local access is kept; detour via Victoria Street.",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Bradford Street closure between Simcoe and Vespra streets scheduled to end",
+      "detail": "The City says the work will be completed by 5 p.m., subject to weather and site conditions.",
+      "kind": "milestone",
+      "time": "17:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "closed"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie's road-closure record shows a full closure of Bradford Street from Simcoe Street to Vespra Street, in both directions. The closure took effect on November 23, 2026, from 6 a.m., and the City says the work will be completed by December 23, 2026, at 5 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The work is being carried out by Avertex Utility Solutions on behalf of Bell Canada and the City of Barrie. The City's record does not describe what the work involves. Access for local traffic is maintained throughout, so residents and businesses on the closed block can still be reached."
+    },
+    {
+      "kind": "section",
+      "heading": "Detour",
+      "id": "detour"
+    },
+    {
+      "kind": "p",
+      "text": "Through traffic, including emergency vehicles, follows the designated detour, which the City lists as Bradford Street to Victoria Street, Lakeshore Drive (continuing onto Toronto Street), Simcoe Street and back to Bradford Street. Detour signs are posted, and the City asks motorists to expect delays."
+    },
+    {
+      "kind": "facts",
+      "caption": "Bradford Street closure, as recorded by the City of Barrie",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Bradford Street, Simcoe Street to Vespra Street (both directions)"
+        },
+        {
+          "label": "Starts",
+          "value": "November 23, 2026, 6 a.m."
+        },
+        {
+          "label": "Scheduled end",
+          "value": "December 23, 2026, 5 p.m."
+        },
+        {
+          "label": "Local access",
+          "value": "Maintained"
+        },
+        {
+          "label": "Detour",
+          "value": "Victoria Street, Lakeshore Drive and Toronto Street, Simcoe Street"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Related development nearby",
+      "id": "development"
+    },
+    {
+      "kind": "p",
+      "text": "The City's closure record links to its page for 125 Dunlop Street West and 40 Bradford Street, a Ward 2 site where Barrie Stadium Group Inc. has a site plan control application (file D11-019-2026) listed as proposed and under review, with the City as of August 20, 2026. The closure record itself names Bell Canada and the City as the parties the work is for."
+    },
+    {
+      "kind": "note",
+      "text": "The City says all timelines are subject to change based on weather conditions and unforeseen circumstances encountered during construction."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Road closures (City of Barrie public map layer), incident 237650: Bradford St",
+      "url": "https://gispublic.barrie.ca/arcgis/rest/services/Public/RoadClosures_WA_Dynamic/MapServer/3/query?where=INCIDENT_ID%3D%27237650%27&outFields=*&f=json",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "125 Dunlop Street West & 40 Bradford Street",
+      "url": "https://www.barrie.ca/planning-building-infrastructure/development/proposed-developments/125-dunlop-street-west-40-bradford-street",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

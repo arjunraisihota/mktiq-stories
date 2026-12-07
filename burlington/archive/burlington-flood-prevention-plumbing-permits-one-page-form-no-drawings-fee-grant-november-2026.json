@@ -1,0 +1,126 @@
+{
+  "slug": "burlington-flood-prevention-plumbing-permits-one-page-form-no-drawings-fee-grant-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-28"
+  },
+  "headline": "Burlington drops the drawings requirement for backwater valve and sump pump permits; permit fees stay waived",
+  "dek": "Homeowners and contractors applying for flood-prevention plumbing permits in Burlington now fill out a one-page form instead of submitting drawings, the City says. Its fee grant still covers the building permit fee for eligible work.",
+  "summary": "A one-page form replaces drawings for Burlington backwater valve, sump pump and sewer-line permits.",
+  "tldr": [
+    "A one-page supplemental form replaces drawings for permits to install a backwater valve or sump pump, or to repair or replace a sanitary sewer line when a backwater valve is also installed.",
+    "The City's Plumbing Permit Fee Grant Program still covers the building permit fee for that work; the City says $644,000 in fees have been waived since the 2014 flood.",
+    "The City's release says the change starts November 27; its flood-prevention page says the new form is effective November 30, 2026."
+  ],
+  "whyItMatters": "Burlington homeowners who want to protect a basement from sewer backups can now get the permit with less paperwork and, for eligible work, without paying the permit fee.",
+  "publishedAt": "2026-11-28",
+  "eventDate": "2026-11-27",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington flood-prevention permits: no drawings needed",
+  "seoDescription": "Burlington now accepts a one-page form instead of drawings for backwater valve, sump pump and sewer-line permits, and still waives the permit fee for eligible work.",
+  "relatedStories": [
+    "burlington-basement-flooding-outreach-halton-region-2027"
+  ],
+  "keyDates": [
+    {
+      "date": "2026-11-30",
+      "precision": "day",
+      "label": "One-page form takes effect, per the City's flood-prevention page",
+      "detail": "The City's November 27 release says the simpler process starts that day; the program page gives November 30, 2026.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington said on November 27 that homeowners and contractors applying for permits for eligible flood-prevention plumbing work will have a simpler application process. A new one-page supplemental form replaces the requirement to submit drawings. The City said the change comes as Burlington continues to experience significant rainfall events."
+    },
+    {
+      "kind": "p",
+      "text": "It matters for any homeowner thinking about protecting a basement before the next heavy storm: the work most often recommended against sewer backups, a backwater valve or a sump pump, needs a building permit, and the drawings were part of the paperwork. The City said it coordinated with the other Halton municipalities to align application requirements, so the process is meant to be the same across the region."
+    },
+    {
+      "kind": "facts",
+      "caption": "Work covered by the simpler permit process, as listed by the City",
+      "rows": [
+        {
+          "label": "Backwater valve",
+          "value": "Installation"
+        },
+        {
+          "label": "Sump pump",
+          "value": "Installation"
+        },
+        {
+          "label": "Sanitary sewer line",
+          "value": "Repair or replacement, only when a backwater valve is also installed"
+        },
+        {
+          "label": "What replaces the drawings",
+          "value": "A one-page supplemental form"
+        },
+        {
+          "label": "Permit fee",
+          "value": "Covered for eligible homeowners through the Plumbing Permit Fee Grant Program"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The permit fee grant",
+      "id": "fee-grant"
+    },
+    {
+      "kind": "p",
+      "text": "The change builds on the City's Plumbing Permit Fee Grant Program, which it has offered since the 2014 flood. According to the City's flood-prevention page, the program is available to owners of existing single-family dwellings in Burlington and covers the building permit fee for the same three types of work. The City says $644,000 in fees have been waived since 2014."
+    },
+    {
+      "kind": "p",
+      "text": "The program page says applicants may be the homeowner, a plumber or a contractor, and that a plumber or contractor may apply on the owner's behalf. Applications go to the Building Department by email using the City's Flood Prevention application package. Where applicable, devices and materials must have a current CCMC Evaluation Listing, and the City may ask for product specifications, site plans or manufacturer information."
+    },
+    {
+      "kind": "section",
+      "heading": "Other help with flood risk",
+      "id": "other-programs"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Home Flood Protection Program: the City covers up to 50 per cent of an assessment by a trained third-party assessor; subsidized in-person assessments cost $285 plus HST and virtual ones $240 plus HST, with 20 available each year, according to the City's page.",
+        "Halton Region's Enhanced Basement Flooding Prevention Subsidy Program offers subsidies for backwater valves, downspout and weeping tile disconnection, sump pumps, sewer lateral lining and repair, and exterior storm drain disconnection.",
+        "Halton Region's Household Drainage Survey is an in-home assessment for homes that meet the Region's criteria; residents can email the Region or call 311 to check eligibility."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The City's November 27 release says the simpler process starts that day; its flood-prevention page says the one-page form takes effect November 30, 2026. Neither page says how many flood-prevention permits are issued each year or how much faster the new process is."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "City expands support to help homeowners reduce the risk of basement flooding",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-expands-support-to-help-homeowners-reduce-the-risk-of-basement-flooding/",
+      "published": "2026-11-27",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Home Flood Prevention",
+      "url": "https://www.burlington.ca/floodprevention",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

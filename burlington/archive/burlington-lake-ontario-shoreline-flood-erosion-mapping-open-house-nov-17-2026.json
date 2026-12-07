@@ -1,0 +1,114 @@
+{
+  "slug": "burlington-lake-ontario-shoreline-flood-erosion-mapping-open-house-nov-17-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Draft Lake Ontario flood and erosion hazard maps go on show in Burlington on November 17",
+  "dek": "Conservation Halton and its partners are holding drop-in open houses on the next phase of the Lake Ontario Coastal Resilience Pilot Project, with draft updated flooding, erosion and dynamic beach hazard maps. Burlington's is at the Art Gallery of Burlington.",
+  "summary": "Draft shoreline flood and erosion maps at a Nov. 17 drop-in at the Art Gallery of Burlington.",
+  "tldr": [
+    "A drop-in open house runs from 2 to 4:30 p.m. on Tuesday, November 17, at the Art Gallery of Burlington, 1333 Lakeshore Rd.; a second Halton session is in Oakville that evening.",
+    "Visitors can review draft updated mapping of flooding, erosion and dynamic beach hazards for the Halton and Niagara shoreline, with climate change projections.",
+    "The study covers about 100 km of Lake Ontario shoreline from Niagara-on-the-Lake to Oakville; more engagement is planned for 2027."
+  ],
+  "whyItMatters": "Anyone who owns, lives on or uses the Burlington waterfront can see the draft hazard mapping for the shoreline and comment on how flooding and erosion risks should be managed.",
+  "publishedAt": "2026-11-05",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-basement-flooding-outreach-halton-region-2027",
+    "burloak-waterfront-park-phase-3-splash-pad-construction-2026"
+  ],
+  "seoTitle": "Draft shoreline flood maps: Burlington open house Nov. 17",
+  "seoDescription": "See draft Lake Ontario flood, erosion and dynamic beach hazard maps at a drop-in open house, Nov. 17, 2026, 2 to 4:30 p.m., Art Gallery of Burlington.",
+  "keyDates": [
+    {
+      "date": "2026-11-17",
+      "time": "14:00",
+      "precision": "day",
+      "label": "Coastal resilience open house, Art Gallery of Burlington",
+      "detail": "Drop-in, 2 to 4:30 p.m., 1333 Lakeshore Rd. RSVPs appreciated but not required.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is being shown",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Conservation Halton, with Conservation Ontario, the Niagara Peninsula Conservation Authority and the Hamilton Conservation Authority, is inviting people who live, work or spend time on the Lake Ontario shoreline to the next phase of the Lake Ontario Coastal Resilience Pilot Project. In a November 3 release, Conservation Halton said the project is moving from understanding shoreline challenges to exploring possible solutions to flooding, erosion and climate change."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Draft updated mapping of flooding, erosion and dynamic beach hazards for the Halton and Niagara areas, along with climate change projections.",
+        "Ways to manage shoreline risk, from nature-based solutions to hybrid approaches and engineered structures.",
+        "How those approaches might work in different locations, with their benefits and trade-offs."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "When and where",
+      "id": "when-and-where"
+    },
+    {
+      "kind": "facts",
+      "caption": "Halton open houses, Tuesday, November 17, 2026 (Conservation Halton)",
+      "rows": [
+        {
+          "label": "Burlington",
+          "value": "2 to 4:30 p.m., Art Gallery of Burlington, 1333 Lakeshore Rd."
+        },
+        {
+          "label": "Oakville",
+          "value": "6 to 8:30 p.m., Trafalgar Park Community Centre, 133 Rebecca St."
+        },
+        {
+          "label": "Format",
+          "value": "Drop-in; RSVPs are appreciated but not required"
+        },
+        {
+          "label": "Online",
+          "value": "An interactive online activity, and RSVPs, at lakeontariocoastal.ca"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Three more open houses follow in Hamilton on November 18 and in St. Catharines and Grimsby on November 19, five in all across the study area. The release says feedback from this phase will be weighed alongside technical findings to inform future coastal resilience, management and policy recommendations, with more community engagement in 2027. The project's end product is a Coastal Resilience Management Plan."
+    },
+    {
+      "kind": "quote",
+      "text": "It is imperative that the knowledge, opinions and expertise of those in the shoreline community be integrated into the Coastal Resilience Management Plan.",
+      "attribution": "Charles Priddle, PhD, Senior Manager, Regulations and Coastal Management Program, Conservation Halton"
+    },
+    {
+      "kind": "section",
+      "heading": "About the project",
+      "id": "about"
+    },
+    {
+      "kind": "p",
+      "text": "The pilot project covers about 100 kilometres of Lake Ontario shoreline, from Niagara-on-the-Lake to Oakville, excluding Hamilton Harbour, a stretch that takes in Burlington's Lake Ontario waterfront outside the harbour. It is funded through Natural Resources Canada's Climate-Resilient Coastal Communities program, as part of Conservation Ontario's Adapting to Coastal Hazards Across the Great Lakes initiative, and involves municipalities, Indigenous communities and other partners."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Conservation Halton",
+      "title": "Lake Ontario Communities Invited to Explore Solutions for a Changing Shoreline",
+      "url": "https://www.conservationhalton.ca/blog/lake-ontario-communities-invited-to-explore-solutions-for-a-changing-shoreline/",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

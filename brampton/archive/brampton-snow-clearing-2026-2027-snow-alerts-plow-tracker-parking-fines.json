@@ -1,0 +1,127 @@
+{
+  "slug": "brampton-snow-clearing-2026-2027-snow-alerts-plow-tracker-parking-fines",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Brampton's winter plan: new email snow alerts, local streets plowed after 5 cm, and $250 fines for cars in the way",
+  "dek": "The City of Brampton says crews are ready for the 2026 to 2027 winter. Residents can now sign up for email snow alerts, sidewalks must be cleared by 11 a.m. the day after a snowfall, and parked cars that block plows can be fined $250 to $750.",
+  "summary": "New email snow alerts, the 5 cm plowing trigger, and fines for cars that block plows.",
+  "tldr": [
+    "New this winter: residents can sign up at brampton.ca/snow for email alerts on snow clearing, parking restrictions and service levels.",
+    "Major roads are cleared first; local streets once 5 cm of snow has fallen in a single storm. The City aims for safe, passable streets within 24 hours of a snowfall ending (48 hours in a significant event).",
+    "During a declared winter weather event, on-street parking is prohibited; vehicles that interfere with snow removal can be fined $250, then $500, then $750."
+  ],
+  "whyItMatters": "The rules set when your street gets plowed, when your sidewalk must be cleared and when a car left on the road can be ticketed.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-24",
+  "author": "BramptonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton snow clearing 2026-27: alerts, plowing and fines",
+  "seoDescription": "Brampton plows local streets after 5 cm of snow, wants sidewalks cleared by 11 a.m. the next day and fines cars that block plows $250 to $750.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is new this winter",
+      "id": "whats-new"
+    },
+    {
+      "kind": "p",
+      "text": "In a news release on November 24, 2026, the City of Brampton said it is prepared for the 2026 to 2027 winter season. New this year, residents can subscribe to the City's snow alerts at brampton.ca/snow and receive updates on snow clearing operations, parking restrictions and service levels by email."
+    },
+    {
+      "kind": "p",
+      "text": "The Brampton Plow Tracker, online or in the 311 mobile app, shows snow clearing progress and road priorities and when a plow is nearby. The City says the tracker also identifies the sidewalks it maintains and lets residents submit service requests."
+    },
+    {
+      "kind": "section",
+      "heading": "When your street gets plowed",
+      "id": "when-plowed"
+    },
+    {
+      "kind": "p",
+      "text": "The City clears snow by priority: major roadways first, then local streets once they have accumulated five centimetres of snow in a single storm. Crews also clear school crossings, transit stops, City-maintained sidewalks, municipal parking lots and trails. Streets are not plowed down to the pavement, and the City says it is normal for some snow to remain after a plow has passed."
+    },
+    {
+      "kind": "p",
+      "text": "The City aims to return streets to safe, passable conditions within 24 hours after a snowfall ends, extended to 48 hours during significant weather events. Non-emergency concerns, such as a road or sidewalk not plowed or treated, can be reported through 311 from 24 hours after a snowfall ends, or 48 hours after a significant event."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the City will maintain in the 2026 to 2027 winter season, as listed by the City",
+      "rows": [
+        {
+          "label": "Roads",
+          "value": "4,467 lane kilometres"
+        },
+        {
+          "label": "Sidewalks fronting City-owned properties",
+          "value": "1,041 kilometres"
+        },
+        {
+          "label": "Transit stops",
+          "value": "2,681"
+        },
+        {
+          "label": "Recreational trails",
+          "value": "224 kilometres"
+        },
+        {
+          "label": "School crossings",
+          "value": "251"
+        },
+        {
+          "label": "City facility parking lots",
+          "value": "84"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Parking and fines",
+      "id": "parking-fines"
+    },
+    {
+      "kind": "p",
+      "text": "During a declared winter weather event, parking considerations are suspended and on-street parking is prohibited, even on a road that has already been plowed, so crews can return to remove snow left by parked vehicles. Under the City's snow and ice removal by-law, vehicles that interfere with snow removal or winter maintenance may be fined $250 for a first offence, $500 for a second and $750 for any after that."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents must do",
+      "id": "residents"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Clear snow and ice from sidewalks by 11 a.m. the day after a snowfall ends.",
+        "Keep fire hydrants on your property clear of snow.",
+        "Clear snow and ice from gas meters and from exhaust outlets for furnaces, fireplaces and other fuel-burning appliances.",
+        "Keep snow on your property or within permitted boulevard areas; do not push it onto the road.",
+        "Clear the windrow at the end of your driveway: the City says that is the property owner's responsibility."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's Snow Removal Financial Assistance Program helps eligible seniors aged 65 and older and people living with disabilities pay for snow removal on sidewalks and driveways. Eligible homeowners and renters can receive up to $300 for a non-corner lot, or $400 for a corner lot with sidewalks on two sides that the City does not clear. Details are at brampton.ca/snowgrant."
+    },
+    {
+      "kind": "note",
+      "text": "The release does not list which streets are priority routes or which sidewalks the City clears; the City points residents to the Plow Tracker for road priorities and the sidewalks it maintains."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "City of Brampton ready to tackle winter weather with snow clearing operations",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/News-Release.aspx/1755",
+      "published": "2026-11-24",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

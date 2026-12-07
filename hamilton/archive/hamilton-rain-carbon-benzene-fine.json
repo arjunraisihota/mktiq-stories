@@ -1,0 +1,112 @@
+{
+  "slug": "hamilton-rain-carbon-benzene-fine",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton coal tar plant on Strathearne Avenue fined $200,000 for failing to report a 2023 benzene leak",
+  "dek": "Rain Carbon Canada Inc., which runs a coal tar and petroleum processing facility at 725 Strathearne Avenue, was convicted under the Environmental Protection Act after provincial air monitoring detected high benzene levels in October 2023.",
+  "summary": "East Hamilton coal tar processor fined $200,000 for not reporting a 2023 benzene discharge.",
+  "tldr": [
+    "Rain Carbon Canada Inc. was fined $200,000 plus a $50,000 victim fine surcharge for failing to report a discharge.",
+    "Provincial air monitoring in October 2023 found benzene far above the ministry's one-hour benchmark coming from the 725 Strathearne Avenue site.",
+    "A temporary patch on a storage tank was found to be still leaking two days later."
+  ],
+  "whyItMatters": "The case concerns benzene released from an industrial site in east Hamilton, and the conviction is for the company not telling the Province about it as the law requires.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-10-01",
+  "author": "HamiltonIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "development": "725-strathearne-ave",
+        "label": "725 Strathearne Avenue"
+      }
+    ]
+  },
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Hamilton coal tar plant fined $200,000 over benzene leak",
+  "seoDescription": "Rain Carbon Canada, 725 Strathearne Ave, Hamilton, was fined $200,000 for not reporting a benzene discharge the Province detected in October 2023.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The conviction",
+      "id": "conviction"
+    },
+    {
+      "kind": "p",
+      "text": "Rain Carbon Canada Inc. has been convicted of one violation of the Environmental Protection Act for failing to report a discharge to the natural environment, according to a court bulletin issued by Ontario's Ministry of the Environment, Conservation and Parks on October 1, 2026. The conviction was entered on February 26, 2026, in Hamilton."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Ministry of the Environment, Conservation and Parks court bulletin (October 1, 2026)",
+      "rows": [
+        {
+          "label": "Company",
+          "value": "Rain Carbon Canada Inc."
+        },
+        {
+          "label": "Facility",
+          "value": "Coal tar and petroleum processing, 725 Strathearne Avenue, Hamilton"
+        },
+        {
+          "label": "Offence dates",
+          "value": "October 23 to October 25, 2023"
+        },
+        {
+          "label": "Fine",
+          "value": "$200,000, plus a $50,000 victim fine surcharge"
+        },
+        {
+          "label": "Time to pay",
+          "value": "30 days"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the Province found",
+      "id": "what-was-found"
+    },
+    {
+      "kind": "p",
+      "text": "The bulletin says the ministry was carrying out routine air monitoring of the facility with its Trace Atmospheric Gas Analyzer (TAGA) unit on October 23, 2023, when it detected benzene levels far above the ministry's short-term, one-hour benchmark coming from the company's facilities. Similar levels were detected twice on October 25, 2023."
+    },
+    {
+      "kind": "p",
+      "text": "The company was legally required to report the discharge to the ministry immediately but did not, the bulletin says. The ministry notified the company of the test results on October 23. The company applied a temporary patch to Tank 6 that day, but the tank was found to be still leaking until October 25."
+    },
+    {
+      "kind": "section",
+      "heading": "About the site",
+      "id": "about-the-site"
+    },
+    {
+      "kind": "p",
+      "text": "According to the bulletin, Rain Carbon Canada operates under Rain Carbon Inc., a wholly owned subsidiary of Rain Industries Ltd. The Strathearne Avenue facility receives coal tar by rail car, tanker truck and marine vessel, stores feedstock and products in above-ground tanks, and operates under Environmental Compliance Approvals issued by the ministry. The ministry's Environmental Investigations and Enforcement Branch investigated and laid the charge."
+    },
+    {
+      "kind": "note",
+      "text": "The conviction is for failing to report the discharge, not for the discharge itself. The bulletin does not give the measured benzene concentrations."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Chemical Manufacturing Facility Fined $200,000 for Environmental Protection Act Violation",
+      "url": "https://news.ontario.ca/en/court/1008079/chemical-manufacturing-facility-fined-200000-for-environmental-protection-act-violation",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-burlington-wentworth-sewage-leak-conviction",
+    "hamilton-black-particulate-fallout-july-2026-birla-carbon-public-health-assessment"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "hamilton-auditor-general-recreation-facility-rental-receivables-7-63-million-723000-write-off",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Hamilton audit: recreation facility rental receivables rose to $7.63 million; $723,000 written off",
+  "dek": "Hamilton's Auditor General says weak payment enforcement and collections let money owed for recreation facility rentals grow from about $626,000 in 2018 to $7.63 million in 2024. The City has agreed to all 17 recommendations.",
+  "summary": "Hamilton's auditor finds recreation rental receivables grew to $7.63 million, with $723,000 written off.",
+  "tldr": [
+    "Recreation's facility-rental receivables grew from approximately $626,000 in 2018 to $7.63 million in 2024, despite the City's pay-before-use rental model.",
+    "About $723,000 in uncollectible debt was written off in July 2026.",
+    "The Auditor General made 17 recommendations; the City agreed with all of them and says work is under way."
+  ],
+  "whyItMatters": "Facility rentals account for more than half of the Recreation Division's annual revenue, and the audit found the City was not consistently collecting what renters owed.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "19:38",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton recreation rental receivables audit: $7.63M",
+  "seoDescription": "Hamilton's Auditor General found recreation facility rental receivables grew to $7.63 million by 2024 and $723,000 was written off. 17 fixes urged.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the audit found",
+      "id": "what-the-audit-found"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's Office of the Auditor General has completed a value for money audit of the Recreation Division's accounts receivable, billing and collections processes, the City said in a media release on Thursday, December 3, 2026. The audit covered 2014 to 2026."
+    },
+    {
+      "kind": "p",
+      "text": "According to the release, Recreation's facility-rental receivables increased between 2018 and 2024 from approximately $626,000 to $7.63 million, even though the City rents its facilities on a pay-before-use model. In July 2026, approximately $723,000 in uncollectible debt was written off."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The audit identified weaknesses in payment enforcement, collections management, financial reporting and oversight of customer accounts.",
+        "It found that limitations in the City's former booking system, combined with inconsistent application of payment and collection procedures, reduced the City's ability to track customer balances, enforce payment requirements and manage overdue accounts.",
+        "Recreation moved from the Legend booking system to Xplor in December 2024.",
+        "The audit did not identify evidence of intentional wrongdoing; the release describes weaknesses in processes, controls and oversight that developed over time."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the Auditor General said",
+      "id": "what-the-auditor-general-said"
+    },
+    {
+      "kind": "p",
+      "text": "Auditor General Charles Brown said in the release that Recreation has improved its systems and processes in recent years, but that \"important controls governing accounts receivable, collections, payment enforcement and financial reporting were not consistently established or applied.\""
+    },
+    {
+      "kind": "section",
+      "heading": "What happens now",
+      "id": "what-happens-now"
+    },
+    {
+      "kind": "p",
+      "text": "The Office of the Auditor General made 17 recommendations to strengthen governance and financial management. The City says it agreed with all 17 and that implementation is already under way. The release says the recommendations focus on Recreation's current operating environment and are meant to help prevent similar issues in the future."
+    },
+    {
+      "kind": "note",
+      "text": "The report is numbered AUD26010. The release does not say who owed the amounts that were written off, how much of the $7.63 million has since been collected, or when the report will be discussed at a committee meeting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Office of the Auditor General completes Audit of Recreation Facility Rental Receivables",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/office-auditor-general-completes-audit-recreation-facility",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-28"
+  },
+  "slug": "halton-police-provincial-vehicle-theft-grant-2026",
+  "headline": "Halton police's $300,000 vehicle-theft grant is part of Ontario's 2026-27 auto theft grant program",
+  "dek": "Halton police scheduled an October 30 announcement of the grant, which the service says will support enforcement against organized vehicle-theft networks. A provincial backgrounder from October 16 lists the $300,000 among 22 police projects sharing $6 million.",
+  "summary": "Ontario lists Halton police's $300,000 vehicle-theft grant in its 2026-27 program; no account of the October 30 event yet.",
+  "tldr": [
+    "Halton police invited media to an October 30 announcement of a $300,000 grant through the Government of Ontario's Preventing Auto Thefts Grant Program.",
+    "The service says the money will help support continued enforcement targeting organized criminal networks involved in vehicle theft.",
+    "Update, November 1: Ontario's October 16 backgrounder lists Halton police at $300,000 in its 2026-27 Preventing Auto Theft Grant Program, $6 million for 22 police projects."
+  ],
+  "whyItMatters": "Halton police serve Oakville, and the service says the grant will support its continued enforcement against organized vehicle-theft networks across the region.",
+  "publishedAt": "2026-10-28",
+  "updatedAt": "2026-11-01",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton police $300,000 vehicle theft grant, 2026-27",
+  "seoDescription": "Ontario lists $300,000 for Halton police in its 2026-27 Preventing Auto Theft Grant Program, $6 million for 22 police projects. What is and is not known.",
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "time": "11:00",
+      "label": "Scheduled announcement of the provincial vehicle-theft grant at Halton police headquarters",
+      "event": "hrps-vehicle-theft-grant-announcement-2026",
+      "detail": "Media announcement at 2485 North Service Road West, Oakville, with remarks from Deputy Chief Jeff Hill and the MPPs attending.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Update, November 1: As of the morning of November 1, neither the Halton Regional Police Service's news releases nor the Ontario Newsroom had published an account of the October 30 announcement, so OakvilleIQ cannot say what was said there or confirm that it went ahead as planned. The grant itself appears in an earlier provincial document. An October 16 backgrounder from Ontario's Ministry of the Solicitor General, \"Ontario Investing to Combat Auto Theft\", says the province is investing an additional $6 million through the 2026-27 Preventing Auto Theft Grant Program for 22 police projects, bringing its total investment in the program to $24 million since 2023. Its list of recipients includes the Halton Regional Police Service at $300,000."
+    },
+    {
+      "kind": "p",
+      "text": "The sources spell the program's name differently: the police invitation says Preventing Auto Thefts Grant Program, the October 16 backgrounder says Preventing Auto Theft Grant Program, and the province's September 28 release on the same $6 million round says Preventing Auto Thefts (PAT) Grant Program. That release says Peel Regional Police's $300,000 strengthens its Commercial Auto Crime Bureau; neither provincial document says what Halton's grant will pay for."
+    },
+    {
+      "kind": "section",
+      "heading": "What is being announced",
+      "id": "announcement"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Regional Police Service has invited media to an announcement highlighting provincial funding for its work against vehicle theft in Halton Region, on Friday, October 30, 2026 at 11 a.m. at its headquarters, 2485 North Service Road West in Oakville. According to the service's October 28 invitation, the $300,000 grant is provided through the Government of Ontario's Preventing Auto Thefts Grant Program and will help support continued enforcement efforts targeting organized criminal networks involved in vehicle theft."
+    },
+    {
+      "kind": "facts",
+      "caption": "The announcement (Halton Regional Police Service media invitation, October 28, 2026)",
+      "rows": [
+        {
+          "label": "Amount",
+          "value": "$300,000"
+        },
+        {
+          "label": "Program",
+          "value": "The Government of Ontario's Preventing Auto Thefts Grant Program"
+        },
+        {
+          "label": "Stated purpose",
+          "value": "Continued enforcement targeting organized criminal networks involved in vehicle theft"
+        },
+        {
+          "label": "When",
+          "value": "Friday, October 30, 2026, 11 a.m."
+        },
+        {
+          "label": "Where",
+          "value": "Halton Regional Police Service Headquarters, 2485 North Service Road West, Oakville"
+        },
+        {
+          "label": "Format",
+          "value": "Remarks from Deputy Chief Jeff Hill and the MPPs attending, followed by a photo opportunity"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who is listed to attend",
+      "id": "attending"
+    },
+    {
+      "kind": "p",
+      "text": "The service says Deputy Chief Jeff Hill will attend alongside local MPPs and Halton mayors to discuss the funding and ongoing efforts to prevent vehicle theft across Halton Region. Its list of confirmed attendees names MPPs Zee Hamid, Joseph Racinsky, Effie Triantafilopoulos, Stephen Crawford and Natalie Pierre, and says mayors from Halton region and Halton Police Board Chair Jeff Knoll will also attend. Knoll was declared elected Mayor of Oakville in the Town Clerk's October 27 declaration of official results."
+    },
+    {
+      "kind": "section",
+      "heading": "What the invitation does not say",
+      "id": "not-stated"
+    },
+    {
+      "kind": "p",
+      "text": "The invitation does not say over what period the grant runs or which specific costs it covers, so this story does not state either. The event is a media announcement: the invitation is addressed to members of the media, who are asked to confirm their attendance by email."
+    },
+    {
+      "kind": "note",
+      "text": "This story reports a scheduled announcement as the Halton Regional Police Service described it in its October 28, 2026 media invitation. The amount, program and purpose are the service's own statements."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Media Invite: $300,000 Grant to Support Vehicle Theft Prevention",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/media-invite-300-000-grant-to-support-vehicle-theft-prevention/",
+      "published": "2026-10-28",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Investing to Combat Auto Theft (Ministry of the Solicitor General backgrounder)",
+      "url": "https://news.ontario.ca/en/backgrounder/1008139/ontario-investing-to-combat-auto-theft",
+      "published": "2026-10-16",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Delivering Results in Fight Against Auto Theft",
+      "url": "https://news.ontario.ca/en/release/1008056/ontario-delivering-results-in-fight-against-auto-theft",
+      "published": "2026-09-28",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "News Releases",
+      "url": "https://www.haltonpolice.ca/news-releases/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Declaration of Municipal Election Results (2026 Election Declaration of Official Results)",
+      "url": "https://www.oakville.ca/getmedia/b8195118-c669-4d56-b0b3-afd7551e4a3c/2026-Election-Declaration-of-Official-Results.pdf",
+      "published": "2026-10-27",
+      "retrieved": "2026-10-28"
+    }
+  ],
+  "relatedStories": [
+    "halton-police-mid-year-2026-crime-oakville-district",
+    "halton-police-board-e-scooter-safety-priority-oakville"
+  ]
+}

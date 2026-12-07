@@ -1,0 +1,129 @@
+{
+  "slug": "hamilton-34-mistywood-drive-redevelopment-consent",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "City committee backs replacing 28 Stoney Creek social housing townhouses at 34 Mistywood Drive with a 128-unit building",
+  "dek": "A Hamilton committee voted 9–0 to consent to Stoney Creek Community Homes demolishing 28 townhouses at 34 Mistywood Drive for a six-storey, mixed-income building with 39 affordable units, subject to a tenant relocation plan.",
+  "summary": "Committee backs a 128-unit, six-storey rebuild of 28 social housing townhouses on Mistywood Drive.",
+  "tldr": [
+    "The six-storey building would have 128 units: 39 affordable and 89 market, a net gain of 100 homes on the site.",
+    "All 41 rent-geared-to-income units on the property would be kept, with 19 subsidies moving into the new building.",
+    "Before demolition, tenants must get a relocation plan with a right of first return at the same rent and at least $2,500 for moving costs."
+  ],
+  "whyItMatters": "It is a test of redeveloping older social housing to add homes while keeping existing subsidized units and protecting the tenants who live there now.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-28",
+  "author": "HamiltonIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "development": "34-mistywood-drive"
+      }
+    ]
+  },
+  "topic": "housing",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "development": [
+      "34-mistywood-drive"
+    ]
+  },
+  "status": "recommended",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "34 Mistywood Drive, Stoney Creek: 128-unit rebuild backed",
+  "seoDescription": "Hamilton committee backs demolishing 28 social housing townhouses at 34 Mistywood Drive, Stoney Creek, for a six-storey, 128-unit mixed-income building.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the committee approved",
+      "id": "what-was-approved"
+    },
+    {
+      "kind": "p",
+      "text": "On September 28, 2026, Hamilton's General Issues Committee voted 9–0 to approve staff Report HSC26058, giving the City's consent, as Service Manager under the Housing Services Act, 2011, for Stoney Creek Community Homes Inc. to demolish 28 existing townhouse units at 34 Mistywood Drive in Stoney Creek (Ward 9) and redevelop that part of the social housing site with a six-storey, 128-unit mixed-income building."
+    },
+    {
+      "kind": "facts",
+      "caption": "The redevelopment as described in Report HSC26058",
+      "rows": [
+        {
+          "label": "Demolished",
+          "value": "28 townhouses in four blocks (16 two-bedroom, 12 three-bedroom)"
+        },
+        {
+          "label": "New building",
+          "value": "Six storeys, 128 units"
+        },
+        {
+          "label": "Affordability",
+          "value": "39 affordable units, 89 market units (about 30% / 70%)"
+        },
+        {
+          "label": "Unit mix",
+          "value": "34 one-bedroom, 71 two-bedroom, 23 three-bedroom; nine barrier-free"
+        },
+        {
+          "label": "Net new homes on site",
+          "value": "100"
+        },
+        {
+          "label": "Estimated project cost",
+          "value": "About $73 million"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Rent-geared-to-income units and tenants",
+      "id": "tenants"
+    },
+    {
+      "kind": "p",
+      "text": "The City funds rent-geared-to-income (RGI) subsidies for 41 units at 34 Mistywood Drive, 19 of them in the townhouse blocks proposed for demolition. When the new building is complete, those 19 subsidies would transfer to it, so that all 41 RGI units on the property are maintained. The report says the transfer does not create new subsidy commitments for the City."
+    },
+    {
+      "kind": "p",
+      "text": "Before any demolition, the housing provider must have a tenant relocation plan approved by the General Manager of Healthy and Safe Communities. The report says it must, at a minimum, give affected tenants the right of first return at the same rent level, at least $2,500 in compensation for moving expenses (more where tenants have special needs), applicable gap payments, a communication strategy, and an offer of a replacement unit with the same number of bedrooms and a comparable size."
+    },
+    {
+      "kind": "section",
+      "heading": "Financing and approvals still needed",
+      "id": "conditions"
+    },
+    {
+      "kind": "p",
+      "text": "The consent is conditional on the relocation plan, on obtaining all approvals required under the Planning Act, the City's Rental Housing Protection By-law and the Zoning By-law, and on securing financing. The report says the provider intends to seek funding and financing through Canada Mortgage and Housing Corporation and Build Canada Homes as well as provincial and municipal sources, and that its pro forma assumes the City's affordable housing development charge exemptions. The consent states that it does not fetter Council's discretion on any Planning Act application for the site."
+    },
+    {
+      "kind": "p",
+      "text": "Stoney Creek Community Homes, a community housing provider founded in 1983, owns five properties in upper and lower Stoney Creek with 369 units, according to the report. It has applied under the Rental Housing Protection By-law and consulted current tenants, the report says."
+    },
+    {
+      "kind": "note",
+      "text": "This story reports the committee decision recorded in its minutes. The committee's report went to Council on October 7, 2026; Council's minutes for that meeting had not been published when this story was prepared."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "HSC26058 Service Manager Consent for Stoney Creek Community Homes Inc. Redevelopment of 34 Mistywood Drive",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=509085",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "General Issues Committee Minutes GIC 26-013, September 28, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510411",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "trafalgar-road-opa-340-mixed-use",
+  "headline": "Oakville adopts OPA 340, opening three Trafalgar Road sites to mixed-use housing",
+  "dek": "Council has adopted Official Plan Amendment 340 for 4233, 4040 and 4180 Trafalgar Road, permitting residential uses and high- and medium-density mixed-use in the Trafalgar Urban Core Area 1.",
+  "summary": "Council adopted OPA 340, allowing mixed-use housing on three Trafalgar Road sites.",
+  "tldr": [
+    "Council adopted Official Plan Amendment 340 (By-law 2026-080) for 4233, 4040 and 4180 Trafalgar Road.",
+    "It permits residential and high- and medium-density mixed-use in the Trafalgar Urban Core Area 1.",
+    "The appeal deadline was July 6, 2026."
+  ],
+  "whyItMatters": "It opens three Trafalgar Road sites to new mixed-use housing in a priority growth corridor.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-06-15",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "developments": [
+    "4233-4040-4180-trafalgar-rd"
+  ],
+  "seoTitle": "Oakville adopts OPA 340 for Trafalgar Road",
+  "seoDescription": "Oakville adopted OPA 340 for three Trafalgar Road sites, permitting residential and medium- and high-density mixed-use in Trafalgar Urban Core Area 1.",
+  "keyDates": [
+    {
+      "date": "2026-07-06",
+      "precision": "day",
+      "label": "Deadline to appeal to the Ontario Land Tribunal",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council adopted",
+      "id": "what-council-adopted"
+    },
+    {
+      "kind": "p",
+      "text": "Council has adopted By-law 2026-080, bringing in Official Plan Amendment 340 for 4233, 4040 and 4180 Trafalgar Road — south of Highway 407, on the east and west sides of Trafalgar Road, in Ward 7. The file is OPA 1213.01 and the applicant is Infrastructure Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "What it allows",
+      "id": "what-it-allows"
+    },
+    {
+      "kind": "p",
+      "text": "The amendment permits residential uses in the Trafalgar Urban Core Area 1 and introduces high- and medium-density mixed-use permissions on the lands. The notice did not state specific building heights or unit counts."
+    },
+    {
+      "kind": "facts",
+      "caption": "The adoption",
+      "rows": [
+        {
+          "label": "Addresses",
+          "value": "4233, 4040 and 4180 Trafalgar Road (Ward 7)"
+        },
+        {
+          "label": "Applicant",
+          "value": "Infrastructure Ontario"
+        },
+        {
+          "label": "Instrument",
+          "value": "OPA 340, adopted by By-law 2026-080 (file OPA 1213.01)"
+        },
+        {
+          "label": "Appeal deadline",
+          "value": "July 6, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to appeal",
+      "id": "how-to-appeal"
+    },
+    {
+      "kind": "p",
+      "text": "Written and oral submissions were considered by Council before adoption. Appeals to the Ontario Land Tribunal were filed with the Town Clerk at 1225 Trafalgar Road with the Tribunal's fee. The planner on the file is Brandon Hassan, 905-845-6601 extension 3006."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of Official Plan Amendment for 4233, 4040 and 4180 Trafalgar Road",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-official-plan-amendment-for%C2%A04233-4040-and-4180-trafalgar-road/",
+      "published": "2026-06-15",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

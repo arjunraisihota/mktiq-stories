@@ -1,0 +1,123 @@
+{
+  "slug": "aurora-winter-2027-recreation-registration-opens-december-7-swim-lessons-december-9",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora Winter 2027 recreation registration opens Dec. 7 for residents; Learn to Swim registration is Dec. 9",
+  "dek": "Non-residents register a week later: Dec. 14 for recreation programs and Dec. 16 for swim lessons. The Town says registration starts at 6 a.m. on the first day, online and in person.",
+  "summary": "Aurora's Winter 2027 program registration dates are set for December.",
+  "tldr": [
+    "Residents can register for Winter 2027 recreation programs from Monday, December 7; non-residents from Monday, December 14.",
+    "For Learn to Swim, residents register Wednesday, December 9 and non-residents Wednesday, December 16.",
+    "Registration starts at 6 a.m. on the first day, online and in person, and the Winter 2027 Program Guide is posted on the Town's website."
+  ],
+  "whyItMatters": "Popular programs can fill, and the Town sets a separate, later day for people who live outside Aurora, so knowing your date matters.",
+  "whatsNext": "Resident registration opens at 6 a.m. on Monday, December 7.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Winter 2027 registration: Dec. 7, 9, 14 and 16 dates",
+  "seoDescription": "Aurora Winter 2027 registration: residents Dec. 7 (recreation) and Dec. 9 (Learn to Swim); non-residents Dec. 14 and 16. Starts at 6 a.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Winter 2027 recreation registration opens for residents",
+      "detail": "6 a.m., online and in person",
+      "kind": "deadline",
+      "time": "06:00"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Winter 2027 Learn to Swim registration opens for residents",
+      "detail": "6 a.m., online and in person",
+      "kind": "deadline",
+      "time": "06:00"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Winter 2027 recreation registration opens for non-residents",
+      "detail": "6 a.m., online and in person",
+      "kind": "deadline",
+      "time": "06:00"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Winter 2027 Learn to Swim registration opens for non-residents",
+      "detail": "6 a.m., online and in person",
+      "kind": "deadline",
+      "time": "06:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The registration dates",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora's Winter 2027 Program Guide is now posted on its website, and the page gives the registration dates. The Town says registration starts at 6 a.m. on the first day of registration and is available both online and in person."
+    },
+    {
+      "kind": "facts",
+      "caption": "Winter 2027 registration dates",
+      "rows": [
+        {
+          "label": "Recreation programs, residents",
+          "value": "Monday, December 7"
+        },
+        {
+          "label": "Recreation programs, non-residents",
+          "value": "Monday, December 14"
+        },
+        {
+          "label": "Learn to Swim, residents",
+          "value": "Wednesday, December 9"
+        },
+        {
+          "label": "Learn to Swim, non-residents",
+          "value": "Wednesday, December 16"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "The guide is available as an interactive file and as PDFs. In the interactive file, the Town says, you click the code number of a registered program to register online. The guide is split into sections that include aquatics, children's, preschool, youth, adult and older adult, fitness, pickleball, holiday programs, inclusion services, March Break and Springfest camps and P.A. Day and Winterfest camps."
+    },
+    {
+      "kind": "p",
+      "text": "The Town also notes that it reserves the right to cancel, amend or change programs and activities, that the guide is accurate at the time of release, and that any changes are noted in e-PLAY."
+    },
+    {
+      "kind": "section",
+      "heading": "What the page does not say",
+      "id": "unsaid"
+    },
+    {
+      "kind": "note",
+      "text": "The program guide page does not list fees or how many spaces each program has. Those details are in the guide itself and the online registration system. The Town's Customer Service line is 905-727-1375."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Program Guide (Winter 2027)",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/program-guide/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

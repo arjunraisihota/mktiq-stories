@@ -1,0 +1,140 @@
+{
+  "slug": "milton-boards-committees-applications-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Applications for Milton's boards and committees have closed",
+  "dek": "The Town of Milton's call for applicants to its Committee of Adjustment and Consent, Accessibility Advisory Committee, Public Library Board, Community Fund Advisory Committee and Property Standards Appeal Committee has closed.",
+  "summary": "The Town of Milton's call for applicants to five boards and committees has closed.",
+  "tldr": [
+    "The Town set a 4:30 p.m. October 30 deadline; Milton Public Library's own page lists October 29 for Library Board applications. Both now say applications are closed.",
+    "Appointees serve until November 14, 2030, or until successors are appointed.",
+    "Applicants must be at least 18 and live, own or rent land, work or attend school in Milton."
+  ],
+  "whyItMatters": "These bodies make or advise on decisions residents feel directly, from minor zoning variances and property standards appeals to library governance and community grants, and members are appointed for the whole next term of Council.",
+  "publishedAt": "2026-10-09",
+  "updatedAt": "2026-11-01",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton boards and committees: applications have closed",
+  "seoDescription": "Milton's call for applicants to five Town boards and committees, including the Committee of Adjustment, has closed. Appointees serve to Nov. 14, 2030.",
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "Town's application deadline for boards and committees",
+      "detail": "4:30 p.m., per the Town. Milton Public Library's page lists October 29 for Library Board applications.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Update, November 1: The deadline has passed. The Town's Boards and Committees page now says: \"Applications for citizen appointments are currently closed for this term of Council.\" The Town has said applications will be reviewed for Council's consideration in late 2026 or early 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 1: Milton Public Library, which the Town says administers Library Board applications, lists October 29, 2026, as the closing date on its own Board Recruitment page, a day before the Town's October 30 deadline. The library's page says applications are now closed and that Town of Milton Council is expected to appoint the next Library Board in December 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Which boards are recruiting",
+      "id": "boards"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton is inviting residents to serve on five local boards and committees. Applications are being accepted until 4:30 p.m. on Friday, October 30, 2026. The Town says applications will be reviewed for Council's consideration in late 2026 or early 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "Boards and committees open for applications, as described by the Town of Milton",
+      "rows": [
+        {
+          "label": "Committee of Adjustment and Consent",
+          "value": "Decides minor zoning variances, changes to legal non-conforming uses and applications to divide land under the Planning Act"
+        },
+        {
+          "label": "Milton Accessibility Advisory Committee",
+          "value": "Advises the Town on an inclusive, barrier-free community; most members must be people with disabilities"
+        },
+        {
+          "label": "Milton Public Library Board",
+          "value": "Governs the public library system under the Public Libraries Act; applications are handled by Milton Public Library"
+        },
+        {
+          "label": "Community Fund Advisory Committee",
+          "value": "Advises on the Milton Community Fund Program and helps review grant applications and awards"
+        },
+        {
+          "label": "Property Standards Appeal Committee",
+          "value": "Hears appeals of orders issued by Property Standards Officers"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Each body has its own preferred qualifications. For the Committee of Adjustment and Consent, the Town lists knowledge or experience in areas such as law, planning, architecture, government, land development, environmental planning or community advocacy. For the Library Board, it prefers experience developing strategic plans and recent service on a public library or not-for-profit board. Knowledge of Ontario's Building Code Act and municipal law are listed as assets for the Property Standards Appeal Committee, and knowledge of Milton's recreation, culture, arts or sports sectors for the Community Fund Advisory Committee."
+    },
+    {
+      "kind": "section",
+      "heading": "Who can apply",
+      "id": "eligibility"
+    },
+    {
+      "kind": "p",
+      "text": "To be eligible, an applicant must be at least 18 years old at the time of appointment and meet one of the following:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Be a resident of Milton.",
+        "Own or rent land in Milton, or be the spouse of such an owner or tenant.",
+        "Work for a business located in Milton, or attend a school in Milton."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Members appointed to these boards and committees will serve from their appointment until November 14, 2030, or until their successors are appointed."
+    },
+    {
+      "kind": "section",
+      "heading": "How to apply",
+      "id": "how-to-apply"
+    },
+    {
+      "kind": "p",
+      "text": "Applicants review the opportunities on the Town's boards and committees page (milton.ca/GetInvolved), submit a separate online application form for each board or committee they want to join, and include a current resume. Applications for the Milton Public Library Board are administered by Milton Public Library through its own board recruitment page, which the Town's opportunities page links to."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Town of Milton accepting applications for local boards and committees",
+      "url": "https://www.milton.ca/news/posts/town-of-milton-accepting-applications-for-local-boards-and-committees/",
+      "published": "2026-10-08",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Current board and committee opportunities",
+      "url": "https://www.milton.ca/your-government/boards-and-committees/current-board-and-committee-opportunities/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Boards and Committees",
+      "url": "https://www.milton.ca/your-government/boards-and-committees/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Board Recruitment",
+      "url": "https://beinspired.ca/board-recruitment/",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

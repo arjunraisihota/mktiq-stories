@@ -1,0 +1,127 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "wilkinson-pigott-farm-heritage-designation",
+  "headline": "Oakville moves to designate the 19th-century Wilkinson-Pigott Farm on Dundas West",
+  "dek": "Council has given notice it intends to designate part of the Wilkinson-Pigott Farm, at 3269 Dundas Street West near Palermo, as a heritage property — a representative remnant of 19th-century agriculture. Objections close October 13.",
+  "summary": "The Town wants heritage status for the 19th-century Wilkinson-Pigott Farm near Palermo.",
+  "tldr": [
+    "Council intends to designate part of the Wilkinson-Pigott Farm at 3269 Dundas Street West, near Palermo, as a heritage property.",
+    "The designation covers the original gabled barn, concrete silo, farmhouse foundations and the farm's landscaped setting.",
+    "Objections close October 13, 2026."
+  ],
+  "whyItMatters": "It is a rare surviving remnant of 19th-century farming in a fast-developing part of Oakville, and the objection deadline is only days away.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-09-10",
+  "updatedAt": "2026-12-03",
+  "updatedTime": "07:28",
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "time": "07:28",
+      "text": "By-law 2026-149, a by-law to designate the Wilkinson-Pigott Farm on a portion of 3269 Dundas Street West as a property of cultural heritage value or interest, is listed for passing on the agenda of the Planning and Development Council meeting on Monday, December 7, 2026. The meeting is scheduled for 6:30 p.m. in the Council Chamber at Town Hall."
+    }
+  ],
+  "whatsNext": "Planning and Development Council is scheduled to consider passing designation By-law 2026-149 on Monday, December 7, 2026.",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "palermo"
+  ],
+  "seoTitle": "Oakville to designate Wilkinson-Pigott Farm",
+  "seoDescription": "Oakville intends to designate part of the Wilkinson-Pigott Farm at 3269 Dundas Street West, near Palermo, under the Ontario Heritage Act. Object by Oct 13.",
+  "keyDates": [
+    {
+      "date": "2026-09-08",
+      "precision": "day",
+      "label": "Council directs the designation notice",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-13",
+      "precision": "day",
+      "label": "Deadline to object to the designation",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Council considers the designation by-law (By-law 2026-149)",
+      "calendarLabel": "Council considers the Wilkinson-Pigott Farm heritage designation by-law",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council proposes",
+      "id": "what-council-proposes"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has published a notice of its intention to designate a portion of 3269 Dundas Street West — the Wilkinson-Pigott Farm — as a property of cultural heritage value under Section 29 of the Ontario Heritage Act. The notice was published on September 10, 2026, following Council's consideration on September 8."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it's considered heritage",
+      "id": "why-heritage"
+    },
+    {
+      "kind": "p",
+      "text": "The Town cites the property's design value as a 19th-century farm complex, its historical association with the Wilkinson and Pigott families, and its contextual value as a representative remnant of 19th-century agricultural development near the Palermo settlement and Fourteen Mile Creek."
+    },
+    {
+      "kind": "facts",
+      "caption": "Heritage attributes the Town lists",
+      "rows": [
+        {
+          "label": "Barn and silo",
+          "value": "Original gabled barn and concrete silo"
+        },
+        {
+          "label": "Farmhouse footprints",
+          "value": "Foundations of the original and 1947 farmhouses"
+        },
+        {
+          "label": "Grounds",
+          "value": "Summerhouse structure, landscaped and treed setting"
+        },
+        {
+          "label": "Recreation",
+          "value": "Pool area and shuffleboard court outline"
+        },
+        {
+          "label": "Layout",
+          "value": "Farm road circulation pattern"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to object, and by when",
+      "id": "how-to-object"
+    },
+    {
+      "kind": "p",
+      "text": "The designation covers Parts 1 through 10 on Registered Plan 20R-23176 (PIN 24927-0212). Objections must be filed in writing by October 13, 2026, with the Town Clerk — townclerk@oakville.ca or 1225 Trafalgar Road, Oakville, Ontario L6H 0H3 — with reasons and relevant facts. Questions can go to Heritage Planner Kristen McLaughlin at 905-845-6601, extension 3908."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of intention to designate Wilkinson-Pigott Farm, 3269 Dundas Street West",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-heritage-notices-archive/notice-of-intention-to-designate-wilkinson-pigott-farm-3269-dundas-street-west/",
+      "published": "2026-09-10",
+      "retrieved": "2026-10-02"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council agenda, December 7, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=7318ddb6-a5dc-4922-a419-070308ea7822&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

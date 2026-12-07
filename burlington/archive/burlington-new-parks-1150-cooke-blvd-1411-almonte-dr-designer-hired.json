@@ -1,0 +1,111 @@
+{
+  "slug": "burlington-new-parks-1150-cooke-blvd-1411-almonte-dr-designer-hired",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Burlington hires a designer for two new neighbourhood parks, on Cooke Boulevard and Almonte Drive",
+  "dek": "The City has awarded the design contract for future parks at 1150 Cooke Blvd. and 1411 Almonte Dr. to landscape architects Baker Turner Inc. Two design concepts for each park are to go to residents for feedback early in 2027.",
+  "summary": "Designer hired for new parks at 1150 Cooke Blvd. and 1411 Almonte Dr.; concepts early 2027.",
+  "tldr": [
+    "The City has awarded the design contract for both future parks to Baker Turner Inc., a landscape architecture firm.",
+    "Two design concepts per park, online voting and an in-person information session are planned for the first quarter of 2027.",
+    "The Cooke Boulevard park is 0.70 acres and the Almonte Drive park 0.764 acres; both park blocks came out of development applications for the surrounding sites."
+  ],
+  "whyItMatters": "Residents near Waterdown Road and the QEW, and near Brant Street and Upper Middle Road, will be asked early next year to choose between designs for parks being created in their neighbourhoods.",
+  "publishedAt": "2026-11-05",
+  "eventDate": "2026-11-03",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-fall-2026-park-playgrounds-ireland-bridge"
+  ],
+  "seoTitle": "New parks on Cooke Blvd. and Almonte Dr.: designer hired",
+  "seoDescription": "Burlington hired Baker Turner Inc. to design new parks at 1150 Cooke Blvd. and 1411 Almonte Dr. Two concepts per park go to residents in early 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Park concepts for 1150 Cooke Blvd. and 1411 Almonte Dr. go to residents (first quarter of 2027)",
+      "detail": "Two concepts per park, online voting and feedback, an in-person information session and consultation with the Burlington Accessibility Advisory Committee.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The contract",
+      "id": "the-contract"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington has awarded the design contract for two future city parks to Baker Turner Inc., a landscape architecture firm, according to updates posted on November 3 to the City's project pages for 1150 Cooke Blvd. and 1411 Almonte Dr. The next step for each, the City says, is two distinct design concepts, which residents and community groups will be invited to comment on early in 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "The two park blocks, from the City's project pages",
+      "rows": [
+        {
+          "label": "1150 Cooke Blvd.",
+          "value": "0.70 acres (0.28 hectares), Waterdown Road and QEW area, on the western edge of a former Adi Developments site being built as a mixed-use, master-planned community"
+        },
+        {
+          "label": "1411 Almonte Dr.",
+          "value": "0.764 acres (0.309 hectares), Brant Street and Upper Middle Road area, the central park block of a residential community National Homes built on land formerly owned by the Catholic Church"
+        },
+        {
+          "label": "Designer",
+          "value": "Baker Turner Inc."
+        },
+        {
+          "label": "City contact",
+          "value": "Kyle Poole, Parks Planner"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Both park blocks came out of the development applications for the surrounding sites, the City says. The first round of engagement, a survey and pop-up events, has finished for both parks, and the City has posted a \"What We Heard\" report for each on its project page."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Two park concepts for each site, to be completed in the first quarter of 2027.",
+        "Online voting and feedback on the preferred concept.",
+        "An in-person public information session.",
+        "Consultation with the Burlington Accessibility Advisory Committee."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The project pages list a question on why the City is asking residents to help choose a park name, so naming is expected to be part of the engagement. Neither page gives a construction start or opening date. Updates are posted at getinvolvedburlington.ca/1150cooke and getinvolvedburlington.ca/1411almonte."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "1150 Cooke Park Construction | Get Involved Burlington",
+      "url": "https://www.getinvolvedburlington.ca/1150cooke",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "1411 Almonte Park Construction | Get Involved Burlington",
+      "url": "https://www.getinvolvedburlington.ca/1411almonte",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

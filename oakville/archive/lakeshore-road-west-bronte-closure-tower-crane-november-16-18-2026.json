@@ -1,0 +1,122 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-05"
+  },
+  "slug": "lakeshore-road-west-bronte-closure-tower-crane-november-16-18-2026",
+  "headline": "Lakeshore Road West closes in Bronte from November 16 to 18 so a tower crane can come down; Route 14 and 14A are detoured",
+  "dek": "The Town is closing Lakeshore Road West between East Street and Solingate Drive from Monday, November 16 to Wednesday, November 18 to dismantle a tower crane. There is no local access, and Route 14 and 14A buses skip their Lakeshore Road West stops.",
+  "summary": "Lakeshore Road West closes East Street to Solingate Drive, November 16 to 18, for a crane removal.",
+  "tldr": [
+    "Lakeshore Road West is closed between East Street and Solingate Drive from Monday, November 16 to Wednesday, November 18, 2026, to dismantle a tower crane.",
+    "Local access will not be maintained; the Town's detour is Bronte Road, Rebecca Street and Third Line.",
+    "Oakville Transit says Route 14 and 14A buses will not serve stops along Lakeshore Road West during the closure."
+  ],
+  "whyItMatters": "Lakeshore Road West is the main road through Bronte, and with no local access for three days, drivers, deliveries and bus riders on the closed stretch need another way in or out.",
+  "publishedAt": "2026-11-05",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "bronte"
+  ],
+  "seoTitle": "Lakeshore Rd W closed in Bronte Nov. 16 to 18, 2026",
+  "seoDescription": "Lakeshore Road West closes East St to Solingate Dr, Nov. 16 to 18, 2026, for a tower crane removal. No local access; Route 14 and 14A detour.",
+  "keyDates": [
+    {
+      "date": "2026-11-16",
+      "precision": "day",
+      "label": "Lakeshore Road West closes between East Street and Solingate Drive",
+      "event": "lakeshore-road-west-bronte-crane-closure-2026",
+      "detail": "Until Wednesday, November 18, for the dismantling of a tower crane. No local access; Route 14 and 14A on detour.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The closure",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says Lakeshore Road West between East Street and Solingate Drive will be closed from Monday, November 16 until Wednesday, November 18, 2026 for the dismantling of a tower crane. Its November 3 notice says local access will not be maintained within the closure limits, so residents and businesses on the closed stretch should not expect to drive to their doors."
+    },
+    {
+      "kind": "facts",
+      "caption": "Lakeshore Road West closure, November 16 to 18, 2026",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Lakeshore Road West, from East Street to Solingate Drive"
+        },
+        {
+          "label": "When",
+          "value": "Monday, November 16 to Wednesday, November 18, 2026"
+        },
+        {
+          "label": "Why",
+          "value": "Dismantling a tower crane"
+        },
+        {
+          "label": "Local access",
+          "value": "Not maintained within the closure limits"
+        },
+        {
+          "label": "Detour",
+          "value": "Bronte Road, Rebecca Street and Third Line"
+        },
+        {
+          "label": "Questions",
+          "value": "Town of Oakville, 905-845-6601, ext. 3844"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Buses",
+      "id": "buses"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit says Route 14 and 14A, Lakeshore West, will be on detour for the same three days, and its buses will not serve the stops along Lakeshore Road West while the road is closed. Its November 5 service update includes a detour map. Riders who usually board on that stretch should check the map for the nearest stop that is still served."
+    },
+    {
+      "kind": "section",
+      "heading": "What the notices do not say",
+      "id": "not-said"
+    },
+    {
+      "kind": "p",
+      "text": "Neither the Town's notice nor Oakville Transit's names the construction site the crane belongs to, and neither gives daily start and end times, so plan for the road to be closed through all three days. The Town's notice gives Wednesday, November 18 as the last day of the closure."
+    },
+    {
+      "kind": "note",
+      "text": "Streets, dates and the detour are from the Town of Oakville's November 3, 2026 service notice; transit details are from Oakville Transit's November 5 update. Both were read November 5, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Lakeshore Road West between East Street and Solingate Drive from November 16-18, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-lakeshore-road-west-between-east-street-and-solingate-drive-starting-november-16/",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Oakville Transit",
+      "title": "Route 14 and 14A detour, November 16-18, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/route-14-and-14a-detour-november-16-18-2026/",
+      "published": "2026-11-05",
+      "retrieved": "2026-11-05"
+    }
+  ],
+  "relatedStories": [
+    "oakville-transit-november-1-2026-schedule-updates",
+    "oakville-transit-october-2026-detours-delays",
+    "oakville-remembrance-day-2026-ceremonies"
+  ]
+}

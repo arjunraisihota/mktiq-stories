@@ -1,0 +1,103 @@
+{
+  "slug": "newmarket-2027-user-fees-and-charges-committee-december-7-council-december-14-effective-january-1",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Newmarket 2027 user fees and charges go to Committee on Dec. 7 and Council on Dec. 14, effective Jan. 1",
+  "dek": "The Town says it intends to adjust fees across recreation, building, licensing, planning, water, wastewater and stormwater, and the agenda says the water, wastewater and stormwater increases are within delegated authority.",
+  "summary": "Proposed 2027 Town fee changes go to Committee Dec. 7 and Council Dec. 14, to take effect Jan. 1.",
+  "tldr": [
+    "The Town has given notice that it intends to adjust its 2027 fees and charges, and the changes are intended to take effect on January 1, 2027.",
+    "The Committee of the Whole considers the fee schedules on Monday, December 7; the Town's notice says the proposed adjustments go on the Council agenda on December 14 at 1 p.m.",
+    "The agenda recommends approving 13 schedules, from recreation and culture to water, wastewater and stormwater rates."
+  ],
+  "whyItMatters": "Fees for things like recreation programs, permits, licences and water service are set each year, and the 2027 schedules are being decided in the next two weeks.",
+  "whatsNext": "The Town's notice says the proposed adjustments are on the Council agenda on December 14, 2026, at 1 p.m., and are intended to take effect on January 1, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:39",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket 2027 fees and charges: Dec. 7 and Dec. 14 votes",
+  "seoDescription": "Newmarket's 2027 user fees and charges go to Committee on Dec. 7 and Council on Dec. 14, to take effect Jan. 1, 2027. What the notice and agenda say.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Committee of the Whole: 2027 user fees and charges",
+      "detail": "Consent item 7.3, 1 p.m., streamed live",
+      "kind": "meeting",
+      "time": "13:00"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Council agenda: proposed 2027 fee adjustments",
+      "detail": "1 p.m., streamed live at newmarket.ca/meetings, per the Town's notice",
+      "kind": "meeting",
+      "time": "13:00"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "2027 fee adjustments intended to take effect",
+      "detail": "Subject to applicable requirements, per the Town's notice",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The notice",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "On November 20 the Town of Newmarket published a Notice of Intention to Change User Fees and Charges for 2027. It says the Town intends to adjust fees in Building Services, Licensing, Planning, Engineering, Public Works, Recreation and Culture, Financial Services, Information Technology, Procurement, Legal, Parks, Fire Services, Water and Wastewater and Stormwater, along with all general fees and charges."
+    },
+    {
+      "kind": "p",
+      "text": "The notice says the proposed adjustments will be on the Council agenda on December 14, 2026, at 1 p.m., in line with the Treasurer's delegated authority and approved financial plans, and that the updated fees are intended to take effect on January 1, 2027, subject to applicable requirements."
+    },
+    {
+      "kind": "section",
+      "heading": "What is on the December 7 agenda",
+      "id": "agenda"
+    },
+    {
+      "kind": "p",
+      "text": "The Committee of the Whole agenda for Monday, December 7 carries the 2027 User Fees and Charges as a consent item, with 13 schedules attached: A (Recreation and Culture Services), B (Corporate Services), C (Public Works), D (Engineering Services), E (Legislative Services general fees), F (Fire Services user fees), G (all departments' general fees), H (Legislative Services licensing fees), I (Building permit fees), J (Planning Act processing fees and charges), K (Water and wastewater rates), L (Stormwater rates) and M (Parks fees and charges)."
+    },
+    {
+      "kind": "p",
+      "text": "Staff recommend that schedules A to J and M be approved and adopted by by-law. For schedules K and L, the agenda says the fees are increasing within the delegated authority, and recommends they also be approved and adopted by by-law. It recommends that the adjustments take effect on January 1, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "What is not in the agenda text",
+      "id": "gaps"
+    },
+    {
+      "kind": "p",
+      "text": "The agenda lists the schedules but not the new amounts, so it does not say how much any individual fee or the water and stormwater rates would change. The schedules are attached to the item. The Town's contact for questions is info@newmarket.ca or 905-895-5193."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Notice of Intention to Change User Fees and Charges (2027)",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-11-20-notice-intention-change-user-fees-charges-2027",
+      "published": "2026-11-20",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Committee of the Whole - Electronic - December 07, 2026 (agenda)",
+      "url": "https://pub-newmarket.escribemeetings.com/Meeting.aspx?Id=1ec7655a-2303-4627-9e33-ce58a19887d2&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

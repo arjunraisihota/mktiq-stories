@@ -1,0 +1,125 @@
+{
+  "slug": "hamilton-mcquesten-park-bridge-ea-review",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Hamilton completes study for a walking and cycling bridge over the Linc at McQuesten Park; public review closed October 23",
+  "dek": "Hamilton has finished the environmental assessment for a new accessible pedestrian and cycling bridge on the east side of the Lincoln Alexander Parkway. The 30-day public review of the study report ended October 23, 2026.",
+  "summary": "Public review of the Linc walking and cycling bridge study at McQuesten Park has closed.",
+  "tldr": [
+    "The City's preferred option is a new accessible bridge for pedestrians and cyclists on the east side of the Lincoln Alexander Parkway.",
+    "The Project File Report was open for public and agency review from September 23 to October 23, 2026; that period has ended.",
+    "The October 30, 2026, deadline for section 16 order requests to the provincial Environment Minister has also passed; the City has not said whether any were made."
+  ],
+  "whyItMatters": "The City says it intends to proceed with the study's recommendations, subject to the comments it received during the review period that has now closed.",
+  "publishedAt": "2026-10-08",
+  "updatedAt": "2026-11-09",
+  "eventDate": "2026-09-22",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "parks": [
+      "t-b-mcquesten-park"
+    ]
+  },
+  "status": "recommended",
+  "statusAsOf": "2026-11-09",
+  "seoTitle": "McQuesten Park walking and cycling bridge study, Hamilton",
+  "seoDescription": "Hamilton's study for a walking and cycling bridge over the Linc at McQuesten Park closed for public review October 23, 2026. What the City says comes next.",
+  "keyDates": [
+    {
+      "date": "2026-10-23",
+      "precision": "day",
+      "label": "Project File Report review period ended",
+      "detail": "The 30-day public and agency review runs from September 23 to October 23, 2026.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "Deadline for section 16 order requests",
+      "detail": "Requests must be received by the Minister of the Environment, Conservation and Parks.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is proposed",
+      "id": "what-is-proposed"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton has completed a Municipal Class Environmental Assessment for a new active transportation bridge across the Lincoln Alexander Parkway (the Linc) at McQuesten Park. The study was planned as a Schedule B project, and the City says Phases 1 and 2 of the process are complete."
+    },
+    {
+      "kind": "p",
+      "text": "The preferred solution is a new accessible bridge on the east side of the Linc for pedestrians and cyclists. According to the City, the bridge is intended to provide a safe crossing for all users, improve north–south active transportation connections, link existing trails to the transit hub, and minimize impacts on nearby parkland and properties."
+    },
+    {
+      "kind": "section",
+      "heading": "How to review and comment",
+      "id": "how-to-comment"
+    },
+    {
+      "kind": "p",
+      "text": "The Class EA Project File Report was open for public and agency review for 30 calendar days, from September 23 to October 23, 2026. It remains posted on the City's McQuesten Park Active Transportation Bridge project page, with appendices covering existing conditions, the evaluation of alternatives, the consultation record and a cost estimate."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Sackville Hill Seniors Recreation Centre, 780 Upper Wentworth Street",
+        "Hamilton Public Library – Turner Park Branch, 352 Rymal Road East",
+        "Municipal Clerk's Office, City Hall, 1st Floor, 71 Main Street West"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Those are the three locations the City listed for reviewing the report in person. Questions or concerns go to the City's project manager or the consultant's project manager, R.J. Burnside & Associates, whose contact details are on the project page."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "p",
+      "text": "Subject to the comments received, the City says it intends to proceed with the recommendations in the Project File Report. Separately, requests for an order under section 16 of the Environmental Assessment Act had to be received by the Minister of the Environment, Conservation and Parks by October 30, 2026, with a copy sent to the City. The notice says such a request should explain how an order may prevent, mitigate or remedy potential adverse impacts on Aboriginal and treaty rights."
+    },
+    {
+      "kind": "section",
+      "heading": "Update, November 9: review period closed",
+      "id": "update-november-9"
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 9: Both dates in the City's notice have passed. The public and agency review of the Project File Report ended on October 23, and the deadline for section 16 order requests to the Minister was October 30. The City's project page, checked on November 9, was last modified on September 23; it still describes the study as complete through Phases 1 and 2 and gives no design or construction dates. No later notice for the project appeared in the City's news releases and public notices, and the City has not said whether any order requests were made. Under its notice, the City intends to proceed with the report's recommendations, subject to the comments it received. Questions can still be sent to the project managers listed on the project page."
+    },
+    {
+      "kind": "note",
+      "text": "An earlier step in the study was a drop-in Public Information Centre held on February 10, 2025."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Study Completion & Public Review Period for McQuesten Park Active Transportation Bridge EA",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/study-completion-public-review-period-mcquesten-park-active",
+      "published": "2026-09-22",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "McQuesten Park Active Transportation Bridge",
+      "url": "https://www.hamilton.ca/environmental-assessments/mcquesten-park-active-transportation-bridge",
+      "retrieved": "2026-11-09"
+    }
+  ]
+}

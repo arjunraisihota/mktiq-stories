@@ -1,0 +1,87 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-10"
+  },
+  "slug": "oakville-thanksgiving-2026-closures",
+  "headline": "Thanksgiving weekend in Oakville: Town Hall, community centres and libraries closed, transit on a holiday schedule",
+  "dek": "Town Hall, community centres, arenas and the Oakville Museum close on Thanksgiving Monday, October 12. Libraries close Sunday and Monday, and Oakville Transit runs its holiday schedule from 8 a.m. to 8 p.m.",
+  "summary": "What is closed in Oakville over the Thanksgiving long weekend, and the transit schedule.",
+  "tldr": [
+    "Town Hall, community centres, arenas and the Oakville Museum are closed on Monday, October 12.",
+    "Libraries close October 11 and 12; seniors' centres and the Oakville Centre for the Performing Arts close all three days.",
+    "Oakville Transit runs its holiday service schedule on Monday, October 12, from 8 a.m. to 8 p.m."
+  ],
+  "whyItMatters": "Closures differ by facility over the three days, and transit runs shorter holiday hours on Monday.",
+  "publishedAt": "2026-10-10",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Thanksgiving 2026: closures and transit",
+  "seoDescription": "What is closed in Oakville for Thanksgiving 2026: Town Hall, community centres, arenas, libraries and seniors' centres, plus holiday transit hours.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed, and when",
+      "id": "closures"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has posted its facility closures and service changes for the Thanksgiving long weekend. Most Town facilities close only on Thanksgiving Monday, October 12, but libraries, seniors' centres and the performing arts centre close for longer."
+    },
+    {
+      "kind": "facts",
+      "caption": "Thanksgiving 2026 closures, as posted by the Town of Oakville",
+      "rows": [
+        {
+          "label": "Monday, October 12",
+          "value": "Town Hall, community centres, arenas, Oakville Museum, Bronte Outer Harbour fuel dock, Oakville Transit office, cemetery offices and harbour offices"
+        },
+        {
+          "label": "Sunday, October 11 and Monday, October 12",
+          "value": "All Oakville Public Library branches"
+        },
+        {
+          "label": "Saturday, October 10 to Monday, October 12",
+          "value": "Seniors' centres and the Oakville Centre for the Performing Arts"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Transit",
+      "id": "transit"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit is running its holiday service schedule on Monday, October 12, from 8 a.m. to 8 p.m. The Town directs riders to the Oakville Transit website for route details."
+    },
+    {
+      "kind": "section",
+      "heading": "Reporting a problem over the weekend",
+      "id": "reporting"
+    },
+    {
+      "kind": "p",
+      "text": "For emergencies involving roads, traffic lights and signs, parks and trees, or flooding and storms outside ServiceOakville's hours, the Town says to call 905-845-6601 to reach its after-hours dispatch service. Non-urgent issues can be reported through the Town's online services tool."
+    },
+    {
+      "kind": "note",
+      "text": "Closures and hours are as posted by the Town of Oakville on October 5, 2026, read on October 10, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Town facility closures and transit schedule for Thanksgiving 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/town-facility-closures-and-transit-schedule-for-thanksgiving-2026/",
+      "published": "2026-10-05",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

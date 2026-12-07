@@ -1,0 +1,88 @@
+{
+  "slug": "brantford-saxon-avenue-road-closure-by-law-council-december-8-2026-delegation-deadline",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Brantford council to consider by-law closing Saxon Avenue on Tuesday, Dec. 8",
+  "dek": "Anyone who wants to speak to the proposed road closure by-law must register as a delegation by 9 a.m. on the day of the 6 p.m. meeting.",
+  "summary": "Council considers a by-law to close Saxon Avenue on December 8.",
+  "tldr": [
+    "City Council is to consider a by-law to close Saxon Avenue at its Tuesday, December 8 meeting at 6 p.m.",
+    "Delegations must register by 9 a.m. that day, online, by phone or in person.",
+    "The notice says the road will be closed if the by-law is approved; it gives no reason."
+  ],
+  "whyItMatters": "Neighbours and anyone who uses the road have until the morning of the meeting to sign up to speak.",
+  "whatsNext": "City Council meets Tuesday, December 8, at 6 p.m.; delegation registration closes at 9 a.m. that day.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:20",
+  "eventDate": "2026-12-01",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Saxon Avenue Brantford: road closure by-law, Dec. 8",
+  "seoDescription": "Brantford council considers a by-law to close Saxon Avenue on Dec. 8 at 6 p.m. Register to speak by 9 a.m. that day.",
+  "status": "proposed",
+  "statusAsOf": "2026-12-02",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Deadline to register as a delegation on the Saxon Avenue closure",
+      "kind": "deadline",
+      "time": "09:00"
+    },
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "City Council considers the Saxon Avenue closure by-law",
+      "kind": "meeting",
+      "time": "18:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The notice",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford has given public notice that City Council will consider a by-law to close Saxon Avenue, described as Part 2 on Plan 2R-8094 in Registered Plan 120. The notice, first published on Tuesday, December 1, 2026, says the road will be closed if the by-law is approved. Council has not yet voted."
+    },
+    {
+      "kind": "section",
+      "heading": "How to speak",
+      "id": "delegate"
+    },
+    {
+      "kind": "p",
+      "text": "The meeting is scheduled for 6 p.m. on Tuesday, December 8. People can appear as a delegation in person, by Zoom or by telephone, but must register by 9 a.m. that day."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "In person: complete the delegation request form at Brantford.ca/Delegation.",
+        "By Zoom: open the meeting at Brantford.ca/CouncilCalendar and use its registration link.",
+        "By telephone: call 519-759-4150 before 9 a.m. and leave your name, phone number and the meeting date if you reach voicemail."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The notice does not state why the closure is proposed. A plan of survey accompanies it on the City page; the City Clerk lists clerks@brantford.ca for assistance."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Saxon Avenue Road Closure",
+      "url": "https://www.brantford.ca/news/posts/saxon-avenue-road-closure/",
+      "retrieved": "2026-12-02",
+      "published": "2026-12-01"
+    }
+  ]
+}

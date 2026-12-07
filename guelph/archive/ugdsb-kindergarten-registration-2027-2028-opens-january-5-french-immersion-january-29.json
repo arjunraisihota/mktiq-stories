@@ -1,0 +1,97 @@
+{
+  "slug": "ugdsb-kindergarten-registration-2027-2028-opens-january-5-french-immersion-january-29",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Upper Grand kindergarten registration for 2027-2028 opens January 5; French Immersion window closes January 29",
+  "dek": "Children born in 2023 can start Junior Kindergarten in the Upper Grand District School Board in the 2027-2028 school year. Online pre-registration opens January 5, 2027, and the on-time French Immersion application window runs to 4 p.m. on January 29.",
+  "summary": "UGDSB JK registration opens January 5, 2027, for children born in 2023; French Immersion closes January 29.",
+  "tldr": [
+    "Children born in 2023 may attend JK and children born in 2022 may attend SK in 2027-2028; JK students already in UGDSB do not re-register for SK.",
+    "Online pre-registration opens January 5, 2027, at 7 a.m.; the on-time French Immersion window closes January 29 at 4 p.m.",
+    "Families must then contact the school to book an appointment to verify documents before the window closes."
+  ],
+  "whyItMatters": "Families who want a Junior Kindergarten French Immersion spot must complete every step by January 29 for the application to count as on time.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-19",
+  "author": "GuelphIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "UGDSB kindergarten registration 2027: opens January 5",
+  "seoDescription": "Upper Grand DSB JK and SK registration for 2027-2028 opens January 5, 2027: who is eligible, documents, and the January 29 French Immersion deadline.",
+  "keyDates": [
+    {
+      "date": "2027-01-05",
+      "time": "07:00",
+      "precision": "day",
+      "label": "UGDSB kindergarten online pre-registration opens for 2027-2028",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "16:00",
+      "precision": "day",
+      "label": "UGDSB on-time French Immersion JK application window closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Who can register, and when",
+      "id": "who"
+    },
+    {
+      "kind": "p",
+      "text": "Kindergarten registration for the 2027-2028 school year in the Upper Grand District School Board opens January 5, 2027, the board said in a release on November 19. The on-time application window for French Immersion runs from 7 a.m. on January 5 (online pre-registration) to 4 p.m. on January 29. Children born in 2023 may attend Junior Kindergarten and children born in 2022 may attend Senior Kindergarten; a child who attended JK in the board does not need to re-register for SK."
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "how"
+    },
+    {
+      "kind": "list",
+      "ordered": true,
+      "items": [
+        "Pre-register online through the board's registration form, using its school locator to find which school your child can attend.",
+        "Contact that school to finish registration and book an appointment before the window closes on January 29 at 4 p.m. For an English JK program, the board asks families to make the appointment within two weeks of pre-registering.",
+        "For JK French Immersion, meet the school, receive the FI Application Receipt by email, and return it signed by email by 4 p.m. on January 29, 2027, for an on-time application."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Documents the board asks for",
+      "rows": [
+        {
+          "label": "Proof of age",
+          "value": "Birth certificate, birth registration form, baptismal certificate, citizenship or permanent resident card, or passport, plus custodial documents if applicable"
+        },
+        {
+          "label": "Proof of address",
+          "value": "For example a utility or tax bill, purchase or lease agreement, or landline, cable or internet bill; driver's licences, bank or credit card statements and cell phone bills are not accepted"
+        },
+        {
+          "label": "Arrival in Canada",
+          "value": "Immigration documents verifying the date of arrival, if the child was not born in Canada"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Immunization records do not go to the school: the board says to submit them directly to Wellington-Dufferin-Guelph Public Health. French Immersion admission after the on-time window is subject to available space."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Upper Grand District School Board",
+      "title": "Kindergarten Registration for the 2027-2028 school year is coming soon: Here's what you need to know",
+      "url": "https://www.ugdsb.ca/article/19684",
+      "published": "2026-11-19",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

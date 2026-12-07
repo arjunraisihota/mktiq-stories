@@ -1,0 +1,84 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-30"
+  },
+  "slug": "halton-police-suspend-crime-stoppers-data-breach-2026",
+  "headline": "Halton police suspend their use of Crime Stoppers after a data breach that included some Halton information",
+  "dek": "In an October 22 statement, Halton police said a cybersecurity incident at the third-party platform used by Crime Stoppers organizations included some Halton-related data, and that the service has suspended its use of Crime Stoppers pending details.",
+  "summary": "Halton police said Oct. 22 they had suspended use of Crime Stoppers after a tip-platform breach included some Halton data.",
+  "tldr": [
+    "Halton police said on October 22 that some data related to Halton was included in a breach of the third-party tip platform used by Crime Stoppers organizations.",
+    "The service has suspended its use of Crime Stoppers while it waits for more information on the breach's scope and impact.",
+    "It asks people to report directly to police, which it says does not offer Crime Stoppers' anonymity; breach questions go to the Canadian Crime Stoppers Association."
+  ],
+  "whyItMatters": "Anyone who has given, or planned to give, an anonymous tip about a crime in Oakville should know police have stopped using the program and that direct reports are not anonymous.",
+  "publishedAt": "2026-10-30",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton police suspend Crime Stoppers after data breach",
+  "seoDescription": "Halton police said Oct. 22, 2026 they had suspended use of Crime Stoppers after a tip-platform breach included some Halton data. How to report a crime now.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What police said",
+      "id": "statement"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Regional Police Service (HRPS) said in a statement dated October 22, 2026 that it is aware of a reported cybersecurity incident involving the third-party platform used by Crime Stoppers organizations. The service said it had been made aware that some data related to Halton was included in the breach, and that it has suspended its use of Crime Stoppers while it awaits further information on the scope and impact of the breach."
+    },
+    {
+      "kind": "p",
+      "text": "HRPS said Crime Stoppers operates independently from the police service, and that the Crime Stoppers tip-management platform is not connected to its internal systems. It said it is investigating and assessing potential impacts of the incident on police operations."
+    },
+    {
+      "kind": "section",
+      "heading": "How to report now",
+      "id": "report"
+    },
+    {
+      "kind": "p",
+      "text": "HRPS encourages anyone with information about a crime or public safety concern to contact the service directly through its existing reporting channels, and notes that this does not provide the anonymity associated with the Crime Stoppers program. The service's Calling Police page lists 9-1-1 for emergencies and 905-825-4777 for non-emergencies."
+    },
+    {
+      "kind": "p",
+      "text": "Questions about the breach, the scope of any affected information and the measures taken in response should go to the Canadian Crime Stoppers Association, HRPS said. As of the morning of October 30, the service's news releases list no update on the suspension."
+    },
+    {
+      "kind": "note",
+      "text": "This story reports what the Halton Regional Police Service said in its October 22, 2026 statement, read October 30. It does not describe the breach beyond the service's own wording."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Halton Regional Police Service Statement on Crime Stoppers",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/halton-regional-police-service-statement-on-crime-stoppers/",
+      "published": "2026-10-22",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Calling Police",
+      "url": "https://www.haltonpolice.ca/reporting/calling-police/",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Media Releases",
+      "url": "https://www.haltonpolice.ca/news-releases/",
+      "retrieved": "2026-10-30"
+    }
+  ],
+  "relatedStories": [
+    "halton-police-mid-year-2026-crime-oakville-district",
+    "halton-police-provincial-vehicle-theft-grant-2026"
+  ]
+}

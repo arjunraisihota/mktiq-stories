@@ -1,0 +1,188 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-17"
+  },
+  "slug": "oakville-data-centre-planning-review-advances-2026",
+  "headline": "Data centre freeze stands unchallenged — Oakville begins the policy review",
+  "dek": "No appeals were filed against the interim control by-law that froze data centre applications across every employment zone in town. With the by-law secure, staff are now studying land use compatibility, infrastructure capacity and environmental impacts.",
+  "summary": "No one appealed the data centre freeze. The Town's planning policy review is now underway.",
+  "tldr": [
+    "The appeal period for Interim Control By-law 2026-129 closed on October 1 with no appeals filed. The one-year freeze on data centre applications is secure.",
+    "Staff are reviewing land use compatibility, electricity and water demands, noise, environmental impacts and how other municipalities handle data centres.",
+    "The Town still has no formal data centre application. The review has no announced completion date, but the by-law expires August 11, 2027."
+  ],
+  "whyItMatters": "The unchallenged by-law gives the Town a clear year to write data centre rules without a live application forcing the pace.",
+  "publishedAt": "2026-10-17",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "town-hall",
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville data centre freeze stands; planning review begins",
+  "seoDescription": "No appeals were filed against Oakville's by-law freezing data centre applications. Staff now review land use, infrastructure and environmental impacts.",
+  "relatedStories": [
+    "oakville-pauses-data-centre-applications",
+    "oakville-data-centre-320-mw-grid"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The appeal window for Interim Control By-law 2026-129 closed on October 1, 2026. No appeals were filed. The by-law, which Council passed at a special meeting on August 11, temporarily restricts new data centre development on every employment and Parkway Belt West designation in town for up to one year."
+    },
+    {
+      "kind": "p",
+      "text": "With the by-law unchallenged, the Town says the review is moving into its next phase. Mayor Rob Burton said responsible development 'has to serve Oakville's long-term interests' with no negative impacts on services or community infrastructure."
+    },
+    {
+      "kind": "section",
+      "heading": "What staff are studying",
+      "id": "review"
+    },
+    {
+      "kind": "facts",
+      "caption": "Review scope",
+      "rows": [
+        {
+          "label": "Land use compatibility",
+          "value": "Whether data centres fit alongside other employment and residential uses"
+        },
+        {
+          "label": "Infrastructure capacity",
+          "value": "Whether roads, water and wastewater systems can handle the load"
+        },
+        {
+          "label": "Electricity and water demands",
+          "value": "Data centres' high consumption of both"
+        },
+        {
+          "label": "Noise",
+          "value": "Cooling systems and backup generators"
+        },
+        {
+          "label": "Environmental impacts",
+          "value": "Emissions, heat and sustainability"
+        },
+        {
+          "label": "Municipal roles",
+          "value": "What the Town controls versus what falls to the province, utilities and other agencies"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline so far",
+      "id": "timeline"
+    },
+    {
+      "kind": "stages",
+      "caption": "Data centre review timeline",
+      "steps": [
+        {
+          "label": "Mayoral direction issued (July 21)",
+          "detail": "Mayor Burton directed the CAO to prepare a memo on data centres supporting AI infrastructure.",
+          "state": "done"
+        },
+        {
+          "label": "Memo to Council (August 10)",
+          "detail": "Staff memo covering servicing, environment, legislative framework and economic impacts.",
+          "state": "done"
+        },
+        {
+          "label": "Interim control by-law passed (August 11)",
+          "detail": "Council passed By-law 2026-129 freezing data centre applications for one year.",
+          "state": "done"
+        },
+        {
+          "label": "Appeal period closed (October 1)",
+          "detail": "No appeals received. The by-law stands.",
+          "state": "done"
+        },
+        {
+          "label": "Policy review underway",
+          "detail": "Staff are studying the issues listed above. No completion date has been announced.",
+          "state": "now"
+        },
+        {
+          "label": "By-law expires (August 11, 2027)",
+          "detail": "The freeze lapses unless Council extends or replaces it.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "No applications filed",
+      "id": "applications"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says it has still not received a formal development application for a data centre. Any future application would go through the standard Planning Act process, including a statutory public meeting with notice to neighbours."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key details",
+      "rows": [
+        {
+          "label": "By-law",
+          "value": "Interim Control By-law 2026-129"
+        },
+        {
+          "label": "Passed",
+          "value": "August 11, 2026"
+        },
+        {
+          "label": "Expires",
+          "value": "August 11, 2027 (one year)"
+        },
+        {
+          "label": "Appeals filed",
+          "value": "None"
+        },
+        {
+          "label": "Affected land",
+          "value": "All employment, industrial, business commercial and Parkway Belt West designations (Wards 1–7)"
+        },
+        {
+          "label": "Contact",
+          "value": "ServiceOakville: 905-845-6601"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville moves forward with data centre planning review",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-moves-forward-with-data-centre-planning-review/",
+      "published": "2026-10-16",
+      "retrieved": "2026-10-17"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Data Centres",
+      "url": "https://www.oakville.ca/business-development/planning-development/data-centres/",
+      "retrieved": "2026-10-17"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2027-08-11",
+      "precision": "day",
+      "label": "Interim control by-law expires",
+      "calendarLabel": "Oakville's data-centre interim control by-law expires",
+      "event": "oakville-data-centre-icbl-expires",
+      "detail": "The one-year freeze on data centre applications lapses unless Council extends or replaces it.",
+      "kind": "deadline"
+    }
+  ]
+}

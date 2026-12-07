@@ -1,0 +1,79 @@
+{
+  "slug": "guelph-hanlon-creek-boulevard-laird-road-closure-route-19-detour-until-december-18-humane-society-access",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Guelph Route 19 detours to Dec. 18 while Hanlon Creek Boulevard at Laird Road is closed",
+  "dek": "Several stops along Hanlon Creek Boulevard and Downey Road are closed. The Guelph Humane Society says it stays open and advises drivers to come in by Downey Road.",
+  "summary": "Route 19 detours around the Hanlon Creek Boulevard and Laird Road closure.",
+  "tldr": [
+    "The Hanlon Creek Boulevard and Laird Road intersection has been fully closed since November 23.",
+    "The City lists the Route 19 Hanlon Creek detour as running to December 18.",
+    "The Guelph Humane Society at 190 Hanlon Creek Boulevard remains open, reached by way of Downey Road."
+  ],
+  "whyItMatters": "Riders have to use alternate stops, and visitors to the Humane Society and nearby businesses need a different way in.",
+  "whatsNext": "The City advisory runs to December 18.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:29",
+  "eventDate": "2026-11-23",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Guelph Route 19 detour: Hanlon Creek and Laird closure",
+  "seoDescription": "Route 19 Hanlon Creek is on detour to Dec. 18 with stops closed. The Guelph Humane Society says to use Downey Road to reach it.",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Route 19 Hanlon Creek detour listed to end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The closure",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph put Route 19 Hanlon Creek on detour starting Monday, November 23, 2026, because of the full closure of the Hanlon Creek Boulevard and Laird Road intersection. Its advisory is headed November 23 to December 18."
+    },
+    {
+      "kind": "section",
+      "heading": "Stops",
+      "id": "stops"
+    },
+    {
+      "kind": "p",
+      "text": "Outbound, stops including Hanlon Creek at Laird, 195, 245 and 285 Hanlon Creek, Hanlon Creek at Bett and 535 Hanlon Creek are closed, with Cooper at Phelan westbound as the alternate; Downey Road stops at Teal, Quail Creek, Hazelwood and Niska are served instead at Downey and Woodland Glen. Inbound closures include the Downey stops at Niska, Mollison, Ptarmigan and Teal and the Hanlon Creek stops at 560, 290, 230 and 190, with alternates at Woodland Glen and Trillium or Cooper and Quarterman."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting to the Humane Society",
+      "id": "humane"
+    },
+    {
+      "kind": "p",
+      "text": "The Guelph Humane Society, at 190 Hanlon Creek Boulevard, says municipal construction temporarily affects access but it remains open with its regular hours. It suggests approaching on Downey Road: from the Hanlon Parkway, take the Downey Road exit and turn left onto Hanlon Creek Boulevard. In its November 26 notice it expected construction to take about three weeks from November 23, depending on weather and progress."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Detour and Stop Closure Advisory: November 23 to December 18, Route 19 Hanlon Creek",
+      "url": "https://guelph.ca/service-interruption/detour-and-stop-closure-advisory-november-23-to-indefinite-route-19-hanlon-creek/",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-18"
+    },
+    {
+      "publisher": "Guelph Humane Society",
+      "title": "Important Notice: Temporary Road Closure",
+      "url": "https://guelphhumane.ca/news/important-notice-temporary-road-closure/",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-26"
+    }
+  ]
+}

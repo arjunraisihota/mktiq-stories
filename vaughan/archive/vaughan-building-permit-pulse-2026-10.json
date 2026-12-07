@@ -1,0 +1,104 @@
+{
+  "slug": "vaughan-building-permit-pulse-2026-10",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Vaughan issued 166 building permits in October, down 19 per cent from a year earlier",
+  "dek": "October's permits state $73.4 million in construction value and 21 new dwelling units. Over ten months, the City's record shows 1,009 units created, compared with 149 in the same period of 2025.",
+  "summary": "166 permits in October; year-to-date dwelling units far above 2025.",
+  "tldr": [
+    "Vaughan issued 166 building permits in October 2026, compared with 214 in September and 205 in October 2025.",
+    "11 permits were for new homes and permits across all types created 21 dwelling units.",
+    "From January to October, permits created 1,009 dwelling units, against 149 in the same months of 2025."
+  ],
+  "whyItMatters": "The monthly permit record shows what the City has actually allowed to be built, which is a different measure from applications or announcements.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "20:15",
+  "eventDate": "2026-10-31",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Vaughan building permits, October 2026: 166 issued",
+  "seoDescription": "Vaughan issued 166 building permits in October 2026 with $73.4 million in stated value. Year to date, permits created 1,009 dwelling units.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "October in numbers",
+      "id": "october"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan's permit record shows 166 building permits issued in October 2026, 22 per cent fewer than September's 214 and 19 per cent fewer than the 205 of October 2025. The stated construction value, the applicant's estimate of the cost of the work, totals about $73.4 million, against $114.8 million a year earlier. Not every permit states a value: 141 of October's 166 do."
+    },
+    {
+      "kind": "facts",
+      "caption": "October 2026 compared",
+      "rows": [
+        {
+          "label": "Permits",
+          "value": "166 (September: 214; October 2025: 205)"
+        },
+        {
+          "label": "New-home permits",
+          "value": "11 (September: 14; October 2025: 1)"
+        },
+        {
+          "label": "Dwelling units created, all permits",
+          "value": "21 (September: 31; October 2025: 10)"
+        },
+        {
+          "label": "Stated construction value",
+          "value": "$73.4 million (September: $162.1 million; October 2025: $114.8 million)"
+        },
+        {
+          "label": "Renovations and alterations",
+          "value": "85"
+        },
+        {
+          "label": "Second units and additional dwelling units",
+          "value": "12 (October 2025: 10)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The largest permits",
+      "id": "largest"
+    },
+    {
+      "kind": "p",
+      "text": "Three permits stated more than $10 million. The record lists $11.7 million for an apartment-category permit at 234 Apple Mill, $10.8 million for alterations and improvements to retail and wholesale space at 1900 Major Mackenzie, and $10.6 million for alterations and improvements to a primary industry building at 350 Zenway."
+    },
+    {
+      "kind": "section",
+      "heading": "The longer view",
+      "id": "year"
+    },
+    {
+      "kind": "p",
+      "text": "From January to October, 1,661 permits were issued, 3 per cent more than the 1,616 of the same months in 2025. Stated value rose from $760.3 million to about $1.17 billion, and dwelling units created rose from 149 to 1,009."
+    },
+    {
+      "kind": "p",
+      "text": "Second-unit permits are slightly lower on a rolling basis: 150 in the twelve months to the end of October, against 160 in the twelve months before."
+    },
+    {
+      "kind": "note",
+      "text": "A building permit is permission to build, counted on the date it was issued. It is not a housing start or a completion. Groupings of permit types are VaughanIQ's, built on the City's own categories, and records can be revised after publication."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "City of Vaughan permit layer v_Permit_",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/v_Permit_/FeatureServer/0",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

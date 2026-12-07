@@ -1,0 +1,119 @@
+{
+  "slug": "milton-adopt-a-park-program",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Milton's Adopt-a-Park program, launched in June 2024, now lists 34 adopted parks, trails and ponds: how to take one on",
+  "dek": "Volunteer groups, schools, businesses and residents agree to clean up a park, trail or road each spring and fall, and the Town supplies the bags and gloves and hauls the waste away. The Town's list shows who has adopted what.",
+  "summary": "Milton's Adopt-a-Park program, launched June 2024, lists 34 adopted parks, trails and ponds.",
+  "tldr": [
+    "The Town of Milton announced its Adopt-a-Park program on June 4, 2024; volunteers adopt a park, trail or road and host a spring and a fall clean-up.",
+    "The Town provides garbage and recycling bags, gloves and safety guidance, and picks up the collected waste if needed.",
+    "As of November 9, 2026, the Town's page lists 34 adopted locations, and applications remain open through an online form."
+  ],
+  "whyItMatters": "The program gives a school, team, business or group of neighbours a standing arrangement with the Town to look after a specific park or trail, and the Town's list shows which locations already have an adopter.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2024-06-04",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Adopt-a-Park: 34 adopted sites and how to join",
+  "seoDescription": "Milton launched Adopt-a-Park in June 2024. Volunteers host spring and fall clean-ups; the Town supplies bags and gloves. 34 locations are adopted so far.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town launched",
+      "id": "launch"
+    },
+    {
+      "kind": "p",
+      "text": "On June 4, 2024, the Town of Milton announced that community volunteers, local organizations and residents could adopt a park, trail or road, starting that month. The Town said the program was meant to strengthen neighbourhood pride and help keep parks, roads and trails clean, alongside the maintenance its own staff carry out."
+    },
+    {
+      "kind": "p",
+      "text": "The arrangement is simple. An adopter agrees to host a clean-up in the spring and another in the fall. In return, the Town provides the tools for the job, such as garbage bags, gloves and safety tips, so that the clean-ups can be done successfully and safely."
+    },
+    {
+      "kind": "section",
+      "heading": "Who does what",
+      "id": "roles"
+    },
+    {
+      "kind": "facts",
+      "caption": "Responsibilities (Town of Milton, Adopt-a-Park page)",
+      "rows": [
+        {
+          "label": "Volunteers",
+          "value": "Pick up litter, pull weeds, sweep walkways and paved areas, and report graffiti and hazards"
+        },
+        {
+          "label": "The Town",
+          "value": "Maintains all parks and green spaces as usual; helps adopters choose a location; supplies garbage and recycling bags and gloves; picks up garbage, recycling and yard waste if needed; reviews inquiries and incident reports"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town's page also sets safety rules. Volunteers should visit the site beforehand to look for hazards, arrange adult supervision for youth, wear bright clothing, work gloves and closed-toe shoes, and stop work in bad weather. They are told not to pick up needles or syringes, jagged glass or other sharp objects, animal carcasses or heavy objects, and to report hazardous items to the Town instead."
+    },
+    {
+      "kind": "section",
+      "heading": "What has been adopted",
+      "id": "adopted"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's list of adopted locations had 34 entries when MiltonIQ read it on November 9, 2026. Most are neighbourhood parks, but the list also includes trails, a boulevard and two stormwater ponds. Adopters include schools, scout and cadet groups, sports clubs, faith and cultural organizations, local employers and individual residents."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Indian Creek Trail: Sustainable Milton.",
+        "Coulson Park: 1st Milton Pathfinders. Millpond Path: 1st Milton Scouts.",
+        "Clark Neighbourhood Park South: Bruce Trail Public School. Harrison Park: Elsie MacGill Secondary School. Optimist Park: St. Francis Xavier students.",
+        "Ford Neighbourhood Park: 820 Chris Hadfield Royal Canadian Air Cadet Squadron.",
+        "Milton Community Park: Milton Magic FC. Maguire Park: Weekend Mandarin Environmental Club.",
+        "Dempsey Neighbourhood Park: Reckitt Canada. Rotary Park: Phoenix Contact Ltd. Centennial Park: Boralex. Bowes Neighbourhood Park: Schneider Electric.",
+        "The Bronte boulevard between Britannia and Louis St. Laurent Avenue: Ahmadiyya Muslim Jama'at. Bristol Park: Ahmadiyya Muslim Women Association. Lions Sports Park: Hindu Swayamsevak Sangh.",
+        "Stormwater ponds at 2200 Yukon Court and at Whitlock and Farmstead."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Other parks on the list, among them Victoria Park, Willmott Park, Savoline Park, Meighan Park, Walker Neighbourhood Park, Field Park and Sunnymount Park, have been adopted by residents or small groups of neighbours."
+    },
+    {
+      "kind": "section",
+      "heading": "How to adopt one",
+      "id": "apply"
+    },
+    {
+      "kind": "p",
+      "text": "Applications are made through the Town's online Adopt-a-Park form, linked from the program page at milton.ca. The Town suggests browsing its parks and trails pages to choose a location, and says staff will help an adopter pick a park or green space and decide what it needs. Questions go to the Town's Operations staff through the same Report a Problem form used for hazards."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Town of Milton launches Adopt-a-Park program",
+      "url": "https://www.milton.ca/news/posts/town-of-milton-launches-adopt-a-park-program/",
+      "published": "2024-06-04",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Adopt-a-Park",
+      "url": "https://www.milton.ca/explore-play/parks-trails/adopt-a-park/",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-neighbourhood-rinks-volunteers-2026"
+  ]
+}

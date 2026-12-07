@@ -1,0 +1,139 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-14"
+  },
+  "slug": "oakville-public-library-fall-2026-programs-kids-families",
+  "headline": "OPL's fall lineup: storytimes, STEAM play and multilingual sessions across all seven branches",
+  "dek": "The Oakville Public Library is running weekly drop-in programs for babies, preschoolers and families this fall at every branch, including Urdu and Arabic storytimes and hands-on STEAM activities.",
+  "summary": "OPL's fall 2026 children's programs run weekly at seven branches, including storytimes, STEAM Play and Urdu and Arabic sessions.",
+  "tldr": [
+    "All seven OPL branches are running weekly children's programs this fall, from Babytime for infants to STEAM Play for older kids.",
+    "Family Storytime runs at six branches: Central, Clearview, Glen Abbey, Iroquois Ridge, Sixteen Mile and Woodside.",
+    "Glen Abbey hosts Urdu Storytime and Iroquois Ridge hosts Arabic Storytime — both weekly drop-ins, no registration required for storytime sessions."
+  ],
+  "whyItMatters": "Free weekly library programs are how many Oakville families with young children build early-literacy skills and meet neighbours, and they run in every corner of town.",
+  "publishedAt": "2026-10-14",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "OPL fall 2026 kids' programs: storytimes, STEAM, languages",
+  "seoDescription": "Oakville Public Library runs free weekly children's programs at all seven branches this fall: Family Storytime, Babytime, STEAM Play, Urdu and Arabic.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is running",
+      "id": "programs"
+    },
+    {
+      "kind": "p",
+      "text": "The Oakville Public Library's fall 2026 children's programming is built around six recurring weekly formats, each aimed at a different age group or interest. All are free."
+    },
+    {
+      "kind": "facts",
+      "caption": "The six program types",
+      "rows": [
+        {
+          "label": "Family Storytime",
+          "value": "Stories, songs, music and movement for little ones and their grown-ups. Runs at Central, Clearview, Glen Abbey, Iroquois Ridge, Sixteen Mile and Woodside."
+        },
+        {
+          "label": "Babytime",
+          "value": "Early-literacy rhymes, songs and books for babies and their caregivers. Runs at Central and Glen Abbey."
+        },
+        {
+          "label": "Stay & Play",
+          "value": "A drop-in social hour after Babytime or Storytime for parents and caregivers to connect. Runs at Central, Clearview, Glen Abbey, Sixteen Mile and Woodside."
+        },
+        {
+          "label": "STEAM Play",
+          "value": "Hands-on science, technology, engineering, arts and math activities. Runs at Clearview, Glen Abbey, Sixteen Mile, White Oaks and Woodside."
+        },
+        {
+          "label": "Preschool Exploration Station",
+          "value": "Play-based discovery for preschoolers. Runs at Glen Abbey and Iroquois Ridge."
+        },
+        {
+          "label": "Tales & Tunes",
+          "value": "Songs, stories and games for babies and their grown-ups. Runs at Sixteen Mile."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Multilingual storytimes",
+      "id": "multilingual"
+    },
+    {
+      "kind": "p",
+      "text": "Two branches run storytimes in languages other than English. Glen Abbey hosts Urdu Storytime — stories, songs and rhymes in Urdu — and Iroquois Ridge hosts Arabic Storytime. Both are weekly drop-in sessions."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to find sessions",
+      "id": "branches"
+    },
+    {
+      "kind": "facts",
+      "caption": "Programs by branch",
+      "rows": [
+        {
+          "label": "Central (120 Navy St)",
+          "value": "Family Storytime, Babytime, Stay & Play"
+        },
+        {
+          "label": "Clearview (2860 Kingsway Dr)",
+          "value": "Family Storytime, STEAM Play, Stay & Play"
+        },
+        {
+          "label": "Glen Abbey (1415 Third Line)",
+          "value": "Family Storytime, Babytime, Stay & Play, STEAM Play, Preschool Exploration Station, Urdu Storytime"
+        },
+        {
+          "label": "Iroquois Ridge (1051 Glenashton Dr)",
+          "value": "Family Storytime, Preschool Exploration Station, Arabic Storytime"
+        },
+        {
+          "label": "Sixteen Mile (3070 Neyagawa Blvd)",
+          "value": "Family Storytime, Tales & Tunes, Stay & Play, STEAM Play"
+        },
+        {
+          "label": "White Oaks (1070 McCraney St E)",
+          "value": "STEAM Play"
+        },
+        {
+          "label": "Woodside (1274 Rebecca St)",
+          "value": "Family Storytime, Stay & Play, STEAM Play"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "register"
+    },
+    {
+      "kind": "p",
+      "text": "Session details, dates and registration (where required) are on the library's events page at attend.opl.on.ca. Most drop-in storytimes do not require registration."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Public Library",
+      "title": "OPL events and programs",
+      "url": "https://attend.opl.on.ca",
+      "retrieved": "2026-10-14"
+    },
+    {
+      "publisher": "littleplans.ca",
+      "title": "Oakville family programs listing",
+      "url": "https://littleplans.ca/in/oakville?when=all",
+      "retrieved": "2026-10-14"
+    }
+  ],
+  "relatedStories": [
+    "oakville-new-central-library-church-street"
+  ]
+}

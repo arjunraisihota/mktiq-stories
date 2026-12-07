@@ -1,0 +1,106 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-06"
+  },
+  "slug": "bronte-lakeside-demolition-control-extension-receivership",
+  "headline": "Oakville extends a replacement-housing deadline for a Bronte condo site now in receivership",
+  "dek": "Fourteen homes were demolished for the Bronte Lakeside condo at 85 Bronte Road, but the project fell into receivership. With a sale to Greystar pending, Council granted a six-month extension to the deadline to rebuild.",
+  "summary": "Council extended the rebuild deadline for a stalled, receivership-bound Bronte condo site.",
+  "tldr": [
+    "Fourteen homes were demolished for the Bronte Lakeside condo project at 85 Bronte Road, which fell into receivership in December 2025.",
+    "Under the Town's demolition-control rules, replacements had to be substantially built by November 8, 2026 or face a $20,000-per-unit penalty.",
+    "Council granted a six-month extension, to May 8, 2027, while a court-appointed receiver works to sell the site to Greystar."
+  ],
+  "whyItMatters": "A prominent Bronte waterfront project has stalled in receivership with 14 homes already gone, and the Town is giving its eventual buyer more time to deliver the replacements it was promised.",
+  "publishedAt": "2026-10-06",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [
+    "bronte"
+  ],
+  "townWide": false,
+  "seoTitle": "Oakville extends a Bronte condo rebuild deadline",
+  "seoDescription": "Council granted a six-month extension to the replacement-housing deadline for the receivership-bound Bronte Lakeside condo site at 85 Bronte Road.",
+  "keyDates": [
+    {
+      "date": "2027-05-08",
+      "precision": "day",
+      "label": "Extended replacement-housing completion deadline",
+      "calendarLabel": "Extended replacement-housing deadline for the Bronte condo site in receivership",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "what-council-decided"
+    },
+    {
+      "kind": "p",
+      "text": "On September 28, Council granted a six-month extension to the deadline for building the replacement homes on a Bronte waterfront site, pushing it from November 8, 2026 to May 8, 2027. The site is the assembled land for the Bronte Lakeside condominium project, at 2432 to 2452 Lakeshore Road West and 77, 87 and 93 Bronte Road, in Ward 1."
+    },
+    {
+      "kind": "section",
+      "heading": "A project in receivership",
+      "id": "a-project-in-receivership"
+    },
+    {
+      "kind": "p",
+      "text": "The project is in financial trouble. On December 2, 2025, the Ontario Superior Court placed the Bronte Lakeside project at 85 Bronte Road under a court-appointed receiver, Albert Gelman Inc., on an application by CMLS Financial Ltd. against Bronte Lakeshore Ltd. and Bronte Limited Partnership. Fourteen homes had already been demolished for the project under the Town's Demolition Control By-law 2023-101, which required the replacement building to be substantially complete within two years."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Site",
+          "value": "Bronte Lakeside, 85 Bronte Road (Lakeshore Road West and Bronte Road)"
+        },
+        {
+          "label": "Demolished",
+          "value": "14 residential dwelling units"
+        },
+        {
+          "label": "Old deadline",
+          "value": "November 8, 2026, or a $20,000-per-unit penalty"
+        },
+        {
+          "label": "New deadline",
+          "value": "May 8, 2027 (six-month extension)"
+        },
+        {
+          "label": "Status",
+          "value": "In receivership; a sale to Greystar is pending"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-happens-next"
+    },
+    {
+      "kind": "p",
+      "text": "The receiver told the Town it has a conditional agreement to sell the site to Greystar Canada Real Estate Services, and hoped to close in October. Staff recommended the extension to help that sale proceed and improve the odds the promised replacement homes actually get built, while keeping the Town's ability to set a firmer timeline once a new owner is in place."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Six-month Extension Request for Replacement Housing under Demolition Control By-law 2023-101, staff report to Council (September 28, 2026)",
+      "url": "https://pub-oakville.escribemeetings.com/filestream.ashx?DocumentId=102750",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-06"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, September 28, 2026 (Item 9.9)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=PostMinutes&lang=English",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-06"
+    }
+  ]
+}

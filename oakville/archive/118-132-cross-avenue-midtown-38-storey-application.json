@@ -1,0 +1,176 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-30"
+  },
+  "slug": "118-132-cross-avenue-midtown-38-storey-application",
+  "headline": "Midtown tower at 118–132 Cross Avenue proposed at 38 storeys and 429 homes, Town notice says",
+  "dek": "The Town of Oakville's October 29 notice of complete application describes a 38-storey mixed-use building beside Oakville GO with 429 homes, 580.5 square metres of commercial space and 84 underground parking spaces. No public meeting date is set.",
+  "summary": "A 38-storey, 429-unit Midtown tower at 118–132 Cross Avenue is now a complete application.",
+  "tldr": [
+    "The Town's October 29 notice describes a 38-storey building with 429 homes, 580.5 square metres of commercial space and 84 parking spaces below grade.",
+    "In September the Town's applications layer described the files as a 50-storey, 560-unit condominium; its unit-count field read 429.",
+    "No public meeting is scheduled yet; written comments go to the Town Clerk, and a written request gets you notice of Council's decision."
+  ],
+  "whyItMatters": "The proposal would put 429 homes on one Midtown block beside Oakville GO, and Council will decide the official plan and zoning amendments filed for it.",
+  "publishedAt": "2026-10-30",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [
+    "midtown-oakville"
+  ],
+  "developments": [
+    "118-cross-ave"
+  ],
+  "place": {
+    "focal": [
+      {
+        "development": "118-cross-ave",
+        "label": "118–132 Cross Ave"
+      }
+    ],
+    "nearby": [
+      {
+        "reference": "go-oakville",
+        "label": "Oakville GO"
+      }
+    ]
+  },
+  "seoTitle": "118–132 Cross Ave, Oakville: 38-storey tower proposed",
+  "seoDescription": "The Town's Oct. 29, 2026 notice for 118–132 Cross Avenue in Midtown Oakville describes a 38-storey building with 429 homes and 84 parking spaces.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is proposed",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville issued a notice of complete application on Thursday, October 29, 2026 for an official plan amendment and a zoning by-law amendment at 118–132 Cross Avenue in Midtown, on the south side of Cross Avenue, east of Lyons Lane and north of Oakville GO station. The notice describes a 38-storey mixed-use building containing 429 residential units and 580.5 square metres of commercial space on the ground and second floors, with 84 parking spaces below grade. The Town's application page describes it the same way: a proposed 38-storey, 429-unit mixed-use condominium fronting Cross Avenue."
+    },
+    {
+      "kind": "facts",
+      "caption": "The application (Town of Oakville notice of October 29, 2026, application page and planning applications layer)",
+      "rows": [
+        {
+          "label": "Site",
+          "value": "118–132 Cross Avenue, Midtown Oakville (Ward 3)"
+        },
+        {
+          "label": "Files",
+          "value": "Official plan amendment OPA 1614.84 and zoning by-law amendment Z.1614.84"
+        },
+        {
+          "label": "Building",
+          "value": "38-storey mixed-use building"
+        },
+        {
+          "label": "Homes",
+          "value": "429 residential units"
+        },
+        {
+          "label": "Commercial space",
+          "value": "580.5 square metres on the ground and second floors"
+        },
+        {
+          "label": "Parking",
+          "value": "84 spaces below grade"
+        },
+        {
+          "label": "Status",
+          "value": "In circulation; the Town's layer records the application as complete on October 16"
+        },
+        {
+          "label": "Public meeting",
+          "value": "Not yet scheduled"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the applicant's report adds",
+      "id": "applicant-report"
+    },
+    {
+      "kind": "p",
+      "text": "The planning and urban design rationale filed with the application, dated August 2026, gives more detail. It describes a tower 131.5 metres tall including a 7.0-metre mechanical penthouse, with 31,980.6 square metres of gross floor area on a 2,466-square-metre site, a density of 12.97 times the lot area. Its unit mix is 32 studios, 250 one-bedroom, 109 two-bedroom and 38 three-bedroom units. The report says 21 of the 84 parking spaces would be shared by residential visitors and the commercial uses, and that no balconies are proposed."
+    },
+    {
+      "kind": "p",
+      "text": "These are the applicant's own figures. The Town has not yet reported on the application."
+    },
+    {
+      "kind": "section",
+      "heading": "50 storeys in September, 38 in the notice",
+      "id": "earlier-figures"
+    },
+    {
+      "kind": "p",
+      "text": "When OakvilleIQ first reported the filing on October 20, the Town's development-applications layer, as retrieved on September 29, described the two folders for 118 Cross Avenue as a 50-storey, 42,000-square-metre, 560-unit mixed-use condominium with 1,000 square metres of commercial space, while the same records' unit-count field read 429. The Town's October 29 notice and application page now state 38 storeys and 429 units. The layer's written description still read 50 storeys and 560 units when it was checked on October 30, and the applicant's report, dated August 2026, describes 38 storeys and 429 units."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it sits in Midtown",
+      "id": "midtown"
+    },
+    {
+      "kind": "p",
+      "text": "118–132 Cross Avenue is not one of the four transit-oriented community sites in Midtown that the Town lists as covered by the Province's Minister's Zoning Orders, which are on Cross Avenue, Argus Road and South Service Road East. The Town's page on those orders says its own Midtown plan, OPA 70, would make building heights in the range of 27 to 36 storeys possible, depending on the community benefits provided."
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "comment"
+    },
+    {
+      "kind": "p",
+      "text": "The submitted reports, studies and plans are on the Town's application page. The Town says anyone who wants a written comment presented to Council, or wants to be told of Council's decision, must make a written request to the Town Clerk at townclerk@oakville.ca or 1225 Trafalgar Road, Oakville, ON L6H 0H3. The notice says the people who may appeal an official plan or zoning amendment to the Ontario Land Tribunal are limited to those listed in subsections 17(24) and 34(19) of the Planning Act, and that they lose that right if they make no oral or written submission before Council decides."
+    },
+    {
+      "kind": "note",
+      "text": "Proposal details are from the Town of Oakville's October 29, 2026 notice and application page. Height, floor area, density and unit mix are the applicant's figures from its planning report. The applicant is not named in this story."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of complete application for a proposed Official Plan Amendment and Zoning By-law Amendment for 118-132 Cross Avenue",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-complete-application-for-a-proposed-opa-and-zba-for-118-132-cross-avenue/",
+      "published": "2026-10-29",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "118 to 132 Cross Avenue - OPA 1614.84 and Z.1614.84 (application page)",
+      "url": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-3-development-and-site-plan-applications/balbir-singh-sanghera-118-to-132-cross-avenue-opa-1614-84-and-z-1614-84/",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Submission 1 - Planning Justification Report (Planning & Urban Design Rationale, 118, 122, 126, 128 & 132 Cross Avenue, August 2026)",
+      "url": "https://www.oakville.ca/getmedia/af44a246-c9b6-49d5-b63d-32a09681dd01/da-161484-PJR-S1.pdf",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning Applications (open data layer)",
+      "url": "https://services5.arcgis.com/QJebCdoMf4PF8fJP/arcgis/rest/services/PlanningApplications/FeatureServer/0",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Province of Ontario's Transit-Oriented Communities",
+      "url": "https://www.oakville.ca/business-development/planning-development/official-plan/official-plan-review/growth-area-reviews/midtown-oakville-growth-area-review/province-of-ontario-s-transit-oriented-communities/",
+      "retrieved": "2026-10-30"
+    }
+  ],
+  "relatedStories": [
+    "oakville-development-digest-2026-10-19",
+    "midtown-oakville-zoning-orders-38-storeys",
+    "oakville-inclusionary-zoning-go-stations"
+  ]
+}

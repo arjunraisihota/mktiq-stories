@@ -1,0 +1,126 @@
+{
+  "slug": "hamilton-better-homes-retrofit-loans-second-intake",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton approves a second round of zero-interest Better Homes Hamilton home retrofit loans",
+  "dek": "Council has approved a second intake of the Better Homes Hamilton pilot, which lends homeowners up to $20,000 at zero interest for energy retrofits. About $643,000 in loan funds is left; all 20 first-round participants installed heat pumps.",
+  "summary": "Second intake approved for the City's zero-interest home energy retrofit loan pilot.",
+  "tldr": [
+    "Council approved a second intake of the Better Homes Hamilton pilot using the $643,278.69 left in its $1 million loan pool.",
+    "Loans are up to $20,000 per household at zero interest, repaid over 10 or 15 years through a charge on the property.",
+    "The first intake drew 165 applications; 20 homeowners completed retrofits, all with air source heat pumps."
+  ],
+  "whyItMatters": "The City is reopening a zero-interest loan for heat pumps and other home energy-efficiency work, and keeping the program running is what lets it apply for federal funding to expand it.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-09",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "status": "approved",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "Better Homes Hamilton: second round of retrofit loans",
+  "seoDescription": "Hamilton Council approved a second intake of Better Homes Hamilton zero-interest retrofit loans of up to $20,000, with about $643,000 left to lend.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The decision",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton City Council on September 9, 2026, approved the General Issues Committee's recommendations on Report PED23106(a), including the launch of a second intake for the Better Homes Hamilton Pilot Program using existing program funding. That item was voted on separately and carried 12 to 2, according to the Council minutes."
+    },
+    {
+      "kind": "p",
+      "text": "Council also directed staff to explore scaling the program up beyond a pilot, including more energy-efficiency measures and new climate resiliency and adaptation measures, and to work with Climate Action Partnership on an application to the Federation of Canadian Municipalities' Residential Resilience Financing program."
+    },
+    {
+      "kind": "facts",
+      "caption": "From staff Report PED23106(a) (September 2, 2026)",
+      "rows": [
+        {
+          "label": "Loan size",
+          "value": "Up to $20,000 per household"
+        },
+        {
+          "label": "Interest",
+          "value": "Zero percent, repaid over 10 or 15 years"
+        },
+        {
+          "label": "Repayment",
+          "value": "Through a local improvement charge on the property"
+        },
+        {
+          "label": "Eligible homes",
+          "value": "Detached, semi-detached and townhouse properties in Hamilton, with all registered owners consenting and taxes in good standing"
+        },
+        {
+          "label": "Loan funds left",
+          "value": "$643,278.69 of the original $1,000,000"
+        },
+        {
+          "label": "Administration funds left",
+          "value": "$254,453.60 of the original $275,000"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How the pilot went",
+      "id": "pilot-results"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The pilot launched in December 2024 after delays the report attributes to the City's cybersecurity incident and the program portal.",
+        "It received 165 unique applications; 20 homeowners completed the program as of June 2026, against a pilot maximum of 50 loans.",
+        "Loans totalled $356,721.31, an average of $17,836.",
+        "Every participating household installed an air source heat pump, and 85% of the homes were detached houses.",
+        "Sixty percent of participants came from Wards 3 and 4; Wards 5, 8, 11, 12 and 15 had no participants."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Staff found the zero-interest loan was one of the biggest drivers of uptake, while the lack of a grant appears to have limited participation. The report also says the majority of participants were likely in higher income brackets than targeted, based on voluntary survey answers."
+    },
+    {
+      "kind": "section",
+      "heading": "How the second intake would work",
+      "id": "second-intake"
+    },
+    {
+      "kind": "p",
+      "text": "The report proposes opening the second intake on an open-to-all, first-come, first-served basis. Keeping an active program is a condition of the Federation of Canadian Municipalities' Scaling Community Efficiency Financing stream, which staff said was scheduled to launch in fall 2026 and includes grant money as well as loans."
+    },
+    {
+      "kind": "note",
+      "text": "Neither the report nor the Council minutes give a date when applications for the second intake open. Homeowners pay for work up front, apart from a 30% contractor deposit, and are reimbursed once receipts are approved, according to the report."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "City Council Minutes 26-017, September 9, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510399",
+      "published": "2026-09-09",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "PED23106(a) – Better Homes Hamilton Pilot Program Outcomes and Next Steps",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=506407",
+      "published": "2026-09-02",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-climate-ready-grant-pilot-2027"
+  ]
+}

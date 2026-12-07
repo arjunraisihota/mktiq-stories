@@ -1,0 +1,140 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-30"
+  },
+  "slug": "oakville-council-final-meeting-2022-2026-term-november-9",
+  "headline": "Oakville's outgoing Council meets on November 9 to recognize the 2022–2026 term, with no other business listed",
+  "dek": "The agenda for the Monday, November 9 Special Council meeting lists a recognition of the 2022–2026 term and a routine confirming by-law. It is the only Council meeting on the Town's calendar before the new term begins on November 15.",
+  "summary": "Oakville's outgoing Council meets November 9 to mark its term; no other business is listed.",
+  "tldr": [
+    "Special Council meets Monday, November 9 at 6:30 p.m. in the Council Chamber; the agenda's one item is a Recognition of 2022–2026 Term of Council.",
+    "The only by-law listed is By-law 2026-147, which confirms the proceedings of the meeting.",
+    "The new Council's term begins November 15; the Town says its inaugural meeting is November 16 at 6:30 p.m. at Town Hall."
+  ],
+  "whyItMatters": "As posted, the agenda gives the outgoing Council no decisions to make beyond a routine confirming by-law before the new term begins.",
+  "publishedAt": "2026-10-30",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Council's last meeting of the term: Nov. 9",
+  "seoDescription": "Oakville's outgoing Council meets Nov. 9, 2026 at 6:30 p.m. to recognize its 2022–2026 term, with no other business listed before the term ends Nov. 14.",
+  "keyDates": [
+    {
+      "date": "2026-11-09",
+      "precision": "day",
+      "time": "18:30",
+      "label": "Special Council meeting: Recognition of the 2022–2026 Term of Council",
+      "event": "oakville-special-council-2026-11-09",
+      "detail": "Council Chamber, Town Hall; open to the public and live-streamed.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "New term of Council begins",
+      "event": "oakville-council-term-2026-begins",
+      "detail": "The four-year term of the Mayor and Council elected on October 26 begins (Municipal Elections Act, 1996, s. 6(1)).",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-16",
+      "precision": "day",
+      "time": "18:30",
+      "label": "Inaugural meeting of the new Oakville Town Council",
+      "event": "oakville-council-inaugural-meeting-2026",
+      "detail": "Town Hall, 1225 Trafalgar Road; the Town says members of Council take their oath of office.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is on the agenda",
+      "id": "agenda"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's eSCRIBE agenda sets a Special Council Meeting for Monday, November 9, 2026, from 6:30 to 10:30 p.m. in the Council Chamber at Town Hall. Town Hall is open to the public and the meeting is live-streamed. After regrets and declarations of pecuniary interest, the agenda lists one item, Recognition of 2022–2026 Term of Council, then By-law 2026-147, described as a by-law to confirm the proceedings of a special meeting of Council, and adjournment."
+    },
+    {
+      "kind": "facts",
+      "caption": "Special Council, November 9, 2026 (Town of Oakville agenda)",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Monday, November 9, 6:30 to 10:30 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Council Chamber, Town Hall, 1225 Trafalgar Road; live-streamed on the Town's website and YouTube channel"
+        },
+        {
+          "label": "Item 3",
+          "value": "Recognition of 2022–2026 Term of Council"
+        },
+        {
+          "label": "Item 4.1",
+          "value": "By-law 2026-147, a by-law to confirm the proceedings of a special meeting of Council"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The only Council meeting before the new term",
+      "id": "before-term"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's meetings calendar, checked October 30, lists no other Council meeting before November 15, when the four-year term of the Council elected on October 26 begins under section 6(1) of the Municipal Elections Act, 1996. The Heritage Oakville Advisory Committee meets on November 10 and the Committee of Adjustment on November 11."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says, in its October 27 release on the official election results, that the new Council's inaugural meeting will be held on Monday, November 16 at 6:30 p.m. at Town Hall, and that members of Council will take their oath of office there. The calendar shows no agenda posted for that meeting yet."
+    },
+    {
+      "kind": "note",
+      "text": "Agendas can be amended before a meeting; check the Town's eSCRIBE page before you go. For meetings that start after 6 p.m., the Town asks for written comments and requests to speak by noon on the day of the meeting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Special Council - November 09, 2026 (agenda)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=81fad21a-f37f-41cf-93ec-368ed8499529&Agenda=Agenda&lang=English",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Meetings calendar (eSCRIBE)",
+      "url": "https://pub-oakville.escribemeetings.com/?FillWidth=1",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Town Clerk releases official results of the 2026 Municipal Election",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-town-clerk-releases-official-results-of-the-2026-municipal-election/",
+      "published": "2026-10-27",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Delegations & Presentations",
+      "url": "https://www.oakville.ca/town-hall/mayor-council-administration/agendas-meetings/delegations-presentations/",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Municipal Elections Act, 1996, S.O. 1996, c. 32 (s. 6(1))",
+      "url": "https://www.ontario.ca/laws/statute/96m32",
+      "retrieved": "2026-10-30"
+    }
+  ],
+  "relatedStories": [
+    "oakville-new-council-inaugural-meeting-november-16-2026",
+    "oakville-council-meeting-calendar-nov-2026-jan-2027",
+    "oakville-council-tracking-list-october-2026-new-council-inherits"
+  ]
+}

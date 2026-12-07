@@ -1,0 +1,94 @@
+{
+  "slug": "guelph-invasive-meningococcal-disease-case-confirmed-november-30-2026-symptoms-wdg-public-health",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-01"
+  },
+  "headline": "Meningococcal disease case confirmed in Guelph: public health lists symptoms, says community risk is low",
+  "dek": "Wellington-Dufferin-Guelph Public Health is notifying people who had close contact with the person between November 18 and November 25. No other cases have been reported.",
+  "summary": "Public health confirms one case of invasive meningococcal disease in Guelph; risk is low.",
+  "tldr": [
+    "Wellington-Dufferin-Guelph Public Health said on November 30, 2026 that it is investigating a confirmed case of invasive meningococcal disease in Guelph.",
+    "The agency is notifying anyone who had close contact with the person between November 18 and November 25; it says no other cases have been reported and the risk to the community remains low.",
+    "Symptoms can look like a bad cold at first and worsen quickly; for questions or missing vaccines, call a healthcare provider or WDG Public Health at 1-800-265-7293 ext. 7006."
+  ],
+  "whyItMatters": "Public health says the disease is rare but progresses rapidly and is preventable by routine vaccination, so Guelph residents are asked to know the symptoms and check their vaccine records.",
+  "publishedAt": "2026-12-01",
+  "publishedTime": "20:51",
+  "eventDate": "2026-11-30",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph meningococcal disease case: symptoms and what to do",
+  "seoDescription": "WDG Public Health confirmed a case of invasive meningococcal disease in Guelph on November 30, 2026. Community risk is low. Symptoms and who to call.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What public health said",
+      "id": "release"
+    },
+    {
+      "kind": "p",
+      "text": "Wellington-Dufferin-Guelph (WDG) Public Health is investigating a confirmed case of invasive meningococcal disease in Guelph, the agency said in a media release dated November 30, 2026. It says no other cases have been reported and the risk to the community remains low."
+    },
+    {
+      "kind": "p",
+      "text": "The release says the case is a teen who is receiving treatment at McMaster Children's Hospital in Hamilton. WDG Public Health is notifying anyone who had close contact with the person between November 18 and November 25. The release gives no other details about the person and does not name a school or any other setting."
+    },
+    {
+      "kind": "section",
+      "heading": "Symptoms to know",
+      "id": "symptoms"
+    },
+    {
+      "kind": "p",
+      "text": "The agency describes invasive meningococcal disease as a rare but serious bacterial infection that spreads through contact with an infected person's saliva or respiratory droplets, and says it is preventable through routine vaccination. Early symptoms may look like a bad cold and can worsen quickly. The release says symptoms may include:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Fever",
+        "A sudden, severe headache",
+        "A stiff, painful neck, especially when putting chin to chest",
+        "Drowsiness, irritability or confusion",
+        "Nausea or vomiting",
+        "Sensitivity to bright light",
+        "A red or purple pinpoint skin rash that does not fade when pressed"
+      ]
+    },
+    {
+      "kind": "quote",
+      "text": "Getting vaccinated is the best way to protect against this disease",
+      "attribution": "Dr. Nicola Mercer, Medical Officer of Health and CEO, WDG Public Health"
+    },
+    {
+      "kind": "section",
+      "heading": "How to limit the spread",
+      "id": "prevention"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Cover your mouth and nose when you cough or sneeze.",
+        "Avoid sharing drinks, food, utensils, lip balm, cigarettes, toothbrushes or mouthpieces.",
+        "Wash your hands often or use hand sanitizer.",
+        "Stay up to date with routine and seasonal vaccines."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For more information on the disease or to book any missing vaccines, the release says to contact a healthcare provider or call WDG Public Health at 1-800-265-7293 ext. 7006."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Wellington-Dufferin-Guelph Public Health",
+      "title": "Media Release: Case of invasive meningococcal disease confirmed in Guelph",
+      "url": "https://wdgpublichealth.ca/news/media-release-case-invasive-meningococcal-disease-confirmed-guelph",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

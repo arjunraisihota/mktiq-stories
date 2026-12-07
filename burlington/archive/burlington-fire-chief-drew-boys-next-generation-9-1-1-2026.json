@@ -1,0 +1,117 @@
+{
+  "slug": "burlington-fire-chief-drew-boys-next-generation-9-1-1-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Drew Boys became Burlington's fire chief in February 2026; in April the fire dispatch centre switched to Next Generation 9-1-1",
+  "dek": "Deputy Chief Drew Boys succeeded retiring Chief Karen Roche on February 9, 2026. Two months later Burlington Fire's communications centre, which dispatches for Burlington and Oakville, moved to the new national 9-1-1 network. Residents still just dial 9-1-1.",
+  "summary": "New fire chief Drew Boys took over Feb. 9; NG9-1-1 went live in April 2026.",
+  "tldr": [
+    "The City named Deputy Fire Chief Drew Boys as Burlington Fire Chief, effective February 9, 2026, after the retirement of Chief Karen Roche.",
+    "On April 9, 2026, the City said Burlington Fire had moved to the Next Generation 9-1-1 network, meeting a federal deadline of the end of March 2027 early.",
+    "Nothing changes for callers: residents dial 9-1-1 as before. Ontario has provided close to $3 million since 2022 for the transition."
+  ],
+  "whyItMatters": "Burlington Fire's communications centre answers fire 9-1-1 calls for both Burlington and Oakville, so its leadership and network affect emergency response in both Burlington and Oakville.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-02-03",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington fire chief Drew Boys; Next Generation 9-1-1 live",
+  "seoDescription": "Drew Boys became Burlington Fire Chief on Feb. 9, 2026, and Burlington Fire moved to Next Generation 9-1-1 in April. What changed and what did not.",
+  "relatedStories": [
+    "burlington-fire-prevention-week-battery-safety-2026"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "A new chief from inside the department",
+      "id": "chief"
+    },
+    {
+      "kind": "p",
+      "text": "On February 3, 2026, the City of Burlington announced that Deputy Fire Chief Drew Boys would become Fire Chief on February 9, 2026, after a competitive recruitment, succeeding Fire Chief Karen Roche, who was retiring. The City said Boys has more than 20 years in the fire service, including senior roles with Brampton Fire and Emergency Services and Oakville Fire before he became Burlington's deputy chief."
+    },
+    {
+      "kind": "p",
+      "text": "As deputy chief he worked on several projects to modernize how Burlington receives and dispatches emergency calls: simultaneous notification, the transition to Next Generation 9-1-1, the Medical Priority Dispatch System, and upgrades to the City's primary and backup fire communications centres. He also sponsored the City's enterprise asset management system and sits on regional, provincial and national committees, including the Ontario Association of Fire Chiefs. Community Services Commissioner Jacqueline Johnson thanked Roche for her many years of service in the City's announcement."
+    },
+    {
+      "kind": "section",
+      "heading": "Next Generation 9-1-1 goes live",
+      "id": "ng911"
+    },
+    {
+      "kind": "p",
+      "text": "On April 9, 2026, the City announced that Burlington Fire had completed its move to the Next Generation 9-1-1 (NG9-1-1) network. The Canadian Radio-television and Telecommunications Commission requires provinces, municipalities and 9-1-1 answering centres across Canada to meet NG9-1-1 standards by the end of March 2027. The older 9-1-1 system was built for landline phones; the new one is designed for smartphones and digital networks."
+    },
+    {
+      "kind": "facts",
+      "caption": "Next Generation 9-1-1 in Burlington, from the City's April 9, 2026 announcement",
+      "rows": [
+        {
+          "label": "Who it covers",
+          "value": "The Burlington Fire Communications Centre, which takes fire 9-1-1 calls and dispatches for the Burlington and Oakville fire departments"
+        },
+        {
+          "label": "What improves",
+          "value": "Backup capacity if a system fails, and cybersecurity protection"
+        },
+        {
+          "label": "What it allows later",
+          "value": "Real-time text and multimedia communication with 9-1-1"
+        },
+        {
+          "label": "Provincial funding",
+          "value": "Close to $3 million from Ontario since 2022"
+        },
+        {
+          "label": "For residents",
+          "value": "No change: dial 9-1-1"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City stressed that the switch does not change how residents reach help. Features such as texting or sending video to 9-1-1 are described as future capabilities the network lays the groundwork for, not services available now."
+    },
+    {
+      "kind": "section",
+      "heading": "Where things stand on November 11, 2026",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The City has posted no announcement of a change in the fire chief's position since February, and its news feed, read through November 9, 2026, contains no further NG9-1-1 update. The national deadline for all answering centres remains the end of March 2027."
+    },
+    {
+      "kind": "note",
+      "text": "From the City of Burlington's announcements of February 3 and April 9, 2026 and its fire department page, read on November 11, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "City of Burlington announces Drew Boys as new Burlington Fire Chief",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-of-burlington-announces-drew-boys-as-new-burlington-fire-chief/",
+      "published": "2026-02-03",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington Fire launches Next Generation 9-1-1 to enhance emergency response communications",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-fire-launches-next-generation-9-1-1-to-enhance-emergency-response-communications/",
+      "published": "2026-04-09",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Fire Department",
+      "url": "https://www.burlington.ca/fire-and-emergency-services/fire-department/",
+      "retrieved": "2026-11-11"
+    }
+  ]
+}

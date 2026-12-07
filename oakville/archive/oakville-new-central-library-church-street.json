@@ -1,0 +1,158 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-07"
+  },
+  "slug": "oakville-new-central-library-church-street",
+  "headline": "Oakville's new Central Library is moving to Church Street and opening in 2030",
+  "dek": "The Oakville Public Library's new Central Library will relocate from 120 Navy Street to 193 Church Street, opening in 2030 as part of the Town's Downtown Cultural Hub. Council approved a design that keeps part of the old building's facade.",
+  "summary": "The new downtown Central Library moves to 193 Church Street, opening in 2030.",
+  "tldr": [
+    "Oakville Public Library's new Central Library will open in 2030, relocating from 120 Navy Street to 193 Church Street in downtown Oakville.",
+    "It is part of the Town's Downtown Cultural Hub; Council approved the “Option 2 - Partial Facade Retained” design in February 2026.",
+    "The library says the new building will be comparable in size to the current Central Library and shaped by community engagement."
+  ],
+  "whyItMatters": "The Central Library is a major downtown public building, so where it moves and when it opens shapes the civic heart of the town for a generation.",
+  "publishedAt": "2026-10-07",
+  "updatedAt": "2026-10-11",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "lat": 43.4460802,
+    "lon": -79.6695297,
+    "label": "193 Church Street"
+  },
+  "topic": "town-hall",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [
+    "old-oakville"
+  ],
+  "townWide": false,
+  "seoTitle": "Oakville's new Central Library opens 2030 on Church St",
+  "seoDescription": "Oakville Public Library's new Central Library relocates from 120 Navy Street to 193 Church Street, opening in 2030 in the Downtown Cultural Hub.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The plan",
+      "id": "the-plan"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville is building a new Central Library downtown, and the Oakville Public Library says it is scheduled to open in 2030. The current Central Library will move from 120 Navy Street to 193 Church Street, a short distance away in the heart of downtown. The project is part of the Town's Downtown Cultural Hub, the plan for the area's cultural buildings."
+    },
+    {
+      "kind": "section",
+      "heading": "What is decided",
+      "id": "decided"
+    },
+    {
+      "kind": "p",
+      "text": "In February 2026, Council approved proceeding with the design the Town calls “Option 2 - Partial Facade Retained,” an approach that keeps part of the existing building's facade rather than replacing it outright. The library presented concept plans in April 2026, and says the new building will be comparable in size to the current Central Library, with the design shaped by public and Indigenous engagement."
+    },
+    {
+      "kind": "facts",
+      "caption": "The new Central Library, from the Town and the library",
+      "rows": [
+        {
+          "label": "Current location",
+          "value": "120 Navy Street"
+        },
+        {
+          "label": "New location",
+          "value": "193 Church Street"
+        },
+        {
+          "label": "Target opening",
+          "value": "2030"
+        },
+        {
+          "label": "Size",
+          "value": "Comparable to the current Central Library"
+        },
+        {
+          "label": "Design approved",
+          "value": "Option 2 - Partial Facade Retained (February 2026)"
+        },
+        {
+          "label": "Part of",
+          "value": "The Town's Downtown Cultural Hub"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "stages",
+      "caption": "Where the project sits",
+      "steps": [
+        {
+          "label": "Design option approved",
+          "detail": "Council chose Option 2 - Partial Facade Retained, February 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Concept plans presented",
+          "detail": "Oakville Public Library shared concept plans, April 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Cultural Hub update to Council",
+          "detail": "Council received an update on the Downtown Cultural Hub, July 2026.",
+          "state": "done"
+        },
+        {
+          "label": "Design development and engagement",
+          "detail": "Community-inspired design continues ahead of construction.",
+          "state": "now"
+        },
+        {
+          "label": "New Central Library opens",
+          "detail": "Scheduled for 2030 at 193 Church Street.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "A central library is civic infrastructure that a town keeps for decades, and Oakville's sits in the heart of its downtown. Moving it a few blocks to Church Street, keeping part of the old building and timing the opening for 2030 are decisions that shape how downtown works long after the construction fencing comes down. For a downtown already managing heritage rules and growth pressure, where the library lands is one of the bigger civic moves on the table."
+    },
+    {
+      "kind": "note",
+      "text": "Cost estimates and claims about parking that have circulated are not stated on the Town's or the library's project pages and are left out here. The figures above are as stated by the Town of Oakville and the Oakville Public Library."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-11",
+      "text": "An earlier version described the new Central Library as the anchor of the Downtown Cultural Hub and the current library as one of downtown Oakville's busiest public buildings. The Town's Downtown Cultural Hub page lists the new Central Library as one of several parts of the initiative, alongside the Oakville Centre for the Performing Arts, Oakville Galleries and Centennial Square, and the sources cited here do not compare visitor numbers."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Downtown Cultural Hub",
+      "url": "https://www.oakville.ca/business-development/planning-development/planning-studies/downtown-plan/downtown-cultural-hub/",
+      "retrieved": "2026-10-07"
+    },
+    {
+      "publisher": "Oakville Public Library",
+      "title": "New Central Library",
+      "url": "https://www.opl.ca/newcentral",
+      "retrieved": "2026-10-07"
+    }
+  ],
+  "relatedStories": [
+    "downtown-oakville-heritage-conservation-district-plan",
+    "oakville-2026-resident-survey-budget"
+  ]
+}

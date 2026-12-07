@@ -1,0 +1,122 @@
+{
+  "slug": "whitby-santa-claus-parade-saturday-december-5-2026-brock-street-road-closures-toy-drives",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Whitby Santa Claus Parade steps off Saturday, December 5 at 10 a.m.: Brock Street closures and two toy drives",
+  "dek": "The parade runs south on Brock Street from Manning Road to Trent Street, with Brock closed between Manning Road and Burns Street and Manning Road closed from 8 a.m. Two toy drives run at Town Hall on December 4 and Iroquois Park from December 7.",
+  "summary": "The Santa Claus Parade runs Brock Street from Manning Road to Trent Street on Dec. 5 at 10 a.m.",
+  "tldr": [
+    "The Whitby Santa Claus Parade starts at 10 a.m. on Saturday, December 5, 2026, at Brock Street North and Manning Road and travels south to Brock Street South and Trent Street.",
+    "The organizers say Brock Street between Manning Road and Burns Street is closed for the parade and Manning Road from Brock Street to Garden Street is closed in both directions from 8 a.m.",
+    "The Town lists CTV's Toy Mountain at Town Hall on Friday, December 4 at 5:30 p.m. and a Stuff-a-VW Taos toy drive at Iroquois Park Sports Centre from December 7 to 22."
+  ],
+  "whyItMatters": "Drivers need to avoid Brock Street and Manning Road around downtown Whitby on Saturday morning, and families can plan where to stand and where to leave toy donations.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Whitby Santa Claus Parade Dec. 5: route, road closures",
+  "seoDescription": "Whitby's Santa Claus Parade starts 10 a.m. Saturday, Dec. 5, 2026 on Brock Street. Route, road closures, parking advice and two toy drives.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "CTV's Toy Mountain at Whitby Town Hall",
+      "detail": "Bring a new, unwrapped toy; the Town lists a 5:30 p.m. start.",
+      "kind": "milestone",
+      "time": "17:30"
+    },
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Whitby Santa Claus Parade",
+      "detail": "10 a.m. on Brock Street; Manning Road closed from 8 a.m.",
+      "kind": "milestone",
+      "time": "10:00"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Stuff-a-VW Taos toy drive begins",
+      "detail": "Iroquois Park Sports Centre lobby, December 7 to 22.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Route and timing",
+      "id": "route"
+    },
+    {
+      "kind": "p",
+      "text": "The Whitby Santa Claus Parade is on Saturday, December 5, 2026. The organizers say the parade starts at the intersection of Brock Street North and Manning Road and travels south on Brock Street, ending at Brock Street South and Trent Street. The Town of Whitby gives a 10 a.m. start. The 2026 theme is \"A True North Christmas\"."
+    },
+    {
+      "kind": "p",
+      "text": "The parade has been held on the first Saturday of December for more than 50 years and features more than 50 organizations, the organizers say. JCI Durham ran it for its first 50 years; the Optimist Club of Brooklin took over in 2022."
+    },
+    {
+      "kind": "section",
+      "heading": "Closures and parking",
+      "id": "closures"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Brock Street between Manning Road and Burns Street will be closed for the parade, the organizers say, and they ask spectators to park on side streets near the route.",
+        "Manning Road from Brock Street to Garden Street is the staging area and will be closed in both directions beginning at 8 a.m.",
+        "Spectators are asked to line up along the sidewalks and boulevards of the route. Parade entries may not throw anything, including candy; individually packaged candy may be handed out at the edge of the road."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Neither source says how long the Brock Street closure lasts or which transit routes are affected."
+    },
+    {
+      "kind": "section",
+      "heading": "Two toy drives",
+      "id": "toys"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "CTV's Toy Mountain",
+          "value": "At Town Hall on Friday, December 4, at 5:30 p.m. The Town asks residents to bring a new, unwrapped toy."
+        },
+        {
+          "label": "Stuff-a-VW Taos",
+          "value": "A Town and Owasco Volkswagen drive: bring a new, unwrapped toy to the Iroquois Park Sports Centre lobby from Monday, December 7 to Tuesday, December 22. The Salvation Army will distribute the toys before Christmas."
+        }
+      ],
+      "caption": "Toy donations listed by the Town"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Whitby Santa Claus Parade (Optimist Club of Brooklin)",
+      "title": "Whitby Santa Claus Parade",
+      "url": "https://whitbysantaclausparade.ca/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Whitby",
+      "title": "The Top Things to Do In Whitby This Holiday Season 2026",
+      "url": "https://www.whitby.ca/news/posts/the-top-things-to-do-in-whitby-this-holiday-season-2026/",
+      "published": "2026-11-12",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "relatedStories": [
+    "whitby-free-holiday-skates-december-22-31-2026-free-parking-lots-5-and-6-until-january-2"
+  ]
+}

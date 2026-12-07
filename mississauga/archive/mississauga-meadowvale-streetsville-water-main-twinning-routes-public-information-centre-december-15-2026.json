@@ -1,0 +1,108 @@
+{
+  "slug": "mississauga-meadowvale-streetsville-water-main-twinning-routes-public-information-centre-december-15-2026",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Peel picks routes to twin Meadowvale and Streetsville water mains; Mississauga drop-in is Dec. 15",
+  "dek": "The recommended routes run along Winston Churchill Boulevard, Eglinton Avenue, Erin Mills Parkway, Erin Centre Boulevard and hydro corridors. Peel wants survey comments by Jan. 5, 2027.",
+  "summary": "Peel shows recommended water main routes in west Mississauga on Dec. 15.",
+  "tldr": [
+    "Peel Region has identified recommended routes to twin the Meadowvale North and Streetsville transmission mains in Mississauga.",
+    "A drop-in public information centre is set for Tuesday, December 15, 5:30 to 7:30 p.m., at Meadowvale Library, 6655 Glen Erin Drive.",
+    "An online survey follows, with comments asked for by January 5, 2027; the preferred routes are not yet confirmed."
+  ],
+  "whyItMatters": "The recommended routes run along several major west Mississauga roads, and residents can comment before the Region confirms which routes it prefers.",
+  "whatsNext": "The Region says it will consider feedback before confirming the preferred routes, and a third public information centre is planned later in the study.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:01",
+  "eventDate": "2026-11-24",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "meadowvale-neighbourhood",
+    "streetsville-neighbourhood"
+  ],
+  "seoTitle": "Mississauga water main routes: Dec. 15 Meadowvale drop-in",
+  "seoDescription": "Peel recommends routes to twin the Meadowvale North and Streetsville water mains. Drop in Dec. 15 at Meadowvale Library; survey closes Jan. 5.",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "time": "17:30",
+      "precision": "day",
+      "label": "Public information centre on the water main routes, Meadowvale Library",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "Online survey on the recommended water main routes closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Peel is proposing",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Region plans to twin two large water pipes in west Mississauga, the Meadowvale North and Streetsville transmission mains, to increase water supply capacity and support future growth in the west of the Region. Its public notice, first issued on November 24, 2026, says recommended routes have been identified through a Schedule C Municipal Class Environmental Assessment, and that public feedback will be considered before the preferred routes are confirmed."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the recommended routes run",
+      "id": "routes"
+    },
+    {
+      "kind": "facts",
+      "caption": "Recommended routes in the Region's notice",
+      "rows": [
+        {
+          "label": "Streetsville Transmission Main",
+          "value": "From Herridge Pumping Station to Streetsville Reservoir along an existing hydro corridor, Winston Churchill Boulevard, Eglinton Avenue and Erin Mills Parkway"
+        },
+        {
+          "label": "Related connection",
+          "value": "A new watermain along Burnhamthorpe Road to tie the new Streetsville main into the existing water transmission system"
+        },
+        {
+          "label": "Meadowvale North Transmission Main",
+          "value": "From Streetsville Pumping Station to Meadowvale North Reservoir along Erin Centre Boulevard, Winston Churchill Boulevard and an existing hydro corridor"
+        },
+        {
+          "label": "Related connection",
+          "value": "A new watermain along Britannia Road to tie the new Meadowvale North main into the existing system"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to see the plans and comment",
+      "id": "comment"
+    },
+    {
+      "kind": "p",
+      "text": "The second public information centre is an informal drop-in on Tuesday, December 15, from 5:30 p.m. to 7:30 p.m., in Program Room 1 at Meadowvale Library, 6655 Glen Erin Drive. The Region says visitors can review the recommended routes, learn how they were chosen, speak with the project team and share feedback."
+    },
+    {
+      "kind": "p",
+      "text": "After the session, display boards and an online survey are to be posted on the project website, and the Region asks that surveys be completed by January 5, 2027. Findings and consultation will be documented in an Environmental Study Report, to be made available for public review when the study concludes."
+    },
+    {
+      "kind": "note",
+      "text": "The notice does not give a construction start date, a cost, the length of the new pipes or any expected road closures. The Region's notice lists a project manager as the contact for questions and for accommodation requests."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Peel Region",
+      "title": "Notice of Public Information Centre 2 for Twinning of Meadowvale North and Streetsville Transmission Mains",
+      "url": "https://www.peelregion.ca/public-notices/notice-public-information-centre-2-twinning-meadowvale-north-streetsville-transmission-mains",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

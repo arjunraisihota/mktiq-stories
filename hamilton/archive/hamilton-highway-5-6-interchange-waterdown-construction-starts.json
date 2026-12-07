@@ -1,0 +1,125 @@
+{
+  "slug": "hamilton-highway-5-6-interchange-waterdown-construction-starts",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-01"
+  },
+  "headline": "Ontario starts building a new Highway 5 and 6 interchange in Waterdown",
+  "dek": "Ontario's Ministry of Transportation says construction has started on an interchange that will carry Highway 5 over Highway 6, with new ramps, a wider Highway 5, a commuter parking lot and multi-use paths. It has not said when the work will finish.",
+  "summary": "Ontario has started building a Highway 5 and 6 interchange in Waterdown; no completion date given.",
+  "tldr": [
+    "Ontario's Ministry of Transportation said on October 30 that construction has started on a new interchange at Highways 5 and 6 in Waterdown.",
+    "A new bridge will carry Highway 5 over Highway 6 with new ramps, and part of Highway 5 will be widened to six lanes, the release says.",
+    "The province's highway program lists an estimated cost range of $100 million to $250 million, and its target completion as not available."
+  ],
+  "whyItMatters": "The province says the interchange will replace a busy intersection that drivers from Hamilton and Burlington rely on, but it has not yet published lane-closure or staging details for the construction.",
+  "publishedAt": "2026-11-01",
+  "eventDate": "2026-10-30",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Waterdown Highway 5 and 6 interchange: construction starts",
+  "seoDescription": "Ontario has started building an interchange carrying Highway 5 over Highway 6 in Waterdown, with new ramps, a wider Highway 5 and a commuter parking lot.",
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "Ontario announces construction has started on the Highway 5 and 6 interchange in Waterdown",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the province announced",
+      "id": "announcement"
+    },
+    {
+      "kind": "p",
+      "text": "The Ontario government has started construction on a new interchange at Highways 5 and 6 in Waterdown, the Ministry of Transportation said in a news release on October 30, 2026. The release says a new bridge will carry Highway 5 over Highway 6, with new on- and off-ramps to move traffic through the interchange. The project also includes widening a section of Highway 5 to six lanes, building a new commuter parking lot and adding multi-use paths for pedestrians and cyclists."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Ministry of Transportation's October 30, 2026 release and its 2026-2029 Southern Highways Program",
+      "rows": [
+        {
+          "label": "Main work",
+          "value": "A new bridge carrying Highway 5 over Highway 6, with new on- and off-ramps"
+        },
+        {
+          "label": "Also included",
+          "value": "Widening part of Highway 5 to six lanes, a commuter parking lot, multi-use paths, and new municipal roads, water mains and sanitary sewers needed for the interchange"
+        },
+        {
+          "label": "Contractor",
+          "value": "GIP Paving Inc., according to the release"
+        },
+        {
+          "label": "Estimated cost range",
+          "value": "$100 million to $250 million, in the Ministry's highway program table"
+        },
+        {
+          "label": "Target completion",
+          "value": "Listed as not available in the highway program table; the release gives no date"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What has not been published",
+      "id": "not-published"
+    },
+    {
+      "kind": "p",
+      "text": "The release does not give a cost, a completion date or a plan for lane closures or construction staging. The Ministry's 2026-2029 Southern Highways Program, a table dated August 2026, lists the Highway 5 at Highway 6 interchange in Hamilton as a new interchange with its design complete, delivered as a design-bid-build contract, with an estimated cost range of $100 million to $250 million and a target completion of not available. As of November 1, the City of Hamilton's list of scheduled lane restrictions and road closures had no entry for the work."
+    },
+    {
+      "kind": "section",
+      "heading": "What officials said",
+      "id": "officials"
+    },
+    {
+      "kind": "p",
+      "text": "Transportation Minister Prabmeet Sarkaria said in the release that the government is replacing what he called a busy intersection with an interchange to reduce gridlock and improve safety for the drivers who rely on the route. The release also quotes three Hamilton-area MPPs, Donna Skelly (Flamborough-Glanbrook), Monica Ciriello (Hamilton Mountain) and Jeff Beattie (Hamilton East-Stoney Creek), as well as two construction industry groups and the Ontario Chamber of Commerce."
+    },
+    {
+      "kind": "p",
+      "text": "The interchange is a provincial highway project. It is separate from the City's East West Road Corridor, also called the Waterdown By-Pass, which we reported on in October."
+    },
+    {
+      "kind": "note",
+      "text": "The cost range and completion status come from the Ministry's published highway program table, not the release. The table also gives a project length of 6.0 kilometres, which the release does not explain, so this story does not describe it as the size of the interchange."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Starting Construction on New Interchange in Waterdown",
+      "url": "https://news.ontario.ca/en/release/1008227/ontario-starting-construction-on-new-interchange-in-waterdown",
+      "published": "2026-10-30",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "2026-2029 Southern Highways Program",
+      "url": "https://www.ontario.ca/files/2026-08/mto-shp-summer-2026-en-2026-08-07.pdf",
+      "published": "2026-08-07",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Scheduled Lane Restrictions & Road Closures",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/driving-traffic/lane-restrictions-and-road-closures",
+      "published": "2026-10-30",
+      "retrieved": "2026-11-01"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-waterdown-bypass-archaeology-facilitator"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "peel-district-school-board-kindergarten-registration-2027-2028-children-born-2023-december-1-info-session",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Kindergarten in Peel public schools: children born in 2023 can now be registered for September 2027",
+  "dek": "The Peel District School Board is taking kindergarten registrations for the 2027-28 school year from families of children born in 2023, and holds a virtual information session for those families on Tuesday, December 1, from 6 to 7 p.m.",
+  "summary": "Registration is open for children born in 2023; a virtual information night runs Dec. 1.",
+  "tldr": [
+    "Children born in 2023 can start kindergarten in September 2027; PDSB's online registration for the 2027-28 year is open.",
+    "The board's virtual Ready, Set, Enrol! information session is on December 1, 2026, from 6 to 7 p.m.; registration for it is through the board's kindergarten page.",
+    "Children born in 2022 can still be registered for the current 2026-27 school year."
+  ],
+  "whyItMatters": "Brampton children born in 2023 are of age for kindergarten in September 2027, and families of children who need extra support are asked to send planning information with the registration.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-24",
+  "author": "BramptonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peel public school kindergarten registration for 2027-28",
+  "seoDescription": "Peel District School Board kindergarten registration is open for children born in 2023, with a virtual information session on December 1, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "time": "18:00",
+      "label": "PDSB Ready, Set, Enrol! kindergarten information session (virtual)",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Who can register",
+      "id": "who"
+    },
+    {
+      "kind": "p",
+      "text": "On November 24, 2026, the Peel District School Board (PDSB) said that children born in 2023 can start kindergarten in September 2027. Its kindergarten page offers online registration for the 2027-28 school year (September 2027 to June 2028) for those children, and for the current 2026-27 year for children born in 2022."
+    },
+    {
+      "kind": "facts",
+      "caption": "PDSB kindergarten registration, as set out on the board's kindergarten page",
+      "rows": [
+        {
+          "label": "Born in 2023",
+          "value": "Register for 2027-28 (September 2027 to June 2028)"
+        },
+        {
+          "label": "Born in 2022",
+          "value": "Register for the current 2026-27 school year"
+        },
+        {
+          "label": "Information session",
+          "value": "Tuesday, December 1, 2026, 6 to 7 p.m., online"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The December 1 information session",
+      "id": "info-session"
+    },
+    {
+      "kind": "p",
+      "text": "The board's Ready, Set, Enrol! virtual session covers the kindergarten program, how PDSB supports early learning, transportation options, child care resources and more. Families register for it through a link on peelschools.org/Kindergarten, which also has a step-by-step registration guide."
+    },
+    {
+      "kind": "section",
+      "heading": "Children who need extra support",
+      "id": "support"
+    },
+    {
+      "kind": "p",
+      "text": "For children with a developmental disability, autism, fetal alcohol spectrum disorder, a physical disability, hearing or vision loss or complex medical needs, the board asks families to complete its Planning for Entry Form and upload it, with any supporting documents, during the online registration. Schools will then follow up with the family, the board says. PDSB's Special Education Department can be reached at 905-890-1010, extension 2315 or 2198."
+    },
+    {
+      "kind": "note",
+      "text": "The board's page lists a separate in-person planning session for families of children needing individualized supports at its Central Board Office, but gives its date as January 28, 2026, which has already passed; we have left it out until the board confirms the 2027 date. The page says the board does not have a registration deadline."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Peel District School Board",
+      "title": "Ready, Set, Enrol! Kindergarten Virtual Information Session",
+      "url": "https://www.peelschools.org/news/ready-set-enrol-",
+      "published": "2026-11-24",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Peel District School Board",
+      "title": "Kindergarten",
+      "url": "https://www.peelschools.org/Kindergarten",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

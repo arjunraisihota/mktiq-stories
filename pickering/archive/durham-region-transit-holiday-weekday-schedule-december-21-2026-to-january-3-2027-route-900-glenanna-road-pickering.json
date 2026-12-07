@@ -1,0 +1,91 @@
+{
+  "slug": "durham-region-transit-holiday-weekday-schedule-december-21-2026-to-january-3-2027-route-900-glenanna-road-pickering",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "DRT holiday weekday schedules run December 21 to January 3; Route 900 to Glenanna Road is less frequent",
+  "dek": "Durham Region Transit lists changes on nine routes and no weekday service on two others, with a special schedule on December 25 and weekend schedules on December 26 and January 1.",
+  "summary": "Durham Region Transit will run holiday weekday schedules on several routes from December 21, 2026, to January 3, 2027, including less frequent Route 900 service to Glenanna Road in Pickering.",
+  "tldr": [
+    "Holiday Weekday schedules apply on Routes 216, 301, 319, 900, 901, 902, 905, 915 and 916 on weekdays from December 21 to January 3; Routes 920 and 921 have no weekday service.",
+    "West of Glenanna Road, Route 900 drops to a bus every 30 minutes (from 25); from Glenanna Road east to Ritson Road in Oshawa it runs every 15 minutes (from 12).",
+    "December 25 has a special schedule and January 1 a weekend schedule."
+  ],
+  "whyItMatters": "Riders on the affected routes, including Route 900 to Glenanna Road in Pickering, should check the holiday schedules before travelling.",
+  "whatsNext": "The holiday schedules begin on Monday, December 21, 2026.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "PickeringIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "DRT holiday schedules Dec 21 to Jan 3, Route 900",
+  "seoDescription": "Durham Region Transit holiday service December 21, 2026, to January 3, 2027: Route 900 to Glenanna Road in Pickering runs less often.",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "DRT holiday service period begins",
+      "detail": "Holiday Weekday schedules on nine routes; no weekday service on Routes 920 and 921.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "DRT holiday service period ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Which routes change",
+      "id": "routes"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region Transit (DRT) is trimming weekday service for the holiday weeks, from December 21, 2026, to January 3, 2027, saying fewer people travel then. For Pickering riders the main change is on Route 900. Any route DRT does not name keeps its usual weekday timetable."
+    },
+    {
+      "kind": "facts",
+      "caption": "Weekday changes listed by DRT",
+      "rows": [
+        {
+          "label": "Route 900, west of Glenanna Road",
+          "value": "A bus every 30 minutes, not every 25"
+        },
+        {
+          "label": "Route 900, Glenanna Road to Ritson Road (Oshawa)",
+          "value": "A bus every 15 minutes, not every 12"
+        },
+        {
+          "label": "Other routes on the list",
+          "value": "216 (no 216C trips; peak buses every 30 minutes, not 15); 301 and 319 (no midday trips, roughly 9 am to 4 pm; DRT On Demand or 311 instead); 901 (every 15 minutes, not 10, Bond Street to North Campus); 902, 915 and 916 (every 30 minutes, not 20); 905 (every 30 minutes, not 15, Whitby Station to Windfields Farm Drive)"
+        },
+        {
+          "label": "Routes 920 and 921",
+          "value": "Weekday service suspended"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday dates",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The reduced timetables apply on the weekdays of both holiday weeks (Monday to Thursday, December 21 to 24 and December 28 to 31). Christmas Day has its own schedule, and Boxing Day weekend, New Year's Day and January 2 and 3 run on the weekend timetable. DRT says trip times may shift, so check the holiday schedule for your route before you leave."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region Transit",
+      "title": "December 2026 service updates",
+      "url": "https://www.durhamregiontransit.com/routes-and-schedules/december-2026-service-updates/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

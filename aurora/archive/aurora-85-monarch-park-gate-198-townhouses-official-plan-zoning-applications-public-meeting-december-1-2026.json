@@ -1,0 +1,109 @@
+{
+  "slug": "aurora-85-monarch-park-gate-198-townhouses-official-plan-zoning-applications-public-meeting-december-1-2026",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora: 198 rear-lane townhouses proposed at 85 Monarch Park Gate; statutory public meeting held Dec. 1",
+  "dek": "Official plan and zoning amendments OPA-2026-02 and ZBA-2026-01 were on the Dec. 1 Council Public Planning agenda. Staff recommended that comments be addressed in a later report to the Committee of the Whole.",
+  "summary": "A 198-unit townhouse proposal at 85 Monarch Park Gate had its public planning meeting on December 1.",
+  "tldr": [
+    "The Town's Council Public Planning meeting on Tuesday, December 1, 2026 had one item: official plan and zoning amendments for 85 Monarch Park Gate (files OPA-2026-02 and ZBA-2026-01).",
+    "The Town's application page describes 198 three-storey rear-lane townhouses in 30 blocks of 4 to 9 units, at 41.98 units per hectare.",
+    "Staff recommended that comments from the meeting be addressed in a report to a future Committee of the Whole meeting; the application is listed as under review."
+  ],
+  "whyItMatters": "Residents who live near Monarch Park Gate can see what is proposed and how comments feed into a later staff report; the application is still under review and nothing has been decided.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-12-01",
+  "author": "AuroraIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [
+    "aurora-centre-north"
+  ],
+  "place": {
+    "focal": [
+      {
+        "lat": 44.021034,
+        "lon": -79.419512,
+        "label": "85 Monarch Park Gate"
+      }
+    ]
+  },
+  "seoTitle": "Aurora 85 Monarch Park Gate: 198 townhouses proposed",
+  "seoDescription": "Aurora's Dec. 1, 2026 public planning meeting covered 198 townhouses at 85 Monarch Park Gate. Under review; comments go to a later report.",
+  "status": "under-review",
+  "statusAsOf": "2026-12-03",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town's record shows",
+      "id": "record"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora's revised agenda for its Council Public Planning meeting on Tuesday, December 1, 2026 lists one planning application: report PDS26-106, an application for an official plan amendment and zoning by-law amendment by Aurora-Leslie Developments Ltd. for 85 Monarch Park Gate, described in the report title as Block 28, Plan 65M-4650. The file numbers are OPA-2026-02 and ZBA-2026-01. Council Public Planning is the Town's statutory public meeting for planning applications."
+    },
+    {
+      "kind": "p",
+      "text": "The Town's page for the application, listed under its Ward 6 planning applications, gives the status as Under Review and describes the proposal."
+    },
+    {
+      "kind": "facts",
+      "caption": "Proposal, as the Town's application page describes it",
+      "rows": [
+        {
+          "label": "Homes",
+          "value": "198 dwelling units"
+        },
+        {
+          "label": "Form",
+          "value": "3-storey rear-lane townhouses with integrated 2-car garages, in 30 blocks of 4 to 9 units"
+        },
+        {
+          "label": "Height",
+          "value": "Maximum 13 metres"
+        },
+        {
+          "label": "Density",
+          "value": "41.98 units per hectare"
+        },
+        {
+          "label": "Parking",
+          "value": "848 spaces in total, including visitor and barrier-free spaces"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Staff recommended that Report PDS26-106 be received and that the comments presented at the statutory public meeting be addressed by Planning and Development Services in a report to a future Committee of the Whole meeting. The agenda attaches the draft official plan amendment, the draft zoning by-law, figures, a staff presentation and an applicant presentation. The Town's page lists a planning interested party and speaker request form."
+    },
+    {
+      "kind": "note",
+      "text": "The agenda records what was scheduled, not what was said: it does not show who spoke at the December 1 meeting or any decision. The Town's page gives the parking total of 848 spaces, but its own breakdown figures do not add up to that total, so only the total is used here. No date is given for the future report."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Council Public Planning revised agenda, December 1, 2026 (item 5.1, PDS26-106)",
+      "url": "https://pub-auroraon.escribemeetings.com/Meeting.aspx?Id=b4413ddd-e08f-4e19-b20b-6831eb1bbfd1&Agenda=Merged&lang=English",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "85 Monarch Park Gate (planning application)",
+      "url": "https://www.aurora.ca/business-and-development/planning-and-development/applications-by-ward/ward-6-planning-applications/85-monarch-park-gate/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

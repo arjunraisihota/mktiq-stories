@@ -1,0 +1,110 @@
+{
+  "slug": "erin-meadows-community-centre-library-25th-anniversary-time-capsule-december-5-2026",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Erin Meadows Community Centre and Library marks 25 years with free event and time capsule opening Dec. 5",
+  "dek": "The City of Mississauga is holding a free, family-friendly celebration at 2800 Erin Centre Blvd. on Saturday, December 5, from 10 a.m. to noon. A time capsule sealed 25 years ago will be opened at the official ceremony.",
+  "summary": "Free 25th anniversary event at Erin Meadows on Saturday, Dec. 5, with a time capsule opening.",
+  "tldr": [
+    "Erin Meadows Community Centre and Library celebrates its 25th anniversary on Saturday, December 5, 2026, from 10 a.m. to 12 p.m.",
+    "The official ceremony at 10 a.m. includes the opening of a 25-year time capsule.",
+    "Free activities start at 10:30 a.m.; admission is free."
+  ],
+  "whyItMatters": "Families near Erin Centre Boulevard get a free Saturday morning event at their own community centre, and anyone who was there when it opened in 2001 can see the time capsule opened.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "11:33",
+  "eventDate": "2026-12-02",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "records": {
+    "facilities": [
+      "erin-meadows-community-centre"
+    ]
+  },
+  "place": {
+    "focal": [
+      {
+        "facility": "erin-meadows-community-centre"
+      }
+    ]
+  },
+  "seoTitle": "Erin Meadows 25th anniversary: free event Dec. 5",
+  "seoDescription": "Erin Meadows Community Centre and Library turns 25. A free celebration with a time capsule opening runs Saturday, Dec. 5, 10 a.m. to noon in Mississauga.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "time": "10:00",
+      "precision": "day",
+      "label": "Erin Meadows Community Centre and Library 25th anniversary celebration",
+      "detail": "10 a.m. to 12 p.m., 2800 Erin Centre Blvd. Free.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what-is-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga is inviting the public to mark 25 years of Erin Meadows Community Centre and Library on Saturday, December 5, 2026. In a media advisory dated December 2, the City describes a free, family-friendly celebration with activities and giveaways, including the opening of a time capsule."
+    },
+    {
+      "kind": "facts",
+      "caption": "Erin Meadows 25th anniversary",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, December 5, 2026"
+        },
+        {
+          "label": "10 a.m.",
+          "value": "Official ceremony with Mayor Tedjo, Members of Council, dignitaries and special guests, including the opening of the 25-year time capsule"
+        },
+        {
+          "label": "10:30 a.m.",
+          "value": "Free activities and programming begin: face painting, balloon animals, giveaways, button making and snacks"
+        },
+        {
+          "label": "12 p.m.",
+          "value": "Event concludes"
+        },
+        {
+          "label": "Place",
+          "value": "Erin Meadows Community Centre and Library, 2800 Erin Centre Blvd."
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "About the centre",
+      "id": "about-the-centre"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the facility opened on September 15, 2001, and brings recreation, library and learning opportunities together in one shared space at 2800 Erin Centre Blvd."
+    },
+    {
+      "kind": "note",
+      "text": "The advisory does not say what the time capsule contains or whether registration is needed; it points to the City's event calendar listing for more information."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Celebrate 25 years of memories at Erin Meadows Community Centre and Library",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/celebrate-25-years-of-memories-at-erin-meadows-community-centre-and-library/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

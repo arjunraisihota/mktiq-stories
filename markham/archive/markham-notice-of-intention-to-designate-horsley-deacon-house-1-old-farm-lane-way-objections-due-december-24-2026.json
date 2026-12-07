@@ -1,0 +1,90 @@
+{
+  "slug": "markham-notice-of-intention-to-designate-horsley-deacon-house-1-old-farm-lane-way-objections-due-december-24-2026",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Markham gives notice it intends to designate the Horsley-Deacon House at 1 Old Farm Lane Way",
+  "dek": "Written objections are due by 4:30 p.m. on December 24, 2026; the notice describes a fieldstone farmhouse overlooking Berczy Creek.",
+  "summary": "Markham intends to heritage-designate 1 Old Farm Lane Way; objections due December 24.",
+  "tldr": [
+    "The City of Markham's notice is dated November 24, 2026 and covers the Horsley-Deacon House, 1 Old Farm Lane Way.",
+    "Objections must be in writing, with reasons, by 4:30 p.m. on December 24, 2026.",
+    "If an objection is received the Clerk refers the matter to council for reconsideration."
+  ],
+  "whyItMatters": "Designation under Part IV of the Ontario Heritage Act is the City's way to recognize a property's cultural heritage value, and the notice period is when an owner or resident can object.",
+  "whatsNext": "Objections close December 24 at 4:30 p.m.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-11-24",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "markham-cathedral"
+  ],
+  "townWide": false,
+  "place": {
+    "focal": [
+      {
+        "lat": 43.87985,
+        "lon": -79.335084,
+        "label": "1 Old Farm Lane Way"
+      }
+    ]
+  },
+  "seoTitle": "Markham heritage notice: 1 Old Farm Lane Way",
+  "seoDescription": "Markham intends to designate the Horsley-Deacon House at 1 Old Farm Lane Way. Written objections are due by 4:30 p.m. Dec. 24, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Objections to the intention to designate due",
+      "kind": "deadline",
+      "detail": "In writing, with reasons and relevant facts.",
+      "time": "16:30"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The notice",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "Under a Notice of Intention to Designate dated November 24, 2026, the Council of the City of Markham states that it intends to designate the Horsley-Deacon House at 1 Old Farm Lane Way for cultural heritage value or interest under Part IV of the Ontario Heritage Act."
+    },
+    {
+      "kind": "p",
+      "text": "The notice says the house has design and physical value as a locally unique example of a mid-nineteenth century fieldstone farmhouse that was transformed into a country estate house with hewn log wings, added in the early to mid-1980s using material salvaged from nineteenth century log houses. It cites historical and associative value for the theme of immigration and the Horsley family, who came from England, and contextual value for the site overlooking Berczy Creek, where the house has stood since 1858."
+    },
+    {
+      "kind": "section",
+      "heading": "How to object",
+      "id": "object"
+    },
+    {
+      "kind": "p",
+      "text": "Any person may object in writing, including the reasons and all relevant facts, on or before 4:30 p.m. on December 24, 2026. Send it by registered mail or deliver it in person to the Clerk's Department, City of Markham, 101 Town Centre Boulevard, Markham, ON L3R 9W3, or email clerkspublic@markham.ca. If a notice of objection is received, the Clerk will refer the matter to Markham council for reconsideration."
+    },
+    {
+      "kind": "p",
+      "text": "Markham's heritage notices page says council adopted a policy in 2023 that lets the City give Ontario Heritage Act notices on its website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Notice of Intention to Designate, 1 Old Farm Lane Way",
+      "url": "https://www.markham.ca/sites/default/files/2026-11/1%20Old%20Farm%20Lane%20Way.pdf",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Ontario Heritage Act Notices",
+      "url": "https://www.markham.ca/economic-development-business/planning-development-services/heritage-services/ontario-heritage-act-notices",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

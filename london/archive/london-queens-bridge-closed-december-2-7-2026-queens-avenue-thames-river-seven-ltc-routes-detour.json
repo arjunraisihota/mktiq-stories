@@ -1,0 +1,114 @@
+{
+  "slug": "london-queens-bridge-closed-december-2-7-2026-queens-avenue-thames-river-seven-ltc-routes-detour",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Queen's Bridge on Queens Avenue is closed to vehicles December 2 to 7, and seven London Transit routes detour",
+  "dek": "Crews are pouring the new concrete deck over the Thames River. Pedestrians keep full access, and the City expects the bridge to fully reopen in spring 2027.",
+  "summary": "Queen's Bridge closed to vehicles December 2 to 7; seven LTC routes detour.",
+  "tldr": [
+    "The Queen's Bridge, which carries Queens Avenue over the Thames River, is fully closed to vehicle traffic from Wednesday, December 2, to Monday, December 7.",
+    "London Transit Routes 2, 9, 12, 19, 20, 94 and 102 detour from first bus December 2 until about the end of service December 7.",
+    "Pedestrians keep full access across the bridge; the City expects a full reopening to traffic in spring 2027."
+  ],
+  "whyItMatters": "Drivers leaving downtown, including anyone heading out over the weekend of December 5 and 6, need another route, and bus riders on seven routes will board at different stops.",
+  "whatsNext": "The City says the bridge is expected to fully reopen to traffic in spring 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "eventDate": "2026-11-27",
+  "author": "LondonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Queen's Bridge closed Dec. 2 to 7: LTC detours in London",
+  "seoDescription": "The Queen's Bridge on Queens Avenue is closed to vehicles December 2 to 7 for a deck pour. London Transit Routes 2, 9, 12, 19, 20, 94 and 102 detour.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Queen's Bridge reopens to vehicles after the deck pour closure",
+      "detail": "LTC detours run until about the end of service",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The closure",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "The City of London said in a November 27 notice that the Queen's Bridge will be fully closed to vehicle traffic from Wednesday, December 2, to Monday, December 7, while crews pour the new concrete bridge deck. The City says the closure is needed so the concrete can cure properly. It says the closure affects people travelling out of downtown, including those visiting over the weekend of December 5 and 6, and asks drivers to plan an alternate route and allow extra time."
+    },
+    {
+      "kind": "p",
+      "text": "Pedestrians keep full access across the bridge throughout the closure, the City says. Once the deck is poured, the north side of the bridge will reopen to traffic and the south side will stay closed while the remaining rehabilitation work is done."
+    },
+    {
+      "kind": "section",
+      "heading": "Bus detours",
+      "id": "transit"
+    },
+    {
+      "kind": "p",
+      "text": "London Transit's detour notice for the closure says Routes 2, 9, 12, 19, 20, 94 and 102 are on detour from first bus on December 2 until approximately the end of service on December 7. Buses leave Queens at Ridout and travel by way of York, Wortley, Horton and Wharncliffe to rejoin their regular routes; Routes 2, 9, 19, 20, 94 and 102 also use Springbank, and Routes 9, 19 and 20 use Riverside as well."
+    },
+    {
+      "kind": "facts",
+      "caption": "Stops closed for the detour, as London Transit lists them",
+      "rows": [
+        {
+          "label": "Riverside at Wilson, westbound",
+          "value": "#1603"
+        },
+        {
+          "label": "Riverside east of Wharncliffe, westbound",
+          "value": "#2336"
+        },
+        {
+          "label": "Wharncliffe at Wyatt, southbound",
+          "value": "#2057, closed only for Route 12"
+        },
+        {
+          "label": "Wharncliffe at the Ridgeway, southbound",
+          "value": "#2051, closed only for Route 12"
+        },
+        {
+          "label": "Alternate stops",
+          "value": "Wharncliffe at Mount Pleasant NB (#2044), Riverside west of Wharncliffe WB (#1601), Queens at Ridout Station WB (#1443), Wharncliffe at Horton SB (#2293)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Work still to come",
+      "id": "ahead"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the bridge rehabilitation, which began in the spring of 2026, will continue through the winter as weather allows. Remaining work includes completing the concrete walls and road connections, waterproofing the deck and paving the road surface. Crews are also replacing the staircases that connect Queens Avenue to the Thames Valley Parkway, restoring the pathway beneath the bridge and repairing the riverbank along the east side of the river to help prevent erosion. The City expects that work to be finished in spring 2027."
+    },
+    {
+      "kind": "note",
+      "text": "The City also points residents to the project page on its Get Involved site, where a Follow button signs people up for email updates on construction progress, upcoming work and closures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "The Queen's Bridge rehabilitation nearing completion",
+      "url": "https://london.ca/newsroom/public-service-announcement/queens-bridge-rehabilitation-nearing-completion",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "London Transit Commission",
+      "title": "Queens Bridge Closure between Ridout and Wharncliffe",
+      "url": "https://www.londontransit.ca/queens-bridge-closure-between-ridout-and-wharncliffe/",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

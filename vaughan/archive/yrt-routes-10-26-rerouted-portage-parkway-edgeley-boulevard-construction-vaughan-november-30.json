@@ -1,0 +1,129 @@
+{
+  "slug": "yrt-routes-10-26-rerouted-portage-parkway-edgeley-boulevard-construction-vaughan-november-30",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-28"
+  },
+  "headline": "YRT Route 10 – Woodbridge detours around Portage Parkway construction from Monday, November 30, joining Route 26 – Maple",
+  "dek": "York Region Transit says Route 10 – Woodbridge detours from Monday, November 30, 2026, until further notice, around construction on Portage Parkway and Edgeley Boulevard. Route 26 – Maple already detours around the same work.",
+  "summary": "Route 10 detours around Portage Parkway and Edgeley Boulevard work from Nov. 30; Route 26 already does.",
+  "tldr": [
+    "Route 10 – Woodbridge detours from Monday, November 30, 2026, until further notice, around construction on Portage Parkway between Applewood Crescent and Buttermill Avenue and on Edgeley Boulevard north of Portage Parkway.",
+    "Westbound stops 3791 and 7164 and eastbound stop 7239 are missed; riders can use stop 7203 at the SmartVMC Bus Terminal and other listed alternatives.",
+    "Route 26 – Maple has been detouring around the same construction since November 2, until further notice."
+  ],
+  "whyItMatters": "Riders who board Routes 10 or 26 on Portage Parkway or Edgeley Boulevard need to use alternative stops for as long as the construction lasts.",
+  "publishedAt": "2026-11-28",
+  "eventDate": "2026-11-27",
+  "author": "VaughanIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "south-of-maple"
+  ],
+  "seoTitle": "YRT Route 10 detours around Portage Parkway from Nov. 30",
+  "seoDescription": "YRT Route 10 – Woodbridge detours from November 30, 2026, around construction on Portage Parkway and Edgeley Boulevard in Vaughan. Route 26 – Maple also detours. Stops.",
+  "keyDates": [
+    {
+      "date": "2026-11-30",
+      "precision": "day",
+      "label": "YRT Route 10 – Woodbridge detour begins",
+      "detail": "Portage Parkway between Applewood Crescent and Buttermill Avenue, and Edgeley Boulevard north of Portage Parkway, until further notice.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is changing",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "York Region Transit says Route 10 – Woodbridge will detour temporarily starting Monday, November 30, 2026, and until further notice, because of construction on Portage Parkway and Edgeley Boulevard. The affected stretches are Portage Parkway between Applewood Crescent and Buttermill Avenue, and Edgeley Boulevard north of Portage Parkway. Temporary stop closures and alternative stops will be in effect."
+    },
+    {
+      "kind": "p",
+      "text": "The advisory does not say what the construction is, who is carrying it out or when it is expected to end. It is posted on York Region's website, which the Region says is carrying YRT service advisories temporarily because of ongoing technical issues affecting yrt.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "Route 10 – Woodbridge",
+      "id": "route-10"
+    },
+    {
+      "kind": "p",
+      "text": "Westbound buses will turn right on southbound Millway Avenue, right on westbound Apple Mill Road, right on northbound Applewood Crescent and left on westbound Portage Parkway, then return to regular routing. Eastbound buses follow the reverse routing."
+    },
+    {
+      "kind": "facts",
+      "caption": "Route 10 stops, as listed by York Region Transit",
+      "rows": [
+        {
+          "label": "Westbound stops missed",
+          "value": "3791 and 7164"
+        },
+        {
+          "label": "Westbound alternatives",
+          "value": "Stop 7203 at SmartVMC Bus Terminal; a temporary stop on Portage Parkway west of Applewood Crescent"
+        },
+        {
+          "label": "Eastbound stop missed",
+          "value": "7239"
+        },
+        {
+          "label": "Eastbound alternative",
+          "value": "Stop 7165 on Portage Parkway at Applewood Crescent"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Route 26 – Maple is already on detour",
+      "id": "route-26"
+    },
+    {
+      "kind": "p",
+      "text": "Route 26 – Maple has its own detour around the same construction, on Portage Parkway between Applewood Crescent and Buttermill Avenue (westbound only) and Edgeley Boulevard north of Portage Parkway. YRT lists it as in effect from Monday, October 26 to Thursday, October 29, 2026, and from Monday, November 2, 2026, until further notice. Southbound buses turn left onto eastbound Pennsylvania Avenue and right onto southbound Millway Avenue before returning to regular routing; northbound buses follow the reverse."
+    },
+    {
+      "kind": "facts",
+      "caption": "Route 26 stops, as listed by York Region Transit",
+      "rows": [
+        {
+          "label": "Southbound stops missed",
+          "value": "7161 and 7162"
+        },
+        {
+          "label": "Northbound stops missed",
+          "value": "3773, 3805 and 3806"
+        },
+        {
+          "label": "Alternatives (both directions)",
+          "value": "Temporary stops on Pennsylvania Avenue east of Edgeley Boulevard and on Millway Avenue north of Portage Parkway"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What to do",
+      "id": "what-to-do"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "From November 30, board Route 10 at the SmartVMC Bus Terminal (stop 7203) or the other alternative stops above instead of stops 3791, 7164 or 7239.",
+        "Allow extra travel time and check the York Region advisories page before you travel; YRT's trip-planning line is 1-866-668-3978."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "York Region",
+      "title": "York Region Transit Service Advisories",
+      "url": "https://www.york.ca/newsroom/news/york-region-transit-service-advisories",
+      "published": "2026-11-26",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

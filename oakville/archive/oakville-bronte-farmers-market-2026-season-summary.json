@@ -1,0 +1,129 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-14"
+  },
+  "slug": "oakville-bronte-farmers-market-2026-season-summary",
+  "headline": "Bronte Farmers' Market drew about 12,000 visitors in its third season, with 70 vendors and a fall encore on October 25",
+  "dek": "The Bronte BIA says the Market ran nine Sundays at Bronte Market Square this summer, averaging 45 vendors a week, and that 72 per cent of visitors also stopped at other Bronte businesses.",
+  "summary": "Bronte Farmers' Market third-season recap: 12,000 visitors, 70 vendors, high satisfaction, and a fall edition coming October 25.",
+  "tldr": [
+    "The Bronte Farmers' Market ran nine Sundays in summer 2026 at Bronte Market Square, with one weather cancellation.",
+    "The BIA reports about 12,000 visitors, 70 vendors across the season, and 85 per cent of surveyed visitors likely to recommend it.",
+    "A fall \"Haunts & Harvest\" edition is scheduled for Sunday, October 25."
+  ],
+  "whyItMatters": "The BIA's numbers show a local market that brings foot traffic to surrounding businesses and is growing season by season.",
+  "publishedAt": "2026-10-14",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [
+    "bronte"
+  ],
+  "townWide": false,
+  "seoTitle": "Bronte Farmers' Market 2026: 12,000 visitors, 70 vendors",
+  "seoDescription": "The Bronte BIA says the Market drew 12,000 visitors over nine Sundays, with 70 vendors and strong satisfaction scores. A fall edition runs October 25.",
+  "keyDates": [
+    {
+      "date": "2026-10-25",
+      "precision": "day",
+      "label": "Haunts & Harvest fall Market",
+      "detail": "Special Halloween-themed edition at Bronte Market Square.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The season",
+      "id": "season"
+    },
+    {
+      "kind": "p",
+      "text": "The Bronte Farmers' Market wrapped its third season on August 30 after running nine Sundays at Bronte Market Square, with one cancellation due to weather on August 2, the Bronte Village BIA said in an October 13 post."
+    },
+    {
+      "kind": "p",
+      "text": "The BIA reports approximately 12,000 visitors over the season and says 70 vendors participated, averaging 45 per week. More than 200 vendor applications were received for the 2026 season."
+    },
+    {
+      "kind": "section",
+      "heading": "What the surveys found",
+      "id": "surveys"
+    },
+    {
+      "kind": "facts",
+      "caption": "Visitor survey highlights (Bronte BIA)",
+      "rows": [
+        {
+          "label": "Likely to recommend",
+          "value": "85 %"
+        },
+        {
+          "label": "Say Market contributes to community",
+          "value": "92 %"
+        },
+        {
+          "label": "Satisfied with atmosphere and vendor variety",
+          "value": "92 %"
+        },
+        {
+          "label": "Visited more than once",
+          "value": "83 %"
+        },
+        {
+          "label": "Also visited other Bronte businesses",
+          "value": "72 %"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Among visitors who stopped at other Bronte businesses on their Market trip, 88 per cent visited one or two businesses and 12 per cent visited three or more, the BIA says."
+    },
+    {
+      "kind": "facts",
+      "caption": "Vendor survey highlights (Bronte BIA)",
+      "rows": [
+        {
+          "label": "Very satisfied with overall experience",
+          "value": "100 %"
+        },
+        {
+          "label": "Intend to return in 2027",
+          "value": "100 %"
+        },
+        {
+          "label": "Cited reaching new customers as a reason to participate",
+          "value": "93 %"
+        },
+        {
+          "label": "Higher or much higher sales than other markets",
+          "value": "50 %"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The BIA says it is exploring a longer season for 2027, possibly extending into September or October. Clearer parking information and more seating and shade are planned improvements."
+    },
+    {
+      "kind": "p",
+      "text": "A special fall edition, \"Haunts & Harvest,\" is scheduled for Sunday, October 25 at Bronte Market Square with a Halloween theme."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Bronte Village BIA",
+      "title": "The Bronte Farmers’ Market: A Summer of Local Finds, Village Connections and Community Impact",
+      "url": "https://bronte-village.ca/the-bronte-farmers-market-a-summer-of-local-finds-village-connections-and-community-impact/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-14"
+    }
+  ]
+}

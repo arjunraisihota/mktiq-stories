@@ -1,0 +1,79 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-26"
+  },
+  "slug": "oakville-trafalgar-community-centre-parking-garage-elevator-out-of-service-to-december-7-2026",
+  "headline": "Oakville Trafalgar Community Centre garage elevator out of service until December 7",
+  "dek": "An unexpected issue found during work on the third level of the parking structure has affected the second-floor landing, so the elevator reached from the P2 stairwell is closed until December 7, the Town says.",
+  "summary": "The OTCC parking garage elevator from the P2 stairwell is out of service until December 7, 2026.",
+  "tldr": [
+    "The Town says the elevator accessible from the P2 stairwell at the Oakville Trafalgar Community Centre parking structure is out of service until December 7, 2026.",
+    "Visitors with limited mobility are encouraged to park on the first level.",
+    "People parking on the second and third levels should use the East Stairwell; the North East Stairwell is also unavailable."
+  ],
+  "whyItMatters": "Visitors who rely on the garage elevator to reach the community centre need to park on the first level for about two weeks.",
+  "publishedAt": "2026-11-26",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "OTCC parking garage elevator closed until Dec. 7",
+  "seoDescription": "Oakville Trafalgar Community Centre: the garage elevator from the P2 stairwell is out of service until Dec. 7, 2026. Limited mobility? Park on level 1.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "closed"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says an unexpected issue was identified during work on the third level of the parking structure at the Oakville Trafalgar Community Centre, and it has affected the second-floor landing. As a result, the elevator accessible from the P2 stairwell is out of service until December 7, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Town's November 24, 2026 notice",
+      "rows": [
+        {
+          "label": "Out of service",
+          "value": "Elevator accessible from the P2 stairwell, and the North East Stairwell"
+        },
+        {
+          "label": "Until",
+          "value": "December 7, 2026"
+        },
+        {
+          "label": "Limited mobility",
+          "value": "Park on the first level"
+        },
+        {
+          "label": "Levels 2 and 3",
+          "value": "Use the East Stairwell"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to park",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The Town encourages customers with limited mobility to park on the first floor of the garage for convenient access to the facility. Customers parking on the second and third levels should use the East Stairwell while the elevator and the North East Stairwell are unavailable."
+    },
+    {
+      "kind": "p",
+      "text": "The notice does not describe the issue in more detail or say whether the December 7 date could change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Trafalgar Community Centre parking garage elevator limitations November 24 to December 7, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/oakville-trafalgar-community-centre-parking-garage-elevator-limitations-november-24-to-december-7-2/",
+      "published": "2026-11-24",
+      "retrieved": "2026-11-24"
+    }
+  ]
+}

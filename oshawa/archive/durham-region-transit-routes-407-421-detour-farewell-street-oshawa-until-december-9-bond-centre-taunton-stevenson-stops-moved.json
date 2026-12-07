@@ -1,0 +1,149 @@
+{
+  "slug": "durham-region-transit-routes-407-421-detour-farewell-street-oshawa-until-december-9-bond-centre-taunton-stevenson-stops-moved",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Durham Region Transit routes 407 and 421 detour on Farewell Street in Oshawa to Dec. 9; two stops moved",
+  "dek": "The detour, from November 30 to December 9, skips two stops near Farewell Street and Raleigh Avenue. Stops at Bond Street and Centre Street and at Taunton Road and Stevenson Road are also temporarily relocated.",
+  "summary": "DRT routes 407 and 421 detour around Farewell Street work in Oshawa until Dec. 9.",
+  "tldr": [
+    "Routes 407 and 421 detour from November 30 to December 9, 2026, because of construction on Farewell Street and Raleigh Avenue; stops 3113 and 1119 are not served.",
+    "Stop 1166 (Bond westbound at Centre Street) is moved from December 2 to December 5, and stop 832 (Taunton westbound at Stevenson) from December 3 to December 9.",
+    "The Region says the Farewell Street rehabilitation, from Harbour Road to Bloor Street, is expected to finish by September 2027, depending on weather."
+  ],
+  "whyItMatters": "Riders on these routes need to use temporary stops for the next week, and drivers on Farewell Street are sharing the road with a larger Regional Road project.",
+  "whatsNext": "The Farewell Street detour is scheduled to end on December 9, weather permitting.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-11-27",
+  "author": "OshawaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "DRT routes 407, 421 detour on Farewell St. to Dec. 9",
+  "seoDescription": "DRT routes 407 and 421 detour on Farewell Street in Oshawa until Dec. 9, 2026. Two stops are not served; stops at Bond and Taunton are moved.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Temporary relocation of stop 1166 (Bond westbound at Centre Street) ends",
+      "detail": "In effect from 6:00 a.m. Wednesday, December 2, to 9:00 p.m. Saturday, December 5.",
+      "kind": "milestone",
+      "time": "21:00"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Routes 407 and 421 Farewell Street detour scheduled to end",
+      "detail": "Detour runs November 30 to December 9, weather permitting.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Temporary relocation of stop 832 (Taunton westbound at Stevenson) ends",
+      "detail": "In effect from 6:00 a.m. Thursday, December 3, to 6:00 p.m. Wednesday, December 9.",
+      "kind": "milestone",
+      "time": "18:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Routes 407 and 421 on Farewell Street",
+      "id": "farewell"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region Transit says routes 407 and 421 will detour from November 30 to December 9, 2026, because of construction on Farewell Street and Raleigh Avenue, and warns that unfavourable weather may affect the work schedule. Route 421 westbound will detour via Farewell Street and the Raleigh garage and continue southbound to Raleigh Avenue. Routes 407 and 421 eastbound will detour via Wilson Road, Bloor Street and Farewell Street and the Raleigh garage, then continue northbound on Farewell Street."
+    },
+    {
+      "kind": "facts",
+      "caption": "Stops on the Farewell Street detour, as listed by Durham Region Transit",
+      "rows": [
+        {
+          "label": "Temporary stops served",
+          "value": "Wilson northbound at Wentworth Street (northeast corner); Raleigh westbound at Farewell Street (east of Farewell Street); Wentworth westbound at Farewell Street (west of Farewell Street)"
+        },
+        {
+          "label": "Stops not served",
+          "value": "Stop 3113, Colonel Sam westbound at Farewell; stop 1119, Farewell southbound at Raleigh"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Region of Durham also announced a road closure on Raleigh Avenue at Farewell Street from November 30 to December 2 for asphalt paving, with traffic detoured onto Wilson Road South and Bloor Street East. That closure was scheduled to end before this story was published."
+    },
+    {
+      "kind": "section",
+      "heading": "The project behind it",
+      "id": "project"
+    },
+    {
+      "kind": "p",
+      "text": "The Region's project page describes a rehabilitation of Farewell Street, Regional Road 56, from Harbour Road to Bloor Street in Oshawa. The planned work includes full-depth road reconstruction, curb and gutter replacement, sidewalk reconstruction on the west side, watermain and water service replacements, traffic signal changes at Wentworth Street and Colonel Sam Drive, and a multi-use path on the east side from Harbour Street to the rail underpass. The page says construction is expected to finish by September 2027, depending on weather."
+    },
+    {
+      "kind": "section",
+      "heading": "Two other stops moved this week",
+      "id": "stops"
+    },
+    {
+      "kind": "facts",
+      "caption": "Temporary stop relocations, as listed by Durham Region Transit",
+      "rows": [
+        {
+          "label": "Stop 1166, Bond westbound at Centre Street",
+          "value": "6:00 a.m. Wednesday, December 2, to 9:00 p.m. Saturday, December 5; routes Pulse 900, 902 and N1; moved to the far side of the Centre Street intersection"
+        },
+        {
+          "label": "Stop 832, Taunton westbound at Stevenson",
+          "value": "6:00 a.m. Thursday, December 3, to 6:00 p.m. Wednesday, December 9; routes 905 and 915; moved about 100 metres west of the Stevenson Road intersection, on the far side of the traffic signals"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region Transit asks riders to plan ahead and allow extra travel time during the detour. Service alerts are posted on its Service Alerts and Detours page, and its customer line is 1-866-247-0055."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Detour Update - Farewell Street in Oshawa beginning November 30, 2026",
+      "url": "https://www.durhamregiontransit.com/news/posts/detour-update-farewell-street-in-oshawa-beginning-november-30-2026/",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Temporary stop relocation - Stop #1166 - Bond Westbound @ Centre Street, Oshawa",
+      "url": "https://www.durhamregiontransit.com/news/posts/temporary-stop-relocation-stop-1166-bond-westbound-centre-street-oshawa/",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Temporary stop relocation - Stop #832 - Taunton Westbound @ Stevenson",
+      "url": "https://www.durhamregiontransit.com/news/posts/temporary-stop-relocation-stop-832-taunton-westbound-stevenson/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Region",
+      "title": "Road closure on Raleigh Avenue in the City of Oshawa",
+      "url": "https://www.durham.ca/news/posts/road-closure-on-raleigh-avenue-in-the-city-of-oshawa/",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Region",
+      "title": "Farewell Street (Regional Road 56) Rehabilitation - Harbour Road to Bloor Street",
+      "url": "https://www.durham.ca/FarewellSt",
+      "published": "2026-08-27",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

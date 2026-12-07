@@ -1,0 +1,224 @@
+{
+  "slug": "burlington-housing-incentive-programs-who-qualifies-and-how-to-apply",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Burlington's housing incentive programs: what is open, who qualifies and how to apply",
+  "dek": "The City's Housing Community Improvement Plan funds grants, fee waivers and loans. The additional-unit program has closed, and five temporary programs for builders take applications from June 22, 2026 to December 31, 2027.",
+  "summary": "What Burlington's housing incentive programs offer, who is eligible, and the dates and contacts.",
+  "tldr": [
+    "The Additional Residential Unit Incentive Program closed on October 1, 2025; five temporary programs for new townhouse, multi-unit and mixed-use housing accept applications June 22, 2026 to December 31, 2027, subject to funding.",
+    "The temporary programs are for owners and builders: single-detached, semi-detached, duplex and additional residential units are not eligible, and the property must be inside the plan's project area.",
+    "Applications go through the City's Temporary Incentive Programs page; the contact is TempCIP@Burlington.ca."
+  ],
+  "whyItMatters": "These grants and waivers can lower the City's share of development charges and permit fees on new homes, but they are limited by funding and by firm permit deadlines, so eligibility has to be checked before work starts.",
+  "publishedAt": "2026-10-25",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "development",
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-development-applications-how-they-work-and-how-to-comment",
+    "burlington-major-transit-station-areas-go-stations-what-is-planned"
+  ],
+  "seoTitle": "Burlington housing incentives: who qualifies, how to apply",
+  "seoDescription": "Burlington's Housing Community Improvement Plan: the closed additional-unit program, five temporary programs open June 22, 2026 to Dec. 31, 2027, eligibility and contacts.",
+  "keyDates": [
+    {
+      "date": "2027-12-31",
+      "precision": "day",
+      "label": "Temporary housing incentive programs stop accepting applications",
+      "detail": "Applications opened June 22, 2026, and are accepted while funding lasts; missing middle projects also need an occupancy permit by this date.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the plan is",
+      "id": "what-the-plan-is"
+    },
+    {
+      "kind": "p",
+      "text": "A community improvement plan is a tool in Ontario's Planning Act that lets a municipality offer grants, loans and other financial incentives inside a designated area. Burlington's Council designated a project area covering the City's Official Plan Urban Area and adopted its Affordable Rental Housing Community Improvement Plan on April 15, 2025, by By-law 23-2025. The City now calls it the Burlington Housing Community Improvement Plan."
+    },
+    {
+      "kind": "p",
+      "text": "Council amended the plan on May 26, 2026, adding five temporary incentive programs. The plan says it is expected to be implemented over ten years, ending in March 2035, and that Council may extend or shorten that period depending on an approved budget. The incentive types in the plan are grants, forgivable loans, municipal fee waivers, development charge help and brownfield tax help."
+    },
+    {
+      "kind": "section",
+      "heading": "What is open and what has closed",
+      "id": "status"
+    },
+    {
+      "kind": "facts",
+      "caption": "Status as of October 25, 2026, from the City's program pages and the plan as amended May 26, 2026",
+      "rows": [
+        {
+          "label": "Additional Residential Unit (ARU) Incentive Program",
+          "value": "Closed. Applications ended October 1, 2025 at 4:30 p.m."
+        },
+        {
+          "label": "Five temporary incentive programs",
+          "value": "Applications accepted June 22, 2026 to December 31, 2027, subject to funding availability and each program's caps"
+        },
+        {
+          "label": "Priority review",
+          "value": "The plan gave priority to complete applications received by September 1, 2026; that date has passed"
+        },
+        {
+          "label": "How to apply",
+          "value": "Through the City's Temporary Incentive Programs page, using the application form; an agent needs the owner's written authorization"
+        },
+        {
+          "label": "Contact",
+          "value": "TempCIP@Burlington.ca"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The pages the newsroom reviewed do not state how much funding remains in the temporary programs. The City says applications are accepted only while funding is available and that it may approve, deny, limit, prioritize or discontinue applications and funding at its discretion."
+    },
+    {
+      "kind": "section",
+      "heading": "The five temporary programs",
+      "id": "temporary-programs"
+    },
+    {
+      "kind": "facts",
+      "caption": "Temporary incentive programs, as described on the City's Temporary Incentive Programs page",
+      "rows": [
+        {
+          "label": "Development Charge Reduction Grant, purpose-built rental",
+          "value": "Up to 100% of the City's portion of residential development charges for net new purpose-built rental units; Regional and educational portions are not covered. Paid on occupancy permit, or at the City's discretion"
+        },
+        {
+          "label": "Development Charge Reduction Grant, ownership",
+          "value": "Up to 100% of the City's portion for low-rise buildings (up to 4 storeys, at least four units) and up to 30% for buildings of 5 storeys or more, which need at least 40% two-bedroom units of 750 sq. ft. and 5% units with three or more bedrooms of 950 sq. ft. Construction must not have started before a complete application"
+        },
+        {
+          "label": "Missing Middle Municipal Fee Waiver",
+          "value": "Up to 100% of eligible demolition, building and occupancy permit fees, capped at $40,000 per project, for a multiple dwelling or mixed-use building of up to four storeys"
+        },
+        {
+          "label": "Tax Increment Equivalent Grant, purpose-built rental",
+          "value": "An annual grant of up to 100% of the City's portion of property tax for five years after completion and occupancy, for rental buildings of at least four units with at least 30% two-bedroom or larger units. The project must increase assessment"
+        },
+        {
+          "label": "Accessible Design Grant",
+          "value": "Up to $20,000 for a four-unit project and up to $50,000 for five or more units, for features that exceed Ontario Building Code minimums. It is a top-up only, available to applicants already approved under another temporary program"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who qualifies",
+      "id": "who-qualifies"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The property is inside the plan's Community Improvement Project Area, which follows the Official Plan's Urban Area. The City says to contact it to confirm the current boundary.",
+        "The units are new, subject to residential development charges, and in a townhouse, multi-residential or mixed-use multi-residential development. Single-detached, semi-detached and duplex homes and additional residential units are not eligible, and only the residential portion of a project counts.",
+        "The applicant is the registered or assessed owner, including a non-profit that owns the property, with no outstanding property tax, City or utility arrears.",
+        "Costs incurred before the temporary programs were adopted are not eligible, and incentives cannot exceed eligible costs, even when programs are combined.",
+        "The City may require a legal agreement, including a charge on title, to secure conditions such as an affordability period."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Timing rules apply. A project of more than ten units applies only after receiving site plan approval; a project of ten units or fewer applies after submitting a building permit application. Missing middle projects (up to four storeys) need an occupancy permit by December 31, 2027. Buildings of five storeys or more need a foundation permit by December 31, 2026 and an above-grade building permit by December 31, 2027. The plan allows limited extensions at the discretion of the Director of Community Planning."
+    },
+    {
+      "kind": "section",
+      "heading": "The closed additional-unit program",
+      "id": "aru-program"
+    },
+    {
+      "kind": "p",
+      "text": "The ARU Incentive Program, funded from the Housing Accelerator Fund, offered fee waivers of up to 100% of eligible City fees for homeowners and non-profits, an interest-free forgivable loan of up to $70,000 for an interior, attached or garage-conversion unit or up to $95,000 for a detached unit, and a one-time grant of up to $15,000 to legalize a non-compliant unit. The loan became a grant if the unit stayed affordable for ten years. The City's page records the program as closed, and says fee waivers were listed as available until December 31, 2025. The City's page links an ARU look-up tool, a garage conversion toolkit and a Steps to Build an ARU guide for owners planning a unit without an incentive."
+    },
+    {
+      "kind": "section",
+      "heading": "The funding behind it",
+      "id": "funding"
+    },
+    {
+      "kind": "p",
+      "text": "The City's incentives draw on the Housing Accelerator Fund, a $21 million agreement between the Government of Canada and the City announced on January 15, 2024. The City committed to targets due December 31, 2026: 2,724 new residential units, including 1,294 multi-unit and 1,047 missing middle homes, and 8.4% of supply growth (228 units) as affordable. The City's Housing Accelerator Fund page has no entry later than May 12, 2025 and does not report progress against these targets."
+    },
+    {
+      "kind": "note",
+      "text": "The City's Housing Funding and Incentives page also links federal programs, such as CMHC seed funding, the Affordable Housing Fund and MLI Select, and Halton Housing Help on halton.ca. Those are run by other governments, and their terms are set by them."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next and where to check",
+      "id": "next"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "December 31, 2026: the Housing Accelerator Fund target date, and the foundation-permit deadline for buildings of five storeys or more.",
+        "December 31, 2027: the last day for temporary program applications, and the occupancy and above-grade permit deadlines.",
+        "Program terms, funding and dates: the City's Temporary Incentive Programs page, and TempCIP@Burlington.ca.",
+        "The plan itself, including Appendix B on eligibility criteria: the Burlington Housing Community Improvement Plan on burlington.ca.",
+        "General housing questions: the Housing Connections Centre, housingstrategy@burlington.ca or 905-335-7777."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Temporary Incentive Programs",
+      "url": "https://www.burlington.ca/building-and-renovating/housing-connections-centre/housing-funding-and-incentives/temporary-incentive-programs/",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Housing Community Improvement Plan",
+      "url": "https://www.burlington.ca/council-and-city-administration/plans-reports-and-studies/housing-community-improvement-plan/",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington Housing Community Improvement Plan, as amended May 26, 2026",
+      "url": "https://www.burlington.ca/media/kprpnjvu/burlington-housing-community-improvement-plan-cip.pdf",
+      "published": "2026-05-26",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "City of Burlington By-law 23-2025: Affordable Rental Housing Community Improvement Plan",
+      "url": "https://www.burlington.ca/media/2lnfvtwg/023-2025-by-law.pdf",
+      "published": "2025-04-15",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Additional Residential Unit Incentive Program",
+      "url": "https://www.burlington.ca/en/building-and-renovating/additional-residential-unit-incentive-program.aspx",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Housing Accelerator Fund",
+      "url": "https://www.burlington.ca/council-and-city-administration/initiative-projects/housing-accelerator-fund/",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Housing Funding and Incentives",
+      "url": "https://www.burlington.ca/building-and-renovating/housing-connections-centre/housing-funding-and-incentives/",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

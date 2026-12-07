@@ -1,0 +1,110 @@
+{
+  "slug": "burlington-transit-schedule-changes-nov-1-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Burlington Transit changes schedules on November 1: new trip times on 10 routes and midday service every 15 minutes on Route 25",
+  "dek": "On November 1, Burlington Transit adjusted its schedules to improve connections and reliability. Ten routes got new trip times, and Route 25 moved to a 15-minute midday service. A new Ride Guide took effect the same day.",
+  "summary": "New trip times on 10 routes and 15-minute midday service on Route 25 took effect Nov. 1.",
+  "tldr": [
+    "On November 1, 2026, Burlington Transit's adjusted route schedules took effect; the City says the changes are to better meet connections and make them more reliable.",
+    "Routes 1, 2, 3, 6, 10, 11, 12, 48, 80 and 81 have updated trip times; Route 25 gets 15-minute service during midday.",
+    "A new Ride Guide is effective November 1, and the City points riders to the MyRide and Bus Times tools to check trip times."
+  ],
+  "whyItMatters": "Riders on the listed routes may find that the bus or the connection they rely on now leaves at a different time from November 1.",
+  "publishedAt": "2026-10-25",
+  "updatedAt": "2026-11-01",
+  "eventDate": "2026-10-19",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington Transit schedule changes Nov. 1, 2026",
+  "seoDescription": "Burlington Transit updates trip times on routes 1, 2, 3, 6, 10, 11, 12, 48, 80 and 81 and runs Route 25 every 15 minutes at midday from Nov. 1, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "label": "Burlington Transit updated schedules take effect",
+      "detail": "New trip times on 10 routes, 15-minute midday service on Route 25, and a new Ride Guide.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is changing",
+      "id": "what-is-changing"
+    },
+    {
+      "kind": "p",
+      "text": "In a notice posted October 19, 2026, the City of Burlington says that starting November 1 Burlington Transit is adjusting all route schedules \"to better meet connections and to make them more reliable.\" The notice names two kinds of change: routes with updated trip times, and one route with more frequent service."
+    },
+    {
+      "kind": "facts",
+      "caption": "Burlington Transit changes effective November 1, 2026, as listed by the City",
+      "rows": [
+        {
+          "label": "Updated trip times",
+          "value": "Routes 1, 2, 3, 6, 10, 11, 12, 48, 80 and 81"
+        },
+        {
+          "label": "Service increase",
+          "value": "Route 25: service every 15 minutes during midday"
+        },
+        {
+          "label": "New Ride Guide",
+          "value": "Effective November 1, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to check your trip",
+      "id": "check-your-trip"
+    },
+    {
+      "kind": "p",
+      "text": "The City's notice does not list the new times, so riders need to check them route by route. It points to MyRide, the transit system's online trip tool, and its Bus Times tool, and says riders can download a Ride Guide. The City's Schedules and Routes page marks the current Ride Guide as \"effective Nov. 1, 2026\", and the guide itself is dated 1 November 2026."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Check the schedule for your route and stop in MyRide (myride.burlingtontransit.ca) or the Bus Times tool before November 1.",
+        "If you connect to GO Transit or another system, compare the new departure times on both sides of the transfer.",
+        "Questions can go to Burlington Transit at 905-639-0550 or contactbt@burlington.ca, the contacts printed in the Ride Guide."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 1: The updated schedules are now in effect, and the City's Schedules and Routes page lists the new Ride Guide as effective November 1, 2026. Riders can check the new times for their route and stop in MyRide or the Bus Times tool."
+    },
+    {
+      "kind": "note",
+      "text": "The City's notice does not say how much any route's trip times change, which stops are affected or what hours \"midday\" covers for Route 25. Those details are in the route schedules in MyRide and the Ride Guide."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Updated Schedules – Nov. 1, 2026",
+      "url": "https://www.burlington.ca/transit/news/posts/updated-schedules-nov-1-2026/",
+      "published": "2026-10-19",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Schedules and Routes",
+      "url": "https://www.burlington.ca/transit/schedules-and-routes/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington Transit Ride Guide, effective 1 November 2026",
+      "url": "https://www.burlington.ca/media/4iugs2wt/ride-guide-2026-nov.pdf",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

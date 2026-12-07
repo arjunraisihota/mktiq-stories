@@ -1,0 +1,127 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "meadowridge-park-heritage-designation",
+  "headline": "Oakville moves to designate Meadowridge Park's commemorative barn structure",
+  "dek": "Council has given notice it intends to designate the commemorative structure at Meadowridge Park, 3160 Meadowridge Drive, under the Ontario Heritage Act, for its salvaged materials from the historic Welsman barn. Anyone can object until November 2.",
+  "summary": "Council intends to designate a commemorative barn structure at Meadowridge Park; objections close Nov 2.",
+  "tldr": [
+    "Council intends to designate the commemorative barn structure at Meadowridge Park (3160 Meadowridge Drive) under the Ontario Heritage Act.",
+    "The structure reuses salvaged materials from the historic Welsman barn.",
+    "Anyone can object to the designation until November 2, 2026."
+  ],
+  "whyItMatters": "A heritage designation changes what can be altered or removed at the site, and the objection window is the public's only formal say before it is finalized.",
+  "publishedAt": "2026-10-02",
+  "updatedAt": "2026-12-03",
+  "updatedTime": "07:28",
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "time": "07:28",
+      "text": "By-law 2026-150, a by-law to designate the Meadowridge Park Barn Commemorative Shade Structure at 3160 Meadowridge Drive as a property of cultural heritage value or interest, is listed for passing on the agenda of the Planning and Development Council meeting on Monday, December 7, 2026. The meeting is scheduled for 6:30 p.m. in the Council Chamber at Town Hall."
+    }
+  ],
+  "whatsNext": "Planning and Development Council is scheduled to consider passing designation By-law 2026-150 on Monday, December 7, 2026.",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "joshuas-meadows"
+  ],
+  "seoTitle": "Oakville to designate a Meadowridge Park structure",
+  "seoDescription": "Oakville intends to designate the commemorative structure at Meadowridge Park, 3160 Meadowridge Drive, under the Ontario Heritage Act. Object by Nov 2.",
+  "keyDates": [
+    {
+      "date": "2026-09-28",
+      "precision": "day",
+      "label": "Council considers the intention to designate",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-02",
+      "precision": "day",
+      "label": "Deadline to object to the designation",
+      "calendarLabel": "Deadline to object to designating Meadowridge Park's barn structure",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Council considers the designation by-law (By-law 2026-150)",
+      "calendarLabel": "Council considers the Meadowridge Park barn structure heritage designation by-law",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council proposes",
+      "id": "what-council-proposes"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has published a notice of its intention to designate the commemorative structure at Meadowridge Park, 3160 Meadowridge Drive, as a property of cultural heritage value under Section 29 of the Ontario Heritage Act. The notice was published on October 2, 2026, following Council's consideration on September 28."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the structure is considered heritage",
+      "id": "why-heritage"
+    },
+    {
+      "kind": "p",
+      "text": "The designation rests on materials salvaged from the historic Welsman barn that are incorporated into the structure — barn boards, hand-hewn and sawn beams, and a metal pulley — together with bank-barn construction featuring a gambrel roof and concrete blocks. The Town ties the barn to the agricultural history and early development of the former Trafalgar Township."
+    },
+    {
+      "kind": "facts",
+      "caption": "The proposed designation",
+      "rows": [
+        {
+          "label": "Subject",
+          "value": "Commemorative structure, Meadowridge Park (3160 Meadowridge Drive)"
+        },
+        {
+          "label": "Legal description",
+          "value": "Plan M1288 Block 286 (PINs 24930-2696 and 24930-3294)"
+        },
+        {
+          "label": "Statute",
+          "value": "Ontario Heritage Act, Section 29"
+        },
+        {
+          "label": "Considered by Council",
+          "value": "September 28, 2026"
+        },
+        {
+          "label": "Notice published",
+          "value": "October 2, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to object, and by when",
+      "id": "how-to-object"
+    },
+    {
+      "kind": "p",
+      "text": "Any person may object to the designation. Objections must be filed in writing no later than November 2, 2026, with the Town Clerk — by email to townclerk@oakville.ca or by mail to 1225 Trafalgar Road, Oakville, Ontario L6H 0H3 — and must set out the reasons for the objection and all relevant facts. Questions can go to Heritage Planner Kristen McLaughlin at 905-845-6601, extension 3908, or kristen.mclaughlin@oakville.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of intention to designate 3160 Meadowridge Drive",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-heritage-notices-archive/notice-of-intention-to-designate-3160-meadowridge-drive/",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-02"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council agenda, December 7, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=7318ddb6-a5dc-4922-a419-070308ea7822&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

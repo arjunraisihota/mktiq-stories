@@ -1,0 +1,91 @@
+{
+  "slug": "barrie-extra-yard-waste-collection-area-b-november-30-area-a-december-7",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Barrie adds one more curbside yard waste pickup: Area B the week of November 30, Area A the week of December 7",
+  "dek": "The City of Barrie is extending its curbside yard waste season by one collection, which normally ends the last full week of November, to give residents more time to clear leaves before winter.",
+  "summary": "One extra Barrie yard waste pickup: Area B week of Nov. 30, Area A week of Dec. 7.",
+  "tldr": [
+    "Area B gets one final yard waste collection the week of November 30; Area A the week of December 7.",
+    "Put yard waste out by 7 a.m. (4:30 a.m. downtown) on your regular collection day; pickup may come any time up to the end of Friday.",
+    "The landfill at 272 Ferndale Drive North takes the first 100 kg of each residential load free."
+  ],
+  "whyItMatters": "Residents who still have leaves out after the regular season ends get one more curbside pickup before collection stops for winter.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-23",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie extra yard waste pickup: week of Nov. 30 or Dec. 7",
+  "seoDescription": "Barrie is adding one curbside yard waste collection: Area B the week of November 30 and Area A the week of December 7. Set-out rules and landfill drop-off.",
+  "keyDates": [
+    {
+      "date": "2026-11-30",
+      "precision": "week-of",
+      "label": "Extra yard waste collection, Area B",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "week-of",
+      "label": "Extra yard waste collection, Area A",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The extra pickup",
+      "id": "extra"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie announced on November 23 that it is providing an additional curbside yard waste collection this season. Yard waste is collected every other week, alternating with garbage, and the regular season normally ends in the last full week of November. One final collection will be provided for properties in Area B during the week of November 30 and for Area A during the week of December 7."
+    },
+    {
+      "kind": "p",
+      "text": "Residents can find their area and collection day with the City's curbside collection schedule lookup at barrie.ca/CollectionSchedule."
+    },
+    {
+      "kind": "section",
+      "heading": "Setting it out",
+      "id": "set-out"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Place yard waste at the curb by 7 a.m. (4:30 a.m. in the downtown BIA) on your regular collection day of your yard waste week; collection may happen any time up to the end of Friday.",
+        "Keep yard waste free of plastic pots, bags, toys, food waste, pet waste, tools and treated wood, the City says.",
+        "Use paper yard waste bags or a can or old green bin marked with a City yard waste sticker; each bag, bundle or container may weigh no more than 20 kg, according to the City's yard waste page."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "After the last pickup",
+      "id": "after"
+    },
+    {
+      "kind": "p",
+      "text": "Barrie residents can take yard waste to the Barrie Landfill at 272 Ferndale Drive North. There is no charge for the first 100 kg of each load, and material over 100 kg is charged at $60 a tonne. Christmas trees are not yard waste; the City collects them separately, weekly in January."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Yard waste collection extended for one additional pickup",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/yard-waste-collection-extended-one-additional-pickup",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Yard Waste Collection",
+      "url": "https://www.barrie.ca/services-payments/garbage-recycling-organics/curbside-collection/yard-waste",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

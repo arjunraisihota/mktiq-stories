@@ -1,0 +1,140 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-20"
+  },
+  "slug": "ontario-flu-covid-vaccines-everyone-october-26-2026",
+  "headline": "Free flu and COVID-19 shots open to every Oakville resident aged six months and up on October 26",
+  "dek": "Ontario's fall immunization program moves from high-risk groups to the general public on Monday, October 26. Appointments are booked directly with participating pharmacies and primary-care providers; the province says to call ahead to confirm supply.",
+  "summary": "Ontario opens free flu and COVID-19 vaccines to everyone six months and older on Monday, October 26.",
+  "tldr": [
+    "From October 26, 2026, anyone six months of age and older who lives, works or goes to school in Ontario can get a free flu shot and COVID-19 vaccine.",
+    "High-risk and priority groups have been eligible since the week of September 28, with supply going first to hospitals, long-term care and congregate settings.",
+    "Book through a pharmacy or primary-care provider; the province says both vaccines, and RSV immunization for those eligible, can be given at the same visit."
+  ],
+  "whyItMatters": "The general-public start date is the same day as Oakville's municipal election, and it is the first day most residents can book a shot without belonging to a priority group.",
+  "publishedAt": "2026-10-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Flu and COVID-19 shots open to all in Oakville Oct. 26",
+  "seoDescription": "From October 26, 2026, anyone six months and older can get free flu and COVID-19 vaccines at participating Oakville pharmacies and primary-care providers.",
+  "keyDates": [
+    {
+      "date": "2026-09-28",
+      "precision": "week-of",
+      "label": "Vaccines available to high-risk and priority groups",
+      "detail": "Supply went first to hospitals, long-term care homes and congregate settings, then primary care and pharmacies.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "label": "Flu and COVID-19 vaccines open to the general public",
+      "detail": "Anyone six months and older who lives, works or goes to school in Ontario.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes on October 26",
+      "id": "what-changes"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario runs its flu and COVID-19 vaccination programs in two stages each fall. The first stage began the week of September 28, 2026, when high-risk and priority populations became eligible and supply was directed first to hospitals, long-term care homes and other congregate living settings, followed by primary-care providers and participating pharmacies."
+    },
+    {
+      "kind": "p",
+      "text": "The second stage starts on Monday, October 26, 2026. From that date, the province says anyone six months of age and older who lives, works or goes to school in Ontario can receive a free flu shot and a free COVID-19 vaccine. The COVID-19 program is now an annual one, aligned with National Advisory Committee on Immunization guidance, and the province recommends getting the updated vaccine each fall as soon as it is available rather than waiting for a particular product."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ontario's 2026 fall respiratory immunization program (Government of Ontario)",
+      "rows": [
+        {
+          "label": "Priority groups eligible from",
+          "value": "Week of September 28, 2026"
+        },
+        {
+          "label": "General public eligible from",
+          "value": "October 26, 2026"
+        },
+        {
+          "label": "Who qualifies",
+          "value": "Anyone six months and older who lives, works or goes to school in Ontario"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        },
+        {
+          "label": "Where",
+          "value": "Participating pharmacies and primary-care providers; contact them directly to book"
+        },
+        {
+          "label": "Same-visit dosing",
+          "value": "Flu and COVID-19 vaccines can be given together, along with RSV immunization for those eligible"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to book in Oakville",
+      "id": "how-to-book"
+    },
+    {
+      "kind": "p",
+      "text": "There is no central provincial booking system for this season. The province directs residents to contact participating providers directly, such as a family doctor, nurse practitioner or local pharmacy, and to call ahead to confirm the vaccine is available before going, because supply can vary from one provider to the next."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Ask your pharmacy or primary-care provider whether they are participating and when general-public appointments open.",
+        "If you are 65 or older, live in a long-term care or congregate setting, or have an underlying condition listed by the province, you may already be eligible and should not wait for October 26.",
+        "Talk to the provider about receiving flu and COVID-19 vaccines at the same appointment, and about RSV immunization if you are an eligible older adult."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who counts as high risk",
+      "id": "high-risk"
+    },
+    {
+      "kind": "p",
+      "text": "For COVID-19, the province lists groups it says should receive both a fall and a spring dose: adults 80 and older; residents of long-term care homes aged 18 and older; residents of congregate living settings aged 65 and older; and adults 65 to 79 with an underlying medical condition such as cancer, cerebrovascular disease, chronic kidney disease or chronic liver disease. The province's flu page says the flu can be serious, particularly for seniors and young children, and that the shot is the best protection for them and the people around them."
+    },
+    {
+      "kind": "note",
+      "text": "Eligibility lists and vaccine products are set by the province and can change during the season. The ontario.ca pages cited below are the authoritative source; this article reflects them as of October 20, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "The flu",
+      "url": "https://www.ontario.ca/page/flu-facts",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "COVID-19 vaccines",
+      "url": "https://www.ontario.ca/page/covid-19-vaccines",
+      "retrieved": "2026-10-20"
+    }
+  ],
+  "relatedStories": [
+    "oakville-older-adult-plan-2027-2037-survey"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-25"
+  },
+  "slug": "oakville-2026-municipal-election-candidates",
+  "headline": "Oakville's 2026 mayoral race is a five-way contest. Nominations are now closed",
+  "dek": "Nominations for the 26 October 2026 municipal election closed on 21 August. Five candidates are certified for mayor, including the long-serving incumbent and two sitting councillors.",
+  "summary": "Five candidates are certified for mayor; nominations closed 21 August, vote 26 October.",
+  "tldr": [
+    "Nominations for the October 26, 2026 municipal election closed August 21.",
+    "Five candidates are certified for mayor, including longtime incumbent Rob Burton and sitting councillors Jeff Knoll and Sean O'Meara."
+  ],
+  "whyItMatters": "It sets the field for who could lead Oakville for the next term.",
+  "publishedAt": "2026-09-25",
+  "updatedAt": "2026-10-10",
+  "eventDate": "2026-08-21",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville mayor nominations closed: 5 certified, Aug 21",
+  "seoDescription": "Nominations for Oakville’s 26 October 2026 election closed at 2 p.m. on 21 August with five candidates certified for mayor. The dated record.",
+  "seeAlso": [
+    {
+      "lead": "Every certified mayoral candidate, side by side, each with a neutral profile:",
+      "label": "the 2026 Oakville mayoral race",
+      "href": "/election-2026/mayor/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "Nominations for Oakville's 2026 municipal election closed at 2 p.m. on Friday 21 August 2026. According to the Town's list of certified candidates, five people are running for mayor. Election day is Monday 26 October 2026."
+    },
+    {
+      "kind": "p",
+      "text": "This story is the record of the day nominations closed. OakvilleIQ's 2026 mayoral race page, linked above, lists the same five certified candidates side by side."
+    },
+    {
+      "kind": "p",
+      "text": "The certified mayoral candidates are Rob Burton, the incumbent; councillors Jeff Knoll and Sean O'Meara; and Arvind Choudhary and Julia Hanna. Two sitting members of Council seeking the mayoralty means at least two ward seats are also contested by candidates who cannot run for both."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "2026 Oakville mayoral election, as certified",
+      "rows": [
+        {
+          "label": "Election day",
+          "value": "26 October 2026"
+        },
+        {
+          "label": "Nominations closed",
+          "value": "21 August 2026, 2 p.m."
+        },
+        {
+          "label": "Certified for mayor",
+          "value": "5 candidates"
+        },
+        {
+          "label": "Incumbent",
+          "value": "Rob Burton"
+        },
+        {
+          "label": "Sitting councillors running",
+          "value": "Jeff Knoll, Sean O'Meara"
+        },
+        {
+          "label": "Other candidates",
+          "value": "Arvind Choudhary, Julia Hanna"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The council elected on 26 October inherits the decisions this year has set in motion: the 2027 budget, the build-out of the four provincial Transit-Oriented Community sites in Midtown, the new inclusionary-zoning framework and a housing target the Town is measured against. A contested mayoral race is where those choices get argued in public rather than settled by acclamation."
+    },
+    {
+      "kind": "p",
+      "text": "It is also the first genuinely open contest at the top of the ballot in some time. When two current councillors run for mayor, the outcome reshapes the council table regardless of who wins, because their ward seats turn over at the same election."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "p",
+      "text": "Certified candidate lists can change up to the vote if a candidate withdraws, so the Town's own page is the authority on who is running. Voting details, including advance voting and how to confirm registration, are published by the Town's election office. This page reflects the certified list as retrieved on 10 October 2026, when the Town's page still listed the same five mayoral candidates."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Certified candidates — 2026 municipal election",
+      "url": "https://www.oakville.ca/town-hall/elections/candidates/certified-candidates/",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville elections",
+      "url": "https://www.oakville.ca/town-hall/elections/",
+      "retrieved": "2026-09-25"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-10-26",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Election day",
+      "detail": "Oakville votes for mayor, council and school trustees.",
+      "kind": "deadline"
+    }
+  ]
+}

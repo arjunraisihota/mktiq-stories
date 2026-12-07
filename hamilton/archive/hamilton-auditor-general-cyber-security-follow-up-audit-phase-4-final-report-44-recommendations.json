@@ -1,0 +1,109 @@
+{
+  "slug": "hamilton-auditor-general-cyber-security-follow-up-audit-phase-4-final-report-44-recommendations",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Hamilton auditor general finishes cyber security audit: 44 recommendations since the February 2024 attack",
+  "dek": "The fourth and final report finds the City of Hamilton's plan to pay for and govern its cyber security recovery is generally reasonable, and adds seven recommendations, including better risk reporting to Council. The City agreed with all seven.",
+  "summary": "Hamilton's auditor general releases the final report of a four-phase audit after the 2024 cyber incident.",
+  "tldr": [
+    "The Phase 4 report finds the City's Cyber Resilience and Transformation Roadmap is a credible, well-structured foundation, with room to improve.",
+    "It makes 7 recommendations, bringing the total across all four phases to 44; the City agreed with all seven.",
+    "The audit was launched after the City's February 2024 cyber incident and ran from October 2025 to December 2026."
+  ],
+  "whyItMatters": "The February 2024 cyber incident is described by the Auditor General as one of the most disruptive events in the City's history, and this report says how well the City is set up to pay for and manage its recovery.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "19:38",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton cyber security audit: final report, 44 fixes",
+  "seoDescription": "Hamilton's Auditor General has released the final report of a four-phase audit after the February 2024 cyber incident. What it found and recommended.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the final report says",
+      "id": "what-the-final-report-says"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's Office of the Auditor General has released the fourth and final report in its Cyber Security Follow-Up Audit, the City said in a media release on Thursday, December 3, 2026. Phase 4 assessed the governance and financing plan behind the City's Cyber Resilience and Transformation Roadmap."
+    },
+    {
+      "kind": "p",
+      "text": "According to the release, the audit found the roadmap provides a credible and well-structured foundation for strengthening cybersecurity maturity and resilience. It also found the City set up effective governance and procurement processes for its response and recovery, and a comprehensive governance framework to oversee its technology transformation work."
+    },
+    {
+      "kind": "p",
+      "text": "The audit found the City's approach to governance, prioritization and financial planning to be generally reasonable, but said opportunities for improvement remain. The report recommends:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "enhanced cybersecurity risk reporting to Council;",
+        "stronger tracking of emergency procurements;",
+        "more defined criteria for moving from emergency response back to regular operations;",
+        "continued improvements to project governance, benefits tracking and financial oversight."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Office of the Auditor General made 7 recommendations in Phase 4. The City agreed with all seven and has committed to implementing the associated actions, the release says."
+    },
+    {
+      "kind": "p",
+      "text": "Auditor General Charles Brown said in the release that progress has been made since the February 2024 cyber incident to strengthen cybersecurity governance, resilience and oversight, and that cybersecurity \"is a fast-moving risk environment that requires sustained attention and consideration.\""
+    },
+    {
+      "kind": "section",
+      "heading": "The four phases",
+      "id": "the-four-phases"
+    },
+    {
+      "kind": "stages",
+      "caption": "The follow-up audit, as the City's release describes it",
+      "steps": [
+        {
+          "label": "Phase 1, October 2025",
+          "detail": "Found many recommendations from the 2021 Cyber Security Audit had not been implemented before the February 2024 incident, citing persistent understaffing, leadership turnover and fragmented governance among six factors",
+          "state": "done"
+        },
+        {
+          "label": "Phase 2, April 2026",
+          "detail": "Examined the response to the ransomware attack and cyber insurance coverage; found gaps in detecting, responding and recovering, and significant uninsured financial impacts; 19 recommendations",
+          "state": "done"
+        },
+        {
+          "label": "Phase 3, October 2026",
+          "detail": "Assessed the Cyber Resilience and Transformation Roadmap; 18 recommendations",
+          "state": "done"
+        },
+        {
+          "label": "Phase 4, December 2026",
+          "detail": "Assessed the governance and financing plan; 7 recommendations",
+          "state": "now"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "In total, 44 recommendations were issued across all phases of the follow-up audit, which was delivered between October 2025 and December 2026."
+    },
+    {
+      "kind": "note",
+      "text": "The Phase 4 report is numbered AUD21004(g). The release does not give the cost of the recovery work or say when the report will be discussed at a committee meeting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Office of the Auditor General completes four-phase Cyber Security Follow-Up Audit",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/office-auditor-general-completes-four-phase-cyber-security",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

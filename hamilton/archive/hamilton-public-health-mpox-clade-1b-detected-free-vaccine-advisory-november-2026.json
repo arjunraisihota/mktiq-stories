@@ -1,0 +1,114 @@
+{
+  "slug": "hamilton-public-health-mpox-clade-1b-detected-free-vaccine-advisory-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-26"
+  },
+  "headline": "Hamilton Public Health says mpox clade 1b, a strain that can cause more severe disease, has been detected in Hamilton; free vaccine for eligible people",
+  "dek": "In a November 25 advisory to health care providers, Hamilton Public Health said mpox is circulating in Ontario, that clade 1b has been found in Hamilton, and that 3 cases have been reported locally in 2026. Eligible people can book a free vaccine.",
+  "summary": "Hamilton Public Health reports mpox clade 1b detected locally, 3 cases in 2026, and offers free Imvamune vaccine to eligible people.",
+  "tldr": [
+    "Hamilton Public Health says there is ongoing mpox transmission in Ontario, including clade 1b, which can cause more severe disease and has been detected in Hamilton.",
+    "It says local transmission is low, with 3 mpox cases reported to Hamilton Public Health so far in 2026.",
+    "Eligible people who are unvaccinated or have had only one dose can call 905-528-5894 to book a free two-dose Imvamune vaccine."
+  ],
+  "whyItMatters": "Public Health says most Ontario mpox cases are in people who are unvaccinated or have not finished the two-dose series, and the vaccine is free in Hamilton for those eligible.",
+  "publishedAt": "2026-11-26",
+  "eventDate": "2026-11-25",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mpox clade 1b detected in Hamilton: free vaccine, symptoms",
+  "seoDescription": "Hamilton Public Health says mpox clade 1b has been detected locally, with 3 cases reported in 2026. Eligible people can call 905-528-5894 for a free vaccine.",
+  "relatedStories": [
+    "hamilton-fall-respiratory-vaccines-2026",
+    "hamilton-public-health-fluzone-high-dose-flu-vaccine-out-of-stock-substitutes-november-2026"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Public Health said",
+      "id": "advisory"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health issued a medical advisory to health care providers on November 25, 2026, saying there is ongoing transmission of mpox in Ontario, including mpox clade 1b. It said clade 1b can cause more severe disease and has been detected in Hamilton as well as in other Ontario jurisdictions."
+    },
+    {
+      "kind": "p",
+      "text": "The advisory describes the level of local transmission as low, with 3 cases of mpox reported to Hamilton Public Health so far in 2026. It does not say how many of those cases were clade 1b, or when or where in the city they occurred."
+    },
+    {
+      "kind": "facts",
+      "caption": "From Hamilton Public Health's November 25, 2026 advisory",
+      "rows": [
+        {
+          "label": "Strain detected in Hamilton",
+          "value": "Mpox clade 1b"
+        },
+        {
+          "label": "Cases reported in Hamilton, 2026",
+          "value": "3 so far"
+        },
+        {
+          "label": "Vaccine",
+          "value": "Imvamune, two doses, free for eligible people"
+        },
+        {
+          "label": "To book a vaccine",
+          "value": "Hamilton Public Health, 905-528-5894"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What mpox is and how it spreads",
+      "id": "mpox"
+    },
+    {
+      "kind": "p",
+      "text": "Mpox, formerly known as monkeypox, is a viral infection. Public Health lists symptoms including a rash or lesions, fever, headache, chills, fatigue, muscle aches and swollen lymph nodes."
+    },
+    {
+      "kind": "p",
+      "text": "It spreads mainly from person to person through direct contact with skin lesions, scabs or body fluids, the advisory says. It can also spread through respiratory droplets or contact with contaminated materials such as bedding."
+    },
+    {
+      "kind": "p",
+      "text": "The advisory says gay, bisexual and other men who have sex with men are disproportionately affected. It lists other factors that may raise a person's risk, including having multiple or anonymous sexual partners, other sexually transmitted infections, attending venues for sexual contact, sex work, and possible exposure at work."
+    },
+    {
+      "kind": "section",
+      "heading": "Vaccination",
+      "id": "vaccine"
+    },
+    {
+      "kind": "p",
+      "text": "Mpox can be prevented by vaccination, and Public Health says eligible high-risk people should be immunized. Citing Public Health Ontario, it says most mpox cases in Ontario are in people who are unvaccinated or have not completed the two-dose Imvamune series."
+    },
+    {
+      "kind": "p",
+      "text": "Health care providers are asked to recommend that eligible people who are unimmunized or partly immunized complete the two-dose series. Eligible people can call Hamilton Public Health at 905-528-5894 to arrange a free mpox vaccine."
+    },
+    {
+      "kind": "section",
+      "heading": "For suspected cases",
+      "id": "suspected"
+    },
+    {
+      "kind": "p",
+      "text": "Providers who suspect mpox are asked to follow infection-control guidance before collecting samples, advise the person to self-isolate until Hamilton Public Health contacts them, and report the suspected case to Public Health at 905-546-2063."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Medical Advisory: Mpox Transmission and Prevention",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/medical-advisory-mpox-transmission-and-prevention",
+      "published": "2026-11-25",
+      "retrieved": "2026-11-26"
+    }
+  ]
+}

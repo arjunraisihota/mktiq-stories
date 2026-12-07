@@ -1,0 +1,114 @@
+{
+  "slug": "burlington-thanksgiving-closures-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-10"
+  },
+  "headline": "Thanksgiving Monday in Burlington: City Hall closed, transit on a holiday schedule, free downtown parking",
+  "dek": "City of Burlington administrative offices close on Monday, October 12. Burlington Transit runs a holiday schedule, downtown parking is free on Sunday and Monday, and Centennial and Tansley Woods pools open for swimming on the holiday.",
+  "summary": "What is open and closed in Burlington over the Thanksgiving long weekend.",
+  "tldr": [
+    "City administrative offices, Service Burlington at City Hall and the Provincial Offences counter are closed on Monday, October 12.",
+    "Burlington Transit runs a holiday schedule on October 12; its customer service and specialized dispatch are closed.",
+    "Downtown parking is free on October 11 and 12, except at the waterfront lots at 1286 Lakeshore Rd."
+  ],
+  "whyItMatters": "Residents planning a bus trip, a downtown visit or a City errand over the long weekend need to know what is running and where parking is free.",
+  "publishedAt": "2026-10-10",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington Thanksgiving closures: Monday, October 12, 2026",
+  "seoDescription": "Burlington City offices close Thanksgiving Monday, Oct. 12. Transit runs a holiday schedule and downtown parking is free Oct. 11 and 12. What is open.",
+  "keyDates": [
+    {
+      "date": "2026-10-12",
+      "precision": "day",
+      "label": "Thanksgiving: City offices closed, transit on holiday schedule",
+      "detail": "Free downtown parking on October 11 and 12; Centennial and Tansley Woods pools open for swimming.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "City offices",
+      "id": "city-offices"
+    },
+    {
+      "kind": "p",
+      "text": "City of Burlington administrative offices will be closed for Thanksgiving on Monday, October 12, the City said in an October 7 release. Service Burlington and the Building, Renovating and Licensing counter on the main floor of City Hall at 426 Brant St. are closed to appointments and walk-in service that day. Many payments can be made online, and urgent requests can go to the City's live answering service at 905-335-7777."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The Animal Shelter at 2424 Industrial St. is closed to appointments on October 12; animal control emergencies on the holiday go to 905-335-7777.",
+        "The Halton Court Services counter at 4085 Palladium Way is closed on October 12. Provincial Offences fines can be paid online at any time.",
+        "The Roads, Parks and Forestry administrative office is closed on October 12, with essential services provided as required.",
+        "Recreation, Community and Culture phone customer service at 905-335-7738 is closed on October 12."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Transit",
+      "id": "transit"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington Transit will operate on a holiday schedule on Monday, October 12, and its Customer Service and Specialized Dispatch will be closed. The City says riders can find real-time arrival information by selecting their stop in Google Maps."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking downtown",
+      "id": "parking"
+    },
+    {
+      "kind": "facts",
+      "caption": "Downtown parking over the long weekend, as set out by the City",
+      "rows": [
+        {
+          "label": "Saturday, October 10",
+          "value": "Pay parking in high-demand Lots 1, 4 and 5 and at all on-street meters, with a three-hour on-street maximum; other municipal lots and the 414 Locust St. garage are free"
+        },
+        {
+          "label": "Sunday, October 11 and Monday, October 12",
+          "value": "Free on the street, in municipal lots and in the 414 Locust St. garage"
+        },
+        {
+          "label": "Waterfront lots, 1286 Lakeshore Rd.",
+          "value": "Not free on holidays"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "An exemption or City-Wide Parking Permit is still needed to park overnight on city streets or for longer than five hours. The City also notes that the elevator in the 414 Locust St. parking garage is out of service and being replaced."
+    },
+    {
+      "kind": "section",
+      "heading": "Recreation",
+      "id": "recreation"
+    },
+    {
+      "kind": "p",
+      "text": "Centennial Pool at 5151 New St. and Tansley Woods Pool at 1996 Itabashi Way are open on Thanksgiving Monday for recreational and lap swimming. Drop-in swimming, skating and other program times vary over the long weekend, and Tyandaga Golf Course is open for the fall season."
+    },
+    {
+      "kind": "note",
+      "text": "Closures and hours are as published by the City of Burlington. Check the City's release for any change before Monday."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "City services and closure information for Thanksgiving weekend",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-services-and-closure-information-for-thanksgiving-weekend/",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "milton-7072-sixth-line-warehouse-terminal-approved",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-14"
+  },
+  "headline": "Council approves warehouse and transportation terminal zoning at 7072 Sixth Line, with five conditions before construction can start",
+  "dek": "A 1.07-hectare site north of Derry Road is rezoned from Future Development to General Industrial. The holding provision requires a road-impact assessment of Sixth Line for heavy trucks, environmental studies, and servicing before anything is built.",
+  "summary": "Milton Council rezoned 7072 Sixth Line for warehouse and transportation terminal use, with a holding provision requiring five conditions be met first.",
+  "tldr": [
+    "Milton Council approved By-law 087-2026 on September 14, rezoning 7072 Sixth Line from Future Development to a site-specific General Industrial zone.",
+    "Permitted uses include warehouse, distribution centre and transportation terminal; outdoor storage is prohibited.",
+    "A holding provision requires an assessment of Sixth Line’s structural integrity for heavy trucks, with all upgrade costs borne by the proponent."
+  ],
+  "whyItMatters": "The rezoning adds industrial capacity in the Derry Green employment corridor, but because Sixth Line is currently a No Truck Route the proponent must prove the road can handle the traffic before development proceeds.",
+  "publishedAt": "2026-10-14",
+  "eventDate": "2026-09-14",
+  "author": "MiltonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "7072 Sixth Line, Milton: warehouse and terminal approved",
+  "seoDescription": "Milton Council rezoned 7072 Sixth Line for warehouse and transportation terminal use. Five holding conditions, including a Sixth Line truck-traffic assessment, must be met first.",
+  "relatedStories": [
+    "milton-11801-derry-road-industrial-buildings-approved-holding-removed",
+    "milton-6728-sixth-line-business-park-clark-boulevard-extension-approved"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council approved",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Milton Council approved a Zoning By-law Amendment (By-law 087-2026) on September 14, 2026, rezoning approximately 1.07 hectares at 7072 Sixth Line from Future Development to a site-specific General Industrial zone. The site is on the west side of Sixth Line, north of Derry Road, in the Derry Green employment corridor."
+    },
+    {
+      "kind": "p",
+      "text": "The rezoning permits warehouse, distribution centre, transportation terminal, industrial, motor vehicle body shop and repair, research and technology, and dry cleaning uses. Outdoor storage is prohibited. The existing single-detached dwelling and accessory structure on the site are to be removed."
+    },
+    {
+      "kind": "section",
+      "heading": "Holding conditions",
+      "id": "conditions"
+    },
+    {
+      "kind": "p",
+      "text": "Development cannot proceed until five conditions under Holding Provision H125 are met:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A Subwatershed Impact Study Addendum deemed complete by the Town and Conservation Halton.",
+        "Transportation Impact Study, Noise Study, Geotechnical Report, Hydrogeological Assessment and Functional Servicing Report approved.",
+        "An assessment of Sixth Line’s structural integrity for heavy truck traffic from Derry Road to the site’s north property line — if upgrades are needed, the proponent pays.",
+        "Municipal water and wastewater services available, with the proponent responsible for extending them.",
+        "A Site Plan Application demonstrating urban design compliance and a noise buffer for adjacent rural residential uses."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Sixth Line is currently designated a No Truck Route. An Environmental Assessment for Sixth Line is underway; if the owner proceeds before it is complete, required road upgrades are at the proponent’s cost. The road is designated a Minor Arterial requiring a 30-metre right-of-way, and the owner will dedicate land through Site Plan Approval."
+    },
+    {
+      "kind": "section",
+      "heading": "Public input and background",
+      "id": "background"
+    },
+    {
+      "kind": "p",
+      "text": "The applicant is 1000377643 Ontario Inc., with planning by Glenn Schnarr and Associates. Staff report DS-055-26 notes that notice was given on February 24, 2026 and a statutory public meeting was held March 16. No members of the public attended or submitted comments."
+    },
+    {
+      "kind": "p",
+      "text": "The northern portion of the site includes a tributary of Sixteen Mile Creek. The Natural Heritage System boundary is delineated in the by-law."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "DS-055-26: Technical Report — Zoning By-law Amendment Application by 1000377643 Ontario Inc., 7072 Sixth Line",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=6bf2ac6b-5834-45b1-9f98-092878927c5a&Agenda=Agenda&lang=English&Item=37&Tab=attachments",
+      "published": "2026-09-14",
+      "retrieved": "2026-10-14"
+    }
+  ]
+}

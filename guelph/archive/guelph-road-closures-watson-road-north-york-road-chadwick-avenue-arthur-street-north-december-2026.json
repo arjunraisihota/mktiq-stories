@@ -1,0 +1,100 @@
+{
+  "slug": "guelph-road-closures-watson-road-north-york-road-chadwick-avenue-arthur-street-north-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Guelph closures: Watson Road North at York Road Dec. 3 to 4, plus Chadwick Avenue and Arthur Street North",
+  "dek": "Chadwick Avenue closes to through traffic from Thursday until about Dec. 11, and part of Arthur Street North is closed to through traffic until about Dec. 16 for sewer and water work.",
+  "summary": "Watson Road North, Chadwick Avenue and Arthur Street North face closures for water and sewer work.",
+  "tldr": [
+    "Watson Road North is closed at York Road from Thursday, December 3, until Friday, December 4.",
+    "Chadwick Avenue is closed to through traffic from Alma Street South to St. Arnaud Street, December 3 to 11, weather permitting.",
+    "Arthur Street North is closed to through traffic from Derry Street to Pearl Street, December 2 to 16, weather permitting."
+  ],
+  "whyItMatters": "Drivers cannot turn from Watson Road North onto York Road during that closure, and two more streets lose through traffic.",
+  "whatsNext": "The City schedules the Chadwick Avenue work to finish by December 11 and the Arthur Street North work by December 16, weather permitting.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "15:39",
+  "eventDate": "2026-12-02",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Guelph road closures: Watson Rd., Chadwick Ave., Arthur St.",
+  "seoDescription": "Guelph closes Watson Road North at York Road Dec. 3 to 4, with through-traffic closures on Chadwick Avenue and Arthur Street North.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Watson Road North closure at York Road ends",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Chadwick Avenue work scheduled to be complete",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Arthur Street North work scheduled to be complete",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Watson Road North at York Road",
+      "id": "watson"
+    },
+    {
+      "kind": "p",
+      "text": "Watson Road North will be closed beginning Thursday, December 3, until Friday, December 4, 2026, the City of Guelph says. Access from Watson Road North onto York Road is prohibited and delays are expected. The City's contractor is making the final connections to a newly installed water main as part of the York Road Phase 4 reconstruction. Sidewalks, waste collection and private driveway access do not change; the notice points transit riders to guelph.ca/transit."
+    },
+    {
+      "kind": "section",
+      "heading": "Chadwick Avenue",
+      "id": "chadwick"
+    },
+    {
+      "kind": "p",
+      "text": "Chadwick Avenue will be closed to through traffic from Alma Street South to St. Arnaud Street, with only local access permitted. Work begins Thursday, December 3, and is scheduled to be done by Friday, December 11, weather permitting. Stradaworx is installing sewer pipe and repaving for a servicing upgrade at 6 Chadwick Avenue. The City reports no changes to sidewalks, Guelph Transit or waste collection, but says construction may temporarily affect driveway access."
+    },
+    {
+      "kind": "section",
+      "heading": "Arthur Street North",
+      "id": "arthur"
+    },
+    {
+      "kind": "p",
+      "text": "Arthur Street North is to be closed to through traffic from Derry Street to Pearl Street, from Wednesday, December 2, with completion scheduled by Wednesday, December 16, weather permitting. Local traffic is permitted, but there is no through access at 221 Arthur Street North, where the sidewalk is also closed to pedestrians. Frontiers Design Build Inc. is installing sewer and water pipes and repaving for a development project at that address. Guelph Transit, waste collection and private driveway access do not change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Construction notice: Road closure at intersection of Watson Road North and York Road",
+      "url": "https://guelph.ca/2026/12/road-closure-at-york-road-and-watson-road-north-intersection/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "City of Guelph",
+      "title": "Construction notice: Full closure on Chadwick Avenue due to Sewer pipe installation",
+      "url": "https://guelph.ca/2026/12/road-closure-on-chadwick-avenue/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "City of Guelph",
+      "title": "Construction notice: Full closure on Arthur Street North due to Sewer pipe installation",
+      "url": "https://guelph.ca/2026/12/road-closure-on-arthur-street-north/",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "milton-highway-401-digital-billboard-denied",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Milton Council refused an 18.5-metre digital billboard beside Highway 401 and ordered a review of highway billboards for 2027",
+  "dek": "In July, Milton Council denied a sign-by-law variance for a V-shaped digital billboard in the CN Rail corridor at Highway 401, near the Regional Road 25 interchange, and asked staff to recommend in 2027 whether such signs belong in Milton.",
+  "summary": "Council denied a digital billboard at Highway 401 and the CN line.",
+  "tldr": [
+    "Council denied a V-shaped digital billboard in the CN Rail right-of-way on the north side of Highway 401, about 550 m from Regional Road 25.",
+    "Each face would have been 62.43 m², more than three times the by-law maximum, on a structure 18.5 m tall.",
+    "Staff will review the sign by-law for digital billboards next to 400-series highways and report back in 2027."
+  ],
+  "whyItMatters": "Large digital advertising along Highway 401 has not been allowed in Milton, and the 2027 review will decide whether the Town creates rules for it or keeps saying no case by case.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-07-13",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [
+    "401-industrial-area"
+  ],
+  "seoTitle": "Milton denies digital billboard on Highway 401",
+  "seoDescription": "Milton Council refused a V-shaped digital billboard in the CN Rail corridor at Highway 401 and ordered a 2027 review of billboards by 400-series highways.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On July 13, 2026, Milton Council denied a request from RCC Media Inc. for relief from the Town's Sign By-law to permit an oversized, V-shaped digital billboard within the CN Rail right-of-way where it meets the north side of Highway 401, according to the meeting's minutes. Council also directed staff to review the Sign By-law specifically as it applies to digital billboards next to 400-series highways and to bring recommendations to Council in 2027."
+    },
+    {
+      "kind": "p",
+      "text": "According to staff report DS-053-26, the sign would have shown third-party advertising as a programmed loop of still images. It was proposed in the 401 Industrial/Business Park Secondary Plan area, about 550 metres from the Regional Road 25 interchange. The Commissioner of Development Services had already refused the variances under delegated authority, and the applicant asked for the matter to go to Council for a final decision, as the by-law allows."
+    },
+    {
+      "kind": "section",
+      "heading": "How far it was from the rules",
+      "id": "variances"
+    },
+    {
+      "kind": "facts",
+      "caption": "Variances the billboard needed (staff report DS-053-26)",
+      "rows": [
+        {
+          "label": "Sign area per face",
+          "value": "62.43 m² and 14.55 m long; the by-law allows 18.58 m², with no dimension over 7.3 m"
+        },
+        {
+          "label": "Height",
+          "value": "18.5 m; the by-law allows 8 m"
+        },
+        {
+          "label": "Distance from an open space zone",
+          "value": "209 m from a stormwater pond zone; the by-law requires 300 m"
+        },
+        {
+          "label": "Railway billboards",
+          "value": "Would sit where the railway passes under a street, about 4.4 m from the highway right-of-way, and rise above the track; the by-law allows rail billboards only at overpasses, 10.7 to 45.7 m from the street line, and no higher than the track"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The applicant relied on a provincial Minister's Order that exempts certain CN lands along provincial highways from the Ministry of Transportation's usual 400-metre restriction on highway advertising. Staff noted that the order also requires each billboard to comply with all local municipal requirements, so it does not exempt the proposal from the Town's by-law. The applicant told staff the signs are an important revenue-generating program for the Province and could benefit the Town, the report says."
+    },
+    {
+      "kind": "section",
+      "heading": "Why staff opposed it",
+      "id": "reasons"
+    },
+    {
+      "kind": "p",
+      "text": "The report says Milton's Sign By-law, adopted in December 2017, permits billboards in railway corridors but was written for signs tied to local businesses and properties, and that large-scale digital billboards along Highway 401 were not contemplated, having historically not been permitted by the Ministry of Transportation. Staff called the request \"not a minor technical variance\" and said it would introduce a new form of digital highway advertising, a policy question for Council rather than a variance. Other Town departments, apart from planning and zoning, and outside agencies including Halton Region and Conservation Halton did not object, the report says."
+    },
+    {
+      "kind": "p",
+      "text": "Staff recommended a targeted review so that any future proposals of this kind are handled through a policy framework, location criteria, technical standards and an approval process, rather than through individual variance applications. No date in 2027 has been set for that report."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Council Meeting - July 13, 2026 (Minutes)",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=7c8eccc0-290a-49a2-bf0b-490ced2f33b7&Agenda=PostMinutes&lang=English",
+      "published": "2026-07-13",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "DS-053-26: Request for a variance to Sign By-law 120-2017, as amended, by RCC Media Inc. (File SV-002/2026)",
+      "url": "https://pub-milton.escribemeetings.com/filestream.ashx?DocumentId=16993",
+      "published": "2026-07-13",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-june-2026-official-plan-amendments-steeles-martin"
+  ]
+}

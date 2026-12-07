@@ -1,0 +1,110 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "halton-police-downtown-oakville-2025-homicide-suspect-video-appeal",
+  "headline": "Halton police released video of three men sought in the March 2025 killing at a Lakeshore Road East business in downtown Oakville",
+  "dek": "Seventeen months after a 43-year-old Oakville man was found dead in a tailoring business at 145 Lakeshore Road East, Halton police in August 2026 released security video of three men they want to identify and asked the public for help.",
+  "summary": "Police released video of three men sought in the March 2025 homicide at 145 Lakeshore Road East.",
+  "tldr": [
+    "On March 22, 2025, police found a 43-year-old Oakville man dead in a business at 145 Lakeshore Road East; the death was ruled a homicide.",
+    "On August 12, 2026, police released security video of three men who entered the building by an alley door that afternoon and left about 90 minutes later.",
+    "No arrests have been announced. Anyone who can identify the men is asked to call the Major Crime Bureau at 905-825-4776."
+  ],
+  "whyItMatters": "The killing at a downtown Oakville business is unsolved, and police are asking anyone who recognizes the three men or their car to come forward.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-08-12",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "old-oakville"
+  ],
+  "townWide": false,
+  "seoTitle": "Downtown Oakville homicide: police release suspect video",
+  "seoDescription": "Halton police released video of three men sought in the March 22, 2025 homicide at 145 Lakeshore Road East in downtown Oakville and asked for tips.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What police say happened",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "At about 5:30 p.m. on March 22, 2025, Halton Regional Police Service officers were called to a custom tailoring business in Suite 301 at 145 Lakeshore Road East, in downtown Oakville, after a man was found dead inside. Investigators from the service's Major Crime Bureau took over the case and classified the death as a homicide. Police identified the man as a 43-year-old from Oakville. OakvilleIQ does not name victims."
+    },
+    {
+      "kind": "p",
+      "text": "In an update released on August 12, 2026, police said investigators had obtained security video of three men entering the building through an alleyway door at about 12:06 p.m. that day and leaving at about 1:39 p.m. Police said all three arrived and left in a black Kia Forte. The release does not say that anyone has been arrested or charged."
+    },
+    {
+      "kind": "section",
+      "heading": "The descriptions police released",
+      "id": "descriptions"
+    },
+    {
+      "kind": "facts",
+      "caption": "Suspect descriptions (Halton Regional Police Service, August 12, 2026)",
+      "rows": [
+        {
+          "label": "First man",
+          "value": "White, slim, over six feet tall, short hair; grey sports or suit jacket, dark pants, white high-top shoes; carrying a gift bag with yellow tissue paper; a baseball-style cap with a camouflage pattern on the back and a dark front with a round logo"
+        },
+        {
+          "label": "Second man",
+          "value": "Black, slim, shorter than the first man; blue hoodie, dark pants, white shoes"
+        },
+        {
+          "label": "Third man",
+          "value": "Black, slim, similar in height to the second man; dark clothing, black shoes with red laces; a cross-body bag with a red stripe through the strap"
+        },
+        {
+          "label": "Vehicle",
+          "value": "Black Kia Forte"
+        },
+        {
+          "label": "Time at the building",
+          "value": "About 12:06 p.m. to 1:39 p.m., March 22, 2025"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The police release attaches photos of the first man and of the car, and links to the security video. They can be seen on the Halton Regional Police Service news releases page."
+    },
+    {
+      "kind": "section",
+      "heading": "How to contact police",
+      "id": "contact"
+    },
+    {
+      "kind": "p",
+      "text": "Police ask anyone with information about the investigation, or who may be able to identify the three men, to call the Major Crime Bureau at 905-825-4776."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 11, 2026, the Halton Regional Police Service had published no further update on the case after the August 12 release, and no arrest has been announced. The investigation remains with the Major Crime Bureau."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Update: 2025 Oakville Homicide Investigation",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/update-2025-oakville-homicide-investigation/",
+      "published": "2026-08-12",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "halton-police-kerr-street-attempted-bicycle-robbery-suspect-appeal-2026"
+  ]
+}

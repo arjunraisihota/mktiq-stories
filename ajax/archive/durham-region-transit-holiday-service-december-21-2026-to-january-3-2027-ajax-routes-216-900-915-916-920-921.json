@@ -1,0 +1,173 @@
+{
+  "slug": "durham-region-transit-holiday-service-december-21-2026-to-january-3-2027-ajax-routes-216-900-915-916-920-921",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "DRT holiday service Dec. 21 to Jan. 3: Ajax Routes 216, 900, 915 and 916 cut back, 920 and 921 suspended",
+  "dek": "Durham Region Transit's holiday weekday schedules run December 21 to January 3. Four routes that serve Ajax run less often, two are suspended on weekdays, and December 25 and January 1 have their own schedules.",
+  "summary": "Durham Region Transit cuts weekday service on six Ajax routes from December 21.",
+  "tldr": [
+    "From Monday, December 21, 2026 to Sunday, January 3, 2027, Durham Region Transit runs Holiday Weekday schedules on Routes 216, 900, 915 and 916, and suspends Routes 920 and 921 on weekdays.",
+    "December 25 has a special schedule; December 26, 27 and January 1 to 3 run on weekend schedules.",
+    "On Monday, January 4, 2027, trip times change on Routes 900 and 920."
+  ],
+  "whyItMatters": "Riders on these routes, including commuters to the Ajax GO area and Pickering, will find buses less frequent or absent on weekdays across the holidays.",
+  "whatsNext": "DRT says schedule changes to Routes 900 and 920 take effect Monday, January 4, 2027, and that the new schedules are coming soon.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:45",
+  "author": "AjaxIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes",
+      "id": "changes"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region Transit is running lighter weekday timetables from December 21, 2026 to January 3, 2027, pointing to lower ridership over the holidays. A route that is not on its list keeps its normal weekday schedule."
+    },
+    {
+      "kind": "p",
+      "text": "DRT's open schedule data (the GTFS feed it publishes, covering service up to December 20, 2026) shows stops inside Ajax on Routes 211, 216, 224, 227, 900, 915, 916, 917, 920, 921 and N1. Six of those are on DRT's holiday list:"
+    },
+    {
+      "kind": "facts",
+      "caption": "Ajax routes on DRT's holiday list, Monday to Friday, December 21 to January 3",
+      "rows": [
+        {
+          "label": "Route 216",
+          "value": "Holiday Weekday schedule. 216C trips do not operate, and AM and PM peak service runs every 30 minutes instead of every 15."
+        },
+        {
+          "label": "Route 900",
+          "value": "Through Ajax, on the stretch DRT describes as Glenanna Road (Pickering) to Ritson Road (Oshawa), a bus every 15 minutes rather than 12. West of Glenanna Road the gap grows to 30 minutes from 25."
+        },
+        {
+          "label": "Route 915",
+          "value": "Every 30 minutes instead of every 20."
+        },
+        {
+          "label": "Route 916",
+          "value": "Every 30 minutes instead of every 20."
+        },
+        {
+          "label": "Route 920",
+          "value": "Service suspended."
+        },
+        {
+          "label": "Route 921",
+          "value": "Service suspended."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Routes 211, 224, 227, 917 and N1 are not on DRT's list, so by its statement they keep their regular weekday schedules."
+    },
+    {
+      "kind": "section",
+      "heading": "Day by day",
+      "id": "days"
+    },
+    {
+      "kind": "facts",
+      "caption": "DRT holiday schedule, as listed",
+      "rows": [
+        {
+          "label": "December 21 to 24",
+          "value": "Reduced Holiday Weekday timetables on the nine listed routes (in Ajax: 216, 900, 915, 916); 920 and 921 do not run; every other route keeps its weekday timetable."
+        },
+        {
+          "label": "Friday, December 25",
+          "value": "Christmas Day schedule: N1 and N2 every half hour all day; 902 and 916 hourly from roughly 9 a.m. to 6 p.m."
+        },
+        {
+          "label": "December 26 and 27",
+          "value": "Weekend schedule."
+        },
+        {
+          "label": "December 28 to 31",
+          "value": "Holiday Weekday schedule, as for December 21 to 24."
+        },
+        {
+          "label": "Friday, January 1",
+          "value": "Weekend schedule."
+        },
+        {
+          "label": "January 2 and 3",
+          "value": "Weekend schedule."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "DRT says On Demand service in rural Durham will run on a weekend schedule on December 25, and in urban Durham it will operate in areas beyond about one kilometre from an operating bus route. Riders can check the DRT On Demand app or call 311 to see whether it is an option for a trip."
+    },
+    {
+      "kind": "section",
+      "heading": "January 4 changes",
+      "id": "january"
+    },
+    {
+      "kind": "p",
+      "text": "Effective Monday, January 4, 2027, DRT says some trip times on Route 900 (Monday to Sunday) and Route 920 (Monday to Friday) are adjusted to improve reliability. The page says new schedules are coming soon, so riders should check them before travelling."
+    },
+    {
+      "kind": "section",
+      "heading": "What to do",
+      "id": "todo"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Check your route's holiday schedule on DRT's December 2026 service updates page before travelling, especially for trips at the start or end of the day.",
+        "DRT customer service is at 1-866-247-0055, and 311 reaches the Region from within its limits."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Service updates: December 2026 holiday service",
+      "url": "https://www.durhamregiontransit.com/routes-and-schedules/december-2026-service-updates/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Region Transit",
+      "title": "GTFS Static Schedule (Durham Region Transit open data)",
+      "url": "https://maps.durham.ca/OpenDataGTFS/GTFS_Durham_TXT.zip",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "seoTitle": "DRT holiday service Dec. 21 to Jan. 3: Ajax routes",
+  "seoDescription": "Durham Region Transit holiday schedules, Dec. 21 to Jan. 3: Routes 216, 900, 915 and 916 cut back, 920 and 921 suspended, plus January 4 changes.",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "DRT holiday service begins: Holiday Weekday schedules, Routes 920 and 921 suspended",
+      "detail": "Applies on weekdays through January 3, 2027, except December 25 and January 1.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "DRT Christmas Day service",
+      "detail": "N1 and N2 every half hour all day; 902 and 916 hourly from roughly 9 a.m. to 6 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "DRT schedule changes on Routes 900 and 920 take effect",
+      "detail": "Some trip times are adjusted.",
+      "kind": "milestone"
+    }
+  ]
+}

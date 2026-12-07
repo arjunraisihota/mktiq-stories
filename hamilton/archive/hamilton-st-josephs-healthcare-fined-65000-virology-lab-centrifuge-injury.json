@@ -1,0 +1,106 @@
+{
+  "slug": "hamilton-st-josephs-healthcare-fined-65000-virology-lab-centrifuge-injury",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "St. Joseph's Healthcare Hamilton was fined $65,000 in June 2026 after a lab worker was critically injured by a centrifuge lid",
+  "dek": "St. Joseph's Healthcare Hamilton pleaded guilty and was fined $65,000 after a virology lab worker at its Charlton campus was critically injured in 2024 when a centrifuge lid with a faulty support fell. The Province announced it on July 21, 2026.",
+  "summary": "St. Joe's fined $65,000 after a broken centrifuge lid critically injured a lab worker.",
+  "tldr": [
+    "The hospital pleaded guilty under the Occupational Health and Safety Act and was convicted on June 18, 2026; the Province announced the $65,000 fine on July 21.",
+    "On August 28, 2024, a worker at 50 Charlton Avenue East had to hold a centrifuge lid open by hand because its gas strut needed replacing; the lid fell and critically injured the worker.",
+    "Maintenance reports from June 2023 and June 2024 had both flagged the part; the repair was completed two days after the injury."
+  ],
+  "whyItMatters": "The conviction puts on the public record that one of Hamilton's main hospitals left a known equipment fault unrepaired in a working laboratory until after a worker was critically hurt.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-07-21",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [
+    "corktown"
+  ],
+  "townWide": false,
+  "seoTitle": "St. Joseph's Healthcare fined $65,000 over lab injury",
+  "seoDescription": "Record of the July 2026 conviction of St. Joseph's Healthcare Hamilton, fined $65,000 after a virology lab worker was critically injured by a centrifuge lid.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the court decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On July 21, 2026, the Province of Ontario announced that St. Joseph's Healthcare Hamilton had been fined $65,000 for a workplace injury at its Charlton campus, 50 Charlton Avenue East. The hospital pleaded guilty in the Provincial Offences Court in Hamilton and was convicted on June 18, 2026, of failing to ensure that a machine was maintained in good condition, contrary to section 25(1)(b) of the Occupational Health and Safety Act. The court also imposed the 25 per cent victim fine surcharge required by the Provincial Offences Act, which goes to a provincial fund that assists victims of crime."
+    },
+    {
+      "kind": "facts",
+      "caption": "The case, from the Province's release",
+      "rows": [
+        {
+          "label": "Convicted",
+          "value": "St. Joseph's Healthcare Hamilton, an academic and research hospital"
+        },
+        {
+          "label": "Workplace",
+          "value": "Virology laboratory, 50 Charlton Avenue East"
+        },
+        {
+          "label": "Date of offence",
+          "value": "August 28, 2024"
+        },
+        {
+          "label": "Date of conviction",
+          "value": "June 18, 2026, on a guilty plea"
+        },
+        {
+          "label": "Fine",
+          "value": "$65,000, plus a 25 per cent victim fine surcharge"
+        },
+        {
+          "label": "Law",
+          "value": "Occupational Health and Safety Act, section 25(1)(b)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happened in the lab",
+      "id": "incident"
+    },
+    {
+      "kind": "p",
+      "text": "According to the release, a worker in the hospital's virology laboratory was loading samples into a Thermo Scientific Heraeus Megafuge 16R, a centrifuge used to separate samples for diagnostic testing and research. The machine's lid gas strut, the part that holds the lid open during loading, needed to be replaced, so the worker had to hold the lid up by hand. While the samples were being loaded, the lid slipped and fell, critically injuring the worker. The release does not describe the injury further, and HamiltonIQ does not identify the worker."
+    },
+    {
+      "kind": "p",
+      "text": "The release says the fault was known well before the injury. Calibration and maintenance were carried out on the centrifuge in June 2023 and again in June 2024, and both reports said the lid gas strut required replacement. After the 2024 report, the hospital tried to replace it, but the repair was held up because the wrong replacement part was supplied. The repair was finished on August 30, 2024, two days after the worker was hurt."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The case ended with the guilty plea, the conviction and the fine in June 2026, and the Province's release does not mention an appeal. When HamiltonIQ checked the Ontario newsroom on November 10, 2026, there was no further release about the case. The hospital's news listing carried no item about the conviction on that date."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "St. Joseph's Healthcare Hamilton Fined $65,000 for Workplace Injury",
+      "url": "https://news.ontario.ca/en/release/1007786/st-josephs-healthcare-hamilton-fined-65000-for-workplace-injury",
+      "published": "2026-07-21",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-general-hospital-parking-garage-reopens-november-13-st-joes-charlton-entrances",
+    "hamilton-rain-carbon-benzene-fine"
+  ]
+}

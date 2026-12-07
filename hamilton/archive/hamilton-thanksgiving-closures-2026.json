@@ -1,0 +1,108 @@
+{
+  "slug": "hamilton-thanksgiving-closures-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-10"
+  },
+  "headline": "Thanksgiving Monday in Hamilton: City offices closed, no garbage pickup and HSR on a Sunday schedule",
+  "dek": "City of Hamilton administrative offices close on Monday, October 12, and reopen October 13. There is no curbside collection on Thanksgiving, pickup runs a day late for the rest of the week, and HSR buses run a Sunday schedule.",
+  "summary": "What is closed and what changes in Hamilton on Thanksgiving Monday, October 12.",
+  "tldr": [
+    "City administrative offices are closed on Monday, October 12, and reopen on Tuesday, October 13.",
+    "There is no garbage, green bin, yard waste, bulk or blue box collection on October 12; pickup is one day later for the rest of the week.",
+    "HSR runs a Sunday schedule, with no service on routes 12 Wentworth and 42 Mohawk East."
+  ],
+  "whyItMatters": "Anyone with a Monday collection day, a bus trip or a City errand planned for the long weekend needs the adjusted schedule.",
+  "publishedAt": "2026-10-10",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Thanksgiving closures: Monday, October 12, 2026",
+  "seoDescription": "Hamilton City offices close Thanksgiving Monday, Oct. 12. No curbside collection that day, pickup a day late all week, and HSR on a Sunday schedule.",
+  "keyDates": [
+    {
+      "date": "2026-10-12",
+      "precision": "day",
+      "label": "Thanksgiving: City offices closed, no curbside collection",
+      "detail": "Collection runs one day later for the rest of the week. Offices reopen October 13.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "City offices",
+      "id": "city-offices"
+    },
+    {
+      "kind": "p",
+      "text": "All City of Hamilton administrative offices will be closed for Thanksgiving Day on Monday, October 12, and will reopen on Tuesday, October 13, 2026, according to the City's service announcement. Some other City services are closed or have adjusted hours over the long weekend, and many services remain available online through the my.hamilton.ca portal."
+    },
+    {
+      "kind": "p",
+      "text": "For City emergencies involving roads, noise, watermains, sewers, animals or health and safety issues, the City lists 905-546-2489 (CITY). The HSR and accessible transit customer service offices are closed, but phone service for them is available at the same number daily, including holidays, from 7:30 a.m. to 8 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Garbage and recycling",
+      "id": "garbage"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "No collection of garbage, green bin, yard waste, bulk garbage or blue box on Monday, October 12.",
+        "Pickup will occur one day later for the rest of the week.",
+        "Waste must be at the curb by 7 a.m. on collection day.",
+        "Transfer stations and community recycling centres are closed on October 12."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Transit",
+      "id": "transit"
+    },
+    {
+      "kind": "p",
+      "text": "For Thanksgiving, the City says HSR buses will run a Sunday service schedule, with the last trips from downtown at midnight. There will be no service on routes 12 Wentworth and 42 Mohawk East. MyRide on-demand and Trans-Cab service will follow HSR Sunday schedules, and the HSR customer service office at 36 Hunter Street East is closed."
+    },
+    {
+      "kind": "p",
+      "text": "DARTS runs holiday service hours. All subscription trips are cancelled except dialysis trips, and advance booking is required for travel on October 12."
+    },
+    {
+      "kind": "section",
+      "heading": "Other closures",
+      "id": "other-closures"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Hamilton Public Library branches are closed on October 11 and October 12, and the Bookmobile is off the road.",
+        "Recreation centres, arenas and seniors centres are listed as closed, along with Hamilton Civic Museums, the Hamilton Farmers' Market and the Tropical Greenhouse at Gage Park.",
+        "Municipal Service Centres, the Citizen Service Centre at City Hall, the Housing Services office at 350 King Street East, and the Licensing and By-law Services phone line and counters are listed as closed.",
+        "The Animal Services office and shelter and Public Health administrative offices, including the vaccine phone and records line, are listed as closed."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says there will be no parking enforcement from 5:45 a.m. on October 11 until 10 p.m. on October 12, when regular enforcement resumes. Proactive enforcement may still occur for special events and areas of interest."
+    },
+    {
+      "kind": "note",
+      "text": "Closures and hours are as published by the City of Hamilton. Check the City's service announcement for any change before Monday."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Thanksgiving Weekend: What's Open & Closed",
+      "url": "https://www.hamilton.ca/alert/thanksgiving-weekend-whats-open-closed",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

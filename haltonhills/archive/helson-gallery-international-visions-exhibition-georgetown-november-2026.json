@@ -1,0 +1,119 @@
+{
+  "slug": "helson-gallery-international-visions-exhibition-georgetown-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-12"
+  },
+  "headline": "Helson Gallery opens “International Visions,” ten artists from five countries, to January 10",
+  "dek": "The Town's Helson Gallery in Georgetown is showing “International Visions: Canada, Belgium, France, Greece, Sweden” from November 11 to January 10, 2027, bringing together ten artists from across the five countries.",
+  "summary": "The Helson Gallery's “International Visions” runs November 11 to January 10 in Georgetown.",
+  "tldr": [
+    "“International Visions: Canada, Belgium, France, Greece, Sweden” is at the Helson Gallery from November 11, 2026 to January 10, 2027.",
+    "The Town lists ten artists: Neville Clarke, Linda Kemp, Peter Marsh, Lin Souliere, Rayne Tunley, Liliane Goossens, Jonas Pettersson, George Politis, Franck Rollier and Donna Acheson Juillet.",
+    "The gallery is inside the Halton Hills Public Library and Cultural Centre at 9 Church Street, Georgetown; admission is free."
+  ],
+  "whyItMatters": "The Town-run Helson Gallery is Halton Hills' public art gallery, and this show puts work from four other countries alongside Canadian artists a short walk from downtown Georgetown through the winter.",
+  "publishedAt": "2026-11-12",
+  "eventDate": "2026-11-11",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "facilities": [
+      "halton-hills-public-library-and-cultural-centre"
+    ]
+  },
+  "seoTitle": "Helson Gallery “International Visions,” to Jan. 10",
+  "seoDescription": "The Town's Helson Gallery shows “International Visions: Canada, Belgium, France, Greece, Sweden,” ten artists, Nov. 11, 2026 to Jan. 10, 2027, at 9 Church St, Georgetown.",
+  "place": {
+    "focal": [
+      {
+        "facility": "halton-hills-public-library-and-cultural-centre",
+        "label": "Helson Gallery, 9 Church St"
+      }
+    ]
+  },
+  "keyDates": [
+    {
+      "date": "2026-11-11",
+      "precision": "day",
+      "label": "“International Visions” opens",
+      "detail": "The exhibition opens at the Helson Gallery, Halton Hills Public Library and Cultural Centre, Georgetown.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-10",
+      "precision": "day",
+      "label": "“International Visions” closes",
+      "detail": "Final day of the exhibition at the Helson Gallery.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "A five-country show in Georgetown",
+      "id": "overview"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Halton Hills' Helson Gallery is showing “International Visions: Canada, Belgium, France, Greece, Sweden” from November 11, 2026 to January 10, 2027, the Town's gallery page says. The gallery is the Town's public art gallery, inside the Halton Hills Public Library and Cultural Centre at 9 Church Street in Georgetown, and admission is free."
+    },
+    {
+      "kind": "p",
+      "text": "The Town lists ten artists for the exhibition, drawn from the five countries in its title. The page names the countries and the artists but does not say which artist comes from which country."
+    },
+    {
+      "kind": "facts",
+      "caption": "International Visions, from the Town of Halton Hills' Helson Gallery listing",
+      "rows": [
+        {
+          "label": "Dates",
+          "value": "November 11, 2026 to January 10, 2027"
+        },
+        {
+          "label": "Where",
+          "value": "Helson Gallery, Halton Hills Public Library and Cultural Centre, 9 Church Street, Georgetown"
+        },
+        {
+          "label": "Countries",
+          "value": "Canada, Belgium, France, Greece and Sweden"
+        },
+        {
+          "label": "Admission",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The artists",
+      "id": "artists"
+    },
+    {
+      "kind": "p",
+      "text": "The Town names ten artists in the show: Neville Clarke, Linda Kemp, Peter Marsh, Lin Souliere, Rayne Tunley, Liliane Goossens, Jonas Pettersson, George Politis, Franck Rollier and Donna Acheson Juillet."
+    },
+    {
+      "kind": "p",
+      "text": "The Helson Gallery runs several exhibitions at once across the Cultural Centre. The Town's gallery listing places “International Visions” in the main Helson Gallery space, with separate shows in the building's Sisnett Lobby over the same weeks."
+    },
+    {
+      "kind": "note",
+      "text": "Dates, title and the artist list are the Town of Halton Hills' own, as its Helson Gallery page read on November 12, 2026. Gallery hours follow the Halton Hills Public Library and Cultural Centre's hours; check the Town's gallery page before visiting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Helson Gallery (Arts & Culture)",
+      "url": "https://www.haltonhills.ca/play/arts-culture/helson-gallery",
+      "retrieved": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "oakville-state-of-housing-report-2026",
+  "headline": "Oakville finished 3,543 homes in 2025, against a 33,000 target for 2031",
+  "dek": "The Town's State of Housing report, presented to Council on September 8, counts 3,543 completions and 2,104 starts in 2025 against a provincial pledge of 33,000 new homes by 2031, and says affordability is still the hard part.",
+  "summary": "Oakville completed 3,543 homes in 2025, toward a 33,000-unit 2031 provincial target.",
+  "tldr": [
+    "Oakville completed 3,543 homes and started 2,104 in 2025, toward a provincial pledge of 33,000 new homes by 2031.",
+    "Another 45,443 units are under review and 13,831 are approved but not yet built.",
+    "The report says affordability remains the hardest part."
+  ],
+  "whyItMatters": "The pace of building — and how much of it is affordable — shapes housing costs and growth pressures across Oakville.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-09-09",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville State of Housing report, 2026",
+  "seoDescription": "Oakville's 2026 State of Housing report: 3,543 homes completed and 2,104 started in 2025, 13,831 units approved, toward a 33,000-unit 2031 target.",
+  "keyDates": [
+    {
+      "date": "2026-09-08",
+      "precision": "day",
+      "label": "State of Housing report presented to Council",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The headline numbers",
+      "id": "headline-numbers"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville's annual State of Housing report, presented to Council on September 8, 2026, puts last year's output at 3,543 housing units completed and 2,104 started, with another 1,994 units under construction at the end of the year. The Town measures that against the provincial target it has been assigned: 33,000 new housing units by 2031."
+    },
+    {
+      "kind": "facts",
+      "caption": "Housing construction in 2025",
+      "rows": [
+        {
+          "label": "Completed",
+          "value": "3,543 units"
+        },
+        {
+          "label": "Started",
+          "value": "2,104 units"
+        },
+        {
+          "label": "Under construction (end of 2025)",
+          "value": "1,994 units"
+        },
+        {
+          "label": "Provincial target",
+          "value": "33,000 new units by 2031"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The pipeline behind the numbers",
+      "id": "pipeline"
+    },
+    {
+      "kind": "p",
+      "text": "The report also tallies the units moving through the Town's approval process at the end of 2025. It counts 45,443 units under review, 3,560 units with draft approval, and 13,831 units approved — a pipeline far larger than any single year's completions, though units at these stages can take years to be built, if they are built at all."
+    },
+    {
+      "kind": "facts",
+      "caption": "Development pipeline, end of 2025",
+      "rows": [
+        {
+          "label": "Under review",
+          "value": "45,443 units"
+        },
+        {
+          "label": "Draft approved",
+          "value": "3,560 units"
+        },
+        {
+          "label": "Approved",
+          "value": "13,831 units"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Rental and assisted housing",
+      "id": "rental-assisted"
+    },
+    {
+      "kind": "p",
+      "text": "On the rental side, the report counts about 620 private rental units added between 2022 and 2025, bringing the total private rental inventory to 5,540 units as of December 2025. It also tracks seven assisted and supportive housing projects led by Halton Region in Oakville, totalling 242 units, of which 161 are complete."
+    },
+    {
+      "kind": "section",
+      "heading": "The caveat the Town names",
+      "id": "affordability"
+    },
+    {
+      "kind": "p",
+      "text": "The Town frames the report as progress on construction, approvals and rental supply while being explicit that affordability continues to be a challenge. Readers are pointed to Oakville's Housing Data Hub for the underlying figures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville's State of Housing report highlights housing activity and progress",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville%E2%80%99s-state-of-housing-report-highlights-housing-activity-and-progress/",
+      "published": "2026-09-09",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

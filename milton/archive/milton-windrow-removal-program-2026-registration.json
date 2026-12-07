@@ -1,0 +1,129 @@
+{
+  "slug": "milton-windrow-removal-program-2026-registration",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-14"
+  },
+  "headline": "Registration for Milton's 2026–27 Windrow Removal Program has closed; service starts December 1",
+  "dek": "Registration for the Town of Milton's $71 Windrow Removal Program for seniors and residents with disabilities ran October 19 to 23 and is now closed. Registered households are served from December 1 through March.",
+  "summary": "Milton's Windrow Removal Program registration has closed; service runs December 1 to March 31.",
+  "tldr": [
+    "Registration for the 2026–27 Windrow Removal Program ran from Monday, October 19 to Friday, October 23 and is now closed, the Town says.",
+    "The program costs $71 and is open to Milton residents aged 65 or older, or with a disability, with no able-bodied person aged 16 or older living at the address.",
+    "The Town removes snow piles at driveway entrances from December 1, 2026 to March 31, 2027 after roadway snow exceeds 10 centimetres."
+  ],
+  "whyItMatters": "Registered seniors and residents with disabilities will have the snow piles at their driveway entrances cleared after heavy snowfalls from December 1; households that did not register must clear their own.",
+  "publishedAt": "2026-10-14",
+  "updatedAt": "2026-11-09",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton windrow removal 2026–27: registration has closed",
+  "seoDescription": "Registration for Milton's $71 Windrow Removal Program for residents 65+ or with a disability closed Oct. 23. Service runs Dec. 1 to March 31.",
+  "keyDates": [
+    {
+      "date": "2026-10-19",
+      "precision": "day",
+      "label": "Registration opens",
+      "detail": "Online at 8 a.m. via Xplor Recreation; in person at Milton Leisure Centre from 9 a.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-23",
+      "precision": "day",
+      "label": "Registration closes",
+      "detail": "Online at 4 p.m.; in person at 1 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Service period begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Service period ends",
+      "kind": "milestone"
+    }
+  ],
+  "relatedStories": [
+    "milton-ai-phone-agent-winter-service-2026"
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Update, November 9: Registration is over. The Town's Windrow Removal Program page now says registration for the 2026–27 program is closed. The service for registered households runs from December 1, 2026 to March 31, 2027. Questions about registration go to the Town at 905-864-4132, and questions about service updates to 905-878-7252, extension 2500."
+    },
+    {
+      "kind": "section",
+      "heading": "What the program does",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton’s Windrow Removal Program clears the snow piles that plows leave at driveway entrances for eligible residents. The service runs from December 1, 2026 through March 31, 2027 and is activated when roadway snow exceeds 10 centimetres. The Town's October 13 notice said removal may take up to 36 hours after all roads are plowed, depending on the number of registrants; its program page, read November 9, puts it the other way, saying it will be at least 36 hours after all roads are plowed before the service is completed."
+    },
+    {
+      "kind": "section",
+      "heading": "How registration worked",
+      "id": "register"
+    },
+    {
+      "kind": "facts",
+      "caption": "Registration window (now closed)",
+      "rows": [
+        {
+          "label": "Online",
+          "value": "October 19 (8 a.m.) to October 23 (4 p.m.) via Xplor Recreation — residents should create an account in advance"
+        },
+        {
+          "label": "In person",
+          "value": "October 19–23, 9 a.m. to 1 p.m. at Milton Leisure Centre, 1100 Main St., first-come first-served"
+        },
+        {
+          "label": "Cost",
+          "value": "$71"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Space was limited, and the Town had advised residents to apply early."
+    },
+    {
+      "kind": "section",
+      "heading": "Who is eligible",
+      "id": "eligibility"
+    },
+    {
+      "kind": "p",
+      "text": "Both conditions must be met: the applicant must be a Milton resident aged 65 or older, or a person with a disability, and no able-bodied person aged 16 or older may live at the same address."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Residents aged 65 or older: bring ID showing proof of age and Milton residency.",
+        "Residents with a disability: bring a doctor’s note."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Windrow Removal Program registration opens Oct. 19",
+      "url": "https://www.milton.ca/news/posts/windrow-removal-program-registration-opens-oct-19/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-14"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Windrow Removal Program",
+      "url": "https://www.milton.ca/safety-emergencies/winter-maintenance/windrow-removal-program/",
+      "retrieved": "2026-11-09"
+    }
+  ]
+}

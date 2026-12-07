@@ -1,0 +1,107 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-06"
+  },
+  "slug": "oakville-public-ev-charging-network-pullback",
+  "headline": "Oakville will stop expanding its public EV-charging network and lean on private operators",
+  "dek": "The Town will run its 46 public chargers until they wear out and turn to private operators to add more, after Council found the network running near 10 per cent use and a $38,000 annual loss.",
+  "summary": "Council is stopping expansion of the Town's public EV chargers and turning to private operators.",
+  "tldr": [
+    "Council voted on September 28 to stop expanding the Town-owned public EV-charging network and to lean on private operators instead.",
+    "Oakville's 46 public chargers run at about 10 per cent utilization and posted a $38,000 deficit in 2025; they will stay in service until they wear out.",
+    "Council also approved a reduce-first Carbon Offset Policy and asked staff to report back on public-private charging partnerships."
+  ],
+  "whyItMatters": "For residents who cannot charge at home, especially in apartments and condos, the Town is betting private operators — not the municipality — will build Oakville's next public chargers.",
+  "publishedAt": "2026-10-06",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville halts public EV-charging expansion",
+  "seoDescription": "Council voted to stop expanding Oakville's municipal public EV-charging network and lean on private operators; its 46 chargers stay in service.",
+  "keyDates": [
+    {
+      "date": "2026-09-28",
+      "precision": "day",
+      "label": "Council approves the EV-charging strategic direction",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "what-council-decided"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville is getting out of the business of growing its own public electric-vehicle charging network. At its September 28 meeting, Council approved — as amended — a staff recommendation to step back from further expansion of the municipally owned public EV charging network, approved a corporate Carbon Offset Policy, and directed staff to report back on partnerships with private charging companies."
+    },
+    {
+      "kind": "p",
+      "text": "The existing network is not being switched off. The Town's chargers, most installed around 2023 with about a 10-year service life, will be run under a “run-to-failure” approach: kept in service until they stop working, with replacement decided site by site and private providers considered for priority locations."
+    },
+    {
+      "kind": "section",
+      "heading": "The case staff made",
+      "id": "the-case-staff-made"
+    },
+    {
+      "kind": "p",
+      "text": "Staff's argument was financial. Town chargers averaged about 10 per cent utilization against the roughly 30 per cent needed to recover costs, and the network ran a $38,000 deficit in 2025 that drew on the Parking Reserve. Building out the Town's share of projected 2040 demand would mean roughly $20 million in capital for Level 2 chargers and another $2.8 million for fast chargers, even after federal cost-sharing."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Decision",
+          "value": "Stop expanding the municipal public EV-charging network"
+        },
+        {
+          "label": "Town-owned ports",
+          "value": "46 of 286 public charging ports in Oakville"
+        },
+        {
+          "label": "Utilization",
+          "value": "About 10%, below the ~30% needed to break even"
+        },
+        {
+          "label": "2025 result",
+          "value": "$38,000 deficit on the Parking Reserve"
+        },
+        {
+          "label": "Also approved",
+          "value": "A reduce-first Carbon Offset Policy"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens to charging now",
+      "id": "what-happens-now"
+    },
+    {
+      "kind": "p",
+      "text": "Instead of building more itself, the Town will facilitate private investment — on Town property included — and ease permitting. A request for interest drew six proponents willing to partner on expansion. The separate Carbon Offset Policy commits the Town to a reduce-first approach, declining to buy or sell voluntary carbon offsets and treating them only as a last resort for emissions it cannot eliminate."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, September 28, 2026 — Climate Action Update (Item 11.1)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=PostMinutes&lang=English",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-06"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Public EV Charging Strategic Direction (Appendix B), September 28, 2026 Council agenda",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=Agenda&lang=English",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-06"
+    }
+  ]
+}

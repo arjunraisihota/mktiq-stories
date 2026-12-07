@@ -1,0 +1,89 @@
+{
+  "slug": "halton-hills-fire-prevention-week-safe-charging-2026",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-10"
+  },
+  "headline": "Halton Hills Fire Department's Fire Prevention Week tips focus on safely charging lithium-ion batteries",
+  "dek": "Fire Prevention Week runs October 4 to 10, 2026, and the Halton Hills Fire Department is using this year's campaign, \"Charge into Fire Safety: Safe Charging Is a Superpower,\" to share habits for buying, charging and disposing of rechargeable batteries.",
+  "summary": "Halton Hills firefighters share safe-charging tips for Fire Prevention Week.",
+  "tldr": [
+    "Fire Prevention Week runs October 4 to 10, 2026, with the campaign theme \"Charge into Fire Safety: Safe Charging Is a Superpower.\"",
+    "The Halton Hills Fire Department advises using certified products and the right charger, charging on hard surfaces and unplugging when full.",
+    "Lithium-ion batteries should not go in household garbage, the department says."
+  ],
+  "whyItMatters": "Phones, laptops, e-bikes and e-scooters in most homes run on lithium-ion batteries, which the department says can overheat and cause a fire if damaged or charged improperly.",
+  "publishedAt": "2026-10-10",
+  "eventDate": "2026-10-01",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Hills Fire Prevention Week 2026: safe charging",
+  "seoDescription": "Halton Hills Fire Department's Fire Prevention Week tips, October 4 to 10, 2026, on buying, charging and disposing of lithium-ion batteries safely.",
+  "keyDates": [
+    {
+      "date": "2026-10-04",
+      "precision": "week-of",
+      "label": "Fire Prevention Week",
+      "detail": "October 4 to 10, 2026.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "This year's campaign",
+      "id": "campaign"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Hills Fire Department is teaming up with the National Fire Protection Association to recognize Fire Prevention Week, which runs from October 4 to 10, 2026, the Town of Halton Hills said on October 1. This year's campaign, \"Charge into Fire Safety: Safe Charging Is a Superpower,\" focuses on safely charging devices powered by lithium-ion batteries."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says lithium-ion batteries can store a large amount of energy in a small space and are generally safe to use, but that damaged batteries, or batteries that are improperly used, stored or charged, can overheat and potentially cause a fire or explosion."
+    },
+    {
+      "kind": "section",
+      "heading": "The department's tips",
+      "id": "tips"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Choose certified products: look for a recognized Canadian certification mark such as CSA, cUL or cETL on electrical products that plug into an outlet.",
+        "Use the charging cord and charger that came with the device, or one approved by the manufacturer.",
+        "Charge on a hard, flat surface, not on beds, couches or under pillows where heat can be trapped, and unplug devices once they are fully charged.",
+        "Charge devices away from exits; for e-bikes, e-scooters and power tools, the National Fire Protection Association recommends charging outside and away from exits.",
+        "Stop using a device that becomes very hot, swells, smells unusual, leaks, smokes or makes popping or hissing sounds."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Disposal",
+      "id": "disposal"
+    },
+    {
+      "kind": "p",
+      "text": "Lithium-ion batteries need appropriate disposal and should not be placed in household garbage, according to the department. The Town's post says Health Canada advises checking with your municipality for instructions on safely disposing of rechargeable batteries, and that more fire and public safety education is available on the Town's website."
+    },
+    {
+      "kind": "note",
+      "text": "Safety guidance in this story is as published by the Town of Halton Hills and its fire department."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Fire Prevention Week October 4-10: Safe Charging Is a Superpower",
+      "url": "https://www.haltonhills.ca/town-hall/news/fire-prevention-week-october-4-10-charge-into-fire-safety-safe-charging-is-a-superpower%E2%80%9D",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "hamilton-council-agenda-2026-12-09",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "Hamilton council agenda Dec. 9: 3 items",
+  "dek": "The Dec. 9 council agenda published by City of Hamilton lists 3 items, including Repeal of By-law 26-140 respecting the Vacant Unit Tax for the 2026 Occupancy Year.",
+  "summary": "Hamilton council meets Wednesday, Dec. 9: 3 agenda items.",
+  "tldr": [
+    "The Hamilton council meets Wednesday, Dec. 9.",
+    "3 items are on the agenda."
+  ],
+  "publishedAt": "2026-12-06",
+  "publishedTime": "18:00",
+  "eventDate": "2026-12-06",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton council agenda Dec. 9",
+  "seoDescription": "3 items on the Hamilton council agenda for Dec. 9: Repeal of By-law 26-140 respecting the Vacant Unit Tax for the 2026 Occupancy Year.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Hamilton council",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "City of Hamilton has published the agenda for the council on Wednesday, Dec. 9."
+    },
+    {
+      "kind": "section",
+      "heading": "On the agenda",
+      "id": "agenda"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Repeal of By-law 26-140 respecting the Vacant Unit Tax for the 2026 Occupancy Year",
+        "To amend Zoning By-law No. 05-200 with respect to lands located at 94 Midsummer’s Lane, Flamborough (By-law 202)",
+        "To Authorize an Interim Tax Levy for 2027 (By-law 211)"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "These are agenda titles only. Nothing has been decided; a later story reports decisions once the minutes or results are published."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Hamilton council agenda Dec. 9",
+      "url": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1452ae41-a9bb-4a33-8886-165a4139240b&Agenda=Agenda&lang=English&Item=35&Tab=attachments",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-06"
+    }
+  ]
+}

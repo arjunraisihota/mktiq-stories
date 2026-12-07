@@ -1,0 +1,138 @@
+{
+  "slug": "aurora-accessibility-plan-2027-2031-public-sessions-december-7-10-survey-closes-december-31",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora seeks input on its 2027-2031 accessibility plan: sessions Dec. 7 to 10, survey open to Dec. 31",
+  "dek": "Two virtual sessions need registration and two in-person sessions are at the Aurora Recreation Complex, 1400 Wellington Street East. The Town and its Accessibility Advisory Committee are asking.",
+  "summary": "Aurora is consulting on its 2027-2031 accessibility plan, with sessions December 7 to 10.",
+  "tldr": [
+    "The Town and its Accessibility Advisory Committee are asking residents, employees, visitors and businesses about barriers in Aurora, to shape the 2027-2031 Multi-Year Accessibility Plan.",
+    "Sessions: virtual on Monday, December 7 (1 p.m.) and Wednesday, December 9 (6 p.m.); in person on Tuesday, December 8 (5 p.m.) and Thursday, December 10 (11 a.m.).",
+    "The online survey at engageaurora.ca/AccessibilityFeedback closes Thursday, December 31, 2026."
+  ],
+  "whyItMatters": "The plan guides how the Town makes its facilities, programs, services and public spaces more accessible, and the Town says it is asking people who live, work and visit here to say where barriers are.",
+  "whatsNext": "The first session is virtual on Monday, December 7 at 1 p.m.; the survey closes Thursday, December 31.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-11-25",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora accessibility plan 2027-2031: sessions Dec. 7-10",
+  "seoDescription": "Aurora wants input on its 2027-2031 accessibility plan: virtual and in-person sessions Dec. 7 to 10 and an online survey open until Dec. 31.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Accessibility plan virtual information session 1",
+      "detail": "1 p.m. to 2 p.m.; registration required",
+      "kind": "meeting",
+      "time": "13:00"
+    },
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Accessibility plan in-person information session 1",
+      "detail": "Aurora Recreation Complex, 5 p.m. to 6:30 p.m.",
+      "kind": "meeting",
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Accessibility plan virtual information session 2",
+      "detail": "6 p.m. to 7 p.m.; registration required",
+      "kind": "meeting",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Accessibility plan in-person information session 2",
+      "detail": "Aurora Recreation Complex, 11 a.m. to 12:30 p.m.",
+      "kind": "meeting",
+      "time": "11:00"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Accessibility plan survey closes",
+      "detail": "Online survey on Engage Aurora",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town is asking",
+      "id": "asking"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora and its Accessibility Advisory Committee are inviting residents, local businesses, visitors and employees to share feedback on accessibility in Aurora. In its November 25 release the Town says the feedback will help it understand people's experiences, identify where improvements are needed and work out how barriers can be removed or prevented. It will help shape the Town's 2027-2031 Multi-Year Accessibility Plan."
+    },
+    {
+      "kind": "p",
+      "text": "The Engage Aurora page asks for input on the five areas covered by standards under the Accessibility for Ontarians with Disabilities Act, 2005: customer service, information and communications, employment, transportation and design of public spaces."
+    },
+    {
+      "kind": "section",
+      "heading": "Information sessions",
+      "id": "sessions"
+    },
+    {
+      "kind": "facts",
+      "caption": "Sessions, as the Engage Aurora page lists them",
+      "rows": [
+        {
+          "label": "Virtual session 1",
+          "value": "Monday, December 7, 1 p.m. to 2 p.m. (registration required)"
+        },
+        {
+          "label": "In-person session 1",
+          "value": "Tuesday, December 8, 5 p.m. to 6:30 p.m., Aurora Recreation Complex, Multi-Purpose Room, 1400 Wellington Street East"
+        },
+        {
+          "label": "Virtual session 2",
+          "value": "Wednesday, December 9, 6 p.m. to 7 p.m. (registration required)"
+        },
+        {
+          "label": "In-person session 2",
+          "value": "Thursday, December 10, 11 a.m. to 12:30 p.m., Aurora Recreation Complex, Multi-Purpose Room, 1400 Wellington Street East"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other ways to take part",
+      "id": "other"
+    },
+    {
+      "kind": "p",
+      "text": "You can also complete the online survey, share a comment or ask a question on the Engage Aurora project page. The survey closes Thursday, December 31, 2026. For the survey in an accessible format, or to give feedback another way, the page directs people to the Town's Accessibility Advisor at 365-500-3172."
+    },
+    {
+      "kind": "note",
+      "text": "The Town says the draft 2027-2031 Multi-Year Accessibility Plan will be posted on the Engage Aurora page after the consultations are complete. The page does not give a date for that."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Public consultation underway for Aurora's 2027-2031 Accessibility Plan",
+      "url": "https://www.aurora.ca/news/posts/public-consultation-underway-for-aurora-s-2027-2031-accessibility-plan/",
+      "retrieved": "2026-12-03",
+      "published": "2026-11-25"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Accessibility Feedback (Engage Aurora)",
+      "url": "https://engageaurora.ca/accessibilityfeedback",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

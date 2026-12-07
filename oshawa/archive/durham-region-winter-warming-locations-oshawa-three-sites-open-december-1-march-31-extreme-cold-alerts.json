@@ -1,0 +1,122 @@
+{
+  "slug": "durham-region-winter-warming-locations-oshawa-three-sites-open-december-1-march-31-extreme-cold-alerts",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Durham winter warming runs Dec. 1 to March 31; three Oshawa sites listed, including Simcoe Street South",
+  "dek": "The Region says warming locations operate seven days a week across Durham with local municipalities. Its page lists three in Oshawa, each opened December 1, with hours, ages served and phone numbers.",
+  "summary": "The Region lists three Oshawa winter warming sites, all open from Dec. 1, with hours and phone numbers.",
+  "tldr": [
+    "The Region of Durham says winter warming locations operate seven days a week across the region from December 1 through March 31.",
+    "In Oshawa the Region lists Backdoor Mission and Cornerstone's Out of the Cold program, both on Simcoe Street South, and Do Unto Others at 454 Simcoe Street South.",
+    "To reach the Regional Street Outreach Program, call 311 extension 5510 or email homelesshelp@durham.ca."
+  ],
+  "whyItMatters": "The sites have different hours, age rules and eligibility, and the Region ties extra shelter capacity to Extreme Cold Weather Alerts.",
+  "whatsNext": "Warming locations are listed through March 31, 2027; Ajax opens a site on December 9, Pickering on December 15 and Whitby on December 4.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "eventDate": "2026-12-01",
+  "author": "OshawaIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Durham winter warming sites in Oshawa, Dec. 1 to Mar. 31",
+  "seoDescription": "The Region of Durham lists three Oshawa winter warming sites open from Dec. 1, with hours, who can use them and phone numbers. Program runs to March 31.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Whitby warming site on Consumer Road opens",
+      "detail": "Opening date listed by the Region.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Ajax warming site on Kearney Drive opens",
+      "detail": "Opening date listed by the Region.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Winter warming season ends",
+      "detail": "The Region says the program runs December 1 through March 31.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The program",
+      "id": "program"
+    },
+    {
+      "kind": "p",
+      "text": "The Region of Durham says its Winter Warming Plan provides safe shelter for people without housing during the coldest months. In partnership with local municipalities, the Region operates winter warming locations seven days a week across Durham from December 1 through March 31. The Region adds that it may expand its family motel programs during the winter."
+    },
+    {
+      "kind": "p",
+      "text": "The trigger for extra capacity is an Extreme Cold Weather Alert, which the Durham Region Health Department issues for a forecast of -15 C or below, or a wind chill of -20 or below. Under an alert, the Region says, the shelters it funds put out more mats and cots, can book motel and hotel rooms, and remain open during the day."
+    },
+    {
+      "kind": "section",
+      "heading": "Warming locations in Oshawa",
+      "id": "oshawa"
+    },
+    {
+      "kind": "facts",
+      "caption": "Oshawa sites as listed by the Region, all with an opening date of December 1, 2026",
+      "rows": [
+        {
+          "label": "Backdoor Mission, 66 Simcoe St. S.",
+          "value": "10 p.m. to 8 a.m.; 15 beds; ages 18 and over, all genders who are medically vulnerable and clients of Mission United; 905-261-6619"
+        },
+        {
+          "label": "Cornerstone Out of the Cold program, Cornerstone Gym, 121 Simcoe St. S.",
+          "value": "10 p.m. to 7 a.m.; 30 cots; ages 18 and over, all genders; 905-433-0254, extension 2280 or 2380"
+        },
+        {
+          "label": "Do Unto Others, 454 Simcoe St. S.",
+          "value": "2 p.m. to 8 a.m.; capacity listed as 50 plus; ages 18 and over, all genders, pet-friendly; 905-213-9580"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Elsewhere in Durham",
+      "id": "elsewhere"
+    },
+    {
+      "kind": "p",
+      "text": "The same page lists warming locations in other communities, including a Do Unto Others site at 181 Liberty St. S. in Bowmanville (from December 1), a Doors of Compassion site at 101 Consumer Road in Whitby (December 4), a site at Forest Brook Community Church, 60 Kearney Drive, in Ajax (December 9), and a Pickering site listed for December 15 with no address on the page. For northern Durham it points to Dedicated Advocacy Resource Support and North House."
+    },
+    {
+      "kind": "section",
+      "heading": "How to reach help",
+      "id": "help"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "To arrange shelter or a warming centre for someone in the community, call 311 extension 5510 or email homelesshelp@durham.ca to reach the Regional Street Outreach Program.",
+        "For homelessness support, the Region lists homelesshelp@durham.ca, 905-668-4113 extension 5510 and toll-free 1-800-372-1102 extension 5510.",
+        "The page also lists emergency shelters in Oshawa, including Cornerstone at 133 Simcoe St. S. (905-433-0254) and a seniors program for single men and women over 55 with medical issues."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The page does not give a publication date, so the hours and opening dates are shown as printed on December 3, 2026 and may be updated by the Region."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region",
+      "title": "Shelters, Warming Centres and Cooling Locations",
+      "url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

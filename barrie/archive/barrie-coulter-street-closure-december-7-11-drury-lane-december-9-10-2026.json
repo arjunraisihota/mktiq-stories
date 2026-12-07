@@ -1,0 +1,92 @@
+{
+  "slug": "barrie-coulter-street-closure-december-7-11-drury-lane-december-9-10-2026",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Barrie closures: Coulter Street from Dec. 7 to 11, Drury Lane on Dec. 9 and 10",
+  "dek": "Coulter Street closes fully between Argyle Road and Bayfield Street for underground servicing, with a detour by Bayfield Street and Cundles Road West.",
+  "summary": "Two short full closures are listed on Coulter Street and Drury Lane.",
+  "tldr": [
+    "Coulter Street is to close fully between Argyle Road and Bayfield Street from Monday, December 7, to Friday, December 11.",
+    "The listed detour uses Bayfield Street, Cundles Road West and Coulter Street or Lillian Crescent.",
+    "Drury Lane is listed as closed both ways from Wednesday, December 9, to Thursday, December 10, while a crane comes down."
+  ],
+  "whyItMatters": "No vehicles can pass the Coulter Street work zone during the closure, so drivers near Bayfield Street need another route.",
+  "whatsNext": "The Coulter Street closure is scheduled to start Monday, December 7, and end Friday, December 11.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:29",
+  "eventDate": "2026-12-02",
+  "author": "BarrieIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Barrie road closures: Coulter St. and Drury Lane, Dec. 2026",
+  "seoDescription": "Coulter Street closes between Argyle Road and Bayfield Street Dec. 7 to 11; Drury Lane closes Dec. 9 to 10 for crane removal.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Coulter Street full closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Drury Lane closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Coulter Street closure scheduled to end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Coulter Street",
+      "id": "coulter"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie's road closures record shows a full closure of Coulter Street between Argyle Road and Bayfield Street, directly beside 53 Coulter Street, scheduled to start on Monday, December 7, 2026, and to be completed by Friday, December 11."
+    },
+    {
+      "kind": "p",
+      "text": "A contractor working for the developer is installing underground site services for the development at 53 Coulter Street. The record says access through the closure will be fully restricted, motorists should expect delays, and timelines could change with weather or conditions on site."
+    },
+    {
+      "kind": "p",
+      "text": "The listed detour is Bayfield Street to Cundles Road West to Coulter Street or Lillian Crescent."
+    },
+    {
+      "kind": "section",
+      "heading": "Drury Lane",
+      "id": "drury"
+    },
+    {
+      "kind": "p",
+      "text": "A separate record lists Drury Lane as closed in both directions from Wednesday, December 9, to Thursday, December 10, for taking down a crane at 115 Bayfield Street. It lists no detour."
+    },
+    {
+      "kind": "note",
+      "text": "Check the City road closures listing before travelling, as dates can change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Road closure record 238450: Coulter Street (City of Barrie road closures layer)",
+      "url": "https://gispublic.barrie.ca/arcgis/rest/services/Public/RoadClosures_WA_Dynamic/MapServer/3/query?where=INCIDENT_ID%3D%27238450%27&outFields=*&returnGeometry=false&f=json",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Road closure record 238850: Drury Lane (City of Barrie road closures layer)",
+      "url": "https://gispublic.barrie.ca/arcgis/rest/services/Public/RoadClosures_WA_Dynamic/MapServer/3/query?where=INCIDENT_ID%3D%27238850%27&outFields=*&returnGeometry=false&f=json",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

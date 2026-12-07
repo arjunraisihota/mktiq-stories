@@ -1,0 +1,111 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "falgarwood-pool-federal-accessibility-funding",
+  "headline": "Ottawa puts $125,000 into accessibility upgrades at Falgarwood Pool",
+  "dek": "A federal Enabling Accessibility Fund grant will pay for a pool lift, step-free outdoor showers, a slip-resistant deck and tactile edge striping at the Gainsborough Drive pool, with work starting after Labour Day.",
+  "summary": "A $125,000 federal grant funds accessibility upgrades at Falgarwood Pool this fall.",
+  "tldr": [
+    "A $125,000 federal Enabling Accessibility Fund grant will pay for accessibility upgrades at Falgarwood Pool, 1349 Gainsborough Drive.",
+    "The work adds a pool lift, step-free outdoor showers, a slip-resistant deck and tactile edge striping.",
+    "Construction begins in fall 2026, after the pool closes for the season."
+  ],
+  "whyItMatters": "It makes a neighbourhood outdoor pool usable for residents with mobility and vision needs.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-07-29",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "falgarwood"
+  ],
+  "seoTitle": "Federal grant funds Falgarwood Pool accessibility",
+  "seoDescription": "A $125,000 Government of Canada grant will add a pool lift, step-free showers and deck, and tactile striping at Oakville's Falgarwood Pool this fall.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The grant",
+      "id": "the-grant"
+    },
+    {
+      "kind": "p",
+      "text": "Falgarwood Pool is getting $125,000 from the Government of Canada's Enabling Accessibility Fund for a further round of accessibility work. The federal contribution, announced with Minister of Jobs and Families Patty Hajdu, adds to renovations the Town has already carried out at the outdoor pool at 1349 Gainsborough Drive."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the federal money pays for",
+      "rows": [
+        {
+          "label": "Pool lift",
+          "value": "A portable lift for getting in and out of the water"
+        },
+        {
+          "label": "Showers",
+          "value": "New outdoor showers with step-free access"
+        },
+        {
+          "label": "Deck",
+          "value": "A new slip-resistant deck with step-free access to the changerooms"
+        },
+        {
+          "label": "Pool edge",
+          "value": "Tactile striping around the edge of the pool"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town already did this year",
+      "id": "already-done"
+    },
+    {
+      "kind": "p",
+      "text": "Earlier in 2026 the Town completed a wider entry walkway and a new entrance gate, an accessible service counter, and redesigned changerooms at the pool. The Town describes those earlier renovations as Town-funded; it did not state the cost of that work or the Town's share of the new features."
+    },
+    {
+      "kind": "section",
+      "heading": "Timing",
+      "id": "timing"
+    },
+    {
+      "kind": "p",
+      "text": "Construction of the federally funded features begins in the fall, once the pool closes for the season after Labour Day. Mayor Rob Burton said that with the work, both of the Town's outdoor pools now meet the accessibility standards required under the Ontario Building Code and the Accessibility for Ontarians with Disabilities Act."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key details",
+      "rows": [
+        {
+          "label": "Facility",
+          "value": "Falgarwood Pool (outdoor), 1349 Gainsborough Drive"
+        },
+        {
+          "label": "Funding",
+          "value": "$125,000"
+        },
+        {
+          "label": "Program",
+          "value": "Government of Canada — Enabling Accessibility Fund"
+        },
+        {
+          "label": "Construction",
+          "value": "Begins in fall 2026, after the pool closes for the season"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville receives federal funding for Falgarwood Pool accessibility improvements",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-receives-federal-funding-for-falgarwood-pool-accessibility-improvements/",
+      "published": "2026-07-29",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

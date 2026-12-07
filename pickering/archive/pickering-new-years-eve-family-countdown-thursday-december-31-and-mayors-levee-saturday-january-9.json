@@ -1,0 +1,107 @@
+{
+  "slug": "pickering-new-years-eve-family-countdown-thursday-december-31-and-mayors-levee-saturday-january-9",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Pickering plans a free New Year's Eve skate and swim on December 31 and a Mayor's Levee on January 9",
+  "dek": "The family countdown at Chestnut Hill Developments Recreation Complex runs from 6:30 to 8:30 pm with a balloon drop; the Mayor's Levee follows on Saturday, January 9, from 2 to 4 pm.",
+  "summary": "Pickering's New Year's Eve Family Countdown is on Thursday, December 31, and the Mayor's New Year's Levee on Saturday, January 9, both at Chestnut Hill Developments Recreation Complex.",
+  "tldr": [
+    "The New Year's Eve Family Countdown runs Thursday, December 31, from 6:30 to 8:30 pm, with free skating and swimming for all ages.",
+    "The Mayor's New Year's Levee is on Saturday, January 9, from 2:00 to 4:00 pm in the complex's Banquet Halls.",
+    "The pool is scheduled to reopen December 28 after annual maintenance."
+  ],
+  "whyItMatters": "Both City events are held at the same recreation complex and are open to the community.",
+  "whatsNext": "The countdown event is Thursday, December 31, 2026, and the Levee is Saturday, January 9, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pickering New Year's Eve countdown and Mayor's Levee",
+  "seoDescription": "Pickering's free New Year's Eve family skate and swim is December 31, 6:30 to 8:30 pm; the Mayor's Levee is January 9, 2 to 4 pm.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve Family Countdown",
+      "detail": "Chestnut Hill Developments Recreation Complex, 6:30 to 8:30 pm.",
+      "kind": "milestone",
+      "time": "18:30"
+    },
+    {
+      "date": "2027-01-09",
+      "precision": "day",
+      "label": "Mayor's New Year's Levee",
+      "detail": "Chestnut Hill Developments Recreation Complex Banquet Halls, 2:00 to 4:00 pm.",
+      "kind": "milestone",
+      "time": "14:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "New Year's Eve Family Countdown",
+      "id": "nye"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Pickering's New Year's Eve Family Countdown takes place on Thursday, December 31, from 6:30 pm to 8:30 pm at the Chestnut Hill Developments Recreation Complex. The City's page describes free skating and swimming for all ages, a festive atmosphere and a balloon drop before the countdown."
+    },
+    {
+      "kind": "p",
+      "text": "A separate City notice says the complex's main pool and tot pool are closed for annual maintenance from December 14 to 27 and reopen on Monday, December 28."
+    },
+    {
+      "kind": "section",
+      "heading": "Mayor's New Year's Levee",
+      "id": "levee"
+    },
+    {
+      "kind": "p",
+      "text": "The annual Mayor's Levee, hosted by the Mayor and Council, takes place on Saturday, January 9, from 2:00 pm to 4:00 pm in the Banquet Halls at the same complex. The City lists formal ceremonies, live entertainment and refreshments."
+    },
+    {
+      "kind": "facts",
+      "caption": "Dates at a glance",
+      "rows": [
+        {
+          "label": "New Year's Eve Family Countdown",
+          "value": "Thursday, December 31, 6:30 to 8:30 pm"
+        },
+        {
+          "label": "Mayor's New Year's Levee",
+          "value": "Saturday, January 9, 2:00 to 4:00 pm"
+        },
+        {
+          "label": "Place",
+          "value": "Chestnut Hill Developments Recreation Complex"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "New Year's Eve Family Countdown",
+      "url": "https://www.pickering.ca/parks-recreation-culture/festivals-and-events/new-years-eve-family-countdown/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Pickering",
+      "title": "Mayor's New Year's Levee",
+      "url": "https://www.pickering.ca/parks-recreation-culture/festivals-and-events/mayors-new-years-levee/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Closure - Chestnut Hill Developments Recreation Complex Pool",
+      "url": "https://www.pickering.ca/news/posts/notice-of-closure-chestnut-hill-developments-recreation-complex-pool/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

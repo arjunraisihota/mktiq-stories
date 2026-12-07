@@ -1,0 +1,96 @@
+{
+  "slug": "barrie-high-school-information-nights-eastview-maple-ridge-secondary-thursday-december-3-2026",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Eastview and Maple Ridge high schools in Barrie hold information nights on Thursday, Dec. 3",
+  "dek": "Eastview runs from 6 to 8 p.m. and Maple Ridge from 6 to 7:30 p.m. for families of students entering Grade 9 in 2027-28. Those who miss a night are told to contact the school.",
+  "summary": "Two Barrie public high schools hold Grade 9 information nights December 3.",
+  "tldr": [
+    "Eastview Secondary School holds its information night Thursday, December 3, from 6 to 8 p.m.",
+    "Maple Ridge Secondary School holds its night the same evening, from 6 to 7:30 p.m.",
+    "Students entering Grade 9 in 2027-28 and their parents or guardians are invited."
+  ],
+  "whyItMatters": "It is the board's chance for incoming students to see courses, clubs and spaces before choosing for Grade 9.",
+  "whatsNext": "Both information nights take place on Thursday, December 3.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:29",
+  "author": "BarrieIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "records": {
+    "schools": [
+      "eastview-secondary-school",
+      "maple-ridge-secondary-school"
+    ]
+  },
+  "seoTitle": "Barrie high school info nights Dec. 3: Eastview, Maple Ridge",
+  "seoDescription": "Eastview and Maple Ridge secondary schools in Barrie hold Grade 9 information nights Thursday, Dec. 3, 2026. Times and who should attend.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Eastview and Maple Ridge secondary school information nights",
+      "kind": "meeting",
+      "time": "18:00"
+    }
+  ],
+  "relatedStories": [
+    "simcoe-county-public-school-board-2027-2028-school-year-calendar-feedback-january-15-2027"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Thursday evening",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The Simcoe County District School Board's list of high school information nights shows two Barrie schools on Thursday, December 3, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "Information nights on December 3",
+      "rows": [
+        {
+          "label": "Eastview Secondary School",
+          "value": "6 to 8 p.m."
+        },
+        {
+          "label": "Maple Ridge Secondary School",
+          "value": "6 to 7:30 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The board invites students entering Grade 9 in the 2027-28 school year, others interested in its high schools, and their parents or guardians. Visitors can meet staff and student leaders, learn about programs and courses, and explore clubs, sports and school spaces."
+    },
+    {
+      "kind": "section",
+      "heading": "Missed yours",
+      "id": "missed"
+    },
+    {
+      "kind": "p",
+      "text": "The board's list shows earlier November and December 2 dates for other Simcoe County schools, including Barrie North Collegiate on November 25, Innisdale on November 18 and Bear Creek on December 2. Its advice to families who miss a school's night is to contact the school directly."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Simcoe County District School Board",
+      "title": "High School Information Nights",
+      "url": "https://www.scdsb.on.ca/secondary/planning_for_high_school/high_school_information_nights",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Simcoe County District School Board",
+      "title": "High school info nights 2026",
+      "url": "https://www.scdsb.on.ca/cms/One.aspx?portalId=210982&pageId=53857486",
+      "retrieved": "2026-12-02",
+      "published": "2026-12-02"
+    }
+  ]
+}

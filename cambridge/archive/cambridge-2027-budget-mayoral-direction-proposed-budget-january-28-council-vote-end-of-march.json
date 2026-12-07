@@ -1,0 +1,88 @@
+{
+  "slug": "cambridge-2027-budget-mayoral-direction-proposed-budget-january-28-council-vote-end-of-march",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Cambridge mayor directs open 2027 budget process: proposed budget due January 28, passed by end of March",
+  "dek": "The City says the direction sets a public timeline, several chances for Council to take part, public engagement and a preliminary base budget that keeps existing service levels. A budget outlook report is also required.",
+  "summary": "The mayor's direction sets the 2027 budget timeline: proposal by January 28, 2027, adoption by end of March.",
+  "tldr": [
+    "Mayoral direction to staff on December 2, 2026, builds the 2027 budget around a public timeline, Council participation and public engagement.",
+    "The proposed 2027 budget will be presented to Council and the public no later than January 28, 2027.",
+    "Council is to debate and pass the budget by the end of March 2027."
+  ],
+  "whyItMatters": "The 2027 budget decides City spending and services for next year, and the City says residents will have chances to comment before it is adopted.",
+  "whatsNext": "The proposed 2027 budget is due to Council and the public no later than January 28, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-12-02",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge 2027 budget: proposal due Jan. 28, vote by March",
+  "seoDescription": "Cambridge's mayor directed staff to build the 2027 budget openly: proposal by January 28, 2027, Council adoption by the end of March.",
+  "keyDates": [
+    {
+      "date": "2027-01-28",
+      "precision": "day",
+      "label": "Proposed 2027 budget presented to Council and the public (no later than)",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Council to pass the 2027 budget (by the end of March)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the direction says",
+      "id": "direction"
+    },
+    {
+      "kind": "p",
+      "text": "The mayor has directed City staff to begin developing Cambridge's 2027 budget through what the City calls an open and collaborative process that emphasizes transparency, public engagement and meaningful Council participation, the City said in a news release on December 2, 2026. The release notes that provincial legislation assigns responsibility for presenting a proposed municipal budget to the mayor."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A clear and publicly available budget timeline and process",
+        "Multiple opportunities for Council participation throughout budget development",
+        "Public engagement opportunities for residents to understand and give feedback on budget priorities",
+        "A preliminary base budget that maintains existing service levels",
+        "Clear options outlining the impacts of potential investments, service changes and cost-saving measures"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Dates and the outlook report",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The proposed 2027 budget will be presented to Council and made available to the public no later than January 28, 2027, the City says. Council will debate it and pass it by the end of March 2027. The direction also requires a budget outlook report giving Council and the public a view of the City's financial position, budget pressures, infrastructure renewal needs, assessment growth and other factors."
+    },
+    {
+      "kind": "p",
+      "text": "The City says details on the budget timeline, public engagement opportunities and Council budget discussions will be shared as the process moves forward. The full mayoral direction is posted on the City's website."
+    },
+    {
+      "kind": "note",
+      "text": "The release does not give any tax or spending figures for 2027, and no dates for public engagement sessions have been published yet."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Mayor directs staff to develop 2027 budget through open and collaborative process",
+      "url": "https://www.cambridge.ca/news/posts/mayor-directs-staff-to-develop-2027-budget-through-open-and-collaborative-process/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

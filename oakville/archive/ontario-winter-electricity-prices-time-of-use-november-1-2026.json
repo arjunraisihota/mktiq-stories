@@ -1,0 +1,135 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-01"
+  },
+  "slug": "ontario-winter-electricity-prices-time-of-use-november-1-2026",
+  "headline": "Winter electricity prices and time-of-use hours take effect November 1",
+  "dek": "The Ontario Energy Board's new Regulated Price Plan prices start November 1, with winter time-of-use hours that put the on-peak price in the morning and early evening. The residential tier threshold rises to 1,000 kWh a month for the winter.",
+  "summary": "New Ontario electricity prices and winter time-of-use hours start November 1; on-peak is 18.9 cents per kWh.",
+  "tldr": [
+    "From November 1, time-of-use prices are 9.1 cents per kWh off-peak, 14.6 mid-peak and 18.9 on-peak, the Ontario Energy Board says.",
+    "Winter on-peak hours are weekdays 7 to 11 a.m. and 5 to 7 p.m.; off-peak is weekdays 7 p.m. to 7 a.m. and all day on weekends and holidays.",
+    "The Ontario Electricity Rebate changes to 15.7 per cent, and the winter ban on disconnecting homes for non-payment runs November 15 to April 30."
+  ],
+  "whyItMatters": "Households on time-of-use pricing pay the most at different hours in winter than in summer, so the cheapest times to run appliances change from November 1.",
+  "publishedAt": "2026-11-01",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ontario electricity prices Nov. 1, 2026: winter TOU hours",
+  "seoDescription": "Ontario's Nov. 1, 2026 electricity prices: time-of-use 9.1, 14.6 and 18.9 cents per kWh, winter hours, ultra-low overnight and tiered rates.",
+  "keyDates": [
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "Ontario's winter ban on disconnecting homes for unpaid electricity bills begins",
+      "event": "oeb-winter-disconnection-ban-2026-27",
+      "detail": "Runs to April 30, 2027 (Ontario Energy Board).",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-04-30",
+      "precision": "day",
+      "label": "Winter electricity time-of-use season and disconnection ban end",
+      "event": "oeb-winter-season-ends-2027",
+      "detail": "Summer time-of-use hours and the 600 kWh residential tier threshold apply from May 1 (Ontario Energy Board).",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Ontario Energy Board sets electricity prices under its Regulated Price Plan once a year, on November 1, for households, small businesses and farms that buy electricity from their utility. Its October 16 announcement sets new prices from November 1, 2026, and the winter time-of-use hours and the higher winter tier threshold for residential customers take effect the same day. Customers can choose time-of-use, tiered or ultra-low overnight pricing."
+    },
+    {
+      "kind": "facts",
+      "caption": "Time-of-use prices and winter hours from November 1, 2026 (Ontario Energy Board)",
+      "rows": [
+        {
+          "label": "Off-peak, 9.1¢/kWh",
+          "value": "Weekdays 7 p.m. to 7 a.m., and all day on weekends and holidays"
+        },
+        {
+          "label": "Mid-peak, 14.6¢/kWh",
+          "value": "Weekdays 11 a.m. to 5 p.m."
+        },
+        {
+          "label": "On-peak, 18.9¢/kWh",
+          "value": "Weekdays 7 to 11 a.m. and 5 to 7 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Ultra-low overnight and tiered prices from November 1, 2026 (Ontario Energy Board)",
+      "rows": [
+        {
+          "label": "Ultra-low overnight, 3.7¢/kWh",
+          "value": "Every day, 11 p.m. to 7 a.m."
+        },
+        {
+          "label": "ULO weekend off-peak, 9.1¢/kWh",
+          "value": "Weekends and holidays, 7 a.m. to 11 p.m."
+        },
+        {
+          "label": "ULO mid-peak, 14.6¢/kWh",
+          "value": "Weekdays 7 a.m. to 4 p.m. and 9 to 11 p.m."
+        },
+        {
+          "label": "ULO on-peak, 37.7¢/kWh",
+          "value": "Weekdays 4 to 9 p.m."
+        },
+        {
+          "label": "Tier 1, 11.2¢/kWh",
+          "value": "First 1,000 kWh a month for residential customers in winter (750 kWh for non-residential)"
+        },
+        {
+          "label": "Tier 2, 13.2¢/kWh",
+          "value": "Electricity used above those thresholds"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Rebate and winter protections",
+      "id": "rebate"
+    },
+    {
+      "kind": "p",
+      "text": "The Ontario government's Ontario Electricity Rebate changes to 15.7 per cent on November 1. The OEB says prices under its plan are decreasing year over year, which allows a smaller rebate, and that the overall rate of increase for customer bills will remain consistent with previous years. For a typical residential customer using 700 kWh a month, it says, the rebate lowers the bill by about $23 a month. Under the OEB's winter disconnection ban, utilities cannot disconnect residential customers for non-payment from November 15, 2026 to April 30, 2027."
+    },
+    {
+      "kind": "note",
+      "text": "Prices are set by the Ontario Energy Board for the whole province and are as stated in its October 16, 2026 release and on its rates page, read November 1. The OEB says these prices appear on the Electricity line of a bill and that delivery rates are set separately; its online bill calculator compares price plans."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Ontario Energy Board",
+      "title": "Ontario Energy Board Announces Changes to Electricity Prices for Households, Small Businesses and Farms",
+      "url": "https://www.oeb.ca/newsroom/2026/ontario-energy-board-announces-changes-electricity-prices-households-small-businesses",
+      "published": "2026-10-16",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "Ontario Energy Board",
+      "title": "Electricity rates",
+      "url": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
+      "retrieved": "2026-11-01"
+    }
+  ],
+  "relatedStories": [
+    "oakville-hydro-2027-rates-application-bill-decrease"
+  ]
+}

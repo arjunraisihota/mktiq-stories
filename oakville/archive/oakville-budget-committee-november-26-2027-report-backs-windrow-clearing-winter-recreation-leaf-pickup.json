@@ -1,0 +1,121 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-12-02"
+  },
+  "slug": "oakville-budget-committee-november-26-2027-report-backs-windrow-clearing-winter-recreation-leaf-pickup",
+  "headline": "Oakville budget committee asks staff about permit fees, leaf pickup and seniors' fitness rates for 2027",
+  "dek": "On November 26 the committee also voted to send windrow clearing, a winter recreation strategy and the future of Fogolars Park toward Council's strategic planning process.",
+  "summary": "Oakville's Budget Committee ordered a long list of report-backs on the 2027 draft budget.",
+  "tldr": [
+    "The Budget Committee asked staff to report back on items including building permit fees, a seniors' fitness fee freeze and an alternative to the first Ward 3 leaf pickup round.",
+    "It recommended Council consider a Winter Recreation Strategy, the future of Fogolars Park and windrow programs through strategic planning.",
+    "These are questions and recommendations; none of them changes the draft budget by itself."
+  ],
+  "whyItMatters": "The questions point to fees and services residents pay for or use that could come up again before the 2027 budget is set.",
+  "whatsNext": "The Town's budget schedule has public delegations to the Budget Committee on January 12 and 14, 2027.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:14",
+  "eventDate": "2026-11-26",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville 2027 budget: what committee asked staff",
+  "seoDescription": "Oakville's Budget Committee wants answers on permit fees, parking, seniors' fitness rates and leaf pickup, and flagged windrow clearing.",
+  "relatedStories": [
+    "oakville-staff-draft-2027-budget-4-26-per-cent-overall-tax-increase-659-million",
+    "oakville-driveway-windrow-snow-clearing-2026"
+  ],
+  "keyDates": [
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Budget Committee receives public delegations",
+      "detail": "The Town lists January 12 and 14, 2027.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-14",
+      "precision": "day",
+      "label": "Second day of budget delegations",
+      "detail": "Budget Committee, per the Town's schedule.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the committee did",
+      "id": "decisions"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville's Budget Committee received staff presentations on the 2027 operating and capital budgets on November 26 and asked staff to report back on a long list of questions, according to the meeting's post-meeting minutes. The motion, moved by Mayor Knoll, carried. Asking for a report does not change the draft budget."
+    },
+    {
+      "kind": "section",
+      "heading": "Fees and household costs",
+      "id": "fees"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Why building permit fees rise sharply for new houses, semi-detached homes, garages and renovations but not for multi-unit buildings above three storeys. One question notes the new-house fee going from $17.80 to $22 per square metre and asks whether that is about $1,000 more for a 2,500-square-foot house.",
+        "What freezing the rate for seniors' fitness memberships would do, and how other municipalities subsidize seniors' recreation.",
+        "The effect of not raising the parking rates proposed for 2027, and the reasoning behind residential parking permit pricing.",
+        "Whether new Oakville Fire Department training course fees are for a service that used to be free."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Services and neighbourhoods",
+      "id": "services"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The budget impact of replacing the first round of leaf pickup in Ward 3 with a spring pickup or a by-appointment spring clean-up.",
+        "Possible options, costs and timelines for a Winter Outdoor Recreation Strategy.",
+        "Support the budget could give business improvement areas for road closures needed to hold events.",
+        "Plans to maintain and rehabilitate the Bronte lighthouse, including possible lighting, and the timing and funding of Bronte Waterfront Strategy projects.",
+        "Any safety concerns about the skate bowl at Sixteen Mile, and the cost, lifespan and payback of an outdoor pool cover.",
+        "The subsidy for electric buses arriving in 2027, projected electric and diesel operating costs, and how the Town's per-ride transit subsidy compares with similar municipalities."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sent toward strategic planning",
+      "id": "strategic-planning"
+    },
+    {
+      "kind": "p",
+      "text": "In the same motion the committee recommended that Council consider a Winter Recreation Strategy and the future plan for Fogolars Park through the strategic planning process, and that Council ask staff for a report on programming options for the bandstand at Coronation Park."
+    },
+    {
+      "kind": "p",
+      "text": "In a second carried motion, it received a November 17 report from Roads and Works Operations titled Accessibility-Based Windrow Clearing and recommended that Council consider windrow programs through the strategic planning process. The minutes do not summarize the report's findings or propose a new program for this winter."
+    },
+    {
+      "kind": "note",
+      "text": "The staff report and presentations attached to the meeting were not read for this story. The wording above follows the minutes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Budget Committee post-meeting minutes, November 26, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=04ed35a0-231b-493e-bbc6-44d90c1d3985&Agenda=PostMinutes&lang=English",
+      "published": "2026-11-26",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville's staff draft 2027 Town budget now available",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville%E2%80%99s-staff-draft-2027-town-budget-now-available/",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

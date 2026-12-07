@@ -1,0 +1,78 @@
+{
+  "slug": "brantford-golden-green-bin-contest-750-entries-6000-tonnes-organics-diverted",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Brantford's Golden Green Bin contest drew more than 750 entries, as the green bin passes 6,000 tonnes diverted",
+  "dek": "The City of Brantford named a Golden Green Bin winner in each of its five wards after more than 750 entries, and says the green bin has diverted over 6,000 tonnes of organic waste from the Mohawk Street Landfill since 2023.",
+  "summary": "Golden Green Bin contest drew 750+ entries; green bin has diverted 6,000+ tonnes since 2023.",
+  "tldr": [
+    "More than 750 residents entered the City's Golden Green Bin Contest, the most for a contest of its kind the City has run.",
+    "Since the green bin program launched in 2023, residents have diverted more than 6,000 tonnes of organic waste from the Mohawk Street Landfill.",
+    "The City's waste master plan aims to raise diversion from 34 per cent to at least 70 per cent by 2050."
+  ],
+  "whyItMatters": "The City says reducing waste and using the green bin and recycling help extend the lifespan of Brantford's landfill.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-26",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford Golden Green Bin winners; 6,000 tonnes diverted",
+  "seoDescription": "Brantford's Golden Green Bin contest drew 750+ entries, with a winner in each ward. The green bin has diverted over 6,000 tonnes of organics since 2023.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The contest",
+      "id": "contest"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford announced the five winners of its Golden Green Bin Contest on November 26, 2026. The contest received more than 750 entries from residents, which the City says makes it the highest-participation contest of its kind it has ever hosted. One winner was drawn from each of the City's five wards and received a gold star decal for their green bin and a $100 gift card to a local grocery store of their choice."
+    },
+    {
+      "kind": "section",
+      "heading": "What the green bin has diverted",
+      "id": "diversion"
+    },
+    {
+      "kind": "p",
+      "text": "Since the green bin program launched in 2023, residents have collectively diverted more than 6,000 tonnes of organic waste from the Mohawk Street Landfill, the City says. Its Solid Waste Management Master Plan sets out the steps to raise the City's waste diversion rate from 34 per cent to at least 70 per cent by 2050, which the City says will help extend the life of Brantford's landfill."
+    },
+    {
+      "kind": "quote",
+      "text": "It's encouraging to see so many residents taking part in the Green Bin program and making waste diversion part of their daily routine.",
+      "attribution": "Derek Walker, Manager of Solid Waste and Gas Utilization, City of Brantford"
+    },
+    {
+      "kind": "section",
+      "heading": "Using the green bin",
+      "id": "how"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Green bin collection happens with your weekly curbside collection; the bin must be at the curb before 7 a.m. on collection day.",
+        "Food waste, food-soiled paper such as paper towels, napkins and pizza boxes, and some other compostables are accepted; diapers, pet waste, plastic bags and yard waste are not.",
+        "Multi-residential properties, including condominiums with private collection, are now eligible; property managers can call the City at 519-759-4150."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Brantford residents receive Golden Green Bin awards",
+      "url": "https://www.brantford.ca/news/posts/brantford-residents-receive-golden-green-bin-awards/",
+      "published": "2026-11-26",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Green Bin",
+      "url": "https://www.brantford.ca/living-here/garbage-and-recycling/green-bin/",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

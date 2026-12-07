@@ -1,0 +1,108 @@
+{
+  "slug": "hamilton-temporary-help-agencies-fined-employment-standards-records-225000",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Two Hamilton temporary help agencies were fined a combined $225,000 in 2026 for blocking employment standards inspections",
+  "dek": "Ontario announced two Employment Standards Act convictions of Hamilton temporary help agencies in 2026: ML Staffing Solutions Inc. was fined $100,000 for false records, and a numbered company and its director $125,000 for withholding records.",
+  "summary": "Two Hamilton temp agencies fined after inspectors could not check how workers were paid.",
+  "tldr": [
+    "ML Staffing Solutions Inc., of 158 Hester Street, pleaded guilty and was fined $100,000 for giving an employment standards officer false records.",
+    "1000523220 Ontario Inc., of 10-2 Castlewood Blvd., and its director were fined a total of $125,000 after an ex parte trial for failing to produce payroll and other records.",
+    "In both cases the officer could not complete the inspection of whether the agency was complying with the Employment Standards Act."
+  ],
+  "whyItMatters": "Temporary help agencies supply workers to Hamilton employers, and an inspector who cannot see an agency's records cannot check whether those workers were paid what the law requires.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-10-01",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Hamilton temp agencies fined $225,000 over withheld records",
+  "seoDescription": "Record of two 2026 Employment Standards Act convictions: ML Staffing Solutions Inc. fined $100,000 and 1000523220 Ontario Inc. fined $125,000 in Hamilton.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Two convictions in one year",
+      "id": "convictions"
+    },
+    {
+      "kind": "p",
+      "text": "In 2026 the Province of Ontario announced two convictions of Hamilton temporary help agencies under the Employment Standards Act, the law that sets minimum wage, overtime, vacation pay and other basic terms of work. In both cases an employment standards officer tried to inspect the agency and was unable to finish because the records the officer needed were either false or never produced. Fines in both cases carried the 25 per cent victim fine surcharge required by the Provincial Offences Act."
+    },
+    {
+      "kind": "facts",
+      "caption": "The two cases, from the Province's releases",
+      "rows": [
+        {
+          "label": "ML Staffing Solutions Inc., 158 Hester Street",
+          "value": "Fined $100,000 on a guilty plea; convicted February 25, 2026; announced March 16, 2026"
+        },
+        {
+          "label": "Offence",
+          "value": "Producing false records and obstructing an officer, January 27 to February 3, 2023"
+        },
+        {
+          "label": "1000523220 Ontario Inc., 10-2 Castlewood Blvd.",
+          "value": "Company and director fined a total of $125,000 after an ex parte trial; convicted August 20, 2026; announced October 1, 2026"
+        },
+        {
+          "label": "Offence",
+          "value": "Failing to produce demanded records and obstructing an inspection, from November 24, 2023"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "False records at ML Staffing Solutions",
+      "id": "ml-staffing"
+    },
+    {
+      "kind": "p",
+      "text": "According to the March 16 release, an employment standards officer inspecting ML Staffing Solutions Inc. issued a demand for records on December 28, 2022. The company supplied only partial records, so the officer also obtained records from the agency's clients and from its bank. Those two sets matched each other, but none of the information in the company's own records was accurate. The Province said the company had made false records and given them to the officer, which left the officer unable to determine whether the agency was complying with the Act. The company pleaded guilty in the Provincial Offences Court in Hamilton."
+    },
+    {
+      "kind": "section",
+      "heading": "No records at all from a numbered company",
+      "id": "numbered-company"
+    },
+    {
+      "kind": "p",
+      "text": "In the second case, announced October 1, an officer demanded that 1000523220 Ontario Inc. and its director produce financial, payroll and employment records, along with the company's articles of incorporation and other business records, by November 24, 2023. Nothing was submitted by the deadline and no extension was requested, so the inspection could not be completed. The case went to an ex parte trial, meaning one held in the absence of the accused, in the Hamilton Provincial Offences Court, which convicted the company and its director and fined them a total of $125,000."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "Both cases ended in convictions and fines, in February and August 2026. Neither release mentions an appeal, and when HamiltonIQ checked the Ontario newsroom on November 10, 2026, there was no further release about either agency. The releases do not say whether any workers were owed money, because in both cases the inspection that would have found out was never completed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Company Fined $100,000 After Providing False Records to an Officer",
+      "url": "https://news.ontario.ca/en/release/1007171/company-fined-100000-after-providing-false-records-to-an-officer",
+      "published": "2026-03-16",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Hamilton Corporation and Director Fined $125,000 for Failing to Comply with Demands for Records",
+      "url": "https://news.ontario.ca/en/release/1008081/hamilton-corporation-and-director-fined-125000-for-failing-to-comply-with-demands-for-records",
+      "published": "2026-10-01",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-rain-carbon-benzene-fine",
+    "hamilton-skilled-trades-training-6-million-mohawk-ywca-ironworkers-local-736"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "hamilton-fortification-bylaw-security-cameras",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Hamilton moves to stop regulating home security cameras under its Fortification By-law after complaints rose to about 171 a year",
+  "dek": "Planning Committee has backed removing video surveillance equipment from Hamilton's Fortification By-law, which staff say is hard to enforce against cameras and open to Charter challenge. A new City page says it does not investigate camera concerns.",
+  "summary": "Committee backs dropping security cameras from Hamilton's Fortification By-law.",
+  "tldr": [
+    "Planning Committee voted 7 to 0 on September 29 to remove video surveillance equipment from the by-law's definition of \"excessive protective elements\".",
+    "Staff say complaints grew from about 11 in 2012 to about 171 in 2023, mostly about cameras and neighbour disputes.",
+    "A City web page dated October 7 says the City does not investigate or enforce concerns about security cameras on private property."
+  ],
+  "whyItMatters": "If Council enacts the change, residents with a dispute over a neighbour's camera would be pointed to mediation, legal advice or police rather than City by-law enforcement.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-09-29",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "status": "recommended",
+  "statusAsOf": "2026-10-09",
+  "seoTitle": "Hamilton Fortification By-law: security cameras removed",
+  "seoDescription": "Hamilton Planning Committee backs removing security cameras from the Fortification By-law after complaints rose to about 171 a year. What it means.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the committee approved",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton's Planning Committee voted 7 to 0 on September 29, 2026, to approve an amendment to Fortification By-law 10-122 removing video surveillance equipment from the definition of \"excessive protective elements\", and directed staff to prepare the amending by-law for Council to enact, according to the committee's minutes. Three delegations spoke to the item, and four written submissions were received."
+    },
+    {
+      "kind": "section",
+      "heading": "Why staff recommended it",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Council enacted the Fortification By-law in 2010 to deal with heavily fortified properties whose features, such as fortified fencing and heavy steel doors, could block emergency access. Its definition also covered surveillance systems able to monitor beyond a property line. Staff Report PED25276(b) says the by-law has increasingly been applied to complaints about cameras, which it was not meant to regulate."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Building Division complaints rose from about 11 in 2012 to about 171 in 2023, the majority about cameras and neighbour disputes.",
+        "Staff say the camera provisions are legally vulnerable and susceptible to Charter challenges on freedom of expression.",
+        "Enforcement has required detailed analysis of camera positions and fields of view, and Provincial Offences charges have been unsuccessful.",
+        "Staff say cameras do not affect emergency access, the by-law's core purpose."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "A scan of 13 municipalities in the report found Markham, Niagara Falls, Oakville, Ottawa, St. Catharines and Toronto have no such by-law; Brampton and London do not enforce camera provisions on public complaint; and Vaughan removed its camera reference in 2024. Staff rejected an alternative of exempting some camera types, saying it would not fix the legal and enforcement problems."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents are told now",
+      "id": "residents"
+    },
+    {
+      "kind": "p",
+      "text": "The report proposed a web page modelled on Toronto's, and the City's \"Security Cameras on Private Property\" page, dated October 7, 2026, states that the City does not investigate or enforce concerns about security cameras on private property. It suggests talking to the neighbour, community mediation or legal advice, and contacting Hamilton Police Service if a camera is being used for criminal activity or harassment."
+    },
+    {
+      "kind": "p",
+      "text": "The page's best practices for camera owners include positioning cameras to avoid recording neighbouring properties, not recording audio beyond the property, considering a sign, limiting access to recordings, and using strong passwords and updated software."
+    },
+    {
+      "kind": "note",
+      "text": "The committee's recommendation goes to Council. Council's October 7, 2026, minutes were not yet posted when this story was written, and no Fortification By-law amendment appeared in that meeting's list of by-laws, so the by-law change itself is not confirmed as enacted. The rest of the by-law, covering physical fortification, is unaffected."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Planning Committee Minutes PLC 26-013, September 29, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=510412",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "PED25276(b) – Follow-Up Review of Fortification By-law 10-122 (City Wide)",
+      "url": "https://pub-hamilton.escribemeetings.com/filestream.ashx?DocumentId=509141",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Security Cameras on Private Property",
+      "url": "https://www.hamilton.ca/home-neighbourhood/home-property/property/security-cameras-private-property",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

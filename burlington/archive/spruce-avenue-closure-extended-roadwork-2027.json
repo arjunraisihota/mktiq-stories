@@ -1,0 +1,121 @@
+{
+  "slug": "spruce-avenue-closure-extended-roadwork-2027",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Spruce Avenue closure extended into December as watermain delays push road rebuild to 2027",
+  "dek": "Council has extended the full closure of Spruce Avenue near Shoreacres Creek until Halton Region's watermain work is done, which the City expects in December 2026. Road work on Spruce is now delayed to 2027, with completion expected in spring or summer.",
+  "summary": "Spruce Avenue stays closed into December; road rebuild pushed to 2027.",
+  "tldr": [
+    "On September 29, Council extended the Spruce Avenue road closure between Shoreacres Road and Goodram Drive until the watermain work is finished, expected in December 2026.",
+    "The City says supply-chain issues and utility conflicts delayed the watermain, pushing Spruce Avenue road work to 2027, with completion expected in spring or summer.",
+    "Update, November 19: leaf pickup in the project area, scheduled for November 23 to 27, will instead be done by the contractor in early December."
+  ],
+  "whyItMatters": "Drivers and residents around Spruce Avenue face a closure that runs into December and a second construction season next year.",
+  "publishedAt": "2026-10-08",
+  "updatedAt": "2026-11-19",
+  "eventDate": "2026-09-29",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Spruce Avenue closure extended; road work moves to 2027",
+  "seoDescription": "Burlington's Spruce Avenue closure at Shoreacres Creek is extended to about December 2026 after watermain delays; Spruce road work to finish spring/summer 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "month",
+      "label": "Spruce Avenue watermain work expected to finish",
+      "detail": "The extended road closure lasts until this work is complete.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "At its September 29 meeting, Burlington City Council authorized an extension of the already-approved closure of Spruce Avenue between Shoreacres Road and Goodram Drive, according to the City's decision highlights. The closure now lasts until the trenchless watermain construction is complete, which the City expects in December 2026. The project page describes the full closure at Shoreacres Creek as extended to the end of November or December 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the watermain work on Spruce Avenue has been delayed by supply-chain issues and utility conflicts. As a result, the road work on Spruce Avenue moves to 2027, with completion expected in spring or summer 2027. Disrupted areas are to be temporarily repaired for the winter."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 19: The City's project page, dated November 19, 2026, says that because of ongoing construction, City of Burlington leaf pickup in the area, scheduled for November 23 to 27, will be done by the contractor, King Paving, in early December. It does not give a specific date. The page now gives the full road closure on Spruce Avenue at Shoreacres Creek as extended until the end of November 2026, and still expects Spruce Avenue road works to be completed in spring or summer 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "The project",
+      "id": "the-project"
+    },
+    {
+      "kind": "p",
+      "text": "The Spruce Avenue Area Minor Reconstruction is a joint City of Burlington and Halton Region project awarded to King Paving & Construction. Halton Region is replacing the watermain and water service connections on Spruce Avenue, while the City is renewing asphalt, curbs, storm sewers, sidewalks and streetlights."
+    },
+    {
+      "kind": "facts",
+      "caption": "Spruce Avenue area project scope",
+      "rows": [
+        {
+          "label": "Spruce Avenue",
+          "value": "Walkers Line to Goodram Drive: full asphalt and curb replacement, storm sewer and sidewalk repairs, streetlighting, Region watermain replacement"
+        },
+        {
+          "label": "Goodram Drive",
+          "value": "Spruce Avenue to New Street: full asphalt replacement, repairs, streetlighting, Region watermain work at Valanna Drive"
+        },
+        {
+          "label": "Shoreacres Place",
+          "value": "Partial asphalt replacement, curb and sidewalk repairs, streetlights"
+        },
+        {
+          "label": "Mackay Court",
+          "value": "Partial asphalt replacement, streetlights"
+        },
+        {
+          "label": "Overall schedule",
+          "value": "2026 to spring 2027"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where the work stands",
+      "id": "status"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Goodram Drive, Shoreacres Place and Mackay Court: storm sewer, curb and sidewalk work is complete. As of October 8, the project page still listed asphalt paving as scheduled for the end of September or early October and did not say whether it had been done.",
+        "Spruce Avenue: watermain installation is ongoing and water services are expected to be finished by the end of 2026.",
+        "Spruce Avenue road works: expected to be completed in spring or summer 2027.",
+        "Lane restrictions and short-term closures continue during construction, and the City says residents keep access to their homes."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Spruce Avenue Area Minor Reconstruction",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/spruce-avenue-area-minor-reconstruction/",
+      "retrieved": "2026-11-19"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington City Council Decision Highlights and Updates from Sept. 29, 2026",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-city-council-decision-highlights-and-updates-from-sept-29-2026/",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

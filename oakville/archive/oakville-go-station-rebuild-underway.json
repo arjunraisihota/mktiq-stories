@@ -1,0 +1,151 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-25"
+  },
+  "slug": "oakville-go-station-rebuild-underway",
+  "headline": "The Oakville GO Station rebuild is underway, without closing the station",
+  "dek": "Metrolinx began construction mobilization at Oakville GO in April 2026 for a rebuild that adds an accessible pedestrian bridge and four elevators, part of the wider GO Expansion program.",
+  "summary": "Metrolinx started construction at Oakville GO in April 2026, adding an accessible bridge and elevators.",
+  "tldr": [
+    "Metrolinx began construction at Oakville GO in April 2026 for a rebuild that keeps the station open throughout.",
+    "The work adds an accessible pedestrian bridge and four elevators, part of the wider GO Expansion program."
+  ],
+  "whyItMatters": "It makes Oakville's main GO station step-free and supports more frequent train service.",
+  "publishedAt": "2026-09-25",
+  "eventDate": "2026-04-01",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "reference": "go-oakville",
+        "label": "Oakville GO Station"
+      }
+    ]
+  },
+  "topic": "transit",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [
+    "midtown-oakville"
+  ],
+  "seoTitle": "Oakville GO Station rebuild begins under GO Expansion",
+  "seoDescription": "Metrolinx began construction at Oakville GO in April 2026: a new accessible pedestrian bridge with four elevators, part of GO Expansion.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "Metrolinx began construction mobilization at Oakville GO Station in April 2026, following a design-development contract awarded in December 2024. The work rebuilds the station while it stays open, rather than closing it during construction."
+    },
+    {
+      "kind": "p",
+      "text": "The rebuild adds a new accessible pedestrian bridge with four elevators and four staircases connecting the platforms and the parking structure, along with platform and canopy work. It is part of GO Expansion, Metrolinx's program to run trains as often as every 15 minutes or better in peak periods on core segments."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Oakville GO Station rebuild",
+      "rows": [
+        {
+          "label": "Agency",
+          "value": "Metrolinx"
+        },
+        {
+          "label": "Design contract",
+          "value": "December 2024"
+        },
+        {
+          "label": "Construction mobilization",
+          "value": "April 2026"
+        },
+        {
+          "label": "New bridge",
+          "value": "Accessible pedestrian bridge"
+        },
+        {
+          "label": "Vertical access",
+          "value": "Four elevators, four staircases"
+        },
+        {
+          "label": "Program",
+          "value": "GO Expansion (service as frequent as every 15 minutes in peak)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville GO sits at the centre of the town's biggest planning story. The four provincial Transit-Oriented Community sites in Midtown are justified by their walking distance to this station, and a Midtown built for tens of thousands of residents depends on a station that can move them. Rebuilding it for accessibility and higher frequency is the transit half of the Midtown bet."
+    },
+    {
+      "kind": "p",
+      "text": "Doing it without closing the station matters to today's riders. A staged rebuild means years of shifting platforms and temporary routing rather than a shutdown, which is easier to live with day to day but stretches the disruption over a longer period."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "Where the rebuild stands",
+      "steps": [
+        {
+          "label": "Design development",
+          "detail": "Contract awarded December 2024.",
+          "state": "done"
+        },
+        {
+          "label": "Construction mobilization",
+          "detail": "On-site work began April 2026.",
+          "state": "now"
+        },
+        {
+          "label": "Completion",
+          "detail": "Staged over multiple years; the station stays open throughout.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Station rebuilds of this kind run in stages over multiple years, with platform access moving as each phase completes. Metrolinx posts construction notices and staging updates on the project page; riders should expect the pedestrian routes through the station to change more than once before the work is finished."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Metrolinx",
+      "title": "Oakville GO Station — Lakeshore West line, GO Expansion",
+      "url": "https://www.metrolinx.com/en/projects-and-programs/lakeshore-west-line-go-expansion/what-were-building/oakville-go-station",
+      "retrieved": "2026-09-25"
+    }
+  ],
+  "relatedStories": [
+    "midtown-oakville-zoning-orders-38-storeys"
+  ],
+  "status": "under-implementation",
+  "statusAsOf": "2026-04-01",
+  "keyDates": [
+    {
+      "date": "2026-04-01",
+      "precision": "month",
+      "label": "Construction mobilization",
+      "detail": "Metrolinx begins on-site work at Oakville GO.",
+      "kind": "milestone"
+    }
+  ]
+}

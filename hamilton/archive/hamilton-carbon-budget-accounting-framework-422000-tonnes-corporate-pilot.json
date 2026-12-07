@@ -1,0 +1,135 @@
+{
+  "slug": "hamilton-carbon-budget-accounting-framework-422000-tonnes-corporate-pilot",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Hamilton introduced a carbon budget in June 2026 to weigh the emissions of City projects alongside their cost",
+  "dek": "On June 11, 2026, the City announced a Carbon Budget and Accounting Framework that caps corporate emissions to 2050 at about 422,000 tonnes and community-wide emissions at about 53 million tonnes, starting with a pilot through the 2027 budget.",
+  "summary": "Hamilton's new carbon budget will count the emissions of City projects.",
+  "tldr": [
+    "The City announced its Carbon Budget and Accounting Framework on June 11, 2026, tied to its goal of net-zero emissions by 2050.",
+    "It sets allowable emissions of about 422,000 tonnes for City operations and about 53 million tonnes for the whole community.",
+    "A pilot runs through the 2027 budget, and from 2027 the budget book is to report emissions for identified City projects."
+  ],
+  "whyItMatters": "From the 2027 budget onward, Council is meant to see the greenhouse gas emissions of selected City projects next to their price before deciding on them.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-06-11",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton's carbon budget: how City projects will be counted",
+  "seoDescription": "Record of Hamilton's June 2026 Carbon Budget and Accounting Framework: emissions caps, the 2027 pilot and the timeline to 2030.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "On June 11, 2026, the City of Hamilton announced a Carbon Budget and Accounting Framework, a set of corporate policies and tools meant to apply a climate lens to municipal decisions on roads, equipment purchases, new buildings and other construction. It builds on the Climate Action Strategy the City adopted after declaring a climate emergency in 2019, and on its goal of net-zero greenhouse gas emissions by 2050."
+    },
+    {
+      "kind": "p",
+      "text": "A carbon budget works like a spending budget, except that the limit is the total amount of greenhouse gas that can still be released. The City's version uses what it calls C40's Convergence and Contraction methodology, a global fair-share approach aligned with the Paris Agreement goal of keeping warming within 1.5 degrees Celsius."
+    },
+    {
+      "kind": "facts",
+      "caption": "Hamilton's allowable emissions to 2050, as stated by the City",
+      "rows": [
+        {
+          "label": "City operations (corporate)",
+          "value": "About 422,000 tonnes of carbon dioxide equivalent"
+        },
+        {
+          "label": "Whole community",
+          "value": "About 53 million tonnes of carbon dioxide equivalent"
+        },
+        {
+          "label": "Corporate share of community emissions",
+          "value": "Less than 1 per cent on average"
+        },
+        {
+          "label": "Pilot",
+          "value": "Select divisions and capital projects over $250,000, through the 2027 budget process"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How it is meant to change decisions",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "The City's own buildings, fleet, wastewater plants and landfills produce a small fraction of Hamilton's emissions, so the framework's direct effect is on how the City plans its own work. Starting in 2027, the annual budget book is to list greenhouse gas emissions for identified City projects, and the Office of Climate Change Initiatives' yearly progress report is to include both corporate and community emissions inventories and the framework's performance indicators."
+    },
+    {
+      "kind": "p",
+      "text": "The framework also includes a policy on carbon offsets and credit trading, an updated project charter template carrying a climate and equity lens, and new modules for the spreadsheet calculators staff use to estimate a project's energy use and emissions. The City said it plans a voluntary self-reporting process later so residents, businesses and organizations can track their own emissions against the community budget."
+    },
+    {
+      "kind": "stages",
+      "caption": "Implementation timeline on the City's framework page",
+      "steps": [
+        {
+          "label": "2026–2027",
+          "detail": "Two-division pilot begins implementing the framework",
+          "state": "now"
+        },
+        {
+          "label": "Q2 2027",
+          "detail": "Staff report recommending how to scale it across the corporation",
+          "state": "next"
+        },
+        {
+          "label": "2027–2028",
+          "detail": "Large new capital projects over $250,000 (if approved)",
+          "state": "next"
+        },
+        {
+          "label": "2028–2029",
+          "detail": "All capital projects (if approved)",
+          "state": "next"
+        },
+        {
+          "label": "2029–2030",
+          "detail": "All new capital and operating projects (if approved)",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "As checked on November 10, 2026, the City's framework page, last modified June 10, describes the framework as a corporate-wide policy in its pilot phase. Each later step depends on Council approval, and the next decision point it names is a staff recommendation report in the second quarter of 2027. HamiltonIQ found no published emissions figures for individual 2027 budget projects yet; the 2027 budget has not been adopted."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "City advances climate action with new Carbon Budget and Accounting Framework",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/city-advances-climate-action-new-carbon-budget-and",
+      "published": "2026-06-11",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Carbon Budget and Accounting Framework",
+      "url": "https://www.hamilton.ca/home-neighbourhood/environmental-stewardship/environmental-plans-strategies/hamiltons-climate-10",
+      "published": "2026-06-10",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-2027-budget-forecast",
+    "hamilton-climate-ready-grant-pilot-2027"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "guelph-2026-election-voter-information-survey-oraclepoll-december-2-16",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Guelph surveys residents from December 2 to 16 on whether they had the information they needed to vote",
+  "dek": "Between December 2 and 16, Oraclepoll Research will phone a random sample of Guelph residents for the City, asking about voting information and access in the 2026 municipal and school board election. Anyone can answer the same survey online.",
+  "summary": "City election survey by phone and online, December 2 to 16; it never asks for financial information.",
+  "tldr": [
+    "From December 2 to 16, Oraclepoll Research Ltd. will call a random, representative sample of residents on the City's behalf.",
+    "The same survey opens on the City's HaveYourSay site on December 2 for anyone who wants to answer.",
+    "The City says Oraclepoll is the only firm it hired for this, and no financial information will ever be requested."
+  ],
+  "whyItMatters": "The results will shape how the City shares voting information and options in future elections, and the notice helps residents recognize a legitimate call.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-25",
+  "author": "GuelphIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph 2026 election survey: calls and online, Dec. 2 to 16",
+  "seoDescription": "Guelph's 2026 election survey runs December 2 to 16 by phone (Oraclepoll Research) and online at HaveYourSay. What it asks, and how to spot the real call.",
+  "keyDates": [
+    {
+      "date": "2026-12-02",
+      "precision": "day",
+      "label": "Election voter-information survey opens, by phone and online",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Election voter-information phone survey ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City is asking",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Between December 2 and 16, 2026, a random representative sample of Guelph residents will be invited to take part in a phone survey about the 2026 Municipal and School Board Election, the City of Guelph said on November 25. The calls come from Oraclepoll Research Ltd., an independent research firm the City hired, and ask whether residents had the information they needed to vote."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "When and where to vote.",
+        "Advance voting opportunities.",
+        "Accessible voting options.",
+        "Other ways to cast a ballot."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Answering online, and spotting the real call",
+      "id": "online"
+    },
+    {
+      "kind": "p",
+      "text": "Starting December 2 the same survey will be on the City's HaveYourSay site for anyone who wants to share their experience, even without a call. The City says the survey is legitimate, confidential and voluntary, that Oraclepoll Research Ltd. is the only organization contracted to conduct it, and that no financial information will ever be requested as part of it."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the responses will show what went well in how voting information and options were shared, and what should be adjusted for future elections. Questions go to the City Clerk's Office at 519-837-5625 or guelphvotes@guelph.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "2026 Election survey: voting information and access",
+      "url": "https://guelph.ca/2026/11/2026-election-survey-voting-information-and-access/",
+      "published": "2026-11-25",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

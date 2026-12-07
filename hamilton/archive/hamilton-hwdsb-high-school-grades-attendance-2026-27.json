@@ -1,0 +1,124 @@
+{
+  "slug": "hamilton-hwdsb-high-school-grades-attendance-2026-27",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "How Ontario's new high school grading rules work in Hamilton in 2026-27: exams in most courses and 10 to 15 per cent for attendance",
+  "dek": "Starting this school year, final marks for Grades 9 to 12 include a mandatory final evaluation and an attendance and participation mark. The Hamilton-Wentworth District School Board has told families what changes and what to do about absences.",
+  "summary": "Attendance and participation now count for 10 to 15 per cent of a high school mark.",
+  "tldr": [
+    "Grades 9 and 10: 65 per cent classroom work, 20 per cent final evaluation, 15 per cent attendance and participation. Grades 11 and 12: 65, 25 and 10 per cent.",
+    "Excused absences, such as illness or holy days, do not lower a mark; families must still tell the school the reason so an absence can be recorded as excused.",
+    "HWDSB is also holding its Explore MY Way programs and pathways night for Grade 9 to 11 families on October 27 at LIUNA Station."
+  ],
+  "whyItMatters": "Part of a Grades 9 to 12 mark now depends on attendance and participation, so a family that does not explain an absence to the school may see it counted against the student.",
+  "publishedAt": "2026-10-25",
+  "eventDate": "2026-09-16",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HWDSB high school grades 2026-27: exams and attendance marks",
+  "seoDescription": "New Ontario rules for Grades 9 to 12 split final marks into classroom work, final evaluations and attendance. What HWDSB told Hamilton families, and the October 27 pathways night.",
+  "keyDates": [
+    {
+      "date": "2026-10-27",
+      "time": "17:30",
+      "precision": "day",
+      "label": "HWDSB Explore MY Way programs and pathways night",
+      "detail": "Drop-in, 5:30 to 8:30 p.m., LIUNA Station, 360 James Street North. For Grade 9 to 11 students and families.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "Beginning in the 2026-27 school year, the Ontario Ministry of Education requires a more consistent approach to marking in Grades 9 to 12, according to the Province's Growing Success policy page. Most secondary courses will require written exams as a share of the final mark, and the written final exams will be held during a designated exam period. The Hamilton-Wentworth District School Board (HWDSB) sent families a letter on September 16, 2026 summarizing the rules."
+    },
+    {
+      "kind": "facts",
+      "caption": "How final marks are calculated under the Province's policy, as repeated in the HWDSB letter",
+      "rows": [
+        {
+          "label": "Grades 9 and 10",
+          "value": "65% classroom work, 20% mandatory final evaluation, 15% attendance and participation"
+        },
+        {
+          "label": "Grades 11 and 12",
+          "value": "65% classroom work, 25% mandatory final evaluation, 10% attendance and participation"
+        },
+        {
+          "label": "Final evaluation",
+          "value": "A written exam, a culminating task or both, depending on the subject; for example 25% written exam in Grade 11 and 12 English, mathematics and science"
+        },
+        {
+          "label": "Grade 9 mathematics",
+          "value": "The EQAO Grade 9 mathematics assessment counts as the 20% written exam for the MTH1W course"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Some courses are exempt from mandatory written exams, including locally developed compulsory credit courses in Grades 9 and 10, Grade 11 and 12 workplace preparation and open courses, and co-operative education. They still require a final evaluation, which can be a project, presentation or portfolio."
+    },
+    {
+      "kind": "section",
+      "heading": "How attendance and participation are marked",
+      "id": "attendance"
+    },
+    {
+      "kind": "p",
+      "text": "The Province says the attendance and participation mark is assessed on levels. A student at Level 4, the top level, misses 2.5 per cent or fewer classes for unexcused absences, roughly two or fewer classes per semester, and consistently takes part in class discussions. Missing more than 10 per cent of classes for unexcused reasons, roughly more than nine per semester, falls below Level 1. Teachers will explain their course's attendance and participation expectations at the start of each course."
+    },
+    {
+      "kind": "p",
+      "text": "Excused absences do not negatively affect a student's mark, the Province and HWDSB both say. Excused absences are those permitted under legislation or school policy and may include illness, unavoidable circumstances such as inclement weather, cultural observances and holy days. HWDSB's letter says families should keep reporting absences through their school's usual procedures, and that a family that receives an absence notice or call must follow up with the school and give the reason so the absence can be reviewed and, where appropriate, recorded as excused."
+    },
+    {
+      "kind": "section",
+      "heading": "What HWDSB is telling families",
+      "id": "hwdsb"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Updated course outlines will be shared with students and families at the start of each course, with grade breakdowns, final evaluation requirements and attendance and participation expectations.",
+        "Questions about attendance expectations, assessment, final evaluations or graduation requirements go to the student's school.",
+        "Grade 9 to 11 families can drop in to Explore MY Way on Tuesday, October 27, from 5:30 to 8:30 p.m. at LIUNA Station, 360 James Street North, to learn about co-op, dual credit, SHSM, OYAP and other programs and post-secondary pathways. HWDSB lists childminding, interpreters, bus tickets and shuttles from select secondary schools as supports, requested through its RSVP form."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "This story covers the Province's policy and what HWDSB has told its families. It does not describe any other school board's communications."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Growing success: assessment, evaluation and reporting (Kindergarten to Grade 12)",
+      "url": "https://www.ontario.ca/page/growing-success-assessment-evaluation-and-reporting-ontario-schools-kindergarten-grade-12",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "New Secondary Assessment and Attendance Requirements for 2026-2027",
+      "url": "https://www.hwdsb.on.ca/news/new-secondary-assessment-and-attendance-requirements-2026-2027",
+      "published": "2026-09-16",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "Explore MY Way Program & Pathways Info Night | Oct 27, 2026",
+      "url": "https://www.hwdsb.on.ca/news/explore-my-way-program-pathways-info-night-oct-27-2026",
+      "published": "2026-10-09",
+      "retrieved": "2026-10-25"
+    }
+  ]
+}

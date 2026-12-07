@@ -1,0 +1,126 @@
+{
+  "slug": "hamilton-cityhousing-52-sulphur-springs-road-ancaster-30-units-purchase",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "CityHousing Hamilton bought a 30-unit apartment building at 52 Sulphur Springs Road in Ancaster for $5.35 million in May 2026",
+  "dek": "CityHousing Hamilton announced on May 20, 2026 that it had completed the purchase of a three-storey, 30-unit building at 52 Sulphur Springs Road in Ancaster, where the average rent is $1,150 a month, to keep the homes affordable over the long term.",
+  "summary": "CityHousing Hamilton bought a 30-unit Ancaster building for $5.35 million to keep rents low.",
+  "tldr": [
+    "The City's housing corporation completed the purchase of 52 Sulphur Springs Road, a three-storey building with 25 one-bedroom and five two-bedroom units.",
+    "The stated price was $5.35 million; the average rent in the building is $1,150 a month.",
+    "CityHousing Hamilton says it intends to preserve the existing below-market rents and the four rent-geared-to-income units."
+  ],
+  "whyItMatters": "The purchase places 30 existing low-rent apartments in Ancaster under public ownership, with a stated commitment to keep their rents below market.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-05-20",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "CityHousing Hamilton buys 52 Sulphur Springs Rd, Ancaster",
+  "seoDescription": "Record of CityHousing Hamilton's May 2026 purchase of a 30-unit apartment building at 52 Sulphur Springs Road, Ancaster, for $5.35 million.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "On May 20, 2026, CityHousing Hamilton, the City's municipal housing corporation, announced it had completed the purchase of 52 Sulphur Springs Road in Ancaster. The property is a three-storey apartment building with 30 units. The City's release describes it as a turn-key building in a high-demand area and says the purchase is meant to secure its long-term affordability."
+    },
+    {
+      "kind": "facts",
+      "caption": "52 Sulphur Springs Road, from the City's release",
+      "rows": [
+        {
+          "label": "Building",
+          "value": "Three storeys, 30 units"
+        },
+        {
+          "label": "Unit mix",
+          "value": "25 one-bedroom, 5 two-bedroom"
+        },
+        {
+          "label": "Purchase price",
+          "value": "$5.35 million"
+        },
+        {
+          "label": "Current average rent",
+          "value": "$1,150 per month"
+        },
+        {
+          "label": "Rent-geared-to-income units",
+          "value": "4"
+        },
+        {
+          "label": "CityHousing Hamilton contribution",
+          "value": "$3.18 million"
+        },
+        {
+          "label": "Mortgage",
+          "value": "$2.35 million from First National through CMHC's MLI Select program"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What changes for tenants",
+      "id": "tenants"
+    },
+    {
+      "kind": "p",
+      "text": "Day-to-day operation of the building shifts to CityHousing Hamilton, which says it will introduce on-site programs and supports for tenants. The release says the property currently contains four rent-geared-to-income units and has below-market rents, and that the corporation intends to preserve both. Its board chair said the corporation is committed to supporting the tenants who live there now and maintaining the low rents."
+    },
+    {
+      "kind": "p",
+      "text": "The release describes the average rent of $1,150 a month as well below the Canada Mortgage and Housing Corporation's average monthly rents for Hamilton, but does not give the comparison figure."
+    },
+    {
+      "kind": "section",
+      "heading": "How it was paid for",
+      "id": "funding"
+    },
+    {
+      "kind": "p",
+      "text": "The release lists two funding sources: $3.18 million from CityHousing Hamilton and a $2.35 million loan from First National, arranged through CMHC's MLI Select mortgage insurance program. Those two figures add up to $5.53 million, which is $180,000 more than the $5.35 million purchase price stated in the same release. The release does not explain the difference."
+    },
+    {
+      "kind": "section",
+      "heading": "Why CityHousing is buying buildings",
+      "id": "strategy"
+    },
+    {
+      "kind": "p",
+      "text": "CityHousing Hamilton says the purchase is part of a strategy that pairs large-scale development with targeted acquisitions of existing buildings, on the reasoning that preserving affordable homes that already exist is faster than building new ones. Its chief executive said the corporation is pursuing more acquisitions of this kind. According to the release, CityHousing Hamilton holds 7,142 units housing more than 13,000 people and manages close to half of the purpose-built affordable rental stock in the city."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The purchase was reported as complete on May 20, 2026. HamiltonIQ checked the City's news releases on November 9, 2026, and found no later announcement about the building or about a further CityHousing Hamilton acquisition."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "CityHousing Hamilton purchase protects 30 affordable housing units",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/cityhousing-hamilton-purchase-protects-30-affordable",
+      "published": "2026-05-20",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-national-housing-day-november-20-2026-city-hall",
+    "hamilton-5-13-lake-avenue-south-stoney-creek-60-affordable-rentals-crosswalk-communities"
+  ]
+}

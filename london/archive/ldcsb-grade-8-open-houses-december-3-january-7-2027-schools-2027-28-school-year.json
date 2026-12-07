@@ -1,0 +1,140 @@
+{
+  "slug": "ldcsb-grade-8-open-houses-december-3-january-7-2027-schools-2027-28-school-year",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "London Catholic board's Grade 8 open houses run December 3 to January 7 for the 2027-28 school year",
+  "dek": "Nine schools list evenings for incoming Grade 9 students. Mother Teresa and Regina Mundi held theirs on December 2; the rest run from December 3 through January 7.",
+  "summary": "LDCSB Grade 8 open houses run December 3 to January 7.",
+  "tldr": [
+    "The London District Catholic School Board lists open houses at nine schools for students entering Grade 9 in 2027-28.",
+    "Remaining dates are December 3 (Saint Andre Bessette), December 7 (Holy Cross), December 9 (three schools), December 10 (John Paul II) and January 7 (Catholic Central).",
+    "The board asks families to check its enrolment caps, holding areas and redirection guidelines to confirm their attendance boundary."
+  ],
+  "whyItMatters": "Families choosing a secondary school for next September can see which evenings are still ahead.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "eventDate": "2026-11-12",
+  "author": "LondonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "records": {
+    "schools": [
+      "catholic-central-high-school",
+      "john-paul-ii-catholic-secondary-school",
+      "mother-teresa-catholic-secondary-school",
+      "regina-mundi-college",
+      "st-thomas-aquinas-secondary-school",
+      "st-andre-bessette-secondary-school"
+    ]
+  },
+  "seoTitle": "LDCSB Grade 8 open houses, Dec. 3 to Jan. 7: dates by school",
+  "seoDescription": "The London District Catholic School Board lists Grade 8 open houses for the 2027-28 school year, with dates and times for each of nine schools.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Saint Andre Bessette Grade 8 open house",
+      "detail": "6:00 to 7:30 p.m.",
+      "kind": "meeting",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Holy Cross Secondary School Grade 8 open house",
+      "detail": "6:30 to 8:00 p.m.",
+      "kind": "meeting",
+      "time": "18:30"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Grade 8 open houses at St. Joseph's (St. Thomas), St. Mary's (Woodstock) and St. Thomas Aquinas",
+      "detail": "6:00 to 8:00 p.m.",
+      "kind": "meeting",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "John Paul II Secondary School Grade 8 open house",
+      "detail": "6:00 to 8:00 p.m.",
+      "kind": "meeting",
+      "time": "18:00"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Catholic Central High School Grade 8 open house",
+      "detail": "6:00 to 8:00 p.m.",
+      "kind": "meeting",
+      "time": "18:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "The London District Catholic School Board published a list of Grade 8 open houses on November 12 for incoming Grade 9 students for the 2027-28 school year. Two have already taken place: Mother Teresa Secondary School and Regina Mundi College both held theirs on December 2. The board lists the rest as follows."
+    },
+    {
+      "kind": "facts",
+      "caption": "Remaining open houses, as the board lists them",
+      "rows": [
+        {
+          "label": "Saint Andre Bessette, Thursday, December 3",
+          "value": "6:00 to 7:30 p.m."
+        },
+        {
+          "label": "Holy Cross Secondary School, Monday, December 7",
+          "value": "6:30 to 8:00 p.m."
+        },
+        {
+          "label": "St. Joseph's High School, St. Thomas, Wednesday, December 9",
+          "value": "6:00 to 8:00 p.m."
+        },
+        {
+          "label": "St. Mary's High School, Woodstock, Wednesday, December 9",
+          "value": "6:00 to 8:00 p.m."
+        },
+        {
+          "label": "St. Thomas Aquinas Secondary School, Wednesday, December 9",
+          "value": "6:00 to 8:00 p.m."
+        },
+        {
+          "label": "John Paul II Secondary School, Thursday, December 10",
+          "value": "6:00 to 8:00 p.m."
+        },
+        {
+          "label": "Catholic Central High School, Thursday, January 7, 2027",
+          "value": "6:00 to 8:00 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Before you go",
+      "id": "before"
+    },
+    {
+      "kind": "p",
+      "text": "The board's notice asks families to refer to its Enrolment Caps, Holding Areas and Redirection Guidelines to confirm their attendance boundary, and to click each school's link on the board's page for more information. The notice does not give street addresses, so check the school's own page for the location."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London District Catholic School Board",
+      "title": "Grade 8 Open Houses",
+      "url": "https://www.ldcsb.ca/apps/news/article/864380",
+      "published": "2026-11-12",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

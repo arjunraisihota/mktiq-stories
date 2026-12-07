@@ -1,0 +1,148 @@
+{
+  "slug": "burlington-data-centre-submission-3110-south-service-rd",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Burlington staff ask Ontario to address data centre noise, heat and water use, citing the South Service Road proposal",
+  "dek": "Commenting on Ontario's proposed data centre framework, City staff asked for host-community benefit agreements, no once-through cooling and a possible separate tax class, citing the 20 MW data centre proposed at 3110 South Service Rd.",
+  "summary": "City staff's submission on Ontario's data centre rules, and the 3110 South Service Rd. proposal.",
+  "tldr": [
+    "City staff sent comments on Ontario's proposed data centre assessment framework (ERO 026-0853) on Sept. 12; Council has not approved them.",
+    "Staff asked the Province to rule out once-through cooling, require willing-host benefit agreements and consider a separate tax class for data centres.",
+    "A two-storey, roughly 20 MW, air-cooled data centre is proposed by site plan at 3110 South Service Rd., the former Tucker's Marketplace site."
+  ],
+  "whyItMatters": "Data centres are already permitted in Burlington's employment zones, so the South Service Road proposal goes through a technical site plan review by City staff, with no Council vote or required public meeting, while the provincial framework now being written could shape whether large new data centres are approved to connect to the electricity grid.",
+  "publishedAt": "2026-10-09",
+  "updatedAt": "2026-10-11",
+  "eventDate": "2026-10-02",
+  "author": "BurlingtonIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "development": "3110-south-service-rd"
+      }
+    ]
+  },
+  "records": {
+    "development": [
+      "3110-south-service-rd"
+    ]
+  },
+  "topic": "development",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington's comments on Ontario data centre rules",
+  "seoDescription": "Burlington staff's submission on Ontario's data centre framework (ERO 026-0853), and the 20 MW data centre proposed at 3110 South Service Rd.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The submission",
+      "id": "the-submission"
+    },
+    {
+      "kind": "p",
+      "text": "On August 13, Ontario's Ministry of Energy and Mines posted a proposal on the Environmental Registry (ERO 026-0853) for assessing new data centres against three pillars: advancing economic development, protecting data security and digital sovereignty, and investing in communities and earning public trust. The assessment could inform decisions on whether large new data centres may connect to the electricity grid. The same posting proposes a separate electricity rate class for large new data centres, for example those above 1 megawatt. Comments closed September 12."
+    },
+    {
+      "kind": "p",
+      "text": "City of Burlington staff filed a submission on the last day of the comment period. It was shared with Council in the October 2 Council Information Package (memo DGM-61-26), which notes that because of the short consultation period the comments have not been approved by Council, and that the Province will be told if Council wants anything added or changed."
+    },
+    {
+      "kind": "section",
+      "heading": "What staff asked the Province for",
+      "id": "what-staff-asked"
+    },
+    {
+      "kind": "p",
+      "text": "Staff said they are generally supportive of the three pillars as high-level principles, but that the pillars do not emphasize environmental and public health issues such as heat, water use and noise. Among the points the submission says the Province must, at a minimum, address:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Clarify in the Planning Act and Provincial Planning Statement whether data centres fit within the definition of an employment area.",
+        "Clarify that once-through cooling will not be permitted, and that where water infrastructure is insufficient a municipality may refuse connection to the water and wastewater system.",
+        "Explain how existing tools will handle noise, environmental, land-use compatibility and emergency-preparedness issues, including on-site power generation and battery storage. Staff note the Province's D-6-1 industrial categorization criteria do not currently include data centres.",
+        "Consider requiring a council's \"willing host\" resolution where a data centre proposes electricity generation or battery storage, and a willing-host community benefits agreement, or alternatively a \"data centre tax\" flowing to municipalities.",
+        "Consider a distinct MPAC property classification so municipalities could set a higher tax rate for data centres and other energy-intensive uses.",
+        "Consider the full life cycle of facilities, including decommissioning."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Staff also suggested the framework compare data centres with other employment uses using measures such as jobs per megawatt and economic impact per megawatt, and urged the Province to treat electricity capacity as strategic infrastructure so that new large loads do not limit local utilities' ability to serve new homes and businesses."
+    },
+    {
+      "kind": "section",
+      "heading": "The South Service Road proposal",
+      "id": "south-service-road"
+    },
+    {
+      "kind": "p",
+      "text": "The submission cites a site plan application for a 20-megawatt, air-cooled facility at 3110 South Service Rd., saying staff review has focused on noise and heat emissions and that staff are also evaluating the potential fire risk of its battery back-up system. The City's project page describes a proposed two-storey data centre of about 5,163 square metres on the former Mother Tucker's/Tucker's Marketplace site in Ward 4, with 136 parking spaces (52 surface and 84 underground), offering colocation, cloud computing, data storage and related services to commercial and institutional users."
+    },
+    {
+      "kind": "p",
+      "text": "The City's FAQ on the application says that, based on the information provided, it is not an AI or hyperscale facility, although colocation customers could run AI workloads. It says data centres are already permitted in the City's employment zones, so site plan review is a technical process with no required public meeting, and that Council cannot direct staff to refuse a site plan for a permitted use. The application was deemed complete on July 6; the FAQ gave September 4, 2026 as the City's decision deadline, after which the applicant may appeal a non-decision to the Ontario Land Tribunal. As retrieved on October 9, the project page still listed the application as under review."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents told the City",
+      "id": "what-residents-said"
+    },
+    {
+      "kind": "p",
+      "text": "Staff gathered comments on employment areas and data centres at the City's Food for Feedback event and the Orchard Community Picnic, both on September 12. The summary attached to the memo lists concerns about noise, heat, water and electricity use, effects on wildlife, cost to residents, security, and how neighbourhoods would benefit. Some participants said data centres should remain in industrial areas, and others supported attracting AI-related jobs. Staff say the feedback will also inform Burlington's Official Plan review."
+    },
+    {
+      "kind": "note",
+      "text": "Comments on the technical aspects of the 3110 South Service Rd. application can be sent to planning@burlington.ca (file 535-004/26), according to the City's project page. The ERO 026-0853 comment period has closed; the registry shows the notice still at the proposal stage."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-11",
+      "text": "An earlier version said provincial rules now being written, not a Council vote, would largely decide what conditions apply to proposals like the one on South Service Road. The City says site plan applications are reviewed and approved by City staff under the Planning Act, and Ontario's Environmental Registry notice says the proposed framework could help inform decisions on data centre connections to the electricity grid."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "ERO Posting 026-0853: Economic and Strategic Assessment Framework for New Data Centres (DGM-61-26)",
+      "url": "https://burlingtonpublishing.escribemeetings.com/filestream.ashx?DocumentId=99335",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "DGM-61-26 Attachment A: City of Burlington Submission, ERO Posting 026-0853",
+      "url": "https://burlingtonpublishing.escribemeetings.com/filestream.ashx?DocumentId=99336",
+      "published": "2026-09-12",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "DGM-61-26 Attachment B: Feedback Summary, Employment Areas and data centres",
+      "url": "https://burlingtonpublishing.escribemeetings.com/filestream.ashx?DocumentId=99337",
+      "published": "2026-10-02",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "3110 South Service Rd.",
+      "url": "https://www.burlington.ca/en/news/current-development-projects/3110_South_Service_Rd.aspx",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Economic and Strategic Assessment Framework for New Data Centres (ERO 026-0853)",
+      "url": "https://ero.ontario.ca/notice/026-0853",
+      "published": "2026-08-13",
+      "retrieved": "2026-10-09"
+    }
+  ]
+}

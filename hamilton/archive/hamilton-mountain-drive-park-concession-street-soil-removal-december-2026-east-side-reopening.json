@@ -1,0 +1,131 @@
+{
+  "slug": "hamilton-mountain-drive-park-concession-street-soil-removal-december-2026-east-side-reopening",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-23"
+  },
+  "headline": "Mountain Drive Park on Concession Street: soil removal on the east side set for December so that section can reopen, west side to follow in 2027",
+  "dek": "The City of Hamilton's project page says crews will remove soils from the east side of the closed Mountain Drive Park in December 2026 to let that section reopen, with construction on the west side starting in 2027.",
+  "summary": "Closed Mountain Drive Park gets east-side soil removal in December; west side in 2027.",
+  "tldr": [
+    "Mountain Drive Park, 935 Concession Street, has had no public access since 2024 after soil tests found some soils exceed provincial standards for parkland, the City says.",
+    "The City's timeline lists construction on the east side in December 2026 to remove site soils so the east section can reopen, and construction on the west side starting in 2027.",
+    "The next phase includes a new spray pad, sun shelter, walkways and a replacement playground; the page gives no reopening date."
+  ],
+  "whyItMatters": "Residents of Raleigh and Sunninghill have been without the park since 2024, and December's work is the step the City says will let part of it reopen.",
+  "publishedAt": "2026-11-23",
+  "eventDate": "2026-11-20",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "raleigh",
+    "sunninghill"
+  ],
+  "townWide": false,
+  "records": {
+    "parks": [
+      "mountain-drive"
+    ]
+  },
+  "seoTitle": "Mountain Drive Park: east-side soil removal in December",
+  "seoDescription": "Hamilton's closed Mountain Drive Park on Concession Street: soil removal on the east side in December 2026 so it can reopen; west side construction in 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "month",
+      "label": "Construction on the east side of Mountain Drive Park to remove site soils",
+      "detail": "To permit the east section to reopen, according to the City's timeline.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Construction on the west side of the park begins (2027)",
+      "detail": "The City's timeline gives the year only.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happens in December",
+      "id": "december"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton plans construction on the east side of Mountain Drive Park in December 2026 to remove site soils, so that the east section of the park can be reopened, according to the project timeline on the City's Mountain Drive Park page, last updated November 20, 2026. The timeline then lists 2027 for the start of construction on the west side of the site. The page does not give construction dates within December, a reopening date for either section, or a project budget."
+    },
+    {
+      "kind": "p",
+      "text": "The park, at 935 Concession Street, sits within the Ward 6 and Ward 7 boundaries and the Raleigh and Sunninghill neighbourhoods, at the eastern end of the Concession Street BIA, the City says. The Mountain Brow trail runs along its northern edge and connects it to the trail network along the top of the escarpment."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the park is closed",
+      "id": "why-closed"
+    },
+    {
+      "kind": "p",
+      "text": "A notice at the top of the City's page reads no access to the park from 2024 to 2026. The City says standard due diligence soil testing for the park's renewal found that some of its soils exceed the Ministry of Environment, Conservation and Parks soil standards for parkland, and that out of an abundance of caution the park will remain closed until construction of the new amenities is complete. It suggests nearby parks with playgrounds, including Peace Memorial Park, Eastmount Park and Highview Park, in the meantime."
+    },
+    {
+      "kind": "stages",
+      "caption": "Mountain Drive Park renewal, from the City's timeline",
+      "steps": [
+        {
+          "label": "March 2022",
+          "detail": "Master plan report shared with the public",
+          "state": "done"
+        },
+        {
+          "label": "March to December 2023",
+          "detail": "New washroom building constructed",
+          "state": "done"
+        },
+        {
+          "label": "April 2024 to February 2025",
+          "detail": "Soils exceeding provincial standards delineated",
+          "state": "done"
+        },
+        {
+          "label": "March to July 2025",
+          "detail": "Detailed design revised to account for the soil findings",
+          "state": "done"
+        },
+        {
+          "label": "December 2026",
+          "detail": "East side construction to remove site soils, so the east section can reopen",
+          "state": "next"
+        },
+        {
+          "label": "2027",
+          "detail": "Construction begins on the west side",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the renewal includes",
+      "id": "renewal"
+    },
+    {
+      "kind": "p",
+      "text": "The City describes the renewal as a multi-year project, informed by public engagement and a master plan prepared in 2022, because many of the park's amenities have reached the end of their lifespan. It says the next phase includes a new spray pad, a sun shelter, walkways and a replacement playground. The page puts the park's usable green space at about 7.8 acres (3.2 hectares). An older line on the same page still says construction of the new playground and spray pad was planned for 2024; the timeline on the page now runs into 2027."
+    },
+    {
+      "kind": "note",
+      "text": "The City's page lists a project manager in Landscape Architectural Services as the contact, at 905-546-2424 ext. 2289."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Mountain Drive Park",
+      "url": "https://www.hamilton.ca/things-do/parks-green-space/creating-improving-parks/park-projects/mountain-drive-park",
+      "published": "2026-11-20",
+      "retrieved": "2026-11-23"
+    }
+  ]
+}

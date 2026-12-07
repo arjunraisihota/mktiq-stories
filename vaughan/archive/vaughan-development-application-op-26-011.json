@@ -1,0 +1,62 @@
+{
+  "slug": "vaughan-development-application-op-26-011",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "Vaughan: OP.26.011 official plan amendment application for 0 Thule Street",
+  "dek": "City of Vaughan lists a official plan amendment application for 0 Thule Street in Ward 3.",
+  "summary": "Official plan amendment application filed for 0 Thule Street (Ward 3).",
+  "tldr": [
+    "The file number is OP.26.011.",
+    "The record is dated Thursday, Dec. 3.",
+    "The record does not state who applied, what is proposed or how to comment."
+  ],
+  "publishedAt": "2026-12-06",
+  "publishedTime": "19:00",
+  "eventDate": "2026-12-03",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Vaughan: OP.26.011 official plan amendment application for…",
+  "seoDescription": "City of Vaughan lists a official plan amendment application for 0 Thule Street in Ward 3.",
+  "body": [
+    {
+      "kind": "facts",
+      "caption": "The record",
+      "rows": [
+        {
+          "label": "Application",
+          "value": "Official Plan Amendment"
+        },
+        {
+          "label": "Address",
+          "value": "0 Thule Street"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 3"
+        },
+        {
+          "label": "File number",
+          "value": "OP.26.011"
+        },
+        {
+          "label": "Record dated",
+          "value": "Thursday, Dec. 3"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Official Plan Amendment, 0 Thule Street L4H 4J7, Ward 3, OP.26.011",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27OP.26.011%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-03"
+    }
+  ]
+}

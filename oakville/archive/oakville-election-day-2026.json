@@ -1,0 +1,180 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-26"
+  },
+  "slug": "oakville-election-day-2026",
+  "headline": "Election Day in Oakville: 40 voting locations are open until 8 p.m.",
+  "dek": "Oakville's municipal election is today, Monday, October 26. Polls are open from 10 a.m. to 8 p.m., you can vote at any location in your ward, and you do not need a voter card if you bring identification with your name and address.",
+  "summary": "Oakville votes today: 40 locations open 10 a.m. to 8 p.m., any location in your ward, ID if no card.",
+  "tldr": [
+    "Voting locations are open today from 10 a.m. to 8 p.m.; use any of the locations in your ward.",
+    "No voter card? Bring identification showing your name and qualifying address, such as an Ontario driver's licence or a current utility bill.",
+    "Unofficial results post on elections.oakville.ca after all locations close and are shown live in Town Hall's South Atrium."
+  ],
+  "whyItMatters": "Today decides Oakville's mayor, 11 contested Council seats and six contested trustee seats for the next four years, and it is the last chance to vote.",
+  "publishedAt": "2026-10-26",
+  "updatedAt": "2026-10-27",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "homepagePin": {
+    "until": "2026-10-26",
+    "note": "Election Day service story; pin lapses once polls close."
+  },
+  "seoTitle": "Oakville Election Day 2026: where and how to vote",
+  "seoDescription": "Oakville votes today, Oct. 26, 2026. Voting locations are open 10 a.m. to 8 p.m.; vote at any location in your ward, bring ID, and see results after 8 p.m.",
+  "seeAlso": [
+    {
+      "lead": "Find your ward's locations:",
+      "label": "How to vote in Oakville's 2026 election",
+      "href": "/election-2026/how-to-vote/"
+    },
+    {
+      "lead": "After polls close:",
+      "label": "Oakville 2026 election results, race by race",
+      "href": "/election-2026/results/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-10-26",
+      "precision": "day",
+      "time": "20:00",
+      "label": "Election Day: voting locations close",
+      "detail": "40 locations open 10 a.m. to 8 p.m.; vote at any location in your ward.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "New term of Council begins",
+      "event": "oakville-council-term-2026-begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Where and when",
+      "id": "where-when"
+    },
+    {
+      "kind": "p",
+      "text": "Forty voting locations across Oakville's seven wards are open today, Monday, October 26, from 10 a.m. to 8 p.m. You can vote at any location in your ward; the locations for your ward are printed on your voter card and listed on the Town's Where to Vote page, which also has an address search. The Town says every location is physically accessible and election officials are trained in accessible customer service."
+    },
+    {
+      "kind": "facts",
+      "caption": "Election Day essentials (Town of Oakville)",
+      "rows": [
+        {
+          "label": "Hours",
+          "value": "10 a.m. to 8 p.m."
+        },
+        {
+          "label": "Locations",
+          "value": "40, five to seven in each ward; any location in your ward"
+        },
+        {
+          "label": "Voter card",
+          "value": "Bring it if you have one; not required to vote"
+        },
+        {
+          "label": "No card",
+          "value": "Bring identification showing your name and qualifying address"
+        },
+        {
+          "label": "Ballot",
+          "value": "Paper, marked in person and fed to a tabulator; no internet, phone or mail voting"
+        },
+        {
+          "label": "Help",
+          "value": "Clerk's department, 905-815-6015 or elections@oakville.ca"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who can vote, and what to bring",
+      "id": "eligibility"
+    },
+    {
+      "kind": "p",
+      "text": "You can vote if you are a Canadian citizen, at least 18 years old, and a resident of Oakville or an owner or tenant of land in Oakville (or the spouse of one). Permanent residents who are not citizens cannot vote. You vote once, whatever the number of properties you own or rent in town."
+    },
+    {
+      "kind": "p",
+      "text": "If you did not receive a voter card, or your name is not on the list, you can still vote by showing acceptable identification with your name and qualifying address. The Town lists an Ontario driver's licence, Ontario photo card, a current utility bill, a current bank or credit card statement and a current insurance policy among the common forms; the full list is on the Government of Ontario's website. Online changes to the voters' list through Am I On the List closed on October 23 at noon, so additions today are made at the voting location with identification."
+    },
+    {
+      "kind": "section",
+      "heading": "If you cannot get inside",
+      "id": "curbside"
+    },
+    {
+      "kind": "p",
+      "text": "Curbside voting is available today: a friend or support person can go inside and ask election officials to bring a ballot out to your vehicle or another area, or you can call 905-815-6015 and elections staff will call the voting place for you."
+    },
+    {
+      "kind": "section",
+      "heading": "Results",
+      "id": "results"
+    },
+    {
+      "kind": "p",
+      "text": "Unofficial results will be posted on elections.oakville.ca after all voting locations close, and displayed live in the South Atrium at Town Hall, 1225 Trafalgar Road, where the public is welcome. Official results follow certification by the Town Clerk. The new term of Council begins on November 15, 2026; the Town's 2026 calendar marks Monday, November 16 for the new Council's inaugural meeting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Where to Vote — 2026 Oakville Municipal Election",
+      "url": "https://www.oakville.ca/town-hall/elections/voters/where-to-vote/",
+      "retrieved": "2026-10-26"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Know Before You Vote",
+      "url": "https://www.oakville.ca/town-hall/elections/voters/know-before-you-vote/",
+      "retrieved": "2026-10-26"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Voters' List Information",
+      "url": "https://www.oakville.ca/town-hall/elections/voters/voters-list-information/",
+      "retrieved": "2026-10-26"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Vote to shape Oakville's future on October 26, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/vote-to-shape-oakville%E2%80%99s-future-on-october-26-2026/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-26"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Municipal Elections Act, 1996, S.O. 1996, c. 32 (s. 6(1))",
+      "url": "https://www.ontario.ca/laws/statute/96m32",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Mayor's Town of Oakville 2026 Calendar (PDF)",
+      "url": "https://www.oakville.ca/oakville/media/Documents/Town%20Hall/Calendar-2026.pdf",
+      "retrieved": "2026-10-27"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-27",
+      "text": "An earlier version said the new term of Council begins November 16, 2026, the date the Town's October 13 release gave. Under section 6(1) of the Municipal Elections Act, 1996, the term begins November 15, 2026. November 16 is the date of the new Council's inaugural meeting on the Town's 2026 calendar."
+    }
+  ],
+  "relatedStories": [
+    "oakville-election-night-what-to-watch-2026",
+    "oakville-how-to-vote-2026-election",
+    "oakville-advance-voting-turnout-2026-election"
+  ]
+}

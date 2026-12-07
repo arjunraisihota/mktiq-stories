@@ -1,0 +1,108 @@
+{
+  "slug": "hamilton-mcmaster-nuclear-reactor-4-6-million-medical-isotopes-july-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Ontario added $4.6 million in July 2026 to expand medical isotope production at the McMaster Nuclear Reactor",
+  "dek": "On July 29, 2026, the Province announced $4.6 million more for the McMaster Nuclear Reactor in Hamilton, bringing its total investment to $26.9 million and, it says, raising the reactor's isotope production and research capacity by 300 per cent.",
+  "summary": "Province adds $4.6 million for cancer-treatment isotopes at McMaster's reactor.",
+  "tldr": [
+    "The $4.6 million builds on $18 million announced in 2025 to run the reactor 24 hours a day, seven days a week.",
+    "The Province says the reactor will be able to produce up to 84,000 treatments a year.",
+    "McMaster's reactor supplies 60 per cent of the world's iodine-125, an isotope used to treat cancers, according to the Province."
+  ],
+  "whyItMatters": "The McMaster reactor is a Hamilton facility with a global role in cancer treatment, and the funding keeps it running around the clock with more capacity.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-07-29",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "McMaster Nuclear Reactor gets $4.6M for medical isotopes",
+  "seoDescription": "Record of Ontario's July 2026 $4.6M for medical isotope production at the McMaster Nuclear Reactor in Hamilton: totals, capacity and what it produces.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "On July 29, 2026, the Ontario government announced an additional $4.6 million to increase production of cancer-fighting medical isotopes at the McMaster Nuclear Reactor on McMaster University's campus in Hamilton. The release came from the Ministry of Colleges, Universities, Research Excellence and Security, with the ministers of economic development and of energy and mines also quoted."
+    },
+    {
+      "kind": "p",
+      "text": "The new money builds on $18 million the Province committed through its 2025 budget to run the reactor 24 hours a day, seven days a week. The Province said the latest announcement brings its total investment in the reactor to $26.9 million and increases medical isotope production and research capacity by 300 per cent. It said the reactor will be able to produce up to 84,000 treatments a year."
+    },
+    {
+      "kind": "facts",
+      "caption": "The McMaster Nuclear Reactor, from the Province's release",
+      "rows": [
+        {
+          "label": "New funding",
+          "value": "$4.6 million (announced July 29, 2026)"
+        },
+        {
+          "label": "Earlier funding",
+          "value": "$18 million through Budget 2025, to expand to round-the-clock operation"
+        },
+        {
+          "label": "Provincial total",
+          "value": "$26.9 million"
+        },
+        {
+          "label": "Capacity",
+          "value": "Production and research capacity up 300 per cent; up to 84,000 treatments a year"
+        },
+        {
+          "label": "Global role",
+          "value": "Produces 60 per cent of the world's iodine-125, used to treat various cancers"
+        },
+        {
+          "label": "Description",
+          "value": "Canada's largest nuclear research facility, according to the Province"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why isotopes matter",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Medical isotopes are radioactive materials used to diagnose and treat disease, including in radiopharmaceuticals that target cancer cells. The Province linked the funding to rising demand, citing more than 247,000 Canadians diagnosed with cancer each year. It also tied the investment to the Nuclear Isotope Innovation Council of Ontario, an expert panel launched in July 2025 with a goal of doubling the number of medical isotopes produced in the province by 2030, and to its life sciences strategy."
+    },
+    {
+      "kind": "p",
+      "text": "McMaster president Susan Tighe said in the release that the university welcomed the resources and would use them to enhance its production of medical isotopes. The Province says the reactor also supports research into new isotopes that could lead to the next generation of diagnostic and therapeutic treatments, as well as jobs and research space."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The release did not set a date by which the added capacity would be in place or say how many new jobs the funding would create. HamiltonIQ checked the Ontario Newsroom on November 11, 2026, and found no later provincial announcement about the McMaster reactor. The reactor is part of a wider nuclear medicine cluster in Hamilton: in December 2025 the Province welcomed a $138-million expansion by AtomVie Global Radiopharma, a McMaster spin-out that manufactures radiopharmaceuticals in the city."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Investing $4.6 Million to Bolster Life-Saving Medical Isotope Production at McMaster University",
+      "url": "https://news.ontario.ca/en/release/1007813/ontario-investing-46-million-to-bolster-life-saving-medical-isotope-production-at-mcmaster-university",
+      "published": "2026-07-29",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-atomvie-138-million-radiopharmaceutical-expansion-70-jobs",
+    "hamilton-asi-marine-9-2-million-darlington-smr-contract"
+  ]
+}

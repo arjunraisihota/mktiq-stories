@@ -1,0 +1,110 @@
+{
+  "slug": "cambridge-winter-parking-overnight-ban-january-1-march-15-snow-event-no-parking-sidewalks-36-hours",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Cambridge winter parking: no overnight street parking January 1 to March 15; Snow Events ban all street parking",
+  "dek": "The City says a Snow Event is declared when 8 centimetres of snow is forecast or has fallen. All street parking is then prohibited, overnight exemptions are cancelled and vehicles can be ticketed or towed.",
+  "summary": "Cambridge's overnight street parking ban runs January 1 to March 15; Snow Events stop all street parking.",
+  "tldr": [
+    "Overnight on-street parking is not allowed from 2:30 a.m. to 6 a.m., January 1 to March 15, unless you have a City exemption.",
+    "In a Snow Event (8 cm forecast or fallen), no parking on City streets at any time; exemptions are cancelled and vehicles can be ticketed or towed.",
+    "Residents must clear sidewalks within 36 hours after a snowfall ends."
+  ],
+  "whyItMatters": "During a Snow Event a car left on a City street can be ticketed or towed, and from January 1 the overnight restriction applies as well.",
+  "whatsNext": "The overnight parking restriction starts January 1, 2027.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:07",
+  "eventDate": "2026-11-27",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge winter parking rules: Snow Events, Jan. 1-Mar. 15",
+  "seoDescription": "Cambridge bans overnight street parking 2:30 to 6 a.m. from January 1 to March 15 and all street parking during a Snow Event. Sidewalks in 36 hours.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Overnight winter parking restriction begins (2:30 a.m. to 6 a.m.)",
+      "detail": "In effect to March 15",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-15",
+      "precision": "day",
+      "label": "Overnight winter parking restriction ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Overnight and Snow Event parking rules",
+      "id": "rules"
+    },
+    {
+      "kind": "p",
+      "text": "From January 1 to March 15, an overnight winter parking restriction is in effect in Cambridge, and on-street parking is not allowed between 2:30 a.m. and 6 a.m., the City said in a November 27 release. The City's winter maintenance page says that rule applies unless a resident has a parking exemption from the City."
+    },
+    {
+      "kind": "p",
+      "text": "When winter weather turns into a storm, the City may declare a Snow Event or a Significant Weather Event (SWE). Snow Events are declared when eight centimetres of snow is forecast or has fallen. During a Snow Event there is no parking on City streets at any time, and overnight parking exemptions are cancelled. The City says vehicles left on the road can be ticketed or towed, and the restriction applies until the event is announced as ended."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the City asks of residents",
+      "rows": [
+        {
+          "label": "Sidewalks",
+          "value": "Clear snow and ice from the sidewalk around your property within 36 hours after snowfall ends; do not shovel snow onto the street"
+        },
+        {
+          "label": "Bins",
+          "value": "Place garbage, recycling and green bins on the driveway, away from the curb, with two feet between bins; never on the road or on snowbanks"
+        },
+        {
+          "label": "Hydrants and drains",
+          "value": "Keep fire hydrants and catch basins clear of snow"
+        },
+        {
+          "label": "Alerts",
+          "value": "Sign up for Snow Event and SWE notifications at cambridge.ca/subscribe"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What a Significant Weather Event means",
+      "id": "swe"
+    },
+    {
+      "kind": "p",
+      "text": "During a SWE all available City resources are working to clear roads and sidewalks, but restoring regular winter operating conditions may take longer than usual, the City says. Clearing starts with major roads, then secondary roads, then residential roads, and residents are advised to avoid all unnecessary travel. The City's winter page says it maintains more than 1,250 lane kilometres of roads, including Regional roads, and notes that there are more than 650 kilometres of sidewalks in Cambridge."
+    },
+    {
+      "kind": "note",
+      "text": "A bylaw officer who finds a sidewalk not cleared after a complaint can issue a summons, or the City can clear it and bill the owner, according to the City's winter page. Sidewalk complaints can be made at 519-623-1340. The City's pages do not state the amount of a parking fine."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "The City is winter weather ready",
+      "url": "https://www.cambridge.ca/news/posts/the-city-is-winter-weather-ready/",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Cambridge",
+      "title": "Winter Maintenance & Snowplowing",
+      "url": "https://www.cambridge.ca/snow/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

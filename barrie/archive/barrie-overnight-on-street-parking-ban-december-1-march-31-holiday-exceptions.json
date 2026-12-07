@@ -1,0 +1,113 @@
+{
+  "slug": "barrie-overnight-on-street-parking-ban-december-1-march-31-holiday-exceptions",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Barrie's overnight on-street parking ban starts December 1 and runs to March 31, with three holiday exceptions",
+  "dek": "From December 1, parking on Barrie streets is not allowed from 12:01 to 7 a.m. (3 to 6 a.m. in the downtown BIA), and the City enforces it whatever the weather. Waterfront areas and hybrid lots close to parking overnight too.",
+  "summary": "Barrie's winter overnight street-parking ban takes effect December 1.",
+  "tldr": [
+    "December 1 to March 31: no on-street parking from 12:01 to 7 a.m. on City streets, or 3 to 6 a.m. in the downtown BIA.",
+    "Street parking is allowed overnight into December 25, December 26 and January 1 unless a Winter Maintenance Event is declared by 4 p.m. the day before.",
+    "Waterfront parking areas and the hybrid lots are closed to parking from 12:01 to 5 a.m. in the same months, with no exceptions."
+  ],
+  "whyItMatters": "A car left on the street overnight from December 1 can be ticketed even on a dry night, because the City enforces the ban regardless of weather.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-26",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie overnight parking ban: December 1 to March 31",
+  "seoDescription": "Barrie bans on-street parking 12:01 to 7 a.m. (3 to 6 a.m. downtown) from December 1 to March 31. Holiday exceptions, waterfront lots and plowing times.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Overnight on-street parking restrictions take effect",
+      "detail": "12:01 to 7 a.m. on City streets; 3 to 6 a.m. in the downtown BIA, to March 31.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The rule",
+      "id": "rule"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie reminded residents on November 26 that from December 1 through March 31, on-street parking is not permitted on City streets from 12:01 to 7 a.m., and from 3 to 6 a.m. within the Downtown Business Improvement Area. The City says the restriction lets crews clear streets completely and lets emergency vehicles get down the street, and that enforcement is proactive regardless of weather."
+    },
+    {
+      "kind": "facts",
+      "caption": "Overnight parking restrictions, December 1 to March 31",
+      "rows": [
+        {
+          "label": "City streets",
+          "value": "No parking 12:01 to 7 a.m."
+        },
+        {
+          "label": "Downtown BIA streets",
+          "value": "No parking 3 to 6 a.m."
+        },
+        {
+          "label": "Waterfront parking areas and hybrid lots",
+          "value": "No parking 12:01 to 5 a.m., no exceptions"
+        },
+        {
+          "label": "Downtown off-street lots and the Collier Street Parkade",
+          "value": "Not included in the restrictions"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Christmas and New Year's",
+      "id": "holidays"
+    },
+    {
+      "kind": "p",
+      "text": "The City's Overnight Parking By-law page lists three possible exceptions: on-street parking is permitted from 12:01 to 7 a.m. on December 25, December 26 and January 1, unless a Winter Maintenance Event is declared by 4 p.m. the day before. Winter Maintenance Events are declared when expected weather calls for plowing, sanding, salting, snow removal or other winter work, and they can also be declared outside the December-to-March period. The City announces them with an alert on barrie.ca, on social media, through its mobile app and e-bulletin, and through the news media."
+    },
+    {
+      "kind": "section",
+      "heading": "When the plows come",
+      "id": "plowing"
+    },
+    {
+      "kind": "p",
+      "text": "The same release sets out the City's winter service levels. Priority and secondary roads are serviced once at least 5 cm of snow has fallen, with cleanup about six to eight hours after the snow ends; residential roads are plowed at 8 cm, with cleanup 12 to 24 hours after. Priority sidewalks are plowed at 5 cm and secondary sidewalks at 8 cm. Residents can check when their street was last serviced on the City's online Plow Tracker."
+    },
+    {
+      "kind": "note",
+      "text": "The City also reminds residents that parking on lawns is not permitted at any time of year; vehicles must be parked on the driveway under the Zoning By-law."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Barrie's overnight parking restrictions take effect December 1",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/barries-overnight-parking-restrictions-take-effect-december-1",
+      "published": "2026-11-26",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Overnight Parking By-law",
+      "url": "https://www.barrie.ca/government/policies-laws/laws-listing/overnight-parking-law",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Winter Road & Sidewalk Maintenance",
+      "url": "https://www.barrie.ca/services-payments/road-sidewalk-maintenance/winter-maintenance",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

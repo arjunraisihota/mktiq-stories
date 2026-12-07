@@ -1,0 +1,132 @@
+{
+  "slug": "ajax-recreation-facilities-holiday-hours-december-24-2026-to-january-2-2027-ajax-community-centre-audley-mclean",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Ajax recreation centres close Dec. 25, 26 and Jan. 1 and run short hours on Dec. 24 and 31",
+  "dek": "The Ajax Community Centre, Audley Recreation Centre and McLean Community Centre open at 7 a.m. on December 24 and 31 but close early, and are shut on December 25, 26 and January 1, the Town says.",
+  "summary": "Ajax Community, Audley and McLean centres: closed Dec. 25, 26 and Jan. 1.",
+  "tldr": [
+    "Closed: December 25 and 26, and Friday, January 1, 2027.",
+    "Short hours: Thursday, December 24 (all three centres 7 a.m. to noon) and Thursday, December 31 (Ajax Community Centre 7 a.m. to 3 p.m.; Audley and McLean 7 a.m. to 4 p.m.).",
+    "Regular operations resume December 27 to 30 and on Saturday, January 2."
+  ],
+  "whyItMatters": "Anyone planning swims, skates, fitness classes or rentals over the break should check the dates, since several days differ from the usual schedule.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:45",
+  "eventDate": "2026-11-25",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "townWide": true,
+  "records": {
+    "facilities": [
+      "ajax-community-centre",
+      "audley-recreation-centre",
+      "mclean-community-centre"
+    ]
+  },
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Ajax published its Recreation Facilities Holiday Operating Schedule 2026 on November 25. It covers the Ajax Community Centre (ACC), the Audley Recreation Centre (ARC) and the McLean Community Centre (MCC)."
+    },
+    {
+      "kind": "facts",
+      "caption": "Holiday hours, as the Town lists them",
+      "rows": [
+        {
+          "label": "Thursday, December 24",
+          "value": "ACC, ARC and MCC open 7 a.m. to noon"
+        },
+        {
+          "label": "December 25 and 26",
+          "value": "All facilities closed"
+        },
+        {
+          "label": "December 27 to 30",
+          "value": "All facilities on regular operations"
+        },
+        {
+          "label": "Thursday, December 31",
+          "value": "ACC open 7 a.m. to 3 p.m.; ARC and MCC open 7 a.m. to 4 p.m. The ACC reopens for the free Family New Year's Eve Party from 5 to 8 p.m."
+        },
+        {
+          "label": "Friday, January 1",
+          "value": "All facilities closed"
+        },
+        {
+          "label": "Saturday, January 2",
+          "value": "All facilities on regular operations"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Fitness classes and swim and skate times",
+      "id": "classes"
+    },
+    {
+      "kind": "p",
+      "text": "For fitness members, Aqua Fitness classes are cancelled on December 24 and run as scheduled on December 31. Group Fitness classes run as scheduled on both days. The Town says the winter class schedules for classes beginning January 2 will be at ajax.ca/GroupFitness after December 15, and that public and lane swim and skate times for December 14 to 31, 2026 are at ajax.ca/winterbreak."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Recreation Facilities Holiday Operating Schedule 2026",
+      "url": "https://ajax.ca/news-notices/recreation-facilities-holiday-operating-schedule-2026/",
+      "published": "2026-11-25",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Ajax",
+      "title": "Celebrate the season with TOA's Holiday Happenings 2026",
+      "url": "https://ajax.ca/news-notices/celebrate-the-season-with-toas-holiday-happenings-2026/",
+      "published": "2026-11-12",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "seoTitle": "Ajax recreation centre holiday hours 2026-27",
+  "seoDescription": "Ajax Community Centre, Audley and McLean centres: closed Dec. 25, 26 and Jan. 1, short hours Dec. 24 and 31, regular hours Dec. 27 to 30 and Jan. 2.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Ajax recreation centres open 7 a.m. to noon",
+      "detail": "Ajax Community Centre, Audley Recreation Centre and McLean Community Centre.",
+      "kind": "milestone",
+      "time": "07:00"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Ajax recreation facilities closed December 25 and 26",
+      "detail": "All facilities.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Ajax recreation centres close early",
+      "detail": "Ajax Community Centre 3 p.m.; Audley and McLean 4 p.m.; the Community Centre reopens 5 to 8 p.m. for the free Family New Year's Eve Party.",
+      "kind": "milestone",
+      "time": "07:00"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Ajax recreation facilities closed",
+      "detail": "All facilities; regular operations resume Saturday, January 2.",
+      "kind": "milestone"
+    }
+  ]
+}

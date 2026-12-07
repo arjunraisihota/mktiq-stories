@@ -1,0 +1,120 @@
+{
+  "slug": "milton-hcdsb-grade-5-extended-french-applications-november-25-december-9-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-26"
+  },
+  "headline": "Halton Catholic board opens Grade 5 Extended French applications until December 9; Milton's program sites are Holy Rosary, Lumen Christi and Our Lady of Fatima",
+  "homeHeadline": "Halton Catholic opens Grade 5 Extended French applications until December 9",
+  "dek": "Families of Halton Catholic students entering Grade 5 in September 2027 can apply for Extended French from November 25 to December 9, 2026. Spots are limited and filled by lottery. In Milton the program runs at three designated schools.",
+  "summary": "HCDSB's Grade 5 Extended French portal is open November 25 to December 9, 2026; spots are assigned by lottery.",
+  "tldr": [
+    "The Halton Catholic District School Board's online application for Grade 5 Extended French in 2027-2028 is open from November 25 to December 9, 2026.",
+    "Enrolment is limited and decided by random selection (a lottery); only one application per child counts, and duplicates are cancelled.",
+    "The board lists Holy Rosary (Milton), Lumen Christi and Our Lady of Fatima as Milton's designated Extended French schools, each fed by nearby Catholic elementary schools."
+  ],
+  "whyItMatters": "The two-week online window is how families apply for a place in the board's Grade 5 Extended French program for September 2027.",
+  "publishedAt": "2026-11-26",
+  "eventDate": "2026-11-25",
+  "author": "MiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HCDSB Grade 5 Extended French: apply by Dec. 9 in Milton",
+  "seoDescription": "Halton Catholic board's Grade 5 Extended French applications for 2027-28 are open Nov. 25 to Dec. 9, 2026. Lottery-based; Milton sites listed.",
+  "relatedStories": [
+    "milton-kindergarten-registration-open-september-2027-hdsb-hcdsb",
+    "hcdsb-milton-11-catholic-elementary-school-opening-september-2027-boundaries"
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Extended French applications close",
+      "detail": "The board's online portal for Grade 5 Extended French in 2027-2028 closes December 9, 2026.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The application window",
+      "id": "window"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Catholic District School Board (HCDSB) opened its online application portal for Grade 5 Extended French on November 25, 2026. The portal closes on December 9, 2026. It is for students who will be entering Grade 5 in September 2027; the board's program begins in Grade 5, and this intake is for the 2027-2028 school year."
+    },
+    {
+      "kind": "p",
+      "text": "Extended French is optional and has limited enrolment, the board says. Its goal is functional proficiency in French, with a significant portion of the curriculum taught in French."
+    },
+    {
+      "kind": "section",
+      "heading": "How places are given out",
+      "id": "lottery"
+    },
+    {
+      "kind": "p",
+      "text": "Places are assigned through a random selection process, a lottery. The board says parents will be told whether their child was selected or placed on a waiting list. Only one registration per child is included in the lottery, and duplicate registrations are cancelled. Families with more than one eligible child are asked to submit an application for each."
+    },
+    {
+      "kind": "p",
+      "text": "Applications are made through the board's PowerSchool Enrolment form. Parents who have not used it before must create an account, and the same account has to be used for all of a family's children."
+    },
+    {
+      "kind": "p",
+      "text": "The board's page does not say how many places are available at each school or when lottery results will be sent."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the program runs in Milton",
+      "id": "milton-sites"
+    },
+    {
+      "kind": "p",
+      "text": "The board's list of designated schools for 2027-2028 names three Grade 5 Extended French sites in Milton, each serving a group of area Catholic elementary schools:"
+    },
+    {
+      "kind": "facts",
+      "caption": "Designated Grade 5 Extended French school and its area schools, from the board's 2027-2028 list",
+      "rows": [
+        {
+          "label": "Holy Rosary (Milton)",
+          "value": "Holy Rosary, Our Lady of Victory, St. Anthony of Padua, St. Peter"
+        },
+        {
+          "label": "Lumen Christi",
+          "value": "St. Benedict, St. Josephine Bakhita, Lumen Christi, Queen of Heaven"
+        },
+        {
+          "label": "Our Lady of Fatima",
+          "value": "Guardian Angels, Our Lady of Fatima, St. Scholastica, St. Veronica"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Families can confirm their school's designated site on the board's list, linked below. The board says program sites change from time to time to address enrolment and other considerations."
+    },
+    {
+      "kind": "note",
+      "text": "Siblings of students already in an optional French program can ask for cross-boundary status through the board's cross-boundary process, but schools the board deems closed because of enrolment do not accept those requests, according to the board."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Extended French",
+      "url": "https://www.hcdsb.org/learning-resources/french-programs/extended-french/",
+      "retrieved": "2026-11-26"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Grade 5 Extended French Program List of Designated Schools (2027-2028)",
+      "url": "https://www.hcdsb.org/wp-content/uploads/2026/11/Extended-French-School-Sites-2027-2028.pdf",
+      "retrieved": "2026-11-26"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "burlington-ontario-gas-tax-transit-funding-2-67-million-2025-26",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Burlington's share of Ontario's 2025-26 gas tax transit funding was $2.67 million",
+  "dek": "The Province's April 24, 2026 list of gas tax allocations for public transit gives Burlington $2,674,780 of a $378-million program. A separate federal list published in August allocates the City $6.12 million for infrastructure in 2026-27.",
+  "summary": "Ontario allocated Burlington $2,674,780 in 2025-26 gas tax funding for public transit.",
+  "tldr": [
+    "Ontario's 2025-26 Gas Tax program allocated $2,674,780 to Burlington for public transit, according to a list the Province published on April 24, 2026.",
+    "Elsewhere in Halton, Oakville was allocated $2,892,944, Milton $1,326,756 and Halton Hills $561,671.",
+    "Separately, a federal list published August 18, 2026 schedules $6,122,570.50 for the City of Burlington in 2026-27 through the Build Communities Strong Fund."
+  ],
+  "whyItMatters": "The two allocations are the provincial and federal money scheduled toward Burlington's transit service and infrastructure in the 2025-26 and 2026-27 funding years.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-04-24",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-transit-schedule-changes-nov-1-2026",
+    "burlington-transit-fare-change-january-1-2026",
+    "burlington-2026-property-tax-and-2027-budget"
+  ],
+  "seoTitle": "Burlington's $2.67M Ontario gas tax transit funding",
+  "seoDescription": "Ontario allocated Burlington $2,674,780 for public transit under its 2025-26 Gas Tax program. A federal list adds $6.12 million for infrastructure.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The provincial allocation",
+      "id": "gas-tax"
+    },
+    {
+      "kind": "p",
+      "text": "On April 24, 2026, the Ontario Ministry of Transportation published the municipal allocations under its 2025-26 Gas Tax program. Burlington's is $2,674,780. The Province says the program puts nearly $380 million into public transit in 107 municipalities, and the list totals $378,010,646."
+    },
+    {
+      "kind": "p",
+      "text": "According to the Ministry, the money is for local public transit initiatives such as expanding service hours and routes, buying new vehicles and improving accessibility, with the aim of increasing ridership. The list does not say how Burlington will use its share."
+    },
+    {
+      "kind": "p",
+      "text": "Burlington's allocation is the 16th largest of the 107 and about 0.7 per cent of the total. Toronto's, the largest, is $178,222,229. The four Halton municipalities on the list, Burlington, Oakville, Milton and Halton Hills, were allocated $7,456,151 between them."
+    },
+    {
+      "kind": "facts",
+      "caption": "2025-26 Gas Tax allocations, from the Province's April 24, 2026 backgrounder",
+      "rows": [
+        {
+          "label": "Burlington",
+          "value": "$2,674,780"
+        },
+        {
+          "label": "Oakville",
+          "value": "$2,892,944"
+        },
+        {
+          "label": "Milton",
+          "value": "$1,326,756"
+        },
+        {
+          "label": "Halton Hills",
+          "value": "$561,671"
+        },
+        {
+          "label": "Hamilton",
+          "value": "$12,389,845"
+        },
+        {
+          "label": "All 107 municipalities",
+          "value": "$378,010,646"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "A separate federal transfer",
+      "id": "federal"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington also appears in a federal list published on August 18, 2026. Housing, Infrastructure and Communities Canada said it is providing more than $932 million through the Community stream of the Build Communities Strong Fund to 652 recipients across Ontario in 2026-27. The scheduled allocation for the City of Burlington is $6,122,570.50."
+    },
+    {
+      "kind": "p",
+      "text": "The federal department describes the stream as stable, flexible funding that municipalities can put toward their own infrastructure priorities across a wide range of categories. The same list schedules $7,000,634.12 for the Town of Oakville, $4,355,078.97 for the Town of Milton, $2,061,653.16 for the Town of Halton Hills and $19,539,936.76 for the Region of Halton. A footnote says the municipal amounts may differ from the province's total annual allocation because some money goes to other parts of the stream, such as administration."
+    },
+    {
+      "kind": "section",
+      "heading": "Where things stand on November 10, 2026",
+      "id": "current-status"
+    },
+    {
+      "kind": "p",
+      "text": "The 2025-26 list is still the most recent Gas Tax allocation the Province has published: a check of Ontario Newsroom releases on November 10, 2026 found no newer one. The federal backgrounder, re-read the same day, still carries the August 18 date and the same Burlington figure. Neither government's document says when the money is paid to the City or which Burlington projects or services it will fund."
+    },
+    {
+      "kind": "note",
+      "text": "From the Ontario Ministry of Transportation backgrounder of April 24, 2026 and the Housing, Infrastructure and Communities Canada backgrounder of August 18, 2026, both re-read on November 10, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "2025-26 Gas Tax Funding by Municipality",
+      "url": "https://news.ontario.ca/en/backgrounder/1007343/2025-26-gas-tax-funding-by-municipality",
+      "published": "2026-04-24",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "publisher": "Government of Canada",
+      "title": "Backgrounder: Federal government builds strong infrastructure across Ontario",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/08/federal-government-builds-strong-infrastructure-across-ontario0.html",
+      "published": "2026-08-18",
+      "retrieved": "2026-11-10"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "ajax-community-centre-expansion-site-plan-amendment-75-centennial-road-received-november-25-2026",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Ajax Community Centre expansion application filed: 75 Centennial Road plan adds 17,555 square metres",
+  "dek": "The Town's planning record, received November 25, 2026 and now in circulation, describes demolishing 11,039 square metres of the existing building and building 17,555 square metres with a public square and a new access off Monarch Avenue.",
+  "summary": "Site plan application for an Ajax Community Centre expansion is in circulation.",
+  "tldr": [
+    "The Town's planning application record for 75 Centennial Road is a major site plan amendment, received November 25, 2026, in Ward 3, with the status \"Circulation\".",
+    "It describes demolishing 11,039 m2 of existing gross floor area and constructing 17,555 m2, with community amenity spaces, new parking, a public square, relocated athletic facilities and an access off Monarch Avenue.",
+    "The record shows an application, not an approval, and gives no meeting date, comment deadline, cost or construction timeline."
+  ],
+  "whyItMatters": "The Ajax Community Centre is one of the Town's main recreation sites, and the application is the first public record of what an expansion on the site would involve.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:45",
+  "eventDate": "2026-11-25",
+  "author": "AjaxIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "records": {
+    "development": [
+      "75-centennial-road"
+    ],
+    "facilities": [
+      "ajax-community-centre"
+    ]
+  },
+  "place": {
+    "focal": [
+      {
+        "development": "75-centennial-road",
+        "label": "75 Centennial Road"
+      }
+    ]
+  },
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the record says",
+      "id": "record"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Ajax's public planning applications layer lists a site plan amendment for 75 Centennial Road, the address the Town uses for the Ajax Community Centre. The record was received on November 25, 2026, and the Town marks the complete-application date as November 26. It is classed as institutional and major, sits in Ward 3, and has the status \"Circulation\"."
+    },
+    {
+      "kind": "p",
+      "text": "The Town's description reads, in summary: an expansion to the Ajax Community Centre including the demolition of 11,039 square metres of existing gross floor area and the construction of 17,555 square metres of new gross floor area with various community amenity spaces. The proposal also includes exterior site alterations with new parking areas, a public square, the relocation of athletic facilities and an access off Monarch Avenue. The record lists no residential units."
+    },
+    {
+      "kind": "section",
+      "heading": "What the record does not say",
+      "id": "notsay"
+    },
+    {
+      "kind": "p",
+      "text": "The record is an application, not a decision. It does not say who will pay for the project, when a council or committee will consider it, whether there is a public comment period, or when work could start. The Town's layer does not explain what \"Circulation\" means for this file, so this story does not either."
+    },
+    {
+      "kind": "section",
+      "heading": "Other applications received this week",
+      "id": "others"
+    },
+    {
+      "kind": "p",
+      "text": "The same Town layer lists two other applications received in the days around it: a site plan amendment for 230 Westney Road South (November 24, Ward 3, in circulation) to build a liquid oxygen tank at the northwest corner of an existing office building along with minor changes to two parts of the rear parking lot, and a minor variance for 393 Delaney Drive (November 26, Ward 2), which the record describes as an accessory residential application with one unit and no further description."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Planning application record, 75 Centennial Road, Site Plan Amendment (Town of Ajax planning applications layer)",
+      "url": "https://ajaxmaps.ajax.ca/gisernie/rest/services/Planning/AmandaPAs_Public/FeatureServer/0/query?where=FOLDERRSN%3D%27272946%27&outFields=*&returnGeometry=false&f=html",
+      "published": "2026-11-25",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Ajax",
+      "title": "Planning application records, 230 Westney Road South and 393 Delaney Drive (Town of Ajax planning applications layer)",
+      "url": "https://ajaxmaps.ajax.ca/gisernie/rest/services/Planning/AmandaPAs_Public/FeatureServer/0/query?where=FOLDERRSN+IN+%28272944%2C272964%29&outFields=*&returnGeometry=false&f=html",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "seoTitle": "Ajax Community Centre expansion site plan application",
+  "seoDescription": "Town of Ajax planning record: a site plan amendment for the Ajax Community Centre, 75 Centennial Road, received Nov. 25, lists 17,555 square metres.",
+  "keyDates": []
+}

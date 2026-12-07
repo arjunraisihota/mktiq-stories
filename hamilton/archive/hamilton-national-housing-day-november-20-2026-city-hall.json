@@ -1,0 +1,131 @@
+{
+  "slug": "hamilton-national-housing-day-november-20-2026-city-hall",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-01"
+  },
+  "headline": "City marks National Housing Day at City Hall on November 20, with registration open and a livestream",
+  "dek": "The City of Hamilton's National Housing Day event runs from 1 to 4 p.m. on Friday, November 20, in Council Chambers, with speakers from the City, CMHC, CityHousing Hamilton, the Hamilton Community Foundation and the Hamilton Roundtable for Poverty Reduction.",
+  "summary": "National Housing Day event at City Hall November 20, 1 to 4 p.m.; register or watch online.",
+  "tldr": [
+    "The City's National Housing Day event is Friday, November 20, 1 to 4 p.m., in Council Chambers at City Hall, 71 Main Street West; registration to attend is open.",
+    "The agenda includes a CMHC market outlook for Hamilton, a CityHousing Hamilton report on public housing, City housing program updates and a lived-experience perspective.",
+    "A link to the livestream will be posted on the City's event page on the day, the City says."
+  ],
+  "whyItMatters": "The afternoon sets out the City's housing and homelessness work alongside its partners', five days after the new council's term begins on November 15, and it can be watched online.",
+  "publishedAt": "2026-11-01",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "National Housing Day at Hamilton City Hall, Nov. 20, 2026",
+  "seoDescription": "Hamilton's National Housing Day event is Friday, November 20, 1 to 4 p.m., in City Hall Council Chambers. The agenda, how to register and the livestream.",
+  "keyDates": [
+    {
+      "date": "2026-11-20",
+      "time": "13:00",
+      "precision": "day",
+      "label": "National Housing Day event, Council Chambers, Hamilton City Hall",
+      "detail": "1 to 4 p.m.; register to attend, or watch the livestream linked from the City's event page.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The event",
+      "id": "event"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton will mark National Housing Day from 1 to 4 p.m. on Friday, November 20, 2026, in Council Chambers at City Hall, 71 Main Street West, according to its event listing. The City says the day, recognized by the federal government in 2000, highlights both the achievements and the challenges that remain in improving access to safe and affordable housing."
+    },
+    {
+      "kind": "p",
+      "text": "The City says this year's event will recognize the work of governments, community partners and funders on homelessness and housing, and will focus on some of the challenges families face navigating the housing continuum. Guest speakers will represent community partners and funders, government agencies and people with lived or living experience, and City staff will present on the City's ongoing work. Light refreshments and networking follow the presentations."
+    },
+    {
+      "kind": "section",
+      "heading": "The agenda",
+      "id": "agenda"
+    },
+    {
+      "kind": "facts",
+      "caption": "Agenda as listed on the City's event page, as of November 1, 2026",
+      "rows": [
+        {
+          "label": "1 to 1:10 p.m.",
+          "value": "Welcome and opening remarks, then greetings and remarks from the Mayor of Hamilton"
+        },
+        {
+          "label": "1:10 p.m.",
+          "value": "Remarks from Grace Mater, General Manager, Healthy and Safe Communities Department"
+        },
+        {
+          "label": "1:15 p.m.",
+          "value": "CMHC Hamilton market outlook, from Anthony Passarelli, Lead Economist, Southern Ontario"
+        },
+        {
+          "label": "1:30 p.m.",
+          "value": "Public Dividend Report, on the social and economic impacts of public housing on the GTHA, from Adam Sweedland, CEO, CityHousing Hamilton"
+        },
+        {
+          "label": "1:45 p.m.",
+          "value": "New program updates, from Michelle Baird, Director, Housing Services Division"
+        },
+        {
+          "label": "2 p.m.",
+          "value": "SCAFFOLD (Supporting Affordable Housing Efforts), from Rudi Wallace, CEO, Hamilton Community Foundation"
+        },
+        {
+          "label": "2:20 p.m.",
+          "value": "A lived-experience perspective, with the Hamilton Roundtable for Poverty Reduction"
+        },
+        {
+          "label": "2:35 p.m.",
+          "value": "Community collaboration to support housing, from Tom Cooper, Executive Director, Hamilton Roundtable for Poverty Reduction"
+        },
+        {
+          "label": "2:55 to 4 p.m.",
+          "value": "Closing remarks, then networking and refreshments"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The agenda lists greetings from the Mayor of Hamilton but does not name the speaker. The term of the council elected on October 26 begins on November 15, the City says."
+    },
+    {
+      "kind": "section",
+      "heading": "How to attend or watch",
+      "id": "attend"
+    },
+    {
+      "kind": "p",
+      "text": "The City's event page has a link to register to attend in person. For people who cannot attend, the City says a link to the livestream will be posted on the same page on the day of the event."
+    },
+    {
+      "kind": "note",
+      "text": "Times and speakers are as listed on the City of Hamilton's National Housing Day page, last modified October 21, 2026, and can change before the event."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "National Housing Day",
+      "url": "https://www.hamilton.ca/things-do/festivals-events/events-calendar/national-housing-day",
+      "published": "2026-10-21",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Municipal Election",
+      "url": "https://www.hamilton.ca/city-council/municipal-election",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

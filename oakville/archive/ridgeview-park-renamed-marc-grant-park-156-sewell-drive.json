@@ -1,0 +1,145 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "ridgeview-park-renamed-marc-grant-park-156-sewell-drive",
+  "headline": "Council voted unanimously to rename Ridgeview Park on Sewell Drive as Marc Grant Park after the Ward 5 councillor's death",
+  "dek": "Two weeks after Councillor Marc Grant died in office in July 2026, Council voted on August 10 to rename Ridgeview Park, at 156 Sewell Drive in Ward 5, in his honour and to hold an unveiling with his family.",
+  "summary": "Council voted to rename Ridgeview Park at 156 Sewell Drive as Marc Grant Park after the Ward 5 councillor died.",
+  "tldr": [
+    "On August 10, 2026, Council voted unanimously to rename Ridgeview Park, 156 Sewell Drive, as Marc Grant Park.",
+    "Councillor Grant, Ward 5's representative since 2003, died on July 27, 2026 after a sudden illness, the Mayor said.",
+    "Staff were told to change signs, maps and records and to plan an unveiling with his family; no date has been announced."
+  ],
+  "whyItMatters": "The neighbourhood park in College Park is getting a new name, and Ward 5 residents will see new signs and maps once the change is carried out.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-08-10",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "college-park"
+  ],
+  "townWide": false,
+  "place": {
+    "focal": [
+      {
+        "park": "ridgeview-park",
+        "label": "Ridgeview Park, 156 Sewell Drive"
+      }
+    ]
+  },
+  "seoTitle": "Ridgeview Park to be renamed Marc Grant Park in Oakville",
+  "seoDescription": "Oakville Council voted unanimously on August 10, 2026 to rename Ridgeview Park at 156 Sewell Drive as Marc Grant Park, for the late Ward 5 councillor.",
+  "seeAlso": [
+    {
+      "lead": "For the park's current listing and amenities:",
+      "label": "Ridgeview Park",
+      "href": "/parks/ridgeview-park/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On August 10, 2026, Oakville Town Council resolved that the Town-owned park known as Ridgeview Park, at 156 Sewell Drive in Ward 5, be renamed Marc Grant Park in honour of Councillor Marc Grant. The motion came forward as new business, moved by Councillor Knoll and seconded by Mayor Rob Burton, after Council first waived the usual notice requirement so it could be considered the night it was introduced. It carried unanimously on a recorded vote."
+    },
+    {
+      "kind": "p",
+      "text": "The resolution directs staff to take the steps needed to carry out the renaming, including preparing and installing signs and updating municipal records, mapping systems and websites. It also authorizes staff to arrange a public recognition and unveiling ceremony in consultation with Councillor Grant's family."
+    },
+    {
+      "kind": "facts",
+      "caption": "The renaming (Council minutes, August 10, 2026)",
+      "rows": [
+        {
+          "label": "Park",
+          "value": "Ridgeview Park, 156 Sewell Drive, Ward 5"
+        },
+        {
+          "label": "New name",
+          "value": "Marc Grant Park"
+        },
+        {
+          "label": "Vote",
+          "value": "Unanimous, recorded"
+        },
+        {
+          "label": "Moved and seconded",
+          "value": "Councillor Knoll; Mayor Burton"
+        },
+        {
+          "label": "Next step",
+          "value": "New signs, records and maps; an unveiling with the Grant family"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who Marc Grant was",
+      "id": "who"
+    },
+    {
+      "kind": "p",
+      "text": "In a statement on July 28, Mayor Burton said Councillor Marc Reyer Grant died on Monday, July 27, 2026, after a sudden illness. The Mayor said Grant had given Oakville 23 years of service since 2003 as Ward 5's elected representative, and called him a champion of transit, parks and public gathering spaces and a voice on poverty and food security."
+    },
+    {
+      "kind": "p",
+      "text": "The Council resolution says he served residents with dedication, integrity and compassion and was a tireless advocate for them, and that Council wished to mark his service by naming a public asset that would be a lasting tribute. The Town lowered flags at its facilities, opened a book of condolences at Town Hall and held a celebration of life in the Town Hall atrium on August 8, with an Oakville Fire honour guard. The family asked guests to wear purple."
+    },
+    {
+      "kind": "p",
+      "text": "The same August 10 meeting declared the Ward 5 Town Councillor seat vacant. Council later appointed a replacement to serve the rest of the term, as OakvilleIQ has reported."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 11, 2026, the Town's parks open-data layer still lists the park at 156 Sewell Drive as Ridgeview Park, and OakvilleIQ found no Town announcement of an unveiling date. The park, just under a hectare, has a playground and a mini soccer field."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, August 10, 2026 (item 14.1, Notice of Motion - Renaming of a Town Park in Honour of Councillor Marc Grant)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=49b5ed3c-64bd-4642-b3b6-96fe2fd0790d&Agenda=PostMinutes&lang=English",
+      "published": "2026-08-10",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Statement from Mayor Rob Burton on the passing of Councillor Marc Grant",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-mayor-s-news-archive/statement-from-mayor-rob-burton-on-the-passing-of-councillor-marc-grant/",
+      "published": "2026-07-28",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Celebration of Life remembering Councillor Marc Grant scheduled for August 8, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-public-notices-archive/celebration-of-life-remembering-councillor-marc-grant-scheduled-for-august-8-2026/",
+      "published": "2026-07-29",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Parks (Town of Oakville open data)",
+      "url": "https://maps.oakville.ca/oakgis/rest/services/ArcGISOnline/AGO_OpenData/MapServer/25?f=pjson",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "oakville-ward-5-councillor-jamie-bay",
+    "otto-jelinek-rink-trafalgar-park-community-centre"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-20"
+  },
+  "slug": "oakville-building-permits-january-august-2026",
+  "headline": "Oakville issued $1.34 billion in building permits through August, 61 per cent more than a year earlier",
+  "dek": "Residential permits make up $924 million of the total, up 74 per cent on 2025, and the Town's monthly tables record 1,006 new dwelling units this year. Institutional work, led by the $80-million Sixth Line school permit, is also well ahead.",
+  "summary": "Oakville issued $1.34 billion in building permits January–August 2026, up 61 per cent on 2025, with 1,006 new units.",
+  "tldr": [
+    "Permits issued in the first eight months of 2026 carried a construction value of $1.34 billion, against $833 million over the same months of 2025 and $1.23 billion in 2024.",
+    "Residential permits were worth $924 million, up 74 per cent on 2025; the monthly tables record 1,006 dwelling units created and none lost in permits issued since January.",
+    "Institutional permits reached $167 million, including an $80-million permit in June for the new secondary school at 4020 Sixth Line."
+  ],
+  "whyItMatters": "Permit value is the earliest hard signal of how much housing and other construction is actually about to start in Oakville, ahead of cranes, starts and completions.",
+  "publishedAt": "2026-10-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "development",
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville building permits 2026: $1.34B issued to August",
+  "seoDescription": "Town of Oakville permit reports show $1.34 billion in building permits issued January–August 2026, up 61% on 2025, including 1,006 new dwelling units.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the reports show",
+      "id": "what-the-reports-show"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville's Building Department publishes a permit summary each month comparing the year to date with the two previous years. The August 2026 report puts the construction value of permits issued from January to August at $1,338.6 million, compared with $832.7 million over the same period of 2025 and $1,227.2 million in 2024. That is a 61 per cent increase on last year and 9 per cent above 2024."
+    },
+    {
+      "kind": "p",
+      "text": "Applications are also running ahead of 2025. Permit applications received through August carried $916.9 million in declared construction value, up from $759.7 million a year earlier, though still below the $1,236.9 million received by this point in 2024."
+    },
+    {
+      "kind": "section",
+      "heading": "By category",
+      "id": "by-category"
+    },
+    {
+      "kind": "facts",
+      "caption": "Construction value of permits issued, January to August (Town of Oakville Building Department)",
+      "rows": [
+        {
+          "label": "Residential",
+          "value": "$924.3 million (2026) · $531.6 million (2025) · $892.5 million (2024)"
+        },
+        {
+          "label": "Other residential",
+          "value": "$42.7 million · $72.1 million · $178.7 million"
+        },
+        {
+          "label": "Commercial",
+          "value": "$94.6 million · $50.2 million · $44.1 million"
+        },
+        {
+          "label": "Industrial",
+          "value": "$90.4 million · $109.9 million · $40.5 million"
+        },
+        {
+          "label": "Institutional",
+          "value": "$167.2 million · $57.9 million · $28.9 million"
+        },
+        {
+          "label": "All permits issued",
+          "value": "$1,338.6 million · $832.7 million · $1,227.2 million"
+        },
+        {
+          "label": "Permits issued in August 2026 alone",
+          "value": "241, of which 126 residential"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The residential category covers new houses and apartment buildings; the Town's reports file additions, interior alterations and similar work under other residential, which is the one residential line running below both prior years. Industrial permits are also behind 2025, when a run of large industrial projects pushed that category to $110 million by August."
+    },
+    {
+      "kind": "section",
+      "heading": "New homes approved",
+      "id": "new-homes"
+    },
+    {
+      "kind": "p",
+      "text": "Each monthly report includes a Statistics Canada table listing the dwelling units created or lost by every permit issued. Adding those monthly totals gives 1,006 units created and none lost between January and August 2026. March was the largest month, with 335 units, followed by July with 173 and June with 130; April, at 28 units, was the smallest."
+    },
+    {
+      "kind": "p",
+      "text": "The biggest single permit in the period was not housing: in June the Town issued a permit valued at $80 million for the new secondary school at 4020 Sixth Line, with about 14,430 square metres of floor area. That one permit accounts for roughly half of the year's institutional total."
+    },
+    {
+      "kind": "note",
+      "text": "Construction value is the value declared on the permit application, not a measured cost, and a permit issued is not a construction start. The Town's reports are published monthly on its Building Records, Statistics and Reports page; the September 2026 report had not been posted when this article was written."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - August 2026",
+      "url": "https://www.oakville.ca/getmedia/6ce93c3c-f228-43c9-8018-941529b78a0c/building-permit-report-august-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - July 2026",
+      "url": "https://www.oakville.ca/getmedia/356d0cdb-471d-4936-978b-b41e2bc908b7/building-permit-report-july-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - June 2026",
+      "url": "https://www.oakville.ca/getmedia/04f44643-aab7-43c0-b682-ff9c05156b70/building-permit-report-june-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - May 2026",
+      "url": "https://www.oakville.ca/getmedia/8fdd059e-04d6-4293-9d9b-032eb2c6509d/building-permit-report-may-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - April 2026",
+      "url": "https://www.oakville.ca/getmedia/98d5f6e6-a5e0-4058-b447-716b3573070b/building-permit-report-april-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - March 2026",
+      "url": "https://www.oakville.ca/getmedia/88f9ec56-d593-4013-92c0-a6722b4db1b4/building-permit-report-march-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - February 2026",
+      "url": "https://www.oakville.ca/getmedia/3f982692-41f7-4168-8275-7b041a62783c/building-permit-report-february-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building permit report - January 2026",
+      "url": "https://www.oakville.ca/getmedia/50111e61-fbd5-4b35-ac6a-05010f3b678d/building-permit-report-january-2026.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Building Records, Statistics and Reports",
+      "url": "https://www.oakville.ca/home-environment/building-renovations/building-permits-inspections/building-records-statistics-reports/",
+      "retrieved": "2026-10-20"
+    }
+  ],
+  "relatedStories": [
+    "oakville-state-of-housing-report-2026",
+    "new-oakville-secondary-school-name"
+  ]
+}

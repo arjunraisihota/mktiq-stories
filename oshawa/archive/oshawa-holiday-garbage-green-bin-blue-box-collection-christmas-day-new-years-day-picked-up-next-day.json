@@ -1,0 +1,92 @@
+{
+  "slug": "oshawa-holiday-garbage-green-bin-blue-box-collection-christmas-day-new-years-day-picked-up-next-day",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Oshawa garbage and recycling: no pickup on Christmas Day or New Year's Day; collection moves a day later",
+  "dek": "There is no garbage, green bin, blue box or yard waste pickup on statutory holidays, the City says. Pickup that falls on a holiday moves to the next day, and the rest of that week runs one day later.",
+  "summary": "Oshawa waste collection skips Christmas Day and New Year's Day; the week's pickups shift a day.",
+  "tldr": [
+    "The City of Oshawa says there is no garbage, green bin, blue box or seasonal yard waste collection on statutory holidays, including Christmas Day and New Year's Day.",
+    "Collection that falls on a holiday is picked up the next day, and collection is one day later for the rest of that week.",
+    "Put materials at the curb after 6 p.m. the night before, or before 7 a.m. on collection day."
+  ],
+  "whyItMatters": "Christmas Day (December 25) and New Year's Day (January 1) both fall on Fridays, so a regular Friday pickup is affected in both weeks.",
+  "whatsNext": "The next holiday on the City's list after New Year's Day is Family Day; check your schedule in the Durham Region Waste App or on the City's collection schedule page.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "author": "OshawaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa holiday garbage and recycling collection",
+  "seoDescription": "Oshawa has no garbage, green bin or blue box collection on Christmas Day or New Year's Day. Pickup moves to the next day. Check your schedule.",
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Christmas Day: no waste collection",
+      "detail": "Collection that falls on the holiday is picked up the next day, and the rest of the week runs one day later, per the City.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "New Year's Day: no waste collection",
+      "detail": "Same rule as other statutory holidays.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City says",
+      "id": "rule"
+    },
+    {
+      "kind": "p",
+      "text": "On statutory holidays, the City of Oshawa's Holiday Collection page says, there is no pickup of garbage, green bin, blue box or seasonal yard waste. The list on the page is New Year's Day, Family Day, Good Friday, Easter Monday, Victoria Day, Canada Day, Civic Holiday, Labour Day, Thanksgiving and Christmas Day. Boxing Day is not on it."
+    },
+    {
+      "kind": "p",
+      "text": "Collections that fall on a holiday are picked up the next day, the page says, and collection occurs one day later for the remainder of the week."
+    },
+    {
+      "kind": "section",
+      "heading": "The next two holidays",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "Christmas Day is Friday, December 25, 2026, and New Year's Day is Friday, January 1, 2027. The page does not give 2026 or 2027 dates and does not say what day a Friday pickup moves to, so residents should confirm their own schedule. The City points to the Durham Region Waste App and the schedule tool on its Collection Schedule page."
+    },
+    {
+      "kind": "section",
+      "heading": "Setting out materials",
+      "id": "setout"
+    },
+    {
+      "kind": "p",
+      "text": "To avoid a missed pickup, the City asks residents to set out their carts and boxes no earlier than 6 p.m. the evening before, or by 7 a.m. on collection morning."
+    },
+    {
+      "kind": "section",
+      "heading": "Questions",
+      "id": "contact"
+    },
+    {
+      "kind": "p",
+      "text": "Service Oshawa can be reached at 905-436-3311, toll-free at 1-800-667-4292, or by email at service@oshawa.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Holiday Collection",
+      "url": "https://www.oshawa.ca/living-here/garbage-recycling-and-green-bin/collection-schedule/holiday-collection/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

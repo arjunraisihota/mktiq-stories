@@ -1,0 +1,135 @@
+{
+  "slug": "acton-prospect-park-leash-free-area-rebuild",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Acton's Prospect Park dog park is set to close for a rebuild from mid-October",
+  "dek": "The Town expects to start rebuilding the leash-free area at Prospect Park in Acton in mid-October, with a separate small-dog section, a limestone path and a water fountain. The dog park will be closed while the work is done.",
+  "summary": "Prospect Park's leash-free area in Acton closes for a rebuild starting mid-October.",
+  "tldr": [
+    "Construction on the Prospect Park leash-free area, 30 Park Avenue in Acton, is expected to begin in mid-October, and the area will be closed during the work.",
+    "The final design adds a separate small-dog area of 383 square metres, a 1.8-metre limestone path, a water fountain and new trees, with new lighting proposed for 2027.",
+    "While it is closed, the Town points dog owners to its leash-free areas at Trafalgar Sports Park and Cedarvale Park in Georgetown."
+  ],
+  "whyItMatters": "Prospect Park is the only one of the Town's three leash-free areas in Acton, so while it is closed this fall the nearest Town alternatives are in Georgetown.",
+  "publishedAt": "2026-10-08",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "records": {
+    "parks": [
+      "prospect-park"
+    ]
+  },
+  "townWide": false,
+  "seoTitle": "Prospect Park dog park in Acton: leash-free area rebuild",
+  "seoDescription": "The Prospect Park leash-free area in Acton closes for construction from mid-October. What the new design includes and where to take your dog meanwhile.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Halton Hills expects construction on the redesigned leash-free dog area at Prospect Park, 30 Park Avenue in Acton, to begin in mid-October, according to its Let's Talk Halton Hills project page. The leash-free area will be closed while the work is under way. The Town says it will schedule the work to keep the closure as short as possible, but it has not published an end date."
+    },
+    {
+      "kind": "p",
+      "text": "Before construction, staff are finishing the construction drawings, buying materials and scheduling the work. The project page still invites comments on the final design."
+    },
+    {
+      "kind": "section",
+      "heading": "What the new design includes",
+      "id": "design"
+    },
+    {
+      "kind": "facts",
+      "caption": "Prospect Park Leash Free Final Design, Town of Halton Hills drawing dated August 18, 2026",
+      "rows": [
+        {
+          "label": "Small-dog area",
+          "value": "A separate area of 383 square metres, about 12% of the space"
+        },
+        {
+          "label": "Path and lawn",
+          "value": "A 1.8-metre limestone screening pathway and a regraded, sodded open lawn area"
+        },
+        {
+          "label": "Entrance",
+          "value": "A larger entry with two gates"
+        },
+        {
+          "label": "Amenities",
+          "value": "A water fountain, an information kiosk and new bench locations; some existing benches removed"
+        },
+        {
+          "label": "Trees",
+          "value": "New deciduous trees; some existing trees removed"
+        },
+        {
+          "label": "Lighting",
+          "value": "Existing lighting stays; new lighting is shown as proposed for 2027"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The design came out of a public survey that drew 85 responses. Respondents favoured the second of two concepts but wanted parts of both. Their clearest priorities were a water fountain, better drainage and ground surface, more shade trees, a separate fenced area for small dogs, better lighting, large open grass areas, a longer looping path and seating at the edges rather than in play areas."
+    },
+    {
+      "kind": "p",
+      "text": "Open grass and a longer path were the two features that most influenced respondents' choice between the concepts, each cited by 42 people. The Town says the final design tries to balance the two, and that it was settled after meeting with the Leash Free Halton Hills volunteer committee. Respondents also asked for better enforcement of leash-free rules and more regular grass cutting and fence repairs."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to go meanwhile",
+      "id": "alternatives"
+    },
+    {
+      "kind": "p",
+      "text": "The Town suggests using its other two leash-free areas during construction. Both are in Georgetown. Its parks are run with Leash Free Halton Hills, a volunteer group."
+    },
+    {
+      "kind": "facts",
+      "caption": "The Town's other leash-free areas, per its Leash Free Dog Parks page",
+      "rows": [
+        {
+          "label": "Cedarvale Park",
+          "value": "181 Main Street South, Georgetown; open 6 a.m. to 11 p.m. daily"
+        },
+        {
+          "label": "Trafalgar Sports Park",
+          "value": "11494 Trafalgar Road, Georgetown; open 6 a.m. to 11 p.m. daily"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The Town has not published an exact start date or a reopening date. This story will be updated if it does. The project page lists the stage as 'Park Construction - Fall 2026'."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Prospect Park Leash Free Area (Let's Talk Halton Hills project page)",
+      "url": "https://letstalkhaltonhills.ca/leashfree",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Prospect Park Leash Free Final Design",
+      "url": "https://letstalkhaltonhills.ca/51390/widgets/219108/documents/172770",
+      "published": "2026-08-18",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Leash Free Dog Parks",
+      "url": "https://www.haltonhills.ca/Play/Facilities,-Parks-Trails/Leash-Free-Dog-Parks",
+      "retrieved": "2026-10-08"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "brantford-new-years-eve-2026-harmony-square-fireworks-sanderson-centre-free-transit-road-closures",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Brantford New Year's Eve: free skate party, Sanderson Centre show, midnight fireworks and free buses",
+  "dek": "The free downtown celebration is on Thursday, December 31. Transit is free from 9 p.m. to 1 a.m., and parts of Dalhousie, Colborne, Hill and Water/Wharfe streets close late that night.",
+  "summary": "Free New Year's Eve downtown with skating, a concert and midnight fireworks.",
+  "tldr": [
+    "A free DJ skate party in Harmony Square runs from 7 p.m. to midnight on December 31, weather permitting.",
+    "The Sanderson Centre opens at 8 p.m., with an illusion show after 9 p.m. remarks and Practically Hip at 10:30 p.m.",
+    "Brantford Transit and Brantford Lift are free from 9 p.m. to 1 a.m., and downtown street closures start at 11 p.m."
+  ],
+  "whyItMatters": "Families heading downtown on New Year's Eve can ride transit free, but drivers will find several streets closed from late evening until 1 a.m.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "12:01",
+  "eventDate": "2026-12-02",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "seoTitle": "Brantford New Year's Eve 2026: fireworks, concert, free bus",
+  "seoDescription": "Brantford's free New Year's Eve on Dec. 31: Harmony Square skate party, Sanderson Centre concert, midnight fireworks, free transit and road closures.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "time": "19:00",
+      "precision": "day",
+      "label": "Brantford New Year's Eve Celebration downtown",
+      "detail": "7 p.m. to midnight; fireworks at midnight",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The evening",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "Brantford will mark New Year's Eve downtown on Thursday, December 31, with free entertainment at the Sanderson Centre for the Performing Arts, 88 Dalhousie Street, and in Harmony Square, 89 Dalhousie Street, ending with fireworks at midnight, the City announced on Wednesday, December 2."
+    },
+    {
+      "kind": "facts",
+      "caption": "The schedule as the City lists it",
+      "rows": [
+        {
+          "label": "7 p.m. to midnight",
+          "value": "Free DJ skate party in Harmony Square, weather permitting"
+        },
+        {
+          "label": "8 p.m.",
+          "value": "Sanderson Centre doors open"
+        },
+        {
+          "label": "9 p.m.",
+          "value": "Opening remarks, followed by an illusion show by Christian Mascia"
+        },
+        {
+          "label": "10:30 p.m.",
+          "value": "Concert by Tragically Hip tribute band Practically Hip"
+        },
+        {
+          "label": "Midnight",
+          "value": "Fireworks in Harmony Square"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Attendees at the Sanderson Centre can get free party favours while supplies last and a keepsake photo in a lobby photo booth sponsored by TD Bank Group. Anyone who needs gently used skates can look up the City's Community Skate Exchange at Brantford.ca/SkateExchange, and skate cancellations are posted on Harmony Square's Facebook page."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting there",
+      "id": "getting-there"
+    },
+    {
+      "kind": "p",
+      "text": "Brantford Transit and Brantford Lift are free on New Year's Eve from 9 p.m. until 1 a.m. on January 1. Paid downtown parking is available on December 31 and January 1 at the Market Centre Parkade, 59 Icomm Drive, and Municipal Lot No. 3 on Darling Street, and on-street parking is free after 6 p.m."
+    },
+    {
+      "kind": "facts",
+      "caption": "Temporary street closures",
+      "rows": [
+        {
+          "label": "Dalhousie Street, Market Street to Queen Street",
+          "value": "11:30 p.m. December 31 to 1 a.m. January 1"
+        },
+        {
+          "label": "Colborne Street, Queen Street to Bain Street",
+          "value": "11 p.m. December 31 to 1 a.m. January 1"
+        },
+        {
+          "label": "Hill Street and Water/Wharfe Street, Icomm Drive to Bain Street",
+          "value": "11 p.m. to 1 a.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Detour routes will be signed, and the City posts construction details for downtown at Brantford.ca/DowntownDetours."
+    },
+    {
+      "kind": "note",
+      "text": "The City's release does not say whether the Sanderson Centre show needs a ticket. Detailed schedules are at Brantford.ca/NewYearsEve."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Ring in 2027 at Brantford's New Year's Eve celebration",
+      "url": "https://www.brantford.ca/news/posts/ring-in-2027-at-brantfords-new-years-eve-celebration/",
+      "retrieved": "2026-12-02",
+      "published": "2026-12-02"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "New Year's Eve Celebration",
+      "url": "https://www.brantford.ca/things-to-do/harmony-square/new-year-s-eve-celebration/",
+      "retrieved": "2026-12-02"
+    }
+  ],
+  "relatedStories": [
+    "brantford-downtown-revitalization-colborne-street-reopening-dalhousie-closure-oak-street-december-2026"
+  ],
+  "townWide": true
+}

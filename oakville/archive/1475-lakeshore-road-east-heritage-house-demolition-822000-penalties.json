@@ -1,0 +1,137 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-11"
+  },
+  "slug": "1475-lakeshore-road-east-heritage-house-demolition-822000-penalties",
+  "headline": "Company that tore down the designated c.1830 house at 1475 Lakeshore Road East pleaded guilty and faced $822,000 in penalties",
+  "dek": "On July 8, 2026, the owner of 1475 Lakeshore Road East pleaded guilty to demolishing a designated heritage house without a permit and removing a protected tree. The penalties included a $700,000 Ontario Heritage Act fine.",
+  "summary": "The owner of 1475 Lakeshore Road East pleaded guilty over a heritage demolition; penalties totalled $822,000.",
+  "tldr": [
+    "On July 8, 2026, 1475 Lakeshore Rd. East Inc. pleaded guilty in provincial offences court to demolishing a designated heritage house and removing a tree without permits.",
+    "The penalties total $822,000: a $700,000 Ontario Heritage Act fine, a $50,000 Building Code Act fine and a $72,000 court order for tree replacement.",
+    "The house, built about 1830 as an inn called the Halfway House, had been designated under the Ontario Heritage Act in 1991."
+  ],
+  "whyItMatters": "The case shows what an owner can face in Oakville for demolishing a designated heritage building and cutting a protected tree without permits.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-07-08",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "southeast-oakville"
+  ],
+  "townWide": false,
+  "place": {
+    "lat": 43.4673915,
+    "lon": -79.6465461,
+    "label": "1475 Lakeshore Road East"
+  },
+  "seoTitle": "1475 Lakeshore Rd E heritage demolition: $822,000 penalty",
+  "seoDescription": "The owner of 1475 Lakeshore Road East, a designated c.1830 house in Oakville, pleaded guilty to demolishing it and removing a tree. Penalties: $822,000.",
+  "seeAlso": [
+    {
+      "lead": "For the property's entry on the Town's heritage register:",
+      "label": "1475 Lakeshore Road East",
+      "href": "/heritage/1475-lakeshore-rd-e/"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened in court",
+      "id": "court"
+    },
+    {
+      "kind": "p",
+      "text": "On July 8, 2026, the company that owned 1475 Lakeshore Road East pleaded guilty in the Ontario Court of Justice to tearing down the designated heritage house on the property without a permit and removing a mature tree without permission. The case was heard at the Halton Court Services Provincial Offences Court in Burlington. The Town of Oakville announced the outcome the same day."
+    },
+    {
+      "kind": "p",
+      "text": "According to the Town, the defendant, 1475 Lakeshore Rd. East Inc., pleaded guilty to three charges, and the penalties came to $822,000, payable within 30 days. The largest was a $700,000 fine under the Ontario Heritage Act for demolishing a designated building. The company was also fined $50,000 under the Building Code Act for demolishing a building without a permit."
+    },
+    {
+      "kind": "p",
+      "text": "The third charge was laid under the Town's Private Tree Protection By-law for destroying or removing a private tree without a permit. For that offence the court made a $72,000 order to rehabilitate, which the Town said will go into its reforestation funds."
+    },
+    {
+      "kind": "facts",
+      "caption": "The penalties (Town of Oakville, July 8, 2026)",
+      "rows": [
+        {
+          "label": "Ontario Heritage Act",
+          "value": "$700,000 fine: demolition of a designated building"
+        },
+        {
+          "label": "Building Code Act",
+          "value": "$50,000 fine: demolition without a permit"
+        },
+        {
+          "label": "Private Tree Protection By-law",
+          "value": "$72,000 court order to rehabilitate, paid to the Town's reforestation funds"
+        },
+        {
+          "label": "Total",
+          "value": "$822,000, payable within 30 days"
+        },
+        {
+          "label": "Plea",
+          "value": "Guilty, by 1475 Lakeshore Rd. East Inc."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The house that was lost",
+      "id": "the-house"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's heritage register describes 1475 Lakeshore Road East, in Ward 3 east of downtown, as a building from about 1830 with Georgian and some Neoclassical features: a steep roof, multi-paned windows set symmetrically with broad wall space between them, end chimneys and a detailed entranceway. It was designated under Part IV of the Ontario Heritage Act in 1991, by By-law 1991-048."
+    },
+    {
+      "kind": "p",
+      "text": "The register's history says the lot was bought in 1806 by John Bradley Sr. and sold to Barnett Griggs, who built the house and ran it as an inn called the Halfway House, for its position halfway between Toronto and Hamilton on the lakeshore road. It later passed to Griggs's grandson, Barnett Griggs Moore, and then to James Ryrie, a Toronto jeweller who moved the house back from the road; his son Harry planted orchards on the property."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town said",
+      "id": "town"
+    },
+    {
+      "kind": "p",
+      "text": "The Town said the result affirmed the importance of heritage conservation and tree protection in Oakville. It acknowledged that the loss of the house cannot be undone, and thanked residents who raised concerns about the property. Its release does not say when the house came down or when the tree was removed."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "When OakvilleIQ checked the Town's heritage open data on November 11, 2026, 1475 Lakeshore Road East was still listed as a Part IV designated property under By-law 1991-048. OakvilleIQ found no later Town news release or public notice about the site, and the Town development-application data OakvilleIQ tracks shows no application for the address."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Town of Oakville successful in court action regarding demolition of heritage home and removal of mature tree",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/town-of-oakville-successful-in-court-action-regarding-demolition-of-heritage-home-removal-of-tree/",
+      "published": "2026-07-08",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Heritage Properties (Town of Oakville open data)",
+      "url": "https://maps.oakville.ca/oakgis/rest/services/ArcGISOnline/AGO_OpenData/MapServer/26?f=pjson",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "oakville-heritage-four-houses-designation-november-2026",
+    "3175-lakeshore-cudmore-house-heritage-repeal"
+  ]
+}

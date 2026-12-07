@@ -1,0 +1,87 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "oakville-2025-annual-report",
+  "headline": "Oakville's 2025 annual report: 15 electric buses, 60,000 trees and audited books",
+  "dek": "The Town's 2025 annual report tallies the year's work — 15 new electric buses, 60,000 trees and shrubs planted, Midtown's OPA 70 adopted and KPMG-audited financials — alongside several national recognitions.",
+  "summary": "Oakville's 2025 annual report counts 15 electric buses, 60,000 trees and audited books.",
+  "tldr": [
+    "The Town's 2025 annual report tallies 15 new electric buses, 60,000 trees and shrubs planted, and KPMG-audited financials.",
+    "It also notes Midtown's OPA 70 adoption and Clean Marine certification for all three harbours."
+  ],
+  "whyItMatters": "It's the Town's own yearly scorecard of what it spent and delivered.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-07-08",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville's 2025 annual report, in brief",
+  "seoDescription": "Oakville's 2025 annual report: 15 new electric buses, 60,000 trees and shrubs, Midtown's OPA 70 adopted, KPMG-audited financials and national recognitions.",
+  "keyDates": [
+    {
+      "date": "2026-07-08",
+      "precision": "day",
+      "label": "2025 annual report released",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "A year in numbers",
+      "id": "a-year-in-numbers"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville's 2025 annual report sets out the year's progress on its Strategic Plan and its finances. Among the concrete items it lists are 15 new large-capacity electric buses added to the transit fleet and 60,000 new trees and shrubs planted across the town."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the 2025 annual report",
+      "rows": [
+        {
+          "label": "Transit",
+          "value": "15 new large-capacity electric buses"
+        },
+        {
+          "label": "Trees",
+          "value": "60,000 new trees and shrubs planted"
+        },
+        {
+          "label": "Harbours",
+          "value": "Clean Marine Diamond Elite Certification for all three"
+        },
+        {
+          "label": "Planning",
+          "value": "OPA 70 adopted for Midtown Oakville"
+        },
+        {
+          "label": "Youth",
+          "value": "Second-annual Oakville Youth Awards held"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Finances and recognition",
+      "id": "finances-and-recognition"
+    },
+    {
+      "kind": "p",
+      "text": "KPMG, the Town's independent external auditors, confirmed that the consolidated financial statements fairly reflect Oakville's financial position and results. The report also notes the lowest property-tax increase among neighbouring municipalities in the 2025 budget, a ranking among Canada's top investment locations, and a fourth consecutive year as Canada's top participating community in Culture Days. The full report is posted on the Town's website under budget and finances."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville's 2025 Annual Report highlights progress on community priorities",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville%E2%80%99s-2025-annual-report-highlights-progress-on-community-priorities/",
+      "published": "2026-07-08",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

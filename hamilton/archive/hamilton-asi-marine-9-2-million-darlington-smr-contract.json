@@ -1,0 +1,115 @@
+{
+  "slug": "hamilton-asi-marine-9-2-million-darlington-smr-contract",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-09"
+  },
+  "headline": "Hamilton's ASI Marine wins a $9.2-million contract on Ontario's first small modular reactor at Darlington",
+  "dek": "Hamilton-based ASI Marine will help with tunnel-boring machine operations at Ontario Power Generation's Darlington New Nuclear Project under a $9.2-million contract, one of 14 the Province announced for Greater Toronto and Hamilton Area companies.",
+  "summary": "Hamilton's ASI Marine lands a $9.2-million contract on the Darlington small modular reactor build.",
+  "tldr": [
+    "ASI Marine, based in Hamilton, has been awarded a $9.2-million contract to assist with tunnel-boring machine operations at the Darlington New Nuclear Project, according to the Province.",
+    "It is the only Hamilton company on the list of 12 recipients sharing 14 contracts announced November 6, 2026.",
+    "The Province says the contracts together will add more than $110 million to Ontario's GDP."
+  ],
+  "whyItMatters": "The contract gives a Hamilton company a share of a nuclear construction project the Province is promoting as new work for sectors hit by U.S. tariffs.",
+  "publishedAt": "2026-11-09",
+  "eventDate": "2026-11-06",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton's ASI Marine wins $9.2M Darlington SMR contract",
+  "seoDescription": "Hamilton-based ASI Marine has a $9.2-million contract for tunnel-boring machine work at OPG's Darlington small modular reactor, the Province said Nov. 6.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The Hamilton contract",
+      "id": "contract"
+    },
+    {
+      "kind": "p",
+      "text": "ASI Marine, a Hamilton-based company, has been awarded a $9.2-million contract to assist with tunnel-boring machine operations at Ontario Power Generation's Darlington New Nuclear Project, where the first of four planned small modular reactors is being built. The Ministry of Energy and Mines announced the contract on November 6, 2026, among awards to manufacturers and suppliers in the Greater Toronto and Hamilton Area."
+    },
+    {
+      "kind": "p",
+      "text": "The Province says the Hamilton contract supports good-paying jobs in the region. It does not say how many people will work on it in Hamilton, or when the work starts."
+    },
+    {
+      "kind": "quote",
+      "text": "ASI Marine is proud to have our Stoney Creek team supporting construction of the G7's first small modular reactors at Darlington.",
+      "attribution": "David Ritchie, President, ASI Marine, in the Province's release"
+    },
+    {
+      "kind": "p",
+      "text": "In the same statement, Ritchie said the company is contributing its own inspection technology and a specialized Ontario workforce. The release does not describe the tunnel-boring work in more detail."
+    },
+    {
+      "kind": "section",
+      "heading": "The wider announcement",
+      "id": "wider"
+    },
+    {
+      "kind": "p",
+      "text": "According to the release, 14 contracts went to Greater Toronto and Hamilton Area companies supplying components and services such as transformers, pumps, specialized steel and concrete, and together they will add more than $110 million to Ontario's GDP. The accompanying backgrounder names 12 recipient companies; ASI Marine is the only one listed as based in Hamilton. Nearby recipients include two Oakville firms, Promation and Hooper Welding, and Burlington's Clyde Union Canada."
+    },
+    {
+      "kind": "p",
+      "text": "One of those has a Hamilton connection of its own. Hooper Welding, which the Province lists as based in Oakville and which has a $1.7-million contract to supply steel for the reactor's structural modules, said in the release that it is investing in a new dedicated nuclear manufacturing bay in Hamilton with 300-tonne crane capacity and direct harbour access. The statement, from vice-president Chris Hooper, gives no address or opening date for the bay."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Province's November 6 release and backgrounder",
+      "rows": [
+        {
+          "label": "Hamilton recipient",
+          "value": "ASI Marine"
+        },
+        {
+          "label": "Contract value",
+          "value": "$9.2 million"
+        },
+        {
+          "label": "Work",
+          "value": "Assisting with tunnel-boring machine operations"
+        },
+        {
+          "label": "Project",
+          "value": "Darlington New Nuclear Project (Ontario Power Generation), first of four planned small modular reactors"
+        },
+        {
+          "label": "Contracts announced",
+          "value": "14, to 12 Greater Toronto and Hamilton Area companies"
+        },
+        {
+          "label": "Provincial estimate",
+          "value": "More than $110 million added to Ontario's GDP"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Province frames the contracts as part of its response to U.S. tariffs, saying the reactor build is opening new markets for tariff-affected sectors such as steel and concrete, and that it has worked with Ontario Power Generation so that 80 per cent of project spending goes to Ontario companies."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Awards Contracts to GTHA Manufacturers to Build G7's First Small Modular Reactor",
+      "url": "https://news.ontario.ca/en/release/1008248/ontario-awards-contracts-to-gtha-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Awards Contracts to GTHA Manufacturers to Build G7's First Small Modular Reactor (backgrounder)",
+      "url": "https://news.ontario.ca/en/backgrounder/1008247/ontario-awards-contracts-to-gtha-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-stelco-cleveland-cliffs-34-undertakings-175-hamilton-layoffs"
+  ]
+}

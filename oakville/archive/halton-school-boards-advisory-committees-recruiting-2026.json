@@ -1,0 +1,125 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-20"
+  },
+  "slug": "halton-school-boards-advisory-committees-recruiting-2026",
+  "headline": "Both Halton school boards are recruiting parents, students and residents for advisory committees, with HDSB deadlines on October 30 and November 15",
+  "dek": "HDSB wants community members and organizations for its Special Education Advisory Committee by October 30, and parents and students for its mental-health committee by November 15. HCDSB is taking nominations for the SEAC formed after the October 26 election.",
+  "summary": "HDSB and HCDSB are seeking advisory committee members; HDSB deadlines are October 30 and November 15.",
+  "tldr": [
+    "HDSB is recruiting up to three community representatives and local organizations for its Special Education Advisory Committee; expressions of interest are due October 30, 2026.",
+    "Its Mental Health Strategy Advisory Committee wants two elementary and two secondary parents plus two Grade 7–8 and two Grade 9–12 students, by November 15, 2026.",
+    "HCDSB is inviting local associations and Catholic school supporters to apply for the SEAC appointed after the October 26 election; members sit for the four-year board term."
+  ],
+  "whyItMatters": "These committees are the formal route for Oakville families to shape special-education, mental-health and equity decisions at both boards, and seats come open only every few years.",
+  "publishedAt": "2026-10-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton school boards recruit advisory committee members",
+  "seoDescription": "HDSB seeks SEAC members by Oct. 30 and mental-health advisory members by Nov. 15, 2026; HCDSB is taking nominations for its new four-year SEAC.",
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "label": "HDSB Special Education Advisory Committee applications due",
+      "event": "hdsb-seac-2026-applications",
+      "detail": "Community representatives and local organizations.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "HDSB Mental Health Strategy Advisory Committee applications due",
+      "detail": "Parents/guardians and students.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Halton District School Board",
+      "id": "hdsb"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton District School Board said in September that it is seeking parents and guardians, students and community members for several system-wide advisory committees, which it describes as a way to provide guidance on board strategies and help shape school communities. Four committees were listed; two of the application windows have since closed, and two remain open."
+    },
+    {
+      "kind": "facts",
+      "caption": "HDSB advisory committee vacancies (HDSB Advisory Committees page, read October 20, 2026)",
+      "rows": [
+        {
+          "label": "Special Education Advisory Committee (SEAC)",
+          "value": "Up to three community representatives, plus local organizations affiliated with a provincial association for exceptional children. Deadline October 30, 2026."
+        },
+        {
+          "label": "Mental Health Strategy Advisory Committee",
+          "value": "Two parents of elementary students, two parents of secondary students, two Grade 7 or 8 students and two Grade 9–12 students. Two meetings a year. Deadline November 15, 2026."
+        },
+        {
+          "label": "Human Rights & Equity Advisory Committee (HREAC)",
+          "value": "Four members at large; meets up to five evenings a year. Deadline was October 2, 2026."
+        },
+        {
+          "label": "Parent Involvement Committee (PIC)",
+          "value": "Three parent positions, including one Oakville elementary representative. Deadline was September 25, 2026."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "SEAC community representatives must be Canadian citizens aged 18 or older, live within the board's jurisdiction, be eligible to vote for HDSB trustees and not be board employees. Organizations wishing to sit on SEAC must operate locally and be affiliated with a provincial body dedicated to exceptional children, and are asked to submit a letter naming a representative and an alternate. Applications for every committee go through expression-of-interest forms linked from the board's advisory committees page."
+    },
+    {
+      "kind": "section",
+      "heading": "Halton Catholic District School Board",
+      "id": "hcdsb"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Catholic District School Board is also inviting local associations and community members at large to apply for its Special Education Advisory Committee. Under Ontario Regulation 464/97 every board must have a SEAC, and a new one is formed every four years after the trustee election, with members serving for the board's term of office. The October 26, 2026 municipal election, in which Oakville's Catholic school supporters elect their trustees, triggers that reset."
+    },
+    {
+      "kind": "p",
+      "text": "HCDSB's SEAC members must be Canadian citizens aged 18 or older, live in Burlington, Halton Hills, Milton or Oakville, and be registered Catholic school supporters; board employees are not eligible. Members attend ten meetings a year from September to June, typically on the last Monday of the month, and are expected to read materials in advance, learn the board's special-education programs and carry information between SEAC and their association. Associations submit a letter of interest and individuals a résumé and letter through the board's nomination form; the board's post does not state a closing date."
+    },
+    {
+      "kind": "section",
+      "heading": "What the committees do",
+      "id": "what-the-committees-do"
+    },
+    {
+      "kind": "p",
+      "text": "A SEAC advises its board on the establishment, development and delivery of special-education programs and services, on the special-education plan and reports, and on the special-education budget. HDSB's mental-health committee feeds into the board's three-year Mental Health and Addictions Strategy and its yearly action plan, while HREAC proposes and responds to human-rights and equity initiatives. None of the committees makes decisions itself; each reports advice to the elected trustees."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton District School Board",
+      "title": "HDSB Advisory Committees",
+      "url": "https://www.hdsb.ca/our-board/hdsb-advisory-committees/",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Halton District School Board",
+      "title": "HDSB Seeking Parents/Guardians, Students and Community Members for System-Wide Advisory Committees",
+      "url": "https://www.hdsb.ca/news-spotlight-on-schools/posts/hdsb-seeking-parentsguardians-students-and-community-members-for-system-wide-advisory-committees/",
+      "published": "2026-09-18",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "HCDSB Seeking Members for Special Education Advisory Committee",
+      "url": "https://www.hcdsb.org/2026/10/hcdsb-seeking-members-for-special-education-advisory-committee/",
+      "retrieved": "2026-10-20"
+    }
+  ],
+  "relatedStories": [
+    "oakville-kindergarten-2027-registration-open-houses",
+    "oakville-how-to-vote-2026-election"
+  ]
+}

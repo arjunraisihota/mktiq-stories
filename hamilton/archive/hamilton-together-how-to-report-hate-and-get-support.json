@@ -1,0 +1,121 @@
+{
+  "slug": "hamilton-together-how-to-report-hate-and-get-support",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-30"
+  },
+  "headline": "Hamilton Together: how to report hate in Hamilton and where to get support",
+  "dek": "The City launched its Hamilton Together: Show Up, Speak Out, Stop Hate campaign on October 22. Its hate prevention page lists where to report, from 911 in an emergency to the police Hate Crime Unit and the Hamilton Anti-Racism Resource Centre.",
+  "summary": "A City campaign launched October 22 lists where to report hate in Hamilton and where to get support.",
+  "tldr": [
+    "Call 911 if there is an immediate threat to your safety or someone else's safety, the City says.",
+    "The City lists the Hamilton Police Service Hate Crime Unit for reporting hate, and the Hamilton Anti-Racism Resource Centre (HARRC) for community reporting and support.",
+    "Hate graffiti or symbols can be reported to the City at 905-546-2489 or with its online Report a Problem form; for graffiti in progress, the City says to call police at 911."
+  ],
+  "whyItMatters": "The City says residents do not need to work out on their own whether something is a hate incident or a hate crime before seeking support, and that reporting helps connect people to support and identify patterns.",
+  "publishedAt": "2026-10-30",
+  "eventDate": "2026-10-22",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "How to report hate in Hamilton and where to get support",
+  "seoDescription": "Where to report hate in Hamilton: 911 in an emergency, the police Hate Crime Unit, HARRC for support, and the City for hate graffiti. What to document.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The campaign",
+      "id": "campaign"
+    },
+    {
+      "kind": "p",
+      "text": "Residents and community partners gathered at Hamilton City Hall on October 22 to launch Hamilton Together: Show Up, Speak Out, Stop Hate, a public awareness campaign on hate prevention and response, the City said in an October 23 media release. It says more than 200 people attended, and that the campaign is meant to help residents understand how to respond when they experience or witness hate and where to turn for information and support. The City says the campaign advances its Community Safety and Well-Being Plan's focus on hate prevention and response through public education, resources and community partnership. The City's hate-prevention work, its Hate Prevention and Response page says, is part of the Community Safety and Well-Being Plan 2025–2029 and is done in partnership with Hamilton Police Service, the Hamilton Anti-Racism Resource Centre (HARRC), the Hamilton Anti-Hate Coalition and other community partners."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to report and get support",
+      "id": "report"
+    },
+    {
+      "kind": "facts",
+      "caption": "From the City's Hate Prevention and Response and Reporting Graffiti pages, as of October 30, 2026",
+      "rows": [
+        {
+          "label": "Immediate threat to your safety or someone else's",
+          "value": "Call 911"
+        },
+        {
+          "label": "Reporting hate",
+          "value": "Hamilton Police Service (HPS) Hate Crime Unit"
+        },
+        {
+          "label": "Community reporting and support for hate and discrimination",
+          "value": "Hamilton Anti-Racism Resource Centre (HARRC)"
+        },
+        {
+          "label": "Hate graffiti or symbols",
+          "value": "The City's graffiti reporting: 905-546-2489, or the online Report a Problem form"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The page says other community, human rights, workplace, school or service-based supports may also be available, depending on the situation. It suggests documenting the date, time and location of the incident, what happened, and any photos, videos or other information that can be safely collected, and it says reporting can help connect people to support and identify patterns of hate in Hamilton."
+    },
+    {
+      "kind": "section",
+      "heading": "Hate incidents and hate crimes",
+      "id": "definitions"
+    },
+    {
+      "kind": "p",
+      "text": "The City distinguishes the two. A hate incident, it says, is an action or behaviour motivated by bias, prejudice or hate that may not meet the legal threshold of a criminal offence, such as offensive comments, gestures or hateful material. A hate crime is a criminal offence where there is evidence that hate, bias or prejudice was a motivating factor. Either way, the City encourages residents to document what happened, seek support and consider their reporting options, and it says organizations can help identify next steps."
+    },
+    {
+      "kind": "section",
+      "heading": "If you witness hate",
+      "id": "bystander"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Check in with the person being targeted and ask if they need support.",
+        "Distract or safely redirect attention away from the situation.",
+        "Get help from others nearby, staff, security or an appropriate authority.",
+        "Document details if it is safe and appropriate, and follow up with the person afterward to help connect them with support if they want it."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says your safety and the safety of others comes first: do not intervene if doing so could put anyone at risk, and use the reporting and support options through Hamilton Police Service and HARRC instead."
+    },
+    {
+      "kind": "note",
+      "text": "For hate graffiti, the City asks residents to document what they see if it is safe and report it through its graffiti process. Its graffiti page gives the City's service standard as removing graffiti from City property within 72 hours of a report, and says graffiti in progress should be reported to police at 911."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Hamilton community comes together to show up, speak out and stop hate",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-community-comes-together-show-speak-out-and-stop",
+      "published": "2026-10-23",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Hate Prevention and Response",
+      "url": "https://www.hamilton.ca/city-council/plans-strategies/strategies/community-safety-and-well-being-plan/hate-prevention-and",
+      "published": "2026-10-29",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Reporting Graffiti",
+      "url": "https://www.hamilton.ca/home-neighbourhood/environmental-stewardship/community-environmental-initiatives/reporting-graffiti",
+      "published": "2026-09-03",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

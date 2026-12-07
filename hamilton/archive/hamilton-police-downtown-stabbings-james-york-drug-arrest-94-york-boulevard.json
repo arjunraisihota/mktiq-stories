@@ -1,0 +1,130 @@
+{
+  "slug": "hamilton-police-downtown-stabbings-james-york-drug-arrest-94-york-boulevard",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Police charge a man after two downtown stabbings they call random; a separate drug arrest follows at 94 York Boulevard",
+  "dek": "Two men were hurt near 70 James Street and 94 York Boulevard on October 29, and a 24-year-old was arrested with a knife minutes later. Three days on, officers answering complaints at 94 York arrested a man with suspected fentanyl.",
+  "summary": "Man charged in two downtown stabbings; separate fentanyl arrest at 94 York Blvd.",
+  "tldr": [
+    "A 24-year-old was charged with two counts of aggravated assault after stabbings near 70 James Street and 94 York Boulevard on October 29; police say the attacks were unprovoked and completely random.",
+    "On November 1, officers patrolling 94 York Boulevard over complaints of open drug use arrested a man and seized about 28 grams of suspected fentanyl; police have not linked the two incidents.",
+    "Hamilton Police say their online drug-activity reporting tool has logged 110 reports since it launched in September."
+  ],
+  "whyItMatters": "Police are asking people who see drug use or dealing downtown, or anywhere in the city, to report it online, and say those reports help decide where officers patrol.",
+  "publishedAt": "2026-11-05",
+  "eventDate": "2026-11-04",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Downtown Hamilton stabbings and a 94 York Blvd drug arrest",
+  "seoDescription": "A 24-year-old is charged after two downtown stabbings on Oct. 29; police made a separate fentanyl arrest at 94 York Blvd. How to report drug activity.",
+  "keyDates": [
+    {
+      "date": "2026-10-29",
+      "precision": "day",
+      "label": "Two stabbings downtown, near 70 James Street and 94 York Boulevard; a 24-year-old arrested",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "label": "Drug arrest at 94 York Boulevard",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Two stabbings on October 29",
+      "id": "stabbings"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Police say that at about 8 p.m. on October 29, 2026, they received a report of a stabbing near 70 James Street. Officers found a 37-year-old man with multiple stab wounds, gave first aid, and he was taken to hospital with injuries that were not life-threatening."
+    },
+    {
+      "kind": "p",
+      "text": "Moments later, police say, a second stabbing was reported near 94 York Boulevard. A 39-year-old man was taken to hospital with serious but non-life-threatening injuries. Officers on their way to the scenes found a man matching the suspect description walking west on York Boulevard with a knife in his hand, and arrested him in what police called a high-risk takedown."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Aggravated assault (two counts)",
+        "Failing to comply with probation (three counts)",
+        "Failing to comply with a release order"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The 24-year-old was charged with the offences above and held for bail, police say. Police believe the attacks were unprovoked and completely random. The charges have not been proven in court. Anyone with information is asked to call the Division 10 staff sergeant at 905-546-4725."
+    },
+    {
+      "kind": "section",
+      "heading": "A drug arrest at 94 York Boulevard",
+      "id": "drug-arrest"
+    },
+    {
+      "kind": "p",
+      "text": "On November 1, at about 1:30 p.m., officers from the Service's CORE unit were patrolling the area of 94 York Boulevard in response to what police describe as numerous community complaints about open drug use and trespassing. Police say officers saw a man put a drug pipe, a scale and a bag on a sharps container. He was arrested for possession for the purpose of trafficking. The release does not give his age, and the allegation has not been proven in court. Police have not connected this arrest to the October 29 stabbings."
+    },
+    {
+      "kind": "facts",
+      "caption": "What police say they found in the November 1 search",
+      "rows": [
+        {
+          "label": "Suspected fentanyl",
+          "value": "About 28 grams"
+        },
+        {
+          "label": "Pills believed to contain fentanyl",
+          "value": "26"
+        },
+        {
+          "label": "Suspected Dilaudid pills",
+          "value": "131"
+        },
+        {
+          "label": "Other items",
+          "value": "A small quantity of suspected crystal methamphetamine; five cellphones, scales, packaging materials and cash"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to report drug activity",
+      "id": "report"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Police say their online drug-activity reporting tool, launched in September, has received 110 reports. It is meant for suspected drug use or dealing that does not need an immediate police response; police say the reports are reviewed to spot patterns, guide patrols and support investigations, and the tool is linked from the November 4 release."
+    },
+    {
+      "kind": "note",
+      "text": "Online reports do not get an immediate police response. Call 9-1-1 for emergencies or incidents in progress, and 905-546-4925 for non-emergencies that need a quicker response, police say."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Police Service",
+      "title": "Male Arrested After Two Unprovoked Stabbings in Downtown Core",
+      "url": "https://hamiltonpolice.on.ca/news/male-arrested-after-two-unprovoked-stabbings-in-downtown-core/",
+      "published": "2026-10-30",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "Hamilton Police Service",
+      "title": "Drug Arrest Highlights Role of Community Reporting",
+      "url": "https://hamiltonpolice.on.ca/news/drug-arrest-highlights-role-of-community-reporting/",
+      "published": "2026-11-04",
+      "retrieved": "2026-11-05"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-police-pause-crime-stoppers-tip-system-breach-how-to-report",
+    "hamilton-police-illegal-cannabis-dispensary-shutdown-wellington-barton-october-2026"
+  ]
+}

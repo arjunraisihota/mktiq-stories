@@ -1,0 +1,130 @@
+{
+  "slug": "hamilton-auditor-general-barton-tiffany-temporary-shelter-audit-11-recommendations",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Auditor General's February 2026 audit of the Barton-Tiffany temporary shelter found weak oversight of costs and structures that failed Ontario standards",
+  "dek": "Hamilton's Auditor General reported on February 10, 2026 that the Barton-Tiffany Temporary Shelter project lacked accountability, risk planning and cost oversight, and that structures were delivered that did not meet Ontario standards.",
+  "summary": "Audit of the Barton-Tiffany temporary shelter finds weak cost oversight; 11 recommendations.",
+  "tldr": [
+    "The audit found a lack of accountability, governance and control in carrying out the Barton-Tiffany Temporary Shelter project and inadequate oversight of its costs.",
+    "Shelter structures were delivered that did not meet Ontario regulatory standards and needed costly modifications, the Auditor General said.",
+    "The office made 11 recommendations; the audit is Phase One of a broader Housing Services audit."
+  ],
+  "whyItMatters": "The audit concerns how public money was managed on a City shelter project, and its recommendations are aimed at future projects of a similar kind.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-02-10",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barton-Tiffany temporary shelter audit: what was found",
+  "seoDescription": "Record of the February 2026 Auditor General audit of Hamilton's Barton-Tiffany Temporary Shelter project: weak cost oversight and 11 recommendations.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the audit found",
+      "id": "found"
+    },
+    {
+      "kind": "p",
+      "text": "On February 10, 2026, the City of Hamilton's Office of the Auditor General announced it had completed an audit of the Barton-Tiffany Temporary Shelter, including an investigation and a lessons-learned review."
+    },
+    {
+      "kind": "p",
+      "text": "The office reported a lack of accountability, governance and control mechanisms in the project's execution and an absence of adequate oversight over project costs. It also found a lack of understanding of the risks associated with the project and a failure to have a strategy to mitigate or manage them."
+    },
+    {
+      "kind": "section",
+      "heading": "The issues the report lists",
+      "id": "issues"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Insufficient research of feasible alternatives, and a vendor search that was not done in an organized way.",
+        "No standard City process for identifying and vetting vendors.",
+        "Inadequate project planning and management.",
+        "No strategy to identify and mitigate risks.",
+        "Contract management that was not effective in controlling costs and deliverables.",
+        "Delivery of shelter structures that did not meet Ontario regulatory standards and required costly modifications."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Barton-Tiffany Temporary Shelter audit, from the City's release",
+      "rows": [
+        {
+          "label": "Announced",
+          "value": "February 10, 2026"
+        },
+        {
+          "label": "Report",
+          "value": "AUD26002, Housing Audits: Barton-Tiffany Temporary Shelters Investigation"
+        },
+        {
+          "label": "Recommendations",
+          "value": "11"
+        },
+        {
+          "label": "Origin",
+          "value": "Fraud and Waste Hotline reports about the project; audit launched in 2025"
+        },
+        {
+          "label": "Place in the work plan",
+          "value": "Phase One of the Housing Services Audit, 2023-2026 Auditor General Work Plan"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the Auditor General looked",
+      "id": "origin"
+    },
+    {
+      "kind": "p",
+      "text": "The Auditor General launched the audit in 2025 as a spontaneous lessons-learned value-for-money audit, after the office received a number of Fraud and Waste Hotline reports about the project. It forms Phase One of the broader Housing Services Audit in the office's 2023-2026 work plan."
+    },
+    {
+      "kind": "section",
+      "heading": "The lessons and recommendations",
+      "id": "lessons"
+    },
+    {
+      "kind": "p",
+      "text": "The release says the lessons include the importance of adequate planning and due diligence, rigorous project management, a project team whose experience matches the nature of the work, and consistent use of contract tools. The 11 recommendations are aimed at improving how the City delivers future projects of a similar nature."
+    },
+    {
+      "kind": "p",
+      "text": "The release does not put a dollar figure on the project's cost or on the modifications to the structures, and does not name the vendor or the staff involved. Those details, where public, are in the audit report itself, which HamiltonIQ has not read for this record."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "The release does not set out management's response or a date for reporting back on the recommendations. HamiltonIQ checked the City's news releases on November 9, 2026, and found no later release on the Barton-Tiffany audit or on a second phase of the Housing Services Audit."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Auditor General completes Audit of Temporary Shelters",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/auditor-general-completes-audit-temporary-shelters",
+      "published": "2026-02-10",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-southcote-road-audit",
+    "hamilton-national-housing-day-november-20-2026-city-hall",
+    "hamilton-auditor-general-hr-investigations-audit-76-per-cent-substantiation-rate"
+  ]
+}

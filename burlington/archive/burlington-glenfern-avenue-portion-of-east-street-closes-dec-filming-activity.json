@@ -1,0 +1,78 @@
+{
+  "slug": "burlington-glenfern-avenue-portion-of-east-street-closes-dec-filming-activity",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "Glenfern Avenue and portion of East Street closes Dec. 7 for filming activity",
+  "homeHeadline": "Glenfern Avenue and portion of East Street closes Dec. 7 for filming",
+  "dek": "City of Burlington says Glenfern Avenue and portion of East Street closes on Monday, Dec. 7.",
+  "summary": "City of Burlington says Glenfern Avenue and portion of East Street closes on Monday, Dec. 7.",
+  "tldr": [
+    "Glenfern Avenue and portion of East Street closed Dec. 7."
+  ],
+  "whyItMatters": "Anyone who uses Glenfern Avenue and portion of East Street needs another way around on Monday, Dec. 7.",
+  "publishedAt": "2026-12-06",
+  "publishedTime": "18:20",
+  "eventDate": "2026-12-04",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Glenfern Avenue and portion of East Street closes Dec. 7",
+  "seoDescription": "City of Burlington says Glenfern Avenue and portion of East Street closes on Monday, Dec. 7.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Glenfern Avenue and portion of East Street closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The closure is for filming activity, according to City of Burlington."
+    },
+    {
+      "kind": "p",
+      "text": "Access for emergency vehicles will be maintained at all times."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Glenfern Avenue and portion of East Street"
+        },
+        {
+          "label": "Limits",
+          "value": "Kilbride Street (Glenfern Avenue); Glenfern Avenue (East Street) and East Street (Glenfern Avenue); No. 8 Side Road (East Street)"
+        },
+        {
+          "label": "Starts",
+          "value": "Monday, Dec. 7"
+        },
+        {
+          "label": "Reason",
+          "value": "Filming activity"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Glenfern Avenue and portion of East Street closed Dec. 7",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-closures-and-restrictions/glenfern-avenue-and-portion-of-east-street-closed-dec-7/",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "guelph-police-man-in-90s-knocked-down-groceries-speedvale-avenue-east-vehicle-thefts-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Guelph police seek information after man in his 90s was knocked down on Speedvale Avenue East",
+  "dek": "The man was pushed down outside a grocery store and two bags were taken. Police also report three vehicles stolen over the weekend and an attempted theft near Clair Road East.",
+  "summary": "Police appeal after a Speedvale Avenue East robbery and report vehicle thefts.",
+  "tldr": [
+    "A man in his 90s was pushed to the ground and injured outside a grocery store on Speedvale Avenue East on Tuesday, November 24, police say.",
+    "Three vehicles were reported stolen in separate weekend incidents.",
+    "Police encourage residents to park indoors or in well-lit areas, lock up and block key signals."
+  ],
+  "whyItMatters": "Police are asking for information on the robbery and are urging vehicle owners to take steps against theft.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:29",
+  "eventDate": "2026-11-30",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "seoTitle": "Guelph police: Speedvale robbery appeal, vehicle thefts",
+  "seoDescription": "Guelph police seek information after a man in his 90s was knocked down on Speedvale Avenue East, and report recent vehicle thefts.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Speedvale Avenue East",
+      "id": "robbery"
+    },
+    {
+      "kind": "p",
+      "text": "The Guelph Police Service says it is investigating after a man in his 90s was knocked to the ground and had his groceries stolen. According to its Monday, November 30 release, he had left a grocery store on Speedvale Avenue East on the afternoon of Tuesday, November 24, and was placing groceries into his scooter when he was approached from behind and pushed. Two bags were taken and the man suffered a leg injury. An ambulance was called on Sunday, November 29."
+    },
+    {
+      "kind": "p",
+      "text": "Anyone with information is asked to contact the investigating officer listed in the police release, quoting occurrence number GU26082219, or the service at 519-824-1212."
+    },
+    {
+      "kind": "section",
+      "heading": "Vehicle thefts",
+      "id": "vehicles"
+    },
+    {
+      "kind": "p",
+      "text": "The same release lists three vehicles stolen in separate incidents over the weekend: a pickup taken from in front of a house near Brant Avenue and Muskoka Drive and later recovered in Ancaster, a car taken from a driveway near Carere Crescent and Atto Drive, and a vehicle taken from a driveway near MacAlister Boulevard and Zaduk Place."
+    },
+    {
+      "kind": "p",
+      "text": "In its Wednesday, December 2 release, the service said it was also investigating an attempted theft: at 2:45 a.m. that day a resident near Clair Road East and Dallan Drive woke to a vehicle alarm, a person in the driver seat fled to a waiting vehicle, and officers found a rear window smashed."
+    },
+    {
+      "kind": "section",
+      "heading": "Police advice",
+      "id": "advice"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Park indoors when possible, or in a well-lit area.",
+        "Make sure doors and windows are closed and locked.",
+        "Consider anti-theft devices that stop a vehicle from being started or steered, and devices that block signals from electronic keys.",
+        "Report suspicious activity around unattended vehicles, especially overnight."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Guelph Police Service",
+      "title": "Media Release – November 30, 2026",
+      "url": "https://www.guelphpolice.ca/news/posts/media-release-november-30-2026/",
+      "retrieved": "2026-12-02",
+      "published": "2026-11-30"
+    },
+    {
+      "publisher": "Guelph Police Service",
+      "title": "Media Release – December 2, 2026",
+      "url": "https://www.guelphpolice.ca/news/posts/media-release-december-2-2026/",
+      "retrieved": "2026-12-02",
+      "published": "2026-12-02"
+    }
+  ]
+}

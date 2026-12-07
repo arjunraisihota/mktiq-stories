@@ -1,0 +1,101 @@
+{
+  "slug": "hamilton-lake-ontario-shoreline-flooding-erosion-open-house-van-wagners-november-18",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Lake Ontario shoreline flooding and erosion: drop-in open house at Van Wagners Beach Road on November 18",
+  "dek": "The Hamilton Conservation Authority and its partners want residents' views on nature-based, hybrid and engineered ways to manage flooding and erosion. Hamilton's drop-in session is Wednesday, November 18, 6 to 8:30 p.m., at 180 Van Wagners Beach Road.",
+  "summary": "Shoreline flooding and erosion open house at 180 Van Wagners Beach Rd on November 18.",
+  "tldr": [
+    "Hamilton's open house for the Lake Ontario Coastal Resilience Pilot Project is Wednesday, November 18, 6 to 8:30 p.m., at The Lakeview by Carmen's, 180 Van Wagners Beach Road.",
+    "It is drop-in; RSVPs are appreciated but not required, and there is also an online activity.",
+    "The project covers about 100 km of shoreline from Niagara-on-the-Lake to Oakville, excluding Hamilton Harbour."
+  ],
+  "whyItMatters": "Feedback from this round will be weighed alongside technical studies in recommendations on how the Lake Ontario shoreline, including Hamilton's, is managed against flooding and erosion.",
+  "publishedAt": "2026-11-05",
+  "eventDate": "2026-11-03",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Shoreline flooding open house, Van Wagners Beach Rd, Nov. 18",
+  "seoDescription": "Lake Ontario flooding and erosion options: drop-in open house Wednesday, Nov. 18, 6 to 8:30 p.m., at 180 Van Wagners Beach Rd. RSVP optional.",
+  "keyDates": [
+    {
+      "date": "2026-11-18",
+      "precision": "day",
+      "label": "Lake Ontario Coastal Resilience open house, Hamilton",
+      "detail": "Drop-in, 6 to 8:30 p.m., The Lakeview by Carmen's, 180 Van Wagners Beach Road.",
+      "kind": "meeting",
+      "time": "18:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The Hamilton session",
+      "id": "hamilton-session"
+    },
+    {
+      "kind": "p",
+      "text": "The Hamilton Conservation Authority says Hamilton's open house for the next phase of the Lake Ontario Coastal Resilience Pilot Project is on Wednesday, November 18, from 6 to 8:30 p.m., at The Lakeview by Carmen's, 180 Van Wagners Beach Road. Sessions are drop-in, so people can arrive any time during those hours. The authority says RSVPs are appreciated but not required, and the project's website, lakeontariocoastal.ca, also has an online activity for people who cannot attend."
+    },
+    {
+      "kind": "p",
+      "text": "The project is a partnership of the Hamilton Conservation Authority, Conservation Ontario, the Niagara Peninsula Conservation Authority and Conservation Halton, working with municipalities, Indigenous communities and other partners. It covers about 100 kilometres of Lake Ontario shoreline from Niagara-on-the-Lake to Oakville, excluding Hamilton Harbour, and is funded through Natural Resources Canada's Climate-Resilient Coastal Communities program."
+    },
+    {
+      "kind": "section",
+      "heading": "What is on the table",
+      "id": "options"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Ways to manage shoreline risk, from nature-based solutions to hybrid approaches and engineered structures.",
+        "How those approaches might work in different places along the shore, and their benefits and trade-offs.",
+        "Draft updated mapping of flooding, erosion and dynamic beach hazards for the Niagara and Halton areas, with climate change projections."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The release lists draft hazard mapping for the Niagara and Halton areas only; it does not mention updated mapping for Hamilton's shoreline. Earlier this year residents shared their experiences of the shoreline, the authority says, and this round moves from understanding the problems to exploring possible solutions. Feedback will be considered with technical findings to inform future coastal resilience, management and policy recommendations, with more community engagement planned for 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "The other open houses, from the release",
+      "rows": [
+        {
+          "label": "Tuesday, November 17, 2 to 4:30 p.m.",
+          "value": "Art Gallery of Burlington, 1333 Lakeshore Road, Burlington"
+        },
+        {
+          "label": "Tuesday, November 17, 6 to 8:30 p.m.",
+          "value": "Trafalgar Park Community Centre, 133 Rebecca Street, Oakville"
+        },
+        {
+          "label": "Thursday, November 19, 2 to 4:30 p.m.",
+          "value": "Port Dalhousie Lions' Club, 201 Main Street, St. Catharines"
+        },
+        {
+          "label": "Thursday, November 19, 6 to 8:30 p.m.",
+          "value": "Elizabeth Street Pumphouse, 447 Elizabeth Street, Grimsby"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Conservation Authority",
+      "title": "Lake Ontario Communities invited to explore solutions for a changing shoreline",
+      "url": "https://conservationhamilton.ca/lake-ontario-communities-invited-to-explore-solutions-for-a-changing-shoreline/",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

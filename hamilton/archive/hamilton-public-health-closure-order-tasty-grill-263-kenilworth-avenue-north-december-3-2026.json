@@ -1,0 +1,82 @@
+{
+  "slug": "hamilton-public-health-closure-order-tasty-grill-263-kenilworth-avenue-north-december-3-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-04"
+  },
+  "headline": "Hamilton Public Health lists Dec. 3 closure order for Tasty Grill at 263 Kenilworth Avenue North",
+  "dek": "The City's list of orders for unsafe food handling gives two reasons: pests and refrigeration equipment. The page does not say whether the order is still in effect, and the restaurant may since have been allowed to reopen.",
+  "summary": "Hamilton Public Health lists a December 3 closure order for Tasty Grill on Kenilworth Avenue North.",
+  "tldr": [
+    "The City of Hamilton's list of orders for unsafe food handling shows a closure order for Tasty Grill, 263 Kenilworth Avenue North, dated Thursday, December 3, 2026.",
+    "The reasons listed concern protection against pests and the size of refrigeration equipment for potentially hazardous food.",
+    "The page does not say whether the order has been lifted; an order reflects the day it was issued."
+  ],
+  "whyItMatters": "People who eat on Kenilworth Avenue North can see what the order cited, and anyone with a concern about a Hamilton food premise can report it to Public Health at 905-546-2489.",
+  "publishedAt": "2026-12-04",
+  "publishedTime": "08:22",
+  "eventDate": "2026-12-03",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Tasty Grill Hamilton closure order, Kenilworth Ave N",
+  "seoDescription": "Hamilton Public Health lists a Dec. 3, 2026 closure order for Tasty Grill, 263 Kenilworth Ave N, citing pests and refrigeration. It may since have reopened.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the City's list shows",
+      "id": "order"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health's list of orders for unsafe food handling shows a closure order for Tasty Grill at 263 Kenilworth Avenue North, dated Thursday, December 3, 2026. The list gives two reasons for the order."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Failing to protect against the harbouring and breeding of pests, contrary to section 13(1) of Ontario Regulation 493/17 and section 13 of the Health Protection and Promotion Act.",
+        "Operating a food premise with refrigeration equipment for potentially hazardous food that was not of sufficient size, contrary to section 30(a) of the regulation and section 13 of the Act."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The City's page lists the order and its date. It does not say whether the order is still in effect or when the restaurant may reopen, and the restaurant may since have been allowed to reopen. The page gives no further detail about what inspectors found."
+    },
+    {
+      "kind": "section",
+      "heading": "How closure orders work",
+      "id": "how-orders-work"
+    },
+    {
+      "kind": "p",
+      "text": "The City says public health inspectors routinely visit more than 3,200 food premises in Hamilton and check for safe food handling under Ontario's food premises regulation. Premises that are not following the law at the time of an inspection are either given a specific time to fix the problem or given an order under the Health Protection and Promotion Act, such as a closure, if there is an immediate risk to patrons."
+    },
+    {
+      "kind": "p",
+      "text": "Orders are posted on the City's page for three months from the date they are issued. Results of past inspections for individual premises are published separately in the City's health inspection results, which the City describes as summary reports of conditions on the date of the inspection."
+    },
+    {
+      "kind": "section",
+      "heading": "Reporting a concern",
+      "id": "report"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone who thinks a restaurant or food premise in Hamilton has unsafe food handling practices, or who thinks they have a food-related illness from one, can call Public Health at 905-546-2489."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Convictions & Orders in Hamilton (Public Health, health inspection results)",
+      "url": "https://www.hamilton.ca/people-programs/public-health/health-inspection-results/convictions-orders-hamilton",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

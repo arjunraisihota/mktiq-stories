@@ -1,0 +1,128 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-17"
+  },
+  "slug": "oakville-pa-day-november-27-2026-winter-break-december-21-january-1-town-camps",
+  "headline": "No school in Oakville on Friday, November 27, and winter break runs December 21 to January 1",
+  "dek": "Both Halton school boards have a PA day on November 27 and are off from December 21, 2026 to January 1, 2027. Catholic board students are dismissed 90 minutes early on December 18. The Town runs camps on public board PA days and over the winter holidays.",
+  "summary": "Oakville students have a PA day November 27; winter break is December 21, 2026 to January 1, 2027.",
+  "tldr": [
+    "Friday, November 27, 2026 is a PA day for elementary and secondary students at both the Halton District School Board and the Halton Catholic District School Board.",
+    "Both boards are off from December 21, 2026 to January 1, 2027; the Catholic board lists an early dismissal, 90 minutes early, on Friday, December 18.",
+    "The Town of Oakville says it offers camps during all Halton District School Board P.A. Days and the winter holidays, for children aged 4 to 12."
+  ],
+  "whyItMatters": "Families need care or plans for one Friday in November and two weeks over the holidays, and the Town recommends registering early for its camps.",
+  "publishedAt": "2026-11-17",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville PA day Nov. 27, 2026 and winter break dates",
+  "seoDescription": "Oakville schools: PA day Friday, Nov. 27, 2026 at HDSB and HCDSB; winter break Dec. 21 to Jan. 1, 2027. Town camps run on PA days and over the holidays.",
+  "keyDates": [
+    {
+      "date": "2026-11-27",
+      "precision": "day",
+      "label": "PA day: no classes at Halton public and Catholic schools",
+      "event": "halton-school-pa-day-2026-11-27",
+      "detail": "PA day for elementary and secondary students at both the Halton District School Board and the Halton Catholic District School Board.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "School winter break begins",
+      "event": "halton-school-winter-break-2026",
+      "detail": "Both Halton boards are off from December 21, 2026 to January 1, 2027.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The PA day",
+      "id": "pa-day"
+    },
+    {
+      "kind": "p",
+      "text": "There are no classes for students at either Halton school board on Friday, November 27, 2026. The Halton District School Board lists a PA Day for elementary and secondary students on that date, and notes that PA Days are for staff only. The Halton Catholic District School Board lists the same day as a PA Day, described as elementary reporting and secondary priorities."
+    },
+    {
+      "kind": "section",
+      "heading": "Winter break",
+      "id": "winter-break"
+    },
+    {
+      "kind": "p",
+      "text": "Both boards are then off for two weeks. The public board's calendar gives its Winter Break as December 21, 2026 to January 1, 2027, inclusive. The Catholic board's calendar gives its Christmas Break as December 21, 2026 to January 1, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The Catholic board lists an early dismissal for all students, 90 minutes early, on Friday, December 18, 2026. The public board marks its winter break entry with the asterisk it uses for early dismissal, meaning students are dismissed 90 minutes early, but its calendar page does not name the day; families should confirm with their school."
+    },
+    {
+      "kind": "facts",
+      "caption": "Dates from the two boards' 2026-2027 calendars",
+      "rows": [
+        {
+          "label": "PA day, both boards",
+          "value": "Friday, November 27, 2026"
+        },
+        {
+          "label": "Early dismissal, Catholic board",
+          "value": "Friday, December 18, 2026 (90 minutes early)"
+        },
+        {
+          "label": "Winter break, public board",
+          "value": "December 21, 2026 to January 1, 2027 (inclusive)"
+        },
+        {
+          "label": "Christmas break, Catholic board",
+          "value": "December 21, 2026 to January 1, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Town camps on days off",
+      "id": "camps"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says it offers camp options during all Halton District School Board P.A. Days, as well as during the spring and winter holidays. Its camps are for children aged 4 to 12, including those who need additional support. Unless otherwise noted, camp programming runs daily from 9 a.m. to 4 p.m., with free flexible drop-off between 8 and 9 a.m. and flexible pick-up between 4 and 5 p.m.; extended hours are not available before 8 a.m. or after 5 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The Town's camps page does not list dates, locations or prices for the November 27 or winter break camps; it points readers to its online program listings. It says subsidies and fee assistance are available for Town camps and recommends registering early."
+    },
+    {
+      "kind": "note",
+      "text": "School dates are from the Halton District School Board and Halton Catholic District School Board 2026-2027 calendar pages, and camp details from the Town of Oakville's Camps page, all read on November 17, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton District School Board",
+      "title": "School Year Calendar: 2026-2027 Key Dates",
+      "url": "https://www.hdsb.ca/schools/school-year-calendar/",
+      "retrieved": "2026-11-17"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "School Year Calendar",
+      "url": "https://www.hcdsb.org/schools/school-year-calendar/",
+      "retrieved": "2026-11-17"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Camps (school break camps)",
+      "url": "https://www.oakville.ca/parks-recreation-culture/programs-activities/camps/",
+      "retrieved": "2026-11-17"
+    }
+  ],
+  "relatedStories": [
+    "oakville-kindergarten-2027-registration-open-houses"
+  ]
+}

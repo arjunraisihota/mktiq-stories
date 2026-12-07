@@ -1,0 +1,149 @@
+{
+  "slug": "mississauga-heritage-designation-proposals-seven-properties-november-2026-listed-register-january-2027-deadline",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Seven Mississauga properties were put up for heritage designation, weeks before a Jan. 1 register deadline",
+  "dek": "Addresses on Dundas Street, Mississauga Road, Meadow Wood Road and elsewhere were before the Heritage Advisory Committee on Nov. 24. Its report was listed for General Committee on Dec. 2.",
+  "summary": "Heritage committee weighed designating seven properties; some are listed ones facing a deadline.",
+  "tldr": [
+    "The Heritage Advisory Committee's November 24 agenda carried proposals to designate seven Mississauga properties under the heritage rules.",
+    "Four of the seven show as listed but not designated in the City's heritage layer.",
+    "Provincial guidance says listed properties dating from before 2023 must come off a register if no notice of intention to designate is issued by January 1, 2027."
+  ],
+  "whyItMatters": "For older listed properties, whether the City issues a notice of intention to designate before January 1, 2027, decides whether they stay on the heritage register.",
+  "whatsNext": "The Heritage Advisory Committee's next meeting date on the November 24 agenda is December 8, 2026.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:01",
+  "eventDate": "2026-11-24",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "heritage": [
+      "1234-old-river-road",
+      "4030-dixie-road"
+    ],
+    "heritageRegister": true
+  },
+  "seoTitle": "Mississauga heritage designation: seven properties",
+  "seoDescription": "Seven Mississauga properties, from Dundas Street to Mississauga Road, were proposed for heritage designation ahead of a Jan. 1, 2027 deadline.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "time": "09:30",
+      "precision": "day",
+      "label": "Next Heritage Advisory Committee meeting",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Provincial deadline for notices of intention to designate older listed properties",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The seven proposals",
+      "id": "proposals"
+    },
+    {
+      "kind": "p",
+      "text": "The agenda for Mississauga's Heritage Advisory Committee meeting of Tuesday, November 24, 2026, listed seven proposed heritage designations among its matters to be considered. The committee's recommendation report from that meeting was then listed on the General Committee agenda for Wednesday, December 2."
+    },
+    {
+      "kind": "facts",
+      "caption": "Proposed designations on the November 24 agenda, with the City heritage layer's status where checked",
+      "rows": [
+        {
+          "label": "888 Dundas Street East (Ward 1)",
+          "value": "Proposed designation"
+        },
+        {
+          "label": "6 Helene Street North (Ward 1)",
+          "value": "Proposed designation; shown as listed, not designated"
+        },
+        {
+          "label": "839 Meadow Wood Road (Ward 2)",
+          "value": "Proposed designation; shown as listed, not designated"
+        },
+        {
+          "label": "14 Dundas Street East (Ward 7)",
+          "value": "Proposed designation"
+        },
+        {
+          "label": "1867 Inner Circle Road (Ward 8)",
+          "value": "Proposed designation; an attachment is titled for the Davis Building"
+        },
+        {
+          "label": "3041 Mississauga Road (Ward 8)",
+          "value": "Proposed designation; shown as listed, not designated"
+        },
+        {
+          "label": "2221 Shawanaga Trail (Ward 8)",
+          "value": "Proposed designation; shown as listed, not designated"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The same agenda carried requests to alter two properties the City's layer shows as designated: 1234 Old River Road in Ward 1, and 4030 Dixie Road in Ward 3, where an attachment refers to a Romanian church. A proposed designation of 1725 Mississauga Road was listed for the closed session."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the date matters",
+      "id": "deadline"
+    },
+    {
+      "kind": "p",
+      "text": "Listing a property on a municipal heritage register is a different step from designating it. The City says listed properties have been identified as having cultural heritage value or interest but have not yet been reviewed for designation."
+    },
+    {
+      "kind": "p",
+      "text": "Ontario's guidance on municipal registers says that for properties already listed as of December 31, 2022, the window for review ends January 1, 2027. If council has not issued a notice of intention to designate by then, the property must be removed from the register and cannot be put back as a non-designated property for five years. The agendas do not say when each of the four listed properties above was added."
+    },
+    {
+      "kind": "note",
+      "text": "The published agendas show what was proposed, not how the committee or General Committee voted. Being on an agenda does not mean a property has been designated."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Heritage Advisory Committee revised agenda, November 24, 2026",
+      "url": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=85a9b016-5f08-40d8-b219-1791fbf43e50&Agenda=Merged&lang=English",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "General Committee agenda, December 2, 2026",
+      "url": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=99eb38b3-9636-43c2-9730-d7e933b46378&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Mississauga Heritage Properties layer (City of Mississauga open data)",
+      "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Mississauga_Heritage_Properties/FeatureServer/0",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "What is a heritage property",
+      "url": "https://www.mississauga.ca/services-and-programs/building-and-renovating/heritage-properties/what-is-a-heritage-property/",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Heritage property evaluation: municipal register of heritage properties",
+      "url": "https://www.ontario.ca/document/heritage-property-evaluation/3-municipal-register-heritage-properties",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

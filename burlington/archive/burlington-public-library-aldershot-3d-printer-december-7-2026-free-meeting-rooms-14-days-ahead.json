@@ -1,0 +1,118 @@
+{
+  "slug": "burlington-public-library-aldershot-3d-printer-december-7-2026-free-meeting-rooms-14-days-ahead",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Burlington Public Library adds a 3D printer at Aldershot branch on Monday, December 7",
+  "dek": "Printing costs $1.25 for each 15 minutes of print time on a walk-in basis. The library has also doubled how far ahead free meeting rooms can be booked, to 14 days.",
+  "summary": "Aldershot library gets a walk-in 3D printer December 7; free rooms now book 14 days ahead.",
+  "tldr": [
+    "A 3D printer is available at the library's Aldershot branch starting December 7, joining those at Alton and Central.",
+    "Bring a design file on a USB drive; printing is $1.25 per 15 minutes and a job must finish in under seven hours.",
+    "Since November 23, free meeting rooms can be booked up to 14 days in advance instead of seven."
+  ],
+  "whyItMatters": "Aldershot residents can print a design or plan a free meeting room two weeks out without buying equipment or renting space.",
+  "whatsNext": "The Aldershot printer is available starting Monday, December 7.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:09",
+  "eventDate": "2026-12-01",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "facilities": [
+      "burlington-public-library-aldershot-branch",
+      "burlington-public-library-central-branch"
+    ]
+  },
+  "seoTitle": "Burlington library 3D printer at Aldershot Dec. 7",
+  "seoDescription": "Burlington Public Library's Aldershot branch gets a 3D printer December 7: cost, file types and limits, plus longer free room booking.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "3D printer available at Aldershot Branch",
+      "detail": "Walk-in, first come, first served.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The new printer",
+      "id": "printer"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington Public Library says a 3D printer will be available at its Aldershot branch starting Monday, December 7, expanding a service already offered at the Alton MakerStation and the Central MakerSpace. The printers at all three branches are walk-in only, and because print times vary, jobs are accepted first come, first served. The library asks users to check with staff that the printer is available."
+    },
+    {
+      "kind": "facts",
+      "caption": "3D printing at BPL, from the library's service page",
+      "rows": [
+        {
+          "label": "Cost",
+          "value": "$1.25 per 15 minutes of print time"
+        },
+        {
+          "label": "Bring",
+          "value": "A 3D design file on a USB drive (.STL or .OBJ)"
+        },
+        {
+          "label": "Maximum size",
+          "value": "12 by 10 by 12 inches"
+        },
+        {
+          "label": "Time limit",
+          "value": "The project must print in under seven hours"
+        },
+        {
+          "label": "Filament",
+          "value": "Supplied by BPL; no specific colour requests or outside filament"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Staff help prepare the file, review print settings and give an estimate of time and cost. A signed waiver is needed. If there is not enough time before closing, the USB drive can be left and the job added to a queue."
+    },
+    {
+      "kind": "section",
+      "heading": "Free rooms can be booked earlier",
+      "id": "rooms"
+    },
+    {
+      "kind": "p",
+      "text": "In a separate change that started November 23, the library lets customers book a free meeting room up to 14 days in advance, up from seven. Bookings remain capped at four hours a week and need a library card. The free spaces are at the Central, New Appleby and Tansley Woods branches and range from single-person pods to rooms for up to eight people."
+    },
+    {
+      "kind": "p",
+      "text": "Larger rooms can be rented for a fee up to six months ahead at six branches, the library says, including an event space seating up to 110 people."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Burlington Public Library",
+      "title": "3D Printer Comes to Aldershot Branch",
+      "url": "https://www.bpl.on.ca/news/aldershot-3Dprint",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "3D Printer",
+      "url": "https://www.bpl.on.ca/services/maker/3dprinter",
+      "retrieved": "2026-12-02"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Book Free Meeting Rooms Earlier",
+      "url": "https://www.bpl.on.ca/news/free-space-earlier",
+      "published": "2026-11-18",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

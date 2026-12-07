@@ -1,0 +1,130 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-06"
+  },
+  "slug": "oakville-midtown-mzo-federal-airspace-request-declined",
+  "headline": "Oakville asked Ottawa to cap Midtown tower heights using airport rules. Ottawa said no.",
+  "dek": "A report to Council reveals Mayor Burton asked the federal transport minister to limit Midtown building heights near Pearson flight paths. The minister declined, leaving the 56-storey question to the incoming Council.",
+  "summary": "Ottawa declined Oakville's bid to cap Midtown tower heights through airport rules.",
+  "tldr": [
+    "A September 28 report reveals Mayor Burton asked the federal transport minister for airport-zoning limits on Midtown building heights near Pearson.",
+    "The minister declined in August, saying Transport Canada will not act without a request from the airport authority, which has not come.",
+    "Provincial zoning orders still allow 45-to-56-storey towers; whether to accept a roughly 38-storey deal now falls to the new Council, whose term begins November 15."
+  ],
+  "whyItMatters": "The Town's attempt to use federal airspace rules against the Province's tall-tower orders has effectively failed, narrowing Oakville's options to a provincial deal the next Council must weigh.",
+  "publishedAt": "2026-10-06",
+  "updatedAt": "2026-10-27",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [
+    "midtown-oakville"
+  ],
+  "townWide": false,
+  "relatedStories": [
+    "midtown-oakville-zoning-orders-38-storeys",
+    "south-service-road-east-midtown-recommendation"
+  ],
+  "seoTitle": "Ottawa won't cap Midtown Oakville tower heights",
+  "seoDescription": "A Town report shows Ottawa declined Oakville's request to cap Midtown tower heights via airport zoning, leaving the decision to the next Council.",
+  "keyDates": [
+    {
+      "date": "2026-11-15",
+      "precision": "day",
+      "label": "New Council's term begins; the Midtown decision passes to it",
+      "calendarLabel": "New term of Council begins",
+      "event": "oakville-council-term-2026-begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the report reveals",
+      "id": "what-the-report-reveals"
+    },
+    {
+      "kind": "p",
+      "text": "A report to Council on September 28, prepared by the Office of the Mayor, discloses a federal track in the fight over Midtown's heights. Mayor Rob Burton wrote to the federal Minister of Transport in May asking Ottawa to use an Airport Zoning Regulation to restrict building heights near Toronto Pearson's flight paths over Oakville. In August, the minister declined."
+    },
+    {
+      "kind": "p",
+      "text": "The minister's reply said Transport Canada does not establish or amend Airport Zoning Regulations without a formal request from the relevant airport authority, and that no such request has been received for Oakville. In other words, the federal route to force lower towers is, for now, closed."
+    },
+    {
+      "kind": "section",
+      "heading": "What this means for Midtown",
+      "id": "what-this-means"
+    },
+    {
+      "kind": "p",
+      "text": "The Province's April 9, 2026 Minister's Zoning Orders still permit 11 towers of 45 to 56 storeys at the Oakville GO station sites, with a promise to work toward 38 storeys. The report says the Province is now developing a plan in principle to reach that promise, but no date is set, and there is no appeal of the zoning orders."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Federal request",
+          "value": "Airport Zoning Regulation to cap Midtown heights"
+        },
+        {
+          "label": "Ottawa's answer",
+          "value": "Declined; needs a request from the airport authority"
+        },
+        {
+          "label": "Current MZOs",
+          "value": "11 towers, 45 to 56 storeys (April 9, 2026)"
+        },
+        {
+          "label": "Province's offer",
+          "value": "A plan in principle toward 38 storeys"
+        },
+        {
+          "label": "Who decides",
+          "value": "The new Council, whose term begins November 15, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Because the current Council is in a lame-duck period before the municipal election, the choice to accept the Province's lower-height offer or reject it — and keep the 56-storey orders — falls to the new Council, whose term begins November 15; the Town says it will be sworn in on November 16. The characterizations here are the Mayor's; the federal position is set out in the ministerial letters attached to his report."
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-10-27",
+      "text": "An earlier version listed November 15 as the date the new Council would be sworn in to weigh the Midtown proposal. Under section 6(1) of the Municipal Elections Act, 1996, November 15, 2026 is when the new term begins; the Town says the new Council will be sworn in on Monday, November 16, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Update on Minister's Zoning Orders Discussions, report to Council (September 25, 2026)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=Addendum&lang=English",
+      "published": "2026-09-25",
+      "retrieved": "2026-10-06"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, September 28, 2026 (Item 11.3, received for information)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=PostMinutes&lang=English",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-06"
+    },
+    {
+      "publisher": "Government of Ontario",
+      "title": "Municipal Elections Act, 1996, S.O. 1996, c. 32 (s. 6(1))",
+      "url": "https://www.ontario.ca/laws/statute/96m32",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "The unofficial results are in for the 2026 Municipal Election",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/the-unofficial-results-are-in-for-the-2026-municipal-election/",
+      "published": "2026-10-26",
+      "retrieved": "2026-10-27"
+    }
+  ]
+}

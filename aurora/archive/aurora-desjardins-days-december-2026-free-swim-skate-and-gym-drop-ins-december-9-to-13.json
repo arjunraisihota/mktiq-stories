@@ -1,0 +1,102 @@
+{
+  "slug": "aurora-desjardins-days-december-2026-free-swim-skate-and-gym-drop-ins-december-9-to-13",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Aurora's December Desjardins Days: free swim, skate and gym drop-ins from Dec. 9 to 13",
+  "dek": "Six free drop-in sessions run at the Aurora Recreation Complex and the Aurora Family Leisure Complex. The Town says you simply check in at the Customer Service Desk when you arrive.",
+  "summary": "Aurora's monthly free Desjardins Days drop-ins return December 9 to 13.",
+  "tldr": [
+    "Free drop-ins run Wednesday, December 9 to Sunday, December 13: public skate, youth basketball, lane swim, preschool open gym, family open gym and family volleyball.",
+    "Sessions are at the Aurora Recreation Complex (1400 Wellington Street East) and the Aurora Family Leisure Complex (135 Industrial Parkway North).",
+    "The Town says to check in at the Customer Service Desk on arrival."
+  ],
+  "whyItMatters": "The Town offers these activities free, sponsored by Desjardins, one day per month for each activity, and December's dates are this coming week.",
+  "whatsNext": "The first December session is the free public skate on Wednesday, December 9 at 4 p.m.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:43",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Desjardins Days December 2026: free drop-ins",
+  "seoDescription": "Aurora's December Desjardins Days: free public skate, lane swim, youth basketball, family and preschool gym drop-ins from Dec. 9 to 13, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Desjardins Days free drop-ins begin",
+      "detail": "Public skate 4 p.m. and youth basketball 7 p.m., Aurora Recreation Complex",
+      "kind": "milestone",
+      "time": "16:00"
+    },
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "Last December Desjardins Days session: free family volleyball",
+      "detail": "10:45 a.m. to 12:15 p.m., Aurora Recreation Complex",
+      "kind": "milestone",
+      "time": "10:45"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The December schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "Aurora's Desjardins Days are free drop-in activities sponsored by Desjardins, offered one day per month. The Town's page lists these December sessions."
+    },
+    {
+      "kind": "facts",
+      "caption": "December 2026 free drop-ins, as the Town lists them",
+      "rows": [
+        {
+          "label": "Wednesday, December 9",
+          "value": "Free public skate, 4 p.m. to 5 p.m., Aurora Recreation Complex; free youth basketball, 7 p.m. to 8:30 p.m., Desjardins Gym, Aurora Recreation Complex"
+        },
+        {
+          "label": "Thursday, December 10",
+          "value": "Free lane swim, 8:30 p.m. to 10 p.m., Desjardins Pool, Aurora Family Leisure Complex"
+        },
+        {
+          "label": "Friday, December 11",
+          "value": "Preschool open gym, 10 a.m. to 11:30 a.m., Desjardins Gym, Aurora Recreation Complex"
+        },
+        {
+          "label": "Saturday, December 12",
+          "value": "Free family open gym, 1:30 p.m. to 3 p.m., Aurora Family Leisure Complex"
+        },
+        {
+          "label": "Sunday, December 13",
+          "value": "Free family volleyball, 10:45 a.m. to 12:15 p.m., Desjardins Gym, Aurora Recreation Complex"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says to check in at the Customer Service Desk on arrival at the recreation facility, and to see the seasonal activity schedules for full details on dates, times and locations. The Aurora Recreation Complex is at 1400 Wellington Street East and the Aurora Family Leisure Complex is at 135 Industrial Parkway North."
+    },
+    {
+      "kind": "note",
+      "text": "The page does not give age limits for each activity or say whether space is limited. The Town's holiday schedule for December 19 to January 1 is published separately."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Desjardins Days",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/desjardins-days/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

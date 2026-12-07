@@ -1,0 +1,124 @@
+{
+  "slug": "milton-ward-1-by-election-2025-george-minakakis",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "George Minakakis won Milton's October 2025 Ward 1 by-election with 1,804 votes on 17% turnout",
+  "dek": "Ward 1 voters chose George Minakakis from nine candidates in an Oct. 6, 2025 by-election to fill the seat left by Kristina Tesser Derksen's move to Parliament. Turnout was 17%, or 3,971 of 23,155 eligible voters.",
+  "summary": "George Minakakis won the Oct. 6, 2025 Ward 1 by-election with 1,804 votes; turnout was 17%.",
+  "tldr": [
+    "George Minakakis won the Oct. 6, 2025 Ward 1 by-election with 1,804 of 3,971 votes cast.",
+    "Rick Di Lorenzo was second with 958 and Zainab Raza third with 565, among nine candidates.",
+    "The seat was vacant because Kristina Tesser Derksen was elected MP for Milton East–Halton Hills South."
+  ],
+  "whyItMatters": "The by-election decided who represented Ward 1 for the last year of the 2022–2026 term, and its winner went on to run for and win the mayoralty in October 2026.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2025-10-06",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Milton Ward 1 by-election 2025: official results",
+  "seoDescription": "Official results of Milton's Oct. 6, 2025 Ward 1 by-election: George Minakakis won with 1,804 votes from nine candidates on 17% turnout.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The result",
+      "id": "result"
+    },
+    {
+      "kind": "p",
+      "text": "On October 6, 2025, voters in Milton's Ward 1 elected George Minakakis as their Town councillor for the rest of the 2022–2026 term. The Town Clerk's office certified the official results the next day, October 7. He took 1,804 of the 3,971 ballots cast, about 45%, finishing well ahead of the eight other candidates."
+    },
+    {
+      "kind": "facts",
+      "caption": "Official Ward 1 by-election results, certified Oct. 7, 2025",
+      "rows": [
+        {
+          "label": "George Minakakis",
+          "value": "1,804 votes (elected)"
+        },
+        {
+          "label": "Rick Di Lorenzo",
+          "value": "958 votes"
+        },
+        {
+          "label": "Zainab Raza",
+          "value": "565 votes"
+        },
+        {
+          "label": "Zaheer Ashraf",
+          "value": "364 votes"
+        },
+        {
+          "label": "Adejisola Atiba",
+          "value": "96 votes"
+        },
+        {
+          "label": "Pat O'Reilly",
+          "value": "79 votes"
+        },
+        {
+          "label": "Gourav Suri",
+          "value": "51 votes"
+        },
+        {
+          "label": "Shahbaz Khan",
+          "value": "29 votes"
+        },
+        {
+          "label": "Cecil Young",
+          "value": "25 votes"
+        },
+        {
+          "label": "Turnout",
+          "value": "17%: 3,971 of 23,155 eligible voters"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why there was a by-election",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "The Ward 1 seat on Town Council was declared vacant in 2025 after the sitting councillor, Kristina Tesser Derksen, was elected Member of Parliament for Milton East–Halton Hills South. Advance voting was held on September 19 and 20, 2025 at the Sherwood Community Centre on Main Street West and at the Nassagaweya Tennis Centre and Community Hall on Guelph Line. Any Canadian citizen aged 18 or older who lived in Ward 1, or who owned or rented property there, or whose spouse did, could vote."
+    },
+    {
+      "kind": "p",
+      "text": "The Town also published official poll-by-poll results. The Town said the newly elected councillor would make his declaration of office at an event announced later that week."
+    },
+    {
+      "kind": "section",
+      "heading": "What happened next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Minakakis served as Ward 1 councillor through the remainder of the term, appearing in the 2026 Council minutes as Councillor Minakakis. In the October 26, 2026 municipal election he ran for mayor and won, as reported in MiltonIQ's election results coverage."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Ward 1 by-election: Official results",
+      "url": "https://www.milton.ca/news/posts/ward-1-by-election-official-results/",
+      "published": "2025-10-07",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Ward 1 by-election: Advance voting available Sept. 19 and 20",
+      "url": "https://www.milton.ca/news/posts/ward-1-by-election-advance-voting-available-sept-19-and-20/",
+      "published": "2025-09-11",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "milton-2026-election-results-george-minakakis-mayor",
+    "milton-2026-election-certified-candidates"
+  ]
+}

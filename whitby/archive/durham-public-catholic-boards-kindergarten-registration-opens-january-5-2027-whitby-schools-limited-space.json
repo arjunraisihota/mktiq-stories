@@ -1,0 +1,113 @@
+{
+  "slug": "durham-public-catholic-boards-kindergarten-registration-opens-january-5-2027-whitby-schools-limited-space",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Kindergarten registration for 2027-28 opens Tuesday, January 5 at Durham's public and Catholic boards; three Whitby schools short of space",
+  "dek": "Both the Durham District School Board and the Durham Catholic District School Board say online registration opens January 5, 2027. The Catholic board lists St. Mark the Evangelist, St. Paul and St. Theresa in Whitby as having limited space.",
+  "summary": "Both boards open 2027-28 kindergarten registration on Jan. 5; three Whitby Catholic schools list limited space.",
+  "tldr": [
+    "Online registration for the 2027-28 school year opens on January 5, 2027 at both the Durham District School Board (DDSB) and the Durham Catholic District School Board (DCDSB).",
+    "The DCDSB lists three Whitby schools as having limited space for 2027-28: St. Mark the Evangelist, St. Paul and St. Theresa, so exceptions to school attendance areas may be limited.",
+    "Children must be 4 by December 31 for Junior Kindergarten and 5 for Senior Kindergarten; the DDSB encourages registering before June 1."
+  ],
+  "whyItMatters": "Parents of children turning 4 or 5 in 2027 can mark January 5 as the day registration opens and, for the Catholic board, know before they apply which Whitby schools say space is limited.",
+  "whatsNext": "Online registration for the 2027-28 school year opens on January 5, 2027 at both boards.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "schools",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "records": {
+    "schools": [
+      "st-mark-the-evangelist-catholic-school",
+      "st-paul-catholic-school",
+      "st-theresa-catholic-school"
+    ]
+  },
+  "seoTitle": "Whitby kindergarten registration opens Jan. 5, 2027",
+  "seoDescription": "DDSB and DCDSB online kindergarten registration for 2027-28 opens Jan. 5, 2027. Age rules, how to register and three Whitby Catholic schools with limited space.",
+  "keyDates": [
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "Online kindergarten registration opens (DDSB and DCDSB)",
+      "detail": "For the 2027-28 school year.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "When and who",
+      "id": "when"
+    },
+    {
+      "kind": "p",
+      "text": "The Durham District School Board says online registration for the 2027/2028 school year opens on January 5, 2027, and the Durham Catholic District School Board gives the same date for 2027-2028. Both boards require online registration for all new Kindergarten students."
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Junior Kindergarten",
+          "value": "Turns 4 on or before December 31 of the starting year (for the DCDSB, by December 31, 2027)."
+        },
+        {
+          "label": "Senior Kindergarten",
+          "value": "Turns 5 on or before December 31 of the starting year."
+        }
+      ],
+      "caption": "Age rules as the boards state them"
+    },
+    {
+      "kind": "section",
+      "heading": "Public board (DDSB)",
+      "id": "ddsb"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Children register at their designated home school; the DDSB points families to its school locator tool.",
+        "Registration runs through a parent account (new or existing). The DDSB asks families to finish before June 1 so the school team can get in touch before summer; with schools closed in July and August, later sign-ups hear back in the final week of August.",
+        "Single-track French Immersion schools have no kindergarten. A child starts at the home school, and the DDSB says a move to the nearest single-track French Immersion school can happen in the spring before Grade 1."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Catholic board (DCDSB)",
+      "id": "dcdsb"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Families register online, then the school contacts them about next steps. The school asks for proof of age, proof of religious denomination (a baptismal certificate of the child or a parent or guardian) and health records.",
+        "A family can ask for a school other than its designated home school; the request needs approval from both principals, is approved where space permits and carries no transportation. Questions go to admissions@dcdsb.ca."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For 2027-2028 the DCDSB lists schools it says have limited space. In Whitby they are St. Mark the Evangelist Catholic School, St. Paul Catholic School and St. Theresa Catholic School. The board says approval for exceptions to school attendance areas at those schools may be limited."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham District School Board",
+      "title": "Kindergarten",
+      "url": "https://www.ddsb.ca/families/early-years/kindergarten/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Catholic District School Board",
+      "title": "Register for Kindergarten",
+      "url": "https://www.dcdsb.ca/our-programs-learning/academics/kindergarten/register-for-kindergarten/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

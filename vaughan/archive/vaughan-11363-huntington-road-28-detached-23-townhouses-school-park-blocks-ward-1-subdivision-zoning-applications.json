@@ -1,0 +1,123 @@
+{
+  "slug": "vaughan-11363-huntington-road-28-detached-23-townhouses-school-park-blocks-ward-1-subdivision-zoning-applications",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-04"
+  },
+  "headline": "Vaughan Ward 1: 51 homes with school and park blocks proposed at 11363 Huntington Road",
+  "dek": "The City lists a draft plan of subdivision and a zoning by-law amendment for 28 single detached homes and 23 street townhouses as received Thursday, December 3. Both are marked proposed and in progress.",
+  "summary": "51 homes plus partial school and park blocks proposed at 11363 Huntington Road.",
+  "tldr": [
+    "Applications at 11363 Huntington Road describe a residential subdivision of 28 single detached units and 23 street townhouses, with 17 part lots.",
+    "The plan includes partial school and neighbourhood park blocks, according to the City's record.",
+    "The City lists a subdivision file, 19T-26V009, and a zoning amendment, Z.26.025, both received December 3 and marked proposed and in progress."
+  ],
+  "whyItMatters": "Residents along Huntington Road in Ward 1 can ask the City about a second subdivision proposal on the street while it is still in progress.",
+  "publishedAt": "2026-12-04",
+  "publishedTime": "08:09",
+  "eventDate": "2026-12-03",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "relatedStories": [
+    "vaughan-11023-huntington-road-62-detached-80-townhouses-ward-1-subdivision-zoning-applications"
+  ],
+  "seoTitle": "11363 Huntington Road, Vaughan: 51 homes proposed",
+  "seoDescription": "Vaughan lists subdivision and zoning applications for 28 detached homes and 23 townhouses at 11363 Huntington Road in Ward 1, received Dec. 3.",
+  "status": "proposed",
+  "statusAsOf": "2026-12-04",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The proposal",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "Another low-rise housing proposal has been filed on Huntington Road in Ward 1. The City of Vaughan's active development applications record describes a residential subdivision at 11363 Huntington Road with 51 residential units, made up of 28 single detached units and 23 street townhouses, along with 17 part lots and partial school and neighbourhood park blocks."
+    },
+    {
+      "kind": "facts",
+      "caption": "The two files",
+      "rows": [
+        {
+          "label": "Draft plan of subdivision",
+          "value": "19T-26V009"
+        },
+        {
+          "label": "Zoning by-law amendment",
+          "value": "Z.26.025"
+        },
+        {
+          "label": "Received",
+          "value": "Thursday, December 3, 2026"
+        },
+        {
+          "label": "Ward",
+          "value": "1"
+        },
+        {
+          "label": "Status",
+          "value": "Proposed (in progress)"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The two files are listed as related to each other. Receiving the applications is not an approval: the City's record marks both as proposed and in progress. The record does not say how large the school and park blocks would be or which school board the school block is for."
+    },
+    {
+      "kind": "p",
+      "text": "It is the second subdivision proposal on this stretch of Huntington Road to appear on the City's list in two weeks. Applications for 62 detached homes and 80 townhouses at 11023 Huntington Road were received on November 19. The record does not link the two sites to each other."
+    },
+    {
+      "kind": "section",
+      "heading": "Also filed in Ward 1: Cold Creek Road",
+      "id": "cold-creek-road"
+    },
+    {
+      "kind": "p",
+      "text": "A separate zoning by-law amendment application, file Z.26.041, was received the same day for 11811 and 11825 Cold Creek Road, also in Ward 1. The record says it seeks to permit the two existing single detached dwellings at 11811 Cold Creek Road and to allow five accessory agricultural dwelling units across the two properties: two at 11825 and three at 11811. It is also marked proposed and in progress."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents can do",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone who wants to follow the Huntington Road proposal can quote the two file numbers to the City's development planning staff. The record names a City planner for those files and gives the City's number as 905-832-2281, extension 8213."
+    },
+    {
+      "kind": "note",
+      "text": "The record cited here does not give building heights, lot sizes, road layout, a public meeting date or a construction schedule."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file 19T-26V009 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%2719T-26V009%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description,PlannerName,PlannerPhone&returnGeometry=false&f=html",
+      "retrieved": "2026-12-04",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file Z.26.025 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.025%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description,PlannerName,PlannerPhone&returnGeometry=false&f=html",
+      "retrieved": "2026-12-04",
+      "published": "2026-12-03"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Active Development Applications: file Z.26.041 (City of Vaughan open data)",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%27Z.26.041%27&outFields=FileNum,RcvdDte,AppDesc,ParentStatus,RelApps,MunAddress,Ward,Description,PlannerName,PlannerPhone&returnGeometry=false&f=html",
+      "retrieved": "2026-12-04",
+      "published": "2026-12-03"
+    }
+  ]
+}

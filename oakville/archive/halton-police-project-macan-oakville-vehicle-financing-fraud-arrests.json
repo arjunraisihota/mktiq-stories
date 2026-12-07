@@ -1,0 +1,109 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-12"
+  },
+  "slug": "halton-police-project-macan-oakville-vehicle-financing-fraud-arrests",
+  "headline": "Halton police charge three in 'Project Macan' vehicle-financing fraud that began at an Oakville dealership",
+  "dek": "A Halton police investigation that began after a 2018 Porsche Macan was fraudulently financed from an Oakville dealership has led to three arrests and uncovered a wider ring of vehicle-financing fraud built on stolen identities and forged documents.",
+  "summary": "Three charged after a fraudulent Porsche financing at an Oakville dealership exposed a wider fraud ring.",
+  "tldr": [
+    "Halton police's 'Project Macan' began in May 2026 after a 2018 Porsche Macan was fraudulently financed from an Oakville dealership using a stolen identity.",
+    "Investigators found a wider ring of fraudulent vehicle-financing deals using forged documents, stolen IDs and stolen credit cards; the Porsche was recovered in Milton.",
+    "Three adults were charged and released on undertakings to appear in court in Milton; the allegations have not been proven in court."
+  ],
+  "whyItMatters": "The case shows how a stolen identity can be used to finance a vehicle in someone else's name at a local dealership, leaving residents to untangle debts and credit damage they never took on.",
+  "publishedAt": "2026-11-12",
+  "eventDate": "2026-11-03",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton police charge three in Oakville vehicle fraud",
+  "seoDescription": "Halton police charged three people after a 2018 Porsche was fraudulently financed at an Oakville dealership, exposing a wider vehicle-financing fraud ring.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What police say happened",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton Regional Police Service says its Financial Crimes Unit investigation, named Project Macan, began in May 2026 after a 2018 Porsche Macan was fraudulently financed from an Oakville car dealership using a stolen identity and fraudulent documentation. Police say the Porsche was later recovered in Milton. The release does not name the dealership."
+    },
+    {
+      "kind": "p",
+      "text": "As investigators looked further, police say they identified additional fraudulent vehicle-financing transactions that relied on stolen identities, fraudulent employment and financial information, forged documents and stolen credit card information. Police say they also worked with York Regional Police on a separate case involving the fraudulent financing of a 2019 Mercedes-Benz GLC."
+    },
+    {
+      "kind": "section",
+      "heading": "The searches and arrests",
+      "id": "arrests"
+    },
+    {
+      "kind": "p",
+      "text": "On October 20, 2026, police say the Financial Crimes Unit executed five search warrants in Milton and Toronto and seized phones, laptops and storage devices, fraudulent financial and business records, bank authentication tokens, cash, fraudulent Ontario driver's licences and luxury designer goods. Three adults — two men and one woman — were arrested and charged, and were released on undertakings to appear in court in Milton. OakvilleIQ does not name people who have been charged but not convicted, and the allegations have not been proven in court."
+    },
+    {
+      "kind": "facts",
+      "caption": "The types of charges police laid (Halton Regional Police Service, November 3, 2026)",
+      "rows": [
+        {
+          "label": "Fraud",
+          "value": "Fraud over $5,000, including one count connected to the York Regional Police investigation"
+        },
+        {
+          "label": "Property",
+          "value": "Possession of property obtained by crime over $5,000"
+        },
+        {
+          "label": "Credit cards",
+          "value": "Possession, use or trafficking of a stolen credit card"
+        },
+        {
+          "label": "Identity and documents",
+          "value": "Identity fraud and uttering a forged document"
+        },
+        {
+          "label": "Court orders",
+          "value": "Failure to comply with an undertaking"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What it means for Oakville car buyers",
+      "id": "consumer"
+    },
+    {
+      "kind": "p",
+      "text": "The case is a reminder that identity and financing fraud can target car dealerships, with a vehicle financed in the name of a person whose identity has been stolen. Police ask anyone with information about the investigation to contact the Financial Crimes Unit at 905-825-4777."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 12, 2026, the three people charged had been released on undertakings and were due to appear in court in Milton. None of the allegations has been proven in court, and the investigation remains with the Halton Regional Police Service Financial Crimes Unit."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Regional Police Service",
+      "title": "Vehicle Fraud Investigation Leads to Multiple Arrests",
+      "url": "https://www.haltonpolice.ca/news-releases/posts/vehicle-fraud-investigation-leads-to-multiple-arrests/",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-12"
+    }
+  ],
+  "relatedStories": [
+    "halton-police-downtown-oakville-2025-homicide-suspect-video-appeal",
+    "halton-police-kerr-street-attempted-bicycle-robbery-suspect-appeal-2026"
+  ]
+}

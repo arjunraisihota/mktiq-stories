@@ -1,0 +1,143 @@
+{
+  "slug": "hamilton-winter-2027-recreation-program-registration-december-9-10-11",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-23"
+  },
+  "headline": "Hamilton winter 2027 recreation program registration opens at 8 a.m. on December 9, 10 or 11, depending on the centre",
+  "dek": "Online registration for the City of Hamilton's winter 2027 registered recreation programs starts at 8 a.m. on December 9, 10 or 11 depending on the centre, with the three seniors centres last, on December 11.",
+  "summary": "Winter 2027 City recreation registration opens December 9, 10 or 11 at 8 a.m., by centre.",
+  "tldr": [
+    "Registration for 12 centres and pools opens at 8 a.m. on Wednesday, December 9, including Ancaster Aquatic Centre, Bernie Morelli and Westmount.",
+    "Eight more locations, including Hill Park, Huntington Park and Stoney Creek Recreation Centre, open at 8 a.m. on Thursday, December 10.",
+    "The Ancaster, Flamborough and Sackville seniors centres open on Friday, December 11; older adult programs begin in January 2027, the City says."
+  ],
+  "whyItMatters": "Registration opens on a different day for each group of centres, and the City advises checking your online account before registration day.",
+  "publishedAt": "2026-11-23",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton winter recreation registration: Dec. 9, 10 and 11",
+  "seoDescription": "Winter 2027 City of Hamilton recreation program registration opens at 8 a.m. on December 9, 10 or 11, depending on the centre. The list, and how to prepare.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "time": "08:00",
+      "precision": "day",
+      "label": "Winter registration opens for the first 12 recreation centres and pools",
+      "detail": "Online, from 8 a.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00",
+      "precision": "day",
+      "label": "Winter registration opens for eight more recreation centres and pools",
+      "detail": "Online, from 8 a.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:00",
+      "precision": "day",
+      "label": "Winter registration opens at the Ancaster, Flamborough and Sackville seniors centres",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "When registration opens",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's winter 2027 registered recreation programs open for registration at 8 a.m. on three days, Wednesday, December 9, Thursday, December 10 and Friday, December 11, with each recreation centre and pool assigned to one of those days, according to the City's Registered Programs page. The City says the winter programs were available for review from Monday, November 9, 2026, and its page on older adult programs says those classes are scheduled to begin in January 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "Registration day by location, as the City lists it",
+      "rows": [
+        {
+          "label": "Wednesday, December 9",
+          "value": "Ancaster Aquatic Centre, Ancaster Rotary Centre, Bernie Morelli Recreation Centre, Central Memorial Recreation Centre, Dalewood Recreation Centre, Dundas Community Pool, Dundas Lions Memorial Community Centre, Kanétskare Recreation Centre, Norman Pinky Lewis Recreation Centre, Sir Allan MacNab Recreation Centre, Sir Winston Churchill Recreation Centre, Westmount Recreation Centre"
+        },
+        {
+          "label": "Thursday, December 10",
+          "value": "Dominic Agostino Riverdale Community Centre, HG Brewster Pool, Hill Park Recreation Centre, Huntington Park Recreation Centre, Sir Wilfrid Laurier Recreation Centre, Stoney Creek Recreation Centre, Valley Park Community Centre, Winona Community Centre"
+        },
+        {
+          "label": "Friday, December 11",
+          "value": "Older adult 55+ seniors centres: Ancaster Senior Achievement Centre, Flamborough Senior Centre, Sackville Senior Centre"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The same page says Bennetto Community Centre and Sir Winston Churchill Recreation Centre are closed for upgrade projects from August 4, 2026, to fall 2026. Sir Winston Churchill is still on the December 9 list; the page does not say which of its programs will run or where, so check the program listing before registration day."
+    },
+    {
+      "kind": "section",
+      "heading": "Seniors centres and older adult programs",
+      "id": "older-adults"
+    },
+    {
+      "kind": "p",
+      "text": "Registration for programs at the three seniors centres, Sackville, Flamborough and Ancaster Seniors, starts on December 11, the City says. Its older adult programs page adds that a Senior Centre membership is required for all registered and drop-in programs at the Ancaster Seniors Achievement Centre, Sackville Hill Senior Centre and Flamborough Senior Centre. The City also runs virtual older adult programs on Zoom, which people can join online or by phone."
+    },
+    {
+      "kind": "section",
+      "heading": "How to get ready",
+      "id": "prepare"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Registration is online and needs an email address, according to the City's How to Register page; it accepts Visa, Visa Debit and Mastercard.",
+        "Existing registrants should log in, check their contact information and make sure every family member appears on the account at least one week before online registration opens, the City advises.",
+        "New registrants can create an account ahead of time. If the system warns of a duplicate account, the City says you likely already have one and should email or call 905-546-3747 to update it.",
+        "After registering, the City says to check your junk folder for the confirmation email, or log in and view each person's schedule to confirm the booking."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "A City service notice dated November 17 says some online recreation services may be temporarily slow or unavailable while its technology provider makes scheduled system updates, and suggests trying again later. The notice does not say when the updates end."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Registered Programs",
+      "url": "https://www.hamilton.ca/things-do/recreation/programs/registered-programs",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Older Adult Registered Programs (55+ years)",
+      "url": "https://www.hamilton.ca/things-do/recreation/programs/registered-programs/older-adult-registered-55-years",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "How to Register",
+      "url": "https://www.hamilton.ca/things-do/recreation/customer-service/how-register",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Recreation Centres & Indoor Pools",
+      "url": "https://www.hamilton.ca/things-do/recreation/locations/recreation-centres-indoor-pools",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Online Recreation Services Platform Performance Updates",
+      "url": "https://www.hamilton.ca/alert/online-recreation-services-platform-performance-updates",
+      "published": "2026-11-17",
+      "retrieved": "2026-11-23"
+    }
+  ]
+}

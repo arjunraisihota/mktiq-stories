@@ -1,0 +1,230 @@
+{
+  "slug": "how-heritage-listing-and-designation-work-in-halton-hills",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "Heritage in Halton Hills explained: listing, designation, permits and appeals, step by step",
+  "dek": "What it means when a Halton Hills property is listed, designated under Part IV or sits in a heritage district, who decides, which time limits apply, and where the Town posts notices. Checked October 25, 2026.",
+  "summary": "How listing, designation, heritage permits and appeals work, with the time limits.",
+  "tldr": [
+    "Listing is a warning flag with a 60-day demolition notice; designation under Part IV or Part V is what requires Council's consent to alter or demolish.",
+    "A designation starts with a published notice of intention, a 30-day objection period and, if Council passes a by-law, a 30-day appeal to the Ontario Land Tribunal.",
+    "As of October 25, 2026, the Act requires listed properties that have no notice of intention to leave municipal registers on January 1, 2027, unless a later date is prescribed."
+  ],
+  "whyItMatters": "Whether a house or building is listed, designated or neither decides what its owner must tell the Town before altering or demolishing it, and what a neighbour can object to.",
+  "publishedAt": "2026-10-25",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "neighbourhoods",
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "records": {
+    "heritageDistricts": [
+      "syndicate-housing-heritage-conservation-district"
+    ],
+    "heritageRegister": true
+  },
+  "townWide": true,
+  "seoTitle": "Halton Hills heritage register and designation: how it works",
+  "seoDescription": "How the Halton Hills heritage register, listing, Part IV designation, heritage permits, the Heritage Halton Hills committee and appeals work, with time limits.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Three levels of heritage status",
+      "id": "three-levels"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario's Heritage Act lets a municipality keep a register of properties of cultural heritage value or interest. The Town of Halton Hills says its Heritage Register can include two kinds of property: those designated under Part IV or Part V of the Act, and 'listed' properties. A listed property is one the Town believes may have heritage value but has not designated."
+    },
+    {
+      "kind": "facts",
+      "caption": "What each status means for an owner, from the Ontario Heritage Act and the Town's Heritage Planning page",
+      "rows": [
+        {
+          "label": "Listed (on the register, not designated)",
+          "value": "The owner must give Council at least 60 days' written notice before demolishing or removing a building or structure. No Council consent is needed to alter it, though the Town encourages owners to talk to heritage staff first."
+        },
+        {
+          "label": "Designated under Part IV (an individual property)",
+          "value": "Council's written consent is needed for alterations likely to affect the heritage attributes listed in the designating by-law, and for demolishing or removing the property's heritage attributes or any building or structure on it. The by-law is registered on title."
+        },
+        {
+          "label": "In a heritage conservation district (Part V)",
+          "value": "A heritage permit is needed for changes, apart from minor alterations or those the district plan says do not need one. The district's plan sets the policies and guidelines."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Halton Hills has designated one heritage conservation district, the Syndicate Housing district on Bower Street in Acton, which Council designated in 2005 under By-law 2005-0020. The Town lists ten semi-detached houses in it, at 69 to 89 Bower Street. The Town's Cultural Heritage Master Plan, published on its heritage page, is the long-range strategy for recognizing and conserving the town's heritage."
+    },
+    {
+      "kind": "section",
+      "heading": "How a property gets listed",
+      "id": "listing"
+    },
+    {
+      "kind": "p",
+      "text": "Under section 27 of the Act, Council may add a non-designated property to the register if it believes the property has cultural heritage value or interest and, since January 1, 2023, if it meets at least one of nine criteria set out in Ontario Regulation 9/06. The criteria cover design or physical value (a rare, unique, representative or early example; craftsmanship; technical achievement), historical or associative value (links to a significant theme, person or organization; information about a community; the work of a significant architect or builder) and contextual value (defining an area's character; links to surroundings; being a landmark)."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Council must consult its municipal heritage committee before adding a property to the register or removing it, except where the Act requires the removal. In Halton Hills that committee is Heritage Halton Hills.",
+        "Within 30 days of listing a property, Council must give the owner notice that includes why the Town believes the property has value and a statement of the owner's right to object.",
+        "An owner who objects serves a notice of objection on the Clerk, giving reasons and the relevant facts. Council must consider it, decide whether the property stays on the register, and tell the owner within 90 days after its decision.",
+        "The register must be available to the public on the Town's website. The Town publishes it on its Heritage Planning page."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The Part IV designation process",
+      "id": "designation"
+    },
+    {
+      "kind": "p",
+      "text": "Council designates an individual property by by-law under section 29 of the Act. Since January 1, 2023, a property can be designated only if it meets at least two of the nine criteria in Ontario Regulation 9/06. Council must consult its heritage committee before it gives notice. The steps and time limits below are those in the Act."
+    },
+    {
+      "kind": "stages",
+      "caption": "Part IV designation of a property by Council, section 29 of the Ontario Heritage Act",
+      "steps": [
+        {
+          "label": "Consult the committee",
+          "detail": "Council consults Heritage Halton Hills before it gives notice of its intention to designate.",
+          "state": "done"
+        },
+        {
+          "label": "Notice of intention to designate",
+          "detail": "The Clerk serves the owner and the Ontario Heritage Trust and publishes a notice in a local newspaper. The notice describes the property, explains its cultural heritage value and lists its heritage attributes. The Town also posts these notices on its news page.",
+          "state": "done"
+        },
+        {
+          "label": "30 days to object",
+          "detail": "Anyone who objects serves a notice of objection on the Clerk within 30 days after the notice is published in the newspaper. If one is served, Council has 90 days after those 30 days to decide whether to withdraw the notice.",
+          "state": "now"
+        },
+        {
+          "label": "By-law within 120 days",
+          "detail": "If it has not withdrawn, Council may pass the designating by-law within 120 days after the notice was published. If it does not, the notice is treated as withdrawn.",
+          "state": "next"
+        },
+        {
+          "label": "Notice of the by-law, then 30 days to appeal",
+          "detail": "Anyone who objects to the by-law may appeal to the Ontario Land Tribunal within 30 days after the Town publishes notice of it. With no appeal, the by-law takes effect the next day and is registered on title.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "A notice of intention has an immediate effect: any building or demolition permit for the property that was issued before the owner was served and the notice was published becomes void on the day notice is given, under section 30 of the Act. If the Tribunal hears an appeal, it can dismiss it, repeal or amend the by-law, or direct Council to do so. A designated property receives an aluminum plaque after Council adopts the by-law, according to the Town."
+    },
+    {
+      "kind": "p",
+      "text": "A designation can begin in more than one way. The Town's committee page says Heritage Halton Hills evaluates and rates potential heritage properties on criteria drawn from the Act, usually at a homeowner's request, and sometimes approaches the owner of a suitable property. After a committee member contacts the owner and the property is evaluated, the committee decides whether to recommend designation to Council."
+    },
+    {
+      "kind": "section",
+      "heading": "Altering or demolishing a designated property",
+      "id": "permits"
+    },
+    {
+      "kind": "p",
+      "text": "An owner of a Part IV property who wants to alter it in a way likely to affect its heritage attributes must apply to Council and receive written consent. The Town calls this a Heritage Permit. The owner may have to submit an impact assessment and supporting information, and the Town says pre-consultation with its heritage planning staff is free. The Town says Heritage Halton Hills reviews permit applications with staff at monthly meetings."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Council has 90 days after it tells the applicant the application is complete to consent, consent with conditions or refuse, or longer if the owner agrees. If it does not notify the owner in time, it is deemed to have consented.",
+        "An owner whose application is refused, or approved with conditions, may appeal to the Ontario Land Tribunal within 30 days of receiving notice of the decision.",
+        "Demolition or removal of a designated building or structure follows the same application and 90-day decision timeline under section 34, and Council must publish its decision in a newspaper."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is changing: the January 1, 2027 register deadline",
+      "id": "deadline"
+    },
+    {
+      "kind": "p",
+      "text": "As of October 25, 2026, section 27 (16) of the Act says a council must remove a property from its register if the property was listed as of December 31, 2022 and the council has not given a notice of intention to designate it by January 1, 2027, or by a later date if one is prescribed. Once removed, a property cannot be listed again for five years. Listed properties are also removed if Council gives a notice of intention and then withdraws it, or does not pass the by-law in time. For a property listed on or after January 1, 2023, Council must give notice of intention within two years or remove it."
+    },
+    {
+      "kind": "p",
+      "text": "Town staff's estimate of how many Halton Hills listings this affects, and the properties for which notices of intention were issued in 2026, are reported in a separate story on the register. Town staff have said they will keep former listings on an unofficial inventory, which is not the register and does not carry the 60-day demolition notice."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to check for current notices and meetings",
+      "id": "where-to-check"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Notices of intention to designate and notices about designation by-laws appear on the Town's news page, haltonhills.ca/town-hall/news, as well as in a local newspaper.",
+        "The register itself, with each property's heritage value statement, is on the Town's Heritage Planning page, haltonhills.ca/heritage.",
+        "Heritage Halton Hills meets as a Town committee. Its agendas and minutes are posted on the Municipal Calendar at calendar.haltonhills.ca/meetings, under the committee's name.",
+        "The Town's Heritage Property Incentives page covers the heritage signage program and the annual Heritage Conservation Award. Nominations for the award close each December 31."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "This is a plain-language summary of the Act as it read on October 25, 2026, not legal advice. The Act is amended often, and the Town's heritage planning staff can say how a rule applies to a given property."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Heritage Act, R.S.O. 1990, c. O.18",
+      "url": "https://www.ontario.ca/laws/statute/90o18",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "O. Reg. 9/06: Criteria for determining cultural heritage value or interest",
+      "url": "https://www.ontario.ca/laws/regulation/060009",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Heritage Planning",
+      "url": "https://www.haltonhills.ca/heritage",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Heritage Halton Hills Committee",
+      "url": "https://www.haltonhills.ca/town-hall/council/boards-and-committees/heritage-committee",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Heritage Property Incentives",
+      "url": "https://www.haltonhills.ca/heritage-property-incentives",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Municipal Calendar: meetings",
+      "url": "https://calendar.haltonhills.ca/meetings",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "NOTICE OF INTENTION TO DESIGNATE: 9 Wilbur Street North (an example of a notice)",
+      "url": "https://www.haltonhills.ca/town-hall/news/notice-of-intention-to-designate-9-wilbur-street-north",
+      "published": "2026-08-14",
+      "retrieved": "2026-10-25"
+    }
+  ],
+  "relatedStories": [
+    "halton-hills-heritage-register-january-2027",
+    "acton-downtown-go-station-area-secondary-plan"
+  ]
+}

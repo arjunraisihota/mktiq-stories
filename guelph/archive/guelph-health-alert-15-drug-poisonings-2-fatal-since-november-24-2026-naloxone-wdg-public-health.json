@@ -1,0 +1,72 @@
+{
+  "slug": "guelph-health-alert-15-drug-poisonings-2-fatal-since-november-24-2026-naloxone-wdg-public-health",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-01"
+  },
+  "headline": "Guelph health alert: at least 15 drug poisonings, 2 of them fatal, since Tuesday, November 24",
+  "dek": "Wellington-Dufferin-Guelph Public Health says the unregulated supply is unpredictable and that up to four doses of naloxone have been needed. Naloxone is free at the Guelph Community Health Centre, public health, pharmacies and the downtown library.",
+  "summary": "Public health reports at least 15 drug poisonings in Guelph, 2 fatal, since November 24.",
+  "tldr": [
+    "Wellington-Dufferin-Guelph Public Health issued a health alert on Tuesday, December 1, 2026: at least 15 drug poisonings in Guelph, including 2 fatalities, since Tuesday, November 24.",
+    "The alert says the supply may contain medetomidine, a veterinary tranquilizer, that opioids are suspected in the methamphetamine supply, and that up to four doses of naloxone have been required.",
+    "Call 911 and give naloxone if a drug poisoning is suspected; naloxone is free at the Guelph Community Health Centre, WDG Public Health, local pharmacies and the downtown library."
+  ],
+  "whyItMatters": "The alert tells people who use drugs, and the people around them, that one dose of naloxone may not be enough and where in Guelph to get free naloxone and drug testing strips.",
+  "publishedAt": "2026-12-01",
+  "publishedTime": "20:51",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph drug poisoning alert: 15 cases, 2 fatal since Nov. 24",
+  "seoDescription": "WDG Public Health reports at least 15 drug poisonings in Guelph, 2 fatal, since November 24, 2026. Where to get free naloxone and drug testing strips.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the alert says",
+      "id": "alert"
+    },
+    {
+      "kind": "p",
+      "text": "Wellington-Dufferin-Guelph (WDG) Public Health issued a health alert on Tuesday, December 1, 2026, reporting at least 15 drug poisonings in Guelph, including 2 fatalities, since Tuesday, November 24. The agency urges people who use drugs to take extra precautions because the unregulated drug supply is unpredictable."
+    },
+    {
+      "kind": "p",
+      "text": "According to the alert, the supply likely contains other substances, which may include medetomidine, a veterinary tranquilizer. Opioids are suspected to be present in the methamphetamine supply, which the alert says increases the risk for people who use stimulants. More than one dose of naloxone may be necessary: the alert says reports indicate that up to four doses have been required."
+    },
+    {
+      "kind": "section",
+      "heading": "What to do",
+      "id": "what-to-do"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone who suspects that someone is experiencing a drug poisoning should call 911 immediately and give naloxone, the alert says. It notes that the Good Samaritan Drug Overdose Act protects those at the scene of a drug poisoning from simple possession charges when 911 is called."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Carry naloxone. The alert says it is available and free at the Guelph Community Health Centre at 176 Wyndham St., at WDG Public Health, at local pharmacies and at the downtown library.",
+        "Avoid using substances alone. The National Overdose Response Services line, 1-888-688-NORS (6677), offers non-judgemental phone monitoring and overdose prevention support; the alert says to call before using.",
+        "Test before using. Drug testing strips are available from Wyndham House, the RAAM Van and Sanguen; for updated information on where to get strips, call 226-343-4407.",
+        "Start low and go slow: use only a small amount of any new or unfamiliar substance.",
+        "For substance use and mental health supports, the alert points people to Here 24/7."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The alert notes that the Consumption and Treatment Service at the Guelph Community Health Centre is now closed, and says strategies and supports are still available. It does not say where in Guelph the drug poisonings happened, and it gives no details about the people affected."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Wellington-Dufferin-Guelph Public Health",
+      "title": "Health Alert: At least 15 Drug Poisonings, Including 2 Fatalities, in Guelph Since Tuesday, November 24th",
+      "url": "https://wdgpublichealth.ca/news/health-alert-least-15-drug-poisonings-including-2-fatalities-guelph-tuesday-november-24th",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

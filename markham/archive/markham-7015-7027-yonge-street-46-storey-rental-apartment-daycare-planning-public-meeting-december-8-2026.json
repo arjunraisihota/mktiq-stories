@@ -1,0 +1,123 @@
+{
+  "slug": "markham-7015-7027-yonge-street-46-storey-rental-apartment-daycare-planning-public-meeting-december-8-2026",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Markham holds a public meeting Dec. 8 on a 46-storey rental tower with a daycare at 7015 and 7027 Yonge",
+  "dek": "The 7 p.m. planning public meeting covers official plan and zoning amendment applications by Times 7015 LP in Ward 1.",
+  "summary": "Public meeting Dec. 8 on a 46-storey rental apartment at 7015 and 7027 Yonge Street.",
+  "tldr": [
+    "Markham's Planning Public Meeting is Tuesday, December 8, 2026, from 7 to 9 p.m., live streamed.",
+    "The only report is on Times 7015 LP's applications for a 46-storey purpose-built rental apartment with a daycare.",
+    "The site is 7015 and 7027 Yonge Street in Ward 1."
+  ],
+  "whyItMatters": "A statutory public meeting is where residents can speak to council on a proposal before any decision on the applications.",
+  "whatsNext": "The public meeting is December 8 at 7 p.m.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-12-03",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [
+    "thornhill-south"
+  ],
+  "townWide": false,
+  "place": {
+    "focal": [
+      {
+        "lat": 43.7987,
+        "lon": -79.419693,
+        "label": "7015 Yonge Street"
+      },
+      {
+        "lat": 43.798986,
+        "lon": -79.419798,
+        "label": "7027 Yonge Street"
+      }
+    ]
+  },
+  "records": {
+    "development": [
+      "7015-yonge-st"
+    ]
+  },
+  "seoTitle": "Markham public meeting Dec. 8: 46-storey rental, Yonge",
+  "seoDescription": "Markham's Dec. 8 planning public meeting covers a 46-storey rental apartment with a daycare at 7015 and 7027 Yonge Street.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Planning Public Meeting (meeting 14)",
+      "kind": "meeting",
+      "detail": "Live streamed, 7 to 9 p.m.",
+      "time": "19:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The meeting",
+      "id": "meeting"
+    },
+    {
+      "kind": "facts",
+      "caption": "Planning Public Meeting, meeting number 14",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Tuesday, December 8, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "7 p.m. to 9 p.m."
+        },
+        {
+          "label": "Format",
+          "value": "Live streamed"
+        },
+        {
+          "label": "Attendance",
+          "value": "All Members of Council"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The proposal",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "The agenda's single report item is a public meeting information report on an application for official plan and zoning by-law amendments to permit a 46-storey purpose-built rental apartment with a daycare at 7015 and 7027 Yonge Street (Ward 1), by Times 7015 LP. The report is attached to the agenda; the contact listed is D. Brutto at ext. 2468."
+    },
+    {
+      "kind": "p",
+      "text": "The agenda text does not give a unit count, height in metres or parking figures. Those details are in the attached report, which this story does not summarize."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "part"
+    },
+    {
+      "kind": "p",
+      "text": "Markham's planning notices page says the public can make a deputation through a Request to Speak form, by emailing the Clerk's Department at ClerksPublic@markham.ca or by phoning 905-479-7760 before a meeting. Written comments go to notifications@markham.ca. That page's example notice asks for comments by 5 p.m. the day before; check the notice for this meeting for its own wording."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Planning Public Meeting Agenda, December 8, 2026",
+      "url": "https://pub-markham.escribemeetings.com/Meeting.aspx?Id=ee31036c-972c-4cc6-bae1-665df0b0222a&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Zoning By-law and Official Plan Amendment Notices",
+      "url": "https://www.markham.ca/economic-development-business/planning-development-services/planning-and-development-applications/zoning-law-and-official-plan-amendment-notices",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

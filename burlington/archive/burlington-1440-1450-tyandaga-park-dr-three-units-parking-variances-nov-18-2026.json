@@ -1,0 +1,113 @@
+{
+  "slug": "burlington-1440-1450-tyandaga-park-dr-three-units-parking-variances-nov-18-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-05"
+  },
+  "headline": "Two Tyandaga Park Drive apartment buildings seek three more units and less visitor parking at a November 18 hearing",
+  "dek": "An application before Burlington's Committee of Adjustment would turn storage space at 1440 and 1450 Tyandaga Park Dr. into three one-bedroom apartments and cut visitor parking to 21 spaces from the 45 the zoning requires.",
+  "summary": "Committee of Adjustment hears a plan for three new units and fewer parking spaces at 1440–1450 Tyandaga Park Dr.",
+  "tldr": [
+    "The application would convert storage space in two existing buildings at 1440 and 1450 Tyandaga Park Dr. into three one-bedroom units, taking them from 175 to 178 units.",
+    "It needs variances for 21 visitor parking spaces instead of 45, three accessible spaces instead of seven, and one maintenance-vehicle space instead of three.",
+    "The Committee of Adjustment hears it on Wednesday, November 18; written comments and requests to speak are due by noon the day before."
+  ],
+  "whyItMatters": "The committee's decision sets how much visitor and accessible parking the two buildings must provide as they add three homes.",
+  "publishedAt": "2026-11-05",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "relatedStories": [
+    "burlington-committee-of-adjustment-minor-variances-and-severances",
+    "burlington-development-applications-how-they-work-and-how-to-comment"
+  ],
+  "seoTitle": "1440–1450 Tyandaga Park Dr.: three units, parking variances",
+  "seoDescription": "Burlington's Committee of Adjustment hears a bid on Nov. 18, 2026 to add three units at 1440–1450 Tyandaga Park Dr. and cut visitor parking to 21 spaces.",
+  "keyDates": [
+    {
+      "date": "2026-11-17",
+      "time": "12:00",
+      "precision": "day",
+      "label": "Deadline for comments and delegation requests on 1440–1450 Tyandaga Park Dr. (A-065-2025)",
+      "detail": "Email committeeofadjustment@burlington.ca or call 905-335-7629.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-18",
+      "time": "13:00",
+      "precision": "day",
+      "label": "Committee of Adjustment Meeting #21",
+      "detail": "Council Chambers, City Hall, second floor; 1440 and 1450 Tyandaga Park Dr. is regular item 8.1.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The application",
+      "id": "the-application"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington's Committee of Adjustment will consider an application for 1440 and 1450 Tyandaga Park Dr. (file A-065-2025) at its meeting on Wednesday, November 18, 2026, according to the City's published agenda. The proposal would convert existing storage spaces in the two existing residential buildings into three new one-bedroom apartments. The buildings now hold 175 units and would hold 178."
+    },
+    {
+      "kind": "facts",
+      "caption": "Variances requested for 1440 and 1450 Tyandaga Park Dr. (Committee of Adjustment agenda, November 18, 2026)",
+      "rows": [
+        {
+          "label": "Visitor parking",
+          "value": "0.115 spaces per unit (21 spaces) instead of the required 0.25 per unit (45 spaces)"
+        },
+        {
+          "label": "Accessible parking",
+          "value": "3 designated accessible spaces instead of the required 7"
+        },
+        {
+          "label": "Maintenance vehicles",
+          "value": "1 space instead of the required 3"
+        },
+        {
+          "label": "Units",
+          "value": "175 now; 178 with the three new one-bedroom apartments"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The application is on the meeting's regular agenda as item 8.1, not the consent agenda. The agenda says consent items are routine, need no discussion, have staff support, have drawn no objections and are accepted by members as meeting the four tests of the Planning Act, and that all other applications go on the regular agenda. It does not say which of those conditions applies here."
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment or speak",
+      "id": "comment"
+    },
+    {
+      "kind": "p",
+      "text": "The City says written comments must reach the committee by noon the day before the hearing, by email to committeeofadjustment@burlington.ca with the subject line \"Comments_Your Name_Application Number_Property Address\", by mail, or in the drop box at City Hall's Locust Street entrance, and must include the writer's name and address, the application number and the property address. Anyone who wants to speak can register as a delegation by email or at 905-335-7629, also by noon the day before."
+    },
+    {
+      "kind": "note",
+      "text": "Also on the November 18 agenda, as a consent item: 264 Camelot Dr. (A-053-2026), a new one-storey detached house needing minor variances for lot coverage, both side yards and driveway width. The meeting runs from 1 to 8 p.m. in Council Chambers at City Hall."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Committee of Adjustment - November 18, 2026 (agenda, Meeting #21)",
+      "url": "https://burlingtonpublishing.escribemeetings.com/Meeting.aspx?Id=355d2421-c719-4b1d-b94a-64a025da80c4&Agenda=Agenda&lang=English",
+      "retrieved": "2026-11-05"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Committee of Adjustment",
+      "url": "https://www.burlington.ca/en/planning-and-development/committee-of-adjustment.aspx",
+      "retrieved": "2026-11-05"
+    }
+  ]
+}

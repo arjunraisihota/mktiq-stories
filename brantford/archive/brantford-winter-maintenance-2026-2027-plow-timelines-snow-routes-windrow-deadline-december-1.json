@@ -1,0 +1,107 @@
+{
+  "slug": "brantford-winter-maintenance-2026-2027-plow-timelines-snow-routes-windrow-deadline-december-1",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Brantford's plows start at 5 cm on main roads and 8 cm on residential streets; windrow sign-up closes December 1",
+  "dek": "Brantford's plows start on main roads at 5 cm and typically finish within six hours of a storm ending; residential streets start at 8 cm and finish within about 16 hours. Windrow clearing applications close December 1.",
+  "summary": "Brantford's winter plow timelines, snow-route parking rules and the December 1 windrow deadline.",
+  "tldr": [
+    "Red routes (arterials) are plowed from 5 cm and typically finished within six hours after a storm ends; blue routes from 8 cm within 12 hours; green (residential) routes from 8 cm within about 16 hours.",
+    "Parking is prohibited on designated snow routes during winter events; vehicles may be ticketed and towed.",
+    "Applications for the free 2026/2027 Snow Windrow Removal Program must be in before December 1, 2026."
+  ],
+  "whyItMatters": "Residents who rely on windrow clearing must apply before December 1, and late applications are not added.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-03",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford snow plowing 2026-27: routes, timelines, windrows",
+  "seoDescription": "How Brantford plows snow in 2026-27: red, blue and green route thresholds and timelines, snow-route parking and the December 1 windrow deadline.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Deadline to apply or renew for the Snow Windrow Removal Program",
+      "detail": "Apply online or call 519-759-4150",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "How the City plows",
+      "id": "plowing"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford's plows and salt trucks have been serviced and are ready, the City said in a November 3 notice. Ahead of a storm, staff monitor conditions and apply anti-icing materials to high-priority routes. During a winter event, the City clears and treats its nearly 1,400 lane kilometres of road in priority order through its red, blue and green route system."
+    },
+    {
+      "kind": "facts",
+      "caption": "Plowing thresholds and typical completion times, as the City states them",
+      "rows": [
+        {
+          "label": "Red routes (arterial roads)",
+          "value": "Plowing begins at 5 cm; typically completed within six hours after a storm ends"
+        },
+        {
+          "label": "Blue routes (collector roads)",
+          "value": "Plowing begins at 8 cm; typically completed within 12 hours"
+        },
+        {
+          "label": "Green routes (residential roads)",
+          "value": "Plowing begins at 8 cm; generally completed within 16 hours"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Once a storm ends, crews move on to snow removal in the Downtown Business Improvement Area and clearing sidewalks in front of City properties, municipal parking lots, signalized intersections, pedestrian crossings and bike lanes, and clean-up on major routes, bridges and underpasses. Once the snow stops falling, the City also starts a 24-hour clock during which individual snow-clearing service requests are paused; after a snow-free 24 hours, staff respond to them in priority order."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents must do",
+      "id": "residents"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Park off-street whenever possible. Parking is prohibited on designated snow routes during winter events, and vehicles parked there may be ticketed and towed at the owner's expense.",
+        "Clear snow and ice from the sidewalk next to your property within 24 hours after a winter event ends.",
+        "Look up which route your street is on with the City's Find My Snow Route tool, and subscribe to Winter Control email updates at Brantford.ca/Subscribe."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Windrow help: apply by December 1",
+      "id": "windrow"
+    },
+    {
+      "kind": "p",
+      "text": "Residents 65 or older, or with a disability or medical condition that prevents them from clearing the ridge of snow a plow leaves at the end of the driveway, can apply for the City's Snow Windrow Removal Program. The City clears one car width once road plowing is done and aims to clear all windrows within 40 hours of a winter event. Applications and renewals for 2026/2027 opened October 1 and must be submitted before December 1, 2026; the City says applications received after December 1 will not be added. Apply online or call Customer Service at 519-759-4150 for help."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "City of Brantford crews ready for winter weather",
+      "url": "https://www.brantford.ca/news/posts/city-of-brantford-crews-ready-for-winter-weather/",
+      "published": "2026-11-03",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Snow Windrow Removal",
+      "url": "https://www.brantford.ca/transportation/winter-maintenance/snow-windrow-removal/",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "burlington-celeros-clyde-union-darlington-smr-pump-contract-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-09"
+  },
+  "headline": "A Burlington pump maker wins a contract for Ontario's first small modular reactor at Darlington",
+  "dek": "Clyde Union Canada, part of Celeros Flow Technology, will supply a pump and pump motor for the Darlington New Nuclear Project under a $300,000 contract, the Province says, with the pump to be built at the company's nuclear facility in Burlington.",
+  "summary": "Burlington's Clyde Union Canada lands a $300,000 pump contract for the Darlington SMR project.",
+  "tldr": [
+    "Clyde Union Canada (Celeros Flow Technology), which the Province lists as based in Burlington, has a $300,000 contract to supply a pump and pump motor for the Darlington New Nuclear Project.",
+    "The company says the control rod drive pump will be made at its ASME-accredited nuclear facility in Burlington; the Province says the contract creates 15 new jobs.",
+    "It is one of 14 contracts to Greater Toronto and Hamilton Area companies announced by the Ministry of Energy and Mines on November 6."
+  ],
+  "whyItMatters": "It puts a Burlington manufacturer in the supply chain for the first of four small modular reactors Ontario Power Generation is building at Darlington, with the Province crediting the work with 15 new jobs.",
+  "publishedAt": "2026-11-09",
+  "eventDate": "2026-11-06",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Burlington pump maker wins Darlington SMR contract",
+  "seoDescription": "Clyde Union Canada (Celeros Flow Technology) in Burlington will supply a pump and motor for Ontario's Darlington small modular reactor under a $300,000 contract.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The contract",
+      "id": "contract"
+    },
+    {
+      "kind": "p",
+      "text": "A Burlington manufacturer is among the Ontario companies supplying parts for the small modular reactor Ontario Power Generation is building at its Darlington site. In a November 6 backgrounder, the Ministry of Energy and Mines lists Clyde Union Canada, part of Celeros Flow Technology and described as based in Burlington, as holding a $300,000 contract to supply a pump and pump motor for the Darlington New Nuclear Project."
+    },
+    {
+      "kind": "p",
+      "text": "In a statement included in the Province's release, Celeros Flow Technology's chief executive, Jose Larios, said the company will supply the reactor's control rod drive pump from its specialized nuclear pump range, and that the pump will be manufactured at the company's ASME-accredited nuclear facility in Burlington, one of four such facilities it operates around the world. The Province says the contract will create 15 new jobs in the region."
+    },
+    {
+      "kind": "facts",
+      "caption": "The Burlington contract, from the Province's November 6, 2026 release and backgrounder",
+      "rows": [
+        {
+          "label": "Company",
+          "value": "Clyde Union Canada (Celeros Flow Technology), listed as based in Burlington"
+        },
+        {
+          "label": "Supplying",
+          "value": "A pump and pump motor; the company describes it as the control rod drive pump"
+        },
+        {
+          "label": "Contract value",
+          "value": "$300,000"
+        },
+        {
+          "label": "Jobs",
+          "value": "15 new jobs in the region, according to the Province"
+        },
+        {
+          "label": "Where it is made",
+          "value": "The company's ASME-accredited nuclear facility in Burlington, according to the company"
+        },
+        {
+          "label": "Project",
+          "value": "Darlington New Nuclear Project (Ontario Power Generation), the first of four planned small modular reactors"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The wider announcement",
+      "id": "wider"
+    },
+    {
+      "kind": "p",
+      "text": "The Province announced 14 contracts to companies across the Greater Toronto and Hamilton Area, which it says will add more than $110 million to Ontario's GDP. The largest went to St. Marys Cement, at $50.2 million for concrete and an on-site batch plant. Two Oakville firms were also named: Promation, with a $3.9 million contract for a control rod drive platform, and Hooper Welding, with $1.7 million to supply steel for structural modules. Hamilton's ASI Marine has a $9.2 million contract to assist with tunnel-boring operations."
+    },
+    {
+      "kind": "p",
+      "text": "According to the Province, the four reactors planned at Darlington will together produce 1,200 megawatts of electricity, and the government has worked with Ontario Power Generation so that 80 per cent of project spending goes to Ontario companies. The release frames the contracts as part of its response to U.S. tariffs, saying the project opens new markets for sectors such as steel and concrete."
+    },
+    {
+      "kind": "note",
+      "text": "From the Ontario Ministry of Energy and Mines news release and backgrounder of November 6, 2026. Neither gives the Burlington facility's address, a delivery date for the pump or a timeline for the jobs."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Awards Contracts to GTHA Manufacturers to Build G7's First Small Modular Reactor (backgrounder)",
+      "url": "https://news.ontario.ca/en/backgrounder/1008247/ontario-awards-contracts-to-gtha-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Awards Contracts to GTHA Manufacturers to Build G7's First Small Modular Reactor (news release)",
+      "url": "https://news.ontario.ca/en/release/1008248/ontario-awards-contracts-to-gtha-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    }
+  ]
+}

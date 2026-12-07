@@ -1,0 +1,211 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-09-05"
+  },
+  "slug": "oakville-elementary-school-groundbreaking",
+  "headline": "A $43 million elementary school is going up at 3490 Preserve Drive in north Oakville",
+  "dek": "Oakville #5 PS will hold 926 students and 88 licensed childcare spaces when it opens in fall 2028. It is one of six new schools the Province has approved for Oakville North-Burlington.",
+  "summary": "926 student places and 88 childcare spaces at 3490 Preserve Drive, opening fall 2028.",
+  "tldr": [
+    "A roughly $43-million elementary school, Oakville #5 PS, is being built at 3490 Preserve Drive in north Oakville.",
+    "It will hold 926 students and 88 licensed childcare spaces in a three-storey building when it opens in fall 2028.",
+    "The groundbreaking was September 10, 2026."
+  ],
+  "whyItMatters": "It adds much-needed elementary and childcare capacity in a growing part of north Oakville.",
+  "publishedAt": "2026-09-05",
+  "updatedAt": "2026-09-23",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "lat": 43.486409,
+    "lon": -79.747199,
+    "label": "3490 Preserve Drive"
+  },
+  "topic": "schools",
+  "trackerItems": [
+    "oakville-5-ps"
+  ],
+  "alsoIn": [
+    "development"
+  ],
+  "neighbourhoods": [
+    "glenorchy"
+  ],
+  "developments": [
+    "settler-road-west-and-preserve-drive"
+  ],
+  "seoTitle": "3490 Preserve Drive: new Oakville school opens fall 2028",
+  "seoDescription": "Oakville #5 PS at 3490 Preserve Drive will hold 926 students and 88 childcare spaces when it opens in fall 2028. The $43M build, explained.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton District School Board scheduled an official groundbreaking ceremony for a new Oakville elementary school on Thursday 10 September 2026 at 1 p.m. The school is currently referred to as Oakville #5 PS, and the ceremony takes place at the site itself, 3490 Preserve Drive in north Oakville. The Town lists the same project on its Ward 7 site plan applications as North Oakville No. 5 Public School, at the corner of Settlers Road West and Preserve Drive."
+    },
+    {
+      "kind": "p",
+      "text": "The building is a three-storey elementary school for 926 students, with an open-concept library, natural light and 88 licensed childcare spaces. It is expected to open in fall 2028."
+    },
+    {
+      "kind": "section",
+      "heading": "Key facts",
+      "id": "key-facts"
+    },
+    {
+      "kind": "facts",
+      "caption": "Oakville #5 PS",
+      "rows": [
+        {
+          "label": "Groundbreaking ceremony",
+          "value": "Scheduled for 10 September 2026"
+        },
+        {
+          "label": "Site",
+          "value": "3490 Preserve Drive, at Settlers Road West"
+        },
+        {
+          "label": "Opening",
+          "value": "Fall 2028"
+        },
+        {
+          "label": "Storeys",
+          "value": "Three"
+        },
+        {
+          "label": "Student spaces",
+          "value": "926"
+        },
+        {
+          "label": "Licensed childcare spaces",
+          "value": "88"
+        },
+        {
+          "label": "Budget",
+          "value": "About $43 million"
+        },
+        {
+          "label": "Architect",
+          "value": "Hossack Architecture"
+        },
+        {
+          "label": "Construction",
+          "value": "Tambro Construction"
+        },
+        {
+          "label": "Funding",
+          "value": "Capital funding from the Government of Ontario"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "North Oakville is where nearly all of the town's residential growth is landing, and school capacity is the constraint that shows up first. The board's own language is that the school will support current and projected student enrolment growth in the Oakville community, which is the polite version of a system running portables while subdivisions complete."
+    },
+    {
+      "kind": "p",
+      "text": "The childcare number is the one worth isolating. Eighty-eight licensed spaces attached to a new school is a meaningful addition to a market where licensed infant and toddler capacity is the binding constraint for many households, and it is being delivered as part of the school rather than left to a separate operator finding space later."
+    },
+    {
+      "kind": "p",
+      "text": "It is also not a standalone project. Effie Triantafilopoulos, MPP for Oakville North-Burlington, described it as part of a broader provincial commitment of six new schools and one school expansion for the riding, creating 5,400 student spaces and 440 childcare spaces. That is the number to hold against the pace of subdivision approvals in north Oakville, where a single application now before the Town proposes 6,420 homes."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-next"
+    },
+    {
+      "kind": "stages",
+      "caption": "Where this project sits",
+      "steps": [
+        {
+          "label": "Funding approved",
+          "detail": "Provincial capital funding confirmed for the project.",
+          "state": "done"
+        },
+        {
+          "label": "Contracts awarded",
+          "detail": "Hossack Architecture on design, Tambro Construction on the build.",
+          "state": "done"
+        },
+        {
+          "label": "Groundbreaking",
+          "detail": "Ceremony scheduled for 10 September 2026 at the Preserve Drive site.",
+          "state": "done"
+        },
+        {
+          "label": "Construction",
+          "detail": "Through 2027 and into 2028.",
+          "state": "now"
+        },
+        {
+          "label": "Naming",
+          "detail": "A permanent name replaces the Oakville #5 PS placeholder, subject to Ministry of Education approval.",
+          "state": "next"
+        },
+        {
+          "label": "Opening",
+          "detail": "Fall 2028.",
+          "state": "next"
+        },
+        {
+          "label": "Boundary setting",
+          "detail": "An attendance boundary must be established before opening.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The item most likely to affect families directly is the last one. A new school needs an attendance area, and drawing one means taking territory from the schools around it. The board runs that through its boundary review process, and its accommodation planning page already lists a completed Oakville NE #3 and #5 PS boundary review alongside several active Oakville reviews."
+    },
+    {
+      "kind": "note",
+      "text": "The board notes the area is new enough that mapping services may not yet show the site, and has published a site map alongside the announcement."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton District School Board",
+      "title": "Official groundbreaking ceremony for new HDSB elementary school in Oakville to take place Thursday, Sept. 10 at 1 p.m.",
+      "url": "https://www.hdsb.ca/news-spotlight-on-schools/posts/official-groundbreaking-ceremony-for-new-hdsb-elementary-school-in-oakville-to-take-place-thursday-sept-10-at-1-pm/",
+      "published": "2026-09-04",
+      "retrieved": "2026-09-04"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Ward 7 - Development and Site Plan Applications",
+      "url": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-7-development-and-site-plan-applications/",
+      "retrieved": "2026-09-04"
+    },
+    {
+      "publisher": "Halton District School Board",
+      "title": "Accommodation Planning & School Boundary Reviews",
+      "url": "https://www.hdsb.ca/schools/accommodation-planning-school-boundary-reviews/",
+      "retrieved": "2026-09-04"
+    }
+  ],
+  "relatedStories": [
+    "new-oakville-secondary-school-name",
+    "falgarwood-joshua-creek-boundary-review"
+  ],
+  "keyDates": [
+    {
+      "date": "2026-09-10",
+      "precision": "day",
+      "label": "Groundbreaking for Oakville #5 PS",
+      "detail": "1 p.m. at the Preserve Drive site.",
+      "kind": "milestone"
+    }
+  ]
+}

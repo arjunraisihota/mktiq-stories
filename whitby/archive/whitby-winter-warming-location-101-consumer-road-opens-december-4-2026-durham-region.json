@@ -1,0 +1,110 @@
+{
+  "slug": "whitby-winter-warming-location-101-consumer-road-opens-december-4-2026-durham-region",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Whitby overnight warming location opens Friday, December 4 at 101 Consumer Road as Durham's winter plan begins",
+  "dek": "Durham Region's Winter Warming Plan runs December 1, 2026 to March 31, 2027. The Region lists a Whitby warming location at 101 Consumer Road, open 8:30 p.m. to 7:30 a.m. with 20 chairs, opening December 4, plus two Dundas Street East shelters.",
+  "summary": "A Whitby warming location at 101 Consumer Road opens Dec. 4 as Durham's winter plan runs to March 31.",
+  "tldr": [
+    "The Region lists a Whitby warming location run by CFOC Doors of Compassion at 101 Consumer Road, open 8:30 p.m. to 7:30 a.m. for people 18 and older, pet-friendly, with 20 chairs, opening December 4, 2026.",
+    "Whitby's overnight warming site, at 101 Consumer Road, is one of the Region's locations for the season of December 1, 2026 to March 31, 2027.",
+    "Anyone who needs help getting to a location can call 311 extension 5510 to reach the Region's street outreach program."
+  ],
+  "whyItMatters": "People without housing in Whitby, and neighbours who want to point someone to help, now have a listed overnight warming location and two emergency shelters in town.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Whitby warming location opens Dec. 4 at 101 Consumer Rd.",
+  "seoDescription": "Durham Region lists a Whitby overnight warming location at 101 Consumer Road from Dec. 4, 2026, plus emergency shelters on Dundas Street East. Hours, criteria, contacts.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Whitby warming location at 101 Consumer Road opens",
+      "detail": "Overnight, 8:30 p.m. to 7:30 a.m., 18 and older, pet-friendly, 20 chairs.",
+      "kind": "milestone",
+      "time": "20:30"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Durham Winter Warming Plan ends",
+      "detail": "The plan runs from December 1, 2026.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The Whitby warming location",
+      "id": "whitby"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region says its Winter Warming Plan provides access to warming locations from December 1, 2026 to March 31, 2027. The Region's list for Whitby has one warming location: CFOC Doors of Compassion at 101 Consumer Road, open from 8:30 p.m. to 7:30 a.m. It is for people 18 and older, all genders, and is pet-friendly. The Region lists a capacity of 20 chairs and an opening date of December 4, 2026. The phone number given is 365-789-4204."
+    },
+    {
+      "kind": "section",
+      "heading": "Emergency shelters in Whitby",
+      "id": "shelters"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "CFOC Doors of Compassion, 1635 Dundas Street East",
+          "value": "Co-ed, pet-friendly, 45 beds. Intake phone for all Durham sites: 365-885-3173."
+        },
+        {
+          "label": "Muslim Welfare Home, 425 Dundas Street East",
+          "value": "Single women and single women with children (boys under 12), no pets, 45 beds. Phone 905-665-0424 or 1-866-666-1115."
+        }
+      ],
+      "caption": "Emergency shelters listed by Durham Region"
+    },
+    {
+      "kind": "section",
+      "heading": "Cold weather and getting help",
+      "id": "help"
+    },
+    {
+      "kind": "p",
+      "text": "On the coldest nights the Region can do more. Its Health Department calls an Extreme Cold Weather Alert when the forecast is -15 C or colder, or a wind chill of -20 or below, and during an alert the Region-funded shelters take in more people, can turn to motel and hotel rooms, and stay open in the daytime too."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "If you know someone in Whitby who needs a warm place, the Regional Street Outreach Program takes calls at 311, extension 5510, and email at homelesshelp@durham.ca.",
+        "The Region says warming locations and times may change; the full list is at durham.ca/WinterWarming."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Region's news post says nearly 2,000 people in Durham region do not have a place to call home."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region",
+      "title": "Connecting residents to warmth, safety and support this winter",
+      "url": "https://www.durham.ca/news/posts/connecting-residents-to-warmth-safety-and-support-this-winter/",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Region",
+      "title": "Shelters, Warming Centres and Cooling Locations",
+      "url": "https://www.durham.ca/WinterWarming",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

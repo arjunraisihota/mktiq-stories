@@ -1,0 +1,85 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-09"
+  },
+  "slug": "oakville-fire-functional-needs-registry-2027",
+  "headline": "Oakville Fire plans a 2027 tool for residents who could not escape a house fire on their own",
+  "dek": "A Council request for a registry of homes where residents cannot evacuate on their own will be met through Oakville Fire's new records platform, whose Community Connect module lets residents share their needs. It launches in the first half of 2027.",
+  "summary": "Oakville Fire will let residents share mobility needs with responders through a new 2027 platform.",
+  "tldr": [
+    "Council had asked for a fire-safety protocol and registry for homes where residents cannot evacuate themselves; the Fire Chief has reported back.",
+    "Oakville Fire is launching the FirstDue records platform in the first and second quarters of 2027, including a Community Connect module.",
+    "Community Connect lets residents upload details about their functional needs so responders can plan an appropriate emergency response."
+  ],
+  "whyItMatters": "It is the Town's answer to how firefighters will know ahead of time about residents who cannot get out of a burning home on their own.",
+  "publishedAt": "2026-10-09",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Fire to add a mobility-needs registry in 2027",
+  "seoDescription": "Oakville Fire's FirstDue platform, launching in 2027, includes Community Connect, letting residents share functional needs with responders ahead of a fire.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council asked for",
+      "id": "what-council-asked"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Council had asked staff to report back on a safety protocol for people in private homes who are unable to evacuate on their own. The request had several parts: a communication strategy developed with community agencies that serve vulnerable residents, on how to build a personal fire escape plan; information on subsidies available for renovations; and a registry of dwellings where residents have mobility issues."
+    },
+    {
+      "kind": "p",
+      "text": "The item was one of the outstanding entries on Council's tracking list for the 2022–2026 term. On September 28 Council voted to sunset that tracking list effective November 15, 2026, and Fire Chief Paul Boissonneault's memo — listed on the same agenda — is the department's update before the term ends."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Fire Chief reported",
+      "id": "what-the-chief-reported"
+    },
+    {
+      "kind": "p",
+      "text": "The memo says the Ontario Fire Code (Division B, Section 2.8) does not regulate emergency procedures for accessibility in single-family homes, and that there is no legislative requirement or standard program for this in similar large urban fire departments in Ontario. Preliminary work, including an information report to the Town's Accessibility Committee, was done before the COVID-19 pandemic, but the memo says agency support and progress did not materialize as first planned."
+    },
+    {
+      "kind": "p",
+      "text": "Instead, the department is folding the idea into new software. In the first and second quarters of 2027, Oakville Fire is launching FirstDue, a single platform for its records management with modules for service delivery. One of those modules, Community Connect, allows residents to upload critical details about their specific functional needs so the department can ensure their safety and an appropriate emergency response."
+    },
+    {
+      "kind": "quote",
+      "text": "Community Connect has many of the desired functions and outcomes sought in the original report and provides a robust registry, communication platform, and user driven experience that is easy to use, and maintain.",
+      "attribution": "Fire Chief Paul Boissonneault, memo to Council, September 2026"
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "what-happens-next"
+    },
+    {
+      "kind": "p",
+      "text": "The memo says many elements of Council's original request will be achieved once the program is in place, and that Council will get an update at that time. It does not say how residents will sign up, what information they will be asked for, or how it will be protected; those details have not been published. The department says it is committed to public education, fire prevention and digital tools for residents with mobility and other impairments."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Internal memo — Fire Chief — Immobility Fire Escape Plans, Emergency Services (September 2026)",
+      "url": "https://pub-oakville.escribemeetings.com/filestream.ashx?DocumentId=102884",
+      "published": "2026-09-22",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Council minutes, September 28, 2026 — Council Tracking List Sunset (Item 9.1) and Staff Memoranda (Item 13.3)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=2d07a1ef-25bb-415e-8efc-e4b18959ebef&Agenda=PostMinutes&lang=English",
+      "published": "2026-09-28",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "oakville-older-adult-plan-2027-2037-survey"
+  ]
+}

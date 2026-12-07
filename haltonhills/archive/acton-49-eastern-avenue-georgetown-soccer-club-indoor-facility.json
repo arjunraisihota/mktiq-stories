@@ -1,0 +1,133 @@
+{
+  "slug": "acton-49-eastern-avenue-georgetown-soccer-club-indoor-facility",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "A three-year temporary zoning would let the Georgetown Soccer Club run an indoor facility at 49 Eastern Avenue in Acton",
+  "dek": "A temporary use by-law would let the Georgetown Soccer Club run an indoor sports facility in the existing building at 49 Eastern Avenue, Acton, for three years. Council held the public meeting on June 1, 2026, and four people spoke.",
+  "summary": "A three-year temporary zoning for an indoor soccer facility at 49 Eastern Avenue, Acton.",
+  "tldr": [
+    "The application would allow a private club, the Georgetown Soccer Club, to use the existing building at 49 Eastern Avenue in Acton as an indoor sports facility for three years.",
+    "Council's June 1, 2026 public meeting heard from Town staff, a planning consultant and four members of the public, and sent the comments to staff for a further report.",
+    "As of November 11, the Town's development map lists file D14ZBA26.003 as under review."
+  ],
+  "whyItMatters": "It would bring an indoor soccer facility to Acton by reusing an existing building, but only for a fixed three-year term unless Council later extends it.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2026-06-01",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "records": {
+    "development": [
+      "49-eastern-avenue"
+    ]
+  },
+  "seoTitle": "49 Eastern Ave, Acton: indoor soccer facility proposed",
+  "seoDescription": "A temporary use by-law would let the Georgetown Soccer Club run an indoor sports facility at 49 Eastern Avenue, Acton, for three years. Under review.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The proposal",
+      "id": "proposal"
+    },
+    {
+      "kind": "p",
+      "text": "An application before the Town would let the Georgetown Soccer Club operate an indoor sports facility inside the existing building at 49 Eastern Avenue in Acton, in Ward 1. It asks Council for a temporary use by-law, which the Town's notice describes as permitting a \"Private Club (Soccer Club)\" in the building for a period of three years."
+    },
+    {
+      "kind": "p",
+      "text": "Under Ontario's Planning Act, a temporary use by-law allows a use for a set period, after which it ends unless Council extends it. It does not permanently rezone the land."
+    },
+    {
+      "kind": "facts",
+      "caption": "49 Eastern Avenue (Acton), per the Town's notice, minutes and development map",
+      "rows": [
+        {
+          "label": "File",
+          "value": "D14ZBA26.003 (temporary use zoning by-law amendment)"
+        },
+        {
+          "label": "Applicant's use",
+          "value": "Georgetown Soccer Club indoor sports facility, in the existing building"
+        },
+        {
+          "label": "Term",
+          "value": "Three years"
+        },
+        {
+          "label": "Application received",
+          "value": "May 7, 2026"
+        },
+        {
+          "label": "Public meeting",
+          "value": "June 1, 2026 (staff report PD-2026-050)"
+        },
+        {
+          "label": "Status (Nov. 11, 2026)",
+          "value": "Under review"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The public meeting",
+      "id": "meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Council's statutory public meeting on the application ran from 6:09 p.m. to 6:41 p.m. on June 1, 2026, according to the minutes. Ruth Conard, a Town planner, presented the application, followed by B. Robinson of Weston Consulting. Four members of the public made oral submissions. Council received staff report PD-2026-050 and referred all agency and public comments to staff for a further report on how the application should be decided."
+    },
+    {
+      "kind": "p",
+      "text": "The club had been before Council three weeks earlier on a related subject. On May 11, a Georgetown Soccer Club representative spoke to General Committee about the Town's Recreation Facility Investment and Development Roadmap, which made the Acton Indoor Pool and a Gellert Community Centre expansion the Town's top recreation priorities, though neither is funded yet."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 11, 2026, the Town's development map lists the application as under review. No recommendation report or temporary use by-law for 49 Eastern Avenue appears on the July 13 or November 9 Council agendas. Anyone wanting to be notified of the decision can ask the Town's Planning and Development department in writing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Statutory Public Meeting for a Proposed Temporary Use By-law - 49 Eastern Avenue (Acton)",
+      "url": "https://calendar.haltonhills.ca/meetings/Detail/2026-06-01-1800-Statutory-Public-Meeting-49-Eastern-Avenue-Acton/e8d86a23-34d8-4f57-9d50-b44400d8ad30",
+      "published": "2026-05-08",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Minutes, Council Meeting, June 1, 2026 (Report PD-2026-050)",
+      "url": "https://calendar.haltonhills.ca/meetings/Detail/2026-06-01-1500-Council/5e71fd98-01bb-478d-88cc-b47200f31939",
+      "published": "2026-06-01",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Minutes, Council Meeting, May 11, 2026",
+      "url": "https://calendar.haltonhills.ca/meetings/Detail/2026-05-11-1500-Council/dd1c888a-14c1-457b-af02-b45e0120dfc1",
+      "published": "2026-05-11",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Development Applications (Town map service, layer 24)",
+      "url": "https://map.haltonhills.ca/awse/rest/services/eP/MapServer/24",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "halton-hills-recreation-roadmap-acton-pool-gellert-expansion",
+    "acton-downtown-go-station-area-secondary-plan"
+  ]
+}

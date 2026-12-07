@@ -1,0 +1,219 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-30"
+  },
+  "slug": "oakville-u17-world-challenge-sixteen-mile-2026",
+  "headline": "U17 World Challenge hockey comes to the Sixteen Mile Sports Complex; library parking may be limited until November 7",
+  "dek": "Hockey Canada's international under-17 tournament plays pre-tournament games in Oakville on October 30 and the tournament itself from November 1 to 7. Oakville Public Library says parking at its Sixteen Mile branch may be limited throughout.",
+  "summary": "International under-17 hockey at Sixteen Mile from Oct. 30 to Nov. 7; library parking may be limited.",
+  "tldr": [
+    "Hockey Canada's 2026 U17 World Challenge runs November 1 to 7 at the 1,500-seat Sixteen Mile Sports Complex, the first time Oakville has hosted it.",
+    "Three pre-tournament games are on Friday, October 30, at 11:30 a.m., 3:30 p.m. and 7:30 p.m.; the medal games are on Saturday, November 7.",
+    "Oakville Public Library says parking at its Sixteen Mile branch may be limited from October 30 to November 7."
+  ],
+  "whyItMatters": "Anyone heading to the Sixteen Mile library branch between October 30 and November 7 may find parking limited while the tournament is on, the library says.",
+  "publishedAt": "2026-10-30",
+  "updatedAt": "2026-11-09",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [
+    "glenorchy"
+  ],
+  "townWide": false,
+  "place": {
+    "focal": [
+      {
+        "facility": "sixteen-mile-sports-complex",
+        "label": "Sixteen Mile Sports Complex"
+      }
+    ]
+  },
+  "seoTitle": "U17 World Challenge at Sixteen Mile: dates and parking",
+  "seoDescription": "Hockey Canada's U17 World Challenge plays at Oakville's Sixteen Mile Sports Complex Oct. 30 to Nov. 7, 2026. Schedule, tickets and library parking.",
+  "keyDates": [
+    {
+      "date": "2026-10-30",
+      "precision": "day",
+      "time": "11:30",
+      "label": "U17 World Challenge pre-tournament games at the Sixteen Mile Sports Complex",
+      "event": "u17-world-challenge-2026-pretournament",
+      "detail": "Canada Red v Czechia at 11:30 a.m., Sweden v Finland at 3:30 p.m., Canada White v United States at 7:30 p.m. (Hockey Canada).",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "label": "U17 World Challenge tournament opens at the Sixteen Mile Sports Complex",
+      "event": "u17-world-challenge-2026-opens",
+      "detail": "Canada White v Czechia and Canada Red v Finland open the preliminary round (Hockey Canada).",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-07",
+      "precision": "day",
+      "label": "U17 World Challenge medal games; the Sixteen Mile library parking advisory ends",
+      "event": "u17-world-challenge-2026-medal-games",
+      "detail": "Medal games at the Sixteen Mile Sports Complex (Hockey Canada); the library's parking advisory runs to this date.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The result",
+      "id": "result"
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 9: The United States won the 2026 U17 World Challenge, beating Czechia 3-0 in the gold medal game at the Sixteen Mile Sports Complex on Saturday, November 7, Hockey Canada reports; it calls the title a seventh U17 gold for the Americans. Canada Red took the bronze, beating Canada White 8-4 earlier that day. Hockey Canada had said in October that its two teams were chasing a fourth consecutive gold."
+    },
+    {
+      "kind": "facts",
+      "caption": "How the 2026 U17 World Challenge finished in Oakville (Hockey Canada)",
+      "rows": [
+        {
+          "label": "Gold medal game, November 7",
+          "value": "United States 3, Czechia 0"
+        },
+        {
+          "label": "Bronze medal game, November 7",
+          "value": "Canada Red 8, Canada White 4"
+        },
+        {
+          "label": "Semifinals, November 6",
+          "value": "Czechia 4, Canada Red 3; United States 5, Canada White 2"
+        },
+        {
+          "label": "Fifth-place game",
+          "value": "Sweden 8, Finland 5"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The parking advisory Oakville Public Library posted for its Sixteen Mile branch covered the tournament period and ran to November 7. The original preview follows."
+    },
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Hockey Canada's U17 World Challenge, an international tournament for players under 17, is being played at the Sixteen Mile Sports Complex in north Oakville. Hockey Canada announced in January that the 34th edition would be held November 1 to 7, 2026 at the 1,500-seat complex, and that Oakville would host the event for the first time. The Town of Oakville is one of the event's named partners, and the Town's June 2 release on the opening of the expanded facility listed the tournament among the complex's coming events."
+    },
+    {
+      "kind": "p",
+      "text": "Six teams take part: two Canadian entries, Canada Red and Canada White, and Czechia, Finland, Sweden and the United States. In the schedule Hockey Canada released on October 1, Canada Red, Finland and the United States play in Group A, and Canada White, Czechia and Sweden in Group B. Each team plays one pre-tournament game on Friday, October 30 before the preliminary round begins on November 1. Quarterfinals are on November 5, semifinals on November 6 and the medal games on November 7."
+    },
+    {
+      "kind": "facts",
+      "caption": "Schedule, tickets and broadcast (Hockey Canada releases of October 1 and 14, 2026)",
+      "rows": [
+        {
+          "label": "Friday, October 30",
+          "value": "Pre-tournament games: Canada Red v Czechia, 11:30 a.m.; Sweden v Finland, 3:30 p.m.; Canada White v United States, 7:30 p.m."
+        },
+        {
+          "label": "Sunday, November 1",
+          "value": "Tournament opens: Canada White v Czechia; Canada Red v Finland"
+        },
+        {
+          "label": "Thursday, November 5",
+          "value": "Quarterfinals"
+        },
+        {
+          "label": "Friday, November 6",
+          "value": "Semifinals"
+        },
+        {
+          "label": "Saturday, November 7",
+          "value": "Medal games"
+        },
+        {
+          "label": "Tickets",
+          "value": "A full-event package for all 13 tournament games is $200 including fees; single tickets for pre-tournament and tournament games start at $25, at HockeyCanada.ca/Tickets"
+        },
+        {
+          "label": "On TV and online",
+          "value": "TSN and RDS carry the medal games; all other games stream pay-per-view on HNLive.ca"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Parking at the Sixteen Mile library branch",
+      "id": "library-parking"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Public Library has posted an alert on its website: from October 30 to November 7, parking at its Sixteen Mile Branch may be limited during the U17 World Hockey Challenge at the Sixteen Mile Sports Complex. For that period the library asks visitors to use the exterior doors \"to access Express @ Sixteen Mile Sports Complex\"."
+    },
+    {
+      "kind": "p",
+      "text": "The library's alert does not say whether branch hours or programs change. The Town's service-disruptions page, checked on the morning of October 30, lists no notice about public skating or other programs at the complex during the tournament."
+    },
+    {
+      "kind": "note",
+      "text": "Tournament dates, schedule, ticket prices and broadcast details are Hockey Canada's, as the organizer. The parking advisory is Oakville Public Library's own alert, read October 30, 2026. Schedules can change; check Hockey Canada's tournament page before you go."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Public Library",
+      "title": "Alerts: Temporary Access and Parking Impacts at Sixteen Mile (opl.ca)",
+      "url": "https://opl.ca/",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Town celebrates opening of expanded Sixteen Mile Sports Complex",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/town-celebrates-opening-of-expanded-sixteen-mile-sports-complex/",
+      "published": "2026-06-02",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Hockey Canada",
+      "title": "Oakville to host 2026 U17 World Challenge (NR.004.26)",
+      "url": "https://www.hockeycanada.ca/en-ca/news/oakville-to-host-u17s-2026-u17wc",
+      "published": "2026-01-14",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Hockey Canada",
+      "title": "Schedule announced for 2026 U17 World Challenge (NR.063.26)",
+      "url": "https://www.hockeycanada.ca/en-ca/news/u17-schedule-revealed-2026-u17wc",
+      "published": "2026-10-01",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Hockey Canada",
+      "title": "Canadian rosters named for 2026 U17 World Challenge (NR.067.26)",
+      "url": "https://www.hockeycanada.ca/en-ca/news/canadian-u17-rosters-set-2026-u17wc",
+      "published": "2026-10-14",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "publisher": "Hockey Canada",
+      "title": "Canada Red downs Canada White 8-4 in bronze medal game (NR.076.26)",
+      "url": "https://video.hockeycanada.ca/en-ca/news/canada-red-wins-u17-bronze-2026-u17wc",
+      "published": "2026-11-07",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Hockey Canada",
+      "title": "2026 U17 World Challenge (event page: scoreboard and game recaps)",
+      "url": "https://video.hockeycanada.ca/en-ca/national-championships/men/world-u17/2026",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "sixteen-mile-sports-complex-expansion-opens",
+    "oakville-sixteen-mile-library-branch-six-month-report-2026"
+  ]
+}

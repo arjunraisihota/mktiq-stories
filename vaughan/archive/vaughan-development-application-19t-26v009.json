@@ -1,0 +1,62 @@
+{
+  "slug": "vaughan-development-application-19t-26v009",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-06"
+  },
+  "headline": "Vaughan: 19T-26V009 subdivision application for 11363 Huntington Road",
+  "dek": "City of Vaughan lists a subdivision application for 11363 Huntington Road in Ward 1.",
+  "summary": "Subdivision application filed for 11363 Huntington Road (Ward 1).",
+  "tldr": [
+    "The file number is 19T-26V009.",
+    "The record is dated Thursday, Dec. 3.",
+    "The record does not state who applied, what is proposed or how to comment."
+  ],
+  "publishedAt": "2026-12-06",
+  "publishedTime": "19:00",
+  "eventDate": "2026-12-03",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Vaughan: 19T-26V009 subdivision application for 11363…",
+  "seoDescription": "City of Vaughan lists a subdivision application for 11363 Huntington Road in Ward 1.",
+  "body": [
+    {
+      "kind": "facts",
+      "caption": "The record",
+      "rows": [
+        {
+          "label": "Application",
+          "value": "Subdivision"
+        },
+        {
+          "label": "Address",
+          "value": "11363 Huntington Road"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 1"
+        },
+        {
+          "label": "File number",
+          "value": "19T-26V009"
+        },
+        {
+          "label": "Record dated",
+          "value": "Thursday, Dec. 3"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Development application: Subdivision, 11363 Huntington Road L0J 1C0, Ward 1, 19T-26V009",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Active_Development_Applications_view/FeatureServer/0/query?where=FileNum%3D%2719T-26V009%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-06",
+      "published": "2026-12-03"
+    }
+  ]
+}

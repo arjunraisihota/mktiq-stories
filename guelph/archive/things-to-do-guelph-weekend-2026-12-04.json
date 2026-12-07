@@ -1,0 +1,132 @@
+{
+  "slug": "things-to-do-guelph-weekend-2026-12-04",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "Things to do in Guelph this weekend, Dec. 4 to 6: Market Square tree lighting, Storm game, River Run shows",
+  "dek": "The Mayor and Council's tree lighting in Market Square starts the weekend on Friday, Dec. 4, followed by a Guelph Storm home game and holiday shows at River Run Centre on Dec. 4, 5 and 6, plus a museum open house on Sunday, Dec. 6.",
+  "summary": "Guelph events listed for Friday, Dec. 4 to Sunday, Dec. 6: a tree lighting, a Storm game, River Run shows and a museum open house.",
+  "tldr": [
+    "Friday, Dec. 4: the Mayor and Council's tree lighting in Market Square, 6 to 7 p.m., then the Guelph Storm against Niagara at 7 p.m. at the Sleeman Centre.",
+    "River Run Centre lists Christmas with The Ennis Sisters on Friday, Dec. 4 at 7:30 p.m., Piano Heist: A Very Merry Heistmas on Saturday, Dec. 5 at 7:30 p.m. and the SSSG Snowflake Concert on Sunday, Dec. 6 at 3 p.m.",
+    "Guelph Museums holds a bilingual open house for its Maawnjidyang Maa exhibition at the Civic Museum on Sunday, Dec. 6, 1 to 4 p.m."
+  ],
+  "whyItMatters": "The organizers' own pages give the date, time and venue for each event, and River Run Centre's pages give the ticket prices, so residents can plan the weekend in one read.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "15:34",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph this weekend: Dec. 4 to 6, 2026",
+  "seoDescription": "Guelph events Dec. 4 to 6, 2026: Market Square tree lighting, Guelph Storm, River Run Centre shows and a Civic Museum open house.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Mayor and Council's Tree Lighting, Guelph Storm vs Niagara and Christmas with The Ennis Sisters",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Piano Heist: A Very Merry Heistmas at River Run Centre",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-06",
+      "precision": "day",
+      "label": "Maawnjidyang Maa open house at the Civic Museum and SSSG Snowflake Concert",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed by the City of Guelph, the Sleeman Centre, River Run Centre and Guelph Museums for Friday, Dec. 4 to Sunday, Dec. 6, 2026. Each page was re-opened on Thursday, Dec. 3 to check the date, time and venue. A Saturday miniature painting workshop at the Civic Museum is listed as sold out and is left out."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 4",
+      "id": "friday"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Mayor and Council's Tree Lighting. 6 to 7 p.m., Market Square. The City's page describes live music and a countdown to illumination.",
+        "Guelph Storm vs Niagara. 7 p.m., Sleeman Centre, 50 Woolwich Street. The page says doors open one hour before the event and gives the Guelph Storm Box Office at 519-837-9690 for tickets.",
+        "Christmas with The Ennis Sisters. 7:30 p.m., Main Stage, River Run Centre, 35 Woolwich St. The page gives a ticket price of $79.25."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 5",
+      "id": "saturday"
+    },
+    {
+      "kind": "p",
+      "text": "Piano Heist: A Very Merry Heistmas. 7:30 p.m., Main Stage, River Run Centre, 35 Woolwich St. The page gives a regular ticket price of $32, with other prices listed, including sliding scale tickets."
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 6",
+      "id": "sunday"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Open House: Maawnjidyang Maa, We Come Together Here. 1 to 4 p.m., Civic Museum, 52 Norfolk Street. The page describes a bilingual open house for an exhibition presented in French, English and Anishinaabemowin, with the museum open from 10 a.m. to 5 p.m.",
+        "SSSG Snowflake Concert. 3 p.m., Main Stage, River Run Centre, 35 Woolwich St. The page gives $15 regular and $10 students and children."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Before you go",
+      "id": "before-you-go"
+    },
+    {
+      "kind": "p",
+      "text": "Times and details can change. Check each organizer's page, linked below, before heading out. Where a page does not state a cost or registration requirement, this roundup does not either."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Mayor and Council’s Tree Lighting",
+      "url": "https://events.guelph.ca/event/mayors-tree-lighting/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Sleeman Centre",
+      "title": "Guelph Storm vs Niagara",
+      "url": "https://thesleemancentre.com/event/guelph-storm-vs-niagara-2/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "River Run Centre",
+      "title": "Christmas with The Ennis Sisters",
+      "url": "https://riverrun.ca/events/christmas-with-the-ennis-sisters-2026/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "River Run Centre",
+      "title": "Piano Heist: A Very Merry Heistmas",
+      "url": "https://riverrun.ca/events/a-very-merry-heistmas/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Guelph Museums",
+      "title": "Open House: Maawnjidyang Maa – We Come Together Here",
+      "url": "https://guelphmuseums.ca/event/portes-ouvertes-maawnjidyang-maa-nous-nous-reunissons-ici-open-house-maawnjidyang-maa-we-come-together-here/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "River Run Centre",
+      "title": "SSSG Snowflake Concert",
+      "url": "https://riverrun.ca/events/sssg-snowflake-concert-26/",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

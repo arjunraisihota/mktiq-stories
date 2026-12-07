@@ -1,0 +1,119 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "oakville-ward-5-councillor-jamie-bay",
+  "headline": "Council appoints Jamie Bay to the vacant Ward 5 seat",
+  "dek": "Town Council made the appointment on September 8, moving the decision up from September 28 to fill the Ward 5 seat left vacant by the death of Councillor Marc Grant in July.",
+  "summary": "Council appointed Jamie Bay to the vacant Ward 5 seat on September 8.",
+  "tldr": [
+    "Council appointed Jamie Bay to the vacant Ward 5 Town Councillor seat on September 8, 2026.",
+    "The seat was left vacant by the death of Councillor Marc Grant in July 2026.",
+    "Council moved the decision up from its original September 28 date."
+  ],
+  "whyItMatters": "Ward 5 residents again have a voice on Council for the rest of the term, filling a seat empty since July.",
+  "publishedAt": "2026-10-02",
+  "updatedAt": "2026-11-10",
+  "eventDate": "2026-09-09",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Jamie Bay appointed Oakville Ward 5 councillor",
+  "seoDescription": "Oakville Town Council appointed Jamie Bay to the vacant Ward 5 seat on September 8, 2026, under the Municipal Act, after Councillor Marc Grant's death.",
+  "keyDates": [
+    {
+      "date": "2026-09-08",
+      "precision": "day",
+      "label": "Council appoints the Ward 5 councillor",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-09-28",
+      "precision": "day",
+      "label": "Next Council meeting Bay may attend",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Town Council has appointed Jamie Bay as the Ward 5 Town Councillor. The appointment was made at the Planning and Development Council meeting on September 8, 2026, after Ward 5 Town and Regional Councillor Jeff Knoll brought an alternate motion to expedite the decision, which had originally been scheduled for September 28."
+    },
+    {
+      "kind": "section",
+      "heading": "Why Council appointed rather than held a by-election",
+      "id": "why-appointment"
+    },
+    {
+      "kind": "p",
+      "text": "The seat became vacant following the death of Councillor Marc Grant in July 2026. Under the Municipal Act, 2001, a council must fill a vacancy that occurs more than 90 days before a regular election; because the vacancy fell outside that window ahead of the 2026 municipal election, Council was required to appoint a replacement rather than call a by-election."
+    },
+    {
+      "kind": "facts",
+      "caption": "The appointment at a glance",
+      "rows": [
+        {
+          "label": "Seat",
+          "value": "Ward 5 Town Councillor"
+        },
+        {
+          "label": "Appointed",
+          "value": "Jamie Bay"
+        },
+        {
+          "label": "Decided",
+          "value": "September 8, 2026, Planning and Development Council"
+        },
+        {
+          "label": "Sworn in",
+          "value": "September 21, 2026, at a Special Council meeting"
+        },
+        {
+          "label": "Reason for the vacancy",
+          "value": "Death of Councillor Marc Grant, July 2026"
+        },
+        {
+          "label": "Legal basis",
+          "value": "Municipal Act, 2001 — vacancy more than 90 days before the election"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says Bay may take part in Council's remaining meetings for the balance of the current term, including the September 28 Council meeting. Mayor Rob Burton, in a statement accompanying the announcement, congratulated Bay on the appointment and said it honours the memory of Councillor Grant."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 10: Bay was sworn in as Ward 5 Town Councillor at a Special Council meeting on September 21, 2026, called for that purpose at 6:30 p.m., and took his seat at the special meeting that followed it the same evening."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Town Council appoints Jamie Bay as Ward 5 Town Councillor",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-town-council-appoints-jamie-bay-as-ward-5-town-councillor/",
+      "published": "2026-09-09",
+      "retrieved": "2026-10-02"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Special Council minutes, September 21, 2026 (Swearing In of Town Councillor Ward 5)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=c825a809-d7ac-4bfc-8393-780e7d9419bc&Agenda=PostMinutes&lang=English",
+      "published": "2026-09-21",
+      "retrieved": "2026-11-09"
+    }
+  ]
+}

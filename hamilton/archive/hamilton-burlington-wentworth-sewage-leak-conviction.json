@@ -1,0 +1,108 @@
+{
+  "slug": "hamilton-burlington-wentworth-sewage-leak-conviction",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "City of Hamilton fined $600,000 for a 26-year sewage leak into Hamilton Harbour from a pipe at Burlington and Wentworth",
+  "dek": "The Province says a hole made in a combined sewer during 1996 roadwork sent an estimated 337 million litres of sewage into Hamilton Harbour before it was found in 2022. The City was convicted under the Ontario Water Resources Act.",
+  "summary": "City convicted and fined $600,000 over a sewer cross-connection that leaked into the harbour for 26 years.",
+  "tldr": [
+    "The City of Hamilton was fined $600,000 plus a $150,000 victim fine surcharge under the Ontario Water Resources Act.",
+    "A hole in a combined sewer at Burlington Street East and Wentworth Street North leaked an estimated 337 million litres over about 26 years.",
+    "A probation order requires the City to pay $80,000 to the Bay Area Restoration Council within 60 days."
+  ],
+  "whyItMatters": "The conviction concerns sewage reaching Hamilton Harbour for decades from the City's own system, and the Province's account says a second cross-connected sewer was found when the City inspected the rest of its combined system.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-10-07",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Hamilton fined $600,000 over 26-year harbour sewage leak",
+  "seoDescription": "A 1996 sewer error at Burlington St E and Wentworth St N sent about 337 million litres of sewage into Hamilton Harbour. The City was fined $600,000.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The conviction",
+      "id": "conviction"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Hamilton has been convicted of one violation of the Ontario Water Resources Act for discharging, or causing or permitting the discharge of, sanitary sewage into waters where it may impair water quality, according to a court bulletin issued by Ontario's Ministry of the Environment, Conservation and Parks on October 7, 2026. The bulletin gives the date of conviction as March 20, 2026, and the court location as Hamilton."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Ministry of the Environment, Conservation and Parks court bulletin (October 7, 2026)",
+      "rows": [
+        {
+          "label": "Fine",
+          "value": "$600,000, plus a $150,000 victim fine surcharge"
+        },
+        {
+          "label": "Time to pay",
+          "value": "24 months"
+        },
+        {
+          "label": "Probation order",
+          "value": "$80,000 to the Bay Area Restoration Council within 60 days"
+        },
+        {
+          "label": "Offence period",
+          "value": "On or about September 1, 1996, to November 23, 2022"
+        },
+        {
+          "label": "Estimated volume",
+          "value": "About 337 million litres of sanitary sewage over about 26 years"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What went wrong",
+      "id": "what-went-wrong"
+    },
+    {
+      "kind": "p",
+      "text": "The Province's account says the City reported to the ministry on November 22, 2022, that a hole had been found in a combined sewage pipe at the intersection of Burlington Street East and Wentworth Street North. The pipe was connected to a storm sewer, so combined sewage was flowing directly to Hamilton Harbour. The City stopped the discharge that day using vacuum trucks, and repairs were completed on November 23, 2022."
+    },
+    {
+      "kind": "p",
+      "text": "According to the bulletin, the City's investigation found the hole was suspected to have been made during a 1996 roadwork project in which a sewer pipe was mislabelled."
+    },
+    {
+      "kind": "section",
+      "heading": "A second cross-connection",
+      "id": "second-cross-connection"
+    },
+    {
+      "kind": "p",
+      "text": "The bulletin says the City began a proactive inspection program in early December 2022 to look for other cross-connected sewers in its combined system. On January 9, 2023, it found a second one at Rutherford Avenue and Myrtle Avenue, which was also discharging combined sewage directly to Hamilton Harbour. The City reported that spill, stopped the discharge with vacuum trucks, and finished repairs on January 11, 2023."
+    },
+    {
+      "kind": "p",
+      "text": "On January 18, 2023, the ministry issued an order to the City covering both spills, requiring an improved sampling program to identify possible spills from the collection system and recommendations for strengthening its inspection programs. The bulletin says the City fully complied with the order. The ministry's Environmental Investigations and Enforcement Branch laid the charges that led to the conviction."
+    },
+    {
+      "kind": "note",
+      "text": "The bulletin describes Hamilton's sewage system as two wastewater treatment plants and about 3,000 kilometres of sewer pipe, with older areas served by combined sewers that carry both stormwater and sewage. The conviction covers one count; the bulletin does not say whether the second cross-connection formed part of the charge."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "City Ordered to Pay $80,000 to Revitalization Organization and Fined $600,000 for Ontario Water Resources Act Violation",
+      "url": "https://news.ontario.ca/en/court/1008111/city-ordered-to-pay-80000-to-revitalization-organization-and-fined-600000-for-ontario-water-resources-act-violation",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-woodward-primary-clarifiers-contract",
+    "hamilton-stormwater-fee-deferred-to-2028"
+  ]
+}

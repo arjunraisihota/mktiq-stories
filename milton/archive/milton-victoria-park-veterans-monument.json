@@ -1,0 +1,112 @@
+{
+  "slug": "milton-victoria-park-veterans-monument",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Milton approves a granite veterans' monument for Victoria Park, to be finished by March 31, 2027",
+  "dek": "Milton Council approved a $40,000 veterans' monument in Victoria Park in June, proposed by the local Royal Canadian Legion branch, which is contributing $15,500 in federal funding. Under that funding the project must be finished by March 31, 2027.",
+  "summary": "$40,000 veterans' monument approved for Victoria Park.",
+  "tldr": [
+    "Council approved a $40,000 veterans' monument in Victoria Park, proposed by Royal Canadian Legion Branch 135.",
+    "The Legion is contributing $15,500 from Veterans Affairs Canada's Commemorative Partnership Program; the rest comes from a Town reserve.",
+    "The red granite maple leaf monument must be completed by March 31, 2027, under the funding agreement."
+  ],
+  "whyItMatters": "Victoria Park is home to Milton's cenotaph, and the new monument adds a permanent tribute to all Canadian veterans, including those deployed on NATO and UN operations.",
+  "publishedAt": "2026-10-09",
+  "eventDate": "2026-06-22",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "old-milton"
+  ],
+  "seoTitle": "Veterans' monument approved for Milton's Victoria Park",
+  "seoDescription": "Milton approved a $40,000 granite veterans' monument for Victoria Park, home of the cenotaph, proposed by the Legion. It must be done by March 31, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Victoria Park veterans' monument must be completed",
+      "detail": "Deadline under the Legion's Veterans Affairs Canada funding agreement.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council approved",
+      "id": "approved"
+    },
+    {
+      "kind": "p",
+      "text": "On June 22, 2026, Milton Council authorized staff to build a veterans' monument in Victoria Park and approved a new $40,000 capital project to pay for it, according to the meeting's minutes. The project is funded with a $15,500 contribution from the Milton Royal Canadian Legion Branch 135 and $24,500 from the Town's Project Variance Reserve."
+    },
+    {
+      "kind": "p",
+      "text": "Staff report COMS-007-26 says Legion representatives approached the Town with the proposal. The monument is meant to honour all Canadians who served and to pay tribute to Canadians who deployed on NATO and UN operations. Town staff met Legion representatives on site to choose a location that is visible within the park and does not block the view of the cenotaph."
+    },
+    {
+      "kind": "section",
+      "heading": "What it will look like",
+      "id": "design"
+    },
+    {
+      "kind": "p",
+      "text": "According to the report, the monument will be granite, to complement the cenotaph, with a top tablet of red granite carved in the shape of a maple leaf on a base of black and grey granite. It will be about four feet high and four feet wide and etched on both sides, in English and French, with the inscription \"Dedicated to Canada's Veterans and those who supported them\". The base will carry the crests of the Canadian Army, the Canadian Armed Forces, the Royal Canadian Navy and the Royal Canadian Air Force. An engineer will design and certify a concrete footing, and Town staff will coordinate construction."
+    },
+    {
+      "kind": "facts",
+      "caption": "Veterans' monument, Victoria Park (staff report COMS-007-26)",
+      "rows": [
+        {
+          "label": "Cost",
+          "value": "$40,000"
+        },
+        {
+          "label": "Legion contribution",
+          "value": "$15,500, from Veterans Affairs Canada's Commemorative Partnership Program"
+        },
+        {
+          "label": "Town contribution",
+          "value": "$24,500 from the Project Variance Reserve"
+        },
+        {
+          "label": "Completion deadline",
+          "value": "March 31, 2027, under the funding agreement"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How it is funded",
+      "id": "funding"
+    },
+    {
+      "kind": "p",
+      "text": "The Legion won funding through Veterans Affairs Canada's Commemorative Partnership Program, which covers up to 50 per cent of eligible costs to a maximum of $15,500, and will pass that money to the Town. The report says the Legion also expects to contribute an additional amount from its annual poppy campaign, which is not yet confirmed; any such donation would reduce the draw on the Town reserve. Under the terms of the funding agreement, the project must be completed by March 31, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Council Meeting - June 22, 2026 (Minutes)",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=4997a34f-5102-4d6d-a0ea-e64b899046a9&Agenda=PostMinutes&lang=English",
+      "published": "2026-06-22",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "COMS-007-26: Veteran's Monument",
+      "url": "https://pub-milton.escribemeetings.com/filestream.ashx?DocumentId=16938",
+      "published": "2026-06-22",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-heritage-designations-2026-mary-street-sixth-line-guelph-line"
+  ]
+}

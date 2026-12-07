@@ -1,0 +1,98 @@
+{
+  "slug": "newmarket-music-of-a-charlie-brown-christmas-newroads-performing-arts-centre-december-20-tickets-22",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "The Music of A Charlie Brown Christmas returns to NewRoads Performing Arts Centre on Dec. 20, tickets $22",
+  "dek": "A jazz trio plays the soundtrack at 2 p.m. and 7 p.m. at 505 Pickering Crescent, in a show the Town of Newmarket presents; all seats are $22 plus tax.",
+  "summary": "Jazz trio plays the Charlie Brown Christmas soundtrack Dec. 20 at 2 p.m. and 7 p.m.; seats $22 plus tax.",
+  "tldr": [
+    "The Town of Newmarket presents The Music of A Charlie Brown Christmas at the NewRoads Performing Arts Centre, 505 Pickering Crescent, on Sunday, December 20.",
+    "Shows are at 2 p.m. and 7 p.m.",
+    "All seats are $22 plus tax, sold through the Town's online ticketing."
+  ],
+  "whyItMatters": "The Town lists an afternoon and an evening performance on Sunday, December 20, with every seat at one price.",
+  "whatsNext": "The shows are on Sunday, December 20, 2026, at 2 p.m. and 7 p.m.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:39",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Charlie Brown Christmas music, Newmarket: Dec. 20, $22",
+  "seoDescription": "The Music of A Charlie Brown Christmas plays NewRoads Performing Arts Centre in Newmarket on Dec. 20 at 2 and 7 p.m. All seats are $22 plus tax.",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "The Music of A Charlie Brown Christmas, matinee",
+      "detail": "NewRoads Performing Arts Centre, 505 Pickering Crescent",
+      "kind": "milestone",
+      "time": "14:00"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "The Music of A Charlie Brown Christmas, evening show",
+      "detail": "NewRoads Performing Arts Centre, 505 Pickering Crescent",
+      "kind": "milestone",
+      "time": "19:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The show",
+      "id": "show"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket presents The Music of A Charlie Brown Christmas on December 20, 2026, at the NewRoads Performing Arts Centre, 505 Pickering Crescent. The Town's event page lists two shows, at 2 p.m. and 7 p.m., and describes the evening as back by popular demand."
+    },
+    {
+      "kind": "p",
+      "text": "The Sullivan-Parker-Kettlewell jazz trio performs the soundtrack of the animated holiday film, composed by Vince Guaraldi, which the page says includes the song Christmas Time Is Here."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details, as the Town lists them",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Sunday, December 20, 2026"
+        },
+        {
+          "label": "Shows",
+          "value": "2 p.m. and 7 p.m."
+        },
+        {
+          "label": "Venue",
+          "value": "NewRoads Performing Arts Centre, 505 Pickering Crescent"
+        },
+        {
+          "label": "Tickets",
+          "value": "All seats $22 plus tax"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Tickets",
+      "id": "tickets"
+    },
+    {
+      "kind": "p",
+      "text": "Tickets are sold online through the Town's ticketing page, linked from the event listing. The listing does not say how long each show runs, or whether seating is general or reserved."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "The Town of Newmarket Presents: The Music of A Charlie Brown Christmas",
+      "url": "https://www.newmarket.ca/community-and-culture/events-meetings/2026-12-20-town-newmarket-presents-music-charlie-brown",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

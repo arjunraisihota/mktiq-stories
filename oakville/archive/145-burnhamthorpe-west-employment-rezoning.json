@@ -1,0 +1,105 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "145-burnhamthorpe-west-employment-rezoning",
+  "headline": "North Oakville employment lands rezoned at 145 Burnhamthorpe, with a modular-housing plant",
+  "dek": "Council has rezoned 12.14 hectares at 145 Burnhamthorpe Road West for employment use — three employment blocks, a stormwater pond, and, north of William Halton Parkway, a special provision for a modular assembly plant to build housing components.",
+  "summary": "Council rezoned 145 Burnhamthorpe West for employment, including a modular housing-parts plant.",
+  "tldr": [
+    "Council rezoned 12.14 hectares at 145 Burnhamthorpe Road West (Ward 7) for employment use — three employment blocks and a stormwater pond.",
+    "North of William Halton Parkway, a special provision allows a modular assembly plant that builds housing components.",
+    "Council passed the amendment July 7, 2026; the deadline to appeal to the Ontario Land Tribunal was August 5."
+  ],
+  "whyItMatters": "It turns a large north Oakville parcel into jobs land and clears the way for a factory that makes parts for new housing.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-07-16",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "developments": [
+    "145-burnhamthorpe-rd-w"
+  ],
+  "seoTitle": "145 Burnhamthorpe West rezoned for employment",
+  "seoDescription": "Oakville rezoned 12.14 ha at 145 Burnhamthorpe Road West for employment, including a modular assembly plant north of William Halton Parkway.",
+  "keyDates": [
+    {
+      "date": "2026-07-07",
+      "precision": "day",
+      "label": "Council passes the amendment",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-08-05",
+      "precision": "day",
+      "label": "Deadline to appeal to the Ontario Land Tribunal",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council approved",
+      "id": "what-council-approved"
+    },
+    {
+      "kind": "p",
+      "text": "On July 7, 2026, Council passed a Zoning By-law Amendment, file Z.1217.04, for 145 Burnhamthorpe Road West — the north side between Sixth Line and William Halton Parkway, which bisects the site, in Ward 7. The applicant is Hulme Development Limited, and the lands are also subject to a draft plan of subdivision (24T-26001/1217) and an Official Plan Amendment (42.15.70)."
+    },
+    {
+      "kind": "section",
+      "heading": "What the zoning allows",
+      "id": "what-the-zoning-allows"
+    },
+    {
+      "kind": "p",
+      "text": "The amendment permits employment development on 12.14 hectares: three employment blocks totalling about 7.8 hectares, a 22-metre public road and a 2.94-hectare stormwater pond. South of William Halton Parkway the land is Light Employment with Special Provision 148; north of it, Light Employment with Special Provision 147 for a modular assembly plant intended to support construction of new dwelling units."
+    },
+    {
+      "kind": "facts",
+      "caption": "The approval",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "145 Burnhamthorpe Road West (Ward 7)"
+        },
+        {
+          "label": "Applicant",
+          "value": "Hulme Development Limited"
+        },
+        {
+          "label": "Files",
+          "value": "Z.1217.04; subdivision 24T-26001/1217; OPA 42.15.70"
+        },
+        {
+          "label": "Passed",
+          "value": "July 7, 2026"
+        },
+        {
+          "label": "Area",
+          "value": "12.14 hectares"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to appeal",
+      "id": "how-to-appeal"
+    },
+    {
+      "kind": "p",
+      "text": "Appeals to the Ontario Land Tribunal were due August 5, 2026, filed with the Town Clerk at 1225 Trafalgar Road with the Tribunal's fee and reasons. The planner on the file is Robert Thun, 905-845-6601 extension 3029."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of passing of Zoning By-law Amendment for 145 Burnhamthorpe Road West, Z.1217.04",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-passing-of-zoning-by-law-amendment-for%C2%A0145-burnhamthorpe-road-west-%C2%A0z-1217-04/",
+      "published": "2026-07-16",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

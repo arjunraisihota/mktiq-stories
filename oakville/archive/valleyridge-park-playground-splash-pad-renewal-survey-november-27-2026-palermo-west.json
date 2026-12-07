@@ -1,0 +1,157 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-23"
+  },
+  "slug": "valleyridge-park-playground-splash-pad-renewal-survey-november-27-2026-palermo-west",
+  "headline": "Valleyridge Park's playground and splash pad in Palermo West to be renewed; Oakville survey closes November 27",
+  "dek": "Aging play equipment, the splash pad and the shade structure at Valleyridge Park, 2524 Valleyridge Drive in Palermo West, are near the end of their life. The Town's survey is open until November 27; construction is tentatively set for summer 2027.",
+  "summary": "Valleyridge Park renewal in Palermo West: survey open to November 27, construction set for summer 2027.",
+  "tldr": [
+    "The Town of Oakville is renewing Valleyridge Park, 2524 Valleyridge Drive, in Ward 1, naming its playground, splash pad and shade structure as aging.",
+    "Its online survey on the renewal is open from November 9 to November 27, 2026.",
+    "The tentative timeline has concept design this winter, a public meeting in January or February 2027 and construction from June to August 2027."
+  ],
+  "whyItMatters": "Families in Palermo West have until November 27 to say what they want from the park's new playground and splash pad before the concept design starts.",
+  "publishedAt": "2026-11-23",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "palermo"
+  ],
+  "place": {
+    "focal": [
+      {
+        "park": "valleyridge-park",
+        "label": "Valleyridge Park"
+      }
+    ]
+  },
+  "seoTitle": "Valleyridge Park splash pad renewal: survey to Nov 27",
+  "seoDescription": "Oakville is renewing Valleyridge Park's aging playground and splash pad in Palermo West. The online survey is open until November 27, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-11-27",
+      "precision": "day",
+      "label": "Valleyridge Park renewal survey closes",
+      "detail": "Last day for the Town's online survey on the playground and splash pad renewal.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is changing",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville is renewing the amenities at Valleyridge Park in the Palermo West neighbourhood. Its project page says aging infrastructure, including the playground, the splash pad and the shade structure, is reaching the end of its life cycle and will need to be upgraded so the park stays safe, accessible and enjoyable. The Town says the renewal will be shaped through public engagement."
+    },
+    {
+      "kind": "facts",
+      "caption": "Valleyridge Park (Town of Oakville project page)",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "2524 Valleyridge Drive"
+        },
+        {
+          "label": "Size",
+          "value": "2.15 hectares (5.3 acres)"
+        },
+        {
+          "label": "Classification",
+          "value": "Neighbourhood Park"
+        },
+        {
+          "label": "Ward",
+          "value": "Ward 1"
+        },
+        {
+          "label": "Aging features the Town names",
+          "value": "Playground, splash pad and shade structure"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The survey",
+      "id": "survey"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can fill in an online survey, linked from the project page and the Town's Public Engagement Hub, from November 9 to November 27, 2026. The Town says community input will help inform the renewal and guide future improvements."
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "stages",
+      "caption": "Valleyridge Park renewal (the Town says timelines are tentative and subject to change)",
+      "steps": [
+        {
+          "label": "November 9 to 27, 2026",
+          "detail": "Online survey.",
+          "state": "now"
+        },
+        {
+          "label": "December 2026 to January 2027",
+          "detail": "Concept design.",
+          "state": "next"
+        },
+        {
+          "label": "January/February 2027",
+          "detail": "Public engagement meeting to review the concept.",
+          "state": "next"
+        },
+        {
+          "label": "April 2027",
+          "detail": "Final park plan published online.",
+          "state": "next"
+        },
+        {
+          "label": "May 2027",
+          "detail": "Tendering and award.",
+          "state": "next"
+        },
+        {
+          "label": "June to August 2027",
+          "detail": "Construction.",
+          "state": "next"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the date and details of the concept-review meeting will be shared once they are confirmed, and that the final park plan will be added to the project page. It will also publish the names of the consultants and contractors when contracts are awarded. The page does not give a budget, and it does not say whether the splash pad will be closed during construction."
+    },
+    {
+      "kind": "note",
+      "text": "Park facts, survey dates and the timeline are from the Town of Oakville's Valleyridge Park Playground and Splash Pad Renewal page and its Public Engagement Hub, both read November 23, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Valleyridge Park Playground and Splash Pad Renewal",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/park-planning-projects/valleyridge-park-playground-and-splash-pad-renewal/",
+      "retrieved": "2026-11-23"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Public Engagement Hub",
+      "url": "https://www.oakville.ca/community-events/public-engagement-hub/",
+      "retrieved": "2026-11-23"
+    }
+  ],
+  "relatedStories": [
+    "oakville-ward-1-southeast-campus-of-parks-study-2026"
+  ]
+}

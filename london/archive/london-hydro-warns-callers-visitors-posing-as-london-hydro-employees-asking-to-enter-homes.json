@@ -1,0 +1,81 @@
+{
+  "slug": "london-hydro-warns-callers-visitors-posing-as-london-hydro-employees-asking-to-enter-homes",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-03"
+  },
+  "headline": "London Hydro warns of callers and visitors posing as its employees to get into homes",
+  "dek": "Customers reported unexpected visits or calls citing high bills or suspected electricity theft. London Hydro says its equipment is outside homes and staff do not need to come in.",
+  "summary": "London Hydro warns of impostors asking to enter homes.",
+  "tldr": [
+    "London Hydro says several customers recently reported visits or calls from people claiming to represent it and asking to enter their homes.",
+    "It says all of its electrical infrastructure is on the exterior of homes, so employees and contractors would not need to enter to check usage or equipment.",
+    "Customers can verify a request by calling London Hydro at 519-661-5503."
+  ],
+  "whyItMatters": "Anyone who receives a visit or call like this knows what the utility says to do: do not let the person in, and check with London Hydro directly.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "eventDate": "2026-11-26",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London Hydro scam alert: impostors asking to enter homes",
+  "seoDescription": "London Hydro says people posing as its employees have asked to enter London homes. What it says to do and how to verify a request.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What London Hydro reports",
+      "id": "report"
+    },
+    {
+      "kind": "p",
+      "text": "London Hydro said on November 26 that it has received reports of people impersonating its employees and trying to get into homes under false pretenses. It says several customers recently reported unexpected visits or calls from people claiming to represent the utility, who used concerns about high electricity bills or suspected electricity theft as the reason to ask for entry."
+    },
+    {
+      "kind": "p",
+      "text": "In one reported incident, a customer was told London Hydro suspected someone was stealing their electricity and that an inspection inside the home was required. When the customer said they would contact London Hydro to verify the request, the caller hung up immediately, the utility says."
+    },
+    {
+      "kind": "section",
+      "heading": "What the utility says to do",
+      "id": "steps"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Do not let unexpected visitors who say they represent London Hydro into your home on these grounds.",
+        "Ask for identification; London Hydro employees and authorized contractors carry it.",
+        "Verify the request by contacting London Hydro directly at 519-661-5503.",
+        "Report suspected impersonation to the Canadian Anti-Fraud Centre and to London Hydro.",
+        "If you feel threatened or in immediate danger, call London Police at 911."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "A real survey is also under way",
+      "id": "survey"
+    },
+    {
+      "kind": "p",
+      "text": "In a separate notice on November 27, London Hydro said some customers may get an emailed invitation or phone call over the coming weeks to take part in a customer survey of about 10 minutes. The utility says it has hired the research firm UtilityPULSE and its data collection partner, The Logit Group, that participation is voluntary and responses are anonymous, and that customers who want to confirm the survey is legitimate can call its customer service team at 519-661-5503."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London Hydro",
+      "title": "Scam Alert: Beware of Individuals Impersonating London Hydro Employees",
+      "url": "https://www.londonhydro.com/about-us/news/scam-alert-beware-individuals-impersonating-london-hydro-employees",
+      "published": "2026-11-26",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "London Hydro",
+      "title": "London Hydro wants to hear from you: Customer survey underway",
+      "url": "https://www.londonhydro.com/about-us/news/london-hydro-wants-hear-you-customer-survey-underway",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

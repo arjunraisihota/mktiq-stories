@@ -1,0 +1,72 @@
+{
+  "slug": "barrie-public-library-local-author-book-market-december-5-2026-60-worsley-street",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-02"
+  },
+  "headline": "Barrie Public Library's Local Author Book Market is Saturday, Dec. 5, downtown at 60 Worsley St.",
+  "dek": "The market runs from 10 a.m. to 2 p.m. with readings on the main floor stage, a story circle for children upstairs and books to buy ahead of the holidays.",
+  "summary": "Local authors sell and read at the downtown library on December 5.",
+  "tldr": [
+    "The Local Author Book Market is Saturday, December 5, 2026, from 10 a.m. to 2 p.m.",
+    "It is at the downtown library, 60 Worsley Street.",
+    "A children's story circle runs 10 a.m. to noon, and adult and teen authors read from 10:30 a.m. to 1 p.m."
+  ],
+  "whyItMatters": "It is a chance to meet local writers and buy their latest titles before the holidays.",
+  "whatsNext": "The market opens at 10 a.m. on Saturday, December 5.",
+  "publishedAt": "2026-12-02",
+  "publishedTime": "16:29",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "seoTitle": "Barrie Local Author Book Market, Dec. 5 at the library",
+  "seoDescription": "Barrie Public Library holds its Local Author Book Market Saturday, Dec. 5, 10 a.m. to 2 p.m. at 60 Worsley Street, with readings.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Barrie Public Library Local Author Book Market",
+      "kind": "milestone",
+      "time": "10:00",
+      "detail": "60 Worsley Street, 10 a.m. to 2 p.m."
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "When and where",
+      "id": "when"
+    },
+    {
+      "kind": "p",
+      "text": "Barrie Public Library's annual Local Author Book Market returns on Saturday, December 5, 2026, from 10 a.m. to 2 p.m. at the downtown library, 60 Worsley Street. The library invites visitors to meet local authors, hear readings and buy their latest titles in time for holiday gift giving."
+    },
+    {
+      "kind": "facts",
+      "caption": "Reading schedule",
+      "rows": [
+        {
+          "label": "10 a.m. to noon",
+          "value": "Story circle with children's authors, picture book area on the second floor"
+        },
+        {
+          "label": "10:30 a.m. to 1 p.m.",
+          "value": "Adult and teen authors, main floor stage in the Gathering Place"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The library's page links to the list of 2026 authors and vendors and to its event calendar. Applications for authors and vendors are closed for this year."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Barrie Public Library",
+      "title": "Local Author Book Market",
+      "url": "https://www.barrielibrary.ca/programs-events/local-author-book-market",
+      "retrieved": "2026-12-02"
+    }
+  ]
+}

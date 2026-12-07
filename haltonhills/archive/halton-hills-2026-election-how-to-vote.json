@@ -1,0 +1,198 @@
+{
+  "slug": "halton-hills-2026-election-how-to-vote",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "How to vote in Halton Hills: online voting opens Friday, October 9, Election Day is October 26",
+  "dek": "Halton Hills voters who opt in can vote online from 9 a.m. on October 9 until 11:59 p.m. on October 24. In-person voting is on Election Day, October 26, from 10 a.m. to 8 p.m. at a voting location in your ward.",
+  "summary": "Opt in to vote online October 9 to 24, or vote in person in your ward on October 26.",
+  "tldr": [
+    "Online advance voting runs from 9 a.m. Friday, October 9 to 11:59 p.m. Saturday, October 24, but only for voters who opt in first at vote2026.haltonhills.ca.",
+    "The opt-in window and the online check of the voters' list both close at 6 p.m. on October 24.",
+    "In-person voting is on Monday, October 26, 10 a.m. to 8 p.m., at a voting location in your ward; bring ID showing your name and qualifying address."
+  ],
+  "whyItMatters": "The Town's advance voting is online and needs an approved opt-in first, so a voter who wants to vote early has to register before 6 p.m. on October 24.",
+  "publishedAt": "2026-10-08",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "How to vote in Halton Hills' 2026 municipal election",
+  "seoDescription": "Halton Hills online voting runs October 9 to 24 for voters who opt in; Election Day is October 26, 10 a.m. to 8 p.m., at a location in your ward.",
+  "keyDates": [
+    {
+      "date": "2026-10-09",
+      "precision": "day",
+      "label": "Online advance voting opens",
+      "detail": "Opens at 9 a.m. for voters whose opt-in request has been approved.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-10-24",
+      "precision": "day",
+      "label": "Last day to opt in and to vote online",
+      "detail": "Opt-in and the online voters' list check close at 6 p.m.; online voting closes at 11:59 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-26",
+      "time": "20:00",
+      "precision": "day",
+      "label": "Election Day",
+      "detail": "In-person voting from 10 a.m. to 8 p.m. at a voting location in your ward.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-10-27",
+      "precision": "day",
+      "label": "Results declared",
+      "detail": "The date the Town's Municipal Elections page lists for results to be declared.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is on the ballot",
+      "id": "ballot"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Hills voters will choose a Mayor, two Local Councillors for their ward, one Regional Councillor for their pair of wards (Wards 1 and 2 together, or Wards 3 and 4 together), and one school board trustee. Which trustee race appears depends on the school board the voter supports: the Halton District School Board, the Halton Catholic District School Board, Conseil scolaire Viamonde or Conseil scolaire catholique MonAvenir."
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region notes that the Halton Regional Chair will not be on the ballot this year. Under the Better Regional Governance Act, 2026, the Province now appoints the Chair. Halton Hills voters still elect two members of Regional Council: the Mayor and the Regional Councillor for their wards."
+    },
+    {
+      "kind": "section",
+      "heading": "Voting online, October 9 to 24",
+      "id": "online"
+    },
+    {
+      "kind": "p",
+      "text": "Online voting runs from 9 a.m. on Friday, October 9 until 11:59 p.m. on Saturday, October 24. A voter must first opt in at the Town's voting portal, vote2026.haltonhills.ca, which accepts requests until 6 p.m. on October 24. Once the Election Administrator approves the request, the voter receives an email with a unique voting PIN, then signs in to the portal with that PIN and their date of birth to cast a ballot."
+    },
+    {
+      "kind": "facts",
+      "caption": "Free help with online voting, as listed by the Town of Halton Hills",
+      "rows": [
+        {
+          "label": "Help Kiosk, Acton",
+          "value": "Acton Arena, 415 Queen Street East: October 13, 15, 20 and 22, 4 to 8 p.m."
+        },
+        {
+          "label": "Help Kiosk, Georgetown",
+          "value": "Mold-Masters SportsPlex, 221 Guelph Street: October 13, 15, 20 and 22, 4 to 8 p.m."
+        },
+        {
+          "label": "Halton Hills Public Library",
+          "value": "Georgetown and Acton branches: Tuesday to Friday during opening hours, and Saturday by appointment"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Library staff can help voters check the voters' list, opt in, get online and find their way around the voting website. The Town says they cannot see a ballot, help mark one, or influence anyone's choice."
+    },
+    {
+      "kind": "section",
+      "heading": "Voting in person on October 26",
+      "id": "election-day"
+    },
+    {
+      "kind": "p",
+      "text": "Election Day is Monday, October 26, with voting from 10 a.m. to 8 p.m. The Town says voters must vote at the location for their own ward, and anyone who goes to the wrong one will be redirected. The Town's Voting page lists these locations:"
+    },
+    {
+      "kind": "facts",
+      "caption": "Election Day voting locations by ward, as published by the Town of Halton Hills on October 8",
+      "rows": [
+        {
+          "label": "Ward 1 (Acton)",
+          "value": "Acton Arena, 415 Queen Street East; Acton Legion Branch 197, 15 Wright Avenue"
+        },
+        {
+          "label": "Ward 2 (rural area and hamlets)",
+          "value": "Georgetown Christian Fellowship, 13619 Hwy 7; St. Alban's Anglican Church, 537 Main Street, Glen Williams; Stewarttown Middle School, 13068 15 Side Road"
+        },
+        {
+          "label": "Ward 3 (north Georgetown)",
+          "value": "Halton Hills Christian School, 11643 Trafalgar Road; Halton Hills Public Library, 9 Church Street; Maple Avenue Baptist Church, 177 Maple Avenue"
+        },
+        {
+          "label": "Ward 4 (south Georgetown)",
+          "value": "Gellert Community Centre, 10241 Eighth Line; Holy Cross Parish, 14400 Argyll Road; St. Andrews United Church, 89 Mountainview Road South"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town is offering registered ActiVan users free rides to and from Election Day polling locations on October 26. Trips must be booked at least 24 hours ahead, online or by calling 905-702-6435."
+    },
+    {
+      "kind": "section",
+      "heading": "Who can vote and what to bring",
+      "id": "eligibility"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "You must be a Canadian citizen and at least 18 years old on voting day.",
+        "You must live in Halton Hills, or own or rent land there, or be the spouse of someone who does.",
+        "You must not be prohibited from voting by law. A person who owns several properties in Halton Hills votes once, in the ward of their primary residence."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Voters must show one document with their name and qualifying address. The Town's examples include an Ontario driver's licence, an Ontario photo card, a mortgage, lease or rental agreement, an insurance policy or a cancelled personalized cheque, and it points to the Province's full list of acceptable documents."
+    },
+    {
+      "kind": "section",
+      "heading": "Checking the voters' list",
+      "id": "voters-list"
+    },
+    {
+      "kind": "p",
+      "text": "Voters can confirm they are on the voters' list, and review their school support, at vote2026.haltonhills.ca until 6 p.m. on October 24. Changes now go through the Town: in person at the Service Halton Hills counter at Town Hall, 1 Halton Hills Drive, on weekdays from 8:30 a.m. to 4:30 p.m., or at your ward's voting location on Election Day with acceptable ID."
+    },
+    {
+      "kind": "section",
+      "heading": "Voting by proxy",
+      "id": "proxy"
+    },
+    {
+      "kind": "p",
+      "text": "An eligible voter who cannot vote online or on Election Day can appoint another eligible Halton Hills elector as a proxy. The appointment form is available at the Service Halton Hills counter. The proxy must take the form, bearing the voter's original signature, to the Clerk's Office during business hours to have it certified, with identification for both people. A proxy can act for only one person unless they are voting for a parent, grandparent, child, grandchild, brother, sister or spouse."
+    },
+    {
+      "kind": "note",
+      "text": "Dates, hours and locations are as published by the Town of Halton Hills on October 8, 2026; the Town's Voting page is the authority if anything changes. The Town also lists October 27 as the day results are declared and November 15 as the start of the new term of Council."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Voting",
+      "url": "https://www.haltonhills.ca/voting-locations",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Municipal Elections",
+      "url": "https://www.haltonhills.ca/election",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Municipal Elections",
+      "url": "https://www.halton.ca/the-region/regional-council-and-committees/municipal-elections",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "relatedStories": [
+    "halton-hills-2026-election-certified-candidates"
+  ]
+}

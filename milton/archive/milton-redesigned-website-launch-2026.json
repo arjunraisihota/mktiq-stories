@@ -1,0 +1,82 @@
+{
+  "slug": "milton-redesigned-website-launch-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-10"
+  },
+  "headline": "Town of Milton launches a redesigned milton.ca; residents asked to update old bookmarks",
+  "dek": "The Town relaunched milton.ca on October 7 with simpler navigation, plain-language pages and more accessibility tools. It warns that search engines may show outdated links for a few days and asks residents to update saved bookmarks.",
+  "summary": "Milton relaunched its website on October 7; old bookmarks and search links may break.",
+  "tldr": [
+    "The Town of Milton launched its redesigned website, milton.ca, on October 7, 2026.",
+    "The Town says the new site has simpler navigation, rewritten plain-language content, more accessibility options and a mobile-friendly layout.",
+    "Search engines may take a few days to index the new pages, so some search results may lead to moved or missing pages in the meantime."
+  ],
+  "whyItMatters": "Residents who reach Town services through saved links or search results may land on pages that have moved while search engines catch up.",
+  "publishedAt": "2026-10-10",
+  "eventDate": "2026-10-07",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton launches a redesigned milton.ca website",
+  "seoDescription": "The Town of Milton relaunched milton.ca on October 7, 2026 with simpler navigation and plain-language pages. What changed and what to do about old links.",
+  "relatedStories": [
+    "milton-property-tax-portal-launch-2026"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton launched a redesigned version of its website, milton.ca, on October 7, 2026. The Town says the update changes how content is organized, displayed and accessed, to help residents, businesses and visitors find services and information faster."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Simpler navigation, with redesigned landing pages, organized menus and clear page descriptions.",
+        "Enhanced search to help people find information faster.",
+        "Contact details that are easier to find, with clearer department descriptions, phone numbers and contact form links.",
+        "More accessibility options, including adjustable contrast, text size and text spacing, and highlighted links.",
+        "\"What's on this page\" links on many pages, so readers can jump straight to a section.",
+        "Content rewritten in plain language, and standard page templates for a consistent, mobile-friendly layout."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Old links and bookmarks",
+      "id": "old-links"
+    },
+    {
+      "kind": "p",
+      "text": "The Town is encouraging residents to update bookmarked pages they saved before the relaunch. It says external search engines such as Google may take a few days to index the refreshed pages, so some search results may temporarily lead to pages that have moved or no longer exist. If a page cannot be found, the Town suggests using the website's own search or navigation menus."
+    },
+    {
+      "kind": "p",
+      "text": "The Town describes the new website as part of its commitment to invest in technology to improve the customer experience as Milton grows. Feedback on the new site can be sent through the Town's Contact Customer Experience form, linked from the Welcome to the redesigned Milton.ca page."
+    },
+    {
+      "kind": "note",
+      "text": "Details are as published by the Town of Milton on its news page and its page describing the redesign."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Town of Milton launches refreshed website",
+      "url": "https://www.milton.ca/news/posts/town-of-milton-launches-refreshed-website/",
+      "published": "2026-10-07",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Welcome to the redesigned Milton.ca",
+      "url": "https://www.milton.ca/business-development/welcome-to-the-redesigned-miltonca/",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

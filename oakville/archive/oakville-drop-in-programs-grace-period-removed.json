@@ -1,0 +1,91 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-10"
+  },
+  "slug": "oakville-drop-in-programs-grace-period-removed",
+  "headline": "Oakville has ended the 15-minute grace period for all drop-in recreation programs",
+  "dek": "Since October 1, latecomers to Town drop-in programs no longer have 15 minutes to claim a reserved spot. Registered participants in line by the start time go first, and walk-ins are admitted as space allows.",
+  "summary": "Town drop-in programs no longer hold a reserved spot for 15 minutes after the start time.",
+  "tldr": [
+    "The Town of Oakville removed the 15-minute grace period for all drop-in programs on October 1, 2026.",
+    "Pre-registered participants in line before or at the start time are admitted first; walk-ins get in as space allows, and spots cannot be held for others.",
+    "A May 2025 pilot had already removed the grace period for several high-demand programs."
+  ],
+  "whyItMatters": "Anyone who reserves a spot in a Town drop-in program and arrives after the start time can now lose it, with no refund if the program fills.",
+  "publishedAt": "2026-10-10",
+  "eventDate": "2026-10-01",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville ends drop-in program 15-minute grace period",
+  "seoDescription": "Since October 1, 2026, Town of Oakville drop-in programs no longer hold reserved spots for 15 minutes. Who gets in first, and how waitlists work.",
+  "keyDates": [
+    {
+      "date": "2026-10-01",
+      "precision": "day",
+      "label": "Grace period removed for all drop-in programs",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville removed the 15-minute grace period for all of its drop-in programs effective October 1, 2026, according to a public notice posted on September 23. The grace period had let a participant who reserved a spot arrive up to 15 minutes after the start time and still claim it. A pilot that began in May 2025 had already removed it for several high-demand programs; the Town says that pilot reduced wait times, improved access and made better use of available space."
+    },
+    {
+      "kind": "facts",
+      "caption": "How admission now works, as set out by the Town",
+      "rows": [
+        {
+          "label": "Who goes first",
+          "value": "Pre-registered participants in line before or at the start time"
+        },
+        {
+          "label": "Walk-ins",
+          "value": "Admitted as space allows"
+        },
+        {
+          "label": "Holding spots",
+          "value": "Not allowed by calls, messages or friends"
+        },
+        {
+          "label": "Arriving late",
+          "value": "If a reserved spot has been given to someone waiting and the program is full, you cannot join; you may wait for space, but no refund is given"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Waitlists",
+      "id": "waitlists"
+    },
+    {
+      "kind": "p",
+      "text": "Where the option is offered, participants can join a waitlist for a full program. If a spot opens or extra sessions are added in advance, the Town contacts the next person by email, and that person has 48 hours to respond before the spot passes to the next name on the list. The Town recommends reserving a spot for anyone planning to arrive at the start time, and arriving a few minutes early to check in."
+    },
+    {
+      "kind": "note",
+      "text": "Questions and feedback go to the Town at recreation@oakville.ca or 905-815-2000. The notice applies to the Town's drop-in programs; registered courses are not mentioned."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Effective October 1, 2026, the Town of Oakville is removing the 15 minute grace period for all drop-in programs",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-public-notices-archive/effective-october-1-2026-the-town-of-oakville-is-removing-the-15-minute-grace-period-for-all-drop/",
+      "published": "2026-09-23",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

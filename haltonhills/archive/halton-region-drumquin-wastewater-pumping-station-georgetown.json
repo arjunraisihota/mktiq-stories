@@ -1,0 +1,119 @@
+{
+  "slug": "halton-region-drumquin-wastewater-pumping-station-georgetown",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Halton Region's Drumquin wastewater pumping station, built to serve Georgetown's growth, is in service",
+  "dek": "The Region said on March 23, 2026 that the Drumquin station, part of a $180 million project with 15 km of new mains to the Mid-Halton plant in Oakville, is ready to serve Georgetown and parts of Milton and up to 480,000 people.",
+  "summary": "The Region's Drumquin wastewater pumping station, sized for Georgetown's growth, is in service.",
+  "tldr": [
+    "Halton Region said on March 23, 2026 that the Drumquin Wastewater Pumping Station, completed in 2025, is ready to serve Georgetown and parts of Milton.",
+    "It is part of a $180 million investment that includes 15 km of new mains carrying wastewater south to the Mid-Halton plant in Oakville.",
+    "The Region says it can serve up to 480,000 current and future residents and move up to 1,200 litres a second."
+  ],
+  "whyItMatters": "New homes and businesses cannot be built without sewer capacity, and the Region presents Drumquin as the capacity that lets Georgetown and the Trafalgar Road corridor keep growing.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-03-23",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing",
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Drumquin wastewater station ready to serve Georgetown",
+  "seoDescription": "Halton Region's Drumquin wastewater pumping station, part of a $180 million project, is ready to serve Georgetown and parts of Milton.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Region announced",
+      "id": "announced"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region announced on March 23, 2026 that its Drumquin Wastewater Pumping Station was complete and ready to serve residents in Georgetown and parts of Milton. The station was finished in 2025. The Region described it as one of the largest pumping stations in Halton and said it will support new homes and businesses in North Halton, including new development along the Trafalgar Road corridor."
+    },
+    {
+      "kind": "facts",
+      "caption": "Drumquin Wastewater Pumping Station, per Halton Region's March 23, 2026 article",
+      "rows": [
+        {
+          "label": "Project",
+          "value": "Part of a $180 million wastewater investment, including 15 km of new mains"
+        },
+        {
+          "label": "Where wastewater goes",
+          "value": "South to the Mid-Halton Wastewater Treatment Plant in Oakville"
+        },
+        {
+          "label": "Communities served",
+          "value": "Georgetown and parts of Milton"
+        },
+        {
+          "label": "Capacity",
+          "value": "Up to 480,000 current and future residents"
+        },
+        {
+          "label": "Flow",
+          "value": "Up to 1,200 litres of wastewater per second"
+        },
+        {
+          "label": "Completed",
+          "value": "2025"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "Drumquin is a lift station in a mostly gravity-fed system. Sewer pipes are laid on a gentle slope so wastewater flows downhill on its own, but pipes can only be buried so deep. When the flow reaches that limit, the station's pumps lift it back up near the surface so gravity can carry it the rest of the way to the treatment plant. The Region says the pumps run only when needed, which saves energy and lowers operating and maintenance costs."
+    },
+    {
+      "kind": "p",
+      "text": "The Region also says the station was built with spare capacity for sudden surges in flow during extreme weather or other unexpected events, to help prevent overflows and protect nearby waterways."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters for Georgetown",
+      "id": "georgetown"
+    },
+    {
+      "kind": "p",
+      "text": "Wastewater capacity is one of the things that decides how fast a town can grow. The Region says Drumquin supports local housing targets and servicing for community growth, and it names Georgetown first among the communities it serves. Georgetown is also where two of the Town's planned new residential areas, the Vision Georgetown lands and the Georgetown expansion lands, are located. The article does not say which Georgetown neighbourhoods drain to the station or when new connections will be made."
+    },
+    {
+      "kind": "p",
+      "text": "The station is one piece of a larger program. The Region says it has $5.2 billion in planned water, wastewater and transportation investments through 2031, set out in its recently updated Integrated Master Plan."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands",
+      "id": "now"
+    },
+    {
+      "kind": "p",
+      "text": "When the Region's article was checked on November 10, 2026, it still described the station as complete and ready to serve Georgetown and parts of Milton. Questions about Regional wastewater service go to Halton Region at 311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Get pumped! Halton's Drumquin Wastewater Pumping Station is ready to go!",
+      "url": "https://www.halton.ca/news/halton-highlights/2026/get-pumped-halton-s-drumquin-wastewater-pumping-station-is-ready-to-go",
+      "published": "2026-03-23",
+      "retrieved": "2026-11-10"
+    }
+  ],
+  "relatedStories": [
+    "vision-georgetown-mattamy-model-homes-phase-1",
+    "georgetown-expansion-lands-secondary-plan-hospital-site",
+    "halton-hills-growth-areas-premier-gateway-and-georgetown-expansion-lands-explained"
+  ]
+}

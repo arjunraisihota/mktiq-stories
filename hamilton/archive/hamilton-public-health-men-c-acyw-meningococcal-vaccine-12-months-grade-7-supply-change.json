@@ -1,0 +1,100 @@
+{
+  "slug": "hamilton-public-health-men-c-acyw-meningococcal-vaccine-12-months-grade-7-supply-change",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-26"
+  },
+  "headline": "Hamilton Public Health stops supplying the Men-C-C vaccine; babies' 12-month meningococcal shot is now the four-strain Men-C-ACYW",
+  "dek": "Hamilton Public Health told health care providers on November 23 that it no longer has the Men-C-C meningococcal vaccine and will supply only Men-C-ACYW, which Ontario now uses for routine shots at 12 months of age and in Grade 7.",
+  "summary": "Hamilton Public Health now supplies only Men-C-ACYW meningococcal vaccine; Ontario's routine doses are at 12 months and Grade 7.",
+  "tldr": [
+    "Hamilton Public Health says it no longer has Men-C-C vaccine and will supply health care providers only with Men-C-ACYW, which covers meningococcal groups A, C, Y and W.",
+    "Under Ontario's updated program, Men-C-ACYW is given routinely at 12 months of age and when a child reaches Grade 7.",
+    "Ontario's Ministry of Health has reserved single-dose Nimenrix for high-risk patients; routine orders will be filled with Menveo."
+  ],
+  "whyItMatters": "Parents of children approaching their first birthday will see a different meningococcal vaccine at the 12-month visit as clinics in Hamilton use up their last Men-C-C doses.",
+  "publishedAt": "2026-11-26",
+  "eventDate": "2026-11-23",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "schools"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton meningococcal vaccine: Men-C-ACYW at 12 months",
+  "seoDescription": "Hamilton Public Health no longer supplies Men-C-C. Ontario's routine meningococcal shot at 12 months and in Grade 7 is now Men-C-ACYW (Menveo for routine orders).",
+  "relatedStories": [
+    "hamilton-hpv-vaccine-grade-7-12-students-2026",
+    "hamilton-public-health-fluzone-high-dose-flu-vaccine-out-of-stock-substitutes-november-2026"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "change"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health told health care providers in a November 23, 2026 memo that it no longer has Men-C-C vaccine available. From now on it will supply providers only with Men-C-ACYW, a conjugate vaccine that protects against meningococcal serogroups A, C, Y and W. Men-C-C protects against serogroup C only."
+    },
+    {
+      "kind": "p",
+      "text": "The memo says that, as set out in an earlier September 10, 2026 memo, Men-C-C vaccines will no longer be available in Canada once current inventory runs out, and Ontario has moved to Men-C-ACYW for routine childhood immunization."
+    },
+    {
+      "kind": "section",
+      "heading": "When children get it",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "Under Ontario's updated publicly funded program, the memo says, Men-C-ACYW should be given routinely at 12 months of age and when the child reaches Grade 7. Providers are told to keep using any Men-C-C they still have until it runs out or expires, then switch to Men-C-ACYW for the 12-month dose and for catch-up shots."
+    },
+    {
+      "kind": "facts",
+      "caption": "From Hamilton Public Health's November 23, 2026 memo",
+      "rows": [
+        {
+          "label": "Routine doses",
+          "value": "12 months of age, and Grade 7"
+        },
+        {
+          "label": "Vaccine supplied by Hamilton Public Health",
+          "value": "Men-C-ACYW only"
+        },
+        {
+          "label": "Routine orders",
+          "value": "Filled with Menveo"
+        },
+        {
+          "label": "Nimenrix (single-dose)",
+          "value": "Reserved for high-risk patients, per Ontario's Ministry of Health"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "For clinics",
+      "id": "clinics"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario's Ministry of Health has directed that single-dose Nimenrix be reserved for high-risk patients only, the memo says. Providers who need Men-C-ACYW for a high-risk patient must submit a high-risk vaccine order form; routine orders are submitted on the routine form and will be supplied with Menveo."
+    },
+    {
+      "kind": "p",
+      "text": "The memo does not say whether children who already received Men-C-C at 12 months need any additional dose. Families with questions can ask their health care provider, and providers can contact Hamilton Public Health."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Meningococcal Vaccine Supply Update",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/meningococcal-vaccine-supply-update",
+      "published": "2026-11-23",
+      "retrieved": "2026-11-26"
+    }
+  ]
+}

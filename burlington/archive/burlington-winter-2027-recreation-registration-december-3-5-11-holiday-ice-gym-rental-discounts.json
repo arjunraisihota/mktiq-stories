@@ -1,0 +1,141 @@
+{
+  "slug": "burlington-winter-2027-recreation-registration-december-3-5-11-holiday-ice-gym-rental-discounts",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-28"
+  },
+  "headline": "Burlington winter 2027 program registration opens Dec. 3 for adults, Dec. 5 for swim lessons and March Break camps",
+  "dek": "Residents can register for winter adult programs from Thursday, Dec. 3 at 7 a.m. and for swimming lessons, aquatic leadership and March Break camps from Saturday, Dec. 5 at 9 a.m. Ice and gym rentals are discounted Dec. 1 to Jan. 3.",
+  "summary": "Winter 2027 registration opens Dec. 3 (adults) and Dec. 5 (swim, March Break); non-residents Dec. 11.",
+  "tldr": [
+    "Resident registration: winter adult programs Thursday, Dec. 3 at 7 a.m.; swimming lessons, Aquatic Leadership and March Break camps Saturday, Dec. 5 at 9 a.m.",
+    "Non-residents can register for all four from Friday, Dec. 11 at 9 a.m.; programs have been viewable online since Nov. 25.",
+    "The City is also discounting all ice rink and gym rental bookings between Dec. 1, 2026 and Jan. 3, 2027."
+  ],
+  "whyItMatters": "Popular classes, swim lessons and March Break camp spots fill quickly, so families who want them need to be online when resident registration opens.",
+  "publishedAt": "2026-11-28",
+  "eventDate": "2026-11-27",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "relatedStories": [
+    "burlington-free-holiday-skating-december-21-2026-january-2-2027-arena-schedule",
+    "burlington-neighbourhood-rinks-community-rooms-2026"
+  ],
+  "seoTitle": "Burlington winter 2027 registration: Dec. 3 and Dec. 5",
+  "seoDescription": "Burlington winter 2027 recreation registration opens Dec. 3 at 7 a.m. for adults and Dec. 5 at 9 a.m. for swim lessons and March Break camps.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Resident registration: winter adult programs, 7 a.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Resident registration: swimming lessons, Aquatic Leadership, March Break camps, 9 a.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Non-resident registration opens, 9 a.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "When registration opens",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington's winter 2027 recreation programs are posted online for preview, and registration opens in stages next week. In its November recreation newsletter, posted November 27, the City tells residents to bookmark the programs they want before registration opens and warns that spots fill fast."
+    },
+    {
+      "kind": "facts",
+      "caption": "Winter 2027 registration, per the City's registration page",
+      "rows": [
+        {
+          "label": "Winter adult programs",
+          "value": "Residents Thursday, Dec. 3 at 7 a.m.; non-residents Friday, Dec. 11 at 9 a.m."
+        },
+        {
+          "label": "Winter swimming lessons",
+          "value": "Residents Saturday, Dec. 5 at 9 a.m.; non-residents Dec. 11 at 9 a.m."
+        },
+        {
+          "label": "Winter Aquatic Leadership programs",
+          "value": "Residents Dec. 5 at 9 a.m.; non-residents Dec. 11 at 9 a.m."
+        },
+        {
+          "label": "March Break camps",
+          "value": "Residents Dec. 5 at 9 a.m.; non-residents Dec. 11 at 9 a.m."
+        },
+        {
+          "label": "Viewable online",
+          "value": "Since Nov. 25"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How the online queue works",
+      "id": "queue"
+    },
+    {
+      "kind": "p",
+      "text": "On resident registration mornings the City uses a virtual waiting room and queue for online registration. Residents log into their Live & Play account, go to Course Registration and can join the waiting room up to 15 minutes before registration opens; for a 7 a.m. start, that is between 6:45 and 6:59 a.m."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "When registration opens, everyone in the waiting room is randomly assigned a place in the queue, and the screen shows an estimated wait.",
+        "Do not close or refresh the browser while waiting; the City says you may lose your place.",
+        "When it is your turn you move to registration automatically, choose activities and check out as usual."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's recreation customer service line is 905-335-7738 for help in person, by phone or by email."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday ice and gym rentals at a discount",
+      "id": "rentals"
+    },
+    {
+      "kind": "p",
+      "text": "The same newsletter says the City is offering discounts on all ice rink and gym rental bookings between Dec. 1, 2026 and Jan. 3, 2027, and suggests family skate parties, hockey games with friends, or booking a single or double gym at Alton, Brant Hills or Tansley Woods for volleyball, basketball, badminton or pickleball. Rentals are booked through the City's rent-a-facility page."
+    },
+    {
+      "kind": "note",
+      "text": "The newsletter does not say how large the rental discount is. Free public holiday skating at City arenas, Dec. 21 to Jan. 2, is a separate program covered in our earlier story."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Recreation Newsletter - November 2026",
+      "url": "https://www.burlington.ca/news-and-notices/posts/recreation-community-and-culture-newsletter/recreation-newsletter-november-2026/",
+      "published": "2026-11-27",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Registering for a Program (Winter 2027 registration)",
+      "url": "https://www.burlington.ca/recreation/registering-for-a-program/",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Rent a Facility or Park",
+      "url": "https://www.burlington.ca/parks-facilities-and-rentals/rent-a-facility-or-park/",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

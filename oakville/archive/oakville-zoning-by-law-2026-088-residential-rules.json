@@ -1,0 +1,106 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-02"
+  },
+  "slug": "oakville-zoning-by-law-2026-088-residential-rules",
+  "headline": "Oakville rewrites residential zoning rules town-wide with By-law 2026-088",
+  "dek": "Council has passed a town-wide amendment to Zoning By-law 2014-014 that changes residential rules across all seven wards — lot sizes, yards, lot coverage, floor area, additional-residential-unit setbacks, and height tied to roof slope.",
+  "summary": "A town-wide zoning amendment changes residential lot, yard and height rules across Oakville.",
+  "tldr": [
+    "Council passed By-law 2026-088 on June 15, 2026, a town-wide amendment to Zoning By-law 2014-014 covering all seven wards.",
+    "It changes residential lot sizes, yards, lot coverage, floor area, additional-residential-unit setbacks, and height tied to roof slope.",
+    "The deadline to appeal to the Ontario Land Tribunal was July 13, 2026."
+  ],
+  "whyItMatters": "The new rules govern what homeowners across Oakville can build or add, from additions to second units.",
+  "publishedAt": "2026-10-02",
+  "eventDate": "2026-06-23",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville's town-wide zoning rewrite (2026-088)",
+  "seoDescription": "Oakville passed By-law 2026-088, a town-wide change to residential zoning: lot sizes, yards, coverage, floor area, ARU setbacks and roof-slope heights.",
+  "keyDates": [
+    {
+      "date": "2026-06-15",
+      "precision": "day",
+      "label": "Council passes By-law 2026-088",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-07-13",
+      "precision": "day",
+      "label": "Deadline to appeal to the Ontario Land Tribunal",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "A town-wide change",
+      "id": "a-town-wide-change"
+    },
+    {
+      "kind": "p",
+      "text": "On June 15, 2026, Council passed By-law 2026-088, amending Zoning By-law 2014-014 for all lands it covers — across Wards 1 through 7. The notice was published on June 23."
+    },
+    {
+      "kind": "section",
+      "heading": "What changes for homeowners",
+      "id": "what-changes"
+    },
+    {
+      "kind": "p",
+      "text": "The amendment streamlines and consolidates zones, updating minimum lot frontages and areas and the related rules for minimum yards, residential floor area and lot coverage, and it renames the 'RL' residential symbol to 'R'. It adds height requirements based on roof slope, driveway setbacks, soft-landscaping requirements and minimum yards for additional residential units, and changes rules for side yards, window wells, lot coverage and garage area."
+    },
+    {
+      "kind": "facts",
+      "caption": "The amendment",
+      "rows": [
+        {
+          "label": "By-law",
+          "value": "2026-088"
+        },
+        {
+          "label": "Amends",
+          "value": "Zoning By-law 2014-014"
+        },
+        {
+          "label": "Scope",
+          "value": "All lands, Wards 1–7"
+        },
+        {
+          "label": "Passed",
+          "value": "June 15, 2026"
+        },
+        {
+          "label": "Appeal deadline",
+          "value": "July 13, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other changes",
+      "id": "other-changes"
+    },
+    {
+      "kind": "p",
+      "text": "The amendment also converts the '-0' suffix zone to an overlay, removes main-wall proportionality requirements, replaces 'prohibited' with 'not permitted' for certain uses, and updates Heritage Conservation District special provisions. Appeals to the Ontario Land Tribunal were filed with the Town Clerk with the Tribunal's fee; the planner on the file is Catherine Buckerfield, 905-845-6601 extension 2084."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of passing of Zoning By-law Amendment for all lands subject to Zoning By-law 2014-014",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-planning-public-notices-archive/notice-of-passing-of-zoning-by-law-amendment-for-all-lands-subject-to-zoning-by-law-2014-014/",
+      "published": "2026-06-23",
+      "retrieved": "2026-10-02"
+    }
+  ]
+}

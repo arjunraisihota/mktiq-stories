@@ -1,0 +1,101 @@
+{
+  "slug": "burlington-no-1-sideroad-closed-november-18-december-11-2026-culvert-walkers-line",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-18"
+  },
+  "headline": "No. 1 Sideroad is closed near Walkers Line from November 18 to December 11 for a culvert replacement",
+  "dek": "The City of Burlington is replacing a culvert on No. 1 Sideroad near 3528 Walkers Line. There is no through access between Guelph Line and Walkers Line; local traffic can reach that part of the road from Guelph Line.",
+  "summary": "No. 1 Sideroad near 3528 Walkers Line is closed November 18 to December 11, 2026 for a culvert replacement.",
+  "tldr": [
+    "The City of Burlington has closed part of No. 1 Sideroad, near 3528 Walkers Line, from November 18 to December 11, 2026.",
+    "There is no through access between Guelph Line and Walkers Line; the City says this portion of the road is accessible via Guelph Line for local traffic.",
+    "The work replaces a culvert: the existing pipe is removed and replaced to improve drainage capacity, the City says."
+  ],
+  "whyItMatters": "Drivers who use No. 1 Sideroad to cross between Guelph Line and Walkers Line need another route for more than three weeks.",
+  "publishedAt": "2026-11-18",
+  "eventDate": "2026-11-13",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "No. 1 Sideroad closed Nov. 18 to Dec. 11, Burlington",
+  "seoDescription": "No. 1 Sideroad near 3528 Walkers Line in Burlington is closed Nov. 18 to Dec. 11, 2026 for a culvert replacement. No through access from Guelph Line.",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "No. 1 Sideroad closure near Walkers Line scheduled to end",
+      "detail": "The City lists the closure as November 18 to December 11, 2026.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "closed"
+    },
+    {
+      "kind": "p",
+      "text": "Part of No. 1 Sideroad in rural Burlington is closed from Wednesday, November 18 to December 11, 2026 while the City replaces a culvert near 3528 Walkers Line. The City of Burlington posted the closure in a notice dated November 13."
+    },
+    {
+      "kind": "p",
+      "text": "There will be no through access between Guelph Line and Walkers Line, the notice says. This portion of No. 1 Sideroad will be accessible via Guelph Line for local traffic, and the City says detour routes will be in place. The notice links a detour map; it does not describe the detour in words or give daily working hours."
+    },
+    {
+      "kind": "facts",
+      "caption": "No. 1 Sideroad closure, from the City's notice",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "No. 1 Sideroad near 3528 Walkers Line"
+        },
+        {
+          "label": "When",
+          "value": "November 18 to December 11, 2026"
+        },
+        {
+          "label": "Through traffic",
+          "value": "No through access between Guelph Line and Walkers Line"
+        },
+        {
+          "label": "Local traffic",
+          "value": "Accessible via Guelph Line"
+        },
+        {
+          "label": "Reason",
+          "value": "Culvert replacement"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The work",
+      "id": "work"
+    },
+    {
+      "kind": "p",
+      "text": "The existing pipe will be removed and replaced to improve drainage capacity and long-term performance, according to the City. Erosion and sediment control measures will be in place during construction. Afterwards the surrounding slope will be restored, compacted and replanted, and the City says areas affected by construction, including the roadway, will be fully restored."
+    },
+    {
+      "kind": "p",
+      "text": "The City asks people to avoid the construction area during the project."
+    },
+    {
+      "kind": "note",
+      "text": "Dates and access details are from the City of Burlington's notice of November 13, 2026, read on November 18. The City keeps an online map of road closures and restrictions."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "No. 1 Sideroad Closure, Nov. 18-Dec. 11",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-closures-and-restrictions/no-1-sideroad-closure-nov-18-dec-11/",
+      "published": "2026-11-13",
+      "retrieved": "2026-11-18"
+    }
+  ]
+}

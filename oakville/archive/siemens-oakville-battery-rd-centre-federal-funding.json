@@ -1,0 +1,113 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-06"
+  },
+  "slug": "siemens-oakville-battery-rd-centre-federal-funding",
+  "headline": "Ottawa is putting $23M into Siemens' battery-production R&D centre at its Oakville headquarters",
+  "dek": "The federal government is investing $23 million in a $70-million Siemens Canada project to scale up its global AI research centre for battery production, based at its Canadian headquarters in Oakville. Minister Mélanie Joly announced it on 21 April 2026.",
+  "summary": "A $23-million federal investment in Siemens' Oakville-based global battery-production R&D centre.",
+  "tldr": [
+    "The Government of Canada is investing $23 million in a $70-million Siemens Canada project, part of a broader $150-million Siemens investment.",
+    "It scales up Siemens' Global AI Manufacturing Technologies R&D Centre for Battery Production, based at the company's Canadian headquarters in Oakville.",
+    "Siemens says the project maintains 3,310 jobs and adds 90 full-time roles and 625 co-op positions across Oakville, Toronto and Kitchener-Waterloo."
+  ],
+  "whyItMatters": "A global R&D mandate and the jobs behind it anchor a major employer at its Canadian headquarters in Oakville, and the public money attaches federal strings to keeping that work in Canada.",
+  "publishedAt": "2026-10-06",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ottawa funds Siemens' Oakville battery R&D centre",
+  "seoDescription": "A $23-million federal investment backs Siemens' $70-million project to grow its global AI battery-production R&D centre at its Oakville headquarters.",
+  "keyDates": [],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what-happened"
+    },
+    {
+      "kind": "p",
+      "text": "On 21 April 2026, at the Hannover Messe trade fair in Germany, Industry Minister Mélanie Joly announced a $23-million federal investment, through the Strategic Response Fund, toward a $70-million Siemens Canada project. The federal government describes the project as part of a broader $150-million Siemens investment to scale up its Global AI Manufacturing Technologies Research and Development Centre for Battery Production."
+    },
+    {
+      "kind": "section",
+      "heading": "What the centre does",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The centre is based at Siemens Canada's headquarters in Oakville, with related work in Toronto and Kitchener-Waterloo. Its focus is advancing battery efficiency and production methods — deploying industrial artificial intelligence to optimise battery manufacturing and reduce waste — and developing and commercialising technologies meant to address barriers in the global battery sector."
+    },
+    {
+      "kind": "facts",
+      "caption": "As stated by the Government of Canada and Siemens",
+      "rows": [
+        {
+          "label": "Federal investment",
+          "value": "$23 million (Strategic Response Fund)"
+        },
+        {
+          "label": "Project value",
+          "value": "$70 million"
+        },
+        {
+          "label": "Broader Siemens investment",
+          "value": "$150 million"
+        },
+        {
+          "label": "Jobs maintained",
+          "value": "3,310"
+        },
+        {
+          "label": "New full-time jobs",
+          "value": "90"
+        },
+        {
+          "label": "Co-op positions",
+          "value": "625"
+        },
+        {
+          "label": "Announced",
+          "value": "21 April 2026, Hannover Messe"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville trades on being a place companies choose, and the town's own investment reporting leans on this project as a marquee example. Beneath the headline figures, the substance for Oakville is an anchor: a multinational keeping its Canadian headquarters and a global research mandate in town, with thousands of jobs attached and a fresh reason — public money with conditions — to keep them here. That matters for the employment land this publication tracks, which is finite and under pressure as the same designations are eyed for housing."
+    },
+    {
+      "kind": "note",
+      "text": "The figures above are as stated by the Government of Canada and Siemens. OakvilleIQ has not independently verified the job counts or the value of the project."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Canada",
+      "title": "Minister Joly announces $23 million investment in major Siemens' $70 million project for a Canadian R&D centre while at Hannover Messe in Germany",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/04/minister-joly-announces-23-million-investment-in-major-siemens-70-million-project-for-a-canadian-rd-centre-while-at-hannover-messe-in-germany.html",
+      "published": "2026-04-21",
+      "retrieved": "2026-10-06"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Town releases Economic Development Annual Report",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/town-releases-economic-development-annual-report/",
+      "retrieved": "2026-10-06"
+    }
+  ],
+  "relatedStories": [
+    "oakville-site-selection-ranking-2026"
+  ]
+}

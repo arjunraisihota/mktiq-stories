@@ -1,0 +1,106 @@
+{
+  "slug": "hamilton-pedestrian-collision-kenilworth-avenue-north-november-5",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-09"
+  },
+  "headline": "Hamilton police appeal for witnesses after a woman was critically hurt on Kenilworth Avenue North",
+  "dek": "Hamilton Police are asking for witnesses and dashcam footage after a 19-year-old woman on the roadway was struck by a vehicle on Kenilworth Avenue North late on November 5 and taken to hospital with life-threatening injuries.",
+  "summary": "Police seek witnesses after a woman was critically hurt by a vehicle on Kenilworth Avenue North.",
+  "tldr": [
+    "Hamilton Police are appealing for witnesses and dashcam or surveillance footage from Kenilworth Avenue North late on November 5, 2026.",
+    "A 19-year-old woman who was on the roadway, between Britannia and Hope avenues, was struck by a southbound Honda Civic and taken to hospital with life-threatening injuries.",
+    "The male driver was not hurt, remained at the scene and is cooperating; the Collision Reconstruction Unit has carriage of the investigation."
+  ],
+  "whyItMatters": "Investigators are asking the public for footage and accounts that could help reconstruct how a pedestrian came to be critically injured on a busy east-end street.",
+  "publishedAt": "2026-11-09",
+  "eventDate": "2026-11-05",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Police seek witnesses after Kenilworth Avenue collision",
+  "seoDescription": "Hamilton Police appeal for witnesses after a 19-year-old woman was critically injured by a vehicle on Kenilworth Avenue North on November 5, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-11-05",
+      "precision": "day",
+      "label": "Collision on Kenilworth Avenue North, just before midnight",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The appeal for witnesses",
+      "id": "appeal"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Police are asking anyone who witnessed a serious collision on Kenilworth Avenue North, or who has dashcam or surveillance footage from the area at the time, to contact investigators. The collision happened just before midnight on Thursday, November 5, 2026, on Kenilworth Avenue North between Britannia Avenue and Hope Avenue."
+    },
+    {
+      "kind": "section",
+      "heading": "What police reported",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "According to the Service, a 19-year-old woman who was on the roadway was struck by a southbound Honda Civic and was taken to hospital with life-threatening injuries. The male driver was not injured, remained at the scene, and is cooperating with investigators."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the Service has released",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Just before midnight, Thursday, November 5, 2026"
+        },
+        {
+          "label": "Where",
+          "value": "Kenilworth Avenue North, between Britannia and Hope avenues"
+        },
+        {
+          "label": "Injured",
+          "value": "A 19-year-old woman, on the roadway, with life-threatening injuries"
+        },
+        {
+          "label": "Vehicle",
+          "value": "A southbound Honda Civic"
+        },
+        {
+          "label": "Driver",
+          "value": "A man, not injured, remained at the scene and is cooperating"
+        },
+        {
+          "label": "Carriage",
+          "value": "Hamilton Police Collision Reconstruction Unit"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The release does not say whether any charges have been laid, and the investigation is continuing. This report does not name the injured woman."
+    },
+    {
+      "kind": "section",
+      "heading": "How to contact police",
+      "id": "contact"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone with information, dashcam footage or surveillance video is asked to contact the Hamilton Police Collision Reconstruction Office at 905-546-4753."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Police Service",
+      "title": "Pedestrian Seriously Injured in Collision on Kenilworth",
+      "url": "https://hamiltonpolice.on.ca/news/pedestrian-seriously-injured-in-collision-on-kenilworth/",
+      "published": "2026-11-06",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": []
+}

@@ -1,0 +1,148 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-03"
+  },
+  "slug": "oakville-driveway-windrow-snow-clearing-2026",
+  "headline": "Oakville's driveway snow-clearing program is open, with a priority window for seniors until October 15",
+  "dek": "The Town's paid service that clears the ridge of plowed snow from the foot of your driveway is taking winter sign-ups, with early priority for residents 65 and older or with a disability, a $190.27-plus-HST seasonal fee, and only 1,100 spots.",
+  "summary": "Registration is open for the Town's paid driveway windrow snow-clearing, with seniors first until October 15.",
+  "tldr": [
+    "Phase 1 registration (Oct 1–15) is reserved for residents 65 or older or with a disability; Phase 2 (Oct 16–Nov 7) opens to all residents.",
+    "It costs $190.27 plus HST per driveway for the season, is non-refundable, and is capped at 1,100 driveways, first-come.",
+    "Clearing runs December 1 to March 31 and only starts after at least 7.5 cm of snow once roads are plowed."
+  ],
+  "whyItMatters": "The windrow — the heavy bank a plow leaves across your driveway — is often what traps residents who can't shovel it, and the priority window and 1,100-spot cap make timing matter.",
+  "publishedAt": "2026-10-03",
+  "updatedAt": "2026-11-09",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville driveway windrow snow-clearing: how to register",
+  "seoDescription": "Sign-ups are open for Oakville's driveway windrow snow-clearing. Seniors and residents with disabilities register first, to October 15; $190.27 plus HST.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Registration has closed",
+      "id": "registration-closed"
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 9: Registration for the 2026-27 season was scheduled to close on Saturday, November 7, or sooner if all 1,100 spots filled, so sign-ups for this winter are over. The Town had not published a notice on whether the cap was reached when OakvilleIQ checked on November 9. For residents who registered, clearing runs from December 1, 2026 to March 31, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "What the program does",
+      "id": "what-it-does"
+    },
+    {
+      "kind": "p",
+      "text": "When a road plow clears the street, it pushes a ridge of snow — a windrow — across the bottom of every driveway it passes, often onto a driveway the resident has already shovelled. The Town's Driveway Windrow Snow Clearing program sends a contractor to clear that ridge for registered households, clearing roughly 80 per cent of the driveway width. It does not clear to bare pavement, and it does not clear the rest of the driveway."
+    },
+    {
+      "kind": "section",
+      "heading": "Who can register, and when",
+      "id": "who-and-when"
+    },
+    {
+      "kind": "p",
+      "text": "Registration opens in two phases through the Town's online services. From October 1 to October 15, advance priority registration is open only to residents who are 65 or older, or who have a physical disability or medical condition. From October 16 to November 7, registration opens town-wide to all residents. Spots are limited, so the priority window matters for those who qualify."
+    },
+    {
+      "kind": "facts",
+      "caption": "Registration phases",
+      "rows": [
+        {
+          "label": "Phase 1 — October 1 to 15",
+          "value": "Priority: residents 65 or older, or with a physical disability or medical condition"
+        },
+        {
+          "label": "Phase 2 — October 16 to November 7",
+          "value": "Open to all Oakville residents"
+        },
+        {
+          "label": "Basis",
+          "value": "First-come, first-served, through the Town's online services"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Cost and limits",
+      "id": "cost-and-limits"
+    },
+    {
+      "kind": "p",
+      "text": "The service costs a non-refundable $190.27 plus HST per driveway entrance for the whole season, paid at registration. The program is capped at 1,100 driveways, and registration closes early if that cap is reached before November 7. Because it is first-come, first-served, reaching the cap — not the calendar — can end sign-ups."
+    },
+    {
+      "kind": "section",
+      "heading": "When clearing actually happens",
+      "id": "when-clearing"
+    },
+    {
+      "kind": "p",
+      "text": "The service period runs from December 1, 2026 to March 31, 2027. Clearing is only triggered once at least 7.5 centimetres of snow has accumulated after a snow event ends and the roads have been plowed — so a dusting will not bring the contractor out, but the ridge left by a real storm should be cleared."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key details",
+      "rows": [
+        {
+          "label": "Seasonal fee",
+          "value": "$190.27 plus HST per driveway entrance, non-refundable"
+        },
+        {
+          "label": "Cap",
+          "value": "1,100 driveways"
+        },
+        {
+          "label": "Service period",
+          "value": "December 1, 2026 to March 31, 2027"
+        },
+        {
+          "label": "Trigger",
+          "value": "At least 7.5 cm of snow after a snow event, once roads are plowed"
+        },
+        {
+          "label": "Coverage",
+          "value": "About 80 per cent of the driveway width, not to bare pavement"
+        }
+      ]
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-10-15",
+      "precision": "day",
+      "label": "Phase 1 priority registration closes",
+      "detail": "Priority window for residents 65+ or with a disability.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-11-07",
+      "precision": "day",
+      "label": "General registration closes",
+      "calendarLabel": "Driveway windrow snow-clearing registration closes",
+      "detail": "Or earlier, if the 1,100-driveway cap is reached first.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Windrow clearing service begins",
+      "kind": "milestone"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Phased registration for the Town's Driveway Windrow Snow Clearing Program opens in October",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/phased-registration-for-the-town%E2%80%99s-driveway-windrow-snow-clearing-program-opens-in-october/",
+      "published": "2026-09-23",
+      "retrieved": "2026-10-03"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "milton-kindergarten-open-houses-2027",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-09"
+  },
+  "headline": "Starting Kindergarten in 2027? Milton's public and Catholic boards hold open houses October 28 and November 12",
+  "dek": "Families with children starting Kindergarten in Milton in September 2027 can attend a Halton District School Board open house at Cedar Ridge Public School on October 28 or a Halton Catholic board open house at St. Josephine Bakhita on November 12.",
+  "summary": "Kindergarten 2027 open houses in Milton: HDSB on October 28, HCDSB on November 12.",
+  "tldr": [
+    "HDSB: Wednesday, October 28, 6:30–7:30 p.m., Cedar Ridge Public School, 815 Kennedy Cir.; no registration needed.",
+    "HCDSB: Thursday, November 12, 6:30–7:30 p.m., St. Josephine Bakhita C.E.S., 390 Gordon Krantz Avenue.",
+    "Year 1 Kindergarten in September 2027 is for children who turn four by December 31, 2027."
+  ],
+  "whyItMatters": "The HDSB says Kindergarten registration for September 2027 opens in October 2026, and each board has scheduled one Milton session for families to see classrooms and ask questions.",
+  "publishedAt": "2026-10-09",
+  "author": "MiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Kindergarten 2027 open houses: Oct. 28 and Nov. 12",
+  "seoDescription": "The HDSB holds a Kindergarten open house in Milton on October 28 at Cedar Ridge PS, and the HCDSB on November 12 at St. Josephine Bakhita C.E.S.",
+  "keyDates": [
+    {
+      "date": "2026-10-28",
+      "precision": "day",
+      "label": "HDSB Kindergarten open house, Cedar Ridge Public School",
+      "detail": "6:30–7:30 p.m. at 815 Kennedy Cir., Milton. No registration required.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-11-12",
+      "precision": "day",
+      "label": "HCDSB Kindergarten open house, St. Josephine Bakhita C.E.S.",
+      "detail": "6:30–7:30 p.m. at 390 Gordon Krantz Avenue, Milton. Optional sign-up form for planning.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The Milton sessions",
+      "id": "sessions"
+    },
+    {
+      "kind": "p",
+      "text": "Halton's public and Catholic school boards are both holding fall open houses for families whose children will start Kindergarten in September 2027. Each board is holding one session in Milton, as part of a series across Halton."
+    },
+    {
+      "kind": "facts",
+      "caption": "Kindergarten open houses in Milton, fall 2026",
+      "rows": [
+        {
+          "label": "Halton District School Board (public)",
+          "value": "Wednesday, October 28, 2026, 6:30–7:30 p.m., Cedar Ridge Public School, 815 Kennedy Cir."
+        },
+        {
+          "label": "Halton Catholic District School Board",
+          "value": "Thursday, November 12, 2026, 6:30–7:30 p.m., St. Josephine Bakhita C.E.S., 390 Gordon Krantz Avenue"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Public board (HDSB)",
+      "id": "hdsb"
+    },
+    {
+      "kind": "p",
+      "text": "The HDSB says no registration is needed for its open houses, and families may attend any of the board's sessions, which are also being held in Burlington, Oakville, Georgetown and Acton. At the open house, families can explore Kindergarten classrooms, meet board staff, learn about the Kindergarten program, get information on before- and after-school care and from community partners, and pick up a free children's book and tote bag."
+    },
+    {
+      "kind": "p",
+      "text": "The HDSB says families with children beginning Kindergarten in September 2027 can register starting in October 2026, either in person or through the online pre-registration form on the board's website."
+    },
+    {
+      "kind": "section",
+      "heading": "Catholic board (HCDSB)",
+      "id": "hcdsb"
+    },
+    {
+      "kind": "p",
+      "text": "The HCDSB is holding four open houses across Halton, including the Milton session. The board says they give a general overview of its full-day, two-year Kindergarten program and are not specific to the host schools; families receive school-specific details in 2027 after registering at their designated home school. Parents can fill out a sign-up form, which the board says is for planning purposes only. Visitors can tour a Kindergarten classroom and school library and meet staff and representatives of the board's before- and after-school programs."
+    },
+    {
+      "kind": "section",
+      "heading": "Who is eligible for September 2027",
+      "id": "eligibility"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Year 1 (Junior) Kindergarten: children who are four years old on or before December 31, 2027.",
+        "Year 2 (Senior) Kindergarten: children who are five years old on or before December 31, 2027."
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Dates, times and locations are from each board's September 29, 2026 release. Both boards publish full registration details on their Kindergarten pages."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton District School Board",
+      "title": "Halton District School Board hosts Calling All Three-Year Olds Kindergarten Open Houses in Oct. and Nov.",
+      "url": "https://www.hdsb.ca/news-spotlight-on-schools/posts/halton-district-school-board-hosts-calling-all-three-year-olds-kindergarten-open-houses-in-oct-and-nov/",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-09"
+    },
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Journey into Kindergarten with HCDSB! Explore Fall Open Houses",
+      "url": "https://www.hcdsb.org/2026/09/journey-into-kindergarten-with-hcdsb-explore-fall-open-houses/",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-09"
+    }
+  ],
+  "relatedStories": [
+    "hdsb-milton-13-public-school-trudeau-drive"
+  ]
+}

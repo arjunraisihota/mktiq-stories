@@ -1,0 +1,108 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-10"
+  },
+  "slug": "oakville-fall-flooding-prevention-tips-2026",
+  "headline": "Leaves, downspouts and sump pumps: the Town of Oakville's fall checklist for cutting flood risk at home",
+  "dek": "With fall rain and leaves arriving, the Town of Oakville is asking residents to clear drains, check sump pumps and point downspouts away from foundations, and reminds owners that drainage on private property is their responsibility.",
+  "summary": "The Town's fall checklist for keeping water out of Oakville homes, and who to call.",
+  "tldr": [
+    "The Town asks residents to clear eavestroughs, downspouts, window wells, swales and nearby street catch basins of leaves before heavy fall rain.",
+    "Check that sump pumps work, maintain backwater valves, and direct downspouts away from the foundation.",
+    "Basement and wastewater flooding go to Halton Region (311); street, ditch, culvert and catch basin flooding go to the Town (905-845-6601)."
+  ],
+  "whyItMatters": "Fallen leaves can block catch basins and drains just as fall storms arrive, and the Town says grading, swales, ditches and driveway culverts on private lots are the owner's job.",
+  "publishedAt": "2026-10-10",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville fall flooding tips: protect your property",
+  "seoDescription": "The Town of Oakville's fall flood checklist: clear leaves from drains and catch basins, test sump pumps, redirect downspouts, and know who to call.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town is asking",
+      "id": "what-town-asks"
+    },
+    {
+      "kind": "p",
+      "text": "In an October 5 news release, the Town of Oakville reminded residents that fall brings intense rainfall, strong winds and large amounts of fallen leaves that can clog catch basins, roadside drains, eavestroughs and downspouts. It asked homeowners to take simple preventive steps now to protect their property and help the stormwater system cope when heavy rain hits."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Clear leaves and debris from eavestroughs, downspouts, window wells and drainage swales.",
+        "Keep the catch basins on your street free of leaves and anything else that blocks water.",
+        "Make sure sump pumps are working properly.",
+        "Point downspouts away from the foundation and toward suitable drainage areas.",
+        "Check the basement regularly for signs of water getting in, and maintain backwater valves according to the manufacturer's recommendations.",
+        "Store important documents and valuables where water is less likely to reach them, and keep an emergency preparedness kit for your family and pets.",
+        "Sign up for Conservation Halton and Credit Valley Conservation flood messages, and for the Town's e-Alerts for weather emergencies."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Whose job is the drainage",
+      "id": "responsibility"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says private drainage is generally the property owner's responsibility. Homeowners are expected to maintain lot grading, swales, downspouts, ditches and driveway culverts so water drains properly and does not affect neighbouring properties. The release notes that basement flooding can happen when intense rain exceeds the capacity of drainage systems or when private infrastructure is not maintained. The Town says it continues to invest in stormwater infrastructure and flood mitigation, but that more frequent and intense extreme weather makes property-level preparation increasingly important."
+    },
+    {
+      "kind": "section",
+      "heading": "Who to call",
+      "id": "who-to-call"
+    },
+    {
+      "kind": "facts",
+      "caption": "Flooding contacts, as listed on the Town of Oakville's Flooding page",
+      "rows": [
+        {
+          "label": "Town of Oakville — 905-845-6601",
+          "value": "Catch basin, ditch or culvert flooding; stormwater ponds; creek blockages; water pooling on roads or sidewalks; flooding from neighbouring construction; park, trail or Town facility drainage; harbours"
+        },
+        {
+          "label": "Halton Region — 311 or 905-825-6000",
+          "value": "Basement flooding; wastewater flooding; watermains; fire hydrants"
+        },
+        {
+          "label": "Immediate danger",
+          "value": "Call 911"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For basement flooding, the Town's Flooding page also points residents to Halton Region's enhanced basement flooding program and the Region's guidance on what to do after a flood. The Town adds that it does not advise homeowners on insurance, and that residents should contact their own insurer about claims."
+    },
+    {
+      "kind": "note",
+      "text": "Tips and contacts are as published by the Town of Oakville in its October 5, 2026 news release and on its Flooding page, read on October 10, 2026. Details of Halton Region's basement flooding program are on the Region's website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Town encourages residents to take practical steps to reduce flooding risks on their property",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/town-encourages-residents-to-take-practical-steps-to-reduce-flooding-risks-on-their-property/",
+      "published": "2026-10-05",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Flooding",
+      "url": "https://www.oakville.ca/home-environment/flooding/",
+      "retrieved": "2026-10-10"
+    }
+  ],
+  "relatedStories": [
+    "oakville-fall-loose-leaf-collection-2026"
+  ]
+}

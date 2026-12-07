@@ -1,0 +1,184 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-10"
+  },
+  "slug": "1295-sixth-line-four-storey-townhouses-approved",
+  "headline": "Council approved four-storey townhouses at 1295 Sixth Line after a six-storey plan was scaled back",
+  "dek": "On June 16, 2025, Oakville Council redesignated and rezoned 1295 Sixth Line in College Park for housing of up to four storeys. The applicant had first proposed a six-storey, 70-unit apartment building in 2024.",
+  "summary": "A six-storey apartment plan at 1295 Sixth Line became four-storey townhouses, approved in June 2025.",
+  "tldr": [
+    "Council approved an Official Plan amendment and rezoning for 1295 Sixth Line on June 16, 2025, allowing housing of up to four storeys.",
+    "Creditmills Development Group first applied in 2024 for a six-storey, 70-unit apartment building; the Town's records now show 28 townhouses.",
+    "No appeal appears in the Ontario Land Tribunal's records, and the Official Plan amendment took effect on July 25, 2025."
+  ],
+  "whyItMatters": "The decision turned a low-density lot beside established homes on Sixth Line into a high-density site, but at a smaller scale than neighbours were first shown.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2025-06-16",
+  "author": "OakvilleIQ Newsroom",
+  "place": {
+    "focal": [
+      {
+        "development": "1295-sixth-line",
+        "label": "1295 Sixth Line"
+      }
+    ]
+  },
+  "topic": "development",
+  "alsoIn": [
+    "housing"
+  ],
+  "neighbourhoods": [
+    "college-park"
+  ],
+  "townWide": false,
+  "developments": [
+    "1295-sixth-line"
+  ],
+  "seoTitle": "1295 Sixth Line: four-storey townhouses approved",
+  "seoDescription": "Oakville Council approved four-storey townhouses at 1295 Sixth Line on June 16, 2025, after a six-storey, 70-unit apartment plan was scaled back.",
+  "relatedStories": [
+    "1493-sixth-line-190-affordable-rental-apartments-daycare-approved"
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "the-decision"
+    },
+    {
+      "kind": "p",
+      "text": "On June 16, 2025, Oakville's Planning and Development Council approved two applications by Creditmills Development Group for 1295 Sixth Line, on the east side of Sixth Line between Sewell Drive and McCraney Street East in Ward 5. By-law 2025-104 adopted Official Plan Amendment 72, which changed the land from Low Density Residential to High Density Residential. By-law 2025-105 rezoned it. The motion, moved by Councillor Knoll and seconded by Councillor Grant, found the applications consistent with the Provincial Planning Statement and in conformity with the Livable Oakville Plan. The zoning by-law identifies the property as 1297 Sixth Line, formerly 1295."
+    },
+    {
+      "kind": "section",
+      "heading": "From six storeys to four",
+      "id": "scaled-back"
+    },
+    {
+      "kind": "p",
+      "text": "The file began in 2024 as a different building. The Town's notice of June 5, 2024 described an Official Plan amendment to allow a six-storey, 70-unit apartment building with 80 surface and underground parking spaces. At the statutory public meeting on July 8, 2024, residents told Council the building would add traffic near a stop sign, leave too little parking and bring garbage storage and delivery trucks close to neighbouring homes while cutting their sunlight. Council sent staff a list of questions for the recommendation report, among them the parking ratio, bicycle parking, the design of the entrance on Sixth Line and along the walkway to a school, the school board's comments, and whether a change from low to high density was justified."
+    },
+    {
+      "kind": "p",
+      "text": "The applicant came back in spring 2025 with a zoning application for a smaller project, which the Town deemed complete on May 2, 2025. The Town's project page says the proposal was revised to four-storey townhouse dwellings, and its planning applications layer records 28 townhouse units. Because the zoning application was new, the June 16, 2025 meeting was both its statutory public meeting and the recommendation meeting. Three residents spoke; the minutes record opposition to high density, a question about why medium density was not proposed, and concerns about the driveway, green space, traffic and property taxes."
+    },
+    {
+      "kind": "section",
+      "heading": "What the zoning allows",
+      "id": "zoning"
+    },
+    {
+      "kind": "p",
+      "text": "The rules now sit in Special Provision 438 of Zoning By-law 2014-014. The provision is written around building form rather than a fixed design: it permits townhouses, back-to-back townhouses and apartments, and it sets a floor on the number of homes as well as a ceiling on height."
+    },
+    {
+      "kind": "facts",
+      "caption": "Special Provision 438, 1297 Sixth Line",
+      "rows": [
+        {
+          "label": "Parent zone",
+          "value": "RM3"
+        },
+        {
+          "label": "Permitted",
+          "value": "Townhouses, back-to-back townhouses, apartments"
+        },
+        {
+          "label": "Maximum height",
+          "value": "4 storeys, 16 metres"
+        },
+        {
+          "label": "Minimum number of homes",
+          "value": "20"
+        },
+        {
+          "label": "Minimum southerly side yard",
+          "value": "7 metres"
+        },
+        {
+          "label": "Landscaping beside low-density lots",
+          "value": "At least 2.5 metres next to surface parking"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The last day to appeal was July 21, 2025. A search of the Ontario Land Tribunal's case-status database on November 9, 2026 found no case for the address or file number, and the Town's consolidated Official Plan lists Amendment 72 as in effect on July 25, 2025. The Town's planning layer shows both the Official Plan and zoning files as closed, with a Council decision date of June 16, 2025. As of the same check, that layer showed no site plan application for the property, the step that would come before building permits."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of passing Proposed Official Plan Amendment and Proposed Zoning By-law Amendment for 1295 Sixth Line",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2025-planning-public-notices-archive/notice-of-passing-proposed-opa-and-proposed-zba-for-1295-six/",
+      "published": "2025-06-30",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council minutes, June 16, 2025 (item 7.2)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=34708e9b-595f-412f-8f0c-ab6add8a3922&Agenda=PostMinutes&lang=English",
+      "published": "2025-06-16",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of complete application and statutory public meeting for a proposed Official Plan Amendment and Zoning By-law Amendment for 1295 Sixth Line, Creditmills Development Group, OPA1515.23 and Z.1515.23",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2025-planning-public-notices-archive/notice-of-complete-application-and-statutory-public-meeting-for-a-proposed-opa-zba-1295-sixth-line/",
+      "published": "2025-05-16",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Notice of complete application for Creditmills Development Group, 1295 Sixth Line, OPA1515.23",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2024-planning-public-notices-archive/notice-of-complete-application-for-creditmills-development-group-1295-sixth-line-opa1515-23/",
+      "published": "2024-06-05",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council minutes, July 8, 2024 (item 6.1)",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=63aa9766-44da-475c-b33f-08d55efe5405&Agenda=PostMinutes&lang=English",
+      "published": "2024-07-08",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Zoning By-law 2014-014 (consolidated), Special Provision 438",
+      "url": "https://www.oakville.ca/getmedia/4647ca61-1f11-4c65-9200-c3bafa6782a4/zoning-by-law-2014-014.pdf",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Livable Oakville Plan: Explanatory Notes and Table of Contents (amendment table)",
+      "url": "https://www.oakville.ca/getmedia/1120b2c8-26b4-4c07-bf62-075598b5b080/planning-livable-oakville-explanatory-notes-table-of-contents.pdf",
+      "published": "2026-04-28",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Creditmills Development Group - 1295 Sixth Line - OPA 1515.23 and Z.1515.23",
+      "url": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-5-development-and-site-plan-applications/creditmills-development-group-1295-sixth-line-opa-1515-23/",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning Applications (open data layer)",
+      "url": "https://services5.arcgis.com/QJebCdoMf4PF8fJP/arcgis/rest/services/PlanningApplications/FeatureServer/0",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Ontario Land Tribunal",
+      "title": "Case Status search",
+      "url": "https://jus-olt-prod.powerappsportals.com/en/e-status/",
+      "retrieved": "2026-11-09"
+    }
+  ]
+}

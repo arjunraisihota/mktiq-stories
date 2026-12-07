@@ -1,0 +1,96 @@
+{
+  "slug": "guelph-transit-route-20-woodlawn-michener-signals-five-stops-removed-november-22-2026",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-11-27"
+  },
+  "headline": "Guelph Transit reroutes Route 20 through new Woodlawn and Michener signals, dropping five stops and adding three",
+  "dek": "Since November 22, Guelph Transit's Route 20 has travelled straight through the new traffic signals at Woodlawn Road and Michener Road. Five stops on Woodlawn, Governors and Malcolm were discontinued and three new stops added.",
+  "summary": "Route 20 now runs through the Woodlawn–Michener signals; five stops closed, three added.",
+  "tldr": [
+    "New traffic signals at Woodlawn Road and Michener Road let Route 20 buses go straight through the intersection, starting November 22.",
+    "Five stops, numbers 2015 to 2019, were discontinued; three new stops, 6235, 6236 and 6237, were added on Malcolm Road and Michener Road."
+  ],
+  "whyItMatters": "Riders who used a Route 20 stop on Malcolm, Governors or Woodlawn near Michener need to check which stop now serves them.",
+  "publishedAt": "2026-11-27",
+  "eventDate": "2026-11-20",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Guelph Transit Route 20 changes: 5 stops removed, 3 added",
+  "seoDescription": "From November 22, Guelph Transit Route 20 uses the new Woodlawn Road and Michener Road signals. Five stops were discontinued and three new stops added.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "change"
+    },
+    {
+      "kind": "p",
+      "text": "Guelph Transit changed Route 20 on Sunday, November 22, to provide more efficient service, the City of Guelph said in a notice on November 20. New traffic signals at Woodlawn Road and Michener Road now let buses travel directly through the intersection, which the City says improves service to the industrial area and shortens travel times. To fit the new route, five stops were discontinued and three new stops were added."
+    },
+    {
+      "kind": "section",
+      "heading": "Stops discontinued and added",
+      "id": "stops"
+    },
+    {
+      "kind": "facts",
+      "caption": "Discontinued Route 20 stops (stop number)",
+      "rows": [
+        {
+          "label": "Woodlawn at Michener westbound",
+          "value": "2015"
+        },
+        {
+          "label": "Governors at Woodlawn northbound",
+          "value": "2016"
+        },
+        {
+          "label": "Malcolm at Michener eastbound",
+          "value": "2017"
+        },
+        {
+          "label": "30 Malcolm eastbound",
+          "value": "2018"
+        },
+        {
+          "label": "Malcolm at Elmira eastbound",
+          "value": "2019"
+        }
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "New Route 20 stops (stop number)",
+      "rows": [
+        {
+          "label": "15 Malcolm westbound",
+          "value": "6237"
+        },
+        {
+          "label": "31 Malcolm westbound",
+          "value": "6236"
+        },
+        {
+          "label": "Michener at Malcolm southbound",
+          "value": "6235"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "Guelph Transit takes questions at 519-822-1811 or transit@guelph.ca. The notice links to the Route 20 schedule page on guelph.ca for the updated timetable."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Guelph Transit Notice: New Route 20 service effective November 22",
+      "url": "https://guelph.ca/2026/11/guelph-transit-route-20-service-effective-november-22/",
+      "published": "2026-11-20",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

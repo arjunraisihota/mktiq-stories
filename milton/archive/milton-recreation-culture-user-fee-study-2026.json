@@ -1,0 +1,139 @@
+{
+  "slug": "milton-recreation-culture-user-fee-study-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-09"
+  },
+  "headline": "Milton is reviewing all its recreation and culture user fees, and residents can weigh in now",
+  "dek": "The Town of Milton is reviewing every recreation and culture user fee — programs, memberships, rentals, special events and the FirstOntario Arts Centre. No fees have changed yet; a draft report is due in early 2027, and residents can comment online.",
+  "summary": "Milton is reviewing all recreation and culture user fees; a draft report is due in early 2027.",
+  "tldr": [
+    "The Town of Milton is reviewing and updating its recreation and culture user fees and fee policies, covering drop-in and registered programs, memberships, facility and equipment rentals, special events and the FirstOntario Arts Centre Milton.",
+    "The project began in June 2026 and is in its review and benchmarking stage; current fees are set in User Fee By-law 064-2026, and no fees have changed yet.",
+    "A draft report is expected in early 2027 and Council would consider an updated by-law in July 2027; residents can comment now through the Feedback Forum on Let's Talk Milton."
+  ],
+  "whyItMatters": "User fees set what residents pay for skating, swimming, camps, memberships and room rentals, so the review's outcome will reach the household budget of anyone who uses a Milton recreation or culture program.",
+  "publishedAt": "2026-11-09",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton reviews its recreation and culture user fees",
+  "seoDescription": "The Town of Milton is reviewing all recreation and culture user fees, from programs and memberships to rentals and the FirstOntario Arts Centre. No fees have changed yet; residents can comment on Let's Talk Milton.",
+  "status": "under-review",
+  "statusAsOf": "2026-11-09",
+  "relatedStories": [
+    "milton-noise-bylaw-review-survey",
+    "milton-2027-budget-phone-survey-forum-research-november-2-27"
+  ],
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "month",
+      "label": "Draft report expected",
+      "detail": "The Town expects to release proposed fees for review and comment.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-04-01",
+      "precision": "month",
+      "label": "Comment period on proposed fees",
+      "detail": "A public comment period on the proposed fees is planned.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-07-01",
+      "precision": "month",
+      "label": "Council considers an updated User Fee By-law",
+      "detail": "Council is expected to consider an updated User Fee By-law and User Fee Policy.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is being reviewed",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton is reviewing and updating the user fees and fee policies for its recreation and culture services. The Town says the review covers the full range of what residents pay for, rather than any single program:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Drop-in and registered programs.",
+        "Memberships.",
+        "Facility and equipment rentals.",
+        "Special events.",
+        "Programs and services at the FirstOntario Arts Centre Milton."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where the review stands",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "The project began in June 2026 and is in its review, analysis and benchmarking stage, in which staff compare Milton's fees against other municipalities. The Town's current fees are set out in User Fee By-law 064-2026. Importantly for residents, no fees have changed as part of this study: the Town is gathering information and has not yet proposed any new rates."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can share views now through the Feedback Forum on the Let's Talk Milton project page, or subscribe to the project newsletter to be notified when the draft report and proposed fees are posted. The Town has not set a hard deadline for general feedback; the firm milestones are the draft report in early 2027, a comment period on proposed fees in the spring, and Council's consideration of an updated by-law in July 2027."
+    },
+    {
+      "kind": "note",
+      "text": "This fee study is separate from the Town's 2027 budget telephone survey, which Forum Research is running from November 2 to 27, 2026 with randomly selected residents."
+    },
+    {
+      "kind": "facts",
+      "caption": "Recreation and Culture User Fee Study, as set out by the Town of Milton",
+      "rows": [
+        {
+          "label": "Project started",
+          "value": "June 2026"
+        },
+        {
+          "label": "Current stage",
+          "value": "Review, analysis and benchmarking (Q4 2026)"
+        },
+        {
+          "label": "Current fees",
+          "value": "User Fee By-law 064-2026"
+        },
+        {
+          "label": "Draft report",
+          "value": "Expected Q1 2027"
+        },
+        {
+          "label": "Comment period on proposed fees",
+          "value": "Q2 2027"
+        },
+        {
+          "label": "Council consideration",
+          "value": "July 2027"
+        },
+        {
+          "label": "Have your say",
+          "value": "Feedback Forum on Let's Talk Milton"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Recreation and Culture User Fee Study",
+      "url": "https://www.letstalkmilton.ca/recreation-user-fee-study",
+      "retrieved": "2026-11-09"
+    }
+  ]
+}

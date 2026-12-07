@@ -1,0 +1,136 @@
+{
+  "slug": "hamilton-public-health-sheraton-hamilton-hotel-foodborne-illness-investigation-kitchen-closed",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-17"
+  },
+  "headline": "Hamilton Public Health orders Sheraton Hamilton Hotel kitchen closed while it investigates reports of foodborne illness",
+  "dek": "Two groups who dined at banquets at the Sheraton Hamilton Hotel, 116 King Street West, between November 5 and 7 have reported suspected foodborne illness, Hamilton Public Health says. No source has been confirmed and no hospitalizations have been reported.",
+  "summary": "Hamilton Public Health closed the Sheraton Hamilton Hotel's kitchen while it investigates illness reports.",
+  "tldr": [
+    "Hamilton Public Health is investigating reports of potential foodborne illness from two groups who dined in a banquet setting at the Sheraton Hamilton Hotel between November 5 and 7, 2026.",
+    "It ordered the hotel's kitchen temporarily closed as of November 10 as a precaution; no food item or source has been confirmed, and no hospitalizations have been reported.",
+    "Anyone who ate at the hotel from November 5 to 10 and has symptoms is asked to report it to Public Health at 905-546-2424 ext. 7970."
+  ],
+  "whyItMatters": "Public Health is asking anyone who ate at the hotel from November 5 to 10 and became ill to come forward, and the kitchen stays closed until it approves a reopening.",
+  "publishedAt": "2026-11-17",
+  "eventDate": "2026-11-13",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "town-hall",
+    "business"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Sheraton Hamilton kitchen closed in illness investigation",
+  "seoDescription": "Hamilton Public Health ordered the Sheraton Hamilton Hotel kitchen closed Nov. 10 while it investigates reports of foodborne illness after two banquets.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Public Health says",
+      "id": "what-public-health-says"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Health is investigating reports of potential foodborne illness associated with the Sheraton Hamilton Hotel at 116 King Street West, the City said in a release on November 13, 2026. So far, two groups who dined in a banquet setting at the hotel between November 5 and November 7 have reported suspected cases. No hospitalizations have been reported."
+    },
+    {
+      "kind": "p",
+      "text": "Public Health says it was notified on November 9 and began following up with the groups reporting gastrointestinal illness that day. The investigation is continuing. The release says there is, at this time, no specific food item and no confirmed source of the reported illnesses, and it does not say how many people have become ill."
+    },
+    {
+      "kind": "section",
+      "heading": "The kitchen is closed",
+      "id": "kitchen-closed"
+    },
+    {
+      "kind": "p",
+      "text": "While the investigation continues, Public Health has ordered the hotel's kitchen temporarily closed, effective November 10, 2026, describing the order as a precaution to protect public health. The kitchen cannot reopen until Public Health approves it. Events at the hotel may go ahead with food prepared at an outside location, under Public Health's review and oversight."
+    },
+    {
+      "kind": "p",
+      "text": "Public health inspectors are in regular contact with the operator to review food handling and sanitation practices and are collecting samples for laboratory testing, the release says."
+    },
+    {
+      "kind": "facts",
+      "caption": "The investigation so far, per Hamilton Public Health's November 13, 2026 release",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "Sheraton Hamilton Hotel, 116 King Street West"
+        },
+        {
+          "label": "Reports",
+          "value": "Two groups who dined in a banquet setting, November 5 to 7, 2026"
+        },
+        {
+          "label": "Hospitalizations",
+          "value": "None reported"
+        },
+        {
+          "label": "Public Health notified",
+          "value": "November 9, 2026"
+        },
+        {
+          "label": "Kitchen closure",
+          "value": "Ordered effective November 10, 2026; reopening needs Public Health approval"
+        },
+        {
+          "label": "Source of illness",
+          "value": "Not confirmed; no specific food item identified"
+        },
+        {
+          "label": "To report illness",
+          "value": "905-546-2424 ext. 7970"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "If you ate there",
+      "id": "if-you-ate-there"
+    },
+    {
+      "kind": "p",
+      "text": "Public Health's advice is for people who ate at the Sheraton Hamilton Hotel from November 5 to November 10, 2026. The symptoms reported are diarrhea, vomiting, fever, nausea and abdominal cramps. Anyone in that group who has symptoms should:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Seek medical attention if symptoms are severe or getting worse; those without a health-care provider can call Health811 at 811.",
+        "Stay home while ill and for at least 48 hours after symptoms end.",
+        "Wash hands well and often, and clean and disinfect commonly touched surfaces.",
+        "Not prepare food for others while ill with vomiting or diarrhea, or for at least 48 hours afterwards.",
+        "Report the illness to Hamilton Public Health at 905-546-2424 ext. 7970. The line is monitored from 8:30 a.m. to 4:30 p.m., and callers outside those hours are asked to leave a voicemail."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "People who were at the hotel during that period and feel well are asked to watch for symptoms and keep up good hand hygiene and safe food handling."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Public Health says it will provide updates as more information becomes available. As of November 17, the City had not published a further release on the investigation. Its inspection reports for food premises are posted at hamilton.ca/HealthInspection."
+    },
+    {
+      "kind": "note",
+      "text": "All details are from the City of Hamilton's November 13, 2026 release, read on November 17, 2026. This story will be updated when Public Health reports a cause or lifts the closure order."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Hamilton Public Health investigating reports of foodborne illness associated with the Sheraton Hamilton Hotel",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-public-health-investigating-reports-foodborne",
+      "published": "2026-11-13",
+      "retrieved": "2026-11-17"
+    }
+  ]
+}

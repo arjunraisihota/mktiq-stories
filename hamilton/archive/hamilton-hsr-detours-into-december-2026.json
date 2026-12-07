@@ -1,0 +1,100 @@
+{
+  "slug": "hamilton-hsr-detours-into-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-25"
+  },
+  "headline": "HSR detours on Routes 1, 4, 10 and 41 are posted to run into December, with downtown crane work rerouting more buses",
+  "dek": "HSR's schedules and detours page lists the Main and Ottawa detour to December 7 and a Route 4 Bayfront detour at Nash Road and King Street to December 21, plus daytime crane-work detours on five downtown routes.",
+  "summary": "Main and Ottawa detour runs to December 7; Route 4 Nash Road detour to December 21.",
+  "tldr": [
+    "Routes 1/1A King, 10 B-Line and 41 Mohawk are on detour around the Main and Ottawa closure from August 17 to December 7, 2026; HSR says the dates depend on construction progress.",
+    "Route 4 Bayfront is detoured around Nash Road at King Street from 6 am to 5 pm, August 31 to December 21.",
+    "Crane work downtown detours Routes 4, 7, 8, 9 and 99 from 9 am to 4 pm; the page gives no end date."
+  ],
+  "whyItMatters": "Riders on these routes may find their usual stops out of service for weeks, and the detours change where to board in two parts of the city.",
+  "publishedAt": "2026-10-25",
+  "eventDate": "2026-10-14",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "HSR detours to December 2026: Routes 1, 4, 10, 41",
+  "seoDescription": "HSR detours posted into December 2026: Main and Ottawa to December 7, Route 4 at Nash Road to December 21, and downtown crane work on Routes 4, 7, 8, 9 and 99.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "HSR detour for the Main and Ottawa closure scheduled to end",
+      "detail": "Routes 1/1A King, 10 B-Line and 41 Mohawk; HSR says the dates are subject to change with construction progress.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Route 4 Bayfront detour at Nash Road scheduled to end",
+      "detail": "In effect 6 am to 5 pm from August 31.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Main and Ottawa: Routes 1, 10 and 41",
+      "id": "main-ottawa"
+    },
+    {
+      "kind": "p",
+      "text": "The City's HSR schedules and detours page lists a detour of Routes 1/1A King, 10 B-Line and 41 Mohawk because of construction at Main Street East and Ottawa Street North, with operating dates of Monday, August 17 to Monday, December 7, 2026. The page notes that the dates depend on construction progress and points to hamilton.ca/MainOttawa for the latest information. Our earlier story on the intersection closure said it was expected to last about four months; the December 7 date comes from HSR's detour listing."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 1/1A King: westbound buses turn onto Edgemont Street North, Dunsmure Road and King Street East; eastbound buses use Ottawa Street South, Maple Avenue and Edgemont Street South.",
+        "Route 10 B-Line: runs via Kenilworth Avenue North, Cannon Street East and Gage Avenue North, with temporary stops at Main at Crosthwaite, Cannon at Ottawa and Gage at King.",
+        "Route 41 Mohawk: runs via Gage Avenue North and Cannon Street East, with several Ottawa Street stops near the intersection out of service."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Route 4 Bayfront at Nash Road",
+      "id": "route-4-nash"
+    },
+    {
+      "kind": "p",
+      "text": "A separate detour of Route 4 Bayfront for construction operates from 6 am to 5 pm from August 31 to December 21, 2026. Northbound from King Street and Nash Road, buses continue east on King Street, then use Owen Place, Greenford Drive, Dover Drive and Nash Road. Southbound from Nash Road and Rainbow Drive, buses use Rainbow Drive, Orphir Road, Potruff Road, King Street and Quigley Road. Northbound, the stops at 105 Nash Road, Nash opposite Denten Street, Nash opposite Rainbow Drive and Nash at King Street are out of service and riders can use King Street at Nash Road; southbound, Nash at King Street and 2673 King Street are out of service. The City's closures list separately shows lane restrictions at Nash Road, King Street and Queenston Road for water works to the end of December."
+    },
+    {
+      "kind": "section",
+      "heading": "Downtown crane work",
+      "id": "crane-work"
+    },
+    {
+      "kind": "p",
+      "text": "The page also lists crane-work detours between 9 am and 4 pm on Routes 4 Bayfront, 7 Locke, 8 York and 9 Rock Gardens, effective October 6, and a later notice, effective October 14, that adds Route 99 Waterfront. Eastbound Routes 4 and 7 leave Bay Street at Main Street, and westbound Routes 8 and 9 turn from Bay Street at King Street onto King Street, Hess Street and Cannon Street. Stops out of service include Bay opposite George, Bay at King, Bay at Vine, York opposite Park, York opposite MacNab and Cannon at Hess. Route 4 has a temporary stop at James Street and Rebecca Street. Neither notice gives an end date."
+    },
+    {
+      "kind": "note",
+      "text": "Detours change often. HSR's schedules and detours page carries each full stop list and map, and the HSR information line is 905-546-2489."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "HSR Schedules & Detours",
+      "url": "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Scheduled Lane Restrictions & Road Closures",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/driving-traffic/lane-restrictions-and-road-closures",
+      "published": "2026-10-23",
+      "retrieved": "2026-10-25"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-main-ottawa-intersection-closure"
+  ]
+}

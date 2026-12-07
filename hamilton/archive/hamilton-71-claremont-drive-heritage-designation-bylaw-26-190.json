@@ -1,0 +1,124 @@
+{
+  "slug": "hamilton-71-claremont-drive-heritage-designation-bylaw-26-190",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-09"
+  },
+  "headline": "Hamilton City Council designates 71 Claremont Drive a heritage property under By-law 26-190",
+  "dek": "Council passed By-law 26-190 on November 7, designating 71 Claremont Drive as a property of cultural heritage value under Part IV of the Ontario Heritage Act. The notice was published November 9, opening a 30-day window to appeal to the Ontario Land Tribunal.",
+  "summary": "Council designates 71 Claremont Drive under the Ontario Heritage Act; 30-day appeal window opens.",
+  "tldr": [
+    "City Council passed By-law 26-190 on November 7, 2026, designating 71 Claremont Drive under Part IV of the Ontario Heritage Act.",
+    "The City Clerk published the formal notice of passing on November 9, 2026.",
+    "An objection may be appealed to the Ontario Land Tribunal within 30 days of publication, under section 41(4) of the Act."
+  ],
+  "whyItMatters": "A Part IV designation gives the property legal protection under the Ontario Heritage Act, so its owner must obtain Council's consent before altering or demolishing the building.",
+  "publishedAt": "2026-11-09",
+  "eventDate": "2026-11-07",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "neighbourhoods"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "status": "approved",
+  "statusAsOf": "2026-11-09",
+  "seoTitle": "71 Claremont Drive designated under Ontario Heritage Act",
+  "seoDescription": "Hamilton Council passed By-law 26-190 designating 71 Claremont Drive under the Ontario Heritage Act, with 30 days to appeal to the Ontario Land Tribunal.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Deadline to appeal the 71 Claremont Drive designation to the Ontario Land Tribunal",
+      "detail": "An objection must be filed within 30 days of the November 9 publication, under section 41(4) of the Ontario Heritage Act.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton City Council has designated 71 Claremont Drive as a property of cultural heritage value under Part IV of the Ontario Heritage Act. According to the City's public notice, Council passed By-law 26-190 on November 7, 2026, and the City Clerk, Matthew Trennum, published the formal notice of its passing on November 9, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the City's notice of passing (published November 9, 2026)",
+      "rows": [
+        {
+          "label": "Property",
+          "value": "71 Claremont Drive, Hamilton"
+        },
+        {
+          "label": "By-law",
+          "value": "26-190"
+        },
+        {
+          "label": "Passed by Council",
+          "value": "November 7, 2026"
+        },
+        {
+          "label": "Notice published",
+          "value": "November 9, 2026"
+        },
+        {
+          "label": "Authority",
+          "value": "Part IV of the Ontario Heritage Act"
+        },
+        {
+          "label": "Appeal route",
+          "value": "Ontario Land Tribunal, under section 41(4) of the Act"
+        },
+        {
+          "label": "Appeal window",
+          "value": "Within 30 days of publication"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the property was designated",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "The public notice sets out only what the by-law does; it does not state the reasons for the designation. Those reasons are contained in the City's designation report, which includes a Statement of Cultural Heritage Value and a description of the property's heritage attributes. The notice does not reproduce that statement."
+    },
+    {
+      "kind": "p",
+      "text": "The City's heritage documentation identifies 71 Claremont Drive as the former gatehouse of the Auchmar estate on the west Mountain and describes it as a rare surviving example of a gatehouse in Hamilton. Readers seeking the full reasons for the designation should consult the City's designation report for the property."
+    },
+    {
+      "kind": "note",
+      "text": "A Part IV designation applies to a single property rather than a district. Once a property is designated, its owner must apply to Council for consent before making alterations that could affect its heritage attributes, or before demolishing or removing a building or structure on the land."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "Any person who objects to the by-law may appeal to the Ontario Land Tribunal within 30 days of the November 9 publication, by giving the Tribunal and the City Clerk a notice of appeal setting out the objection and the reasons for it, together with the Tribunal's fee. If no appeal is filed, the designation stands."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Passing of By-law to Designate 71 Claremont Drive, Hamilton",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/passing-by-law-designate-71-claremont-drive-hamilton",
+      "published": "2026-11-09",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-king-james-downtown-heritage-designations",
+    "hamilton-ancaster-wilson-street-east-heritage-designation-notices",
+    "hamilton-heritage-register-january-1-2027-listed-properties"
+  ]
+}

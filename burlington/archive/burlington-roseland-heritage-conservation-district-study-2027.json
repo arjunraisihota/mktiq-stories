@@ -1,0 +1,122 @@
+{
+  "slug": "burlington-roseland-heritage-conservation-district-study-2027",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-14"
+  },
+  "headline": "Council directs staff to cost a heritage conservation district study for more than 300 Roseland properties",
+  "dek": "The study would be roughly ten times the size of Burlington's first heritage district on Burlington Avenue. Heritage staff are to report back in the first quarter of 2027 with a budget and scope.",
+  "summary": "Burlington Council approved a motion directing heritage planning staff to research the budget for a heritage conservation district study covering more than 300 Roseland properties, with a report back in Q1 2027.",
+  "tldr": [
+    "Council approved Councillor Shawna Stolte's motion on September 29, directing heritage planning staff to cost a heritage conservation district study covering more than 300 properties in the Roseland neighbourhood.",
+    "Staff are to report back in Q1 2027 with a cost estimate for retaining a consultant to assess Roseland's eligibility for heritage designation under Part V of the Ontario Heritage Act.",
+    "A community meeting on June 9, 2026 drew majority support for continuing the process, but Council has not yet committed to the study itself or its funding."
+  ],
+  "whyItMatters": "If the study proceeds and leads to designation, alterations and development within Roseland would be guided by a heritage conservation district plan. Burlington's only existing HCD, on Burlington Avenue, covers 33 properties — Roseland would be about ten times that scale.",
+  "publishedAt": "2026-10-14",
+  "eventDate": "2026-09-29",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "development",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [
+    "roseland"
+  ],
+  "records": {
+    "heritageRegister": true
+  },
+  "townWide": false,
+  "seoTitle": "Burlington Roseland heritage study: what Council decided",
+  "seoDescription": "Burlington Council directed heritage staff to cost a study of 300+ Roseland properties for potential heritage designation under the Ontario Heritage Act. Report due Q1 2027.",
+  "keyDates": [
+    {
+      "date": "2026-06-09",
+      "precision": "day",
+      "label": "Roseland community meeting",
+      "detail": "Majority of attendees expressed interest in exploring a heritage conservation district.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-09-29",
+      "precision": "day",
+      "label": "Council approved the motion",
+      "detail": "Councillor Stolte's motion directing staff to report back with a budget for the study.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "month",
+      "label": "Staff report due (Q1 2027)",
+      "detail": "Budget and scope for retaining a consultant to assess Roseland's eligibility.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council decided",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington Council approved a motion from Ward 4 Councillor Shawna Stolte on September 29, 2026, directing the Director of Community Planning to research the budget required for a heritage conservation district study covering more than 300 properties in the Roseland neighbourhood and report back in Q1 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The motion was first presented at the Committee of the Whole on September 14 as COW-20-26 and ratified by Council on September 29. It carries no immediate financial commitment — the report will give Council the cost estimate and scope it needs to decide whether to proceed."
+    },
+    {
+      "kind": "section",
+      "heading": "What a heritage conservation district means",
+      "id": "hcd"
+    },
+    {
+      "kind": "p",
+      "text": "Under Part V of the Ontario Heritage Act, a municipality can designate a heritage conservation district after completing a study that identifies heritage attributes and assesses the area's cultural heritage value. Once designated, alterations, demolitions and new development within the district are guided by a heritage conservation district plan and reviewed against that plan before permits are issued."
+    },
+    {
+      "kind": "p",
+      "text": "Burlington designated its first heritage conservation district — the Burlington Avenue and Ontario Street HCD — by By-law 08-2026 on March 2, 2026. That district covers 33 properties. The Roseland study would assess more than 300, making it roughly ten times the scale."
+    },
+    {
+      "kind": "section",
+      "heading": "Community engagement so far",
+      "id": "engagement"
+    },
+    {
+      "kind": "p",
+      "text": "Heritage Planner Chloe Richer held a community meeting in Roseland on June 9, 2026. The motion memo says the majority of attendees expressed interest in continuing the process of exploring a heritage conservation district. She reported the community's interest to the Heritage Burlington Advisory Committee on June 10."
+    },
+    {
+      "kind": "p",
+      "text": "The Heritage Burlington Advisory Committee reviewed the item at a virtual special meeting on August 12, 2026, where staff noted that Councillor Stolte planned to bring the motion to Council in September."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the motion cites the Province",
+      "id": "province"
+    },
+    {
+      "kind": "p",
+      "text": "The motion memo notes that heritage conservation is a Provincial interest identified in both the Planning Act and the Provincial Planning Statement, 2024. It also references recent Official Plan amendments that support ground-oriented intensification while carrying forward lessons from the former Character Area policies. The memo frames heritage conservation as complementary to those intensification goals, not in conflict with them."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "COW-20-26: Motion Memorandum — Proposed Roseland Heritage Conservation District Study",
+      "url": "https://burlingtonpublishing.escribemeetings.com/Meeting.aspx?Id=d4b82e37-3e9b-4fdd-bddf-c120ec5e3b14&Agenda=Agenda&lang=English&Item=22&Tab=attachments",
+      "published": "2026-09-14",
+      "retrieved": "2026-10-14"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Council Meeting September 29, 2026 — Item 13.1f",
+      "url": "https://burlingtonpublishing.escribemeetings.com/Meeting.aspx?Id=b6e9a940-b8db-4524-a64f-21c6fe7e27c5&Agenda=Agenda&lang=English",
+      "published": "2026-09-29",
+      "retrieved": "2026-10-14"
+    }
+  ]
+}

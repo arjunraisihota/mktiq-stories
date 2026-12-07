@@ -1,0 +1,110 @@
+{
+  "slug": "halton-avian-influenza-h5-backyard-flock-november-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-03"
+  },
+  "headline": "Suspected avian influenza found in a Halton backyard flock; Public Health advises residents to remove bird feeders",
+  "dek": "A small flock of domestic poultry died at a private property in Halton Region. Initial testing indicates H5 avian influenza. Halton Public Health says the risk to people is very low but asks residents to take precautions.",
+  "summary": "Suspected H5 avian flu in a Halton backyard flock; Public Health says human risk is very low.",
+  "tldr": [
+    "A small backyard flock of domestic poultry recently died at a private property in Halton. Initial testing indicates avian influenza H5.",
+    "Halton Region Public Health says the risk to humans is very low. Most human cases have been linked to unprotected contact with infected birds.",
+    "Residents should consider removing bird feeders, keep cats indoors and dogs on leash, and get their annual influenza vaccine."
+  ],
+  "whyItMatters": "Avian influenza rarely spreads to people, but Halton Public Health is asking residents to take specific precautions — especially anyone who keeps backyard poultry or lives near wild bird habitat.",
+  "publishedAt": "2026-11-03",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Bird flu suspected in Halton flock: Burlington guide",
+  "seoDescription": "Halton Region Public Health reports suspected H5 avian influenza in a backyard poultry flock. Human risk is very low. What Burlington residents should do.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "A small backyard flock of domestic poultry recently died at a private property in Halton Region, the Region said in a November 2 media release. Initial testing indicates avian influenza H5. Halton Region Public Health is investigating in collaboration with the Ontario Ministry of Health and the Canadian Food Inspection Agency."
+    },
+    {
+      "kind": "p",
+      "text": "The release does not say which Halton municipality the property is in, how many birds died, or when they died. It describes the finding as suspected, not confirmed: the Canadian Food Inspection Agency has not issued a confirmed designation or a quarantine zone as of this report."
+    },
+    {
+      "kind": "section",
+      "heading": "Risk to people",
+      "id": "risk"
+    },
+    {
+      "kind": "p",
+      "text": "\"The risk of avian flu spreading to humans is very low,\" said Dr. Joanna Oda, Halton Region's Associate Medical Officer of Health. \"Most human cases of avian flu have been traced to unprotected contact, such as not wearing gloves, protective wear, face masks, respirators or eye protection, with infected poultry or their droppings.\" She encouraged residents to follow the recommended guidance to limit the spread of avian flu in Halton."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents should do",
+      "id": "guidance"
+    },
+    {
+      "kind": "facts",
+      "caption": "Halton Region Public Health guidance (November 2, 2026)",
+      "rows": [
+        {
+          "label": "Wild birds",
+          "value": "Avoid direct contact; observe from a distance"
+        },
+        {
+          "label": "Dead or sick birds",
+          "value": "Report to local municipality and Canadian Wildlife Health Cooperative"
+        },
+        {
+          "label": "Unavoidable contact",
+          "value": "Wear gloves, double-bag the bird, avoid blood, fluids and feces, wash hands thoroughly"
+        },
+        {
+          "label": "Bird feeders and baths",
+          "value": "Consider removing them; if kept, move far from pets and clean with a 1-in-9 bleach solution every two weeks"
+        },
+        {
+          "label": "Pets",
+          "value": "Keep cats indoors and dogs on leash to avoid encounters with potentially infected birds"
+        },
+        {
+          "label": "Influenza vaccine",
+          "value": "Get the annual influenza vaccine"
+        },
+        {
+          "label": "If symptomatic",
+          "value": "See a healthcare provider if flu symptoms appear within 10 days of handling wild birds; tell them about wildlife contact"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Region also advises against rescuing birds in distress, especially on water."
+    },
+    {
+      "kind": "section",
+      "heading": "For Burlington residents",
+      "id": "burlington-context"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region has not said which municipality the affected property is in — Burlington is one of four Halton municipalities where it could be located. Burlington borders Lake Ontario to the south and the Niagara Escarpment to the north, and parts of the city adjoin the Royal Botanical Gardens, whose wetland areas along Cootes Paradise are frequented by migratory waterfowl. Residents who keep backyard poultry, have bird feeders, or live near waterfront or wetland areas should pay particular attention to the Region's guidance above."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Suspected avian influenza found in small backyard flock in Halton",
+      "url": "https://www.halton.ca/news/media-releases/2026/suspected-avian-influenza-found-in-small-backyard-flock-in-halton",
+      "published": "2026-11-02",
+      "retrieved": "2026-11-03"
+    }
+  ]
+}

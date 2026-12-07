@@ -1,0 +1,131 @@
+{
+  "slug": "milton-housing-strategy-action-plan-approved-december-2025",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-11"
+  },
+  "headline": "Milton's housing strategy aims for a quarter of new homes to be rentals and a quarter to be affordable",
+  "dek": "Milton Council approved a Housing Strategy and Action Plan on Dec. 8, 2025. It estimates a shortfall of about 3,500 affordable homes and recommends that 25% of new units be affordable and 25% be rentals.",
+  "summary": "Council approved Milton's Housing Strategy and Action Plan on Dec. 8, 2025, with affordability and rental targets.",
+  "tldr": [
+    "Council approved the Housing Strategy and Action Plan on Dec. 8, 2025 and asked for a progress report every year.",
+    "It recommends that 25% of new homes be affordable, 25% be rental and half of urban units be townhouses or multi-unit buildings.",
+    "The Town says it needs about 88,000 more homes by 2051, when it expects about 400,000 residents."
+  ],
+  "whyItMatters": "The strategy sets the numbers the Town intends to use when it judges development applications and writes its Official Plan housing policies, at a time when the rental vacancy rate is under 3% and the average home price is about $1.1 million.",
+  "publishedAt": "2026-11-11",
+  "eventDate": "2025-12-08",
+  "author": "MiltonIQ Newsroom",
+  "topic": "housing",
+  "alsoIn": [
+    "town-hall",
+    "development"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Housing Strategy 2025: rental and affordable targets",
+  "seoDescription": "Milton approved its Housing Strategy and Action Plan in December 2025: 25% affordable and 25% rental targets, and a 3,500-home affordability gap.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Council approved",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "On December 8, 2025, Milton Council approved the Town's Housing Strategy and Action Plan, attached to staff report DS-065-25. The resolution directs staff to carry out the plan's short, medium and long-term actions, to track results against the measures of success it sets out, and to report to Council on progress every year. The Town announced the decision on December 11."
+    },
+    {
+      "kind": "p",
+      "text": "The Town does not build or run housing; Halton Region is the housing service manager. The strategy is about what the Town controls: land-use planning, approvals, development fees and its own land. In the release, then-Mayor Gord Krantz said the Town could not do it alone, and Commissioner of Development Services Jill Hogan said progress would need partnerships and stable funding from other governments."
+    },
+    {
+      "kind": "section",
+      "heading": "The need it describes",
+      "id": "need"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "More than 10,000 Milton households spend over 30% of their income on housing.",
+        "An estimated shortfall of about 3,500 affordable homes, using the federal Housing Assessment Resource Tools.",
+        "A rental vacancy rate below 3% and an average home price of about $1.1 million, from the Town's Housing Needs Assessment.",
+        "About 88,000 more homes needed by 2051, when the Town projects a population of about 400,000.",
+        "A provincial target of 21,000 new homes by 2031, of which the strategy counts 5,539 delivered so far, with Milton beating its yearly provincial target in 2023 and 2024."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Recommended town-wide housing targets, from the Housing Strategy and Action Plan",
+      "rows": [
+        {
+          "label": "Built form (urban area)",
+          "value": "50% of new units as townhouses or multi-unit buildings"
+        },
+        {
+          "label": "Affordability",
+          "value": "25% of all new units to be affordable"
+        },
+        {
+          "label": "Ownership",
+          "value": "75% of new units; of these, 24% affordable"
+        },
+        {
+          "label": "Rental",
+          "value": "25% of new units; of these, 28% affordable"
+        },
+        {
+          "label": "Ownership homes by 2051",
+          "value": "About 61,000, roughly 2,259 a year"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What the Town said it would do first",
+      "id": "actions"
+    },
+    {
+      "kind": "p",
+      "text": "The plan is organized around five outcomes: more supply, more variety of housing, better affordability and access to below-market homes, stronger collaboration and advocacy with other governments, and monitoring. Its high-priority short-term actions, set for the first two years, include writing the targets into the new Official Plan, requiring a housing impact statement with applications, adopting less exclusionary Official Plan policies such as relaxed parking standards for some housing, finishing rural additional-unit rules, defining the Town's and the Region's roles, using the Town's financial tools, and building an annual monitoring report. Medium-term actions include settling the Town's approach to inclusionary zoning and finding surplus or underused public land for housing."
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "Several of the listed actions have since gone to Council. Rural additional residential units were permitted through Official Plan Amendment 94 in January 2026, and Council adopted a new Town Official Plan on June 22, 2026, which awaits provincial approval. As of November 11, 2026, the first annual progress report on the strategy has not appeared in Council minutes through July 13, 2026 or on the September 14 agenda. The Town's Housing Strategy page says public engagement is complete and posts the full plan."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Milton approves new Housing Strategy and Action Plan",
+      "url": "https://www.milton.ca/news/posts/milton-approves-new-housing-strategy-and-action-plan/",
+      "published": "2025-12-11",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Council Minutes, December 8, 2025 (DS-065-25, Res. 175-25)",
+      "url": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=35275452-8f7e-4756-837d-092226bc0d23&Agenda=PostMinutes&lang=English",
+      "published": "2025-12-08",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Housing Strategy (page linking the Housing Strategy and Action Plan, DS-065-25 Appendix 1)",
+      "url": "https://www.milton.ca/home-property/housing/housing-strategy/",
+      "retrieved": "2026-11-11"
+    }
+  ],
+  "relatedStories": [
+    "milton-additional-residential-units-rural-opa-94",
+    "milton-new-official-plan-agerton",
+    "milton-community-benefits-charge-bylaw-042-2026",
+    "milton-building-faster-fund-2026"
+  ]
+}
