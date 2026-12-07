@@ -1,0 +1,83 @@
+{
+  "slug": "guelph-council-december-15-2026-100-norfolk-street-library-sale-consent-court-services-prosecutions",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "GuelphIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Guelph council Dec. 15 consent agenda: consent to sale of 100 Norfolk Street and prosecution agreements to 2029",
+  "homeHeadline": "Council Dec. 15: 100 Norfolk Street sale consent",
+  "dek": "The Guelph Public Library Board has asked Council to consent to the sale of 100 Norfolk Street; the consent agenda also extends the provincial prosecution transfer agreement to Jan. 6, 2029.",
+  "summary": "Guelph council's Dec. 15 consent agenda includes consent to the library board's sale of 100 Norfolk Street and an extension of prosecution agreements.",
+  "tldr": [
+    "The recommendation is that Council consent to the sale of 100 Norfolk Street under Section 19(1) of the Public Libraries Act, as requested by the Guelph Public Library Board.",
+    "Report 2026-464 recommends extending the Interim Transfer Agreement with the Province for Part III and Part IX prosecutions to Jan. 6, 2029.",
+    "Council meets Dec. 15; consent items can be pulled for separate discussion."
+  ],
+  "whyItMatters": "Council consent is required for the library board's request to sell the property.",
+  "whatsNext": "Council meets Tuesday, Dec. 15.",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Guelph Dec. 15: consent to sell 100 Norfolk Street",
+  "seoDescription": "Guelph council's Dec. 15 consent agenda includes consent to the Guelph Public Library Board's sale of 100 Norfolk Street and a prosecutions agreement extension.",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "City Council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Guelph City Council's Dec. 15 consent agenda lists two items. Consent items are grouped for one vote unless a member asks to pull one for separate discussion. The recommendations below are as printed; Council has not decided."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Request for Council Consent to Dispose of the Property at 100 Norfolk Street: that Council consent to the sale of 100 Norfolk Street, under Section 19(1) of the Public Libraries Act, as requested by the Guelph Public Library Board. A letter from the library to Council dated August 2026 is attached. The agenda does not state a price, buyer or reason.",
+        "Court Services, Extension of Agreements for Part III and Part IX Prosecutions (2026-464): authorize an amending agreement to extend the Interim Transfer Agreement with the Province to Jan. 6, 2029, and an amended local agreement with the Office of the Crown Attorney for Wellington County."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Meeting",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Tuesday, Dec. 15, 2026; closed session 5 p.m., open meeting 6 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Council Chambers, Guelph City Hall, 1 Carden Street; hybrid"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Council considers the consent agenda on Dec. 15."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "City Council Meeting agenda, December 15, 2026",
+      "url": "https://pub-guelph.escribemeetings.com/Meeting.aspx?Id=00caba66-e2d3-4fd0-8cae-240ffc5e53c1&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

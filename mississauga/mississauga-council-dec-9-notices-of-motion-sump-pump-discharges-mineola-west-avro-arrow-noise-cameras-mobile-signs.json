@@ -1,0 +1,83 @@
+{
+  "slug": "mississauga-council-dec-9-notices-of-motion-sump-pump-discharges-mineola-west-avro-arrow-noise-cameras-mobile-signs",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Four notices of motion on Mississauga's Dec. 9 Council agenda: Mineola West sump pumps, noise cameras, mobile signs and Avro Arrow funding",
+  "homeHeadline": "Four notices of motion on Mississauga's Dec. 9 Council agenda",
+  "dek": "Councillors Dasko, McFadden and Hart have filed notices of motion on sump pump discharges in Mineola West, noise cameras, mobile temporary signs and the Avro Arrow Project.",
+  "summary": "Four notices of motion are on Mississauga Council's Dec. 9 agenda, including one on sump pump discharges to municipal ditches in Mineola West.",
+  "tldr": [
+    "Councillor Dasko's notice on Mineola West concerns grandfathering existing sump pump and groundwater discharges to municipal ditches.",
+    "Councillor McFadden's notice concerns enabling municipalities to start a Noise Activated Camera Enforcement Program.",
+    "Councillor Hart's notice concerns supporting completion of the Avro Arrow Project through Municipal Accommodation Tax funding, and Councillor Dasko has a fourth on mobile temporary signs."
+  ],
+  "whyItMatters": "Notices of motion show what councillors intend to raise; none has been debated or decided.",
+  "publishedAt": "2026-12-07",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Four notices of motion, Mississauga Council Dec. 9",
+  "seoDescription": "Mississauga Council's Dec. 9 agenda has notices of motion on Mineola West sump pumps, noise cameras, mobile signs and the Avro Arrow Project.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Mississauga City Council's agenda for Wednesday, Dec. 9, lists four notices of motion. Each has a PDF attached to the agenda; the agenda page itself gives only the titles and sponsors below, so the details of each motion are not summarized here. A notice of motion is advance notice that a councillor intends to bring a motion forward. It is not a decision."
+    },
+    {
+      "kind": "facts",
+      "caption": "Notices of motion",
+      "rows": [
+        {
+          "label": "Mineola West sump pumps",
+          "value": "Councillor Dasko: grandfathering of existing sump pump and groundwater discharges to municipal ditches in Mineola West."
+        },
+        {
+          "label": "Noise cameras",
+          "value": "Councillor McFadden: enabling municipalities to initiate a Noise Activated Camera Enforcement Program."
+        },
+        {
+          "label": "Avro Arrow Project",
+          "value": "Councillor Hart: supporting the completion of the Avro Arrow Project through Municipal Accommodation Tax funding."
+        },
+        {
+          "label": "Mobile temporary signs",
+          "value": "Councillor Dasko: Mobile Temporary Signs."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Council meets in the Council Chambers at the Civic Centre, 300 City Centre Drive, and online, immediately after Budget Committee on Wednesday, Dec. 9. Deputations on agenda items required registration by 4 p.m. on Monday, Dec. 7. Meetings are streamed at Mississauga.ca/videos."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Council agenda, December 9, 2026",
+      "url": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=4e6368eb-29a3-43b6-bc8f-f4e151d3f0e4&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

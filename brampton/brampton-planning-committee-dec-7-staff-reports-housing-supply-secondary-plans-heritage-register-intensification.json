@@ -1,0 +1,106 @@
+{
+  "slug": "brampton-planning-committee-dec-7-staff-reports-housing-supply-secondary-plans-heritage-register-intensification",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Brampton planning committee Dec. 7 staff reports: housing supply trends, secondary plan updates, heritage register and intensification",
+  "homeHeadline": "Brampton committee hears housing, secondary plan and heritage reports Dec. 7",
+  "dek": "Staff reports on the Planning and Development Committee agenda cover housing supply trends, repealing and updating older secondary plans, custom home review, intensification trends and heritage register updates.",
+  "summary": "Brampton's Planning and Development Committee meets Dec. 7 with staff reports on housing supply trends, older secondary plans, custom homes, intensification and heritage.",
+  "tldr": [
+    "The Housing Supply Trends report is to be received; its attachments cover Peel housing starts, Brampton home sales and purpose-built rental starts.",
+    "Staff report on a Comprehensive Secondary Plan Modernization Initiative to repeal and update older secondary plans carries a recommendation.",
+    "A heritage register report on Ontario Bills 23 and 200 lists properties requesting designation and carries a recommendation."
+  ],
+  "whyItMatters": "These reports set out how Brampton's housing supply, older planning rules and heritage list are being reviewed.",
+  "whatsNext": "The committee meets Monday, Dec. 7, from 7 p.m. to 10 p.m.; its recommendations go to Council, which meets Dec. 9.",
+  "publishedAt": "2026-12-07",
+  "author": "BramptonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton planning committee Dec. 7: housing and heritage reports",
+  "seoDescription": "Brampton's Planning and Development Committee meets Dec. 7 with reports on housing supply trends, secondary plans, custom homes and heritage.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Planning and Development Committee (7 p.m.)",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "City Council",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Brampton's Planning and Development Committee meets Monday, Dec. 7, from 7 p.m. to 10 p.m., in a hybrid meeting with a virtual option and in person in Council Chambers. Beyond the development applications, the agenda lists these staff reports. The agenda page gives titles, attachments and whether a recommendation is attached, not the findings."
+    },
+    {
+      "kind": "facts",
+      "caption": "Staff reports",
+      "rows": [
+        {
+          "label": "Housing Supply Trends",
+          "value": "Information report by an Integrated City Planning planner, to be received. Attachments: Region of Peel 10-year housing starts, 2015 to 2026; year-over-year Brampton home sales by dwelling type, 2015 to 2026 (September snapshot); purpose-built rental housing starts, 2000 to 2025."
+        },
+        {
+          "label": "Secondary Plan Modernization",
+          "value": "Recommendation report on a Comprehensive Secondary Plan Modernization Initiative to repeal and update older secondary plans. Attachments: secondary plan review criteria and phases of secondary plan reviews. The agenda does not print the recommendation."
+        },
+        {
+          "label": "Custom Home Review",
+          "value": "Information report by the Manager of Urban Design, to be received, with an attachment on design guidelines for neighbourhood infill development and custom homes."
+        },
+        {
+          "label": "City-wide Intensification: Emerging Trends",
+          "value": "Report from the Directors of Integrated Project Delivery and Downtown Revitalization, to be received."
+        },
+        {
+          "label": "Heritage Register Updates",
+          "value": "Report on completing heritage register updates required by Ontario Bills 23 and 200. Attachments list properties previously approved for designation by Council motions C237-2024 and C211-2025, and properties requesting designation. The agenda does not print the recommendation."
+        },
+        {
+          "label": "Temporary Sales Office Approvals",
+          "value": "Information report on the temporary sales trailer approvals process, to be received."
+        },
+        {
+          "label": "Shared E-Scooter Pilot, 2026 Season",
+          "value": "Update report with a recommendation attached."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "A resident, Jasmeet Saini, also has a delegation on Brampton's housing incentives, to be received."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The committee's recommendations go to City Council on Wednesday, Dec. 9. The meeting is live-streamed and archived on the City's website. Questions about decisions made at the meeting can be emailed to the City Clerk for the public question period."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Planning & Development Committee agenda, December 7, 2026",
+      "url": "https://pub-brampton.escribemeetings.com/Meeting.aspx?Id=55aea75d-e2ef-4438-a6c4-6678cf0df1b8&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

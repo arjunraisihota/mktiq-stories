@@ -1,0 +1,99 @@
+{
+  "slug": "hamilton-council-december-9-2026-2027-user-fees-interim-tax-levy-service-delivery-review-vacant-unit-tax",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "HamiltonIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Hamilton council agenda Dec. 9: 2027 user fees, interim tax levy, service review workplan, vacant unit tax repeal",
+  "homeHeadline": "Council Dec. 9: 2027 fees, interim levy, vacant unit tax",
+  "dek": "Hamilton City Council's Dec. 9 agenda includes by-laws on 2027 user fees, an interim tax levy and temporary borrowing, plus motions on a service delivery review workplan and repealing the vacant unit tax by-law.",
+  "summary": "Hamilton council's Dec. 9 agenda lists by-laws on 2027 user fees, an interim tax levy and temporary borrowing, and motions on a service review and the vacant unit tax.",
+  "tldr": [
+    "By-law 209 would establish certain 2027 user fees and charges and repeal By-law 26-034; By-law 211 would authorize a 2027 interim tax levy.",
+    "Motions on the agenda cover a workplan for a sustainable service delivery review and repeal of By-law 26-140, the vacant unit tax for the 2026 occupancy year.",
+    "Council meets Dec. 9 at 9:30 a.m.; the agenda page does not show the fee amounts or outcomes."
+  ],
+  "whyItMatters": "User fees and the interim levy set what the City charges and bills in early 2027, before the 2027 budget is finalized.",
+  "whatsNext": "Council meets Wednesday, Dec. 9, at 9:30 a.m. at City Hall.",
+  "topic": "town-hall",
+  "townWide": true,
+  "seoTitle": "Hamilton council Dec. 9: 2027 fees and interim levy",
+  "seoDescription": "Hamilton City Council's Dec. 9 agenda lists by-laws on 2027 user fees, an interim tax levy and borrowing, and motions on a service review and the vacant unit tax.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "City Council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton City Council's agenda for Wednesday, Dec. 9, lists several finance items. The agenda page gives titles and bill numbers only; the fee schedules and by-law texts are attachments that were not readable, so no amounts are reported here."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "By-law 209: To Establish Certain 2027 User Fees and Charges for Services, Activities or the Use of Property and to Repeal By-law No. 26-034 (city-wide).",
+        "By-law 210: To Authorize the Temporary Borrowing of Monies to Meet Current Expenditures Pending Receipt of Current Revenues for 2027 (city-wide).",
+        "By-law 211: To Authorize an Interim Tax Levy for 2027 (city-wide).",
+        "Motion 9.6: Workplan for a Sustainable Service Delivery Review and Long-Term Financial Stability.",
+        "Motion 9.11: Repeal of By-law 26-140 respecting the Vacant Unit Tax for the 2026 Occupancy Year. The same title also appears among the agenda's private and confidential items."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What an interim levy is",
+      "id": "interim"
+    },
+    {
+      "kind": "p",
+      "text": "An interim tax levy bills part of a year's property taxes before that year's budget and tax rates are set. It is not a tax increase."
+    },
+    {
+      "kind": "facts",
+      "caption": "Council meeting",
+      "rows": [
+        {
+          "label": "Meeting",
+          "value": "City Council, CL 26-020"
+        },
+        {
+          "label": "When",
+          "value": "Wednesday, Dec. 9, 9:30 a.m."
+        },
+        {
+          "label": "Where",
+          "value": "Council Chambers, Hamilton City Hall, 71 Main Street West"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "Council is scheduled to consider the by-laws and motions on Dec. 9. Outcomes will be reported once published."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "City Council agenda, December 9, 2026",
+      "url": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1452ae41-a9bb-4a33-8886-165a4139240b&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

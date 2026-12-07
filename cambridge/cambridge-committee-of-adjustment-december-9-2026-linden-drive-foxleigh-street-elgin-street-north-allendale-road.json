@@ -1,0 +1,94 @@
+{
+  "slug": "cambridge-committee-of-adjustment-december-9-2026-linden-drive-foxleigh-street-elgin-street-north-allendale-road",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "CambridgeIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "Cambridge Committee of Adjustment Dec. 9: four applications at Linden Drive, Foxleigh Street, Elgin Street North and Allendale Road",
+  "homeHeadline": "Committee of Adjustment Dec. 9: four applications",
+  "dek": "The Dec. 9 hearing lists one deferred application at 1-570 Linden Drive and new applications at 39 Foxleigh Street, 244 Elgin Street North and 475 Allendale Road.",
+  "summary": "Cambridge's Committee of Adjustment meets Dec. 9 at 6 p.m. on four applications, one deferred from an earlier meeting.",
+  "tldr": [
+    "Deferred: 1-570 Linden Drive (Ward 1), file A77/26.",
+    "New: 39 Foxleigh Street (Ward 5, A79/26), 244 Elgin Street North (Ward 4, A80/26) and 475 Allendale Road (Ward 1, B51/26).",
+    "The meeting is Wednesday, Dec. 9, at 6 p.m. in the Bowman Room, City Hall, 50 Dickson Street."
+  ],
+  "whyItMatters": "Anyone with an interest can make an oral or written submission on these applications.",
+  "whatsNext": "The Committee of Adjustment meets Wednesday, Dec. 9, at 6 p.m.",
+  "topic": "development",
+  "townWide": false,
+  "seoTitle": "Cambridge Committee of Adjustment Dec. 9 applications",
+  "seoDescription": "Cambridge's Committee of Adjustment hears applications for 1-570 Linden Drive, 39 Foxleigh Street, 244 Elgin Street North and 475 Allendale Road on Dec. 9.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Committee of Adjustment meeting",
+      "kind": "meeting",
+      "time": "18:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Cambridge's Committee of Adjustment will meet Wednesday, Dec. 9, at 6 p.m. in the Bowman Room, 1st floor, City Hall, 50 Dickson Street, to consider applications under sections 45 and 53 of the Planning Act. The agenda page lists the properties and file numbers below; what each application seeks is set out in summary reports that were not readable, so it is not described here."
+    },
+    {
+      "kind": "facts",
+      "caption": "Applications",
+      "rows": [
+        {
+          "label": "1-570 Linden Drive, Ward 1 (deferred)",
+          "value": "File A77/26"
+        },
+        {
+          "label": "39 Foxleigh Street, Ward 5",
+          "value": "File A79/26"
+        },
+        {
+          "label": "244 Elgin Street North, Ward 4",
+          "value": "File A80/26"
+        },
+        {
+          "label": "475 Allendale Road, Ward 1",
+          "value": "File B51/26"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "participate"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone with an interest may make an oral submission at the meeting or send a written submission to the Committee. Applicants or agents must attend in support of their application, and each application is heard in agenda order."
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The committee hears the applications Dec. 9."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Committee of Adjustment agenda, December 9, 2026",
+      "url": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=7f1187a3-a13d-4b95-bfdb-6ef06cdd9fe0&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

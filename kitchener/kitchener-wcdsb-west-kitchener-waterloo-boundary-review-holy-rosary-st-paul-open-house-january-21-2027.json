@@ -1,0 +1,108 @@
+{
+  "slug": "kitchener-wcdsb-west-kitchener-waterloo-boundary-review-holy-rosary-st-paul-open-house-january-21-2027",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "publishedAt": "2026-12-07",
+  "author": "KitchenerIQ Newsroom",
+  "neighbourhoods": [],
+  "headline": "WCDSB starts West Kitchener-Waterloo boundary review for Holy Rosary and St. Paul; survey open to Jan. 22",
+  "homeHeadline": "Catholic board starts boundary review: Holy Rosary, St. Paul",
+  "dek": "The Waterloo Catholic District School Board is reviewing boundaries for Holy Rosary and St. Paul Catholic elementary schools, with an online survey until Jan. 22, 2027 and an open house Jan. 21.",
+  "summary": "The Waterloo Catholic board began a boundary review for Holy Rosary and St. Paul schools on Dec. 1; school meetings are Dec. 8 and 9.",
+  "tldr": [
+    "The review involves Holy Rosary and St. Paul Catholic elementary schools and the option to re-use the St. Francis (K) CES facility.",
+    "School community meetings are Dec. 8 (Holy Rosary) and Dec. 9 (St. Paul), both at 6 p.m.",
+    "An online survey runs to Jan. 22, 2027, emailed comments to Feb. 22, 2027, and an in-person open house is Jan. 21."
+  ],
+  "whyItMatters": "The review could change school boundaries for families served by these schools.",
+  "whatsNext": "School community meetings are Dec. 8 and Dec. 9 at 6 p.m.; the open house is Jan. 21, 2027.",
+  "eventDate": "2026-12-01",
+  "topic": "schools",
+  "townWide": false,
+  "seoTitle": "WCDSB West Kitchener-Waterloo boundary review",
+  "seoDescription": "WCDSB is reviewing boundaries for Holy Rosary and St. Paul schools; meetings Dec. 8 and 9, survey to Jan. 22, open house Jan. 21, 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Holy Rosary CES school community meeting",
+      "kind": "meeting",
+      "time": "18:00"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "St. Paul CES school community meeting",
+      "kind": "meeting",
+      "time": "18:00"
+    },
+    {
+      "date": "2027-01-21",
+      "precision": "day",
+      "label": "In-person public open house",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-22",
+      "precision": "day",
+      "label": "Online survey closes",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-22",
+      "precision": "day",
+      "label": "Email feedback closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Waterloo Catholic District School Board announced Dec. 1 the start of the West Kitchener-Waterloo Boundary Review, involving Holy Rosary Catholic Elementary School and St. Paul Catholic Elementary School. The board says the review addresses current and projected enrolment pressures at Holy Rosary, makes use of available space and Ministry-approved capital projects, including a funded eight-classroom addition at St. Paul, and offers a chance to re-use the St. Francis (K) CES facility."
+    },
+    {
+      "kind": "p",
+      "text": "The review will consider possible boundary adjustments. No boundary change has been proposed in the announcement."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "participate"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Email comments to WestKW@wcdsb.ca from Dec. 1, 2026 to Feb. 22, 2027.",
+        "Online survey from Dec. 1, 2026 to Jan. 22, 2027, on the board's boundary review webpage.",
+        "Catholic School Advisory Committee meetings: Holy Rosary school community Tuesday, Dec. 8, 6 p.m.; St. Paul school community Wednesday, Dec. 9, 6 p.m. Staff will present the Initial Boundary Review Report.",
+        "In-person drop-in open house Thursday, Jan. 21, 2027; the location is to be provided in January."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "School community meetings are Dec. 8 and 9. The open house is Jan. 21, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Waterloo Catholic District School Board",
+      "title": "West Kitchener-Waterloo Boundary Review",
+      "url": "https://www.wcdsb.ca/west-kitchener-waterloo-boundary-review/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-01"
+    }
+  ]
+}

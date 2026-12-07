@@ -1,0 +1,88 @@
+{
+  "slug": "aurora-committee-of-adjustment-dec-10-minor-variances-mv-2026-46-to-50",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Aurora Committee of Adjustment Dec. 10: five minor variance applications, from Banff Drive to First Commerce Drive",
+  "homeHeadline": "Aurora Committee of Adjustment hears five variances Dec. 10",
+  "dek": "The committee meets by video conference on Dec. 10 at 7 p.m. to consider minor variance applications MV-2026-46 to MV-2026-50, at 85 Wellington Street West, 23 Banff Drive, 13 Webster Drive, 15375 Yonge Street and 300 First Commerce Drive.",
+  "summary": "Aurora's Committee of Adjustment meets Dec. 10 on five minor variance applications at addresses including 23 Banff Drive and 15375 Yonge Street.",
+  "tldr": [
+    "Five minor variance applications, MV-2026-46 to MV-2026-50, are on the Dec. 10 agenda.",
+    "Addresses are 85 Wellington Street West, 23 Banff Drive, 13 Webster Drive, 15375 Yonge Street and 300 First Commerce Drive.",
+    "The agenda page does not state which zoning provisions each applicant seeks relief from."
+  ],
+  "whyItMatters": "Neighbours can follow the hearing and participate electronically on the applications near them.",
+  "whatsNext": "The committee meets Thursday, Dec. 10, from 7 p.m., by video conference with a live stream on the Town's YouTube channel.",
+  "publishedAt": "2026-12-07",
+  "author": "AuroraIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Aurora minor variances MV-2026-46 to 50, Dec. 10",
+  "seoDescription": "Aurora's Committee of Adjustment meets Dec. 10 on five minor variance applications, MV-2026-46 to MV-2026-50.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Committee of Adjustment meeting (7 p.m.)",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Aurora's Committee of Adjustment meets Thursday, Dec. 10, from 7 p.m. by video conference. Five minor variance applications are listed for presentation. The agenda page gives the file number, applicant and address, plus attachment titles, but does not say what each application asks for. Applications are not decided until the committee hears them."
+    },
+    {
+      "kind": "facts",
+      "caption": "Applications",
+      "rows": [
+        {
+          "label": "MV-2026-46",
+          "value": "FC Drive Aurora Inc., 300 First Commerce Drive. Attachments: report and architectural drawing package."
+        },
+        {
+          "label": "MV-2026-47",
+          "value": "Paterson, 23 Banff Drive. Attachments: report and architectural drawings."
+        },
+        {
+          "label": "MV-2026-48",
+          "value": "YRCC#827, 85 Wellington Street West. Attachments: report, site plan and a drawing titled Proposed Shed."
+        },
+        {
+          "label": "MV-2026-49",
+          "value": "Abhari, 13 Webster Drive. Attachments: report and site plan and elevations."
+        },
+        {
+          "label": "MV-2026-50",
+          "value": "Gamble, 15375 Yonge Street. Attachments: report, site plan and elevations, and a tree preservation plan."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "The meeting is available through a live stream on the Town's YouTube channel. To participate electronically, the agenda directs residents to aurora.ca/participation."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Committee of Adjustment agenda, December 10, 2026",
+      "url": "https://pub-auroraon.escribemeetings.com/Meeting.aspx?Id=8da84f10-9bca-43fd-b1f1-ba4d24c22f55&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}
