@@ -1,0 +1,86 @@
+{
+  "slug": "welland-new-years-eve-afternoon-celebration-niagara-centre-ymca",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Free New Year's Eve afternoon celebration planned at Welland's Niagara Centre YMCA",
+  "dek": "The City of Welland and the Niagara Centre YMCA are hosting family activities and open swim on Dec. 31.",
+  "summary": "A free family celebration runs from 1 to 4 p.m. on Thursday, Dec. 31 at the Niagara Centre YMCA, 310 Woodlawn Road, with a Dino Boys mini show, face painting and open swim.",
+  "tldr": [
+    "Thursday, Dec. 31, 1 to 4 p.m., Niagara Centre YMCA, 310 Woodlawn Road.",
+    "Free for YMCA members and non-members; no membership required.",
+    "Activities include a Dino Boys mini show, face painting, caricature art, an inflatable bouncer and open swim."
+  ],
+  "whyItMatters": "It is a free daytime option for families on New Year's Eve.",
+  "publishedAt": "2026-12-07",
+  "author": "WellandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Welland New Year's Eve celebration at the YMCA",
+  "seoDescription": "Welland and the Niagara Centre YMCA host a free New Year's Eve celebration on Dec. 31 from 1 to 4 p.m. with a Dino Boys show, face painting and open swim.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve Celebration, 1 to 4 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Welland and the Niagara Centre YMCA are hosting a New Year's Eve Celebration on Thursday, Dec. 31 from 1 to 4 p.m. at the YMCA, 310 Woodlawn Road."
+    },
+    {
+      "kind": "p",
+      "text": "The City lists a Dino Boys mini show, interactive activities, face painting, caricature art, an inflatable bouncer and open swim."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "The event is free and open to everyone. No YMCA membership is required. The City's page does not mention registration."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Event",
+          "value": "New Year's Eve Celebration"
+        },
+        {
+          "label": "When",
+          "value": "Thursday, Dec. 31, 1 to 4 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Niagara Centre YMCA, 310 Woodlawn Road"
+        },
+        {
+          "label": "Cost",
+          "value": "Free for members and non-members"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "New Year's Eve Celebration",
+      "url": "https://www.welland.ca/community-and-recreation/signature-events/new-years-eve-celebration/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

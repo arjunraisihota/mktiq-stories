@@ -1,0 +1,101 @@
+{
+  "slug": "barrie-winter-recreation-culture-registration-opens-dec-8",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Barrie opens registration for winter recreation and culture programs Dec. 8",
+  "dek": "Non-residents can register a week later, on Dec. 15, the City says.",
+  "summary": "Barrie residents can register for winter recreation and culture programs starting Tuesday, Dec. 8. The City's release also lists holiday camps, drop-in skating and a fitness challenge.",
+  "tldr": [
+    "Registration opens Tuesday, Dec. 8 for residents and Tuesday, Dec. 15 for non-residents.",
+    "Browse programs and save them to a Wish List at play.barrie.ca before registration opens.",
+    "The City's release also lists holiday camps, drop-in skating, gift cards and the recACCESS fee assistance program."
+  ],
+  "whyItMatters": "Registration opens tomorrow, so residents who want winter programs should be ready on Dec. 8.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Barrie winter recreation registration opens Dec. 8",
+  "seoDescription": "Barrie residents can register for winter recreation and culture programs from Dec. 8 and non-residents from Dec. 15. Holiday camps also listed.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Registration opens for Barrie residents",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Registration opens for non-residents",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Barrie says residents can register for winter recreation and culture programs starting Tuesday, Dec. 8, and non-residents starting Tuesday, Dec. 15. Before registration opens, customers can browse programs at play.barrie.ca and save them to a Wish List."
+    },
+    {
+      "kind": "section",
+      "heading": "Also in the City's release",
+      "id": "also-in-the-citys-release"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "12 Days of Fitmas Challenge, Dec. 14 to 25: participants earn points for daily health tasks. Packages are available at recreation centre front desks or fitness centres, and completed scorecards are due by Jan. 4, 2027 for a prize draw for City of Barrie merchandise.",
+        "Winter Break Camps for children aged 4 to 12: one-day camps at Peggy Hill Team Community Centre and East Bayfield Community Centre on Dec. 21 to 23 and Dec. 28 to 30.",
+        "An Ornament & Card Making Class and a Winter Wonderland program. The release gives no dates or locations for these.",
+        "Holiday drop-in skating at East Bayfield Community Centre, Peggy Hill Team Community Centre and Allandale Recreation Centre. Schedules are at play.barrie.ca.",
+        "Recreation gift cards sold at the Allandale, East Bayfield, Peggy Hill Team and Parkview community centres, usable for drop-ins, recPASS memberships, registered programs and facility rentals.",
+        "recACCESS, a fee assistance program for low-income families and individuals that provides a recPASS membership and youth subsidies toward registration fees for qualifying programs."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The release does not list program fees. Questions can go to Service Barrie at 705-726-4242 or ServiceBarrie@barrie.ca."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Resident registration opens",
+          "value": "Tuesday, Dec. 8"
+        },
+        {
+          "label": "Non-resident registration opens",
+          "value": "Tuesday, Dec. 15"
+        },
+        {
+          "label": "Where",
+          "value": "play.barrie.ca"
+        },
+        {
+          "label": "Contact",
+          "value": "705-726-4242"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Stay active this season with winter recreation and holiday programs",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/stay-active-season-winter-recreation-and-holiday-programs-2026",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    }
+  ]
+}

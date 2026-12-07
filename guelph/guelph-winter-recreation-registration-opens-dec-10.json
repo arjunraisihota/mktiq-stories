@@ -1,0 +1,101 @@
+{
+  "slug": "guelph-winter-recreation-registration-opens-dec-10",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Guelph winter recreation registration opens Dec. 10 at 7:30 a.m.",
+  "dek": "Programs run from January to March, including new offerings at the South End Community Centre.",
+  "summary": "Registration for Guelph's January-to-March recreation programs opens Thursday, Dec. 10 at 7:30 a.m. online, by phone or in person. Online registration uses a virtual waiting room.",
+  "tldr": [
+    "Registration opens Thursday, Dec. 10 at 7:30 a.m.",
+    "Register at recenroll.ca, by phone at 519-837-5699, or in person at four community centres.",
+    "Fee assistance is available through Free to Grow and FAIR."
+  ],
+  "whyItMatters": "Online registration uses a virtual waiting room, and the City suggests saving payment details in your RecEnroll account in advance.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-19",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Guelph winter recreation registration opens Dec. 10",
+  "seoDescription": "Registration for Guelph's January to March recreation programs opens Dec. 10 at 7:30 a.m. at recenroll.ca, by phone or in person at four community centres.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Winter recreation registration opens at 7:30 a.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph says registration for recreation programs running from January to March opens Thursday, Dec. 10 at 7:30 a.m. Schedules are already available at recenroll.ca. Programs at the South End Community Centre are open for registration on Dec. 10."
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "how-to-register"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Online at recenroll.ca. Online registration uses a virtual waiting room that shows an estimated wait time.",
+        "By phone at 519-837-5699.",
+        "In person at the West End Community Centre, Victoria Road Recreation Centre, Evergreen Seniors Community Centre or South End Community Centre (the City's page lists cash or in-person registration and gives no in-person hours)."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Residents can save credit card information in their RecEnroll account in advance under the family member's \"Finance Info\" section."
+    },
+    {
+      "kind": "section",
+      "heading": "Help with costs and access",
+      "id": "help-with-costs-and-access"
+    },
+    {
+      "kind": "p",
+      "text": "Free to Grow provides grants for children and youth under 18 from low-income families, and FAIR (Fee Assistance in Recreation) subsidizes programs and passes for adults and seniors on a limited income. Information is at guelph.ca/support-services or 519-837-5699. Free Inclusion Services support is available for people with disabilities; the City asks for an Inclusion Intake Form at least four weeks before a program starts, and says support depends on staff availability and is not guaranteed."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Registration opens",
+          "value": "Thursday, Dec. 10, 7:30 a.m."
+        },
+        {
+          "label": "Programs",
+          "value": "January to March"
+        },
+        {
+          "label": "Online",
+          "value": "recenroll.ca"
+        },
+        {
+          "label": "Phone",
+          "value": "519-837-5699"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Walking into a wonderful winter registration",
+      "url": "https://guelph.ca/2026/11/walking-into-a-wonderful-winter-registration/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-19"
+    }
+  ]
+}

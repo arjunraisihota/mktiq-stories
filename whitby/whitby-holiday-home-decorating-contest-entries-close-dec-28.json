@@ -1,0 +1,102 @@
+{
+  "slug": "whitby-holiday-home-decorating-contest-entries-close-dec-28",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Whitby invites residents to enter holiday home decorating contest by Dec. 28",
+  "dek": "Winners will be announced Jan. 11, and entrants can opt in to the Town's holiday light map.",
+  "summary": "Whitby residents can decorate a window, lawn or porch and submit a photo or short video by Monday, Dec. 28 for a chance at one of three prize packs.",
+  "tldr": [
+    "Entries close Monday, Dec. 28; submit a photo or a video under 12 seconds through the Town's online entry form.",
+    "Mayor Elizabeth Roy and Town Council members will judge in the first week of January.",
+    "Winners will be announced Monday, Jan. 11 at the Committee of the Whole meeting."
+  ],
+  "whyItMatters": "Residents who have decorated for the season have until Dec. 28 to enter, with winners announced Jan. 11.",
+  "publishedAt": "2026-12-07",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Whitby holiday home decorating contest: enter by Dec. 28",
+  "seoDescription": "Whitby residents can enter the Town's holiday home decorating contest by Dec. 28 with a photo or short video. Three prize packs; winners announced Jan. 11.",
+  "keyDates": [
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "Entries close",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Winners announced at the Committee of the Whole meeting",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Whitby is inviting residents to decorate their windows, lawn or porch with a winter or holiday theme and enter its Holiday Home Decorating Contest."
+    },
+    {
+      "kind": "section",
+      "heading": "How to enter",
+      "id": "how-to-enter"
+    },
+    {
+      "kind": "p",
+      "text": "Entrants submit a photo or a video under 12 seconds of their display through the Town's online entry form by Monday, Dec. 28."
+    },
+    {
+      "kind": "section",
+      "heading": "Judging and prizes",
+      "id": "judging-and-prizes"
+    },
+    {
+      "kind": "p",
+      "text": "A panel of Mayor Elizabeth Roy and Town Council members will review entries in the first week of January, assessing creativity, originality and overall spirit. There are three prize packs, and winning entries will be featured on the Town's social media channels after the contest. Winners will be announced Monday, Jan. 11 at the Committee of the Whole meeting."
+    },
+    {
+      "kind": "p",
+      "text": "Decorators can also opt in to be featured on the Town's interactive Holiday map, which residents can use to plan light tours. Questions can go to the Town at 905-430-4300 or service@whitby.ca."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "What",
+          "value": "Holiday Home Decorating Contest"
+        },
+        {
+          "label": "Entries close",
+          "value": "Monday, Dec. 28"
+        },
+        {
+          "label": "Submit",
+          "value": "Photo or video under 12 seconds"
+        },
+        {
+          "label": "Winners announced",
+          "value": "Monday, Jan. 11"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Calling All Holiday Homes in Whitby",
+      "url": "https://www.whitby.ca/news/posts/calling-all-holiday-homes-in-whitby/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "milton-transit-fares-rise-jan-1-2027",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Milton Transit fares rise Jan. 1, with adult monthly pass going to $100",
+  "dek": "The Town says the increase will help fund new routes, extended service hours and better schedule reliability.",
+  "summary": "Milton Transit raises cash fares by 25 cents and monthly passes by $2 to $3 on Jan. 1, 2027. The 10-ticket passes stay the same.",
+  "tldr": [
+    "Cash fares rise by $0.25 for youth, adult and senior riders, to $4.50.",
+    "Monthly passes rise $3 for adults (to $100) and $2 for youth (to $75) and seniors (to $64).",
+    "10-ticket passes are unchanged."
+  ],
+  "whyItMatters": "Regular riders will pay more starting Jan. 1; 10-ticket passes are the one option whose price is not changing.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-26",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Milton Transit fare increase starts Jan. 1, 2027",
+  "seoDescription": "Milton Transit fares go up Jan. 1, 2027: cash fares rise 25 cents to $4.50 and monthly passes rise $2 to $3. The 10-ticket passes stay the same price.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "New Milton Transit fares take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Milton Transit fares will increase on Friday, Jan. 1, 2027, the Town of Milton announced on Nov. 26. The Town says the increase will help fund new routes, extended service hours and improved schedule reliability."
+    },
+    {
+      "kind": "section",
+      "heading": "New fares",
+      "id": "new-fares"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Cash fares rise by $0.25 for youth, adult and senior riders, to $4.50 for each group.",
+        "Monthly passes: adult up $3 to $100, youth up $2 to $75, senior up $2 to $64.",
+        "10-ticket passes are unchanged: adult $36, youth $27, senior $26.",
+        "Single-use e-tickets: adult $3.85, youth $2.90, senior $2.55. The Town's page does not give previous e-ticket prices."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Tickets and passes can be bought through the Token Transit app. Questions can go to Milton Transit at 905-864-4141."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Change",
+          "value": "Fare increase"
+        },
+        {
+          "label": "Effective",
+          "value": "Friday, Jan. 1, 2027"
+        },
+        {
+          "label": "Adult cash fare",
+          "value": "$4.50"
+        },
+        {
+          "label": "Adult monthly pass",
+          "value": "$100"
+        },
+        {
+          "label": "Contact",
+          "value": "Milton Transit, 905-864-4141"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Milton Transit fares to increase on Jan. 1, 2027",
+      "url": "https://www.milton.ca/news/posts/milton-transit-fares-to-increase-on-jan-1-2027/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-26"
+    }
+  ]
+}

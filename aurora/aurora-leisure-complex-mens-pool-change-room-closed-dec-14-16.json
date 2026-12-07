@@ -1,0 +1,81 @@
+{
+  "slug": "aurora-leisure-complex-mens-pool-change-room-closed-dec-14-16",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Aurora Family Leisure Complex men's pool change room closed Dec. 14 to 16",
+  "dek": "The Town says the closure is for scheduled maintenance and pool programming is not affected.",
+  "summary": "The men's pool change room at the Aurora Family Leisure Complex will be closed from Monday, Dec. 14 to Wednesday, Dec. 16 for scheduled maintenance. Alternatives are available.",
+  "tldr": [
+    "Closed Monday, Dec. 14 to Wednesday, Dec. 16 for scheduled maintenance.",
+    "No impact to pool programming.",
+    "Use the Family Pool Change Room to access the pool, or the Men's Fitness Change Room for regular use."
+  ],
+  "whyItMatters": "Swimmers who normally use the men's pool change room will need to change elsewhere in the building for three days.",
+  "publishedAt": "2026-12-07",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Aurora leisure complex men's pool change room closure",
+  "seoDescription": "The men's pool change room at the Aurora Family Leisure Complex is closed Dec. 14 to 16 for maintenance. Pool programs continue, and alternatives are open.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Men's pool change room closes for scheduled maintenance (reopens after Dec. 16)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora says the men's pool change room at the Aurora Family Leisure Complex will be closed from Monday, Dec. 14 to Wednesday, Dec. 16 for scheduled maintenance work. There is no impact to pool programming."
+    },
+    {
+      "kind": "p",
+      "text": "During the closure, participants may use the Family Pool Change Room to access the pool, or the Men's Fitness Change Room for regular use."
+    },
+    {
+      "kind": "p",
+      "text": "The Town lists Scott Davidson, Supervisor, Facilities Management, as the contact (sdavidson@aurora.ca)."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Facility",
+          "value": "Men's pool change room, Aurora Family Leisure Complex"
+        },
+        {
+          "label": "Closed",
+          "value": "Monday, Dec. 14 to Wednesday, Dec. 16"
+        },
+        {
+          "label": "Reason",
+          "value": "Scheduled maintenance work"
+        },
+        {
+          "label": "Alternatives",
+          "value": "Family Pool Change Room; Men's Fitness Change Room"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Aurora Family Leisure Complex - Men's Pool Change Room - December 14 to 16",
+      "url": "https://www.aurora.ca/town-services/service-disruption-notices/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

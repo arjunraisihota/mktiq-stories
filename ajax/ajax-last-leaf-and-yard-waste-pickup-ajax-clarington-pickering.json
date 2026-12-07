@@ -1,0 +1,116 @@
+{
+  "slug": "ajax-last-leaf-and-yard-waste-pickup-ajax-clarington-pickering",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Last curbside leaf and yard waste pickup in Ajax, Clarington and Pickering is this week",
+  "dek": "Durham Region says the final collection of the season runs Dec. 7 to 11, with service resuming in spring 2027.",
+  "summary": "Residents of Ajax, Clarington and Pickering have until the end of the week of Dec. 7 to put out leaf and yard waste, Durham Region says. Collection resumes in spring 2027.",
+  "tldr": [
+    "Last curbside leaf and yard waste collection is the week of Dec. 7 to 11, 2026; service resumes in spring 2027.",
+    "Durham Region collects in Ajax, Clarington and Pickering. Check durham.ca/waste or the Durham Region Waste App for your collection day.",
+    "Use paper yard waste bags or labelled open containers; plastic bags and cardboard boxes will not be collected."
+  ],
+  "whyItMatters": "Anything not set out for the final pickup this week will not be collected again until spring.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-12-04",
+  "author": "AjaxIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Final leaf and yard waste pickup in Ajax this week",
+  "seoDescription": "Durham Region's last curbside leaf and yard waste collection in Ajax, Clarington and Pickering is the week of Dec. 7 to 11. Pickup resumes in spring 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Final week of curbside leaf and yard waste collection begins (Dec. 7 to 11)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region's last curbside leaf and yard waste collection of 2026 takes place the week of Dec. 7 to 11, and the program resumes in spring 2027, the Region said in a Dec. 4 notice."
+    },
+    {
+      "kind": "p",
+      "text": "The Region collects leaf and yard waste in the Town of Ajax, the Municipality of Clarington and the City of Pickering, as well as the townships of Brock, Scugog and Uxbridge. The notice does not give separate instructions for individual municipalities. Residents are directed to their collection calendar or the Durham Region Waste App to find their collection day."
+    },
+    {
+      "kind": "p",
+      "text": "The City of Oshawa and the Town of Whitby run their own leaf and yard waste collection. Residents there are asked to contact their municipality for schedules and set-out limits."
+    },
+    {
+      "kind": "section",
+      "heading": "Set-out rules",
+      "id": "set-out-rules"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Use paper yard waste bags, or open reusable containers labelled \"Yard Waste.\" Reusable containers need two handles and drainage holes drilled in the bottom.",
+        "Each bag or container must weigh no more than 20 kg (44 lb).",
+        "Tie brush in secure bundles no longer than 1 m (3 ft) and no wider than 76 cm (30 in). Branches must be no more than 10 cm (4 in) in diameter.",
+        "Yard waste in cardboard boxes, blue boxes, green bins or plastic bags will not be collected."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to get help",
+      "id": "where-to-get-help"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can check collection calendars at durham.ca/waste or in the Durham Region Waste App. Questions can go to Durham Region at 311 (toll-free 1-800-372-1102) or 311@durham.ca."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Last collection",
+          "value": "Week of Dec. 7 to 11, 2026"
+        },
+        {
+          "label": "Resumes",
+          "value": "Spring 2027"
+        },
+        {
+          "label": "Who collects",
+          "value": "Durham Region (Ajax, Clarington, Pickering, Brock, Scugog, Uxbridge)"
+        },
+        {
+          "label": "Calendar and app",
+          "value": "durham.ca/waste; Durham Region Waste App"
+        },
+        {
+          "label": "Contact",
+          "value": "311, 1-800-372-1102 or 311@durham.ca"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region",
+      "title": "Seasonal leaf and yard waste collection ending for the year",
+      "url": "https://www.durham.ca/news/posts/seasonal-leaf-and-yard-waste-collection-ending-for-the-year/",
+      "retrieved": "2026-12-07",
+      "published": "2026-12-04"
+    },
+    {
+      "publisher": "Durham Region",
+      "title": "Durham Region Waste App",
+      "url": "https://www.durham.ca/living-here/garbage-green-bin-and-other-collection/apps-mobile/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

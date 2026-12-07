@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T16:24:49.776Z",
+ "version": "2026-12-07T19:30:16.832Z",
  "stories": [
   {
    "slug": "st-catharines-109-st-paul-crescent-rodman-hall-annex-10-unit-development",
@@ -105,6 +105,11 @@
    "slug": "st-catharines-winter-recreation-aquatics-registration-opens-december-8-2026",
    "v": "747f735105",
    "d": "2026-11-25"
+  },
+  {
+   "slug": "stcatharines-property-standards-appeal-249-niagara-street-dec-9",
+   "v": "cc87d65988",
+   "d": "2026-11-30"
   }
  ],
  "removed": []

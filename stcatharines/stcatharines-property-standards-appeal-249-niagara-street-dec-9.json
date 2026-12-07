@@ -1,0 +1,90 @@
+{
+  "slug": "stcatharines-property-standards-appeal-249-niagara-street-dec-9",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "St. Catharines committee to hear property standards appeal for 249 Niagara St. on Dec. 9",
+  "dek": "The electronic hearing will be streamed on the City's YouTube channel; registration to take part closes Dec. 7.",
+  "summary": "The Property Standards Committee will hear an appeal of an order for 249 Niagara Street on Wednesday, Dec. 9 at 5 p.m. Anyone who wants to take part in the electronic hearing must register by Dec. 7.",
+  "tldr": [
+    "Hearing Wednesday, Dec. 9 at 5 p.m., held electronically and streamed live on the City's YouTube channel.",
+    "Registration to take part in the electronic hearing is due Monday, Dec. 7.",
+    "The appeal concerns a Property Standards Officer's order dated Oct. 6, 2026."
+  ],
+  "whyItMatters": "People who want to take part in the hearing rather than watch must register by the end of today, Dec. 7.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-30",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "St. Catharines property standards appeal hearing Dec. 9",
+  "seoDescription": "St. Catharines' Property Standards Committee hears an appeal of an order for 249 Niagara Street on Dec. 9 at 5 p.m. Registration to participate is due Dec. 7.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Deadline to register to take part in the electronic hearing",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Property Standards Committee hearing, 5 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines' Property Standards Committee will hear an appeal of an order of the Property Standards Officer for 249 Niagara Street (Plan 79, Part Block H) on Wednesday, Dec. 9 at 5 p.m. The order is dated Oct. 6, 2026, and was issued under the Ontario Building Code and the City's Maintenance and Occupancy By-law 2014-248, as amended."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "The hearing is electronic and will be streamed live on the City's YouTube channel. To take part, the City's notice says to register by Dec. 7, 2026 by contacting Elaine Munro, Secretary Treasurer (905-684-7044, emunro@stcatharines.ca), or Rosa Risi, Planning Committee Co-Ordinator (905-708-0854, rrisi@stcatharines.ca). The notice does not list a separate deadline for written comments."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "What",
+          "value": "Property Standards Committee appeal, 249 Niagara Street"
+        },
+        {
+          "label": "Hearing",
+          "value": "Wednesday, Dec. 9, 5 p.m."
+        },
+        {
+          "label": "Format",
+          "value": "Electronic; streamed on the City's YouTube channel"
+        },
+        {
+          "label": "Register by",
+          "value": "Monday, Dec. 7"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Notice of Hearing: Property Standards Appeal, 249 Niagara Street",
+      "url": "https://www.stcatharines.ca/news/posts/notice-of-hearing-property-standards-appeal-249-niagara-street/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-30"
+    }
+  ]
+}

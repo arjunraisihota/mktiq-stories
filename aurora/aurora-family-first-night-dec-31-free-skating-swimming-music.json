@@ -1,0 +1,123 @@
+{
+  "slug": "aurora-family-first-night-dec-31-free-skating-swimming-music",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Aurora's Family First Night on Dec. 31 offers free skating, swimming and live music",
+  "dek": "The Town's New Year's Eve event runs from morning skating and swimming at the leisure complex to an evening at Aurora Town Square.",
+  "summary": "Aurora's Family First Night on Thursday, Dec. 31 includes free skating and swimming at the Aurora Family Leisure Complex and a free evening program at Aurora Town Square, the Town says.",
+  "tldr": [
+    "Free public skate and leisure swim at the Aurora Family Leisure Complex on the morning of Thursday, Dec. 31.",
+    "Evening activities, 6 p.m. to midnight at Aurora Town Square, 50 Victoria St., are free and include live music, magic and reptile shows.",
+    "The Town reserves the right to cancel, amend or change activities."
+  ],
+  "whyItMatters": "The event is free and covers both a daytime option for families and an evening program in the town centre.",
+  "publishedAt": "2026-12-07",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Family First Night 2026 in Aurora: free Dec. 31 events",
+  "seoDescription": "Aurora's Family First Night on Dec. 31 has free skating and swimming, then an evening at Aurora Town Square with live music, magic and reptile shows.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Family First Night",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora is holding Family First Night on Thursday, Dec. 31. The Town lists free skating and swimming at the Aurora Family Leisure Complex (A.F.L.C.) and a free evening program at Aurora Town Square, 50 Victoria St."
+    },
+    {
+      "kind": "section",
+      "heading": "Skating and swimming",
+      "id": "skating-and-swimming"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "10 to 11 a.m.: public skate",
+        "10:30 a.m. to 12 p.m.: leisure swim",
+        "11:30 a.m. to 12:30 p.m.: public skate"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Evening at Aurora Town Square",
+      "id": "evening-at-aurora-town-square"
+    },
+    {
+      "kind": "p",
+      "text": "Activities run from 6 p.m. to midnight and are free. The Town lists the following."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Silent Dance Party, 6 to 10 p.m., Addison Hall Dance Studio",
+        "Magic shows at 6:30 p.m. and 7:45 p.m., Performance Hall",
+        "Reptile shows at 7 p.m. and 8 p.m., Brevik Hall",
+        "Children's activities and face painting (no set times listed)",
+        "Outdoor concerts at Mirkopoulos Plateia: Vinyl Flux at 6 p.m., Duvét at 8 p.m. and Big Shiny '90s at 10:15 p.m."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The event page also mentions outdoor fire performances and Mad Science activities without giving times. Tim Hortons is the presenting sponsor and TD Bank is the event sponsor. Questions can go to the Town's Special Events Team at 905-726-4762."
+    },
+    {
+      "kind": "p",
+      "text": "The Town notes that holiday schedules may differ from regular schedules and that it reserves the right to cancel, amend or change activities."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Event",
+          "value": "Family First Night"
+        },
+        {
+          "label": "When",
+          "value": "Thursday, Dec. 31"
+        },
+        {
+          "label": "Skating and swimming",
+          "value": "Aurora Family Leisure Complex, 10 a.m. to 12:30 p.m. (see times above)"
+        },
+        {
+          "label": "Evening program",
+          "value": "Aurora Town Square, 50 Victoria St., 6 p.m. to midnight"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Family First Night",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/specialevents/family-first-night/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Holiday schedules: Family First Night - Special Event",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/holiday-schedules/",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

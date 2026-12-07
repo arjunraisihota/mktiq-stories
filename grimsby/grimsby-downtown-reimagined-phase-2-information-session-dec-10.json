@@ -1,0 +1,84 @@
+{
+  "slug": "grimsby-downtown-reimagined-phase-2-information-session-dec-10",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Grimsby to hold Downtown Reimagined Phase 2 information session Dec. 10",
+  "dek": "Registration is required and walk-ins cannot be accommodated, the Town says.",
+  "summary": "The Town of Grimsby will hold a public information session on Phase 2 of Downtown Reimagined on Thursday, Dec. 10. Space is limited and advance registration is required.",
+  "tldr": [
+    "Thursday, Dec. 10, 9 to 11 a.m., at the LiUNA Local 837 E.H. Mancinelli Training Centre, 260 Hunter Rd.",
+    "Advance registration is required. Each RSVP covers one person and walk-ins cannot be accommodated.",
+    "Topics: upcoming construction, project timelines and what to expect as work moves forward."
+  ],
+  "whyItMatters": "Anyone who wants to attend must register ahead of time because space is limited.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-11-24",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Grimsby Downtown Reimagined Phase 2 info session",
+  "seoDescription": "Grimsby is holding a Downtown Reimagined Phase 2 information session on Dec. 10, 9 to 11 a.m. Advance registration is required and space is limited.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Downtown Reimagined Phase 2 public information session, 9 to 11 a.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby is inviting residents to a public information session on Phase 2 of Downtown Reimagined. The session will cover upcoming construction, project timelines and what to expect as work moves forward in the next stage of the project."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Advance registration is required and space is limited. Each RSVP is for one person, and the Town says walk-ins cannot be accommodated. Residents can register by scanning the QR code on the Town's notice or using the online form linked there. The notice does not state a registration deadline."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "What",
+          "value": "Downtown Reimagined Phase 2 public information session"
+        },
+        {
+          "label": "When",
+          "value": "Thursday, Dec. 10, 9 to 11 a.m."
+        },
+        {
+          "label": "Where",
+          "value": "LiUNA Local 837 E.H. Mancinelli Training Centre, 260 Hunter Road, Grimsby"
+        },
+        {
+          "label": "Registration",
+          "value": "Required; space is limited"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Invitation: Downtown Reimagined Phase 2 Public Information Session",
+      "url": "https://www.grimsby.ca/news/post/invitation-downtown-reimagined-phase-2-public-information-session/",
+      "retrieved": "2026-12-07",
+      "published": "2026-11-24"
+    }
+  ]
+}

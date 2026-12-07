@@ -1,0 +1,88 @@
+{
+  "slug": "guelph-stars-on-ice-holiday-tour-sleeman-centre-dec-8",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
+    "at": "2026-12-07"
+  },
+  "headline": "Stars on Ice holiday tour stops at Guelph's Sleeman Centre on Dec. 8",
+  "dek": "Piper Gilles and Paul Poirier, the 2026 Olympic bronze medallists, headline the show, the City says.",
+  "summary": "The holiday edition of Stars on Ice skates into the Sleeman Centre on Tuesday, Dec. 8 at 7 p.m. Tickets start at $45 through Ticketmaster.",
+  "tldr": [
+    "Tuesday, Dec. 8, 7 p.m., Sleeman Centre.",
+    "Tickets start at $45 through Ticketmaster; limited on-ice seating is also available.",
+    "Group discounts apply to parties of 10 or more."
+  ],
+  "whyItMatters": "The show is tomorrow, so anyone planning to go should secure tickets now.",
+  "publishedAt": "2026-12-07",
+  "eventDate": "2026-10-29",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Stars on Ice holiday tour at Guelph's Sleeman Centre",
+  "seoDescription": "The Stars on Ice holiday tour plays Guelph's Sleeman Centre on Dec. 8 at 7 p.m. Tickets start at $45 through Ticketmaster, with group discounts for 10 or more.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Stars on Ice holiday tour, 7 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The holiday edition of Stars on Ice, a figure skating show with individual and group routines, comes to the Sleeman Centre in Guelph on Tuesday, Dec. 8 at 7 p.m., the City of Guelph said in an Oct. 29 release."
+    },
+    {
+      "kind": "p",
+      "text": "Piper Gilles and Paul Poirier, 2026 Olympic bronze medallists and five-time Canadian ice dance champions, headline the show. The City also names Kaetlyn Osmond, Keegan Messing, Roman Sadovsky, Ekaterina Gordeeva, Satoko Miyahara, Gracie Gold and Jeremy Abbott as performers."
+    },
+    {
+      "kind": "section",
+      "heading": "Tickets",
+      "id": "tickets"
+    },
+    {
+      "kind": "p",
+      "text": "Tickets start at $45 through Ticketmaster. Limited on-ice seating is available, and group discounts apply to parties of 10 or more."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Event",
+          "value": "Stars on Ice holiday tour"
+        },
+        {
+          "label": "When",
+          "value": "Tuesday, Dec. 8, 7 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Sleeman Centre, Guelph"
+        },
+        {
+          "label": "Tickets",
+          "value": "From $45 through Ticketmaster"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Stars on Ice holiday tour brings Olympic talent to Guelph on December 8",
+      "url": "https://guelph.ca/2026/10/stars-on-ice-holiday-tour-guelph-december-8/",
+      "retrieved": "2026-12-07",
+      "published": "2026-10-29"
+    }
+  ]
+}

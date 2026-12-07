@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T19:21:36.652Z",
+ "version": "2026-12-07T19:30:16.831Z",
  "stories": [
   {
    "slug": "aurora-2026-election-certified-results-mrakas-mayor-31-per-cent-turnout-council-sworn-in-nov-17",
@@ -27,6 +27,11 @@
    "d": "2026-11-10"
   },
   {
+   "slug": "aurora-family-first-night-dec-31-free-skating-swimming-music",
+   "v": "906819e570",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "aurora-family-leisure-complex-mens-pool-change-room-closed-dec-14-to-16",
    "v": "e91d3df311",
    "d": "2026-12-07"
@@ -34,6 +39,11 @@
   {
    "slug": "aurora-hosts-free-family-first-night-skate-and-swim-on-dec-31",
    "v": "a9d9733898",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "aurora-leisure-complex-mens-pool-change-room-closed-dec-14-16",
+   "v": "a03582c694",
    "d": "2026-12-07"
   },
   {
