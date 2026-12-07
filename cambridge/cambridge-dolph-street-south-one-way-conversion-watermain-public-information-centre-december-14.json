@@ -12,7 +12,7 @@
   "topic": "transit",
   "seoTitle": "Dolph Street South one-way plan: open house Dec. 14",
   "seoDescription": "Cambridge proposes a watermain replacement and one-way conversion for Dolph Street South. A public information centre is Dec. 14 at the Allan Reuter Centre.",
-  "eventDate": "2026-12-04",
+  "eventDate": "2026-12-14",
   "keyDates": [
     {
       "date": "2026-12-14",
@@ -96,5 +96,6 @@
   "publishedAt": "2026-12-07",
   "author": "CambridgeIQ Newsroom",
   "neighbourhoods": [],
-  "townWide": false
+  "townWide": false,
+  "newsDate": "2026-12-04"
 }
