@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T21:50:59.573Z",
+ "version": "2026-12-08T00:07:12.132Z",
  "stories": [
   {
    "slug": "grimsby-2026-2030-council-election-results-turnout-40-per-cent",
@@ -42,11 +42,6 @@
    "d": "2026-10-08"
   },
   {
-   "slug": "grimsby-holds-downtown-reimagined-phase-2-information-session-dec-10",
-   "v": "003e1bf4ed",
-   "d": "2026-11-24"
-  },
-  {
    "slug": "grimsby-mayor-letter-federal-tariff-relief-stanpac-smithville-jobs",
    "v": "2d8aa66d25",
    "d": "2026-11-27"
@@ -67,5 +62,10 @@
    "d": "2026-09-09"
   }
  ],
- "removed": []
+ "removed": [
+  "grimsby-holds-downtown-reimagined-phase-2-information-session-dec-10"
+ ],
+ "redirects": {
+  "grimsby-holds-downtown-reimagined-phase-2-information-session-dec-10": "grimsby-downtown-reimagined-phase-2-information-session-dec-10"
+ }
 }
