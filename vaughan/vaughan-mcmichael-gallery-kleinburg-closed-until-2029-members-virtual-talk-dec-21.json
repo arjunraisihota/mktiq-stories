@@ -1,0 +1,105 @@
+{
+  "slug": "vaughan-mcmichael-gallery-kleinburg-closed-until-2029-members-virtual-talk-dec-21",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "McMichael gallery in Kleinburg is closed for a rebuild due to finish in 2029",
+  "dek": "The gallery still has a members-only online talk on Dec. 21 while the building is shut.",
+  "summary": "The McMichael Canadian Art Collection in Kleinburg, Vaughan, closed to the public on July 26, 2026 for a redevelopment that it expects to finish in 2029. Its calendar still lists a members-only virtual talk on Dec. 21 at 3 p.m.",
+  "tldr": [
+    "The McMichael closed on the evening of July 26, 2026; its website says it looks forward to welcoming visitors back in 2029.",
+    "A members-only Zoom talk on the Maria Chapdelaine paintings is Monday, Dec. 21, 2026, 3 to 4 p.m.",
+    "The rebuild is to add 60 per cent more space, backed by up to $50 million from Ontario."
+  ],
+  "whyItMatters": "Residents who planned a visit to the Kleinburg gallery will not be able to go for several years, though touring exhibitions and school programs continue.",
+  "publishedAt": "2026-12-08",
+  "author": "VaughanIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "McMichael Kleinburg closed for rebuild; Dec. 21 member talk",
+  "seoDescription": "The McMichael Canadian Art Collection in Kleinburg is closed for redevelopment, due for completion in 2029; a members-only talk is Dec. 21.",
+  "eventDate": "2026-12-21",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Members-only virtual talk on the Maria Chapdelaine series, 3 to 4 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2029",
+      "precision": "year",
+      "label": "Gallery expects to welcome visitors back (exact date not given)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The McMichael Canadian Art Collection, in Kleinburg in Vaughan, is temporarily closed. A banner on its events page says it plans to welcome visitors back in 2029."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Closure: the gallery announced on July 16 that it would close to the public on the evening of July 26, 2026.",
+        "Construction: expected to start in fall 2026 and be completed in 2029, led by Hariri Pontarini Architects.",
+        "Scope: 60 per cent more space for exhibitions, education, conservation and public programs.",
+        "Funding named: up to $50 million from Ontario, $25 million from the federal Green and Inclusive Community Buildings program, and more than $50 million from private donors.",
+        "During construction: the gallery says much of the collection will tour in Canada and abroad, and educational programs will continue in schools and other venues."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Members-only talk on Dec. 21",
+      "id": "members-only-talk-on-dec.-21"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "What: a docent-led talk on the snowy Christmas scenes in Clarence Gagnon's Maria Chapdelaine series, which the gallery describes as 54 miniature paintings from the 1930s.",
+        "When: Monday, Dec. 21, 2026, from 3 p.m. to 4 p.m.",
+        "Where: online, on Zoom.",
+        "Who: members only; the event page has a registration link."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Sources: McMichael Canadian Art Collection, events calendar, https://mcmichael.com/events/; Virtual Talk: Maria Chapdelaine, https://mcmichael.com/event/virtual-talk-maria-chapdelaine/; announcement of temporary closure, https://mcmichael.com/press-release/mcmichael-canadian-art-collection-announces-temporary-closure-on-july-26-2026-to-begin-landmark-redevelopment/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "McMichael Canadian Art Collection",
+      "title": "Events calendar",
+      "url": "https://mcmichael.com/events/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "McMichael Canadian Art Collection",
+      "title": "Virtual Talk: Maria Chapdelaine",
+      "url": "https://mcmichael.com/event/virtual-talk-maria-chapdelaine/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "McMichael Canadian Art Collection",
+      "title": "McMichael Canadian Art Collection Announces Temporary Closure on July 26, 2026 to Begin Landmark Redevelopment",
+      "url": "https://mcmichael.com/press-release/mcmichael-canadian-art-collection-announces-temporary-closure-on-july-26-2026-to-begin-landmark-redevelopment/",
+      "retrieved": "2026-12-08",
+      "published": "2026-07-16"
+    }
+  ]
+}

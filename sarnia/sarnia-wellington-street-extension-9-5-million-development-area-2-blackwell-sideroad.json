@@ -1,0 +1,76 @@
+{
+  "slug": "sarnia-wellington-street-extension-9-5-million-development-area-2-blackwell-sideroad",
+  "review": {
+    "status": "approved",
+    "by": "SarniaIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Sarnia begins $9.5-million Wellington Street extension toward Blackwell Sideroad",
+  "dek": "Ontario is covering $7.89 million of a project meant to open the city's largest greenfield growth area to homes.",
+  "summary": "Work is under way on a $9.5-million extension of Wellington Street and buried water and sewer lines through Development Area 2 in Sarnia's east end. Ontario provides $7.89 million; underground work should be largely done in late 2027.",
+  "tldr": [
+    "The project extends Wellington Street east through Development Area 2 to Blackwell Sideroad.",
+    "Ontario provides $7.89 million; development charges pay the rest.",
+    "About 1,600 metres of underground work and 1,435 metres of road surface are expected to be substantially done in late 2027; remaining road surface is expected by 2030."
+  ],
+  "whyItMatters": "Servicing is the first step before houses can be built in the area, which the City says could eventually hold up to 2,775 homes.",
+  "publishedAt": "2026-12-08",
+  "author": "SarniaIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Sarnia Wellington Street extension for east-end growth",
+  "seoDescription": "Sarnia's $9.5-million Wellington Street extension is under way to Blackwell Sideroad, with $7.89 million from Ontario.",
+  "keyDates": [
+    {
+      "date": "2027-12",
+      "precision": "month",
+      "label": "Underground servicing expected to be substantially complete (late 2027)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Sarnia announced on Dec. 4 that construction is under way to push Wellington Street east through Development Area 2 as far as Blackwell Sideroad, along with new buried servicing."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Cost: $9.5 million. Ontario contributes $7.89 million through the Housing-Enabling Water Systems Fund of its Municipal Housing Infrastructure Program; development charges cover the remainder.",
+        "Scope: a new road with sidewalks and two roundabouts, plus water, sanitary sewer, storm sewer and a sanitary forcemain.",
+        "Area: Development Area 2, which the City calls its largest greenfield growth area, lies between Modeland Road, London Line, Blackwell Sideroad and the CN rail line.",
+        "Capacity: the servicing is to help accommodate up to 2,775 residential units and, later, employment lands.",
+        "Timing: about 1,600 metres of underground work, with 1,435 metres of road surface, is expected to be substantially done in late 2027; the rest of the road surface follows private development and is expected by 2030."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The release does not describe detours or traffic effects."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: City of Sarnia, Wellington Street extension to open land for future development, https://www.sarnia.ca/media-releases/wellington-street-extension-to-open-land-for-future-development/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Sarnia",
+      "title": "Wellington Street extension to open land for future development",
+      "url": "https://www.sarnia.ca/media-releases/wellington-street-extension-to-open-land-for-future-development/",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-04"
+    }
+  ],
+  "newsDate": "2026-12-04"
+}

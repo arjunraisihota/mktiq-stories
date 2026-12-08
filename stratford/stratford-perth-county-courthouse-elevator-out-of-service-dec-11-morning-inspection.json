@@ -1,0 +1,73 @@
+{
+  "slug": "stratford-perth-county-courthouse-elevator-out-of-service-dec-11-morning-inspection",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Perth County Courthouse elevator offline Friday morning, Dec. 11, for inspection",
+  "dek": "Perth County says the Stratford courthouse elevator is down for about two hours; a different passenger lift stays in use.",
+  "summary": "The elevator in the Perth County Courthouse at 1 Huron St., Stratford, is out of service from 8:30 a.m. to roughly 10:30 a.m. on Friday, Dec. 11, 2026, for a yearly inspection. The County says a separate lift remains in use.",
+  "tldr": [
+    "The courthouse elevator is down Friday, Dec. 11, from 8:30 a.m. to about 10:30 a.m.",
+    "The County describes the work as its scheduled yearly inspection.",
+    "Visitors who need elevator access can use a different passenger lift during the outage."
+  ],
+  "whyItMatters": "Anyone heading to the courthouse building that morning who relies on the elevator can plan around the two-hour gap or use the other lift.",
+  "publishedAt": "2026-12-08",
+  "author": "StratfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Perth County Courthouse elevator out Dec. 11, Stratford",
+  "seoDescription": "The elevator at the Perth County Courthouse, 1 Huron St., Stratford, is out Dec. 11 from 8:30 a.m. for an inspection; another lift stays open.",
+  "eventDate": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Courthouse elevator out of service about 8:30 to 10:30 a.m. for inspection",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Perth County posted a service notice on Dec. 8: the elevator at the Perth County Courthouse, 1 Huron St. in Stratford, will be shut for a short time on Friday, Dec. 11, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Key details",
+      "id": "key-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "What: the courthouse elevator is out of service for its annual inspection.",
+        "When: Friday, Dec. 11, 2026, from 8:30 a.m. to approximately 10:30 a.m.",
+        "Where: Perth County Courthouse, 1 Huron St., Stratford.",
+        "Alternative: the County says a separate passenger lift will be available to visitors who need elevator access.",
+        "Questions: the County's main line is 519-271-0531. The notice does not say where the other lift is located or whether any services move."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: Perth County, Planned Elevator Service Disruption, https://www.perthcounty.ca/news-public-notices/posts/planned-elevator-service-disruption/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Perth County",
+      "title": "Planned Elevator Service Disruption",
+      "url": "https://www.perthcounty.ca/news-public-notices/posts/planned-elevator-service-disruption/",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-08"
+    }
+  ]
+}
