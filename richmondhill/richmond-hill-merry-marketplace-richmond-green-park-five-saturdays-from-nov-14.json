@@ -1,0 +1,118 @@
+{
+  "slug": "richmond-hill-merry-marketplace-richmond-green-park-five-saturdays-from-nov-14",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Merry Marketplace at Richmond Green Park has its last night Saturday, Dec. 12",
+  "dek": "The City's free holiday market has its last evening this Saturday, with a reindeer scavenger-hunt contest as that day's theme.",
+  "summary": "Richmond Hill's Merry Marketplace has one Saturday left. The City's event page lists Dec. 12 as the final date, with the market open from 4 to 8 p.m. at Richmond Green Park and free admission.",
+  "tldr": [
+    "Final day: Saturday, Dec. 12, 4 to 8 p.m., at Richmond Green Park.",
+    "Admission is free; purchases from vendors cost extra, and there is no ATM on site.",
+    "The event goes ahead in rain or snow unless the City posts a safety update on its event page."
+  ],
+  "whyItMatters": "It is the last chance this season to visit the City's holiday market, which costs nothing to enter.",
+  "publishedAt": "2026-12-08",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Merry Marketplace last day: Sat. Dec. 12, Richmond Green Park",
+  "seoDescription": "Richmond Hill's free Merry Marketplace wraps up Saturday, Dec. 12, from 4 to 8 p.m. at Richmond Green Park, with Santa visits and a reindeer hunt.",
+  "eventDate": "2026-12-12",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Merry Marketplace final Saturday, 4 to 8 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "Richmond Hill's Merry Marketplace has run on Saturdays since Nov. 14. The City's event page names Dec. 12 as the last date, themed Reindeer Round Up."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Saturday, Dec. 12, 4 to 8 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Richmond Green Park"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to enter; vendor purchases cost extra"
+        },
+        {
+          "label": "Santa and Mrs. Claus",
+          "value": "Meet-and-greet all evening; the Santa line closes at 7:30 p.m. sharp"
+        },
+        {
+          "label": "Weather",
+          "value": "Open in rain or snow; any safety-related change goes on the City's event page"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "On the final night",
+      "id": "on-the-final-night"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A reindeer search contest: find all nine reindeer around the market and drop your completed ballot in Santa's Mailbox for a prize draw, one entry per person each week.",
+        "A children's workshop, Meet My Reindeer, 4:15 to 6 p.m. and again 6:30 to 7:45 p.m.; places are limited, and sign-up is inside Agricultural Building #2 on the day.",
+        "A fire pit warming station, a photo spot and a Post Office booth for letters to Santa.",
+        "Workshops are indoors; most other activities are outdoors."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Food bank collection",
+      "id": "food-bank-collection"
+    },
+    {
+      "kind": "p",
+      "text": "Non-perishable food can be left at the booth by the entrance. It goes to Richmond Hill Community Food Bank."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: City of Richmond Hill, Merry Marketplace event page, https://www.richmondhill.ca/parks-recreation-culture/festivals-and-events/merry-marketplace/ ; and the City's news release, the news release of Nov. 12, https://www.richmondhill.ca/news/posts/holiday-fun-returns-to-richmond-green-park/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Merry Marketplace",
+      "url": "https://www.richmondhill.ca/parks-recreation-culture/festivals-and-events/merry-marketplace/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Holiday Fun Returns to Richmond Green Park",
+      "url": "https://www.richmondhill.ca/news/posts/holiday-fun-returns-to-richmond-green-park/",
+      "published": "2026-11-12",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}
