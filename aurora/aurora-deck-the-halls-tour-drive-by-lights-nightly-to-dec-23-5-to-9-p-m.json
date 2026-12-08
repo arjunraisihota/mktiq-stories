@@ -1,0 +1,81 @@
+{
+  "slug": "aurora-deck-the-halls-tour-drive-by-lights-nightly-to-dec-23-5-to-9-p-m",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Aurora's Deck the Halls drive-by lights tour runs 5 to 9 p.m. nightly to Dec. 23",
+  "dek": "Decorated homes and businesses can be viewed from the car, and the Town has a map and a vote for favourites.",
+  "summary": "Aurora's Deck the Halls Tour, a drive-by look at decorated homes and businesses, is on from Dec. 6 to 23, 2026, between 5 and 9 p.m. each evening. Residents can also vote for their favourites, with cash prizes for the winners.",
+  "tldr": [
+    "The tour runs Dec. 6 to 23, 2026, 5 to 9 p.m., at decorated sites around Aurora.",
+    "The Town posts a PDF map and an interactive map of the locations.",
+    "Residents can vote for favourites; cash prizes go to first place and honourable mentions."
+  ],
+  "whyItMatters": "The tour ends Dec. 23, so families have about two weeks to take the drive and cast a vote.",
+  "publishedAt": "2026-12-08",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Deck the Halls tour, 5 to 9 p.m. nightly to Dec. 23",
+  "seoDescription": "Aurora's Deck the Halls Tour of decorated homes and businesses runs 5 to 9 p.m. from Dec. 6 to 23, with a map and a vote.",
+  "eventDate": "2026-12-23",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Deck the Halls Tour ends (nightly 5 to 9 p.m. from Dec. 6)",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Aurora's Deck the Halls Tour is on from Dec. 6 to 23, 2026. Homes and businesses show off lights and festive decorations, and people view them by car between 5 p.m. and 9 p.m. The Town lists the location only as decorated spots across Aurora."
+    },
+    {
+      "kind": "section",
+      "heading": "Maps and voting",
+      "id": "maps-and-voting"
+    },
+    {
+      "kind": "p",
+      "text": "The Town has posted a PDF map and an interactive map of the participating sites. Residents can choose a favourite and vote. According to the Town, cash prizes are awarded for first place and honourable mentions. The page gives no voting deadline."
+    },
+    {
+      "kind": "section",
+      "heading": "Joining the tour",
+      "id": "joining-the-tour"
+    },
+    {
+      "kind": "p",
+      "text": "Homes or businesses that would like to take part can email the Town's Special Events team. Questions can also go by phone to 905-726-4762. The Town reserves the right to cancel, change or amend activities."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: Town of Aurora, Deck the Halls Tour (and the Special Events listing), https://www.aurora.ca/recreation-arts-and-culture/specialevents/deck-the-halls-tour/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Deck the Halls Tour",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/specialevents/deck-the-halls-tour/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Special Events",
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/special-events/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}

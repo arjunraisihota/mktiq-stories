@@ -1,0 +1,87 @@
+{
+  "slug": "aurora-family-leisure-complex-mens-fitness-change-room-closed-dec-28-to-30",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Aurora leisure complex's men's fitness change room closes Dec. 28 to 30",
+  "dek": "The Town calls it scheduled maintenance; fitness programming carries on, and the pool and family change rooms remain open.",
+  "summary": "The men's fitness change room at the Aurora Family Leisure Complex is closed from Monday, Dec. 28 to Wednesday, Dec. 30, 2026 for scheduled maintenance, the Town of Aurora says. Fitness programs are not affected.",
+  "tldr": [
+    "The men's fitness change room is out of service Monday, Dec. 28 to Wednesday, Dec. 30.",
+    "The Town says fitness programming is not affected.",
+    "Alternatives are the men's pool change room and the family change room."
+  ],
+  "whyItMatters": "Gym and class users who change in the men's fitness room need another option during the holiday week.",
+  "publishedAt": "2026-12-08",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora men's fitness change room closed Dec. 28 to 30",
+  "seoDescription": "The men's fitness change room at the Aurora Family Leisure Complex is closed Dec. 28 to 30 for maintenance. Fitness programs continue.",
+  "eventDate": "2026-12-28",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "Men's fitness change room closes",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-30",
+      "precision": "day",
+      "label": "Last day of the closure",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Aurora has posted a notice that the men's fitness change room at the Aurora Family Leisure Complex will be closed from Monday, Dec. 28 to Wednesday, Dec. 30, 2026, for scheduled maintenance work."
+    },
+    {
+      "kind": "section",
+      "heading": "What stays open",
+      "id": "what-stays-open"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says there is no impact to fitness programming. During the closure, people can change in the men's pool change room or the family change room. The complex is at 135 Industrial Parkway North."
+    },
+    {
+      "kind": "section",
+      "heading": "A separate earlier closure",
+      "id": "a-separate-earlier-closure"
+    },
+    {
+      "kind": "p",
+      "text": "The same notice page lists a different, earlier closure. The men's pool change room is closed Dec. 14 to 16 for maintenance, with no change to pool programs. On those days swimmers can use the family pool change room or the men's fitness change room."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: Town of Aurora, Service Disruption Notices, https://www.aurora.ca/town-services/service-disruption-notices/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Service Disruption Notices",
+      "url": "https://www.aurora.ca/town-services/service-disruption-notices/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Town of Aurora",
+      "title": "Warming and Cooling Centres (facility address only)",
+      "url": "https://www.aurora.ca/town-services/emergency-preparedness/warming-and-cooling-centres/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}

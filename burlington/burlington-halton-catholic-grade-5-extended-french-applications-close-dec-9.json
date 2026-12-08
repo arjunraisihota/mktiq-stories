@@ -1,0 +1,99 @@
+{
+  "slug": "burlington-halton-catholic-grade-5-extended-french-applications-close-dec-9",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Halton Catholic board's Grade 5 Extended French applications close Dec. 9",
+  "dek": "Families of children entering Grade 5 in September 2027 must apply online, and spots are assigned by lottery.",
+  "summary": "Parents who want a spot in the Halton Catholic District School Board's optional Grade 5 Extended French program for 2027-2028 have until Wednesday, Dec. 9, 2026 to apply online. Spots are assigned by lottery.",
+  "tldr": [
+    "Applications for 2027-2028 Grade 5 Extended French opened Nov. 25 and close Wednesday, Dec. 9.",
+    "Spots are assigned by random draw.",
+    "Only one application per child counts; extra ones are cancelled."
+  ],
+  "whyItMatters": "A Burlington family whose child starts Grade 5 in fall 2027 and wants a place in the program must apply before the portal closes.",
+  "publishedAt": "2026-12-08",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Catholic Grade 5 Extended French applications close Dec. 9",
+  "seoDescription": "The Halton Catholic board's Grade 5 Extended French application portal for 2027-2028 closes Dec. 9. How to apply and how the lottery works.",
+  "eventDate": "2026-12-09",
+  "dateKind": "registration",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Extended French application portal closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Halton Catholic District School Board's Grade 5 Extended French application portal for the 2027-2028 school year opened Nov. 25 and closes Wednesday, Dec. 9, 2026. The board's page gives no closing time for that day."
+    },
+    {
+      "kind": "section",
+      "heading": "About the program",
+      "id": "about"
+    },
+    {
+      "kind": "p",
+      "text": "The board calls Extended French optional, with a limited number of spots. A significant portion of the curriculum is taught in French. It runs at selected school sites that the board says can change from time to time. To be eligible, a child must be starting Grade 5 in September of the school year applied for."
+    },
+    {
+      "kind": "section",
+      "heading": "How to apply",
+      "id": "how"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Apply through the board's PowerSchool enrolment form, linked from the Extended French page on the board's website.",
+        "First-time users set up an account with an email address and password. The form can be saved and finished later.",
+        "Families who already have a PowerSchool account sign in with it, and should use the same account for every child.",
+        "Select Submit when the form is done. If the button is unavailable, a required question is probably unanswered.",
+        "With more than one child, the board recommends one application per child; shared family details can be carried over between forms."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How places are assigned",
+      "id": "assigned"
+    },
+    {
+      "kind": "p",
+      "text": "Places are decided by random draw. Families are notified whether their child was selected for a class or placed on a waiting list. Only one application per child is counted, and the board cancels any duplicates."
+    },
+    {
+      "kind": "section",
+      "heading": "Siblings and cross-boundary requests",
+      "id": "siblings"
+    },
+    {
+      "kind": "p",
+      "text": "The board lists the designated schools and their feeder schools on its website. Siblings of students in French Immersion can ask for cross-boundary status through the board's application process. Schools the board treats as closed because of enrolment will not accept cross-boundary requests for siblings of students in optional French programs, citing Procedure VI-53."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: Halton Catholic District School Board, Extended French page, read Dec. 8, 2026, https://www.hcdsb.org/2026/11/extended-french-program-applications/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Catholic District School Board",
+      "title": "Extended French",
+      "url": "https://www.hcdsb.org/2026/11/extended-french-program-applications/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}

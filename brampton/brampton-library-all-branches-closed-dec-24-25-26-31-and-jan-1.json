@@ -1,0 +1,93 @@
+{
+  "slug": "brampton-library-all-branches-closed-dec-24-25-26-31-and-jan-1",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "All Brampton Library branches close for five days over the holidays",
+  "dek": "Extended study hours run to Dec. 22 at three branches, and a weekend study hall runs at four.",
+  "summary": "Brampton Library says every branch will be closed on Dec. 24, 25, 26 and 31 and on Jan. 1. Extended hours at three branches run through Dec. 22.",
+  "tldr": [
+    "All branches are closed Dec. 24, 25, 26 and 31, and Jan. 1.",
+    "Extended hours run Dec. 1 to 22 at three branches.",
+    "The After-Hours Study Hall runs Saturdays and Sundays, 6 to 10 p.m., at four branches; registration and a library card are required."
+  ],
+  "whyItMatters": "Anyone planning holiday borrowing or study time should note which days the doors are shut.",
+  "publishedAt": "2026-12-08",
+  "author": "BramptonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton Library closed Dec. 24, 25, 26, 31 and Jan. 1",
+  "seoDescription": "All Brampton Library branches are closed Dec. 24, 25, 26, 31 and Jan. 1. Extended hours run to Dec. 22 at three branches.",
+  "eventDate": "2026-12-24",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Last day of extended December study hours",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Library branches close for the first of five closure days",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Final closure day; branches closed",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "A banner on Brampton Library's home page says all branches will be closed on Dec. 24, 25, 26 and 31, and on Jan. 1. The banner does not give hours for the days in between."
+    },
+    {
+      "kind": "section",
+      "heading": "Extended hours before the break",
+      "id": "extended-hours-before-the-break"
+    },
+    {
+      "kind": "p",
+      "text": "The library's study hall page says extended hours are offered from Dec. 1 to 22, 2026 at the Gore Meadows, South Fletcher's and Springdale branches."
+    },
+    {
+      "kind": "section",
+      "heading": "After-hours study hall",
+      "id": "after-hours-study-hall"
+    },
+    {
+      "kind": "p",
+      "text": "The After-Hours Study Hall runs Saturdays and Sundays from 6 to 10 p.m. at the Four Corners, Gore Meadows, South Fletcher's and Springdale branches. Attendees must hold a valid Brampton Library card and be over 14, with one registration per card. Register at a branch, through the online events calendar or by calling 905-793-4636, option 3. Space is first come, first served up to room capacity, and the study hall does not include access to library materials, computers, photocopiers or Chromebooks."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: Brampton Library, home page banner and After-Hours Study Hall page, read Dec. 8, 2026, https://www.bramptonlibrary.ca/programs-and-services/services/after-hours-study-hall"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Brampton Library",
+      "title": "Brampton Public Library (home page banner)",
+      "url": "https://www.bramptonlibrary.ca/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "After Hours Study Hall",
+      "url": "https://www.bramptonlibrary.ca/programs-and-services/services/after-hours-study-hall",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}
