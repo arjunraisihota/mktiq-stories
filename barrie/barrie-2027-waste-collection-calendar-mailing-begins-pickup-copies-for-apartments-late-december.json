@@ -1,0 +1,79 @@
+{
+  "slug": "barrie-2027-waste-collection-calendar-mailing-begins-pickup-copies-for-apartments-late-december",
+  "review": {
+    "status": "approved",
+    "by": "verification-editor (facts re-read Dec. 8; gate report_facts allowed for barrie.ca, decision label review noted; no event text used)",
+    "at": "2026-12-08"
+  },
+  "headline": "Barrie starts mailing 2027 waste calendars; apartment residents can pick one up",
+  "dek": "Residents of multi-unit buildings may not get a mailed copy, and paper copies are due at City sites by late December.",
+  "summary": "The City of Barrie is delivering its 2027 Waste Collection Calendar to households. People at multi-residential addresses may be skipped and can collect a printed copy from several City sites by late December.",
+  "tldr": [
+    "The City said on Dec. 7 that calendar delivery to households starts this week.",
+    "Multi-residential addresses may not receive one by mail.",
+    "Printed copies are due at City Hall, four recreation sites, library branches and the landfill by late December, and barrie.ca/calendar has an online version."
+  ],
+  "whyItMatters": "The calendar is where residents find their 2027 collection days and set-out advice, so anyone missed by the mail needs to know where to get a copy.",
+  "publishedAt": "2026-12-08",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie 2027 waste calendar: mailing and where to pick up a copy",
+  "seoDescription": "Barrie is delivering its 2027 waste calendar. Residents of apartments and condos can pick up a printed copy at City sites from late December.",
+  "newsDate": "2026-12-08",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A City of Barrie release dated Dec. 7, 2026, says the 2027 Waste Collection Calendar is going out to households this week. It holds collection maps and schedules plus guidance on setting out, diverting and disposing of waste."
+    },
+    {
+      "kind": "section",
+      "heading": "Apartment and condo residents",
+      "id": "apartment-and-condo-residents"
+    },
+    {
+      "kind": "p",
+      "text": "People at multi-residential addresses may not find one in the mailbox. Printed copies are expected at these City sites by late December:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Service Barrie, City Hall, 70 Collier Street (first floor)",
+        "Allandale Recreation Centre, 190 Bayview Drive",
+        "East Bayfield Community Centre, 80 Livingstone Street East",
+        "Parkview Centre, 189 Blake Street",
+        "Peggy Hill Team Community Centre, 171 Mapleton Avenue",
+        "Any Barrie Public Library branch",
+        "Barrie Landfill, 272 Ferndale Drive North"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Online version",
+      "id": "online-version"
+    },
+    {
+      "kind": "p",
+      "text": "An online copy is at barrie.ca/calendar. The release says nothing about changes to collection days for 2027, so use the calendar to check your own schedule."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: City of Barrie, 2027 Waste Collection Calendar mailed out this week, https://www.barrie.ca/government/news-notices/media-releases/2027-waste-collection-calendar-mailed-out-week"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "2027 Waste Collection Calendar mailed out this week",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/2027-waste-collection-calendar-mailed-out-week",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-07"
+    }
+  ]
+}

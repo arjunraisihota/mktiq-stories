@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T18:31:55.089Z",
+ "version": "2026-12-08T18:48:59.238Z",
  "stories": [
   {
    "slug": "barrie-126-130-ardagh-road-128-unit-five-storey-apartment-rezoning-ward-6",
@@ -10,6 +10,11 @@
    "slug": "barrie-17-sophia-street-268-rental-homes-54-affordable-black-creek-group",
    "v": "f6e3c5593e",
    "d": "2026-07-08"
+  },
+  {
+   "slug": "barrie-2027-waste-collection-calendar-mailing-begins-pickup-copies-for-apartments-late-december",
+   "v": "83c3943c22",
+   "d": "2026-12-08"
   },
   {
    "slug": "barrie-26-grove-street-west-tower-c-365-rental-homes-930-total-skydev",
@@ -60,6 +65,11 @@
    "slug": "barrie-development-charges-cut-50-per-cent-129-million-ontario-funding-wastewater",
    "v": "d3c98f82c3",
    "d": "2026-09-28"
+  },
+  {
+   "slug": "barrie-dunlop-street-west-closed-hart-drive-to-sarjeant-drive-dec-11-to-14-highway-400-ramps",
+   "v": "9cb62b643c",
+   "d": "2026-12-08"
   },
   {
    "slug": "barrie-housekeeping-zoning-bylaw-amendments-rezonings-public-meeting-december-9",

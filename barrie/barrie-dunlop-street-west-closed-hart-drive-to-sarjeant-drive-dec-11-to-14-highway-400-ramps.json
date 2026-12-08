@@ -1,0 +1,100 @@
+{
+  "slug": "barrie-dunlop-street-west-closed-hart-drive-to-sarjeant-drive-dec-11-to-14-highway-400-ramps",
+  "review": {
+    "status": "approved",
+    "by": "verification-editor (facts re-read Dec. 8; gate report_facts allowed for barrie.ca, decision label review noted; no event text used)",
+    "at": "2026-12-08"
+  },
+  "headline": "Dunlop Street West closed Dec. 11 to 14 between Hart Drive and Sarjeant Drive",
+  "dek": "Most Highway 400 ramps in the closure area shut too; two northbound ramps stay open and Barrie Transit Route 2 detours.",
+  "summary": "The City of Barrie says Dunlop Street West, from Hart Drive to Sarjeant Drive, shuts on Friday evening, Dec. 11, and is due to reopen Monday morning, Dec. 14, 2026, for work on the Highway 400 bridge project.",
+  "tldr": [
+    "Dunlop Street West is shut between Hart Drive and Sarjeant Drive from the evening of Dec. 11 to the morning of Dec. 14.",
+    "Most Highway 400 on-ramps and off-ramps near the closure are also closed; two northbound ramps stay open.",
+    "Signed detours are planned, and Barrie Transit Route 2 follows a detour."
+  ],
+  "whyItMatters": "Anyone who drives, rides the bus or uses the Highway 400 interchange in this part of Barrie needs another route for the weekend.",
+  "publishedAt": "2026-12-08",
+  "author": "BarrieIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Dunlop Street West closed Dec. 11 to 14 in Barrie: ramps and detours",
+  "seoDescription": "Dunlop Street West in Barrie is closed from the evening of Dec. 11 to the morning of Dec. 14 for bridge work, with Highway 400 ramp closures and signed detours.",
+  "eventDate": "2026-12-11",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Dunlop Street West closes between Hart Drive and Sarjeant Drive in the evening",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Closure planned to end Monday morning",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Barrie says the Ontario Ministry of Transportation's contractor on the Dunlop Street bridge replacement will close Dunlop Street West between Hart Drive and Sarjeant Drive. The closure starts on the evening of Friday, Dec. 11, and is planned to last until the morning of Monday, Dec. 14, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "What else is closed",
+      "id": "what-else-is-closed"
+    },
+    {
+      "kind": "p",
+      "text": "Every Highway 400 ramp inside the closure area is shut as well, apart from two that the City says stay open: the northbound Highway 400 on-ramp from Dunlop Street West and Hart Drive, and the northbound off-ramp that leads to eastbound Dunlop Street West."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the road is closing",
+      "id": "why-the-road-is-closing"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the weekend is needed for regrading, paving and a change in how traffic is staged, so that traffic on Dunlop Street can shift to the southern side of the new Highway 400 overpass."
+    },
+    {
+      "kind": "section",
+      "heading": "Detours and transit",
+      "id": "detours-and-transit"
+    },
+    {
+      "kind": "p",
+      "text": "Detours will be posted with signs, and the City asks drivers to plan ahead. Barrie Transit Route 2 is detoured through the whole construction period, the City says. Full detour details are on MyRideBarrie.ca/news."
+    },
+    {
+      "kind": "section",
+      "heading": "Background",
+      "id": "background"
+    },
+    {
+      "kind": "p",
+      "text": "The work belongs to the provincial Highway 400 project, which includes a new, wider Dunlop Street crossing over the highway and a widened interchange. The City points to barrie.ca/roadwork for updates. The release does not give a street-by-street detour map, so check the signs on the day."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: City of Barrie, Dunlop Street West and Highway 400 ramps to close this weekend for bridge replacement work, https://www.barrie.ca/government/news-notices/media-releases/dunlop-street-west-and-highway-400-ramps-close-weekend-bridge-replacement-work"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Dunlop Street West and Highway 400 ramps to close this weekend for bridge replacement work",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/dunlop-street-west-and-highway-400-ramps-close-weekend-bridge-replacement-work",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-08"
+    }
+  ]
+}
