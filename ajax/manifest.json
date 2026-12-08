@@ -1,11 +1,6 @@
 {
- "version": "2026-12-07T19:30:16.830Z",
+ "version": "2026-12-08T04:10:07.594Z",
  "stories": [
-  {
-   "slug": "ajax-durham-ends-seasonal-leaf-and-yard-waste-pickup-the-week-of-dec-7",
-   "v": "d4c9aa85b6",
-   "d": "2026-12-04"
-  },
   {
    "slug": "ajax-kingston-road-bus-rapid-transit-lane-restrictions-signal-changes-until-spring-2027",
    "v": "0ace6581fa",
@@ -22,5 +17,10 @@
    "d": "2026-12-07"
   }
  ],
- "removed": []
+ "removed": [
+  "ajax-durham-ends-seasonal-leaf-and-yard-waste-pickup-the-week-of-dec-7"
+ ],
+ "redirects": {
+  "ajax-durham-ends-seasonal-leaf-and-yard-waste-pickup-the-week-of-dec-7": "ajax-last-leaf-and-yard-waste-pickup-ajax-clarington-pickering"
+ }
 }
