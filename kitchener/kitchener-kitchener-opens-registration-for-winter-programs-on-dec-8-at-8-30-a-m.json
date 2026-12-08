@@ -1,0 +1,93 @@
+{
+  "slug": "kitchener-kitchener-opens-registration-for-winter-programs-on-dec-8-at-8-30-a-m",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Kitchener opens registration for winter programs on Dec. 8 at 8:30 a.m.",
+  "dek": "Registration for winter programs opens Tuesday, Dec. 8 at 8:30 a.m. for Kitchener residents; non-residents can register from Dec. 15.",
+  "summary": "Registration for winter programs opens Tuesday, Dec. 8 at 8:30 a.m. for Kitchener residents; non-residents can register from Dec. 15.",
+  "tldr": [
+    "Resident registration opens Tuesday, Dec. 8 at 8:30 a.m.; non-resident registration opens Dec. 15.",
+    "New or first-time users must create an ActiveNet account before Dec. 8 to register online.",
+    "Register online, in person at community centres, pools or City Hall, or by calling 519-741-2907."
+  ],
+  "whyItMatters": "Families who want a place should have their ActiveNet account ready before registration opens.",
+  "publishedAt": "2026-12-08",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Kitchener opens registration for winter programs on Dec. 8",
+  "seoDescription": "Registration for winter programs opens Tuesday, Dec. 8 at 8:30 a.m. for Kitchener residents; non-residents can register from Dec. 15.",
+  "keyDates": [
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "label": "Registration opens for residents, 8:30 a.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Registration opens for non-residents",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Kitchener's winter recreation program registration begins Tuesday, Dec. 8 at 8:30 a.m. for residents. Non-residents can start on Dec. 15."
+    },
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "the-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Residents",
+          "value": "Tuesday, Dec. 8 at 8:30 a.m."
+        },
+        {
+          "label": "Non-residents",
+          "value": "Dec. 15"
+        },
+        {
+          "label": "How to register",
+          "value": "Online, in person at community centres, pools or City Hall, or by phone at 519-741-2907"
+        },
+        {
+          "label": "Before registration day",
+          "value": "Create or update your ActiveNet account, add family members and confirm swim levels"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Programs are listed in the Active Kitchener Program Guide; residents aged 55+ can use the Older Adults Program Guide. Free printed copies are available at community centres, pools and Kitchener City Hall. Residents who need financial help can apply before registration day for Leisure Access Fee assistance of $400 per person per year."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the City of Kitchener at https://www.kitchener.ca/news/posts/register-for-winter-programs-at-kitchener-recreation-facilities/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Register for Winter Programs at Kitchener recreation facilities",
+      "url": "https://www.kitchener.ca/news/posts/register-for-winter-programs-at-kitchener-recreation-facilities/",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-07"
+    }
+  ]
+}
