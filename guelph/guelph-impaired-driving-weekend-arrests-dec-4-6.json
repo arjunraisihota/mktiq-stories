@@ -2,55 +2,42 @@
   "slug": "guelph-impaired-driving-weekend-arrests-dec-4-6",
   "review": {
     "status": "approved",
-    "by": "GuelphIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "author": "GuelphIQ Newsroom",
   "publishedAt": "2026-12-08",
+  "townWide": true,
   "neighbourhoods": [],
-  "townWide": false,
-  "headline": "Guelph police arrest two drivers on impaired-driving charges over the weekend",
-  "dek": "Police say one driver sped away from officers early Sunday and the other struck a vehicle parked on Nottingham Street on Friday night.",
-  "summary": "Guelph police say two people were arrested for impaired driving in separate incidents between Friday night and early Sunday.",
-  "tldr": [
-    "Police say a car was driven at high speed from Wyndham Street South onto Farquhar Street at about 12:15 a.m. on Sunday, Dec. 6.",
-    "In a separate case, a vehicle hit a parked car on Nottingham Street shortly before 11:30 p.m. on Friday, Dec. 4, and left, police say.",
-    "Police say both drivers lost their licences for 90 days and had their vehicles impounded. The charges are allegations."
-  ],
-  "whyItMatters": "Police are reminding residents to arrange a safe ride if they plan to drink or use cannabis, and to call 911 about a driver they suspect is impaired.",
+  "author": "GuelphIQ Newsroom",
   "topic": "neighbourhoods",
-  "seoTitle": "Guelph police arrest two drivers on impaired-driving charges",
-  "seoDescription": "Guelph police say two drivers were arrested for impaired driving between Dec. 4 and Dec. 6. One fled officers and one hit a parked car. Charges are allegations.",
+  "headline": "Guelph police arrest two impaired drivers; urge a safe-ride plan",
+  "dek": "Police say each driver's licence was suspended for 90 days. Charges are allegations.",
+  "summary": "Guelph police say two drivers were arrested on impaired-driving allegations between Friday night and early Sunday. Police urge anyone who drinks or uses cannabis not to drive and to call 911 about suspected impaired drivers.",
+  "tldr": [
+    "Police urge people who drink alcohol or use cannabis not to drive and to plan a safe ride home.",
+    "Suspected impaired driver: call 911.",
+    "Two drivers were arrested Dec. 4 and Dec. 6; each got a 90-day licence suspension and seven-day impoundment. Charges are allegations."
+  ],
+  "whyItMatters": "Police ask residents to arrange a safe ride if they plan to drink or use cannabis, and to call 911 about a suspected impaired driver.",
+  "seoTitle": "Guelph police: two impaired-driving arrests over the weekend",
+  "seoDescription": "Guelph police arrested two drivers on impaired-driving allegations Dec. 4 and 6 and ask residents to plan a safe ride home. Call 911 about suspected impaired drivers.",
   "eventDate": "2026-12-06",
   "body": [
     {
       "kind": "p",
-      "text": "Guelph Police Service says two people were arrested on impaired-driving allegations in two unrelated incidents between Friday night and Sunday morning."
+      "text": "Guelph Police Service urges anyone who drinks alcohol or uses cannabis not to drive, and to arrange a safe way home. Anyone who sees a suspected impaired driver should call 911."
     },
     {
       "kind": "p",
-      "text": "In the first, police say a car was driven fast from Wyndham Street South onto Farquhar Street at about 12:15 a.m. on Sunday, Dec. 6. Officers followed and tried to stop it but did not chase it, citing safety. A short time later they spotted it waiting at the signal at Waterloo Avenue and Wellington Street West and boxed it in. Police say officers smelled alcohol while speaking with the driver, who is charged with flight from police, impaired driving and, as a novice driver, having alcohol in their system."
+      "text": "Police say two people were arrested in separate incidents. About 12:15 a.m. on Sunday, Dec. 6, a car sped past the police station. Officers, citing public safety, did not chase it, but found it soon after stopped at a red light at Waterloo Avenue and Wellington Street West, blocked it in and smelled alcohol. That driver is charged with impaired driving, flight from police and, as a novice driver, having alcohol in their system."
     },
     {
       "kind": "p",
-      "text": "In the second, police say a parked car on Nottingham Street was struck shortly before 11:30 p.m. on Friday, Dec. 4, by a vehicle that left the scene. Officers found the suspect shortly afterward and pulled the vehicle over after it nearly hit another one. That driver is charged with failing to stop after a collision, impaired driving and dangerous driving."
+      "text": "Shortly before 11:30 p.m. on Friday, Dec. 4, a vehicle hit a parked car on Nottingham Street and left. Police stopped the suspect shortly after. That driver is charged with impaired driving, dangerous driving and failing to stop after a collision."
     },
     {
       "kind": "p",
-      "text": "Police say each driver received a 90-day licence suspension and a seven-day vehicle impoundment, and each was released with a future court date."
-    },
-    {
-      "kind": "p",
-      "text": "The charges are allegations and have not been proven in court."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: Guelph Police Service, media release of December 7, 2026. https://www.guelphpolice.ca/news/posts/media-release-december-7-2026/"
+      "text": "Police say each driver received a 90-day licence suspension and a seven-day vehicle impoundment and was released with a future court date. The charges are allegations and have not been proven in court. Non-emergency line: 519-824-1212."
     }
   ],
   "sources": [

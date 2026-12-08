@@ -2,55 +2,50 @@
   "slug": "kitchener-pedestrian-collision-ottawa-street-north-river-road-east-dec-5",
   "review": {
     "status": "approved",
-    "by": "KitchenerIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "author": "KitchenerIQ Newsroom",
   "publishedAt": "2026-12-08",
-  "neighbourhoods": [],
   "townWide": false,
-  "headline": "Pedestrian taken to hospital with life-threatening injuries after Kitchener collision",
-  "dek": "Police are looking for witnesses and dashboard-camera video from Saturday afternoon.",
-  "summary": "What police are asking: The investigation is ongoing, and police want to hear from witnesses and anyone with dashboard-camera video.",
-  "tldr": [
-    "Waterloo Regional Police say a pickup truck struck a pedestrian who was crossing the roadway near Ottawa Street North and River Road East in Kitchener on Saturday, Dec. 5, at about 3:35 p.m.",
-    "Police say the truck was southbound on Ottawa Street North and went through the intersection when the collision happened.",
-    "The pedestrian was taken to hospital with life-threatening injuries, according to police in a release posted Sunday, Dec. 6. The driver was not physically injured."
-  ],
-  "whyItMatters": "Police have released details of the incident and are asking the public for information.",
+  "neighbourhoods": [],
+  "author": "KitchenerIQ Newsroom",
   "topic": "neighbourhoods",
-  "seoTitle": "Pedestrian seriously hurt in Kitchener collision on Ottawa Street North",
-  "seoDescription": "Police are looking for witnesses and dashboard-camera video from Saturday afternoon.",
+  "headline": "Police seek witnesses after pedestrian struck on Ottawa Street North",
+  "dek": "Waterloo Regional Police want dashcam video from Saturday afternoon's collision at River Road East.",
+  "summary": "A pickup truck struck a pedestrian at Ottawa Street North and River Road East about 3:35 p.m. Saturday, Dec. 5. The road has reopened. Police ask witnesses to call 519-570-9777, ext. 8856.",
+  "tldr": [
+    "A GMC pickup southbound on Ottawa Street North struck a pedestrian crossing the roadway at River Road East, about 3:35 p.m. Saturday, Dec. 5.",
+    "The pedestrian was taken to a hospital outside the region with life-threatening injuries; the driver was not physically injured.",
+    "Ottawa Street North was shut for several hours and has reopened. Witnesses and dashcam owners: 519-570-9777, ext. 8856."
+  ],
+  "whyItMatters": "Police are still collecting evidence and need video or witness accounts.",
+  "seoTitle": "Pedestrian seriously hurt on Ottawa Street North, Kitchener",
+  "seoDescription": "Waterloo Regional Police seek witnesses and dashcam video after a pickup struck a pedestrian at Ottawa Street North and River Road East on Dec. 5.",
   "eventDate": "2026-12-05",
   "body": [
     {
-      "kind": "list",
-      "items": [
-        "Waterloo Regional Police say a pickup truck struck a pedestrian who was crossing the roadway near Ottawa Street North and River Road East in Kitchener on Saturday, Dec. 5, at about 3:35 p.m.",
-        "Police say the truck was southbound on Ottawa Street North and went through the intersection when the collision happened.",
-        "The pedestrian was taken to hospital with life-threatening injuries, according to police in a release posted Sunday, Dec. 6. The driver was not physically injured.",
-        "Police say Ottawa Street North was shut for several hours during the Traffic Services Unit's investigation and has since reopened."
-      ]
+      "kind": "p",
+      "text": "Waterloo Regional Police say a pickup truck struck a pedestrian crossing Ottawa Street North at River Road East in Kitchener at about 3:35 p.m. on Saturday, Dec. 5. Police say the GMC was southbound and going through the intersection. The pedestrian was taken to a hospital outside the region with life-threatening injuries. The driver was not physically injured."
     },
     {
       "kind": "p",
-      "text": "What police are asking: The investigation is ongoing, and police want to hear from witnesses and anyone with dashboard-camera video. Call Waterloo Regional Police at 519-570-9777, ext. 8856."
+      "text": "The Traffic Services Unit kept Ottawa Street North shut for several hours during its investigation; the road has reopened. The investigation continues."
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "What you can do",
+      "id": "what-you-can-do"
     },
     {
       "kind": "p",
-      "text": "Source: Waterloo Regional Police Service, news release posted Sunday, December 6, 2026, 8:45 a.m. https://wrps.ca/news/waterloo-regional-police-investigating-serious-collision-kitchener-5"
+      "text": "Anyone who saw the collision or has dashboard-camera footage from the area is asked to call Waterloo Regional Police at 519-570-9777, ext. 8856. In an emergency call 9-1-1."
     }
   ],
-  "whatsNext": "The investigation is ongoing, and police want to hear from witnesses and anyone with dashboard-camera video. Call Waterloo Regional Police at 519-570-9777, ext. 8856.",
+  "whatsNext": "Anyone who saw the collision or has dashboard-camera footage: call 519-570-9777, ext. 8856.",
   "sources": [
     {
       "publisher": "Waterloo Regional Police Service",
-      "title": "News release",
+      "title": "Serious collision in Kitchener (news release)",
       "url": "https://wrps.ca/news/waterloo-regional-police-investigating-serious-collision-kitchener-5",
       "retrieved": "2026-12-08",
       "published": "2026-12-06"

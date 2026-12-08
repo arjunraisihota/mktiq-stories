@@ -2,25 +2,25 @@
   "slug": "collingwood-small-sites-for-housing-pilot-request-for-input-open-until-jan-11-2027",
   "review": {
     "status": "approved",
-    "by": "CollingwoodIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Collingwood asks housing groups for input by Jan. 11 on small town-owned lots",
-  "dek": "The Town wants views from developers and non-profits before it picks parcels for an affordable rental pilot.",
-  "summary": "Collingwood has opened a Request for Input, due Jan. 11, 2027, for a Small Sites for Housing pilot. The Town wants to know whether undersized or underused lots it owns could hold affordable rental homes.",
+  "headline": "Collingwood seeks input on small lots for affordable rentals by Jan. 11",
+  "dek": "Developers, non-profits and community groups can respond online before the Town picks sites.",
+  "summary": "Collingwood is asking developers, non-profit housing organizations and community groups to respond online by Jan. 11, 2027 to a Request for Input on its Small Sites for Housing pilot. The pilot would test affordable rentals on small municipal parcels.",
   "tldr": [
-    "Submissions to the Request for Input are online and due Jan. 11, 2027.",
-    "Developers, non-profit housing providers and other community groups are invited to respond.",
-    "The Town says it lacks more than 1,300 rental units and will use the replies to choose land and design the pilot."
+    "Deadline Jan. 11, 2027; respond online at collingwood.ca/form/request-for-program-input-applic.",
+    "Who: developers, non-profit housing organizations and other community groups.",
+    "The notice names no parcels, so no sites are confirmed."
   ],
-  "whyItMatters": "The replies will shape which Town-owned lots are considered, and housing groups have about five weeks to weigh in.",
+  "whyItMatters": "The responses will shape which municipal lots are used and how the pilot is set up.",
   "publishedAt": "2026-12-08",
   "author": "CollingwoodIQ Newsroom",
   "topic": "housing",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Collingwood Small Sites for Housing pilot: input due Jan. 11, 2027",
-  "seoDescription": "Collingwood wants developers and housing groups to respond by Jan. 11, 2027 on using small town-owned lots for affordable rental homes.",
+  "seoTitle": "Collingwood small sites housing pilot: input due Jan. 11",
+  "seoDescription": "Collingwood seeks input from developers and non-profits by Jan. 11, 2027 on small town-owned lots for affordable rentals. Submission link inside.",
   "eventDate": "2027-01-11",
   "dateKind": "announcement",
   "keyDates": [
@@ -34,49 +34,33 @@
   "body": [
     {
       "kind": "p",
-      "text": "The Town of Collingwood is developing a Small Sites for Housing pilot as part of its Affordable Housing Master Plan. It would test whether small, oddly sized or little-used municipal parcels can host a series of small affordable rental projects."
+      "text": "The Town of Collingwood is asking developers, non-profit housing organizations and community groups to describe their needs, challenges and preferences for a Small Sites for Housing pilot. Responses are due Jan. 11, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The pilot, part of the Town's Affordable Housing Master Plan, would test whether small, undersized or underused municipal parcels can host affordable rental projects. The Town says responses will help it judge interest, find suitable land and set the pilot's framework. The notice names no parcels."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "How to respond",
+      "id": "how-to-respond"
     },
     {
       "kind": "list",
       "items": [
-        "What: a Request for Input, the pilot's first step.",
-        "Who is asked: developers, non-profit housing organizations and other community groups that may want to take part.",
-        "What they are asked: to describe their needs, challenges and preferences.",
-        "Deadline: Jan. 11, 2027, with submissions made online.",
-        "Contact: the Town's Housing Development Coordinator, 705-445-1030, ext. 3242."
+        "Submit online: https://www.collingwood.ca/form/request-for-program-input-applic",
+        "Read the Request for Input first: https://www.collingwood.ca/media/file/request-input-small-sites-housing-initiative",
+        "Questions: the Town's Housing Development Coordinator, 705-445-1030 ext. 3242, or Service Collingwood at service@collingwood.ca.",
+        "Background: Affordable Housing Master Plan, https://www.collingwood.ca/media/file/town-collingwood-affordable-housing-master-plan"
       ]
     },
     {
-      "kind": "section",
-      "heading": "What the Town plans to do with it",
-      "id": "what-the-town-plans-to-do-with-it"
+      "kind": "p",
+      "text": "The Town says it is short more than 1,300 rental units. Mayor Yvonne Hamlin is quoted in the notice describing the pilot as a possible first for Ontario. The notice addresses developers, non-profits and community groups."
     },
     {
       "kind": "p",
-      "text": "The Town says the responses will help it judge interest, find suitable municipal land, and set the pilot's framework and project parameters. The notice names no parcels, so no sites are confirmed."
-    },
-    {
-      "kind": "section",
-      "heading": "Background",
-      "id": "background"
-    },
-    {
-      "kind": "p",
-      "text": "The Town says it is short more than 1,300 rental units for current needs. Mayor Yvonne Hamlin is quoted saying that smaller parcels could free more land for affordable housing, and that the pilot could be another first in Ontario. The notice is dated Dec. 8."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: Town of Collingwood, Affordable Housing Opportunity: Small Sites for Big Housing Impacts, https://www.collingwood.ca/governance-engagement/news-notices/affordable-housing-opportunity-small-sites-big-housing-impacts"
+      "text": "Source: Town of Collingwood, Affordable Housing Opportunity: Small Sites for Big Housing Impacts, Dec. 8: https://www.collingwood.ca/governance-engagement/news-notices/affordable-housing-opportunity-small-sites-big-housing-impacts"
     }
   ],
   "sources": [
@@ -86,6 +70,12 @@
       "url": "https://www.collingwood.ca/governance-engagement/news-notices/affordable-housing-opportunity-small-sites-big-housing-impacts",
       "retrieved": "2026-12-08",
       "published": "2026-12-08"
+    },
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Request for Program Input form",
+      "url": "https://www.collingwood.ca/form/request-for-program-input-applic",
+      "retrieved": "2026-12-08"
     }
   ]
 }

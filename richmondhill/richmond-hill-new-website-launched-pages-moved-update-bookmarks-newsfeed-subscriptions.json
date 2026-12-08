@@ -2,67 +2,56 @@
   "slug": "richmond-hill-new-website-launched-pages-moved-update-bookmarks-newsfeed-subscriptions",
   "review": {
     "status": "approved",
-    "by": "RichmondHillIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Richmond Hill's new website moves some pages; saved bookmarks may break",
-  "dek": "The address is unchanged, but the City has ended single-page subscriptions in favour of topic subscriptions.",
-  "summary": "Richmond Hill launched a redesigned website on Dec. 1 at the same address. The City says some pages have new locations, so saved links may need updating, and email alerts now work by topic instead of by page.",
+  "headline": "Richmond Hill's new website moves some pages; alerts now go by topic",
+  "dek": "The address is still RichmondHill.ca; residents who subscribed to individual pages must now pick topic alerts.",
+  "summary": "Richmond Hill launched a redesigned website on Dec. 1 at the same address. The City says some pages have moved, so bookmarks may break, and subscriptions to individual pages are replaced by topic subscriptions.",
   "tldr": [
-    "RichmondHill.ca keeps its address, but some pages have moved; update any saved links.",
-    "Subscriptions to individual pages are gone; choose topics under Newsfeed, Public Notices or Service Alerts instead.",
-    "Newsfeed emails come from noreply@richmondhill.ca; adding it to contacts helps keep them out of junk mail."
+    "Same address, RichmondHill.ca, but some pages have new locations; re-save bookmarks.",
+    "Single-page subscriptions are gone; choose topics at richmondhill.ca/subscribe.",
+    "Newsfeed emails come from noreply@richmondhill.ca; add it to contacts to avoid junk filtering."
   ],
-  "whyItMatters": "Anyone relying on a bookmarked City page or a page-level email alert may need to set it up again to keep getting updates.",
+  "whyItMatters": "Residents who subscribed to individual pages will need to choose topic subscriptions, and saved links to city pages may no longer work.",
   "publishedAt": "2026-12-08",
   "author": "RichmondHillIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Richmond Hill new website: moved pages, new alert subscriptions",
-  "seoDescription": "Richmond Hill's new website keeps its address but some pages moved; page subscriptions ended and topic subscriptions replace them.",
-  "newsDate": "2026-12-01",
+  "seoTitle": "Richmond Hill new website: moved pages, how to resubscribe to alerts",
+  "seoDescription": "Richmond Hill's new website keeps its address but moves some pages and ends page subscriptions. How to subscribe to topic alerts.",
   "body": [
     {
+      "kind": "p",
+      "text": "The City of Richmond Hill launched its redesigned website on Dec. 1. The web address is unchanged, but the City says some pages have moved, so residents who use bookmarks or saved links to individual pages may need to update them. The City's release does not list which pages moved."
+    },
+    {
       "kind": "section",
-      "heading": "What's changed",
-      "id": "whats-changed"
+      "heading": "How to resubscribe",
+      "id": "how-to-resubscribe"
     },
     {
       "kind": "p",
-      "text": "The City announced on Dec. 1 that its redesigned website is live. It says the new layout is simpler to navigate and was shaped by resident feedback from website surveys in 2025 and 2026."
+      "text": "Subscriptions to individual website pages are no longer available. Residents can instead subscribe to topics in the City's Newsfeed, Public Notices and Service Alerts at https://www.richmondhill.ca/subscribe/ . The form asks for first name, last name and email, and offers categories including News, Public Notices, Service Alerts, By-laws, Parking, Road Closures, Garbage & Recycling, Winter Maintenance/Winter Event, Outdoor Skating and Splash Pads. Newsfeed emails come from noreply@richmondhill.ca; the City suggests adding it to your contacts so messages are not sent to junk."
+    },
+    {
+      "kind": "section",
+      "heading": "What is new",
+      "id": "what-is-new"
     },
     {
       "kind": "list",
       "items": [
-        "Reorganized content and a search bar front and centre on the homepage.",
-        "Topic hub pages, for example on trees and forests, arts and culture, parking, history and heritage, and water services.",
-        "A refreshed Parks and Facilities section and better display on phones and tablets.",
-        "New by-law and policy directories.",
-        "The permit portal, parks projects page and all-construction map remain available."
+        "A prominent search bar and reorganized content, with better display on phones and tablets.",
+        "Topic hub pages, for example trees and forests, arts and culture, parking, gardening and landscaping, history and heritage, and water services.",
+        "An updated Parks and Facilities section and new by-law and policy directories.",
+        "Still available: the permit portal, parks projects page and all-construction map."
       ]
-    },
-    {
-      "kind": "section",
-      "heading": "What residents may need to do",
-      "id": "what-residents-may-need-to-do"
-    },
-    {
-      "kind": "list",
-      "items": [
-        "Bookmarks: some pages have new locations, so re-save links you use often.",
-        "Alerts: the City no longer offers subscriptions to single pages. Pick specific topics under Newsfeed, Public Notices or Service Alerts instead.",
-        "Email: Newsfeed updates are sent from noreply@richmondhill.ca. The City suggests adding that address to your contacts so messages are not filtered as junk."
-      ]
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
     },
     {
       "kind": "p",
-      "text": "Source: City of Richmond Hill news release dated Dec. 1 on the new website, https://www.richmondhill.ca/news/posts/richmond-hill-launches-modern-new-website/"
+      "text": "Questions: 905-771-8800 or access@richmondhill.ca. Release: https://www.richmondhill.ca/news/posts/richmond-hill-launches-modern-new-website/"
     }
   ],
   "sources": [
@@ -70,8 +59,15 @@
       "publisher": "City of Richmond Hill",
       "title": "Richmond Hill Launches Modern New Website",
       "url": "https://www.richmondhill.ca/news/posts/richmond-hill-launches-modern-new-website/",
-      "published": "2026-12-01",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-01"
+    },
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Subscribe",
+      "url": "https://www.richmondhill.ca/subscribe/",
       "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "newsDate": "2026-12-01"
 }

@@ -2,25 +2,25 @@
   "slug": "oakville-sixteen-mile-sports-complex-pools-gym-fitness-open-7-30-a-m-dec-10",
   "review": {
     "status": "approved",
-    "by": "OakvilleIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Sixteen Mile Sports Complex opens its pools, gym and track at 7:30 a.m. on Dec. 10",
-  "dek": "The Town of Oakville says scheduled maintenance delays the morning opening; rinks and programs from 7:30 a.m. are unaffected.",
-  "summary": "The Town of Oakville says maintenance will delay the Thursday, Dec. 10 start for the gym, fitness centre, indoor track and pools at the Sixteen Mile Sports Complex. The rinks keep their usual schedule.",
+  "headline": "Sixteen Mile pools, gym and track open at 7:30 a.m. on Dec. 10",
+  "dek": "Maintenance delays the morning opening; the rinks keep their regular schedule.",
+  "summary": "On Thursday, Dec. 10, the gym, pools, indoor track and fitness centre at Sixteen Mile Sports Complex start the day at 7:30 a.m., the Town of Oakville says. Programs from 7:30 a.m. and the rinks run as planned.",
   "tldr": [
-    "On Thursday, Dec. 10 the gym, fitness centre, track and pools start at 7:30 a.m.",
-    "Anything booked from 7:30 a.m. onward is unchanged.",
-    "The rinks run on their normal schedule."
+    "Thursday, Dec. 10: the gym, indoor track, pools and fitness centre start at 7:30 a.m.",
+    "Programs at 7:30 a.m. or later run as planned; the notice does not say what happens to earlier ones.",
+    "Rinks stay open as scheduled."
   ],
-  "whyItMatters": "Early swimmers and gym users at Sixteen Mile will need to start later than usual on that day.",
+  "whyItMatters": "Early swimmers and gym users need a different start time on Thursday.",
   "publishedAt": "2026-12-08",
   "author": "OakvilleIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Sixteen Mile Sports Complex opens at 7:30 a.m. on Dec. 10",
-  "seoDescription": "Oakville's Sixteen Mile Sports Complex opens its pools, gym, track and fitness centre at 7:30 a.m. on Dec. 10 for maintenance; rinks are unaffected.",
+  "seoTitle": "Sixteen Mile Sports Complex opens 7:30 a.m. Dec. 10",
+  "seoDescription": "Sixteen Mile Sports Complex pools, gym, fitness centre and track open at 7:30 a.m. on Dec. 10 for maintenance.",
   "eventDate": "2026-12-10",
   "dateKind": "upcoming-event",
   "keyDates": [
@@ -33,44 +33,16 @@
   ],
   "body": [
     {
-      "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "kind": "p",
+      "text": "The Town of Oakville says maintenance will push back the Thursday, Dec. 10 start of the gym, pools, indoor track and fitness centre at Sixteen Mile Sports Complex to 7:30 a.m. The rinks stay open on their regular schedule, and programs that start at 7:30 a.m. or later run as planned."
     },
     {
       "kind": "p",
-      "text": "On Thursday, Dec. 10, part of the Sixteen Mile Sports Complex opens half an hour past seven, the Town of Oakville says, because of planned maintenance."
-    },
-    {
-      "kind": "facts",
-      "caption": "Dec. 10 at Sixteen Mile",
-      "rows": [
-        {
-          "label": "Gym, fitness centre, indoor track and pools",
-          "value": "Open from 7:30 a.m."
-        },
-        {
-          "label": "Programs",
-          "value": "Unchanged for sessions that start at 7:30 or after"
-        },
-        {
-          "label": "Rinks",
-          "value": "Open on their regular schedule"
-        }
-      ]
+      "text": "The notice does not say what maintenance is planned, what the usual opening time is, or what happens to earlier programs in those areas. The notice's title says the program schedule is affected, so anyone with an early booking should check with the Town at 905-845-6601."
     },
     {
       "kind": "p",
-      "text": "The Town's notice does not describe the maintenance, give the usual opening time or say whether earlier programs are moved or cancelled. Anyone with an early booking may want to check with the facility."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: Town of Oakville service notice dated Dec. 1, https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/sixteen-mile-program-schedule-impacted-by-facility-maintenance-on-december-10-2026/"
+      "text": "Source: Town of Oakville service notice posted Dec. 1: https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/sixteen-mile-program-schedule-impacted-by-facility-maintenance-on-december-10-2026/"
     }
   ],
   "sources": [
@@ -78,8 +50,8 @@
       "publisher": "Town of Oakville",
       "title": "Sixteen Mile program schedule impacted by facility maintenance on December 10, 2026",
       "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/sixteen-mile-program-schedule-impacted-by-facility-maintenance-on-december-10-2026/",
-      "published": "2026-12-01",
-      "retrieved": "2026-12-08"
+      "retrieved": "2026-12-08",
+      "published": "2026-12-01"
     }
   ]
 }

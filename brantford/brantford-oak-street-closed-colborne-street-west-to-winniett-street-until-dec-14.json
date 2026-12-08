@@ -2,18 +2,18 @@
   "slug": "brantford-oak-street-closed-colborne-street-west-to-winniett-street-until-dec-14",
   "review": {
     "status": "approved",
-    "by": "BrantfordIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Brantford's Oak Street closed from Colborne Street West to Winniett Street to Dec. 14",
-  "dek": "The City says sewer and water work needs the block shut, with limited access to 28 Oak Street.",
-  "summary": "Oak Street between Colborne Street West and Winniett Street, next to 85 Colborne Street West, is closed from Nov. 30 to Dec. 14, 2026 for sewer and water work, the City of Brantford says.",
+  "headline": "Brantford closes Oak Street between Colborne and Winniett until Dec. 14",
+  "dek": "Sewer and water work shuts the block between Colborne Street West and Winniett Street; the City names no detour.",
+  "summary": "Oak Street between Colborne Street West and Winniett Street, next to 85 Colborne Street West, is closed from Nov. 30 to Monday, Dec. 14, 2026 for sewer and water work, the City of Brantford says. The notice lists no detour.",
   "tldr": [
-    "Oak Street is closed between Colborne Street West and Winniett Street, next to 85 Colborne Street West.",
-    "The closure runs Nov. 30 to Dec. 14, 2026.",
-    "Local access to 28 Oak Street continues from 5 p.m. to 7 a.m. daily and all weekend."
+    "Oak Street is closed between Colborne Street West and Winniett Street, next to 85 Colborne Street West, Nov. 30 to Dec. 14.",
+    "Access to 28 Oak Street is kept from 5 p.m. to 7 a.m. daily and all weekend.",
+    "The City's notice names no detour and does not mention transit; check the City's road-closures page or call 519-759-4150."
   ],
-  "whyItMatters": "Drivers who use this block of Oak Street need another route until the work ends on Monday, Dec. 14.",
+  "whyItMatters": "Anyone who drives Oak Street between Colborne Street West and Winniett Street needs another route until the work ends on Dec. 14.",
   "publishedAt": "2026-12-08",
   "author": "BrantfordIQ Newsroom",
   "topic": "neighbourhoods",
@@ -40,31 +40,23 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Brantford issued a public notice on Nov. 25 about a temporary closure of Oak Street."
-    },
-    {
-      "kind": "section",
-      "heading": "What to know",
-      "id": "what-to-know"
+      "text": "Oak Street is closed between Colborne Street West and Winniett Street, next to 85 Colborne Street West, from Nov. 30 to Dec. 14, 2026. The City of Brantford, which posted the notice Nov. 25, says the closure is needed so sewer and water work can proceed safely under a permit it issued."
     },
     {
       "kind": "list",
       "items": [
-        "Where: Oak Street between Colborne Street West and Winniett Street, next to 85 Colborne Street West.",
-        "When: Nov. 30 to Dec. 14, 2026.",
-        "Why: sewer and water work, which the City says needs the street shut so it can go ahead safely under a permit it issued.",
-        "Access: local access to 28 Oak Street is kept from 5 p.m. to 7 a.m. daily and throughout the weekend.",
-        "Detour: the notice does not name one."
+        "Access: local access to 28 Oak Street is maintained daily from 5 p.m. to 7 a.m. and throughout the weekend.",
+        "Detour: the notice does not list one, and it does not mention Brantford Transit."
       ]
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "What you can do",
+      "id": "what-you-can-do"
     },
     {
       "kind": "p",
-      "text": "Read the original notice from the City of Brantford at https://www.brantford.ca/news/posts/full-road-closure-on-oak-street-november-30-to-december-14-2026/."
+      "text": "Check the City's road-closures page, which links to an interactive map of closures and construction, at https://www.brantford.ca/transportation/road-closures/. Questions go to the City at 519-759-4150 or service@brantford.ca. Brantford Transit riders can check https://www.brantford.ca/transportation/brantford-transit/. Closure updates can be had by subscribing at https://www.brantford.ca/subscribe/."
     }
   ],
   "sources": [
@@ -74,6 +66,18 @@
       "url": "https://www.brantford.ca/news/posts/full-road-closure-on-oak-street-november-30-to-december-14-2026/",
       "retrieved": "2026-12-08",
       "published": "2026-11-25"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Road closures",
+      "url": "https://www.brantford.ca/transportation/road-closures/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Brantford Transit",
+      "url": "https://www.brantford.ca/transportation/brantford-transit/",
+      "retrieved": "2026-12-08"
     }
   ]
 }

@@ -2,22 +2,22 @@
   "slug": "guelph-vehicle-theft-stephanie-candlewood-drives-dec-6",
   "review": {
     "status": "approved",
-    "by": "GuelphIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
   "author": "GuelphIQ Newsroom",
   "publishedAt": "2026-12-08",
   "neighbourhoods": [],
   "townWide": false,
-  "headline": "Guelph police seek information after car stolen from west-end driveway",
-  "dek": "Police say security video shows five males checking vehicles near Stephanie Drive and Candlewood Drive early Sunday.",
-  "summary": "Guelph police are asking for tips after a car was taken from a driveway near Stephanie Drive and Candlewood Drive in the west end on Sunday, Dec. 6, and was found abandoned a few hours later.",
+  "headline": "Police seek tips after car taken from west-end driveway",
+  "dek": "Security video shows five males checking vehicles near Stephanie and Candlewood drives about 4:30 a.m. Sunday.",
+  "summary": "Guelph police are asking for information after a car was taken from a driveway near Stephanie Drive and Candlewood Drive in the west end early Sunday and found abandoned a few hours later. No arrests or charges are reported.",
   "tldr": [
-    "A man told police his car was taken overnight from a driveway in the Stephanie Drive and Candlewood Drive area.",
-    "Police say security video shows a dark blue pickup arrive around 4:30 a.m. and five males check vehicles on the street before driving off in the car.",
-    "Officers located the car at around 8:30 a.m., abandoned on a curb by an apartment building close by."
+    "Police say security video shows a dark blue pickup stop on the street about 4:30 a.m. and five males check several vehicles.",
+    "The stolen car was found just after 8:30 a.m., wedged against a curb outside a nearby apartment building.",
+    "Tips: email the investigating constable at bestabrooks@guelphpolice.ca; cite occurrence numbers GU26083817 and GU26083841."
   ],
-  "whyItMatters": "Police are asking anyone with information about the theft to contact the investigating officer. No arrests have been reported.",
+  "whyItMatters": "Police say a neighbour's vehicle was also entered overnight and her bank cards were used in the Toronto area. Police want to hear from anyone who knows more.",
   "topic": "neighbourhoods",
   "seoTitle": "Guelph police seek information after car stolen in west end",
   "seoDescription": "Guelph police say a car was taken from a driveway near Stephanie Drive and Candlewood Drive on Dec. 6 and found abandoned hours later.",
@@ -25,32 +25,24 @@
   "body": [
     {
       "kind": "p",
-      "text": "Guelph police are investigating after a car was taken from a driveway in the city's west end on Sunday, Dec. 6, and later found abandoned a short distance away."
+      "text": "Guelph police say a man reported his car stolen on Sunday after it was taken overnight from a driveway near Stephanie Drive and Candlewood Drive, in the west end. Security video shows a dark blue pickup pulling up on the street around 4:30 a.m. Five males got out, checked several parked vehicles and took the car, police say. Just after 8:30 a.m. officers found it abandoned, wedged against a curb outside a nearby apartment building."
     },
     {
       "kind": "p",
-      "text": "Police say a man reported the theft on Sunday morning, from a driveway in that area. According to police, security video shows a dark blue pickup pulling over on the street at about 4:30 a.m., with five males getting out. They checked several vehicles along the street, then got into the man's car and drove away."
-    },
-    {
-      "kind": "p",
-      "text": "Police say they located the car at around 8:30 a.m., following a call about an abandoned vehicle left stuck on a curb next to an apartment building nearby."
-    },
-    {
-      "kind": "p",
-      "text": "A neighbour of the car's owner also told officers that her own vehicle was entered during the night and that bank cards were taken and used in the Toronto area. Police did not say whether the two cases are connected."
-    },
-    {
-      "kind": "p",
-      "text": "How to help: the release says tips can be emailed to the investigating constable. Guelph police can also be reached at 519-824-1212. Police list occurrence numbers GU26083817 and GU26083841."
+      "text": "A neighbour reported that her vehicle was entered overnight and her bank cards were taken and later used in the Toronto area, police say. The release reports no arrests or charges."
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "What you can do",
+      "id": "what-you-can-do"
     },
     {
       "kind": "p",
-      "text": "Source: Guelph Police Service, media release of December 7, 2026. https://www.guelphpolice.ca/news/posts/media-release-december-7-2026/"
+      "text": "Anyone with information can email the investigating constable at bestabrooks@guelphpolice.ca and quote occurrence numbers GU26083817 and GU26083841. Police list their non-emergency lines as 519-824-1212 and 519-829-4460, and the non-emergency reporting page is at https://www.guelphpolice.ca/reporting/non-emergency-reporting/ . That page lists theft from a vehicle under $5,000 as eligible for an online report; Guelph police say a stolen vehicle cannot currently be reported online."
+    },
+    {
+      "kind": "p",
+      "text": "Guelph police's auto-theft prevention page offers these tips: lock doors, close windows and never leave a running vehicle alone; keep keys and ownership and insurance papers out of the car; store electronic keys well away from entry points, ideally in a signal-blocking pouch; take valuables out; and use a locked garage or a well-lit spot: https://www.guelphpolice.ca/crime-prevention-and-community-safety/auto-theft-prevention/ ."
     }
   ],
   "whatsNext": "Tips can be emailed to the investigating constable named in the release, or sent by calling Guelph police at 519-824-1212 and quoting occurrence number GU26083817.",
@@ -61,6 +53,18 @@
       "url": "https://www.guelphpolice.ca/news/posts/media-release-december-7-2026/",
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
+    },
+    {
+      "publisher": "Guelph Police Service",
+      "title": "Auto-theft prevention",
+      "url": "https://www.guelphpolice.ca/crime-prevention-and-community-safety/auto-theft-prevention/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Guelph Police Service",
+      "title": "Non-emergency reporting",
+      "url": "https://www.guelphpolice.ca/reporting/non-emergency-reporting/",
+      "retrieved": "2026-12-08"
     }
   ]
 }

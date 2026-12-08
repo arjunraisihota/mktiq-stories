@@ -2,62 +2,53 @@
   "slug": "guelph-tales-from-the-hill-storytelling-night-civic-museum-dec-10-7-p-m",
   "review": {
     "status": "approved",
-    "by": "GuelphIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Guelph Civic Museum hosts Tales from the Hill storytelling night on Dec. 10",
-  "dek": "The Thursday evening of live stories starts at 7 p.m., with open-mic spots for guests who register.",
-  "summary": "Guelph Museums lists a Tales from the Hill evening, presented by the Guelph Guild of Storytellers, on Thursday, Dec. 10, 2026, from 7 to 8:30 p.m. at the Civic Museum, 52 Norfolk Street.",
-  "tldr": [
-    "Tales from the Hill is Thursday, Dec. 10, 2026, 7 to 8:30 p.m., at the Guelph Civic Museum, 52 Norfolk Street.",
-    "Guild members and guest tellers perform; light refreshments are included.",
-    "Guests can register to tell a story in the open-mic portion."
-  ],
-  "whyItMatters": "It is a recurring, low-key evening of live storytelling in Guelph; the listing gives no admission price.",
   "publishedAt": "2026-12-08",
+  "townWide": true,
+  "neighbourhoods": [],
   "author": "GuelphIQ Newsroom",
   "topic": "neighbourhoods",
-  "neighbourhoods": [],
-  "townWide": true,
+  "headline": "Guelph Civic Museum hosts storytelling night Thursday, Dec. 10, 7 p.m.",
+  "dek": "Tales from the Hill runs 7 to 8:30 p.m. on Dec. 10 at 52 Norfolk Street; the listing gives no price.",
+  "summary": "Guelph Museums lists Tales from the Hill, presented by the Guelph Guild of Storytellers, on Thursday, Dec. 10, 2026, 7 to 8:30 p.m., at the Guelph Civic Museum, 52 Norfolk Street.",
+  "tldr": [
+    "Thursday, Dec. 10, 7 to 8:30 p.m., Guelph Civic Museum, 52 Norfolk Street; guests can arrive from 6:30 p.m.",
+    "Guild and guest tellers share stories; light refreshments and conversation are included.",
+    "Open-mic tellers register through a link on the museum's listing; the listing states no admission price."
+  ],
+  "whyItMatters": "A monthly, low-key evening of live storytelling for anyone in Guelph.",
   "seoTitle": "Tales from the Hill storytelling, Guelph Civic Museum, Dec. 10",
-  "seoDescription": "Guelph Guild of Storytellers presents Tales from the Hill at the Guelph Civic Museum, 52 Norfolk Street, Thursday, Dec. 10 from 7 p.m.",
+  "seoDescription": "Guelph Guild of Storytellers presents Tales from the Hill at the Guelph Civic Museum, 52 Norfolk Street, Thursday, Dec. 10, 7 p.m.",
   "eventDate": "2026-12-10",
   "dateKind": "upcoming-event",
   "keyDates": [
     {
       "date": "2026-12-10",
       "precision": "day",
-      "label": "Tales from the Hill storytelling night, 7 to 8:30 p.m.",
+      "label": "Tales from the Hill, 7 to 8:30 p.m.",
       "kind": "event"
     }
   ],
   "body": [
     {
       "kind": "p",
-      "text": "The Guelph Guild of Storytellers presents its monthly Tales from the Hill at the Guelph Civic Museum, with guest tellers joining the Guild's own storytellers."
+      "text": "The Guelph Guild of Storytellers presents Tales from the Hill on Thursday, Dec. 10, at the Guelph Civic Museum, 52 Norfolk Street. Guild tellers and guest tellers share stories from 7 to 8:30 p.m."
     },
     {
       "kind": "list",
       "items": [
-        "When: Thursday, Dec. 10, 2026. Guests can arrive from 6:30 p.m. to mingle; storytelling begins at 7 p.m. and the listing ends at 8:30 p.m.",
-        "Where: Civic Museum, 52 Norfolk Street, Guelph.",
-        "Extras: light refreshments and conversation.",
-        "Take part: guests may register for an open-mic slot.",
-        "Series: second Thursday of each month from October to May."
+        "When: guests can arrive from 6:30 p.m. to mingle; stories start at 7 p.m.",
+        "What to expect: live storytelling, light refreshments and conversation.",
+        "Cost: the museum's listing does not give a price or say whether tickets are needed. Call the museum at 519-836-1221 to ask.",
+        "Tell a story: guests who want an open-mic slot can register through the link on the museum's event listing.",
+        "Series: second Thursday of each month, October to May."
       ]
     },
     {
       "kind": "p",
-      "text": "The museum's listing does not state an admission price."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Read the original from Guelph Museums (Tales from the Hill: Guelph Guild of Storytellers) at https://guelphmuseums.ca/event/tales-from-the-hill-guelph-guild-of-storytellers-26/."
+      "text": "Event listing: https://guelphmuseums.ca/event/tales-from-the-hill-guelph-guild-of-storytellers-26/. Museum staff contacts: https://guelphmuseums.ca/about/contacts."
     }
   ],
   "sources": [

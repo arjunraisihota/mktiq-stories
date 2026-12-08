@@ -2,24 +2,24 @@
   "slug": "burlington-festival-of-lights-spencer-smith-park-nightly-through-jan-3-30th-year",
   "review": {
     "status": "approved",
-    "by": "BurlingtonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Burlington's Festival of Lights glows at Spencer Smith Park nightly until Jan. 3",
-  "dek": "The waterfront display marks 30 years with more than 60 glowing displays, open daily from 4 p.m. to midnight.",
-  "summary": "Burlington's Festival of Lights, presented by the Burlington Lions Club, is on at Spencer Smith Park every day from 4 p.m. to midnight until Jan. 3, 2027. The City lists more than 60 displays.",
+  "headline": "Festival of Lights runs nightly at Spencer Smith Park to Jan. 3",
+  "dek": "The 30th-year waterfront display is open daily from 4 p.m. to midnight through Jan. 3, 2027.",
+  "summary": "Burlington's Festival of Lights, presented by the Burlington Lions Club, runs at Spencer Smith Park every day from 4 p.m. to midnight until Jan. 3, 2027. The City lists more than 60 displays. The City's page gives no admission, parking or accessibility details.",
   "tldr": [
-    "Open Nov. 27 to Jan. 3, 2027, 4 p.m. to midnight, at Spencer Smith Park (1400 Lakeshore Rd).",
-    "The City says this is the festival's 30th year, with more than 60 displays.",
-    "The City's page does not give an admission price."
+    "Open nightly until Jan. 3, 2027, 4 p.m. to midnight, at Spencer Smith Park, 1400 Lakeshore Rd.",
+    "The City says it is the festival's 30th year, with more than 60 displays.",
+    "Admission, parking and accessibility are not on the City's page; the festival site is burlingtonfestivaloflights.com and the City's line is 905-335-7777."
   ],
-  "whyItMatters": "The waterfront display is a seasonal outing that ends in under four weeks.",
+  "whyItMatters": "The display ends in under four weeks, and the City's page leaves out the practical details visitors ask about.",
   "publishedAt": "2026-12-08",
   "author": "BurlingtonIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Burlington Festival of Lights runs nightly to Jan. 3",
+  "seoTitle": "Burlington Festival of Lights: hours, location, to Jan. 3",
   "seoDescription": "Burlington's Festival of Lights is at Spencer Smith Park daily from 4 p.m. to midnight until Jan. 3, 2027.",
   "eventDate": "2027-01-03",
   "dateKind": "upcoming-event",
@@ -34,38 +34,29 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Burlington lists the Festival of Lights as running from Nov. 27, 2026 to Jan. 3, 2027, daily from 4 p.m. to midnight, at Spencer Smith Park, 1400 Lakeshore Rd. The page marks 30 years of the event, with more than 60 displays and festive events on the waterfront."
-    },
-    {
-      "kind": "section",
-      "heading": "Who runs it",
-      "id": "who"
+      "text": "Burlington's Festival of Lights is open every day from 4 p.m. to midnight at Spencer Smith Park, 1400 Lakeshore Rd., until Jan. 3, 2027. The City of Burlington marks 30 years of the event, with more than 60 displays along the waterfront."
     },
     {
       "kind": "p",
-      "text": "A volunteer committee organizes the festival, with backing from local businesses and organizations, and the Burlington Lions Club presents it. The page says volunteers put up and maintain the displays each year."
+      "text": "A volunteer committee organizes the festival, with support from local businesses and organizations, and the Burlington Lions Club presents it. Visitors are encouraged to bring family, friends and pets to walk through the displays."
     },
     {
       "kind": "section",
-      "heading": "What to know before going",
-      "id": "know"
-    },
-    {
-      "kind": "list",
-      "items": [
-        "Visitors are encouraged to bring family, friends and pets to walk through the displays.",
-        "The page said a new 35-foot tree would be lit on opening night, Friday, Nov. 27, at 6:30 p.m.",
-        "The page does not cover admission, parking or accessibility; the City points readers to the festival's own site, burlingtonfestivaloflights.com."
-      ]
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "Before you go",
+      "id": "before-you-go"
     },
     {
       "kind": "p",
-      "text": "Source: City of Burlington, Upcoming Festivals and Events, page dated Nov. 25, 2026, https://www.burlington.ca/news-and-notices/posts/upcoming-festivals-and-events/burlington-festival-of-lights/"
+      "text": "The City's page does not list admission, parking or accessibility details. Check the festival's site, https://www.burlingtonfestivaloflights.com/, or call the City at 905-335-7777."
+    },
+    {
+      "kind": "section",
+      "heading": "Sources",
+      "id": "sources-note"
+    },
+    {
+      "kind": "p",
+      "text": "City of Burlington, Burlington Festival of Lights: https://www.burlington.ca/news-and-notices/posts/upcoming-festivals-and-events/burlington-festival-of-lights/"
     }
   ],
   "sources": [

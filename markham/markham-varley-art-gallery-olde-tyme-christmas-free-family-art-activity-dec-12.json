@@ -2,27 +2,26 @@
   "slug": "markham-varley-art-gallery-olde-tyme-christmas-free-family-art-activity-dec-12",
   "review": {
     "status": "approved",
-    "by": "MarkhamIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Varley Art Gallery offers a free drop-in holiday art activity on Dec. 12",
-  "dek": "The Unionville gallery's family activity runs 5 to 8 p.m. on Saturday; the City lists it as free.",
-  "summary": "The Varley Art Gallery of Markham is running a free, family-friendly drop-in art activity on Saturday, Dec. 12, 2026, from 5 to 8 p.m. as part of Olde Tyme Christmas in Unionville.",
+  "headline": "Free drop-in family art activity at the Varley on Dec. 12",
+  "dek": "The Unionville gallery's activity runs 5 to 8 p.m. as part of Olde Tyme Christmas; no registration is mentioned.",
+  "summary": "The Varley Art Gallery of Markham, 216 Main St., Unionville, hosts a free, drop-in, family-friendly art activity on Saturday, Dec. 12 from 5 to 8 p.m. for Olde Tyme Christmas.",
   "tldr": [
-    "The activity is Saturday, Dec. 12, 5 to 8 p.m., at the Varley Art Gallery, 216 Main St., Unionville.",
-    "It is a drop-in, family-friendly art activity listed as free.",
-    "The City's listing gives 905-477-7000 as a contact number."
+    "Saturday, Dec. 12, 5 to 8 p.m.; free and drop-in.",
+    "Varley Art Gallery of Markham, 216 Main St., Unionville; phone 905-477-7000.",
+    "Listings give no age range; the gallery has accessible parking on site and is served by YRT/VIVA and GO Transit."
   ],
-  "whyItMatters": "Families visiting Unionville that evening have a free activity with set hours.",
+  "whyItMatters": "It is a no-cost family option during Olde Tyme Christmas on Historic Main Street Unionville.",
   "publishedAt": "2026-12-08",
   "author": "MarkhamIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Olde Tyme Christmas at the Varley: free art activity Dec. 12",
-  "seoDescription": "The Varley Art Gallery in Unionville hosts a free drop-in family art activity on Dec. 12, 5 to 8 p.m., for Olde Tyme Christmas.",
+  "seoTitle": "Olde Tyme Christmas at the Varley: free family art activity Dec. 12",
+  "seoDescription": "The Varley Art Gallery in Unionville hosts a free drop-in family art activity Dec. 12, 5 to 8 p.m., for Olde Tyme Christmas. Address, phone and parking notes.",
   "eventDate": "2026-12-12",
-  "dateKind": "upcoming-event",
   "keyDates": [
     {
       "date": "2026-12-12",
@@ -34,29 +33,20 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Markham's event listings include a family art activity at the Varley Art Gallery of Markham, tied to the Olde Tyme Christmas celebration on Historic Main Street Unionville."
+      "text": "The Varley Art Gallery of Markham is running a festive, family-friendly art activity on Saturday, Dec. 12, from 5 to 8 p.m., during Olde Tyme Christmas on Historic Main Street Unionville. Both the City of Markham's listing and the gallery's event page describe it as free and drop-in."
     },
     {
       "kind": "list",
       "items": [
-        "When: Saturday, Dec. 12, 2026, 5 to 8 p.m.",
         "Where: Varley Art Gallery of Markham, 216 Main St., Unionville.",
-        "Cost: free, according to the listing.",
-        "Format: drop in and make something festive."
+        "Phone: 905-477-7000.",
+        "Ages and registration: neither the City listing nor the gallery page gives an age range or mentions registration.",
+        "Parking and access: the gallery's accessibility information lists accessible parking on site. Its FAQ points to nearby parking but the list did not display when read. The gallery says Unionville is served by YRT/VIVA and by GO Transit from Unionville GO Station."
       ]
     },
     {
       "kind": "p",
-      "text": "The listing does not describe the materials, an age range or whether registration is needed. The gallery's number is 905-477-7000."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Read the original from City of Markham (Olde Tyme Christmas at the Varley) at https://www.markham.ca/about-city-markham/events/event-listings/olde-tyme-christmas-the-varley-0."
+      "text": "Gallery event page: https://varleyartgallery.ca/olde-tyme-christmas-2026/ . City of Markham listing: https://www.markham.ca/about-city-markham/events/event-listings/olde-tyme-christmas-the-varley-0 . The City asks people who need accessible formats or communication supports to contact the organizer."
     }
   ],
   "sources": [
@@ -65,6 +55,19 @@
       "title": "Olde Tyme Christmas at the Varley",
       "url": "https://www.markham.ca/about-city-markham/events/event-listings/olde-tyme-christmas-the-varley-0",
       "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Varley Art Gallery of Markham",
+      "title": "Dec 12 | Olde Tyme Christmas at the Varley",
+      "url": "https://varleyartgallery.ca/olde-tyme-christmas-2026/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Varley Art Gallery of Markham",
+      "title": "About us (accessibility, location and transit)",
+      "url": "https://varleyartgallery.ca/about-us/",
+      "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "dateKind": "upcoming-event"
 }

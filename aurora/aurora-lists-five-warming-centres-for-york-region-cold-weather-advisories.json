@@ -2,60 +2,52 @@
   "slug": "aurora-lists-five-warming-centres-for-york-region-cold-weather-advisories",
   "review": {
     "status": "approved",
-    "by": "AuroraIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Aurora names five warming centres for York Region cold weather advisories",
-  "dek": "Three recreation buildings, Town Square and the public library are listed, each with its hours.",
-  "summary": "When York Region issues a cold weather or heat advisory, Aurora's recreation facilities open to the public as warming and cooling centres. The Town's page also lists Town Square and the Aurora Public Library, with hours.",
-  "tldr": [
-    "Residents can use the Town's recreation facilities to warm up or cool down on any day York Region declares a cold-weather or heat advisory.",
-    "Listed: Aurora Recreation Complex, Family Leisure Complex, Community Centre, Town Square and Public Library.",
-    "The three recreation sites list 7 a.m. to 11 p.m. daily; all hours are subject to change."
-  ],
-  "whyItMatters": "During a cold snap, residents who need somewhere warm can see which sites are listed and when each is open.",
   "publishedAt": "2026-12-08",
+  "townWide": true,
+  "neighbourhoods": [],
   "author": "AuroraIQ Newsroom",
   "topic": "neighbourhoods",
-  "neighbourhoods": [],
-  "townWide": true,
-  "seoTitle": "Aurora warming centres for York Region cold advisories",
-  "seoDescription": "Aurora's warming centres for York Region cold advisories: three recreation sites, Town Square and the public library, with hours.",
+  "headline": "Where to warm up in Aurora when York Region issues a cold advisory",
+  "dek": "Three recreation buildings, Town Square and the library are listed; the library has holiday closures.",
+  "summary": "Aurora's recreation facilities open as warming centres when York Region declares a cold weather advisory. The Town also lists Town Square and the library. The library closes Dec. 25, 26 and Jan. 1.",
+  "tldr": [
+    "The three recreation sites list 7 a.m. to 11 p.m. daily when York Region declares a cold weather or heat advisory.",
+    "Town Square and the library are also listed with their own hours and are closed on holidays.",
+    "Library holiday hours: closed Dec. 25 and 26 and Jan. 1; closes at noon Dec. 24 and 31."
+  ],
+  "whyItMatters": "Residents who need to get out of the cold should check hours first, especially over the holidays.",
+  "seoTitle": "Aurora warming centres: sites, hours and holiday closures",
+  "seoDescription": "Aurora lists five warming centres for York Region cold advisories, with hours and Aurora Public Library holiday closures.",
   "body": [
     {
       "kind": "p",
-      "text": "Aurora keeps its recreation facilities open to anyone who needs to get out of the cold or heat whenever York Region declares a cold-weather or heat advisory. The Town's page on warming and cooling centres lists five places."
+      "text": "When York Region issues a cold weather or heat advisory, Aurora's recreation facilities open as warming and cooling centres. The Town's page lists five sites. This page could not confirm whether an advisory is in effect today."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Aurora Recreation Complex, 1400 Wellington St. E.: 7 a.m. to 11 p.m. daily",
+        "Aurora Family Leisure Complex, 135 Industrial Parkway North: 7 a.m. to 11 p.m. daily",
+        "Aurora Community Centre, 1 Community Centre Lane: 7 a.m. to 11 p.m. daily",
+        "Aurora Town Square, 50 Victoria St.: Mon. to Fri. 8:30 a.m. to 10 p.m.; Sat. 8:30 a.m. to 6 p.m.; Sun. 8:30 a.m. to 4 p.m.",
+        "Aurora Public Library, 15145 Yonge St.: Mon. to Thu. 9:30 a.m. to 9 p.m.; Fri. 9:30 a.m. to 6 p.m.; Sat. 9:30 a.m. to 5 p.m.; Sun. 1 to 5 p.m."
+      ]
     },
     {
       "kind": "section",
-      "heading": "The five sites",
-      "id": "the-five-sites"
+      "heading": "Holiday closures",
+      "id": "holiday-closures"
     },
     {
       "kind": "p",
-      "text": "Aurora Recreation Complex, 1400 Wellington St. E.; Aurora Family Leisure Complex, 135 Industrial Parkway North; and Aurora Community Centre, 1 Community Centre Lane. All three list 7 a.m. to 11 p.m. every day, with a caution that hours may change."
+      "text": "The library lists closing at noon on Thursday, Dec. 24, closed Dec. 25 and 26, closing at noon on Dec. 31 and closed Jan. 1. See https://aurorapl.ca/locations/AURORA/ or call 905-727-9494. The Town says Town Square is closed on holidays but gives no dates on its page, and recreation hours are subject to change. Call Access Aurora at 905-727-1375 to confirm before travelling."
     },
     {
       "kind": "p",
-      "text": "The page also lists Aurora Town Square, 50 Victoria St. It shows 8:30 a.m. to 10 p.m. Monday to Friday, 8:30 a.m. to 6 p.m. Saturday and 8:30 a.m. to 4 p.m. Sunday, with holidays closed. Aurora Public Library, 15145 Yonge St., shows 9:30 a.m. to 9 p.m. Monday to Thursday, 9:30 a.m. to 6 p.m. Friday, 9:30 a.m. to 5 p.m. Saturday and 1 to 5 p.m. Sunday, also closed on holidays."
-    },
-    {
-      "kind": "section",
-      "heading": "Check before you go",
-      "id": "check-before-you-go"
-    },
-    {
-      "kind": "p",
-      "text": "The Town says hours are subject to change, and Town Square and the library are closed on holidays, which falls within the coming weeks. The page is not dated and does not say how a site is opened beyond the York Region advisory. Confirm with the Town before travelling."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: Town of Aurora, Warming and Cooling Centres, https://www.aurora.ca/town-services/emergency-preparedness/warming-and-cooling-centres/"
+      "text": "Town page: https://www.aurora.ca/town-services/emergency-preparedness/warming-and-cooling-centres/"
     }
   ],
   "sources": [
@@ -63,6 +55,12 @@
       "publisher": "Town of Aurora",
       "title": "Warming and Cooling Centres",
       "url": "https://www.aurora.ca/town-services/emergency-preparedness/warming-and-cooling-centres/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Aurora Public Library",
+      "title": "Aurora location hours and holiday closures",
+      "url": "https://aurorapl.ca/locations/AURORA/",
       "retrieved": "2026-12-08"
     }
   ]

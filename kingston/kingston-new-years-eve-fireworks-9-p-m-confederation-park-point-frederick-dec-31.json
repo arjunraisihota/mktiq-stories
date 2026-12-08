@@ -2,18 +2,18 @@
   "slug": "kingston-new-years-eve-fireworks-9-p-m-confederation-park-point-frederick-dec-31",
   "review": {
     "status": "approved",
-    "by": "KingstonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Kingston's New Year's Eve fireworks launch at 9 p.m. from Point Frederick",
-  "dek": "The City suggests watching from Confederation Park on Thursday, Dec. 31.",
-  "summary": "The City of Kingston lists a New Year's Eve fireworks display at 9 p.m. on Thursday, Dec. 31, 2026, launched from Point Frederick, with Confederation Park suggested for viewing.",
+  "headline": "Kingston fireworks launch from Point Frederick at 9 p.m. New Year's Eve",
+  "dek": "The City suggests watching from Confederation Park; its event page has no closure, parking or transit details.",
+  "summary": "The City of Kingston lists New Year's Eve fireworks at 9 p.m. on Thursday, Dec. 31, 2026, launched from Point Frederick, with Confederation Park recommended for the best view.",
   "tldr": [
-    "Fireworks start at 9 p.m. on Thursday, Dec. 31, 2026, from Point Frederick.",
-    "The City recommends Confederation Park for the best view.",
-    "Free skating at Springer Market Square is offered, weather permitting."
+    "Fireworks: Thursday, Dec. 31, 9 p.m., launched from Point Frederick.",
+    "Best view, per the City: Confederation Park.",
+    "The event page lists no road closures, parking or transit details; call the City at 613-546-0000 or email contactus@cityofkingston.ca."
   ],
-  "whyItMatters": "Anyone planning a downtown evening has the start time and the viewing spot the City recommends.",
+  "whyItMatters": "Anyone planning a downtown evening has the start time and the viewing spot the City recommends; the City's event page gives no closure, parking or transit details.",
   "publishedAt": "2026-12-08",
   "author": "KingstonIQ Newsroom",
   "topic": "neighbourhoods",
@@ -34,29 +34,24 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Kingston is promoting a waterfront New Year's Eve gathering with a fireworks display to welcome 2027."
+      "text": "The City of Kingston lists New Year's Eve fireworks launched from Point Frederick at 9 p.m. on Thursday, Dec. 31, 2026, and recommends Confederation Park for the best view."
     },
     {
       "kind": "list",
       "items": [
-        "When: Thursday, Dec. 31, 2026, at 9 p.m.",
         "Launch site: Point Frederick.",
-        "Best viewing: Confederation Park, according to the City.",
-        "Nearby: free skating at Springer Market Square, weather permitting, and downtown restaurants and cafes."
+        "Viewing: Confederation Park, the City's recommendation.",
+        "Nearby: free skating at Springer Market Square, weather permitting, plus downtown restaurants and cafes."
       ]
     },
     {
-      "kind": "p",
-      "text": "The event page gives no weather backup date, road closure or parking details."
-    },
-    {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "Getting there",
+      "id": "getting-there"
     },
     {
       "kind": "p",
-      "text": "Read the original from City of Kingston (New Year's Eve) at https://www.cityofkingston.ca/arts-culture-and-events/city-calendar-and-events/feature-events/new-years-eve/."
+      "text": "The City's event page gives no road closures, parking or transit details, and no backup date. Ask the City on 613-546-0000 or at contactus@cityofkingston.ca. Springer Market Square details: https://www.cityofkingston.ca/arts-culture-and-events/springer-market-square/ ."
     }
   ],
   "sources": [

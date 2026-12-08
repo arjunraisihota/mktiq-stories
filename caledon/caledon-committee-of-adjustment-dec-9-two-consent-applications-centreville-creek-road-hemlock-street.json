@@ -2,19 +2,19 @@
   "slug": "caledon-committee-of-adjustment-dec-9-two-consent-applications-centreville-creek-road-hemlock-street",
   "review": {
     "status": "approved",
-    "by": "CaledonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Caledon committee to hear two land consent requests on Wednesday, Dec. 9",
-  "dek": "One request would split a Ward 3 lot on Centreville Creek Road; the other would create a driveway and servicing easement on Hemlock Street.",
-  "summary": "Caledon's Committee of Adjustment meets Wednesday, Dec. 9 from 1 to 4 p.m. in the Council Chamber, with two consent applications on the agenda: 13492 Centreville Creek Road in Ward 3 and 135 Hemlock Street in Ward 5.",
+  "headline": "Caledon committee hears two land consent requests Wednesday, Dec. 9",
+  "dek": "One would split a small lot off the land at 13492 Centreville Creek Road in Ward 3; the other would create a driveway and servicing easement on Hemlock Street.",
+  "summary": "Caledon's Committee of Adjustment meets Wednesday, Dec. 9 from 1 to 4 p.m., in person in the Council Chamber and online. It will hear consent applications for 13492 Centreville Creek Road in Ward 3 and 135 Hemlock Street in Ward 5.",
   "tldr": [
     "Wednesday, Dec. 9, 1 to 4 p.m., hybrid meeting in the Council Chamber.",
-    "13492 Centreville Creek Road (Ward 3, file B 016-26): a severance to bring back the original lot layout; the retained land would be 20.25 hectares.",
-    "135 Hemlock Street (Ward 5, file B 026-26): an easement for driveway access and servicing to the adjacent vacant property.",
-    "A Minor Variance Applications heading appears, but no individual variance files are listed."
+    "13492 Centreville Creek Road (Ward 3, file B 016-26): split off a 0.42-hectare lot, leaving 20.25 hectares, to restore the original lot layout.",
+    "135 Hemlock Street (Ward 5, file B 026-26): an easement for driveway access and servicing to the neighbouring vacant property.",
+    "Staff recommendations are in the reports attached to the agenda; they were not available for this report."
   ],
-  "whyItMatters": "Consent decisions determine how land can be divided or reached, which matters to neighbours of the two properties.",
+  "whyItMatters": "Consent decisions change how land can be divided or reached, which matters to neighbours of the two properties.",
   "publishedAt": "2026-12-08",
   "author": "CaledonIQ Newsroom",
   "topic": "development",
@@ -28,63 +28,79 @@
     {
       "date": "2026-12-09",
       "precision": "day",
-      "label": "Caledon Committee of Adjustment meeting",
+      "label": "Caledon Committee of Adjustment hearing, 1 to 4 p.m.",
       "kind": "meeting"
     }
   ],
   "body": [
     {
       "kind": "p",
-      "text": "Caledon's Committee of Adjustment holds a hearing on Wednesday, Dec. 9, 2026, from 1 to 4 p.m. The agenda lists the meeting as hybrid, in the Council Chamber. Two consent applications are on it, along with approval of the Nov. 18 minutes."
+      "text": "Caledon's Committee of Adjustment holds a hybrid hearing on Wednesday, Dec. 9, 2026, from 1 to 4 p.m., in the Council Chamber. The agenda has two consent applications, plus approval of the Nov. 18 minutes."
     },
     {
       "kind": "section",
-      "heading": "13492 Centreville Creek Road, file B 016-26",
+      "heading": "13492 Centreville Creek Road (file B 016-26)",
       "id": "centreville"
     },
     {
       "kind": "p",
-      "text": "The application, near Centreville Creek Road and Healey Road in Ward 3, asks to sever the land to restore the original lot configuration. The agenda gives the retained parcel as 20.25 hectares with 302.24 metres of frontage, and the severed parcel as 0.42 hectares with 45.72 metres of frontage."
-    },
-    {
-      "kind": "section",
-      "heading": "135 Hemlock Street, file B 026-26",
-      "id": "hemlock",
-      "text": "Near Centreville Creek Road and Healey Road in Ward 3. The applicant wants to sever the land to reinstate the original lot configuration. The agenda gives the retained parcel as 20.25 hectares with 302.24 metres of frontage, and the severed parcel as 0.42 hectares with 45.72 metres of frontage."
+      "text": "Where: near Centreville Creek Road and Healey Road, Ward 3."
     },
     {
       "kind": "p",
-      "text": "This application, near Hemlock Street and James Street in Ward 5, asks for an easement giving driveway access and servicing to the adjacent vacant property."
-    },
-    {
-      "kind": "section",
-      "heading": "Minor variances",
-      "id": "variances",
-      "text": "Near Hemlock Street and James Street in Ward 5. The applicant seeks approval for an easement that would give driveway access and servicing to the adjacent vacant property."
+      "text": "What is asked: to sever the land to reinstate the original lot configuration. The retained lot would be 20.25 hectares with 302.24 metres of frontage. The severed lot would be 0.42 hectares with 45.72 metres of frontage."
     },
     {
       "kind": "p",
-      "text": "A Minor Variance Applications heading appears under regular business, but the agenda page lists no individual variance files under it."
+      "text": "The file includes draft conditions of approval, a planning justification report and a copy of an earlier notice of decision, file B 025-20, among its attachments."
     },
     {
       "kind": "section",
-      "heading": "What was not checked",
-      "id": "not-checked",
-      "text": "A Minor Variance Applications heading appears under regular business, but the agenda lists no individual variance files under it."
+      "heading": "135 Hemlock Street (file B 026-26)",
+      "id": "hemlock"
     },
     {
       "kind": "p",
-      "text": "Each file has a notice of hearing, a staff report and map attachments in PDF form. They were not opened, so staff recommendations, how to comment and the decision are not covered here. The outcome is not yet known."
+      "text": "Where: near Hemlock Street and James Street, Ward 5."
+    },
+    {
+      "kind": "p",
+      "text": "What is asked: an easement for driveway access and servicing for the adjacent vacant property. No new lot is described in the agenda."
+    },
+    {
+      "kind": "p",
+      "text": "The attachments include draft conditions of approval, a reference plan and a file titled Previous Decisions and OLT Decision."
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper",
-      "text": "Each file has a notice of hearing, a staff report and map attachments as PDFs. Those were not opened, so staff recommendations and how to comment are not covered here. The outcome is not yet known."
+      "heading": "Staff recommendations",
+      "id": "staff-recommendations"
     },
     {
       "kind": "p",
-      "text": "Source: Caledon Committee of Adjustment agenda for Dec. 9, 2026, read on Caledon's eSCRIBE meeting portal Dec. 8, 2026, https://pub-caledon.escribemeetings.com/Meeting.aspx?Id=7a4596ef-b1f5-4722-aeee-1beecdaea832&Agenda=Agenda&lang=English"
+      "text": "Each file lists a Committee of Adjustment report among its attachments. It was not opened for this story, so staff recommendations are not stated here."
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "how-to-comment"
+    },
+    {
+      "kind": "p",
+      "text": "Each file lists a notice of hearing among its attachments. It was not opened for this story, so how to comment is not stated here; open it from the agenda page before the hearing."
+    },
+    {
+      "kind": "p",
+      "text": "A Minor Variance Applications heading appears on the agenda, but no variance files are listed under it. The outcome of the hearing is not yet known."
+    },
+    {
+      "kind": "section",
+      "heading": "Documents",
+      "id": "documents"
+    },
+    {
+      "kind": "p",
+      "text": "Agenda and attachments: https://pub-caledon.escribemeetings.com/Meeting.aspx?Id=7a4596ef-b1f5-4722-aeee-1beecdaea832&Agenda=Agenda&lang=English"
     }
   ],
   "sources": [

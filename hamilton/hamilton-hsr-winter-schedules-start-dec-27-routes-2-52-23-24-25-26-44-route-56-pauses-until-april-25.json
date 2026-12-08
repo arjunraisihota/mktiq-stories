@@ -2,18 +2,18 @@
   "slug": "hamilton-hsr-winter-schedules-start-dec-27-routes-2-52-23-24-25-26-44-route-56-pauses-until-april-25",
   "review": {
     "status": "approved",
-    "by": "HamiltonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "HSR winter changes start Dec. 27; Route 56 pauses until April 25",
-  "dek": "New times on Routes 2, 52, 23, 24, 25, 26 and 44, plus relocated stops on Cannon Street and Upper Gage Avenue.",
-  "summary": "Hamilton Street Railway will change service and schedules on some routes starting Sunday, Dec. 27, 2026. Route 56 Centennial has no service this winter and its seasonal run returns on April 25, 2027.",
+  "headline": "HSR winter schedule changes start Dec. 27; Route 56 pauses to April 25",
+  "dek": "Seven routes get new times, stops on Routes 3 and 23 move, and Route 56 returns April 25, 2027.",
+  "summary": "Starting Sunday, Dec. 27, 2026, HSR changes schedules on Routes 2, 52, 23, 24, 25, 26 and 44. A few stops move or are renamed, and Route 56 Centennial has no service until April 25, 2027.",
   "tldr": [
-    "Changes begin Sunday, Dec. 27, 2026 on Routes 2, 52, 23, 24, 25, 26 and 44.",
-    "Stops on Route 3 Cannon (at Rosslyn) and Route 23 Upper Gage (at Thorley) are relocated.",
+    "Schedule changes from Sunday, Dec. 27 on Routes 2, 52, 23, 24, 25, 26 and 44.",
+    "Stops move on Routes 3 and 23; stops are renamed on Routes 33, 43 and 55. The City's stop-change text says Dec. 28.",
     "Route 56 Centennial has no winter service; seasonal service returns April 25, 2027."
   ],
-  "whyItMatters": "Riders on the affected routes should check departure times before Dec. 27, because several timetables shift.",
+  "whyItMatters": "Riders on the affected routes should check their departure times before Dec. 27.",
   "publishedAt": "2026-12-08",
   "author": "HamiltonIQ Newsroom",
   "topic": "transit",
@@ -40,7 +40,7 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Hamilton's winter bus news says HSR service and schedules change on some routes beginning Sunday, Dec. 27, 2026. Riders can check times at hamilton.ca/HSRschedules or in a trip planning app."
+      "text": "The City of Hamilton says HSR service and schedules change on some routes starting Sunday, Dec. 27, 2026. Check your departure at hamilton.ca/HSRschedules or in a trip planning app before you travel."
     },
     {
       "kind": "section",
@@ -50,9 +50,9 @@
     {
       "kind": "list",
       "items": [
-        "Route 2 Barton: Saturday schedules change to help buses stay on time. On Sundays, two new early-morning trips run from Barton at Bell Manor to Hamilton GO Centre.",
-        "Route 52 Dundas Local: early weekday schedules change to ease connections with Route 5 Delaware.",
-        "Routes 23 Upper Gage, 24 Upper Sherman, 25 Upper Wentworth, 26 Upper Wellington and 44 Rymal: weekday schedules change to improve on-time performance."
+        "Route 2 Barton: Saturday schedules change to help buses run on time. Two new early-morning Sunday trips run from Barton at Bell Manor to Hamilton GO Centre.",
+        "Route 52 Dundas Local: early-morning weekday schedules change to ease connections with Route 5 Delaware.",
+        "Routes 23 Upper Gage, 24 Upper Sherman, 25 Upper Wentworth, 26 Upper Wellington and 44 Rymal: weekday schedules change to help buses run on time."
       ]
     },
     {
@@ -63,32 +63,31 @@
     {
       "kind": "list",
       "items": [
-        "Route 3 Cannon: the stop at Cannon and Rosslyn moves to the far side, across from Rosslyn Avenue North.",
-        "Route 23 Upper Gage: the Upper Gage and Thorley stop shifts to the opposite corner, facing Thorley Drive.",
-        "Renamed stops: Route 33 Chedmac at Southridge (previously Chedmac opposite Southridge), Route 43 Stone Church opposite Pineridge (previously Stone Church at Pineridge) and Route 55 at 703 Highway 8 (previously Highway 8 at Alectra)."
+        "Route 3 Cannon: the Cannon at Rosslyn stop moves to the far side, across from Rosslyn Avenue North.",
+        "Route 23 Upper Gage: the Upper Gage at Thorley stop moves to the far side, across from Thorley Drive.",
+        "Renamed: Route 33 Sanatorium, Chedmac opposite Southridge becomes Chedmac at Southridge; Route 43 Stone Church, Stone Church at Pineridge becomes Stone Church opposite Pineridge; Route 55 Stoney Creek, Highway 8 at Alectra becomes At 703 Highway 8."
       ]
     },
     {
       "kind": "p",
-      "text": "The notice's stop-change section refers to a start on Dec. 28, a day after the Dec. 27 date used for the schedule changes, so riders should check the City's schedule page for the stop timing."
+      "text": "The City's stop-change text says the changes come with new service starting on \"Sunday, December 28.\" Dec. 28, 2026 is a Monday, and the schedule changes start Dec. 27, so the exact start of the stop changes is unclear. Check the schedule page below."
     },
     {
       "kind": "section",
-      "heading": "Route 56 Centennial",
-      "id": "route-56-centennial"
+      "heading": "Route 56 and where to look",
+      "id": "route-56"
     },
     {
       "kind": "p",
-      "text": "There is no service on Route 56 during the winter. The City says seasonal service returns on April 25, 2027."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "text": "Route 56 Centennial has no service during the winter months, and the City says seasonal service returns on April 25, 2027."
     },
     {
       "kind": "p",
-      "text": "Read the original from City of Hamilton (Bus News Winter 2026/27) at https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-winter-202627."
+      "text": "Schedules and detours: https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours. Trip planning tools: https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/trip-planning-tools. Holiday schedules: hamilton.ca/HSRholiday. Alternate formats are available on request from HSR Customer Service."
+    },
+    {
+      "kind": "p",
+      "text": "Source: City of Hamilton, Bus News Winter 2026/27, Dec. 2: https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-winter-202627"
     }
   ],
   "sources": [
@@ -98,6 +97,12 @@
       "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-winter-202627",
       "retrieved": "2026-12-08",
       "published": "2026-12-02"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Schedules and detours",
+      "url": "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours",
+      "retrieved": "2026-12-08"
     }
   ]
 }

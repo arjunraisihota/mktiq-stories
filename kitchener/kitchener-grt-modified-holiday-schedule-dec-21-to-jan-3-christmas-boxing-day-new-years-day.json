@@ -2,44 +2,50 @@
   "slug": "kitchener-grt-modified-holiday-schedule-dec-21-to-jan-3-christmas-boxing-day-new-years-day",
   "review": {
     "status": "approved",
-    "by": "KitchenerIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "GRT runs a modified schedule from Dec. 21; Dec. 25, 26 and Jan. 1 change",
-  "dek": "Grand River Transit's holiday page lists a service level for each date, and 24 routes do not run on statutory holidays.",
-  "summary": "Grand River Transit lists a modified schedule for a winter holiday period starting Dec. 21, a modified schedule on Christmas Day, holiday service on Dec. 26 and Jan. 1, and no service on a list of routes on statutory holidays.",
+  "headline": "GRT idles 35 routes Dec. 25 and 24 on Dec. 26 and Jan. 1",
+  "dek": "Reduced service runs through the holidays; the holiday table puts the end of the winter period at Jan. 3.",
+  "summary": "Grand River Transit runs reduced service over the winter holidays. Thirty-five routes do not run on Christmas Day, and 24 routes do not run on Boxing Day or New Year's Day. GRT's holiday table lists the winter holiday period as ending Jan. 3, so regular service should return Jan. 4, 2027; the customer service centre says its regular hours resume that day.",
   "tldr": [
-    "GRT's winter holiday period begins Dec. 21 on a modified schedule.",
-    "Dec. 25 is a modified schedule; Dec. 26 and Jan. 1, 2027 get holiday service, except Route 302 on Dec. 26, which follows a Saturday schedule.",
-    "24 routes, including 3, 4 and 5, do not run on statutory holidays, and GRT customer service locations close."
+    "Dec. 25: 35 routes do not run; ION light rail and Routes 7, 51, 201 and 302 run every 30 minutes until about 6 p.m. (ION until about 8 p.m.).",
+    "Dec. 26 and Jan. 1: holiday service, and the same 24 routes do not run, including 3, 4 and 5. Route 302 runs a Saturday schedule on Dec. 26.",
+    "Dec. 31 has extended service on 12 routes and ION. The winter holiday period ends Jan. 3, so regular service should resume Jan. 4, 2027."
   ],
-  "whyItMatters": "Riders heading to work or family gatherings over the holidays should check whether their route runs.",
+  "whyItMatters": "Riders heading to work or family gatherings can check their route before the holidays.",
   "publishedAt": "2026-12-08",
   "author": "KitchenerIQ Newsroom",
   "topic": "transit",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "GRT holiday service: modified schedule from Dec. 21, Dec. 25, 26, Jan. 1",
-  "seoDescription": "Grand River Transit runs a modified schedule over the winter holidays starting Dec. 21. Many routes do not run on statutory holidays.",
+  "seoTitle": "GRT holiday service Dec. 25, 26, 31 and Jan. 1",
+  "seoDescription": "Grand River Transit holiday service: routes with no service Dec. 25, Dec. 26 and Jan. 1, ION times, Dec. 31 extra service, regular service Jan. 4.",
   "eventDate": "2026-12-21",
   "dateKind": "announcement",
   "keyDates": [
     {
       "date": "2026-12-21",
       "precision": "day",
-      "label": "GRT winter holiday modified schedule begins",
+      "label": "GRT winter holiday period begins (modified schedule)",
       "kind": "milestone"
     },
     {
       "date": "2026-12-25",
       "precision": "day",
-      "label": "Christmas Day: modified schedule",
+      "label": "Christmas Day: reduced service, 35 routes do not run",
       "kind": "milestone"
     },
     {
       "date": "2026-12-26",
       "precision": "day",
-      "label": "Boxing Day: holiday service",
+      "label": "Boxing Day: holiday service, 24 routes do not run",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve: extended service on 12 routes and ION",
       "kind": "milestone"
     },
     {
@@ -47,59 +53,81 @@
       "precision": "day",
       "label": "New Year's Day: holiday service",
       "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Regular service expected; customer service centre regular hours resume",
+      "kind": "milestone"
     }
   ],
   "body": [
     {
       "kind": "p",
-      "text": "Grand River Transit (GRT), the transit service for Kitchener and the rest of Waterloo Region, has posted its holiday service levels for the winter. The agency says it operates reduced service on statutory and designated holidays and refers riders to its Schedules page for the actual timetables."
+      "text": "Grand River Transit's winter holiday page lists service from Dec. 25 to Jan. 1. The trip planning tools carry every change, and trips that skip the holiday period are flagged on the printed and PDF timetables. GRT's holiday table lists the winter holiday period as running Dec. 21 to Jan. 3 (it prints the year as 2026, which looks like a typo), so regular bus and train service should return Jan. 4, 2027; the page states that date only for the customer service centre."
     },
     {
-      "kind": "facts",
-      "caption": "Service levels",
-      "rows": [
-        {
-          "label": "Winter holiday period, from Dec. 21",
-          "value": "Modified schedule"
-        },
-        {
-          "label": "Fri., Dec. 25 (Christmas Day)",
-          "value": "Modified schedule"
-        },
-        {
-          "label": "Sat., Dec. 26 (Boxing Day)",
-          "value": "Holiday service, except Route 302, which runs on a Saturday schedule"
-        },
-        {
-          "label": "Fri., Jan. 1, 2027 (New Year's Day)",
-          "value": "Holiday service"
-        }
+      "kind": "section",
+      "heading": "Christmas Day, Friday, Dec. 25",
+      "id": "christmas-day"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "ION light rail (Route 301): every 30 minutes until about 8 p.m. Last trains leave Conestoga Station at 7:10 p.m. and Fairway Station at 7 p.m.",
+        "Routes 7, 51, 201 and 302: every 30 minutes until about 6 p.m.",
+        "Routes 1, 6, 8, 12, 27, 50, 53, 61, 65, 202, 203, 204, 205 and 206: every 60 minutes until about 6 p.m.",
+        "No service on Routes 3, 4, 5, 9, 10, 13, 14, 16, 19, 20, 21, 22, 23, 26, 28, 29, 30, 31, 33, 34, 35, 36, 55, 56, 57, 58, 60, 62, 63, 67, 76, 77, 78, 79 and 91.",
+        "MobilityPLUS: all subscription trips, including dialysis trips, are cancelled."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Boxing Day, New Year's Eve and New Year's Day",
+      "id": "other-dates"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Saturday, Dec. 26: holiday service on every route except 302, which follows its Saturday timetable. MobilityPLUS subscription trips are cancelled.",
+        "Thursday, Dec. 31: extended service on Routes 7, 8, 12, 51, 53, 61, 201, 202, 204, 205, 206 and 302. The last ION trains leave Conestoga Station at 12:10 a.m. and Fairway Station at 1 a.m. Regular fares apply.",
+        "Friday, Jan. 1: holiday service on all routes."
       ]
     },
     {
       "kind": "p",
-      "text": "The page prints the end of the winter holiday period as Jan. 3 but gives the year as 2026, which is unclear, so check GRT's schedules for when regular service resumes."
+      "text": "On Dec. 26 and Jan. 1 there is no service on Routes 3, 4, 5, 14, 21, 22, 23, 26, 27, 29, 31, 33, 34, 35, 36, 57, 60, 62, 67, 76, 77, 78, 79 and 91."
     },
     {
       "kind": "section",
-      "heading": "Routes with no holiday service",
-      "id": "routes-with-no-holiday-service"
+      "heading": "Customer service and timetables",
+      "id": "customer-service"
     },
     {
       "kind": "p",
-      "text": "On statutory holidays there is no service on Routes 3, 4, 5, 14, 21, 22, 23, 26, 27, 29, 31, 33, 34, 35, 36, 57, 60, 62, 67, 76, 77, 78, 79 and 91. GRT customer service locations are also closed on statutory holidays."
+      "text": "The customer service locations are shut on Dec. 25, 26 and Jan. 1. On Dec. 24 and Dec. 31 the Customer Service Centre at 105 King St. E. is open 8 a.m. to 3:30 p.m., and on Dec. 28 it is open 9:30 a.m. to 5 p.m. GRT's separate holiday table lists the winter holiday period as starting Dec. 21 with a modified schedule; the detailed winter page does not describe Dec. 21 to 24 or Dec. 28, so check your route."
+    },
+    {
+      "kind": "p",
+      "text": "Use GRT's trip planning tools, or the PDF schedules at https://www.grt.ca/schedules-and-maps/bus-and-train-schedules/. GRT's phone line is 519-585-7555."
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "Sources",
+      "id": "sources-note"
     },
     {
       "kind": "p",
-      "text": "Read the original from Grand River Transit (Holiday service) at https://www.grt.ca/schedules-and-maps/holiday-service/."
+      "text": "Grand River Transit, Winter holiday service: https://www.grt.ca/schedules-and-maps/winter-holiday-service/. Holiday service: https://www.grt.ca/schedules-and-maps/holiday-service/"
     }
   ],
   "sources": [
+    {
+      "publisher": "Grand River Transit",
+      "title": "Winter holiday service",
+      "url": "https://www.grt.ca/schedules-and-maps/winter-holiday-service/",
+      "retrieved": "2026-12-08"
+    },
     {
       "publisher": "Grand River Transit",
       "title": "Holiday service",

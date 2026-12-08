@@ -2,67 +2,66 @@
   "slug": "london-transit-draft-2027-service-plan-proposes-route-7-15-24-25-37-changes",
   "review": {
     "status": "approved",
-    "by": "LondonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "London Transit's draft 2027 plan would extend routes to North Talbot and Cedar Hollow",
-  "dek": "The commission's draft page also proposes splitting Routes 3 and 5 and adding summer service on Routes 27 and 33.",
-  "summary": "London Transit Commission's Draft 2027 Service Plan page proposes extending Routes 7, 15, 25 and 37, changing Routes 1 and 24, separating Routes 3 and 5, and improving spring and summer service on Routes 27 and 33. The page does not say when decisions will be made.",
+  "headline": "London Transit draft 2027 plan would reroute Route 1 and split Routes 3 and 5",
+  "dek": "The draft also proposes a North Talbot link on Route 15 and better spring and summer service on Routes 27 and 33.",
+  "summary": "London Transit Commission's Draft 2027 Service Plan page proposes changes to Routes 1, 3, 5, 7, 15, 24, 25, 27, 33 and 37. Route 1 could change as early as the Spring 2027 signup, if approved. The page gives no consultation dates or comment instructions.",
   "tldr": [
-    "Route 15 would run to North Talbot via Wonderland and Southdale, and Route 7 would take over the Cranbrook area now served by Route 15B.",
-    "Routes 25 (a Cedar Hollow branch) and 37 (to White Oaks Mall) would be extended in early 2028 if approved.",
-    "Routes 3 and 5 would be separated, and Routes 27 and 33 would get better spring and summer service."
+    "Route 1 would return to its earlier southbound path via Wellington, South, Colborne and Grey, removing service from Horton and Maitland, possibly from the Spring 2027 signup if approved.",
+    "Route 15 would run to North Talbot via Wonderland and Southdale; Routes 25 (Cedar Hollow branch) and 37 (White Oaks Mall) are expected in early 2028.",
+    "Routes 3 and 5 would be separated on weekdays and Sundays; Routes 27 and 33 would get better spring and summer service."
   ],
-  "whyItMatters": "Riders in the affected neighbourhoods can see what the commission is considering for 2027 and beyond.",
+  "whyItMatters": "Riders on the affected routes can see what the commission is considering for 2027 and 2028.",
   "publishedAt": "2026-12-08",
   "author": "LondonIQ Newsroom",
   "topic": "transit",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "London Transit draft 2027 service plan: routes 7, 15, 25, 37",
-  "seoDescription": "London Transit's draft 2027 plan proposes extending Routes 7, 15, 25 and 37 and separating Routes 3 and 5. Nothing on the page says it is approved.",
+  "seoTitle": "London Transit draft 2027 plan: Routes 1, 3, 5, 7, 15, 25, 37",
+  "seoDescription": "London Transit's draft 2027 service plan proposes changes to Routes 1, 3, 5, 7, 15, 24, 25, 27, 33 and 37. Nothing on the page says it is approved.",
   "body": [
     {
       "kind": "p",
-      "text": "The London Transit Commission's website carries a Draft 2027 Service Plan listing recommended changes. The page is undated, calls the items proposals, and does not say when the commission will decide or how to comment."
+      "text": "The London Transit Commission's Draft 2027 Service Plan lists recommended changes for 10 routes. The page calls them recommendations, and several carry the note \"if approved.\""
     },
     {
       "kind": "section",
-      "heading": "From the five-year service plan",
-      "id": "from-the-five-year-service-plan"
+      "heading": "What is changing",
+      "id": "what-is-changing"
     },
     {
       "kind": "list",
       "items": [
-        "Route 7: extended to cover the Cranbrook neighbourhood now served by Route 15B.",
-        "Route 15: branches A and B removed; the route would run from Westmount to North Talbot via Wonderland and Southdale, giving North Talbot a one-seat ride downtown.",
-        "Route 24: would turn around at the Southdale and Colonel Talbot roundabout. A longer extension toward Byron is planned for 2028.",
-        "Route 25: a new 25A branch into Cedar Hollow along Fanshawe Park Road, Cedar Hollow Boulevard and Killarney Road, expected in early 2028.",
-        "Route 37: weekday peak-period extension from Sovereign Road to White Oaks Mall, expected in early 2028."
+        "Route 1: southbound trips return to the earlier routing via Wellington, South, Colborne and Grey, which removes service from Horton and Maitland. The page says it needs no added service hours and could start with the Spring 2027 signup if approved.",
+        "Routes 3 and 5: the interlined routes would be separated on weekdays and Sundays in all service periods, giving Route 3 a longer round trip.",
+        "Route 7: extended to serve the Cranbrook neighbourhood now covered by Route 15B, then Viscount, Cranbrook and Commissioners after Westmount Mall.",
+        "Route 15: branches A and B removed; the route would extend to North Talbot via Wonderland and Southdale, giving North Talbot a one-seat ride downtown.",
+        "Route 24: would turn around at the Southdale and Colonel Talbot roundabout, an interim step before a planned 2028 extension to Byron.",
+        "Route 25: a new 25A branch into Cedar Hollow via Fanshawe Park Road, Cedar Hollow Boulevard and Killarney Road, expected in early 2028.",
+        "Route 37: weekday peak-period extension from Sovereign Road to White Oaks Mall, expected in early 2028.",
+        "Route 27: earlier weekday service in the spring and summer signups.",
+        "Route 33: weekday service every 20 minutes (now 30 to 35) with a 40-minute round trip in the spring and summer signups."
       ]
     },
     {
       "kind": "section",
-      "heading": "From the annual service review",
-      "id": "from-the-annual-service-review"
-    },
-    {
-      "kind": "list",
-      "items": [
-        "Route 1: southbound trips would go back to the earlier path via Wellington, South, Colborne and Grey. With no extra service hours needed, it could start with the spring 2027 sign-up.",
-        "Routes 3 and 5: the interlined routes would be separated on weekdays and Sundays to fix late running on Route 3.",
-        "Route 27: earlier weekday service during the spring and summer sign-ups.",
-        "Route 33: weekday service every 20 minutes (now 30 to 35) with a longer round trip in the spring and summer."
-      ]
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "How to comment",
+      "id": "how-to-comment"
     },
     {
       "kind": "p",
-      "text": "Read the original from London Transit Commission (Draft 2027 Service Plan) at https://www.londontransit.ca/draft-2027-service-plan/."
+      "text": "The draft plan page lists no consultation dates, open houses or comment form. The commission lists 519-451-1347 and ltc@londontransit.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "Source",
+      "id": "source"
+    },
+    {
+      "kind": "p",
+      "text": "London Transit Commission, Draft 2027 Service Plan: https://www.londontransit.ca/draft-2027-service-plan/"
     }
   ],
   "sources": [

@@ -2,61 +2,52 @@
   "slug": "newmarket-plowing-begins-once-snow-tops-six-centimetres",
   "review": {
     "status": "approved",
-    "by": "NewmarketIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Newmarket plowing begins once snow tops six centimetres",
-  "dek": "The Town clears main routes first and residential streets after; York Region handles the regional roads.",
-  "summary": "The Town clears main routes first and residential streets after; York Region handles the regional roads.",
+  "headline": "Newmarket plows start once snow tops six centimetres",
+  "dek": "The Town salts first, plows main routes next and residential streets after; York Region plows six main roads.",
+  "summary": "Newmarket's Dec. 7 winter notice says plowing starts once more than six centimetres has built up, main routes first, and that a full clear can take up to 16 hours. Residents can file an online service request if their street or sidewalk is missed.",
   "tldr": [
-    "Crews start once more than six centimetres of snow has fallen, beginning with the busiest roads.",
-    "A full clear of the town can take as long as 16 hours, and more if snow keeps coming.",
-    "Six main roads, from Davis Drive to Leslie Street, fall to York Region rather than the Town."
+    "Plowing starts once more than 6 cm has built up: primary routes first, then local residential roads. Reaching every road can take up to 16 hours, longer if snow keeps falling.",
+    "York Region, not the Town, plows Davis Drive, Mulock Drive, Bathurst Street, Yonge Street, Bayview Avenue and Leslie Street.",
+    "Missed street or sidewalk: file an online service request roughly 16 hours after the snow stops, or 24 hours after a significant weather event."
   ],
-  "whyItMatters": "Knowing the plowing order, and which main roads belong to York Region, helps residents plan trips and parking around a snowfall.",
+  "whyItMatters": "Knowing the order of plowing, when a missed-street request is accepted and which main roads belong to York Region helps residents plan trips and parking around a snowfall.",
   "publishedAt": "2026-12-08",
   "author": "NewmarketIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Newmarket plowing begins above six centimetres of snow",
-  "seoDescription": "Primary routes come first, then local residential roads; regional roads are cleared by York Region.",
+  "seoTitle": "Newmarket snow plowing: 6 cm trigger, 16-hour clear, service requests",
+  "seoDescription": "Newmarket plows once snow tops 6 cm, main routes first. Regional roads belong to York Region. How to file a missed-street request online.",
   "body": [
     {
       "kind": "p",
-      "text": "The Town of Newmarket starts plowing when more than six centimetres of snow has built up. Crews begin with primary routes, meaning the busier roads and those leading to schools and the hospital, and move on to residential streets afterward. Before any plowing, the Town's first step in wintry weather is salting roads and sidewalks."
+      "text": "The Town of Newmarket's Dec. 7 notice says salting roads and sidewalks comes first in wintry weather. Once more than six centimetres of snow is on the ground, plows start on the primary routes, the busier roads and those that lead to schools and the hospital, and then turn to local residential roads. The Town says getting to every road can take as many as 16 hours, and more if snow keeps falling."
     },
     {
       "kind": "section",
-      "heading": "The details",
-      "id": "the-details"
+      "heading": "What residents can do",
+      "id": "what-residents-can-do"
     },
     {
       "kind": "list",
       "items": [
-        "Clearing every road can take up to 16 hours, and longer if snow keeps falling.",
-        "York Region, not the Town, plows Davis Drive, Mulock Drive, Bathurst Street, Yonge Street, Bayview Avenue and Leslie Street.",
-        "The same Town crews and contractors also look after more than 42 km of trails and paths, including the Tom Taylor Trail, plus every Town-owned parking lot.",
-        "A resident who thinks a street or sidewalk was skipped can file an online snow service request, roughly 16 hours after a regular snowfall or 24 hours after a major weather event."
+        "Missed street or sidewalk: file a snow-related service request online, using the link on the Town's snow removal page (https://www.newmarket.ca/roads-transportation/roads-sidewalks/snow-removal). The snow page says requests are not taken while snow is falling and open about 16 hours after it stops; the notice says 24 hours after a significant weather event.",
+        "Plow tracking: the Town's notice points to its Locate My Plow app, reached from the snow removal page.",
+        "Questions: 905-895-5193 or info@newmarket.ca.",
+        "Help the crews: stay off the street and keep cars off sidewalks during snow events, set waste and recycling bins back from roads and sidewalks, keep shovelled or ploughed snow off the road and sidewalk, leave plows plenty of room and keep hydrants and catch basins clear. The snow page also mentions a free permit for overnight parking in select municipal lots."
       ]
     },
     {
       "kind": "section",
-      "heading": "What the Town asks of residents",
-      "id": "what-the-town-asks"
+      "heading": "Who plows what",
+      "id": "who-plows-what"
     },
     {
       "kind": "p",
-      "text": "The Town's requests: keep cars off the street during snow events and off the sidewalks, set garbage and recycling bins away from roads and sidewalks, do not shovel or push snow back onto the road or sidewalk, leave plenty of room around plows, and keep hydrants and catch basins uncovered."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Read the original notice from the Town of Newmarket at https://www.newmarket.ca/local-government/news-notices/2026-12-07-newmarket-snow-ready-stay-safe-during-winter-weather."
+      "text": "York Region, not the Town, clears Davis Drive, Mulock Drive, Bathurst Street, Yonge Street, Bayview Avenue and Leslie Street. Town crews and contractors also keep up more than 42 km of trails and paths, the Tom Taylor Trail included, and the Town's own parking lots."
     }
   ],
   "sources": [
@@ -66,6 +57,12 @@
       "url": "https://www.newmarket.ca/local-government/news-notices/2026-12-07-newmarket-snow-ready-stay-safe-during-winter-weather",
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
+    },
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Snow Removal",
+      "url": "https://www.newmarket.ca/roads-transportation/roads-sidewalks/snow-removal",
+      "retrieved": "2026-12-08"
     }
   ]
 }

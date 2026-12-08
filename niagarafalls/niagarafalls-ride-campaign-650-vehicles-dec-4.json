@@ -2,56 +2,43 @@
   "slug": "niagarafalls-ride-campaign-650-vehicles-dec-4",
   "review": {
     "status": "approved",
-    "by": "NiagaraFallsIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "author": "NiagaraFallsIQ Newsroom",
   "publishedAt": "2026-12-08",
-  "neighbourhoods": [],
   "townWide": false,
-  "headline": "Police stop about 650 vehicles in joint R.I.D.E. campaign in Niagara Falls",
-  "dek": "Officers from two police services began the checks on Friday, Dec. 4.",
-  "summary": "Roughly 650 vehicles were stopped in Niagara Falls after Niagara Regional Police and Niagara Parks Police began a joint R.I.D.E. impaired-driving campaign on Friday, Dec. 4, police say.",
-  "tldr": [
-    "39 drivers were asked to take a roadside screening test.",
-    "One driver registered an Alert and received a 7-day licence suspension.",
-    "A second driver was arrested after failing the screening device and received a 90-day suspension and a 7-day impoundment, which police say the law requires."
-  ],
-  "whyItMatters": "Ontario's website says drivers aged 21 or under, and anyone holding a G1, G2, M1 or M2 licence, may not have any alcohol in their system. It lists a 7-day immediate suspension for a first violation.",
+  "neighbourhoods": [],
+  "author": "NiagaraFallsIQ Newsroom",
   "topic": "neighbourhoods",
-  "seoTitle": "Police stop about 650 vehicles in Niagara Falls R.I.D.E. campaign",
-  "seoDescription": "Niagara Regional Police and Niagara Parks Police began a joint R.I.D.E. campaign on Dec. 4. About 650 vehicles were stopped and 19 tickets were issued.",
+  "headline": "Police stop about 650 vehicles in joint R.I.D.E. checks",
+  "dek": "Niagara Regional Police and Niagara Parks Police began the campaign on Dec. 4; the release names no locations.",
+  "summary": "Niagara Regional Police and Niagara Parks Police began a joint R.I.D.E. campaign in Niagara Falls on Friday, Dec. 4, stopping about 650 vehicles. One driver was arrested after failing a roadside screening.",
+  "tldr": [
+    "About 650 vehicles stopped; 39 drivers took a roadside screening.",
+    "One driver got a 7-day suspension after an Alert; another was arrested after failing and got a 90-day suspension and 7-day impoundment.",
+    "19 provincial offence notices were issued, two to novice drivers with alcohol in their system."
+  ],
+  "whyItMatters": "Drivers 21 or younger and anyone with a G1, G2, M1 or M2 licence must have no alcohol in their system; novice drivers above zero face a 7-day suspension. The release names no check locations or end date.",
+  "seoTitle": "Joint R.I.D.E. checks stop about 650 vehicles in Niagara Falls",
+  "seoDescription": "Niagara Regional Police and Niagara Parks Police began joint R.I.D.E. checks in Niagara Falls on Dec. 4, stopping about 650 vehicles.",
   "eventDate": "2026-12-04",
   "body": [
     {
       "kind": "p",
-      "text": "Niagara Regional Police and Niagara Parks Police began a joint R.I.D.E. initiative in Niagara Falls on Friday, Dec. 4, and say about 650 vehicles were stopped in total."
+      "text": "Niagara Regional Police and Niagara Parks Police began a joint R.I.D.E. campaign in Niagara Falls on Friday, Dec. 4, and say about 650 vehicles were stopped. The release does not name check locations or an end date."
     },
     {
       "kind": "list",
       "items": [
         "39 drivers were asked to take a roadside screening test.",
-        "One driver registered an Alert on the device and had a licence suspension of 7 days.",
-        "A second driver was arrested after failing the screening device. Police say that driver received a 90-day suspension and a 7-day vehicle impoundment, as the law requires.",
-        "19 provincial offence tickets were issued, two of them to novice drivers who had alcohol in their system."
+        "One driver registered an Alert and received a 7-day licence suspension.",
+        "One driver was arrested after failing the screening and received a 90-day suspension and a 7-day vehicle impoundment.",
+        "19 provincial offence notices were issued, including two to novice drivers with a blood alcohol concentration above zero."
       ]
     },
     {
       "kind": "p",
-      "text": "Why it matters: Ontario's website says drivers aged 21 or under, and anyone holding a G1, G2, M1 or M2 licence, may not have any alcohol in their system. For a first violation it lists a 7-day immediate licence suspension."
-    },
-    {
-      "kind": "p",
-      "text": "Police say the campaign was funded in part by a grant from the Ministry of the Solicitor General under the Reduce Impaired Driving Everywhere program. The release does not give an end date for the campaign."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: Niagara Regional Police Service, news release, December 7, 2026. https://www.niagarapolice.ca/news/posts/collaborative-ride-campaign-in-niagara/. Licence rules: Government of Ontario, Impaired driving, https://www.ontario.ca/page/impaired-driving."
+      "text": "Police note drivers aged 21 or younger and holders of G1, G2, M1 or M2 licences must have no alcohol in their system. The campaign is partly funded by the Ministry of the Solicitor General's Reduce Impaired Driving Everywhere program. Non-emergency line, 2 District (Niagara Falls): 905-688-4111, ext. 1022200. Release: https://www.niagarapolice.ca/news/posts/collaborative-ride-campaign-in-niagara/"
     }
   ],
   "sources": [
@@ -61,12 +48,8 @@
       "url": "https://www.niagarapolice.ca/news/posts/collaborative-ride-campaign-in-niagara/",
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
-    },
-    {
-      "publisher": "Government of Ontario",
-      "title": "Impaired driving",
-      "url": "https://www.ontario.ca/page/impaired-driving",
-      "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "mergeCandidate": true,
+  "mergeNote": "Belongs in a Niagara weekly police roundup alongside other impaired-driving campaign results; checks locations are not given so it has little standalone value."
 }

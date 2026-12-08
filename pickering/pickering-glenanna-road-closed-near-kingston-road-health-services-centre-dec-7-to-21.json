@@ -2,56 +2,45 @@
   "slug": "pickering-glenanna-road-closed-near-kingston-road-health-services-centre-dec-7-to-21",
   "review": {
     "status": "approved",
-    "by": "PickeringIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Pickering closes Glenanna Road from Kingston Road for sewer work until Dec. 21",
-  "dek": "Nearby sidewalks are also shut, and the city says Health Services Centre visitors should use a temporary gravel driveway.",
-  "summary": "Pickering has closed Glenanna Road, starting at Kingston Road, from Dec. 7 to Dec. 21 while new sewers go in; sidewalk sections are closed and detours are provided.",
-  "tldr": [
-    "Glenanna Road is closed from Kingston Road to the Health Services Centre entrance from Monday, Dec. 7, to Monday, Dec. 21, 2026, for sewer installation.",
-    "Sidewalks on both sides of Glenanna Road, near The Esplanade North and The Esplanade South, also stay closed.",
-    "Visitors can reach the Health Services Centre by a temporary gravel driveway close to the closure's south end."
-  ],
-  "whyItMatters": "Drivers and pedestrians in the area, and people going to the Health Services Centre at 1885 Glenanna Road, need to follow the posted detours until Dec. 21.",
-  "topic": "neighbourhoods",
-  "neighbourhoods": [],
+  "publishedAt": "2026-12-08",
   "townWide": false,
+  "neighbourhoods": [],
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "headline": "Glenanna Road closed to Dec. 21; gravel driveway serves health centre",
+  "dek": "Sewer work shuts the road from Kingston Road to the Health Services Centre entrance, with sidewalk closures and detours.",
+  "summary": "Pickering closed Glenanna Road from Kingston Road to the Health Services Centre entrance from Dec. 7 to Dec. 21 for sanitary and storm sewer work. A temporary driveway at the southern edge of the closed stretch serves the centre.",
+  "tldr": [
+    "Closed Dec. 7 to Dec. 21, 2026: Glenanna Road from Kingston Road to the Health Services Centre entrance, about 60 metres north of The Esplanade North.",
+    "Reach the Health Services Centre by the temporary driveway at the southern edge of the closed stretch.",
+    "Sidewalks stay closed on the east side (north limit of The Esplanade North to the centre and mall entrance) and the west side (Pickering Parkway to The Esplanade South)."
+  ],
+  "whyItMatters": "Drivers, pedestrians and health centre visitors must follow posted detours for two weeks.",
   "seoTitle": "Glenanna Road closed in Pickering to Dec. 21 for sewer work",
-  "seoDescription": "Glenanna Road in Pickering is closed from Kingston Road to the Health Services Centre entrance until Dec. 21, with sidewalk closures and a temporary gravel driveway.",
+  "seoDescription": "Glenanna Road is closed from Kingston Road to the Health Services Centre entrance until Dec. 21. Use the temporary driveway; sidewalks are closed.",
   "eventDate": "2026-12-21",
   "dateKind": "announcement",
   "keyDates": [
     {
       "date": "2026-12-07",
       "precision": "day",
-      "label": "Current Glenanna Road closure period begins",
+      "label": "Glenanna Road closure begins",
       "kind": "milestone"
     },
     {
       "date": "2026-12-21",
       "precision": "day",
-      "label": "Scheduled end of the Glenanna Road closure",
+      "label": "Scheduled end of closure",
       "kind": "milestone"
     }
   ],
   "body": [
     {
       "kind": "p",
-      "text": "The City of Pickering has shut part of Glenanna Road to traffic from Monday, Dec. 7, to Monday, Dec. 21, 2026. The city says the work is the installation of sanitary and storm sewers."
-    },
-    {
-      "kind": "section",
-      "heading": "What is closed",
-      "id": "what-is-closed"
-    },
-    {
-      "kind": "p",
-      "text": "According to the city's Dec. 5 notice, the road closure begins at Kingston Road and ends at the Health Services Centre entrance, which the notice places approximately 60 metres north of The Esplanade North intersection. The notice also keeps two sidewalks closed: the east side from the north limit of The Esplanade North to the Health Services Centre and mall entrance, and the west side from Pickering Parkway to The Esplanade South."
-    },
-    {
-      "kind": "p",
-      "text": "The city says vehicle and pedestrian detours are provided and that signs will be posted. The notice links to a map of the affected area, which this story does not describe."
+      "text": "Glenanna Road is closed from Kingston Road to the Health Services Centre entrance, about 60 metres north of The Esplanade North, from Monday, Dec. 7, to Monday, Dec. 21, 2026. The City of Pickering says crews are installing sanitary and storm sewers."
     },
     {
       "kind": "section",
@@ -60,34 +49,28 @@
     },
     {
       "kind": "p",
-      "text": "The notice says a temporary gravel driveway close to the southern end of the closure provides access, and refers readers to its map."
+      "text": "The city says a temporary driveway at the southern edge of the closed stretch provides access to the centre. Vehicle and pedestrian detours are in place and signs are posted. The city's notice links to a map of the closure and driveway (PDF, not opened for this story): https://www.pickering.ca/media/j2smushg/service-announcement-temporary-road-and-sidewalk-closure-glenanna-dec4.pdf. City notice: https://www.pickering.ca/news/posts/notice-of-temporary-road-and-sidewalk-closure-glenanna-road/"
     },
     {
       "kind": "section",
-      "heading": "Earlier phase",
-      "id": "earlier-phase"
+      "heading": "Sidewalks",
+      "id": "sidewalks"
     },
     {
-      "kind": "p",
-      "text": "A notice dated Dec. 3 covered the previous phase, a closure from Nov. 2 to Dec. 7 on the stretch between The Esplanade North and the centre's entrance. That notice describes the entrance as approximately 100 metres south of Kingston Road, a different reference point from the Dec. 5 notice. This story does not try to reconcile the two descriptions, so check the city's maps for the exact extent of the closure."
-    },
-    {
-      "kind": "section",
-      "heading": "Who to contact",
-      "id": "who-to-contact"
-    },
-    {
-      "kind": "p",
-      "text": "Questions can go to the city's development services inspector or the supervisor of development services in Engineering Services at 905-420-4660, ext. 2077 or ext. 2030. The city's service disruption line is 1-866-278-9993."
+      "kind": "list",
+      "items": [
+        "East side: closed from the north limit of The Esplanade North to the Health Services Centre and mall entrance.",
+        "West side: closed from Pickering Parkway to The Esplanade South."
+      ]
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "Questions",
+      "id": "questions"
     },
     {
       "kind": "p",
-      "text": "Source: City of Pickering notices dated Dec. 5, 2026 (https://www.pickering.ca/news/posts/notice-of-temporary-road-and-sidewalk-closure-glenanna-road/) and Dec. 3, 2026 (https://www.pickering.ca/news/posts/notice-of-extension-of-temporary-road-and-sidewalk-closure-glenanna-road/)."
+      "text": "Call Engineering Services, Development Services at 905-420-4660, ext. 2077 or ext. 2030, or the city's service disruption line at 1-866-278-9993. The city's main line is 905-683-7575."
     }
   ],
   "sources": [
@@ -100,12 +83,9 @@
     },
     {
       "publisher": "City of Pickering",
-      "title": "Notice of Extension of Temporary Road and Sidewalk Closure - Glenanna Road",
-      "url": "https://www.pickering.ca/news/posts/notice-of-extension-of-temporary-road-and-sidewalk-closure-glenanna-road/",
-      "retrieved": "2026-12-08",
-      "published": "2026-12-03"
+      "title": "Service announcement and map (PDF linked from the notice; not opened)",
+      "url": "https://www.pickering.ca/media/j2smushg/service-announcement-temporary-road-and-sidewalk-closure-glenanna-dec4.pdf",
+      "retrieved": "2026-12-08"
     }
-  ],
-  "author": "PickeringIQ Newsroom",
-  "publishedAt": "2026-12-08"
+  ]
 }

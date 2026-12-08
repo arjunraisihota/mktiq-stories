@@ -2,27 +2,26 @@
   "slug": "markham-public-library-3d-print-requests-pause-dec-16-to-jan-4-unionville-children-area-closed",
   "review": {
     "status": "approved",
-    "by": "MarkhamIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Markham library pauses 3D print requests Dec. 16 to Jan. 4; Unionville kids' area closed",
-  "dek": "Finished 3D prints should be picked up by Dec. 23, and the Unionville branch's children's area is closed during a refresh.",
-  "summary": "Markham Public Library's online 3D printing request form is unavailable from Dec. 16 to Jan. 4, and finished prints should be collected by Dec. 23. At Unionville Library, the children's area is closed until further notice.",
+  "headline": "Library pauses 3D print requests Dec. 16 to Jan. 4",
+  "dek": "Pick up finished prints by Dec. 23; separately, Unionville Library's children's area is closed until further notice.",
+  "summary": "Markham Public Library's online 3D printing request form is unavailable Dec. 16 to Jan. 4, and finished prints should be collected by Dec. 23. Unionville Library's children's area and its computers are closed during a refresh.",
   "tldr": [
-    "The 3D printing request form is unavailable Dec. 16 to Jan. 4; collect completed prints by Dec. 23.",
-    "Some Makerspace services may be limited during the period.",
-    "Unionville Library's children's area and its computers are closed until further notice; the children's collection can still be borrowed."
+    "3D Printing Request Form unavailable Dec. 16 to Jan. 4; some Makerspace services may be limited.",
+    "Collect completed prints by Dec. 23, before the holiday closure.",
+    "Unionville Library: children's area and its computers closed until further notice; the children's collection can still be borrowed."
   ],
-  "whyItMatters": "Anyone with a print waiting has a pickup deadline, and families using the Unionville children's area need to plan around the closure.",
+  "whyItMatters": "Anyone planning a holiday 3D print has to submit before the pause, and families who use Unionville's children's area will find it closed with construction noise and less study space.",
   "publishedAt": "2026-12-08",
   "author": "MarkhamIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Markham library 3D print pause Dec. 16 to Jan. 4; Unionville closure",
-  "seoDescription": "Markham Public Library pauses its 3D print request form Dec. 16 to Jan. 4. Unionville Library's children's area is closed until further notice.",
+  "seoTitle": "Markham library 3D print pause Dec. 16 to Jan. 4; Unionville children's area closed",
+  "seoDescription": "Markham Public Library's 3D print request form is paused Dec. 16 to Jan. 4; pick up prints by Dec. 23. Unionville's children's area is closed until further notice.",
   "eventDate": "2026-12-16",
-  "dateKind": "announcement",
   "keyDates": [
     {
       "date": "2026-12-16",
@@ -33,49 +32,27 @@
     {
       "date": "2026-12-23",
       "precision": "day",
-      "label": "Last day to pick up completed 3D prints before holiday closure",
+      "label": "Last day to pick up completed 3D prints before the holiday closure",
       "kind": "deadline"
     }
   ],
   "body": [
     {
       "kind": "p",
-      "text": "Markham Public Library has posted two service notices."
-    },
-    {
-      "kind": "section",
-      "heading": "3D printing over the holidays",
-      "id": "3d-printing-over-the-holidays"
-    },
-    {
-      "kind": "list",
-      "items": [
-        "The online 3D Printing Request Form is temporarily unavailable from Dec. 16 to Jan. 4.",
-        "Pick up completed prints by Dec. 23 so they are collected before the holiday closure.",
-        "Some Makerspace services may have limited availability in that period."
-      ]
+      "text": "Markham Public Library's online 3D Printing Request Form will be unavailable from Dec. 16 to Jan. 4, according to a library notice posted Nov. 26. Anyone with a completed print should pick it up by Dec. 23 to collect it before the holiday closure, and some Makerspace services may have limited availability in that period."
     },
     {
       "kind": "p",
-      "text": "The library posted this notice on Nov. 26."
+      "text": "The form page (https://markhampubliclibrary.ca/3d-printer-form/) says staff contact requesters within five business days to confirm settings and cost, print the file within one week and notify the requester when it is ready, at $3.00 plus HST per 10 grams of filament. It does not say whether a request sent just before Dec. 16 would be finished before the pause. Questions: 905-513-7977 (contact page: https://markhampubliclibrary.ca/contact-us/)."
     },
     {
       "kind": "section",
-      "heading": "Unionville Library children's area",
-      "id": "unionville-library-children-s-area"
+      "heading": "Unionville children's area",
+      "id": "unionville-children-s-area"
     },
     {
       "kind": "p",
-      "text": "The library is refreshing the children's area at Unionville Library. The area and its computers are closed until further notice, according to a notice posted Nov. 23. The children's collection remains available for browsing and borrowing, and the library warns of some construction noise and reduced study space."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Read the original from Markham Public Library (3D Printing Services During the Holiday Season) at https://markhampubliclibrary.ca/news/3d-printing-services-during-the-holiday-season/ and Markham Public Library (Children's Area Closure at Unionville Library) at https://markhampubliclibrary.ca/news/childrensareaclosureul/."
+      "text": "The children's area at Unionville Library is being refreshed. A notice posted Nov. 23 says the area and its computers are closed until further notice. The children's collection remains available for browsing and borrowing, and the library warns of some construction noise and reduced study space. No reopening date is given: https://markhampubliclibrary.ca/news/childrensareaclosureul/"
     }
   ],
   "sources": [
@@ -88,10 +65,17 @@
     },
     {
       "publisher": "Markham Public Library",
+      "title": "Get Your 3D Design Printed (request form)",
+      "url": "https://markhampubliclibrary.ca/3d-printer-form/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Markham Public Library",
       "title": "Children's Area Closure at Unionville Library",
       "url": "https://markhampubliclibrary.ca/news/childrensareaclosureul/",
       "retrieved": "2026-12-08",
       "published": "2026-11-23"
     }
-  ]
+  ],
+  "dateKind": "announcement"
 }

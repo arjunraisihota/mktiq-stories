@@ -2,27 +2,26 @@
   "slug": "st-catharines-rockwood-avenue-closed-carriage-road-to-woodrow-street-culvert-until-dec-24",
   "review": {
     "status": "approved",
-    "by": "StCatharinesIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Rockwood Avenue closed between Carriage Road and Woodrow Street until about Dec. 24",
-  "dek": "A culvert is being replaced; local access is kept for residents and businesses, but traffic cannot pass straight through.",
-  "summary": "The City of St. Catharines has closed Rockwood Avenue between Carriage Road and Woodrow Street for culvert replacement, with an expected end around Dec. 24, 2026. Street parking is reduced while crews work.",
+  "headline": "Rockwood Avenue closed for culvert work until about Dec. 24",
+  "dek": "The closure runs from Carriage Road to Woodrow Street; local access is kept, and the City says construction continues to June 2027, weather permitting.",
+  "summary": "The City of St. Catharines closed Rockwood Avenue between Carriage Road and Woodrow Street on Nov. 9 for culvert replacement, with the closure expected to end around Dec. 24. As of Dec. 8, the City's traffic notice and project page both still listed that date.",
   "tldr": [
-    "Rockwood Avenue is closed from Carriage Road to Woodrow Street until approximately Dec. 24, 2026.",
-    "Residents and businesses can still reach their properties from either end.",
-    "Street parking is reduced during construction."
+    "Closed Nov. 9 to about Dec. 24, 2026: Rockwood Avenue from Carriage Road to Woodrow Street.",
+    "Local access from each side is kept for residents and businesses, but traffic cannot pass through; the contractor is to post a detour, and street parking is reduced.",
+    "The project page says construction runs to June 2027 (weather dependent), so work may continue after the full closure ends."
   ],
-  "whyItMatters": "Drivers and pedestrians who use Rockwood Avenue as a through route need another way around until the work ends, and the end date is approximate.",
+  "whyItMatters": "Drivers, pedestrians and residents on and around Rockwood Avenue need to plan around a through closure now, and around construction that may last into next summer.",
   "publishedAt": "2026-12-08",
   "author": "StCatharinesIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Rockwood Avenue closure, St. Catharines, to Dec. 24",
-  "seoDescription": "Rockwood Avenue between Carriage Road and Woodrow Street is closed for culvert replacement until about Dec. 24, 2026.",
+  "seoTitle": "Rockwood Avenue closure, St. Catharines: culvert replacement to Dec. 24",
+  "seoDescription": "Rockwood Avenue between Carriage Road and Woodrow Street is closed Nov. 9 to about Dec. 24, 2026 for culvert replacement. Local access kept; project runs to June 2027.",
   "eventDate": "2026-12-24",
-  "dateKind": "announcement",
   "keyDates": [
     {
       "date": "2026-12-24",
@@ -34,44 +33,37 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of St. Catharines lists a closure of Rockwood Avenue between Carriage Road and Woodrow Street while a culvert is replaced. The traffic notice is dated Nov. 2 and was still posted on Dec. 8."
-    },
-    {
-      "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "text": "Rockwood Avenue is closed from Carriage Road to Woodrow Street while the City of St. Catharines replaces a culvert under the road. The City's project page puts the closure at Nov. 9 to approximately Dec. 24, 2026, and both its Nov. 2 traffic notice and the project page still showed that end date when read on Dec. 8. Neither shows a later update."
     },
     {
       "kind": "list",
       "items": [
-        "What: Rockwood Avenue closed for culvert replacement.",
-        "Where: from Carriage Road to Woodrow Street.",
-        "Until: approximately Dec. 24, 2026.",
-        "Access: the City says local access from Carriage Road and from Woodrow Street is kept for residents and businesses, but people on foot or in vehicles cannot get all the way through.",
-        "Parking: street parking is reduced during construction."
+        "Access: businesses and residents can still get in from Carriage Road and from Woodrow Street, but nobody can drive or walk straight through. Emergency services keep access to properties.",
+        "Detour: the project page says the contractor will post a detour; it does not describe the route, so follow the posted signs.",
+        "Parking: street parking is reduced during construction.",
+        "Longer timeline: the contract is with Rankin Construction Inc.; the project page expects work from November 2026 into June 2027, depending on weather, with final restoration due by June 2027.",
+        "Garbage and recycling: the City asks residents on curbside collection to put it out by 6:30 a.m. or the evening before collection day while work continues."
       ]
     },
     {
       "kind": "p",
-      "text": "The notice gives no detour route. It links to a project page that was not opened for this story, so check the City's traffic notices before travelling."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: City of St. Catharines, Rockwood Avenue Road Closure, https://www.stcatharines.ca/news/posts/rockwood-avenue-road-closure/"
+      "text": "Questions about the project can go to the City's design and construction engineer at 905-980-6580. Project page: https://www.stcatharines.ca/news-notices-and-updates/projects-and-studies/rockwood-avenue-culvert-replacement/ . Traffic notice: https://www.stcatharines.ca/news/posts/rockwood-avenue-road-closure/ . The City also links a construction map at https://www.stcatharines.ca/roads-parking-and-traffic/city-projects-construction-map/"
     }
   ],
   "sources": [
     {
       "publisher": "City of St. Catharines",
-      "title": "Rockwood Avenue Road Closure",
+      "title": "Rockwood Avenue Culvert Replacement (project page)",
+      "url": "https://www.stcatharines.ca/news-notices-and-updates/projects-and-studies/rockwood-avenue-culvert-replacement/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Rockwood Avenue Road Closure (traffic notice)",
       "url": "https://www.stcatharines.ca/news/posts/rockwood-avenue-road-closure/",
       "retrieved": "2026-12-08",
       "published": "2026-11-02"
     }
-  ]
+  ],
+  "dateKind": "announcement"
 }

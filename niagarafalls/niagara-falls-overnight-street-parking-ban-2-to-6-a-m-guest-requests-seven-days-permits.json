@@ -2,18 +2,18 @@
   "slug": "niagara-falls-overnight-street-parking-ban-2-to-6-a-m-guest-requests-seven-days-permits",
   "review": {
     "status": "approved",
-    "by": "NiagaraFallsIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Niagara Falls bans street parking 2 to 6 a.m.; seven guest nights a year are free",
-  "dek": "Residents can ask for up to seven days of street parking per licence plate each calendar year, with 12 hours' notice.",
-  "summary": "Niagara Falls prohibits on-street parking between 2 and 6 a.m. all year, with stricter winter enforcement, but offers a free seven-day request for guests and work, and a one-year permit for some homeowners.",
+  "headline": "Niagara Falls bans street parking 2 to 6 a.m.; guests get seven free nights",
+  "dek": "Residents can request up to seven overnight stays a year per licence plate, free, with 12 hours' notice.",
+  "summary": "Niagara Falls prohibits on-street parking from 2 to 6 a.m. all year, with stricter winter enforcement. Residents can request up to seven free overnight-parking days per calendar year per licence plate online, and some homeowners can apply for a one-year permit.",
   "tldr": [
-    "Under the by-law, no one may park on a City or Regional road between 2 and 6 a.m. unless a sign says otherwise, and winter enforcement is tighter.",
-    "A free request covers up to seven days per plate per calendar year, needs 12 hours' notice, and each covers 11 p.m. to 7 a.m.",
-    "Homeowners who cannot fit every vehicle on their property overnight can apply for a one-year permit."
+    "No on-street parking on City or Regional roads from 2 a.m. to 6 a.m., year-round unless signs say otherwise.",
+    "Request up to seven nights a year per plate, free, at least 12 hours ahead, through the online form on the City's overnight parking page: https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/",
+    "Homeowners who cannot park all vehicles off-street can apply for a one-year permit via the City's parking permits page."
   ],
-  "whyItMatters": "Anyone with overnight guests or driveway work can avoid a ticket by asking first; the City says the request costs nothing but cannot be used during snow clearing.",
+  "whyItMatters": "Winter enforcement is stricter, so guests, movers and contractors need an approved request or a ticket is possible.",
   "publishedAt": "2026-12-08",
   "author": "NiagaraFallsIQ Newsroom",
   "topic": "neighbourhoods",
@@ -24,13 +24,8 @@
   "newsDate": "2026-12-08",
   "body": [
     {
-      "kind": "section",
-      "heading": "The rule",
-      "id": "the-rule"
-    },
-    {
       "kind": "p",
-      "text": "Niagara Falls does not allow vehicles on City or Regional roads between 2 a.m. and 6 a.m. unless signs say otherwise. The City's Parking and Traffic By-law applies the rule all year, and the City says enforcement is stricter in winter."
+      "text": "Niagara Falls does not allow on-street overnight parking. Vehicles must be off City and Regional roads from 2 a.m. to 6 a.m. unless signs say otherwise, under the Parking and Traffic By-law, and the City says enforcement is stricter in winter."
     },
     {
       "kind": "section",
@@ -43,21 +38,21 @@
       "rows": [
         {
           "label": "Special request",
-          "value": "Up to seven days of street parking per calendar year, per licence plate. Free. At least 12 hours' notice through the online overnight parking privilege form. Each request covers 11 p.m. to 7 a.m. the next day"
+          "value": "Up to seven days per calendar year per licence plate. Free. At least 12 hours' notice. Each request covers 11 p.m. to 7 a.m. the next day. The online form is linked from the City's page: https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/"
         },
         {
           "label": "Uses listed by the City",
           "value": "Overnight guests, driveway or sidewalk repairs, roof repairs, special functions, moving"
         },
         {
-          "label": "Overnight parking permit",
-          "value": "One-year permit for homeowners who cannot park all their vehicles off the street at night; apply on the City's Parking Permits page. Separate from the special request"
+          "label": "One-year permit",
+          "value": "For homeowners who cannot park all their vehicles off the street at night. Apply at https://niagarafalls.ca/roads-parking-and-transportation/parking/parking-permits/ . The City's permits page points to its Schedule of Fees for the price. Permit holders still must move vehicles off the street for at least 72 hours after snowfall."
         }
       ]
     },
     {
       "kind": "p",
-      "text": "The City says it will turn down requests for commercial, derelict or unlicensed vehicles, or for trailers that cannot be moved, and that the privilege cannot be used during snow-clearing operations."
+      "text": "The City says it will not grant requests for commercial, derelict or unlicensed vehicles, or for trailers that cannot be moved, and the privilege cannot be used during snow-clearing operations."
     },
     {
       "kind": "section",
@@ -66,20 +61,11 @@
     },
     {
       "kind": "p",
-      "text": "During regular business hours, parking infractions can be reported through an online form, by phone at 905-356-7521 or by email at service@niagarafalls.ca. From 4 p.m. to 7:30 a.m., the City lists 905-356-1355 for after-hours calls. It says officers respond to complaints about any vehicle, not particular ones."
+      "text": "Report a parking infraction through the online form on the City's overnight parking page, by phone at 905-356-7521 or by email at service@niagarafalls.ca during business hours. From 4 p.m. to 7:30 a.m. the City lists 905-356-1355."
     },
     {
       "kind": "p",
-      "text": "The City's page is undated, so check it for changes before relying on the details."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: City of Niagara Falls, Overnight Parking, https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/"
+      "text": "The City's page carries no last-updated date. Details above were read on Dec. 8, 2026; confirm on the City's page before relying on them."
     }
   ],
   "sources": [
@@ -87,6 +73,12 @@
       "publisher": "City of Niagara Falls",
       "title": "Overnight Parking",
       "url": "https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Parking permits",
+      "url": "https://niagarafalls.ca/roads-parking-and-transportation/parking/parking-permits/",
       "retrieved": "2026-12-08"
     }
   ]

@@ -2,55 +2,44 @@
   "slug": "london-briarhill-avenue-apartment-fire-two-dead",
   "review": {
     "status": "approved",
-    "by": "LondonIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "author": "LondonIQ Newsroom",
   "publishedAt": "2026-12-08",
-  "neighbourhoods": [],
   "townWide": false,
-  "headline": "Two people die after apartment fire on Briarhill Avenue in London",
-  "dek": "London police and the fire marshal's office are investigating. No cause has been released.",
-  "summary": "Two people died in hospital after a Sunday-morning blaze at an apartment block in north London, in the 300 block of Briarhill Avenue, police say.",
-  "tldr": [
-    "Police say the fire was reported at about 4 a.m. on Sunday, Dec. 6, in London's north end.",
-    "Residents were evacuated, and two people with life-threatening injuries were taken from one unit.",
-    "Paramedics took both people to hospital, where police say they died. Firefighters put out the blaze."
-  ],
-  "whyItMatters": "Two deaths are under investigation. Police have not released the cause or the identities of those who died, and they are asking anyone with information to call.",
+  "neighbourhoods": [],
+  "author": "LondonIQ Newsroom",
   "topic": "neighbourhoods",
-  "seoTitle": "Two people die after apartment fire on Briarhill Avenue, London",
-  "seoDescription": "London police and the Office of the Fire Marshal are investigating a Dec. 6 apartment fire on Briarhill Avenue in which two people died.",
+  "headline": "Two die after Sunday apartment fire on Briarhill Avenue",
+  "dek": "Police and the Office of the Fire Marshal are investigating; no cause has been released.",
+  "summary": "London police say two people died in hospital after a fire at an apartment building in the 300 block of Briarhill Avenue about 4 a.m. Sunday, Dec. 6. No cause has been released.",
+  "tldr": [
+    "Fire reported about 4 a.m. Sunday, Dec. 6, at an apartment building in the 300 block of Briarhill Avenue.",
+    "Residents were evacuated; two people with life-threatening injuries were found in one unit and later died in hospital.",
+    "Major Crime Section and the Office of the Fire Marshal are investigating. Tips: 519-661-5670."
+  ],
+  "whyItMatters": "Two people died and the cause is not known. Anyone with information is asked to call London police at 519-661-5670.",
+  "seoTitle": "Two dead after Briarhill Avenue apartment fire in London",
+  "seoDescription": "London police say two people died after a fire in the 300 block of Briarhill Avenue on Dec. 6. Cause not released. Tips: 519-661-5670.",
   "eventDate": "2026-12-06",
   "body": [
     {
       "kind": "p",
-      "text": "London Police Service says two people have died following a fire at an apartment block on Briarhill Avenue, in the city's north end."
+      "text": "London Police Service says two people died after a fire at an apartment building in the 300 block of Briarhill Avenue, in the north end, about 4 a.m. on Sunday, Dec. 6."
     },
     {
       "kind": "list",
       "items": [
-        "Police say emergency crews were sent to the 300 block of Briarhill Avenue at about 4 a.m. on Sunday, Dec. 6, for a fire that was still burning.",
-        "Residents were evacuated. Two people with life-threatening injuries were taken from one of the units.",
-        "The London Fire Department put out the fire, and paramedics took both people to hospital, where police say they later died.",
-        "The police Major Crime Section is investigating together with the Office of the Fire Marshal. Police did not give a cause."
+        "Residents were evacuated and the London Fire Department put out the fire.",
+        "Two people with life-threatening injuries were found in one unit and later died in hospital, police say.",
+        "The LPS Major Crime Section is investigating with the Office of the Fire Marshal. The Dec. 7 release gives no cause."
       ]
     },
     {
       "kind": "p",
-      "text": "What police are asking: anyone with information about the fire is asked to call London police at (519) 661-5670."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: London Police Service, news release, December 7, 2026. https://www.londonpolice.ca/news/posts/fatal-fire-investigation-26-122221/"
+      "text": "Anyone with information is asked to call London police at 519-661-5670. Source: London Police Service news release, Dec. 7, 2026: https://www.londonpolice.ca/news/posts/fatal-fire-investigation-26-122221/"
     }
   ],
-  "whatsNext": "Anyone with information is asked to call London police at (519) 661-5670.",
   "sources": [
     {
       "publisher": "London Police Service",

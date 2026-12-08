@@ -2,18 +2,18 @@
   "slug": "kitchener-forest-heights-pool-closed-jan-4-to-24",
   "review": {
     "status": "approved",
-    "by": "KitchenerIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
   "headline": "Forest Heights pool closed Jan. 4 to 24 for maintenance",
-  "dek": "The City of Kitchener says regular services and programs resume Jan. 25, 2027.",
-  "summary": "The City of Kitchener says regular services and programs resume Jan. 25, 2027.",
+  "dek": "The City lists four other indoor pools and swim-time calendars; regular programs resume Jan. 25.",
+  "summary": "Kitchener's Forest Heights pool, 253 Fischer Hallman Road, is closed for preventative maintenance from Jan. 4 to Jan. 24, 2027. Regular services and programs resume Jan. 25.",
   "tldr": [
-    "Closed Jan. 4 to 24, 2027 for preventative maintenance.",
-    "Regular services and programs resume Jan. 25, 2027.",
-    "For program registration or assistance, call 519-741-2821."
+    "Forest Heights pool: closed Jan. 4 to 24, 2027; reopens Jan. 25.",
+    "Other City indoor pools: Breithaupt Centre, Cameron Heights, Cowan Recreation Centre and Grand River Recreation Complex (Lyle Hallman pool).",
+    "Swim times: https://www.kitchener.ca/pools-and-swimming/ ; program registration help: 519-741-2821."
   ],
-  "whyItMatters": "Anyone who uses Forest Heights pool should plan for the change before Jan. 4.",
+  "whyItMatters": "Regular swimmers and program registrants at Forest Heights need to plan around three weeks without the pool.",
   "publishedAt": "2026-12-08",
   "author": "KitchenerIQ Newsroom",
   "topic": "town-hall",
@@ -38,20 +38,20 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Kitchener says Forest Heights pool will be closed for preventative maintenance from Jan. 4 to Jan. 24, 2027. Regular services and programs will resume on Jan. 25."
-    },
-    {
-      "kind": "p",
-      "text": "Swim times for the pools that remain open are posted on the City's website. For program registration or assistance, call 519-741-2821."
+      "text": "The City of Kitchener says Forest Heights pool, at 253 Fischer Hallman Road, closes Jan. 4 for preventative maintenance and reopens with regular services and programs on Jan. 25, 2027."
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "Other pools",
+      "id": "other-pools"
     },
     {
       "kind": "p",
-      "text": "Read the original notice from the City of Kitchener at https://www.kitchener.ca/news/posts/forest-heights-pool-closure-notice/."
+      "text": "The City's pools page also lists indoor pools at the Breithaupt Centre (350 Margaret Avenue), Cameron Heights (301 Charles Street East), Cowan Recreation Centre (1664 Huron Road) and the Grand River Recreation Complex, Lyle Hallman pool (600 Heritage Drive). Pool details: https://www.kitchener.ca/pools-and-swimming/pools/ . Swim times are on the City's lane swimming, recreational swimming and AquaFit calendars, linked from https://www.kitchener.ca/pools-and-swimming/ . Check each calendar for the pool you plan to use."
+    },
+    {
+      "kind": "p",
+      "text": "For program registration or help, call 519-741-2821."
     }
   ],
   "sources": [
@@ -61,6 +61,18 @@
       "url": "https://www.kitchener.ca/news/posts/forest-heights-pool-closure-notice/",
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
+    },
+    {
+      "publisher": "City of Kitchener",
+      "title": "Pools",
+      "url": "https://www.kitchener.ca/pools-and-swimming/pools/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Kitchener",
+      "title": "Pools and swimming (swim-time calendars)",
+      "url": "https://www.kitchener.ca/pools-and-swimming/",
+      "retrieved": "2026-12-08"
     }
   ]
 }

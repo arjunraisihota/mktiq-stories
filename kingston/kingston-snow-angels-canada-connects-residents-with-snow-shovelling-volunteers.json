@@ -2,51 +2,41 @@
   "slug": "kingston-snow-angels-canada-connects-residents-with-snow-shovelling-volunteers",
   "review": {
     "status": "approved",
-    "by": "KingstonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Kingston partners with Snow Angels Canada to match shovellers with neighbours",
-  "dek": "Residents can sign up to get help clearing snow or to volunteer; the City cannot guarantee a match.",
-  "summary": "The City of Kingston has teamed up with Snow Angels Canada, a service that connects people who need snow clearing with local volunteers. The City notes the program is run independently and matches are not guaranteed.",
-  "tldr": [
-    "Residents can register on the Snow Angels Canada site to request snow-clearing help or to volunteer.",
-    "The program is managed independently, so the City cannot promise a volunteer will be found nearby.",
-    "The City has a Snow Angels page with more information."
-  ],
-  "whyItMatters": "Residents who struggle to shovel, and neighbours willing to help, have a ready way to connect before the next storm.",
   "publishedAt": "2026-12-08",
+  "townWide": true,
+  "neighbourhoods": [],
   "author": "KingstonIQ Newsroom",
   "topic": "neighbourhoods",
-  "neighbourhoods": [],
-  "townWide": true,
-  "seoTitle": "Kingston Snow Angels: get or give help with snow shovelling",
-  "seoDescription": "Kingston has partnered with Snow Angels Canada so residents can request snow-clearing help or volunteer to shovel for neighbours.",
-  "newsDate": "2026-11-04",
+  "headline": "Snow Angels connects Kingston residents with shovelling volunteers",
+  "dek": "Sign up online to request help or volunteer; the City cannot guarantee a match.",
+  "summary": "The City of Kingston partnered with Snow Angels Canada, which matches people needing snow clearing with volunteers. Sign-up is online through the button on the City's Snow Angels page.",
+  "tldr": [
+    "Register through the Register Online button on the City's Snow Angels page to request shovelling help for yourself or someone else, or to volunteer.",
+    "Snow Angels runs independently; the City says it cannot guarantee a nearby volunteer.",
+    "The City's explainer page is at https://www.cityofkingston.ca/activities-and-recreation/community-access-programs/snow-angels/."
+  ],
+  "whyItMatters": "Residents who struggle to shovel, and neighbours willing to help, have a ready way to connect before the next storm.",
+  "seoTitle": "Kingston Snow Angels: get or give snow shovelling help",
+  "seoDescription": "Kingston residents can register with Snow Angels Canada to get snow-shovelling help or volunteer. The City says matches are not guaranteed.",
   "body": [
     {
       "kind": "p",
-      "text": "The City of Kingston announced on Nov. 4 that it is working with Snow Angels Canada, which pairs residents needing help with shovelling or snow clearing with volunteers nearby."
+      "text": "The City of Kingston announced on Nov. 4 that it is working with Snow Angels Canada, a tool that matches people who need help shovelling with volunteers. Residents can register to request help for themselves or someone else, or to volunteer."
     },
     {
       "kind": "list",
       "items": [
-        "Need help: register on the Snow Angels website to ask for shovelling assistance.",
-        "Want to help: sign up as a volunteer and find neighbours who need a hand.",
-        "Limit: the program is run by Snow Angels Canada, not the City, so the City cannot promise that every person asking for help will find a nearby volunteer."
+        "How to sign up: use the Register Online button on the City's Snow Angels page, https://www.cityofkingston.ca/activities-and-recreation/community-access-programs/snow-angels/ . The City says sign-up is through the Snow Angels Canada website only.",
+        "Questions about the program: the City's page points to the Snow Angels FAQ.",
+        "City contact: 613-546-0000 or contactus@cityofkingston.ca"
       ]
     },
     {
       "kind": "p",
-      "text": "The City notes that Snow Angels Canada has been operating since 2015 and works with a number of other municipalities."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Read the original from City of Kingston (Snow problem: help a neighbour in need with snow clearing this winter) at https://www.cityofkingston.ca/news/posts/snow-problem-help-a-neighbour-in-need-with-snow-clearing-this-winter/."
+      "text": "The City says participation is a matter between participants and Snow Angels Canada, which began in 2015 and works with several municipalities. The City makes no guarantee that a resident asking for help will be matched."
     }
   ],
   "sources": [
@@ -56,6 +46,13 @@
       "url": "https://www.cityofkingston.ca/news/posts/snow-problem-help-a-neighbour-in-need-with-snow-clearing-this-winter/",
       "retrieved": "2026-12-08",
       "published": "2026-11-04"
+    },
+    {
+      "publisher": "City of Kingston",
+      "title": "Snow Angels",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/community-access-programs/snow-angels/",
+      "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "newsDate": "2026-11-04"
 }

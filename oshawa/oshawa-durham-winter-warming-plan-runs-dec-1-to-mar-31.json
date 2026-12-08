@@ -2,25 +2,25 @@
   "slug": "oshawa-durham-winter-warming-plan-runs-dec-1-to-mar-31",
   "review": {
     "status": "approved",
-    "by": "OshawaIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Durham Region's winter warming locations are open Dec. 1 to March 31",
-  "dek": "Shelters are adding mats and cots and using hotel space, and the Region's outreach team can help people get to a location.",
-  "summary": "Durham Region says its Winter Warming Plan has warming locations across the region from Dec. 1, 2026 to March 31, 2027, with transportation help for people who need it.",
+  "headline": "Oshawa has three winter warming sites open through March 31",
+  "dek": "Durham Region lists locations on Simcoe Street South with overnight hours; one site is limited to medically vulnerable clients of Mission United.",
+  "summary": "Durham Region's Winter Warming Plan runs Dec. 1, 2026 to March 31, 2027. In Oshawa, the Region lists three warming locations on Simcoe Street South: Backdoor Mission, the Cornerstone Out of the Cold Program and Do Unto Others.",
   "tldr": [
-    "The Winter Warming Plan runs from Dec. 1, 2026 to March 31, 2027.",
-    "Shelters make room with extra mats and cots, and use hotels when required.",
-    "The Durham Region Outreach Team can help people get to a warming location."
+    "Three Oshawa warming sites opened Dec. 1: 66, 121 and 454 Simcoe St. S.",
+    "Hours range from overnight (10 p.m. to 7 or 8 a.m.) to 2 p.m. to 8 a.m. at Do Unto Others.",
+    "For help finding shelter, call 311 extension 5510 or 905-668-4113 extension 5510."
   ],
-  "whyItMatters": "Anyone who needs a place to get out of the cold, or is helping someone who does, can find the full list at durham.ca/WinterWarming; locations and times can change.",
+  "whyItMatters": "People without housing, and those helping them, can find where to go when it is cold; the Region says locations and times may change.",
   "publishedAt": "2026-12-08",
   "author": "OshawaIQ Newsroom",
   "topic": "housing",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Durham Region winter warming locations, Dec. 1 to March 31",
-  "seoDescription": "Durham Region's Winter Warming Plan offers warming locations, added shelter capacity and transportation help from Dec. 1, 2026 to March 31, 2027.",
+  "seoTitle": "Oshawa winter warming centres: locations, hours, phone numbers",
+  "seoDescription": "Durham Region's winter warming plan lists three Oshawa sites on Simcoe Street South, open Dec. 1 to March 31, with hours and phone numbers.",
   "eventDate": "2027-03-31",
   "keyDates": [
     {
@@ -39,37 +39,71 @@
   "body": [
     {
       "kind": "p",
-      "text": "Durham Region announced on Nov. 30 that its Winter Warming Plan is in place for the coldest months. The Region warns that extreme cold can do serious harm, including frostbite and hypothermia, particularly to people without a home, and says nearly 2,000 people in the region have no place to call home."
+      "text": "Durham Region says its Winter Warming Plan runs from Dec. 1, 2026 to March 31, 2027, with warming locations across the region in partnership with local municipalities. The Region says nearly 2,000 Durham residents have no home of their own."
     },
     {
       "kind": "section",
-      "heading": "What the plan offers",
-      "id": "what-the-plan-offers"
+      "heading": "Warming locations in Oshawa",
+      "id": "warming-locations-in-oshawa"
     },
     {
       "kind": "list",
       "items": [
-        "When: Dec. 1, 2026 to March 31, 2027.",
-        "Where: warming locations throughout Durham Region; the full list is at durham.ca/WinterWarming.",
-        "Extra space: shelters add mats and cots, and draw on hotel rooms when required.",
-        "Getting there: the Durham Region Outreach Team provides transportation support to people who need it."
+        "Backdoor Mission, 66 Simcoe St. S.: 10 p.m. to 8 a.m., 15 beds, phone 905-261-6619. Open to adults 18 and older, all genders, who are medically vulnerable and clients of Mission United. Opened Dec. 1.",
+        "Cornerstone Out of the Cold Program, Cornerstone gym, 121 Simcoe St. S.: 10 p.m. to 7 a.m., 30 cots, phone 905-433-0254 extension 2280 or 2380. Adults 18 and older, all genders. Opened Dec. 1.",
+        "Do Unto Others, 454 Simcoe St. S.: 2 p.m. to 8 a.m., capacity listed as 50 or more, phone 905-213-9580. Adults 18 and older, all genders, pet-friendly. Opened Dec. 1."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how-it-works"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Winter warming locations run seven days a week from Dec. 1 through March 31, in partnership with local municipalities.",
+        "When the Region's health department issues an Extreme Cold Weather Alert (temperatures of -15 C or colder, or a wind chill of -20 or lower), Region-funded shelters add mats, cots and safe spaces, may use motels or hotels, and stay open all day.",
+        "Those who need a ride can ask the Durham Region Outreach Team for transportation support."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to call",
+      "id": "where-to-call"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "For the Regional Street Outreach Program, or to ask about shelter: 311 extension 5510, 905-668-4113 extension 5510, toll-free 1-800-372-1102 extension 5510, or homelesshelp@durham.ca.",
+        "Emergency shelters in Oshawa: Cornerstone, 133 Simcoe St. S., 905-433-0254 (40 beds, single men, men with children and couples with children, seniors with extraordinary medical needs)."
       ]
     },
     {
       "kind": "p",
-      "text": "The Region runs the plan as part of its role as service system manager for homelessness supports. The notice does not name individual locations or hours, and the Region asks people to check its page for updates because locations and times may change."
+      "text": "The Region asks people to check its page for updates because locations and times may change."
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "Sources",
+      "id": "sources"
     },
     {
       "kind": "p",
-      "text": "Read the original notice from the Region of Durham at https://www.durham.ca/news/posts/connecting-residents-to-warmth-safety-and-support-this-winter/."
+      "text": "Region of Durham, shelters and warming centres page: https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/"
+    },
+    {
+      "kind": "p",
+      "text": "Region of Durham news release, Nov. 30: https://www.durham.ca/news/posts/connecting-residents-to-warmth-safety-and-support-this-winter/"
     }
   ],
   "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Shelters, Warming Centres and Cooling Locations",
+      "url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+      "retrieved": "2026-12-08"
+    },
     {
       "publisher": "Region of Durham",
       "title": "Connecting residents to warmth, safety and support this winter",

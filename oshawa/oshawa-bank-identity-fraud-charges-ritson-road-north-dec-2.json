@@ -2,22 +2,22 @@
   "slug": "oshawa-bank-identity-fraud-charges-ritson-road-north-dec-2",
   "review": {
     "status": "approved",
-    "by": "OshawaIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
   "author": "OshawaIQ Newsroom",
   "publishedAt": "2026-12-08",
   "neighbourhoods": [],
   "townWide": false,
-  "headline": "Woman charged after alleged attempt to open Oshawa bank account with false ID",
-  "dek": "Durham police report fraud and identity-document charges after a Dec. 2 incident at a bank.",
-  "summary": "Durham Regional Police say a woman has been charged after she allegedly tried to open a bank account in Oshawa using fraudulent identification that was not in her name.",
+  "headline": "Woman charged after allegedly trying to open Oshawa bank account with false ID",
+  "dek": "Durham police say they believe there may be other victims and are asking for tips.",
+  "summary": "Durham Regional Police say a woman was arrested on Dec. 2 after she allegedly tried to open a bank account on Ritson Road North in Oshawa with identification that was not in her name. Charges are allegations.",
   "tldr": [
-    "Durham Regional Police say a woman has been charged after she allegedly tried to open a bank account in Oshawa using fraudulent identification that was not in her name.",
-    "Police say officers from East Division were called on Wednesday, Dec. 2, to a bank on Ritson Road North after staff reported a fraud.",
-    "She is charged with fraud under $5,000, possessing another person's identity document (four counts) and uttering a forged document (six counts)."
+    "Police say staff at a Ritson Road North bank called police on Wednesday, Dec. 2, and the woman was arrested without incident.",
+    "She is charged with fraud under $5,000, four counts of possessing another person's identity document and six counts of uttering a forged document. She has been released under an undertaking.",
+    "Police believe there may be other victims. Tips: Financial Crimes Unit, 1-888-579-1520 ext. 5279."
   ],
-  "whyItMatters": "Police describe the incident as reported in their release; any charges are allegations that have not been proven in court.",
+  "whyItMatters": "Police believe there may be other victims, and they are asking anyone with information to come forward.",
   "topic": "neighbourhoods",
   "seoTitle": "Woman charged after alleged attempt to open Oshawa bank account with false ID",
   "seoDescription": "Durham police report fraud and identity-document charges after a Dec. 2 incident at a bank.",
@@ -25,39 +25,31 @@
   "body": [
     {
       "kind": "p",
-      "text": "Durham Regional Police say a woman has been charged after she allegedly tried to open a bank account in Oshawa using fraudulent identification that was not in her name."
+      "text": "Durham Regional Police say a woman was arrested on Wednesday, Dec. 2, after she allegedly tried to open a bank account on Ritson Road North in Oshawa using identification that was not in her name. Police say bank staff called them and she was arrested without incident."
     },
     {
       "kind": "p",
-      "text": "Police say officers from East Division were called on Wednesday, Dec. 2, to a bank on Ritson Road North after staff reported a fraud. The woman was taken into custody without incident, police say."
-    },
-    {
-      "kind": "p",
-      "text": "She is charged with fraud under $5,000, possessing another person's identity document (four counts) and uttering a forged document (six counts). She was released on an undertaking."
-    },
-    {
-      "kind": "p",
-      "text": "Police say there may be other victims. Anyone with information can contact the Financial Crimes Unit at 1-888-579-1520 ext. 5279, or share information anonymously with DRPS Intelligence Services at 905-579-1520 ext. 5802 (Monday to Friday, 8 a.m. to 4 p.m.)."
-    },
-    {
-      "kind": "p",
-      "text": "Charges are allegations and have not been proven in court."
+      "text": "She is charged with fraud under $5,000, possessing another person's identity document (four counts) and uttering a forged document (six counts). Police say she has been released under an undertaking. Charges are allegations and have not been proven in court."
     },
     {
       "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "heading": "Tips",
+      "id": "tips"
     },
     {
       "kind": "p",
-      "text": "Source: Durham Regional Police Service, news listing, release of Dec 7, 2026. https://www.drps.ca/news/"
+      "text": "Police say there may be other victims. Anyone with information can contact the Financial Crimes Unit at 1-888-579-1520 ext. 5279. Anonymous information can go to DRPS Intelligence Services at 905-579-1520 ext. 5802, Monday to Friday, 8 a.m. to 4 p.m. (voicemail after hours), or info@drps.ca."
+    },
+    {
+      "kind": "p",
+      "text": "Source: Durham Regional Police Service, release dated Dec. 7, 2026: https://www.drps.ca/news/posts/female-arrested-after-attempted-identity-fraud-at-bank-in-oshawa/"
     }
   ],
   "sources": [
     {
       "publisher": "Durham Regional Police Service",
-      "title": "Durham Regional Police Service news",
-      "url": "https://www.drps.ca/news/",
+      "title": "Female Arrested After Attempted Identity Fraud at Bank in Oshawa",
+      "url": "https://www.drps.ca/news/posts/female-arrested-after-attempted-identity-fraud-at-bank-in-oshawa/",
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
     }

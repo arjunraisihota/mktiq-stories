@@ -2,18 +2,19 @@
   "slug": "mississauga-508900-ontario-wetland-funding-o-connor-fairwinds-mattamy-sports-park",
   "review": {
     "status": "approved",
-    "by": "MississaugaIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Mississauga to improve wetlands at three parks with $508,900 from Ontario",
-  "dek": "Most of this year's work at O'Connor Park is done; Fairwinds and Mattamy Sports parks are next.",
-  "summary": "The City of Mississauga says $508,900 from Ontario's Wetland Conservation Partners Program is paying for wetland work at O'Connor Park, Fairwinds Park and Mattamy Sports Park.",
+  "headline": "Mississauga gets $508,900 from Ontario for wetlands at three parks",
+  "dek": "O'Connor Park work is mostly done; Fairwinds and Mattamy Sports parks follow, with no start date given.",
+  "summary": "The City of Mississauga says $508,900 from Ontario's Wetlands Conservation Partner Program is funding wetland work at O'Connor Park, Fairwinds Park and Mattamy Sports Park. Most O'Connor work is complete; the City's Dec. 7 release says the other two parks are 'scheduled to begin this fall' and gives no dates.",
   "tldr": [
-    "The money comes from the provincial Wetland Conservation Partners Program, announced by the City on Dec. 7.",
-    "Planned O'Connor Park work is mostly finished, including about 5,000 native wetland plants.",
-    "Fairwinds and Mattamy Sports parks are slated for work starting this fall, with more than 6,600 trees and shrubs and about 2,400 wetland plants."
+    "Funding: $508,900 from the Government of Ontario.",
+    "O'Connor Park, 3570 Bala Dr.: most planned work done.",
+    "Fairwinds Park, 5047 Fairwind Dr., and Mattamy Sports Park, 5320 Ninth Line: work scheduled, no dates given.",
+    "The release mentions no trail closures."
   ],
-  "whyItMatters": "The projects are meant to hold more water after heavy rain and to add habitat; the City's release gives no closure dates or trail detours for the park work.",
+  "whyItMatters": "The work aims to cut flood risk and improve water quality and habitat, but the City has not told residents when the next two sites will be disturbed.",
   "publishedAt": "2026-12-08",
   "author": "MississaugaIQ Newsroom",
   "topic": "neighbourhoods",
@@ -24,53 +25,43 @@
   "newsDate": "2026-12-07",
   "body": [
     {
-      "kind": "section",
-      "heading": "What is being funded",
-      "id": "what-is-being-funded"
-    },
-    {
       "kind": "p",
-      "text": "In a Dec. 7 release, the City of Mississauga said Ontario's Wetland Conservation Partners Program is providing $508,900 for wetland projects at three city parks. The City expects better water quality, lower flood risk and healthier wildlife habitat, including for species at risk."
+      "text": "Mississauga is putting $508,900 from Ontario's Wetlands Conservation Partner Program into wetland improvements at three parks to improve water quality, reduce flood risk and create healthier habitat, including for species at risk, the City said in a Dec. 7 release."
     },
     {
       "kind": "facts",
       "caption": "Park by park",
       "rows": [
         {
-          "label": "O'Connor Park",
-          "value": "Most of this year's planned work is complete: invasive plants removed, more open water, better turtle nesting habitat, about 5,000 native wetland plants from 20-plus species, and goats grazing meadow areas"
+          "label": "O'Connor Park, 3570 Bala Dr.",
+          "value": "Most planned work is complete this year: invasive plants removed, more open water, better turtle nesting habitat, about 5,000 native wetland plants from more than 20 species, and goat grazing in meadow areas. Builds on program-funded work in 2024."
         },
         {
-          "label": "Fairwinds Park",
-          "value": "Work scheduled to begin this fall to enlarge shallow wetlands so they can temporarily store more water after heavy rain and flooding"
+          "label": "Fairwinds Park, 5047 Fairwind Dr.",
+          "value": "Expands existing shallow wetlands so they can temporarily store water after heavy rain. The release says work is scheduled to begin 'this fall'."
         },
         {
-          "label": "Mattamy Sports Park",
-          "value": "Small spring-fed wet areas planned as breeding habitat for frogs, salamanders and other wildlife"
+          "label": "Mattamy Sports Park, 5320 Ninth Line (at Churchill Meadows Community Centre)",
+          "value": "Small wet areas that hold water in spring and give breeding habitat for frogs, salamanders and other wildlife."
         }
       ]
     },
     {
       "kind": "p",
-      "text": "Across Fairwinds and Mattamy Sports parks, the City plans to add more than 6,600 native trees and shrubs and roughly 2,400 wetland plants."
+      "text": "Fairwinds and Mattamy Sports parks together are to receive more than 6,600 native trees and shrubs and about 2,400 wetland plants."
     },
     {
       "kind": "section",
-      "heading": "Why the City is doing it",
-      "id": "why-the-city-is-doing-it"
+      "heading": "Timing and access",
+      "id": "timing-and-access"
     },
     {
       "kind": "p",
-      "text": "The release describes wetlands as natural sponges that soak up and filter water. It says less than one per cent of Mississauga is still wetland habitat. It also notes earlier program-funded restoration at O'Connor Park in 2024."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "text": "The release, dated Dec. 7, still says work at Fairwinds and Mattamy Sports parks is scheduled to begin 'this fall' and gives no start or finish dates, so whether it has started is not confirmed. It does not mention trail closures, and the text of the City's three park pages, read Dec. 8, shows no closure notices. Media inquiries go to media@mississauga.ca or 905-615-3200, ext. 5232."
     },
     {
       "kind": "p",
-      "text": "Source: City of Mississauga, Mississauga receives $508,900 to restore and enhance wetlands at three parks, https://www.mississauga.ca/city-of-mississauga-news/news/mississauga-receives-508900-to-restore-and-enhance-wetlands-at-three-parks/"
+      "text": "The City says less than one per cent of Mississauga remains wetland habitat."
     }
   ],
   "sources": [
@@ -80,6 +71,24 @@
       "url": "https://www.mississauga.ca/city-of-mississauga-news/news/mississauga-receives-508900-to-restore-and-enhance-wetlands-at-three-parks/",
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "O'Connor Park",
+      "url": "https://www.mississauga.ca/events-and-attractions/parks/oconnor-park/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Fairwinds Park",
+      "url": "https://www.mississauga.ca/events-and-attractions/parks/fairwinds-park-2/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Mattamy Sports Park",
+      "url": "https://www.mississauga.ca/events-and-attractions/parks/mattamy-sports-park/",
+      "retrieved": "2026-12-08"
     }
   ]
 }
