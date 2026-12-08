@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T16:17:16.103Z",
+ "version": "2026-12-08T17:54:06.020Z",
  "stories": [
   {
    "slug": "brantford-2027-city-calendar-mailed-households-pickup-city-hall",
@@ -40,6 +40,11 @@
    "slug": "brantford-paramedic-services-draft-2027-budget-estimates-committee-december-9-2026",
    "v": "43822318a8",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "brantford-princess-anne-park-splash-pad-design-survey-open-until-jan-3",
+   "v": "b64463fbc4",
+   "d": "2026-12-08"
   }
  ],
  "removed": []
