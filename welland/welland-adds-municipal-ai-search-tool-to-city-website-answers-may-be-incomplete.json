@@ -1,0 +1,89 @@
+{
+  "slug": "welland-adds-municipal-ai-search-tool-to-city-website-answers-may-be-incomplete",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Welland adds municiPal AI, a plain-language search tool, to its website",
+  "dek": "The City says the tool replies using only its own web pages, and that answers may be incomplete or wrong.",
+  "summary": "Welland said on Dec. 8 that its website now carries municiPal AI, a search tool that takes everyday questions and replies from the City's own pages, with links to related information. The City warns that replies are not guaranteed to be complete or accurate.",
+  "tldr": [
+    "municiPal AI is on the website's main page and in the search bar in the top menu.",
+    "Replies are drawn from the City's own web content, with links to further resources.",
+    "The City says answers may be incomplete or inaccurate and suggests checking the linked pages or contacting staff."
+  ],
+  "whyItMatters": "Residents hunting for permit, by-law or recreation details can now ask in plain words, but anything important should be checked against the linked City page or with staff.",
+  "publishedAt": "2026-12-08",
+  "author": "WellandIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Welland launches municiPal AI search on its city website",
+  "seoDescription": "Welland's website now has an AI search tool that answers questions from City pages. The City says replies may be incomplete or inaccurate.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Welland has added an artificial-intelligence search tool called municiPal AI to its website. The City announced it on Dec. 8, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "At a glance",
+      "id": "at-a-glance"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "What: a search tool that takes questions typed in everyday language and gives a plain-language reply with links to more City resources.",
+        "Where: the main page of welland.ca and the search bar in the top menu.",
+        "Topics the City names: building permits, recreation programs, by-laws and City services.",
+        "Source of answers: content on the City's own website, which the City contrasts with general-purpose AI tools."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why the City did it",
+      "id": "why-the-city-did-it"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the tool also shows what kinds of questions residents ask, which helps staff spot missing information, improve web pages and respond to what the community wants to know."
+    },
+    {
+      "kind": "section",
+      "heading": "A caution from the City",
+      "id": "a-caution-from-the-city"
+    },
+    {
+      "kind": "p",
+      "text": "The City says, as it would of any AI tool, that a reply can be incomplete or wrong. Residents who need clarity are asked to follow the linked City pages or get in touch with staff. The City's general line is 905-735-1700 and its email is info@welland.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "What officials said",
+      "id": "what-officials-said"
+    },
+    {
+      "kind": "p",
+      "text": "Mayor Pat Chiocchio said the tool is meant to spare people from needing to understand how municipal government works before they can find an answer. Marc MacDonald, the City's chief communications and engagement officer, said it offers residents one more route to information and helps the City keep refining its digital services."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: City of Welland news release, Dec. 8, 2026, https://www.welland.ca/news/posts/city-of-welland-introduces-ai-powered-website-search-to-improve-access-to-municipal-information/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "City of Welland introduces AI-powered website search to improve access to municipal information",
+      "url": "https://www.welland.ca/news/posts/city-of-welland-introduces-ai-powered-website-search-to-improve-access-to-municipal-information/",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "welland-winter-parking-no-parked-cars-in-plows-way-65-fine-sidewalks-cleared-within-24-hours",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Welland fines $65 for parking in plows' way and wants sidewalks cleared within 24 hours",
+  "dek": "The City's winter page covers plowing standards, sidewalk duties and an exemption permit for homes with no driveway.",
+  "summary": "Welland's snow-clearing page says a vehicle left on the road in the way of plows can be ticketed $65, and that owners must clear the sidewalk along their property within 24 hours of a substantial snowfall.",
+  "tldr": [
+    "A vehicle left on the road that interferes with snow clearing can be ticketed; the fine is $65.",
+    "Owners must clear sidewalks beside their property within 24 hours after a substantial snowfall.",
+    "Residents with no driveway can apply for an exemption permit, at $50 a year once approved."
+  ],
+  "whyItMatters": "A car parked at the wrong moment can bring a ticket and leave a street unplowed, and the page says local streets can stay snow-covered for a while during a storm.",
+  "publishedAt": "2026-12-08",
+  "author": "WellandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Welland snow clearing and winter parking: $65 fine, sidewalk rules",
+  "seoDescription": "What Welland says about plowing timelines, parking during snow clearing, the $65 fine, sidewalk duties and the $50 exemption permit.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Welland's winter page explains how roads and sidewalks are cleared and what residents are expected to do. It says the City follows the province's Minimum Maintenance Standards."
+    },
+    {
+      "kind": "section",
+      "heading": "At a glance",
+      "id": "at-a-glance"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Parking: a vehicle left on a road in a way that interferes with snow clearing is not permitted and may be ticketed. The fine is $65.",
+        "When the rule applies: By-law 89-2000 is in effect only while clearing is under way. Once a road has been adequately cleared, normal parking resumes unless signs say otherwise.",
+        "Sidewalks: under By-law 2008-185, owners must clear snow and ice from the sidewalk along their property within 24 hours of a substantial snowfall.",
+        "No driveway: residents can apply for a snow clearance exemption permit, with a $50 yearly fee due on approval."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How plowing is prioritized",
+      "id": "how-plowing-is-prioritized"
+    },
+    {
+      "kind": "p",
+      "text": "Arterial roads come first, then collectors, then local residential streets. For local roads the standards allow up to 10 centimetres of accumulation before plowing is required and up to 24 hours to finish once conditions allow. The City says response times may stretch during a major storm."
+    },
+    {
+      "kind": "section",
+      "heading": "What the City has on hand",
+      "id": "what-the-city-has-on-hand"
+    },
+    {
+      "kind": "p",
+      "text": "Each winter the City clears about 315 kilometres of road and runs six sidewalk routes covering roughly 78 kilometres, aimed at key corridors and priority areas. Equipment includes 10 plow trucks, six sidewalk units, a grader, 10 City-owned loaders and three rented loaders."
+    },
+    {
+      "kind": "section",
+      "heading": "Tips from the City",
+      "id": "tips-from-the-city"
+    },
+    {
+      "kind": "p",
+      "text": "The City suggests piling driveway snow on the right-hand side when facing the street, which it says reduces how much a plow pushes back, and clearing sidewalks promptly after a snowfall."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: City of Welland, Snow clearing and winter parking, https://www.welland.ca/for-wellanders/roads/snow-clearing-and-winter-parking/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "Snow clearing and winter parking",
+      "url": "https://www.welland.ca/for-wellanders/roads/snow-clearing-and-winter-parking/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}

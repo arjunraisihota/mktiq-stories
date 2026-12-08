@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T15:37:44.042Z",
+ "version": "2026-12-08T18:07:22.008Z",
  "stories": [
   {
    "slug": "welland-1-griffith-street-12-storey-144-unit-proposal-planning-applications",
@@ -22,6 +22,11 @@
    "d": "2026-09-09"
   },
   {
+   "slug": "welland-adds-municipal-ai-search-tool-to-city-website-answers-may-be-incomplete",
+   "v": "f162c28e1c",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "welland-and-niagara-centre-ymca-host-free-new-years-eve-party-dec-31",
    "v": "e1b95d7f76",
    "d": "2026-12-07"
@@ -35,6 +40,11 @@
    "slug": "welland-building-faster-fund-1-67-million-528-homes-started-2025",
    "v": "b90789df31",
    "d": "2026-06-18"
+  },
+  {
+   "slug": "welland-city-hall-closed-from-2-p-m-dec-24-to-jan-3-property-tax-and-water-bills-due-dec-31",
+   "v": "ca5a36d591",
+   "d": "2026-12-08"
   },
   {
    "slug": "welland-committee-of-adjustment-dec-16-hearing-broadway-gaiser-walts-clare",
@@ -80,6 +90,11 @@
    "slug": "welland-winter-lights-display-tour-dec-3-17-people-choice-vote",
    "v": "49c28b0341",
    "d": "2026-11-16"
+  },
+  {
+   "slug": "welland-winter-parking-no-parked-cars-in-plows-way-65-fine-sidewalks-cleared-within-24-hours",
+   "v": "94963555e9",
+   "d": "2026-12-08"
   }
  ],
  "removed": []
