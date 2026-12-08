@@ -1,0 +1,66 @@
+{
+  "slug": "kitchener-forest-heights-pool-closed-jan-4-to-24",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (owner editorial approval 2026-12-08; source gate and independent fact-check completed; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Forest Heights pool closed Jan. 4 to 24 for maintenance",
+  "dek": "The City of Kitchener says regular services and programs resume Jan. 25, 2027.",
+  "summary": "The City of Kitchener says regular services and programs resume Jan. 25, 2027.",
+  "tldr": [
+    "Closed Jan. 4 to 24, 2027 for preventative maintenance.",
+    "Regular services and programs resume Jan. 25, 2027.",
+    "For program registration or assistance, call 519-741-2821."
+  ],
+  "whyItMatters": "Anyone who uses Forest Heights pool should plan for the change before Jan. 4.",
+  "publishedAt": "2026-12-08",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Forest Heights pool closed Jan. 4 to 24 for maintenance",
+  "seoDescription": "The City of Kitchener says regular services and programs resume Jan. 25, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Pool closes for preventative maintenance",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-25",
+      "precision": "day",
+      "label": "Regular services and programs resume",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Kitchener says Forest Heights pool will be closed for preventative maintenance from Jan. 4 to Jan. 24, 2027. Regular services and programs will resume on Jan. 25."
+    },
+    {
+      "kind": "p",
+      "text": "Swim times for the pools that remain open are posted on the City's website. For program registration or assistance, call 519-741-2821."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the City of Kitchener at https://www.kitchener.ca/news/posts/forest-heights-pool-closure-notice/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Forest Heights pool closure notice",
+      "url": "https://www.kitchener.ca/news/posts/forest-heights-pool-closure-notice/",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-07"
+    }
+  ]
+}

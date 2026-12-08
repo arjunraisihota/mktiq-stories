@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T05:09:13.076Z",
+ "version": "2026-12-08T05:12:21.421Z",
  "stories": [
   {
    "slug": "kitchener-878-frederick-street-kw-habilitation-18-supportive-affordable-homes-open",
@@ -57,6 +57,11 @@
    "d": "2026-07-21"
   },
   {
+   "slug": "kitchener-forest-heights-pool-closed-jan-4-to-24",
+   "v": "a5568146a8",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "kitchener-kitchener-opens-registration-for-winter-programs-on-dec-8-at-8-30-a-m",
    "v": "9b5246a098",
    "d": "2026-12-08"
@@ -75,6 +80,11 @@
    "slug": "kitchener-mill-courtland-community-centre-reopens-5-32-million-expansion",
    "v": "99ead78a01",
    "d": "2026-10-01"
+  },
+  {
+   "slug": "kitchener-pedestrian-collision-ottawa-street-north-river-road-east-dec-5",
+   "v": "15ad3bd60b",
+   "d": "2026-12-05"
   },
   {
    "slug": "kitchener-plan-to-support-local-and-protect-jobs-tariff-trade-task-force",
