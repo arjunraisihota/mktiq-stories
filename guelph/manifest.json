@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T15:37:44.040Z",
+ "version": "2026-12-08T18:09:00.018Z",
  "stories": [
   {
    "slug": "guelph-council-december-15-2026-100-norfolk-street-library-sale-consent-court-services-prosecutions",
@@ -10,6 +10,11 @@
    "slug": "guelph-council-december-15-2026-paramedic-budget-adjustment-3-9-million-erin-station-lease-q3-report",
    "v": "677ea40b79",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "guelph-emergency-response-network-request-for-interest-submissions-close-jan-22-2027",
+   "v": "1674dbd846",
+   "d": "2026-12-08"
   },
   {
    "slug": "guelph-general-hospital-kohli-welcome-centre-lobby-construction-entrance-hours-january-2027",
@@ -67,6 +72,11 @@
    "d": "2026-10-29"
   },
   {
+   "slug": "guelph-tales-from-the-hill-storytelling-night-civic-museum-dec-10-7-p-m",
+   "v": "9b899d36cc",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "guelph-transit-digital-signage-central-station-stone-road-mall",
    "v": "97f2148e40",
    "d": "2026-12-07"
@@ -105,6 +115,11 @@
    "slug": "guelph-woodlawn-road-west-nicklin-road-signal-protected-bike-crossing-construction-january-2027",
    "v": "a34697cb4d",
    "d": "2026-11-05"
+  },
+  {
+   "slug": "guelph-wyndham-street-reopens-by-dec-18-temporary-winter-road-angled-parking-macdonell-lot-two-hours-free",
+   "v": "cd1a5ab372",
+   "d": "2026-12-08"
   }
  ],
  "removed": []

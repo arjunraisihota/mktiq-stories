@@ -1,0 +1,103 @@
+{
+  "slug": "hamilton-hsr-winter-schedules-start-dec-27-routes-2-52-23-24-25-26-44-route-56-pauses-until-april-25",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "HSR winter changes start Dec. 27; Route 56 pauses until April 25",
+  "dek": "New times on Routes 2, 52, 23, 24, 25, 26 and 44, plus relocated stops on Cannon Street and Upper Gage Avenue.",
+  "summary": "Hamilton Street Railway will change service and schedules on some routes starting Sunday, Dec. 27, 2026. Route 56 Centennial has no service this winter and its seasonal run returns on April 25, 2027.",
+  "tldr": [
+    "Changes begin Sunday, Dec. 27, 2026 on Routes 2, 52, 23, 24, 25, 26 and 44.",
+    "Stops on Route 3 Cannon (at Rosslyn) and Route 23 Upper Gage (at Thorley) are relocated.",
+    "Route 56 Centennial has no winter service; seasonal service returns April 25, 2027."
+  ],
+  "whyItMatters": "Riders on the affected routes should check departure times before Dec. 27, because several timetables shift.",
+  "publishedAt": "2026-12-08",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HSR winter schedule changes start Dec. 27: routes, stops, Route 56",
+  "seoDescription": "HSR changes times on seven routes from Dec. 27, moves two stops and pauses Route 56 Centennial until April 25, 2027.",
+  "eventDate": "2026-12-27",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-27",
+      "precision": "day",
+      "label": "HSR winter timetables and route changes begin",
+      "kind": "event"
+    },
+    {
+      "date": "2027-04-25",
+      "precision": "day",
+      "label": "Route 56 Centennial seasonal service returns",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's winter bus news says HSR service and schedules change on some routes beginning Sunday, Dec. 27, 2026. Riders can check times at hamilton.ca/HSRschedules or in a trip planning app."
+    },
+    {
+      "kind": "section",
+      "heading": "Schedule changes",
+      "id": "schedule-changes"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 2 Barton: Saturday schedules change to help buses stay on time. On Sundays, two new early-morning trips run from Barton at Bell Manor to Hamilton GO Centre.",
+        "Route 52 Dundas Local: early weekday schedules change to ease connections with Route 5 Delaware.",
+        "Routes 23 Upper Gage, 24 Upper Sherman, 25 Upper Wentworth, 26 Upper Wellington and 44 Rymal: weekday schedules change to improve on-time performance."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Stop changes",
+      "id": "stop-changes"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 3 Cannon: the stop at Cannon and Rosslyn moves to the far side, across from Rosslyn Avenue North.",
+        "Route 23 Upper Gage: the Upper Gage and Thorley stop shifts to the opposite corner, facing Thorley Drive.",
+        "Renamed stops: Route 33 Chedmac at Southridge (previously Chedmac opposite Southridge), Route 43 Stone Church opposite Pineridge (previously Stone Church at Pineridge) and Route 55 at 703 Highway 8 (previously Highway 8 at Alectra)."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The notice's stop-change section refers to a start on Dec. 28, a day after the Dec. 27 date used for the schedule changes, so riders should check the City's schedule page for the stop timing."
+    },
+    {
+      "kind": "section",
+      "heading": "Route 56 Centennial",
+      "id": "route-56-centennial"
+    },
+    {
+      "kind": "p",
+      "text": "There is no service on Route 56 during the winter. The City says seasonal service returns on April 25, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Hamilton (Bus News Winter 2026/27) at https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-winter-202627."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Bus News Winter 2026/27",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-winter-202627",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-02"
+    }
+  ]
+}

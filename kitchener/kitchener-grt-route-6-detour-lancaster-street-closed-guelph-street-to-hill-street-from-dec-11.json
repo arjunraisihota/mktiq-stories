@@ -1,0 +1,74 @@
+{
+  "slug": "kitchener-grt-route-6-detour-lancaster-street-closed-guelph-street-to-hill-street-from-dec-11",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "GRT Route 6 detours around a Lancaster Street closure in Kitchener from Dec. 11",
+  "dek": "Lancaster Street is closed between Guelph and Hill streets for about a week, and four Route 6 stops move.",
+  "summary": "Grand River Transit says Route 6 will detour from Friday, Dec. 11, 2026 for approximately one week while Lancaster Street is closed between Guelph Street and Hill Street, with temporary stops replacing four closed ones.",
+  "tldr": [
+    "Lancaster Street is closed from Guelph Street to Hill Street from Friday, Dec. 11, for approximately one week.",
+    "Two stops are closed in each direction on Route 6.",
+    "GRT lists a temporary stop to replace each closed stop."
+  ],
+  "whyItMatters": "Riders using Route 6 near Lancaster, Hill and Guelph need to find the temporary stops all week.",
+  "publishedAt": "2026-12-08",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "GRT Route 6 detour: Lancaster Street closed from Dec. 11",
+  "seoDescription": "Grand River Transit's Route 6 detours from Dec. 11 for about a week due to a Lancaster Street closure between Guelph and Hill streets in Kitchener.",
+  "eventDate": "2026-12-11",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "Route 6 detour starts; closure lasts about one week",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Grand River Transit posted a detour notice on Dec. 8 for Route 6. The closure affects Lancaster Street in Kitchener between Guelph Street and Hill Street. It starts Friday, Dec. 11, 2026 and is expected to last approximately one week."
+    },
+    {
+      "kind": "section",
+      "heading": "Stops that move",
+      "id": "stops-that-move"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 6 outbound, to Conestoga Station: Lancaster / Hill (stop 2418) gives way to a temporary stop called Hillview FS Lancaster, and Lancaster / Guelph (2419) to one at 783 Guelph Street.",
+        "Route 6 inbound, to Fairway Station: Lancaster / Guelph (2444) is replaced by a temporary stop at the Guelph Street Park multi-use trail entrance, and Lancaster / Hill (2445) by Hillview NS Lancaster."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The notice includes a detour map but does not give a reason for the closure."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Grand River Transit (Detour: Lancaster St from Guelph St to Hill St - Kitchener - Closed) at https://www.grt.ca/alerts-and-detours/posts/detour-lancaster-st-from-guelph-st-to-hill-st-kitchener-closed/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Grand River Transit",
+      "title": "Detour: Lancaster St from Guelph St to Hill St - Kitchener - Closed",
+      "url": "https://www.grt.ca/alerts-and-detours/posts/detour-lancaster-st-from-guelph-st-to-hill-st-kitchener-closed/",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-08"
+    }
+  ]
+}

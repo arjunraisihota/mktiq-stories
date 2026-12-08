@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T15:37:44.041Z",
+ "version": "2026-12-08T18:09:00.023Z",
  "stories": [
   {
    "slug": "fanshawe-college-opens-wsib-centre-excellence-immersive-technologies-simulation-workplace-safety",
@@ -25,6 +25,11 @@
    "slug": "london-briarhill-avenue-apartment-fire-two-dead",
    "v": "3137fab775",
    "d": "2026-12-06"
+  },
+  {
+   "slug": "london-hydro-warns-job-seekers-about-fake-london-hydro-job-postings",
+   "v": "2d899150b2",
+   "d": "2026-12-03"
   },
   {
    "slug": "london-liquor-licence-applications-swiss-chalet-wellington-road-bag-lady-pall-mall-crooked-leg-bradley-avenue",
@@ -57,9 +62,19 @@
    "d": "2026-11-26"
   },
   {
+   "slug": "london-transit-draft-2027-service-plan-proposes-route-7-15-24-25-37-changes",
+   "v": "45f212043e",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "london-transit-seeks-members-accessible-public-transit-service-advisory-committee",
    "v": "fd1fd033c6",
    "d": "2026-11-12"
+  },
+  {
+   "slug": "london-tvdsb-kindergarten-registration-open-for-2027-28-school-year",
+   "v": "bab341de1b",
+   "d": "2026-12-08"
   },
   {
    "slug": "western-university-buys-queens-avenue-carling-street-downtown-london-property",

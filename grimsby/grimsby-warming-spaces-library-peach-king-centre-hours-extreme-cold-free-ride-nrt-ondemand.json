@@ -1,0 +1,87 @@
+{
+  "slug": "grimsby-warming-spaces-library-peach-king-centre-hours-extreme-cold-free-ride-nrt-ondemand",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Grimsby's library and Peach King Centre open to anyone escaping extreme cold",
+  "dek": "The Town lists both buildings as warming spaces during regular hours; free rides to Niagara warming centres run during cold advisories.",
+  "summary": "Grimsby says anyone seeking shelter from extreme cold can use the Grimsby Public Library or the Major Refrigeration Peach King Centre during regular hours. They are not emergency shelters; overnight shelter requests go through 2-1-1.",
+  "tldr": [
+    "The Grimsby Public Library and the Major Refrigeration Peach King Centre welcome anyone seeking relief from extreme cold during regular hours.",
+    "They are not emergency shelters. For overnight shelter, the Town says to call 2-1-1.",
+    "During extreme cold advisories, NRT OnDemand offers free rides to Niagara warming centres if booked."
+  ],
+  "whyItMatters": "People caught in the cold, and those helping them, can see which Town buildings are open and what to do after hours.",
+  "publishedAt": "2026-12-08",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Grimsby warming spaces: library and Peach King Centre hours",
+  "seoDescription": "Grimsby lists its library and the Peach King Centre as warming spaces during regular hours in extreme cold. Overnight shelter: call 2-1-1.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby names two of its facilities where anyone can come in from extreme cold during normal opening hours."
+    },
+    {
+      "kind": "facts",
+      "caption": "Hours the Town lists",
+      "rows": [
+        {
+          "label": "Grimsby Public Library, Mon. to Thu.",
+          "value": "9 a.m. to 9 p.m."
+        },
+        {
+          "label": "Grimsby Public Library, Fri. and Sat.",
+          "value": "9 a.m. to 5 p.m."
+        },
+        {
+          "label": "Grimsby Public Library, Sun.",
+          "value": "1 p.m. to 5 p.m."
+        },
+        {
+          "label": "Major Refrigeration Peach King Centre, every day",
+          "value": "6:30 a.m. to 10 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What they are not",
+      "id": "what-they-are-not"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says neither is an emergency shelter with social services. Anyone needing overnight shelter should call 2-1-1, which links callers to the Niagara Assertive Outreach Team. For immediate threats to safety, call 9-1-1."
+    },
+    {
+      "kind": "section",
+      "heading": "Free rides to warming centres",
+      "id": "free-rides-to-warming-centres"
+    },
+    {
+      "kind": "p",
+      "text": "While an extreme cold advisory is in effect, NRT OnDemand offers free trips to warming centres in the Niagara Region. Trips must be booked through the service at 1-833-678-5463 or in the Niagara Transit Plus app, and its travel guidelines apply."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Town of Grimsby (Warming Spaces/Extreme Cold) at https://www.grimsby.ca/living-in/emergency-services-and-safety/warming-spacesextreme-cold/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Warming Spaces/Extreme Cold",
+      "url": "https://www.grimsby.ca/living-in/emergency-services-and-safety/warming-spacesextreme-cold/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}

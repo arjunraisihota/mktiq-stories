@@ -1,0 +1,108 @@
+{
+  "slug": "guelph-emergency-response-network-request-for-interest-submissions-close-jan-22-2027",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Guelph asks groups to join an emergency response network; submissions close Jan. 22",
+  "dek": "The City wants organizations that could provide shelter, supplies, volunteers or outreach in a major emergency.",
+  "summary": "The City of Guelph issued a request for interest on Dec. 7 inviting local and regional organizations to join an emergency response and preparedness network. Submissions are due Jan. 22, 2027, and taking part costs nothing.",
+  "tldr": [
+    "Guelph issued request for interest RFI-2026-EMER on Dec. 7 for an emergency response and preparedness network.",
+    "Submissions close Jan. 22, 2027; review consultations run Jan. 25 to Feb. 5.",
+    "The City calls the network a volunteer coalition at no cost to participating organizations."
+  ],
+  "whyItMatters": "Charities, faith groups, schools and businesses can offer to be written into the City's plans before a crisis happens.",
+  "publishedAt": "2026-12-08",
+  "author": "GuelphIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph emergency response network: request for interest closes Jan. 22",
+  "seoDescription": "Guelph invites groups to join an emergency response and preparedness network. Submissions to the City close Jan. 22, 2027.",
+  "eventDate": "2027-01-22",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2027-01-22",
+      "precision": "day",
+      "label": "Submissions close for the emergency response network request for interest",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-25",
+      "precision": "day",
+      "label": "Review consultations begin (to Feb. 5)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Guelph's emergency management team is looking for local and regional organizations that want to partner on emergency preparedness and response. It issued request for interest RFI-2026-EMER on Dec. 7, 2026, saying resilience depends on agencies and community groups working together."
+    },
+    {
+      "kind": "section",
+      "heading": "Where help is sought",
+      "id": "where-help-is-sought"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Logistics: emergency food supplies, warming or cooling shelters and basic needs during long power or weather disruptions.",
+        "Education and preparedness: workshops, neighbourhood hazard mapping and outreach such as the City's annual emergency preparedness pavilion.",
+        "Specialist resources: volunteer staff, amateur radio networks, off-road search and rescue equipment and field medical logistics.",
+        "Neighbourhood hubs: local drop-in or distribution points during major power outages or evacuations."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who can respond",
+      "id": "who-can-respond"
+    },
+    {
+      "kind": "p",
+      "text": "Non-profits, charities, religious and fraternal groups, institutions, private firms and schools or post-secondary bodies are invited. A response is a PDF sent by email with a profile of the organization, its capabilities, its activation conditions (including insurance limits and dispatch timelines) and an emergency contact."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the network is a volunteer coalition at no cost to any organization, with any payment for real response situations to be confirmed then. Suitable respondents may be asked to sign a non-binding memorandum of understanding and could be invited to events and exercises."
+    },
+    {
+      "kind": "section",
+      "heading": "Dates",
+      "id": "dates"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Request released: Dec. 7, 2026.",
+        "Submissions close: Jan. 22, 2027.",
+        "Review consultations: Jan. 25 to Feb. 5, 2027."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's page also lists a deadline for clarification questions of Jan. 8 but prints the year as 2026, so applicants with questions should confirm that date with the City's emergency management contact on the page."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Guelph (Request for Interest (RFI) Guelph Emergency Response & Preparedness Network) at https://guelph.ca/2026/12/request-for-interest-rfi-guelph-emergency-response-preparedness-network/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Request for Interest (RFI) Guelph Emergency Response & Preparedness Network",
+      "url": "https://guelph.ca/2026/12/request-for-interest-rfi-guelph-emergency-response-preparedness-network/",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-07"
+    }
+  ]
+}

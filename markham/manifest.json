@@ -1,10 +1,15 @@
 {
- "version": "2026-12-07T16:17:16.114Z",
+ "version": "2026-12-08T18:09:00.025Z",
  "stories": [
   {
    "slug": "markham-2026-election-successful-candidates-mayor-scarpitti-regional-councillors-ward-councillors-trustees",
    "v": "3b66e363a4",
    "d": "2026-10-28"
+  },
+  {
+   "slug": "markham-council-dec-15-how-to-watch-send-written-comments-or-ask-to-speak",
+   "v": "5f4b6cfa37",
+   "d": "2026-12-08"
   },
   {
    "slug": "markham-heritage-markham-committee-dec-9-3-franklin-street-sunroom-14-dublin-street-26-station-street",
@@ -20,6 +25,16 @@
    "slug": "markham-man-charged-criminal-harassment-assault-bodily-harm-aldergrove-denison-mallory-police-seek-victims",
    "v": "1c18de0ec1",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "markham-public-library-3d-print-requests-pause-dec-16-to-jan-4-unionville-children-area-closed",
+   "v": "6f1b1831e6",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "markham-varley-art-gallery-olde-tyme-christmas-free-family-art-activity-dec-12",
+   "v": "4ca6c0d6ac",
+   "d": "2026-12-08"
   }
  ],
  "removed": []

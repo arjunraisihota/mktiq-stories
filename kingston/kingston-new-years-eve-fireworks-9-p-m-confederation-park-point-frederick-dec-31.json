@@ -1,0 +1,70 @@
+{
+  "slug": "kingston-new-years-eve-fireworks-9-p-m-confederation-park-point-frederick-dec-31",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Kingston's New Year's Eve fireworks launch at 9 p.m. from Point Frederick",
+  "dek": "The City suggests watching from Confederation Park on Thursday, Dec. 31.",
+  "summary": "The City of Kingston lists a New Year's Eve fireworks display at 9 p.m. on Thursday, Dec. 31, 2026, launched from Point Frederick, with Confederation Park suggested for viewing.",
+  "tldr": [
+    "Fireworks start at 9 p.m. on Thursday, Dec. 31, 2026, from Point Frederick.",
+    "The City recommends Confederation Park for the best view.",
+    "Free skating at Springer Market Square is offered, weather permitting."
+  ],
+  "whyItMatters": "Anyone planning a downtown evening has the start time and the viewing spot the City recommends.",
+  "publishedAt": "2026-12-08",
+  "author": "KingstonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kingston New Year's Eve fireworks: 9 p.m., Confederation Park",
+  "seoDescription": "Kingston's New Year's Eve fireworks go up from Point Frederick at 9 p.m. on Dec. 31. The City suggests watching at Confederation Park.",
+  "eventDate": "2026-12-31",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve fireworks at 9 p.m., viewed from Confederation Park",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Kingston is promoting a waterfront New Year's Eve gathering with a fireworks display to welcome 2027."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "When: Thursday, Dec. 31, 2026, at 9 p.m.",
+        "Launch site: Point Frederick.",
+        "Best viewing: Confederation Park, according to the City.",
+        "Nearby: free skating at Springer Market Square, weather permitting, and downtown restaurants and cafes."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The event page gives no weather backup date, road closure or parking details."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Kingston (New Year's Eve) at https://www.cityofkingston.ca/arts-culture-and-events/city-calendar-and-events/feature-events/new-years-eve/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "New Year's Eve",
+      "url": "https://www.cityofkingston.ca/arts-culture-and-events/city-calendar-and-events/feature-events/new-years-eve/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}

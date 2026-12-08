@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T00:07:12.132Z",
+ "version": "2026-12-08T18:09:00.017Z",
  "stories": [
   {
    "slug": "grimsby-2026-2030-council-election-results-turnout-40-per-cent",
@@ -10,6 +10,11 @@
    "slug": "grimsby-basement-flood-protection-program-proposed-rebates-up-to-6500",
    "v": "8df340481e",
    "d": "2026-08-27"
+  },
+  {
+   "slug": "grimsby-celebration-of-lights-nominations-close-dec-11-1-p-m-150-gift-cards",
+   "v": "67b566043d",
+   "d": "2026-12-08"
   },
   {
    "slug": "grimsby-closes-park-road-south-on-dec-7-for-ditch-repairs",
@@ -47,6 +52,11 @@
    "d": "2026-11-27"
   },
   {
+   "slug": "grimsby-mayors-levee-jan-3-2027-free-skating-peach-king-centre-1-to-4-p-m",
+   "v": "2b9c2daf94",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "grimsby-new-four-way-stop-ontario-street-clarke-street",
    "v": "097f4a0bcf",
    "d": "2026-07-24"
@@ -60,6 +70,11 @@
    "slug": "grimsby-pepper-and-thyme-concession-opens-peach-king-centre",
    "v": "d4bd777ef2",
    "d": "2026-09-09"
+  },
+  {
+   "slug": "grimsby-warming-spaces-library-peach-king-centre-hours-extreme-cold-free-ride-nrt-ondemand",
+   "v": "0a7f5a2c70",
+   "d": "2026-12-08"
   }
  ],
  "removed": [

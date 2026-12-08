@@ -1,0 +1,76 @@
+{
+  "slug": "london-transit-draft-2027-service-plan-proposes-route-7-15-24-25-37-changes",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "London Transit's draft 2027 plan would extend routes to North Talbot and Cedar Hollow",
+  "dek": "The commission's draft page also proposes splitting Routes 3 and 5 and adding summer service on Routes 27 and 33.",
+  "summary": "London Transit Commission's Draft 2027 Service Plan page proposes extending Routes 7, 15, 25 and 37, changing Routes 1 and 24, separating Routes 3 and 5, and improving spring and summer service on Routes 27 and 33. The page does not say when decisions will be made.",
+  "tldr": [
+    "Route 15 would run to North Talbot via Wonderland and Southdale, and Route 7 would take over the Cranbrook area now served by Route 15B.",
+    "Routes 25 (a Cedar Hollow branch) and 37 (to White Oaks Mall) would be extended in early 2028 if approved.",
+    "Routes 3 and 5 would be separated, and Routes 27 and 33 would get better spring and summer service."
+  ],
+  "whyItMatters": "Riders in the affected neighbourhoods can see what the commission is considering for 2027 and beyond.",
+  "publishedAt": "2026-12-08",
+  "author": "LondonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London Transit draft 2027 service plan: routes 7, 15, 25, 37",
+  "seoDescription": "London Transit's draft 2027 plan proposes extending Routes 7, 15, 25 and 37 and separating Routes 3 and 5. Nothing on the page says it is approved.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The London Transit Commission's website carries a Draft 2027 Service Plan listing recommended changes. The page is undated, calls the items proposals, and does not say when the commission will decide or how to comment."
+    },
+    {
+      "kind": "section",
+      "heading": "From the five-year service plan",
+      "id": "from-the-five-year-service-plan"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 7: extended to cover the Cranbrook neighbourhood now served by Route 15B.",
+        "Route 15: branches A and B removed; the route would run from Westmount to North Talbot via Wonderland and Southdale, giving North Talbot a one-seat ride downtown.",
+        "Route 24: would turn around at the Southdale and Colonel Talbot roundabout. A longer extension toward Byron is planned for 2028.",
+        "Route 25: a new 25A branch into Cedar Hollow along Fanshawe Park Road, Cedar Hollow Boulevard and Killarney Road, expected in early 2028.",
+        "Route 37: weekday peak-period extension from Sovereign Road to White Oaks Mall, expected in early 2028."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "From the annual service review",
+      "id": "from-the-annual-service-review"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 1: southbound trips would go back to the earlier path via Wellington, South, Colborne and Grey. With no extra service hours needed, it could start with the spring 2027 sign-up.",
+        "Routes 3 and 5: the interlined routes would be separated on weekdays and Sundays to fix late running on Route 3.",
+        "Route 27: earlier weekday service during the spring and summer sign-ups.",
+        "Route 33: weekday service every 20 minutes (now 30 to 35) with a longer round trip in the spring and summer."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from London Transit Commission (Draft 2027 Service Plan) at https://www.londontransit.ca/draft-2027-service-plan/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London Transit Commission",
+      "title": "Draft 2027 Service Plan",
+      "url": "https://www.londontransit.ca/draft-2027-service-plan/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}

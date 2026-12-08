@@ -1,0 +1,107 @@
+{
+  "slug": "hamilton-hsr-holiday-service-christmas-day-last-trips-9-p-m-routes-12-42-no-service-new-years-day-sunday-schedule",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "HSR runs last Christmas Day trips near 9 p.m. and skips Routes 12 and 42 on holidays",
+  "dek": "Boxing Day mostly follows Sunday timetables, New Year's Eve runs weekday service, and Jan. 1 is a Sunday-schedule day.",
+  "summary": "Hamilton Street Railway has set its holiday service: a special schedule on Christmas Day with last trips about 9 p.m., mostly Sunday timetables on Boxing Day, weekday service on New Year's Eve and Sunday schedules on Jan. 1, 2027.",
+  "tldr": [
+    "Dec. 25: special holiday schedule; last trips leave Frank A. Cooke Terminal about 9 p.m.; no Routes 12 or 42.",
+    "Dec. 26: mostly Sunday schedules, with Saturday schedules on eight listed routes; no Routes 12 or 42.",
+    "Dec. 31: regular weekday schedules. Jan. 1, 2027: Sunday schedules, with no Routes 12 or 42."
+  ],
+  "whyItMatters": "Riders heading to work, family gatherings or New Year's events can check which routes run and when the last trips leave.",
+  "publishedAt": "2026-12-08",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HSR holiday schedules: Christmas, Boxing Day, New Year's in Hamilton",
+  "seoDescription": "HSR's Dec. 25 service ends with last trips about 9 p.m.; Routes 12 and 42 do not run on Dec. 25, 26 or Jan. 1.",
+  "eventDate": "2026-12-25",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Christmas Day special HSR schedule",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "Boxing Day HSR schedules",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve weekday schedules; myRide and Trans-Cab until 1 a.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "New Year's Day Sunday schedules",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's winter bus news for riders lays out how Hamilton Street Railway (HSR) will operate over the holidays. The City asks riders to confirm trips at hamilton.ca/HSRholiday or in a trip planning app."
+    },
+    {
+      "kind": "facts",
+      "caption": "Service by date",
+      "rows": [
+        {
+          "label": "Fri., Dec. 25 (Christmas Day)",
+          "value": "Special holiday schedule; last trips depart Frank A. Cooke Terminal about 9 p.m. No service on Routes 12 Wentworth and 42 Mohawk East. myRide and Trans-Cab: 6 a.m. to 9:30 p.m."
+        },
+        {
+          "label": "Sat., Dec. 26 (Boxing Day)",
+          "value": "Most routes on Sunday schedules. Saturday schedules on Routes 1, 2, 16, 21, 25, 26, 41 and 43. No Routes 12 or 42. myRide and Trans-Cab: 6 a.m. to midnight."
+        },
+        {
+          "label": "Thu., Dec. 31 (New Year's Eve)",
+          "value": "Regular weekday schedules. myRide and Trans-Cab: 5 a.m. to 1 a.m."
+        },
+        {
+          "label": "Fri., Jan. 1, 2027 (New Year's Day)",
+          "value": "Sunday schedules, including myRide and Trans-Cab (6 a.m. to midnight). Routes 12 and 42 do not operate."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Customer service",
+      "id": "customer-service"
+    },
+    {
+      "kind": "p",
+      "text": "The HSR Customer Service Counter at Hamilton GO Centre is closed for in-person service on Christmas Day, Boxing Day, Dec. 28 and New Year's Day. It is open regular hours (8:30 a.m. to 4:30 p.m.) on New Year's Eve. Phone service runs seven days a week, including holidays, from 7:30 a.m. to 8 p.m. at 905-546-2489."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Hamilton (Bus News Winter 2026/27) at https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-winter-202627."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Bus News Winter 2026/27",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-winter-202627",
+      "retrieved": "2026-12-08",
+      "published": "2026-12-02"
+    }
+  ]
+}

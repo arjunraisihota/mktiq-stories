@@ -1,0 +1,110 @@
+{
+  "slug": "kitchener-grt-modified-holiday-schedule-dec-21-to-jan-3-christmas-boxing-day-new-years-day",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "GRT runs a modified schedule from Dec. 21; Dec. 25, 26 and Jan. 1 change",
+  "dek": "Grand River Transit's holiday page lists a service level for each date, and 24 routes do not run on statutory holidays.",
+  "summary": "Grand River Transit lists a modified schedule for a winter holiday period starting Dec. 21, a modified schedule on Christmas Day, holiday service on Dec. 26 and Jan. 1, and no service on a list of routes on statutory holidays.",
+  "tldr": [
+    "GRT's winter holiday period begins Dec. 21 on a modified schedule.",
+    "Dec. 25 is a modified schedule; Dec. 26 and Jan. 1, 2027 get holiday service, except Route 302 on Dec. 26, which follows a Saturday schedule.",
+    "24 routes, including 3, 4 and 5, do not run on statutory holidays, and GRT customer service locations close."
+  ],
+  "whyItMatters": "Riders heading to work or family gatherings over the holidays should check whether their route runs.",
+  "publishedAt": "2026-12-08",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "GRT holiday service: modified schedule from Dec. 21, Dec. 25, 26, Jan. 1",
+  "seoDescription": "Grand River Transit runs a modified schedule over the winter holidays starting Dec. 21. Many routes do not run on statutory holidays.",
+  "eventDate": "2026-12-21",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "GRT winter holiday modified schedule begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Christmas Day: modified schedule",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "Boxing Day: holiday service",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "New Year's Day: holiday service",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Grand River Transit (GRT), the transit service for Kitchener and the rest of Waterloo Region, has posted its holiday service levels for the winter. The agency says it operates reduced service on statutory and designated holidays and refers riders to its Schedules page for the actual timetables."
+    },
+    {
+      "kind": "facts",
+      "caption": "Service levels",
+      "rows": [
+        {
+          "label": "Winter holiday period, from Dec. 21",
+          "value": "Modified schedule"
+        },
+        {
+          "label": "Fri., Dec. 25 (Christmas Day)",
+          "value": "Modified schedule"
+        },
+        {
+          "label": "Sat., Dec. 26 (Boxing Day)",
+          "value": "Holiday service, except Route 302, which runs on a Saturday schedule"
+        },
+        {
+          "label": "Fri., Jan. 1, 2027 (New Year's Day)",
+          "value": "Holiday service"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The page prints the end of the winter holiday period as Jan. 3 but gives the year as 2026, which is unclear, so check GRT's schedules for when regular service resumes."
+    },
+    {
+      "kind": "section",
+      "heading": "Routes with no holiday service",
+      "id": "routes-with-no-holiday-service"
+    },
+    {
+      "kind": "p",
+      "text": "On statutory holidays there is no service on Routes 3, 4, 5, 14, 21, 22, 23, 26, 27, 29, 31, 33, 34, 35, 36, 57, 60, 62, 67, 76, 77, 78, 79 and 91. GRT customer service locations are also closed on statutory holidays."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Grand River Transit (Holiday service) at https://www.grt.ca/schedules-and-maps/holiday-service/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Grand River Transit",
+      "title": "Holiday service",
+      "url": "https://www.grt.ca/schedules-and-maps/holiday-service/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}
