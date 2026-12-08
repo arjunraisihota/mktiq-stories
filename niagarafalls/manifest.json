@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T18:53:41.560Z",
+ "version": "2026-12-08T15:37:44.041Z",
  "stories": [
   {
    "slug": "niagara-falls-airport-aspen-air-five-days-landline-five-departures-dec-14",
@@ -90,6 +90,11 @@
    "slug": "niagara-falls-winter-recreation-registration-opens-december-9-2026",
    "v": "cccdf6ed0e",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "niagarafalls-ride-campaign-650-vehicles-dec-4",
+   "v": "ed764001d2",
+   "d": "2026-12-04"
   }
  ],
  "removed": []

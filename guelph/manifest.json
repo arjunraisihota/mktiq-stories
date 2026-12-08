@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T19:30:16.831Z",
+ "version": "2026-12-08T15:37:44.040Z",
  "stories": [
   {
    "slug": "guelph-council-december-15-2026-100-norfolk-street-library-sale-consent-court-services-prosecutions",
@@ -25,6 +25,11 @@
    "slug": "guelph-homecoming-working-group-university-police-city-hospital-unsanctioned-gatherings",
    "v": "6ada6a3182",
    "d": "2026-10-08"
+  },
+  {
+   "slug": "guelph-impaired-driving-weekend-arrests-dec-4-6",
+   "v": "df67b87fda",
+   "d": "2026-12-06"
   },
   {
    "slug": "guelph-lawrence-avenue-audrey-avenue-paving-lane-reductions-december-7",
@@ -75,6 +80,11 @@
    "slug": "guelph-transit-route-98-new-service-november-1-every-20-minutes-weekdays-new-stops",
    "v": "8b54418b50",
    "d": "2026-10-23"
+  },
+  {
+   "slug": "guelph-vehicle-theft-stephanie-candlewood-drives-dec-6",
+   "v": "e77cb9870c",
+   "d": "2026-12-06"
   },
   {
    "slug": "guelph-wilson-street-corridor-public-artwork-removed-graffiti-repair-in-flight-mural-sudden-garden",
