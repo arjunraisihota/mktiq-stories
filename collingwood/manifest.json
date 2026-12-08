@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T21:50:59.573Z",
+ "version": "2026-12-08T18:31:42.009Z",
  "stories": [
   {
    "slug": "collingwood-2024-official-plan-in-effect-ontario-land-tribunal",
@@ -82,9 +82,19 @@
    "d": "2026-08-25"
   },
   {
+   "slug": "collingwood-overnight-street-parking-ban-1-to-7-am-through-march-31-2027-towing",
+   "v": "f10acdcd11",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "collingwood-pretty-river-reserve-33-townhouse-subdivision-application",
    "v": "76a5314254",
    "d": "2026-10-01"
+  },
+  {
+   "slug": "collingwood-small-sites-for-housing-pilot-request-for-input-open-until-jan-11-2027",
+   "v": "f050ce91de",
+   "d": "2026-12-08"
   },
   {
    "slug": "collingwood-stormwater-management-master-plan-endorsed",
@@ -105,6 +115,11 @@
    "slug": "collingwood-water-treatment-plant-expansion-interim-capacity-online",
    "v": "21215e2968",
    "d": "2026-08-13"
+  },
+  {
+   "slug": "collingwood-water-treatment-plant-overnight-concrete-pour-starts-2-am-dec-11-10-to-12-hours",
+   "v": "6689056039",
+   "d": "2026-12-08"
   },
   {
    "slug": "collingwood-zero-tolerance-enforcement-off-leash-dogs-until-june-2027",
