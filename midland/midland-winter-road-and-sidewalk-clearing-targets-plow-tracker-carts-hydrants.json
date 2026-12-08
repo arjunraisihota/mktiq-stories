@@ -1,0 +1,118 @@
+{
+  "slug": "midland-winter-road-and-sidewalk-clearing-targets-plow-tracker-carts-hydrants",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Midland lists snow-clearing targets by road type and what residents should do",
+  "dek": "Arterials are to be back under 8 cm within 12 hours of snowfall ending; residential streets get 24 hours.",
+  "summary": "The Town of Midland's winter pages set clearing targets for roads and sidewalks, describe the online Plow Tracker and list what residents should do about carts, pushed snow and hydrants.",
+  "tldr": [
+    "Plowing starts once snow passes 8 cm on arterial and collector roads and 10 cm on residential streets; sidewalks start above 8 cm.",
+    "Targets after snowfall ends: arterials 12 hours, collectors 16, residential streets 24, sidewalks 48.",
+    "Keep carts off streets and sidewalks, do not push snow onto the road, and dig out a nearby hydrant if you can."
+  ],
+  "whyItMatters": "The targets show how long a street may wait after a storm, and the cart, snow and hydrant requests are the parts residents control.",
+  "publishedAt": "2026-12-08",
+  "author": "MidlandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland snow-clearing targets, Plow Tracker and resident duties",
+  "seoDescription": "Midland's snow-clearing targets by road class, how the Plow Tracker works, and what residents should do about carts, pushed snow and hydrants.",
+  "newsDate": "2026-12-08",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "How fast crews aim to clear",
+      "id": "how-fast-crews-aim-to-clear"
+    },
+    {
+      "kind": "p",
+      "text": "Midland's Operations crews look after 270 lane kilometres of road and 105 kilometres of sidewalk. The Town says it follows Ontario's minimum maintenance standards and, in ordinary winter weather, gets to snow sooner than those standards require."
+    },
+    {
+      "kind": "facts",
+      "caption": "Midland winter service levels (Town of Midland)",
+      "rows": [
+        {
+          "label": "Arterial and high-traffic roads (class 3)",
+          "value": "Plowing starts above 8 cm; back under 8 cm within 12 hours after snow ends"
+        },
+        {
+          "label": "Collector roads (class 4)",
+          "value": "Plowing starts above 8 cm; back under 8 cm within 16 hours"
+        },
+        {
+          "label": "Residential roads (classes 5 and 6)",
+          "value": "Plowing starts above 10 cm; back under 10 cm within 24 hours"
+        },
+        {
+          "label": "Sidewalks",
+          "value": "Clearing starts above 8 cm, priority walks first; 8 cm or less within 48 hours"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Emergency routes, school zones and business areas are treated as priority roads and may be plowed more than once in a storm before residential streets. After a Significant Weather Event declaration, the Town may extend these timelines."
+    },
+    {
+      "kind": "section",
+      "heading": "Plow Tracker",
+      "id": "plow-tracker"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's online Plow Tracker, built on the GPS data crews use, shows roughly when a road or sidewalk was last plowed, sanded or salted. It sorts them into four bands: within 5 hours, 5 to 10 hours, 10 to 15 hours, and more than 15 hours. It also shows each road's service level."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents are asked to do",
+      "id": "what-residents-are-asked-to-do"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Carts: keep curbside collection carts off Town streets and sidewalks. A level driveway or boulevard works, within eight feet of the travelled part of the road.",
+        "Snow: do not push it onto the road, sidewalks or Town property. The Town says pushing it onto the roadway violates the Highway Traffic Act.",
+        "Hydrants: the Town keeps 584 and clears public ones where it can, but asks neighbours to dig out a nearby hydrant, leaving about one metre (three feet) clear and a path to the road. If you cannot, email service@midland.ca or call 705-526-4275 ext. 2255.",
+        "Driveways: in an Oct. 29 notice, the Town said it does not clear the snow plows leave at the end of driveways."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Whose road is it",
+      "id": "whose-road-is-it"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says Simcoe County looks after County Road 93 and Balm Beach Road, while the province maintains highways, including Highway 12 and part of County Road 93. Winter overnight parking limits apply on Town streets and in municipal lots from midnight to 7 a.m. through April 1."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Source: Town of Midland, Winter Road & Sidewalk Maintenance, https://www.midland.ca/snow. Also: Town of Midland, Winter Operations Open House notice (Oct. 29, 2026), https://www.midland.ca/news-notices/posts/town-of-midland-invites-residents-to-get-winter-ready-at-winter-operations-open-house/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Winter Road & Sidewalk Maintenance",
+      "url": "https://www.midland.ca/snow",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Town of Midland",
+      "title": "Town of Midland invites residents to get winter ready at Winter Operations Open House",
+      "url": "https://www.midland.ca/news-notices/posts/town-of-midland-invites-residents-to-get-winter-ready-at-winter-operations-open-house/",
+      "retrieved": "2026-12-08",
+      "published": "2026-10-29"
+    }
+  ]
+}

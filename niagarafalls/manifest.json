@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T15:37:44.041Z",
+ "version": "2026-12-08T17:56:00.072Z",
  "stories": [
   {
    "slug": "niagara-falls-airport-aspen-air-five-days-landline-five-departures-dec-14",
@@ -52,6 +52,16 @@
    "d": "2026-10-26"
   },
   {
+   "slug": "niagara-falls-niagara-health-over-120-per-cent-occupancy-column-care-options-emergency-department",
+   "v": "f2bc52ed30",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "niagara-falls-overnight-street-parking-ban-2-to-6-a-m-guest-requests-seven-days-permits",
+   "v": "b0d9f07861",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "niagara-falls-rare-1698-hennepin-book-donated-history-museum",
    "v": "dc1a55fa7c",
    "d": "2026-11-09"
@@ -65,6 +75,11 @@
    "slug": "niagara-falls-sanitary-sewer-acoustic-assessments-east-of-qew-silvertown",
    "v": "a9d06cdca6",
    "d": "2026-11-16"
+  },
+  {
+   "slug": "niagara-falls-seven-free-outdoor-rinks-open-when-ice-holds-volunteers-needed",
+   "v": "aa0d54babf",
+   "d": "2026-12-08"
   },
   {
    "slug": "niagara-falls-st-catharines-libraries-share-new-catalogue-system",

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T22:18:15.725Z",
+ "version": "2026-12-08T17:56:00.071Z",
  "stories": [
   {
    "slug": "midland-150-albert-street-pickleball-facility-zoning-public-meeting-dec-9",
@@ -90,6 +90,11 @@
    "slug": "midland-winter-overnight-parking-restrictions-nov-15-april-1",
    "v": "407220995e",
    "d": "2026-11-12"
+  },
+  {
+   "slug": "midland-winter-road-and-sidewalk-clearing-targets-plow-tracker-carts-hydrants",
+   "v": "80dcaba2ad",
+   "d": "2026-12-08"
   }
  ],
  "removed": []
