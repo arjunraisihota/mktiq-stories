@@ -1,0 +1,77 @@
+{
+  "slug": "brantford-farmers-market-holiday-market-saturday-dec-12-santa-visit",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Brantford Farmers' Market hosts a second holiday edition with Santa on Dec. 12",
+  "dek": "The market at 79 Icomm Drive is open 7 a.m. to 2 p.m., and Santa Claus visits from 10 a.m. to noon.",
+  "summary": "The City of Brantford says its Farmers' Market, at 79 Icomm Drive, holds a holiday market on Saturday, Dec. 12, from 7 a.m. to 2 p.m., with Santa Claus on hand from 10 a.m. to noon.",
+  "tldr": [
+    "Holiday market on Saturday, Dec. 12, 7 a.m. to 2 p.m., at 79 Icomm Drive.",
+    "Santa Claus is there from 10 a.m. to noon.",
+    "Children can pick up free candy canes and try a themed scavenger hunt."
+  ],
+  "whyItMatters": "Families and holiday shoppers get a Saturday-morning option with local vendors and a visit with Santa.",
+  "publishedAt": "2026-12-08",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford Farmers' Market holiday market, Dec. 12",
+  "seoDescription": "Brantford Farmers' Market, 79 Icomm Drive, holds its second holiday market on Saturday, Dec. 12, 7 a.m. to 2 p.m., with Santa from 10 a.m. to noon.",
+  "eventDate": "2026-12-12",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Holiday market, 7 a.m. to 2 p.m., Brantford Farmers' Market, 79 Icomm Drive",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Brantford's Farmers' Market is running a second holiday market this Saturday. The first was on Dec. 5."
+    },
+    {
+      "kind": "section",
+      "heading": "What to know",
+      "id": "what-to-know"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "When: Saturday, Dec. 12, from 7 a.m. to 2 p.m.",
+        "Where: Brantford Farmers' Market, 79 Icomm Drive.",
+        "Santa Claus: 10 a.m. to noon, for greetings, photos and questions about the North Pole.",
+        "Shopping: vendors sell gifts, produce, baking, crafts and ready-to-eat meals.",
+        "For children: free candy canes plus a scavenger hunt with a holiday theme."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "More about the market is at Brantford.ca/FarmersMarket."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the City of Brantford at https://www.brantford.ca/news/posts/brantford-farmers-market-to-host-holiday-markets-on-december-5-and-12/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Brantford Farmers' Market to host Holiday Markets on December 5 and 12",
+      "url": "https://www.brantford.ca/news/posts/brantford-farmers-market-to-host-holiday-markets-on-december-5-and-12/",
+      "retrieved": "2026-12-08",
+      "published": "2026-11-27"
+    }
+  ]
+}

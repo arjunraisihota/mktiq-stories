@@ -1,0 +1,82 @@
+{
+  "slug": "oshawa-durham-winter-warming-plan-runs-dec-1-to-mar-31",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Durham Region's winter warming locations are open Dec. 1 to March 31",
+  "dek": "Shelters are adding mats and cots and using hotel space, and the Region's outreach team can help people get to a location.",
+  "summary": "Durham Region says its Winter Warming Plan has warming locations across the region from Dec. 1, 2026 to March 31, 2027, with transportation help for people who need it.",
+  "tldr": [
+    "The Winter Warming Plan runs from Dec. 1, 2026 to March 31, 2027.",
+    "Shelters make room with extra mats and cots, and use hotels when required.",
+    "The Durham Region Outreach Team can help people get to a warming location."
+  ],
+  "whyItMatters": "Anyone who needs a place to get out of the cold, or is helping someone who does, can find the full list at durham.ca/WinterWarming; locations and times can change.",
+  "publishedAt": "2026-12-08",
+  "author": "OshawaIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Durham Region winter warming locations, Dec. 1 to March 31",
+  "seoDescription": "Durham Region's Winter Warming Plan offers warming locations, added shelter capacity and transportation help from Dec. 1, 2026 to March 31, 2027.",
+  "eventDate": "2027-03-31",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Winter Warming Plan begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Winter Warming Plan ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Durham Region announced on Nov. 30 that its Winter Warming Plan is in place for the coldest months. The Region warns that extreme cold can do serious harm, including frostbite and hypothermia, particularly to people without a home, and says nearly 2,000 people in the region have no place to call home."
+    },
+    {
+      "kind": "section",
+      "heading": "What the plan offers",
+      "id": "what-the-plan-offers"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "When: Dec. 1, 2026 to March 31, 2027.",
+        "Where: warming locations throughout Durham Region; the full list is at durham.ca/WinterWarming.",
+        "Extra space: shelters add mats and cots, and draw on hotel rooms when required.",
+        "Getting there: the Durham Region Outreach Team provides transportation support to people who need it."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Region runs the plan as part of its role as service system manager for homelessness supports. The notice does not name individual locations or hours, and the Region asks people to check its page for updates because locations and times may change."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the Region of Durham at https://www.durham.ca/news/posts/connecting-residents-to-warmth-safety-and-support-this-winter/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Connecting residents to warmth, safety and support this winter",
+      "url": "https://www.durham.ca/news/posts/connecting-residents-to-warmth-safety-and-support-this-winter/",
+      "retrieved": "2026-12-08",
+      "published": "2026-11-30"
+    }
+  ],
+  "dateKind": "announcement"
+}
