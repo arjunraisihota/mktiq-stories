@@ -1,0 +1,103 @@
+{
+  "slug": "cambridge-natural-christmas-tree-disposal-free-region-drop-off-in-january-curbside-pickup-jan-9-and-16",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Cambridge residents can drop off Christmas trees free Jan. 2 to 30 or book curbside pickup",
+  "dek": "Real trees can go to the Region's Cambridge waste site for free in January, or be collected at the curb on two Saturdays for a donation.",
+  "summary": "Waterloo Region residents in Cambridge can bring a natural Christmas tree to the Region's site at 201 Savage Drive free from Jan. 2 to 30, 2027, or book a volunteer curbside pickup on Saturday, Jan. 9 or 16 with a donation of at least $20. Bulky item days also take trees, but those go to landfill.",
+  "tldr": [
+    "Free drop-off at 201 Savage Drive, Cambridge, Jan. 2 to 30, 2027, Monday to Saturday, 7 a.m. to 6 p.m., if the tree is the only thing in the load.",
+    "Curbside pickup by FACS Foundation volunteers on Saturdays, Jan. 9 and 16, requires registration and a donation of at least $20.",
+    "Trees left out on a bulky item day are collected too, but they are landfilled rather than chipped."
+  ],
+  "whyItMatters": "Cambridge households get a no-cost way to dispose of a tree, a paid-by-donation way to skip the trip, and a clear sense of which option ends in chips and which in landfill.",
+  "publishedAt": "2026-12-08",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge Christmas tree disposal 2027: drop-off and pickup dates",
+  "seoDescription": "Free tree drop-off at the Region's Cambridge site Jan. 2 to 30, 2027, plus FACS Foundation curbside pickup on Jan. 9 and 16 for a donation.",
+  "eventDate": "2027-01-02",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Free Christmas tree drop-off opens at the Region's Cambridge and Waterloo waste sites (runs to Jan. 30)",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-09",
+      "precision": "day",
+      "label": "First FACS Foundation curbside Christmas tree collection day",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-16",
+      "precision": "day",
+      "label": "Second FACS Foundation curbside Christmas tree collection day",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Regional government and a local children's charity have lined up three ways for Cambridge residents to get rid of a natural Christmas tree after the holidays. The Region of Waterloo announced the plan on Nov. 24, and its waste drop-off page spells out the dates, hours and costs."
+    },
+    {
+      "kind": "section",
+      "heading": "The three options",
+      "id": "the-three-options"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Drop-off: bring the tree to the Region's Cambridge waste management site, 201 Savage Drive, free of charge from Jan. 2 to 30, 2027. Residential hours are Monday to Saturday, 7 a.m. to 6 p.m.; the site is closed Sundays and on holidays, including Jan. 1. The same free offer applies at the Waterloo site.",
+        "Curbside pickup: volunteers working for the FACS Foundation, a charity supporting children, youth and families, will collect trees from residential curbsides on Saturday, Jan. 9 and Saturday, Jan. 16, 2027. Residents register with the foundation and give a donation of at least $20, according to the Region's drop-off page.",
+        "Bulky item day: a tree can be set out on a household's bulky item collection day. The Region says trees picked up that way are landfilled."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Good to know",
+      "id": "good-to-know"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The free drop-off applies only if the tree arrives as a separate load. A load that also holds garbage or other material is charged by weight in full.",
+        "Trees brought in outside Jan. 2 to 30 are charged the usual weight-based rate.",
+        "Volunteer-collected trees are chipped. The Region says the chips are used on site for landfill operations.",
+        "The Region's notice sends residents to the FACS Foundation for registration, service areas and pickup details. That site was not checked for this article, so confirm times and sign-up there."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Sources: Region of Waterloo, New options to dispose of your natural Christmas tree while supporting local families this holiday season, https://www.regionofwaterloo.ca/news-public-notices-and-council-info/posts/new-options-to-dispose-of-your-natural-christmas-tree-while-supporting-local-families-this-holiday-season/ ; Region of Waterloo, Waste Drop-off Sites and Programs, https://www.regionofwaterloo.ca/programs-and-services/garbage-and-organics/waste-drop-off-sites-and-programs/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Waterloo",
+      "title": "New options to dispose of your natural Christmas tree while supporting local families this holiday season",
+      "url": "https://www.regionofwaterloo.ca/news-public-notices-and-council-info/posts/new-options-to-dispose-of-your-natural-christmas-tree-while-supporting-local-families-this-holiday-season/",
+      "retrieved": "2026-12-08",
+      "published": "2026-11-24"
+    },
+    {
+      "publisher": "Region of Waterloo",
+      "title": "Waste Drop-off Sites and Programs",
+      "url": "https://www.regionofwaterloo.ca/programs-and-services/garbage-and-organics/waste-drop-off-sites-and-programs/",
+      "retrieved": "2026-12-08"
+    }
+  ]
+}
