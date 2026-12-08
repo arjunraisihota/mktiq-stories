@@ -2,66 +2,66 @@
   "slug": "guelph-transit-digital-signage-central-station-stone-road-mall",
   "review": {
     "status": "approved",
-    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Guelph Transit launches digital signs at Guelph Central Station and Stone Road Mall",
-  "homeHeadline": "Guelph Transit adds real-time digital signs at two hubs",
-  "dek": "Guelph Transit has switched on its first digital signs at Guelph Central Station and Stone Road Mall, showing departure times and service alerts, with more hubs planned.",
-  "summary": "Guelph Transit's first digital signs are active at Guelph Central Station and Stone Road Mall, with more units planned for other hubs.",
+  "headline": "Guelph Transit turns on live arrival screens at two hubs",
+  "homeHeadline": "Guelph Transit adds live arrival signs",
+  "dek": "Live digital signs are up at the downtown station and the Stone Road mall stop, with more hubs to follow. The city has not said where or when.",
+  "summary": "Guelph Transit announced Dec. 7 that its first digital information signs are live at two hubs. More are planned elsewhere.",
   "tldr": [
-    "The first signs are active at Guelph Central Station and Stone Road Mall.",
-    "Signs show route and platform numbers, next departure times and service alerts.",
-    "More units are planned for key transit hubs across the city."
+    "The first screens are working at the central station and Stone Road Mall.",
+    "They display route and platform numbers, upcoming departures and service alerts.",
+    "The city plans more signs at other major hubs but gave no locations or dates."
   ],
-  "whyItMatters": "Riders at the two hubs can now see real-time departure and alert information on site.",
-  "whatsNext": "The city says additional units are planned for installation at key transit hubs; no dates were given.",
+  "whyItMatters": "Riders at those two stops can see live departures and disruption notices on site instead of relying only on printed schedules.",
+  "whatsNext": "The city says more signs will be installed at other key hubs. The release names no sites or dates.",
   "publishedAt": "2026-12-07",
   "author": "GuelphIQ Newsroom",
   "topic": "transit",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Guelph Transit launches digital signage at two hubs",
-  "seoDescription": "Guelph Transit has activated digital signs at Guelph Central Station and Stone Road Mall showing departures and service alerts.",
+  "seoTitle": "Guelph Transit adds digital signs at two hubs",
+  "seoDescription": "Guelph Transit's first digital signs are live at two hubs, showing departures and alerts. More hubs are planned.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "What launched",
+      "id": "what-launched"
     },
     {
       "kind": "p",
-      "text": "Guelph Transit has launched digital signage at major hubs, the City of Guelph said on Dec. 7. The first signs are now active at Guelph Central Station and Stone Road Mall."
+      "text": "The City of Guelph announced on Dec. 7 that Guelph Transit has begun using digital signage at major hubs. Two locations are covered so far: Guelph Central Station and Stone Road Mall."
     },
     {
       "kind": "p",
-      "text": "All signs will show route and platform numbers, next departure times and service alerts. The city says they comply with the Accessibility for Ontarians with Disabilities Act (AODA)."
+      "text": "Each sign shows route and platform numbers, the next departures and service alerts. The city says they meet Ontario's accessibility standards under the AODA."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "Equipment and content",
+      "id": "equipment-and-content"
     },
     {
       "kind": "list",
       "items": [
-        "Installed equipment includes double-sided platform signs, bus shelter signs, kiosks and television screens, installed by CP-Stoneman Inc.",
-        "ITESMedia is providing content management for all signage.",
-        "Besides service alerts and advertisements, the signs will promote Guelph Transit programs and share City news. They also give local businesses and organizations a place to advertise."
+        "CP-Stoneman Inc. supplied the hardware: two-sided signs for platforms and shelters, kiosks and TV-style screens.",
+        "ITESMedia handles content management for the whole network.",
+        "Beyond alerts, the screens will carry ads, transit program news and city announcements, and local businesses and groups can buy space."
       ]
     },
     {
       "kind": "p",
-      "text": "Guelph Transit's general manager, Glenn Marcus, said in the release that the signs let the transit service give more accurate information in a timely way, rather than relying on scheduled data that weather, construction, traffic and other disruptions can affect."
+      "text": "General manager Glenn Marcus said the signs let staff pass on up-to-date information quickly, whereas published schedules cannot reflect weather, construction, traffic or other disruptions."
     },
     {
       "kind": "section",
-      "heading": "What's next",
-      "id": "whats-next"
+      "heading": "What is next",
+      "id": "what-is-next"
     },
     {
       "kind": "p",
-      "text": "Additional units are planned for installation at key transit hubs across the city. The release does not say where or when."
+      "text": "More units are planned for other major hubs across the city. The release gives no locations or dates."
     }
   ],
   "sources": [

@@ -2,41 +2,41 @@
   "slug": "peterborough-2027-waste-management-calendar-pickup-locations",
   "review": {
     "status": "approved",
-    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "PeterboroughIQ Newsroom",
   "neighbourhoods": [],
   "townWide": true,
-  "headline": "2027 Peterborough waste calendar available online and at three City facilities",
-  "homeHeadline": "2027 waste calendar available for pickup",
-  "dek": "Printed copies are free while supplies last, limited to one per residence. A digital copy is at peterborough.ca/wastewizard.",
-  "summary": "Peterborough's 2027 Waste Management Calendar and Guide is available online and at City Hall, the Sport and Wellness Centre and Miskin Law Community Complex.",
+  "headline": "Peterborough's 2027 waste calendar is ready to pick up or view online",
+  "homeHeadline": "2027 Peterborough waste calendar now out",
+  "dek": "Residents can grab a printed copy at City Hall, the Sport and Wellness Centre or Miskin Law Community Complex. One per household while stocks last.",
+  "summary": "Peterborough has released its 2027 waste calendar and guide, available in print from three city buildings and as a digital copy online.",
   "tldr": [
-    "The 2027 calendar lists curbside collection dates for Green Bin, garbage, yard waste and recycling.",
-    "Printed copies are available at three City facilities while supplies last, one per residence.",
-    "A digital copy is at peterborough.ca/wastewizard."
+    "Print copies are at City Hall, the Sport and Wellness Centre and Miskin Law Community Complex.",
+    "The limit is one per residence, and supplies are limited.",
+    "The online version is at peterborough.ca/wastewizard."
   ],
-  "whyItMatters": "The guide covers collection dates and details on the Landfill and the Hazardous and Electronic Waste Depot.",
+  "whyItMatters": "The calendar sets out your curbside pickup days for the Green Bin, garbage, yard waste and recycling, plus landfill and hazardous waste depot details.",
   "topic": "town-hall",
-  "seoTitle": "2027 Peterborough waste calendar available online and at three Ci",
-  "seoDescription": "Printed copies are free while supplies last, limited to one per residence. A digital copy is at peterborough.ca/wastewizard.",
+  "seoTitle": "Peterborough 2027 waste calendar: where to get one",
+  "seoDescription": "Peterborough's 2027 waste calendar and guide is out. Pick up a free copy at three city facilities or view it online at peterborough.ca/wastewizard.",
   "eventDate": "2026-12-02",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "What is available",
+      "id": "what-is-available"
     },
     {
       "kind": "p",
-      "text": "The City of Peterborough says its 2027 Waste Management Calendar and Guide is now available online and for pickup at three City facilities."
+      "text": "Peterborough's 2027 Waste Management Calendar and Guide can now be picked up in print or read online. It lists curbside pickup for the Green Bin, garbage, yard waste and recycling, and gives details on the Landfill and the Hazardous and Electronic Waste Depot."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "Where to pick one up",
+      "id": "where-to-pick-one-up"
     },
     {
       "kind": "facts",
@@ -44,21 +44,21 @@
       "rows": [
         {
           "label": "City Hall, 500 George St. N.",
-          "value": "Service Peterborough, 8:30 a.m. to 4:30 p.m., Monday to Friday"
+          "value": "Service Peterborough counter, 8:30 a.m. to 4:30 p.m., Monday to Friday"
         },
         {
           "label": "Peterborough Sport and Wellness Centre, 775 Brealey Dr.",
-          "value": "Main desk, Monday to Friday 6 a.m. to 11 p.m.; Saturday and Sunday 6 a.m. to 8 p.m."
+          "value": "Main desk, 6 a.m. to 11 p.m. on weekdays; 6 a.m. to 8 p.m. on weekends"
         },
         {
           "label": "Miskin Law Community Complex, 271 Lansdowne St. W.",
-          "value": "Main desk, Monday to Friday 3 p.m. to 8 p.m.; Saturday and Sunday 12 p.m. to 5 p.m."
+          "value": "Main desk, 3 p.m. to 8 p.m. on weekdays; noon to 5 p.m. on weekends"
         }
       ]
     },
     {
       "kind": "p",
-      "text": "Calendars are available while supplies last, with a limit of one per residence."
+      "text": "Each household can take one copy, and the city says stock is limited. A digital copy is at peterborough.ca/wastewizard."
     }
   ],
   "sources": [
@@ -69,5 +69,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-02"
     }
-  ]
+  ],
+  "whatsNext": "Pick up a copy at one of the three sites below, or use the online version."
 }

@@ -2,36 +2,36 @@
   "slug": "kingston-invista-centre-new-naming-partners-cs-physio-rink-mike-lee-desjardins-room",
   "review": {
     "status": "approved",
-    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "KingstonIQ Newsroom",
   "neighbourhoods": [],
   "townWide": true,
-  "headline": "INVISTA Centre adds two naming partners: CS Physio Rink and a Desjardins meeting room",
-  "homeHeadline": "Two new naming partners at the INVISTA Centre",
-  "dek": "CS Physiotherapy & Wellness Centre and Mike Lee Desjardins Insurance joined the City's naming rights program. The City said new signage was being installed.",
-  "summary": "The City of Kingston added CS Physiotherapy & Wellness Centre and Mike Lee Desjardins Insurance as naming rights partners at the INVISTA Centre, with new signage going up.",
+  "headline": "Two local firms get naming rights at Kingston's INVISTA Centre",
+  "homeHeadline": "INVISTA Centre gets CS Physio Rink and Desjardins room",
+  "dek": "CS Physiotherapy & Wellness Centre now names a rink, and Mike Lee Desjardins Insurance names a meeting room. The City announced the deals on Oct. 30.",
+  "summary": "Kingston's INVISTA Centre has a CS Physio Rink and a Mike Lee Desjardins Insurance Meeting Room after two local businesses joined the City's naming rights program.",
   "tldr": [
-    "CS Physiotherapy & Wellness Centre is the naming partner for the CS Physio Rink.",
-    "Mike Lee Desjardins Insurance is the naming partner for the Mike Lee Desjardins Insurance Meeting Room.",
-    "The City said Oct. 30 that new signage was being installed; it did not disclose the value or length of the agreements."
+    "The rink is now the CS Physio Rink, named for CS Physiotherapy & Wellness Centre.",
+    "A meeting room now bears the Mike Lee Desjardins Insurance name.",
+    "New signs were going up as of Oct. 30. The City did not state the deals' value or length."
   ],
-  "whyItMatters": "The City said the partnerships help keep ice, programs and community spaces accessible at the facility.",
+  "whyItMatters": "The City says sponsor money helps keep ice time, programs and community space affordable at one of its busiest recreation sites.",
   "topic": "business",
-  "seoTitle": "INVISTA Centre adds CS Physio Rink, Desjardins meeting room names",
-  "seoDescription": "Kingston added two local business naming partners at the INVISTA Centre: the CS Physio Rink and the Mike Lee Desjardins Insurance Meeting Room.",
+  "seoTitle": "INVISTA Centre adds CS Physio Rink and Desjardins room",
+  "seoDescription": "Kingston's INVISTA Centre added two naming partners: the CS Physio Rink and the Mike Lee Desjardins Insurance Meeting Room.",
   "eventDate": "2026-10-30",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
+      "heading": "What changed",
       "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "The City of Kingston announced on Oct. 30 that two local businesses are new naming rights partners at the INVISTA Centre. CS Physiotherapy & Wellness Centre is the naming partner for the CS Physio Rink. Mike Lee Desjardins Insurance is the naming partner for the Mike Lee Desjardins Insurance Meeting Room."
+      "text": "On Oct. 30 the City of Kingston said two local businesses have signed on as sponsors with naming privileges at the INVISTA Centre. The physiotherapy clinic CS Physiotherapy & Wellness Centre is attached to a rink; an insurance agency, Mike Lee Desjardins Insurance, is attached to a meeting room."
     },
     {
       "kind": "section",
@@ -41,15 +41,15 @@
     {
       "kind": "list",
       "items": [
-        "The CS Physio Rink hosts minor hockey, adult leagues, figure skating, public skates and tournaments through the season.",
-        "The meeting room is used by community groups, sports organizations, training sessions and private bookings.",
-        "New signage with both names was being installed as of the City's notice.",
-        "The City did not state the value or term of either agreement."
+        "The rink hosts kids' hockey, adult leagues, skating lessons, public skates and tournaments across the season.",
+        "The meeting room serves community groups, sports organizations and trainers, and can be booked privately.",
+        "The City said signs with the new names were being installed at the time of its notice.",
+        "The City did not disclose how much the partners are paying or how long the agreements last."
       ]
     },
     {
       "kind": "p",
-      "text": "The City said the partnerships invest local business support in one of Kingston's busiest recreation facilities."
+      "text": "The City says the sponsorships put local business money into one of its busiest recreation buildings, helping keep ice, programs and shared spaces open to residents and teams."
     }
   ],
   "sources": [
@@ -60,5 +60,6 @@
       "published": "2026-10-30",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "whatsNext": "Businesses wanting naming or sponsorship deals can see the City's Advertising, Sponsorship and Donations page."
 }

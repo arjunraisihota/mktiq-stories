@@ -2,57 +2,53 @@
   "slug": "caledon-council-bill-140-submission-province-reconsider-landfill-planning",
   "review": {
     "status": "approved",
-    "by": "CaledonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Caledon asks province to reconsider Bill 140 changes on planning, environment and landfills",
-  "homeHeadline": "Caledon urges province to rethink Bill 140 changes",
-  "dek": "The Town says it filed comments on Nov. 18 on the Building Ontario Faster Act, 2026, citing concerns over municipal planning authority, environmental rights and new landfill approvals.",
-  "summary": "Caledon says its Nov. 18 submission on Bill 140 raises concerns about planning appeals, environmental challenges and landfill approvals without municipal support.",
+  "headline": "Caledon urges Ontario to rethink Bill 140 over appeals and landfills",
+  "homeHeadline": "Caledon wants Ontario to rethink Bill 140",
+  "dek": "The Town sent its objections to the Environmental Registry on Nov. 18 and went public on Dec. 4. Its main worries are planning appeals, public challenges and landfill approvals.",
+  "summary": "Caledon told the province that Bill 140, the Building Ontario Faster Act, 2026, could cut local say over growth, environmental challenges and new landfills.",
   "tldr": [
-    "The Town submitted comments on Bill 140, the Building Ontario Faster Act, 2026, through the Environmental Registry of Ontario on Nov. 18.",
-    "It says the bill may bar appeals of Official Plan matters referred to the Ontario Land Tribunal and limit challenges under the Environmental Bill of Rights.",
-    "It also objects to removing the requirement to seek municipal support for a new landfill."
+    "Caledon filed its comments on Bill 140 through the Environmental Registry of Ontario on Nov. 18; the Town publicized them on Dec. 4.",
+    "It says the bill could block appeals on Official Plan matters the Minister sends to the Ontario Land Tribunal.",
+    "It also objects to dropping the need for municipal support before a new landfill is approved."
   ],
-  "whyItMatters": "The Town says the changes could affect how it manages growth and protects local drinking water.",
+  "whyItMatters": "The Town argues the changes could weaken its control over growth and put local drinking water at greater risk.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-04",
   "author": "CaledonIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Caledon urges province to reconsider Bill 140 changes",
+  "seoTitle": "Caledon asks Ontario to reconsider Bill 140 changes",
   "seoDescription": "Caledon says Bill 140 could limit planning appeals, environmental challenges and municipal say over new landfills, and asks Ontario to reconsider.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
+      "heading": "What happened",
       "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "The Town of Caledon announced on Dec. 4 that it is calling on the Province of Ontario to reconsider proposed changes under Bill 140, the Building Ontario Faster Act, 2026. The Town filed its comments through the Environmental Registry of Ontario on Nov. 18."
+      "text": "In a Dec. 4 release, the Town of Caledon asked Ontario to reconsider parts of Bill 140, the Building Ontario Faster Act, 2026. The Town had already filed its written comments with the Environmental Registry of Ontario on Nov. 18. The release is the Town's position on a proposal, and the final law is for the province to decide."
     },
     {
       "kind": "section",
-      "heading": "Key details",
+      "heading": "The Town's three concerns",
       "id": "key-details"
-    },
-    {
-      "kind": "p",
-      "text": "The Town says the proposed changes may:"
     },
     {
       "kind": "list",
       "items": [
-        "Affect its ability to manage growth by prohibiting appeals of Official Plan matters where the Minister has referred a matter to the Ontario Land Tribunal.",
-        "Limit residents' ability to challenge provincial decisions through changes to the Environmental Bill of Rights, 1993, in areas such as aggregates, housing, trucking and approvals.",
-        "Remove the requirement for the Province to seek municipal support for a new landfill site, allowing approval without it."
+        "Growth management: where the Minister has sent an Official Plan matter to the Ontario Land Tribunal, the bill would bar appeals of it.",
+        "Public challenges: amendments to the Environmental Bill of Rights, 1993 would narrow how residents can contest provincial decisions on aggregates, housing, trucking and approvals. The Town says that could make it harder to stop industrial pollution and protect drinking water.",
+        "Landfills: the province would no longer have to ask for a municipality's backing before a new landfill, so one could go ahead without it."
       ]
     },
     {
       "kind": "p",
-      "text": "The Town says it remains committed to working with the Province on housing and infrastructure priorities. This is the Town's position on a proposal; the bill's final content is the Province's to decide."
+      "text": "The Town adds that it still wants to work with Ontario on housing and infrastructure."
     }
   ],
   "sources": [
@@ -63,5 +59,6 @@
       "published": "2026-12-04",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "whatsNext": "The Town is asking the province to weigh its recommendations. The release does not say whether Bill 140 has changed since."
 }

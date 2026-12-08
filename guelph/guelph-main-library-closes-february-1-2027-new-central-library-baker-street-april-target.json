@@ -1,21 +1,21 @@
 {
   "slug": "guelph-main-library-closes-february-1-2027-new-central-library-baker-street-april-target",
-  "headline": "Guelph's Main Library closes Feb. 1, 2027; new Central Library targeted for April",
-  "homeHeadline": "Main Library to close Feb. 1; Central Library eyed for April",
-  "dek": "The Guelph Public Library Board approved a transition plan: the 100 Norfolk Street building closes to the public Feb. 1, 2027, and the new Central Library at 1 Baker Street is targeted to open in April 2027.",
-  "summary": "The Guelph Public Library Board approved a plan to close the Main Library on Feb. 1, 2027 and open the new Central Library at 1 Baker Street in April 2027.",
+  "headline": "Guelph's Main Library shuts Feb. 1, 2027; new Central branch targets April",
+  "homeHeadline": "Guelph Main Library to close Feb. 1; new one targeted for April",
+  "dek": "The library board approved a move plan on Sept. 29. The Norfolk Street building closes to the public Feb. 1, and the Baker Street Central Library is aimed at an April 2027 opening.",
+  "summary": "Guelph Public Library will close its 100 Norfolk Street Main Library on Feb. 1, 2027, then open the new Central Library at 1 Baker Street, targeted for April 2027.",
   "tldr": [
-    "The Main Library at 100 Norfolk Street closes to the public on Feb. 1, 2027.",
-    "The new Central Library at 1 Baker Street is targeted to open in April 2027.",
-    "Branches and the Bookmobile keep serving; archives and local history access may be limited."
+    "The Norfolk Street building shuts to the public on Feb. 1, 2027.",
+    "The 1 Baker Street Central Library is aimed for April 2027, for the bicentennial.",
+    "Branches and the Bookmobile stay open; archives and local history access may be limited."
   ],
-  "whyItMatters": "Residents will rely on branches, the Bookmobile and holds once the Main Library closes on Feb. 1, until the new Central Library opens.",
-  "whatsNext": "The library says details on affected services, collections and programs will be shared closer to the closing date.",
+  "whyItMatters": "For roughly two months, residents will depend on branches, the Bookmobile and holds pickup instead of the downtown Main Library.",
+  "whatsNext": "The library says it will give details on affected services, collections and programs closer to Feb. 1.",
   "eventDate": "2026-09-29",
   "topic": "development",
   "townWide": true,
-  "seoTitle": "Guelph Main Library closes Feb. 1; Central Library in April",
-  "seoDescription": "Guelph's Main Library at 100 Norfolk Street closes Feb. 1, 2027. The new Central Library at 1 Baker Street is targeted to open in April 2027.",
+  "seoTitle": "Guelph Main Library closes Feb. 1; Central opens April",
+  "seoDescription": "Guelph's Main Library at 100 Norfolk Street closes Feb. 1, 2027. The new Central Library at 1 Baker Street targets an April 2027 opening.",
   "keyDates": [
     {
       "date": "2027-02-01",
@@ -27,28 +27,28 @@
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
+      "heading": "What was decided",
       "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "The library announced on Sept. 29 that its Board approved the library's transition strategy. The current Main Library at 100 Norfolk Street will close to the public on Feb. 1, 2027 so staff can begin an intensive transition period. The new Central Library at 1 Baker Street was targeted as of Sept. 29 to open in April 2027, with the goal of being ready for Guelph's bicentennial celebrations."
+      "text": "Guelph Public Library's board approved a transition strategy, announced Sept. 29. The Main Library at 100 Norfolk Street shuts to the public on Feb. 1, 2027, so staff can start an intensive changeover. Its replacement, at 1 Baker Street, was aiming at that point for an April 2027 opening in time for Guelph's bicentennial."
     },
     {
       "kind": "p",
-      "text": "The library says the months in between will go to moving collections, setting up technology and training staff."
+      "text": "The months between are for moving collections, installing technology and training staff, the library said. The date is a target, not a promise, and this story did not find a newer update."
     },
     {
       "kind": "section",
-      "heading": "During the closure",
+      "heading": "While the Main Library is closed",
       "id": "during-closure"
     },
     {
       "kind": "list",
       "items": [
-        "Library programs, services, collections and warming are available at branch locations and the Bookmobile.",
-        "Parts of the Main Library collection have been moved around the system so patrons can still request and pick up holds in person or through their online account.",
-        "Access to the archives and local history collections may be limited during the move."
+        "Programs, services, collections and warming spaces continue at branches and on the Bookmobile.",
+        "Pieces of the Main Library collection were moved around the system, so holds can still be requested and picked up in person or through your online account.",
+        "Researchers may find archives and local history materials hard to reach during the move."
       ]
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "kind": "p",
-      "text": "The Central Library anchors the Baker District redevelopment. The City says construction of the residential towers is anticipated to begin as early as 2027. Library Square is expected to be functional in 2027, while Wyndham Square and the finishing elements of Library Square are expected to be complete when the towers finish in 2030."
+      "text": "The Central Library will be the centrepiece of the Baker District redevelopment. The City says work on the residential towers could start as early as 2027. Library Square should be usable in 2027, while Wyndham Square and the last touches on Library Square are due when the towers finish in 2030."
     },
     {
       "kind": "section",
@@ -67,7 +67,7 @@
     },
     {
       "kind": "p",
-      "text": "Further information about impacted services, collections and programs will be shared closer to the closing date."
+      "text": "Watch the library's website for details on services, collections and programs as the Feb. 1 closing nears."
     }
   ],
   "sources": [
@@ -81,8 +81,8 @@
   ],
   "review": {
     "status": "approved",
-    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "author": "GuelphIQ Newsroom",
   "publishedAt": "2026-12-07",

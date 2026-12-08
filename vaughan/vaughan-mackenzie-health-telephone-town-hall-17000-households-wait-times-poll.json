@@ -2,27 +2,27 @@
   "slug": "vaughan-mackenzie-health-telephone-town-hall-17000-households-wait-times-poll",
   "review": {
     "status": "approved",
-    "by": "VaughanIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Record 17,000 households joined Mackenzie Health town hall; wait times top concern",
-  "homeHeadline": "17,000 households join Mackenzie Health town hall",
-  "dek": "The Nov. 18 call was the largest in the event's history. In live polls, more than half of respondents named emergency wait times as their main concern.",
-  "summary": "More than 17,000 households joined Mackenzie Health's Nov. 18 telephone town hall, where wait times were the top concern in live polls.",
+  "headline": "17,000-plus households dial in to Mackenzie Health town hall",
+  "homeHeadline": "Record turnout for Mackenzie Health phone town hall",
+  "dek": "Callers on Nov. 18 named wait times as their top worry in live polls. The hospital says it was the biggest turnout the yearly event has seen.",
+  "summary": "Mackenzie Health says over 17,000 households joined its Nov. 18 phone-in town hall, its biggest yet, and more than half of poll respondents picked wait times as their main worry.",
   "tldr": [
-    "More than 17,000 households took part in the Nov. 18 call, the largest audience in the event's history.",
-    "More than half of poll respondents named wait times as their primary issue.",
-    "Hospitals and emergency care were the top priority for added investment, followed by long-term care and seniors' services."
+    "Over 17,000 households across western York Region joined the Nov. 18 call, a record for the yearly event.",
+    "More than half of poll respondents said wait times worry them most.",
+    "Respondents ranked hospitals and emergency care first for extra spending, ahead of long-term care and care for seniors."
   ],
-  "whyItMatters": "The hospital says the feedback will inform planning; the topics raised included unfinished inpatient floors at Cortellucci Vaughan Hospital.",
-  "whatsNext": "A recording is at mackenziehealth.ca/townhall.",
+  "whyItMatters": "The hospital runs Cortellucci Vaughan Hospital and Mackenzie Richmond Hill Hospital. Its CEO says what callers said will feed into planning, and questions touched on inpatient floors still unfinished at the Vaughan site.",
+  "whatsNext": "Anyone who missed the call can hear a recording online (mackenziehealth.ca/townhall).",
   "publishedAt": "2026-12-07",
   "author": "VaughanIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "17,000 households join Mackenzie Health town hall",
-  "seoDescription": "Mackenzie Health's Nov. 18 telephone town hall drew 17,000+ households. Wait times were the top concern in live polls.",
+  "seoTitle": "Mackenzie Health town hall draws record 17,000 households",
+  "seoDescription": "Over 17,000 households joined Mackenzie Health's Nov. 18 phone town hall. Live polls pointed to wait times as the top worry.",
   "eventDate": "2026-11-30",
   "body": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "kind": "p",
-      "text": "Mackenzie Health said on Nov. 30 that more than 17,000 households across western York Region joined its annual telephone town hall on Nov. 18, the largest audience in the event's history. Residents asked questions on emergency department wait times, seniors' care, access to specialists and hospital capacity, as well as plans for Mackenzie Richmond Hill Hospital, unfinished inpatient floors at Cortellucci Vaughan Hospital and York University's School of Medicine."
+      "text": "Mackenzie Health announced on Nov. 30 that its annual telephone town hall on Nov. 18 reached more than 17,000 households in western York Region, the largest turnout for the event so far. The hospital dialled landlines automatically and let people sign up by mobile phone. Callers put questions to hospital leaders about emergency waits, seniors' care, seeing specialists and bed capacity. Other topics included Mackenzie Richmond Hill Hospital, the Vaughan hospital's inpatient floors that are still unfinished, and York University's School of Medicine."
     },
     {
       "kind": "section",
@@ -42,19 +42,19 @@
     {
       "kind": "list",
       "items": [
-        "Wait times were the top concern; more than half of respondents named them as their primary issue.",
-        "More than one-third said finding the right care when they need it remains difficult.",
-        "Hospitals and emergency care were named the top priority for additional investment, followed by long-term care and seniors' services.",
-        "One-third said more communication and assistance while waiting in the emergency department would help."
+        "Wait times ranked first; over half of respondents called them their main issue.",
+        "More than a third said getting appropriate care at the moment of need remains a struggle.",
+        "Respondents put hospitals and emergency care first for new investment, with long-term care and care for seniors next.",
+        "A third said extra support from staff or volunteers during emergency waits would improve the experience."
       ]
     },
     {
       "kind": "p",
-      "text": "The call was hosted by President and CEO Carmine Stumpo with the Chief of Staff and two other senior leaders. The poll results come from the hospital's own live polling of callers and are not a scientific survey of residents."
+      "text": "President and CEO Carmine Stumpo hosted. He was joined by Chief of Staff Dr. David Rauchwerger and two other senior leaders, David Stolte and Heather Stewart. The figures come from callers answering live polls, so they reflect who was on the line, not all residents."
     },
     {
       "kind": "p",
-      "text": "The recording is available at mackenziehealth.ca/townhall."
+      "text": "Callers and non-callers alike can replay it at mackenziehealth.ca/townhall."
     }
   ],
   "sources": [

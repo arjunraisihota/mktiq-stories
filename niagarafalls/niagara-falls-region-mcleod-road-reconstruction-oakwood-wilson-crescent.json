@@ -2,68 +2,59 @@
   "slug": "niagara-falls-region-mcleod-road-reconstruction-oakwood-wilson-crescent",
   "review": {
     "status": "approved",
-    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Niagara Region begins $20-million McLeod Road reconstruction in Niagara Falls",
-  "homeHeadline": "Region starts $20M McLeod Road rebuild",
-  "dek": "Niagara Region has started a $20-million reconstruction of McLeod Road between Oakwood Drive and Wilson Crescent. Traffic will be maintained both ways, and work is expected to finish in mid-2028.",
-  "summary": "Niagara Region started a $20-million reconstruction of McLeod Road (Regional Road 49) between Oakwood Drive and Wilson Crescent, expected to finish in mid-2028.",
+  "headline": "McLeod Road rebuild starts in Niagara Falls; no closures planned",
+  "homeHeadline": "Region begins $20M McLeod Road rebuild",
+  "dek": "Niagara Region's $20-million project runs from Oakwood Drive to Wilson Crescent. Both directions stay open, and the finish is targeted for mid-2028.",
+  "summary": "Niagara Region has begun rebuilding a stretch of McLeod Road, also known as Regional Road 49, keeping traffic moving, with completion targeted for mid-2028.",
   "tldr": [
-    "The $20-million project covers McLeod Road between Oakwood Drive and Wilson Crescent.",
-    "The Region says there will be no road closures and traffic will be maintained in both directions.",
-    "Construction is anticipated to conclude in mid-2028."
+    "Scope: the stretch from Oakwood Drive to Wilson Crescent, at a cost of $20 million.",
+    "The Region says no closures are planned and traffic keeps moving both ways.",
+    "Work is targeted to wrap up in mid-2028, with federal and provincial funding support."
   ],
-  "whyItMatters": "McLeod Road is a four-lane link to the QEW, and the Region expects work to continue through mid-2028.",
+  "whyItMatters": "McLeod Road is a four-lane east-west route that connects to the QEW. Expect work zones for well over a year, though the Region says lanes stay open.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-11-30",
   "author": "NiagaraFallsIQ Newsroom",
   "topic": "development",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "McLeod Road reconstruction starts in Niagara Falls",
-  "seoDescription": "Niagara Region has started a $20-million reconstruction of McLeod Road between Oakwood Drive and Wilson Crescent; work should end in mid-2028.",
+  "seoTitle": "McLeod Road reconstruction under way in Niagara Falls",
+  "seoDescription": "Niagara Region began a $20-million rebuild of McLeod Road between Oakwood Drive and Wilson Crescent. Lanes stay open; work ends mid-2028.",
   "body": [
     {
       "kind": "section",
       "heading": "What's happening",
-      "id": "whats-happening"
+      "id": "what-s-happening"
     },
     {
       "kind": "p",
-      "text": "Niagara Region has started a major $20-million reconstruction of part of McLeod Road (Regional Road 49) in Niagara Falls, according to a Nov. 30 release posted by the City of Niagara Falls. Construction is anticipated to conclude in mid-2028."
+      "text": "On Nov. 30, Niagara Region said it has started a $20-million rebuild of part of McLeod Road, also called Regional Road 49. The notice appears on the City of Niagara Falls site. Crews are working from Oakwood Drive to Wilson Crescent."
     },
     {
       "kind": "p",
-      "text": "The project limits are McLeod Road between Oakwood Drive and Wilson Crescent. The Region says there will be no road closures and traffic flow will be maintained in both directions, and a traffic management plan with direction signs is in place."
+      "text": "The Region says no road closures are planned and traffic will move both ways during construction. A traffic plan is set, and signs will steer drivers through the area. Completion is anticipated in mid-2028."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "What the project includes",
+      "id": "what-the-project-includes"
     },
     {
       "kind": "list",
       "items": [
-        "New curbs, sidewalks and multi-use paths",
-        "Sewers and watermains",
-        "New asphalt",
-        "Intersection improvements including traffic signals, with a new traffic signal at Jubilee Drive and Sharon Avenue",
-        "Landscaping and utility relocations"
+        "Curbs, sidewalks and multi-use paths, all new",
+        "Sewer and watermain work",
+        "Fresh asphalt",
+        "Intersection upgrades and traffic signals, with an added signal at Jubilee Drive and Sharon Avenue",
+        "Landscaping and moving of utilities"
       ]
     },
     {
       "kind": "p",
-      "text": "The project receives funding support from the federal and provincial governments. McLeod Road runs from Stanley Avenue to Montrose Road and crosses the QEW and the Sir Adam Beck Power Canal. A Municipal Class Environmental Assessment study was completed in 2011."
-    },
-    {
-      "kind": "section",
-      "heading": "What's next",
-      "id": "whats-next"
-    },
-    {
-      "kind": "p",
-      "text": "Motorists are asked to be patient as construction proceeds; the Region expects the work to conclude in mid-2028."
+      "text": "The four-lane road runs from Stanley Avenue to Montrose Road and passes over both the QEW and the Sir Adam Beck Power Canal. The federal and provincial governments are helping to fund the project. The Region points to a Municipal Class Environmental Assessment finished in 2011 as the groundwork."
     }
   ],
   "sources": [
@@ -74,5 +65,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-30"
     }
-  ]
+  ],
+  "whatsNext": "Follow the Region's signs through the work zone and allow extra time; the Region asks drivers to be patient."
 }

@@ -1,51 +1,55 @@
 {
-  "headline": "Brampton launches free funding search tool for businesses with Fundica",
-  "homeHeadline": "Brampton launches free business funding search tool",
-  "dek": "Invest Brampton says the free tool matches businesses with federal, provincial and select municipal funding programs; it is part of a two-year, $2.5-million FedDev-supported accelerator.",
-  "summary": "Invest Brampton and Fundica offer a free Funding Search Tool that matches businesses to federal, provincial and select municipal funding, part of a $2.5-million FedDev Ontario-backed accelerator.",
+  "headline": "Brampton launches free online tool to find business grants and loans",
+  "homeHeadline": "Brampton launches free business funding finder",
+  "dek": "Invest Brampton and Fundica built the tool to match companies with federal, provincial and some municipal programs. It is part of a $2.5-million, two-year accelerator.",
+  "summary": "Brampton's economic development office has opened a free funding search tool, built with Fundica, that lists grants, loans and tax credits suited to a business's profile.",
   "tldr": [
-    "The City's Invest Brampton office, with Fundica, announced a free Funding Search Tool in an Oct. 30 post.",
-    "It brings together federal, provincial and select municipal funding opportunities.",
-    "It is part of the two-year Brampton Business Growth Accelerator, backed by $2.5 million from the Government of Canada through FedDev Ontario."
+    "Invest Brampton and Fundica announced the free Funding Search Tool on Oct. 30.",
+    "It pulls together federal, provincial and some municipal programs and matches them to your business.",
+    "It belongs to the Brampton Business Growth Accelerator, a two-year effort backed by $2.5 million from FedDev Ontario."
   ],
-  "whyItMatters": "The tool is free and lists grants, loans, tax credits and other programs matched to a business's profile.",
+  "whyItMatters": "Owners can screen many funding programs in one place instead of checking each program's rules separately.",
   "topic": "business",
   "townWide": true,
-  "seoTitle": "Brampton launches free business funding search tool",
-  "seoDescription": "Invest Brampton and Fundica launched a free funding search tool for businesses, part of a $2.5-million FedDev Ontario-supported two-year accelerator.",
+  "seoTitle": "Brampton free business funding search tool",
+  "seoDescription": "Invest Brampton and Fundica offer a free tool matching businesses to grants, loans and tax credits, part of a FedDev Ontario-backed accelerator.",
   "eventDate": "2026-10-30",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
+      "heading": "What launched",
       "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "The City of Brampton's Invest Brampton economic development office, in partnership with Fundica, announced a free Funding Search Tool for businesses in a post dated Oct. 30. The tool brings together federal, provincial and select municipal funding opportunities and matches them to a business's industry, stage of growth and investment priorities."
+      "text": "Invest Brampton, the City's economic development office, has teamed up with Fundica on an online Funding Search Tool, announced in an Oct. 30 post. Using it costs nothing. It compares a business's industry, stage and investment goals against federal, provincial and select municipal programs."
     },
     {
       "kind": "section",
-      "heading": "How it works",
+      "heading": "How to use it",
       "id": "how-it-works"
     },
     {
       "kind": "list",
       "items": [
-        "Create a free account with a business email.",
-        "Build a business profile with basic information on operations, industry and funding needs.",
-        "Explore personalized matches, including grants, loans and tax credits.",
-        "Review eligibility requirements and contact funding providers directly to apply."
+        "Register for a free account with a business email address.",
+        "Fill in a profile covering what the business does, its sector and what it needs money for.",
+        "Review the matches, which can include grants, loans and tax credits.",
+        "Check each program's eligibility rules and contact the funder to apply."
       ]
     },
     {
       "kind": "section",
-      "heading": "Key details",
+      "heading": "Behind the tool",
       "id": "key-details"
     },
     {
       "kind": "p",
-      "text": "The tool is part of the Brampton Business Growth Accelerator, a two-year initiative led by Invest Brampton and supported by a $2.5-million Government of Canada investment through the Federal Economic Development Agency for Southern Ontario. The accelerator also offers concierge support to help businesses enter new markets, strengthen supply chains and access procurement opportunities."
+      "text": "The tool is one piece of the Brampton Business Growth Accelerator, a two-year program run by Invest Brampton. The Government of Canada is contributing $2.5 million through the Federal Economic Development Agency for Southern Ontario (FedDev Ontario). The accelerator also offers hands-on help with entering new markets, supply chains and procurement."
+    },
+    {
+      "kind": "p",
+      "text": "Details and sign-up: investbrampton.ca/funding."
     }
   ],
   "sources": [
@@ -60,10 +64,11 @@
   "slug": "brampton-business-funding-search-tool-fundica-growth-accelerator-feddev-2-5-million",
   "review": {
     "status": "approved",
-    "by": "BramptonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "BramptonIQ Newsroom",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "whatsNext": "Businesses can sign up at investbrampton.ca/funding. Eligibility and applications are handled by each funder."
 }

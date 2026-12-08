@@ -2,40 +2,40 @@
   "slug": "lhsc-core-labs-university-victoria-hospital-upgrade-15000-tests-hour",
   "review": {
     "status": "approved",
-    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "LondonIQ Newsroom",
   "neighbourhoods": [],
-  "headline": "LHSC upgrades Core Labs at University and Victoria hospitals to over 15,000 tests an hour",
-  "homeHeadline": "LHSC Core Lab upgrade lifts bloodwork capacity 24%",
-  "dek": "The new equipment at the two main bloodwork intake labs raises combined capacity by a little more than 24 per cent, London Health Sciences Centre says.",
-  "summary": "London Health Sciences Centre says upgraded Core Labs at University and Victoria hospitals can now process more than 15,000 tests an hour.",
+  "headline": "LHSC lab upgrade lifts capacity past 15,000 tests an hour",
+  "homeHeadline": "LHSC bloodwork labs gain about 24% more capacity",
+  "dek": "New equipment at the University and Victoria hospital labs raised combined capacity by a little over 24 per cent, London Health Sciences Centre says.",
+  "summary": "London Health Sciences Centre says new equipment in its University Hospital and Victoria Hospital core labs lets them handle over 15,000 tests an hour combined.",
   "tldr": [
-    "The Core Labs at University Hospital and Victoria Hospital can now process more than a combined 15,000 tests an hour, up a little more than 24 per cent.",
-    "Installation took place over the spring and summer and was paid for from LHSC's existing budget.",
-    "LHSC says turnaround-time data is still being monitored; early results show a positive trend."
+    "Combined capacity at the two core labs now tops 15,000 tests an hour, about 24 per cent more than before.",
+    "Installation ran through spring and summer on LHSC's existing budget; the new gear was in full use by the end of August.",
+    "Turnaround-time data is still being tracked, but LHSC says early results look positive."
   ],
-  "whyItMatters": "The Core Labs are the main intake for bloodwork from LHSC's three emergency departments, inpatient units and clinics.",
+  "whyItMatters": "These labs take in most bloodwork from LHSC's emergency departments, inpatient units and clinics, so extra capacity is meant to bring patients results sooner.",
   "eventDate": "2026-11-12",
   "topic": "neighbourhoods",
   "townWide": true,
-  "seoTitle": "LHSC Core Labs upgrade boosts testing capacity",
-  "seoDescription": "London Health Sciences Centre's Core Labs at University and Victoria hospitals can now run over 15,000 tests an hour after an equipment upgrade.",
+  "seoTitle": "LHSC Core Labs upgrade lifts testing above 15,000 an hour",
+  "seoDescription": "Equipment upgrades at LHSC's University and Victoria hospital core labs now allow over 15,000 tests an hour, a gain of about 24 per cent.",
   "body": [
     {
       "kind": "section",
       "heading": "What's happening",
-      "id": "whats-happening"
+      "id": "what-s-happening"
     },
     {
       "kind": "p",
-      "text": "London Health Sciences Centre (LHSC) said on Nov. 12 that its Core Labs at University Hospital and Victoria Hospital have been upgraded and can now process more than a combined 15,000 tests an hour. LHSC puts that at an increase of a little more than 24 per cent from previous levels."
+      "text": "London Health Sciences Centre (LHSC) reported on Nov. 12 that the Core Labs at University Hospital and Victoria Hospital have new testing equipment and can now run over 15,000 tests an hour combined. LHSC calls that a gain of a little more than 24 per cent."
     },
     {
       "kind": "p",
-      "text": "The labs are the main intake for patient bloodwork. Additional equipment used to prepare samples for testing was also refreshed, which LHSC says extends its useful life by five years."
+      "text": "The two labs are the primary entry point for patient bloodwork. Sample-preparation equipment was also renewed, which LHSC says adds five years of working life."
     },
     {
       "kind": "section",
@@ -56,7 +56,7 @@
         },
         {
           "label": "Work done",
-          "value": "Installed over the spring and summer; fully in use by the end of August"
+          "value": "Installed over spring and summer; fully running by the end of August"
         },
         {
           "label": "Funding",
@@ -66,16 +66,16 @@
     },
     {
       "kind": "p",
-      "text": "The new machines require less hands-on maintenance, and LHSC says the equipment at Victoria Hospital, which also provides testing for Children's Hospital, is available for use more often. St. Joseph's Health Care London has also upgraded part of its Core Lab facility. The labs are run through Pathology and Laboratory Medicine, a joint venture of LHSC and St. Joseph's."
+      "text": "LHSC says the machines automate more, run faster and need less hands-on maintenance. The Victoria Hospital set, which also tests for Children's Hospital, is available more of the time. Physicians use these tests to diagnose conditions such as diabetes, infections, and heart, kidney and liver disease. St. Joseph's Health Care London has also upgraded part of its own core lab, and the two organizations run Pathology and Laboratory Medicine together."
     },
     {
       "kind": "section",
       "heading": "What's next",
-      "id": "whats-next"
+      "id": "what-s-next"
     },
     {
       "kind": "p",
-      "text": "LHSC says turnaround-time data is still being monitored, and early results show a positive trend."
+      "text": "LHSC says it is still monitoring how quickly results return; early signs are positive."
     }
   ],
   "sources": [
@@ -86,5 +86,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-12"
     }
-  ]
+  ],
+  "whatsNext": "LHSC is still tracking how much faster results come back."
 }

@@ -2,27 +2,27 @@
   "slug": "peterborough-admiralty-building-overnight-winter-shelter-30-beds-dec-1-april-30",
   "review": {
     "status": "approved",
-    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "PeterboroughIQ Newsroom",
   "neighbourhoods": [],
   "townWide": true,
-  "headline": "Admiralty building winter shelter adds 30 beds through April 30",
-  "homeHeadline": "Admiralty winter shelter adds 30 beds through April 30",
-  "dek": "The City said on Nov. 26 that Brock Mission would run a temporary overnight shelter at 24 Whitla St. from Dec. 1, 9:30 p.m. to 8:30 a.m. People should contact the regular shelters first.",
-  "summary": "A temporary overnight winter shelter at the Admiralty building is scheduled to add 30 beds to Peterborough's 127-bed system from Dec. 1 to April 30.",
+  "headline": "Peterborough's Admiralty winter shelter adds 30 overnight beds to April 30",
+  "homeHeadline": "Peterborough's Admiralty winter shelter: 30 beds to April 30",
+  "dek": "Brock Mission has run the overnight shelter at 24 Whitla St. since Dec. 1. People should still call a regular shelter first.",
+  "summary": "A temporary shelter in the Admiralty building at Peterborough Naval Memorial Park gives 30 extra overnight beds, operated by Brock Mission, from Dec. 1 to April 30.",
   "tldr": [
-    "The shelter was scheduled to run from Dec. 1 to April 30, 9:30 p.m. to 8:30 a.m., seven nights a week.",
-    "It adds 30 beds to the City's 127-bed shelter system and is operated by Brock Mission.",
-    "People seeking emergency shelter should first contact the regular emergency shelters."
+    "Open every night, Dec. 1 to April 30, at 24 Whitla St.",
+    "Per the City's Nov. 26 notice, the shelter adds 30 beds to a 127-bed system.",
+    "Contact a regular shelter first; for help after hours, call 705-926-0096."
   ],
-  "whyItMatters": "The City says the six-month program replaces the temperature-based shelter response used in previous winters.",
-  "whatsNext": "The program is scheduled to run through Friday, April 30. After-hours shelter navigation help is available at 705-926-0096.",
+  "whyItMatters": "Council funded this six-month program in June; it takes over from the temperature-triggered response of past winters.",
+  "whatsNext": "The shelter is scheduled to run through Friday, April 30. Parking at Naval Park is not allowed overnight during operating hours.",
   "topic": "housing",
-  "seoTitle": "Admiralty building overnight winter shelter adds 30 beds Dec. 1 t",
-  "seoDescription": "Brock Mission is running a temporary overnight shelter at Peterborough Naval Memorial Park, 24 Whitla St., from 9:30 p.m. to 8:30 a.m. seven nights a week. Peop",
+  "seoTitle": "Peterborough Admiralty winter shelter: 30 beds, to April 30",
+  "seoDescription": "A 30-bed overnight winter shelter operated by Brock Mission is open at 24 Whitla St., Peterborough, through April 30.",
   "eventDate": "2026-11-26",
   "keyDates": [
     {
@@ -41,25 +41,25 @@
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "what-s-happening"
+      "heading": "What is running",
+      "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "The City of Peterborough said on Nov. 26 that a temporary overnight winter shelter would operate out of the Admiralty building in Peterborough Naval Memorial Park, 24 Whitla St. Brock Mission operates it from 9:30 p.m. to 8:30 a.m., seven nights a week, from Tuesday, Dec. 1 to Friday, April 30. The City says it adds 30 beds to its 127-bed shelter system."
+      "text": "Peterborough announced on Nov. 26 that a temporary overnight shelter would open in the Admiralty building, in Peterborough Naval Memorial Park at 24 Whitla St. Brock Mission staffs it every night, 9:30 p.m. until 8:30 a.m., starting Tuesday, Dec. 1 and ending Friday, April 30. It adds 30 beds to the city's 127-bed shelter network."
     },
     {
       "kind": "p",
-      "text": "City Council approved funding for a six-month temporary overnight winter shelter program in June 2026. The City says it replaces the temperature-based shelter response used in previous winters."
+      "text": "Council funded the six-month program in June 2026. It replaces the temperature-triggered response used in earlier winters."
     },
     {
       "kind": "section",
-      "heading": "How to access shelter",
-      "id": "how-to-access-shelter"
+      "heading": "How to get a bed",
+      "id": "how-to-access"
     },
     {
       "kind": "p",
-      "text": "People seeking emergency shelter should continue to contact the regular emergency shelters first:"
+      "text": "The City asks anyone needing emergency shelter to start with the regular shelters:"
     },
     {
       "kind": "list",
@@ -67,12 +67,12 @@
         "Brock Mission Men's Shelter, 217 Murray St., 705-748-4766 ext. 1",
         "YES Shelter for Youth and Families, 196 Brock St., 705-748-3851",
         "Cameron House, 738 Chemong Rd., 705-748-4766 ext. 2",
-        "Trinity Community Hub, 360 Reid St., which runs daytime drop-in from 9 a.m. to 7 p.m. and overnight drop-in from 8 p.m. to 8 a.m."
+        "Trinity Community Hub, 360 Reid St., which runs daytime drop-in hours until 7 p.m. and overnight drop-in from 8 p.m."
       ]
     },
     {
       "kind": "p",
-      "text": "More information is at peterborough.ca/shelter, or by calling 705-926-0096 after hours for shelter navigation help. Overnight parking at Peterborough Naval Park is not permitted during the program's hours."
+      "text": "For help finding a space outside office hours, call 705-926-0096; more is at peterborough.ca/shelter. Overnight parking at Naval Park is not allowed while the shelter is open."
     }
   ],
   "sources": [

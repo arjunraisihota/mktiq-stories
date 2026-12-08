@@ -1,29 +1,29 @@
 {
-  "headline": "Windsor Regional Hospital reports faster ambulance offloads and 12 more surgeries a day",
-  "homeHeadline": "WRH: ambulance offloads 32% faster, 12 more surgeries a day",
-  "dek": "The hospital reports shorter emergency waits, a 22% rise in scheduled surgeries and higher CT productivity. It said its next update is due in March 2027.",
-  "summary": "Windsor Regional Hospital reported early gains in emergency care, surgery and imaging on Dec. 3, and said longer MRI hours and more CT capacity are planned for the new year.",
+  "headline": "Windsor hospital cuts ambulance handoff time 32%, adds 12 surgeries a day",
+  "homeHeadline": "Windsor Regional: ambulance handoffs 32% faster, more surgeries",
+  "dek": "Windsor Regional Hospital shared early results on emergency care, surgery and imaging at its Dec. 3 board meeting. More MRI hours start in January, and the next update is due in March 2027.",
+  "summary": "Windsor Regional Hospital says paramedics now hand over patients about 33 minutes faster and it does 12 more scheduled surgeries daily than before April.",
   "tldr": [
-    "Ambulance offload time fell 32%, from 1 hour 43 minutes to 1 hour 10 minutes.",
-    "Scheduled surgeries rose from 54 to 66 a day, 22% more, or nearly 3,000 more a year.",
-    "Outpatient CT teams scan 4.4 patients an hour, up from 2.6; MRI hours at Ouellette Campus extend to 16 a day in January."
+    "Ambulance handoffs fell 32 per cent, to 1 hour 10 minutes from 1 hour 43 (April 1 to Nov. 30).",
+    "Scheduled surgeries rose from 54 to 66 a day, about 22 per cent or nearly 3,000 a year.",
+    "Ouellette Campus MRI will run 16 hours a day from January; the next progress report is due in March 2027."
   ],
-  "whyItMatters": "The hospital said people were waiting too long for care, and it set emergency care, surgery and imaging as its priorities in April 2026.",
-  "whatsNext": "WRH will report its next results to the Board and community in March 2027.",
+  "whyItMatters": "The hospital set these three priorities in April after hearing that people were waiting too long, so the numbers show whether waits are easing.",
+  "whatsNext": "WRH plans another report to its board and the community in March 2027.",
   "eventDate": "2026-12-04",
   "topic": "town-hall",
   "townWide": true,
-  "seoTitle": "WRH reports faster ER offloads, more surgeries in Windsor",
-  "seoDescription": "Windsor Regional Hospital says ambulance offloads are 32% faster and scheduled surgeries are up 22% since April, with MRI and CT changes due in January.",
+  "seoTitle": "Windsor Regional Hospital: faster handoffs, more surgeries",
+  "seoDescription": "Windsor Regional Hospital reports 32% faster ambulance handoffs and 22% more scheduled surgeries since April, with longer MRI hours coming in January.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "what-s-happening"
+      "heading": "What was reported",
+      "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "Windsor Regional Hospital (WRH) reported early results on its three top priorities, emergency care, surgery and diagnostic imaging, at its public Board of Directors meeting on the evening of Thursday, Dec. 3, in a release dated Dec. 4. The priorities were set in April 2026. The hospital said the trend is improving but more remains to be done."
+      "text": "Windsor Regional Hospital (WRH) gave early results on its three April priorities, emergency care, surgery and diagnostic imaging, to its public board meeting on Thursday, Dec. 3. A media release followed on Dec. 4. The hospital says the trend is improving but more work remains. All figures below are WRH's own and were not independently checked."
     },
     {
       "kind": "section",
@@ -32,54 +32,54 @@
     },
     {
       "kind": "facts",
-      "caption": "Results reported by WRH",
+      "caption": "Results as reported by WRH",
       "rows": [
         {
-          "label": "Ambulance offload",
-          "value": "Down 32%, from 1 hour 43 minutes to 1 hour 10 minutes (April 1 to Nov. 30), with 67% fewer Code Zeros"
+          "label": "Ambulance handoff",
+          "value": "32% shorter: 1 hour 10 minutes now, 1 hour 43 minutes before (April 1 to Nov. 30); Code Zero events down 67%"
         },
         {
-          "label": "Wait to see a doctor",
-          "value": "2.9 hours, down from 3.6 (Nov. 3 to 29 compared with April to September)"
+          "label": "Time to see a doctor",
+          "value": "Average 2.9 hours versus 3.6 before (Nov. 3 to 29 compared with April to September)"
         },
         {
           "label": "Scheduled surgeries",
-          "value": "66 a day, up from 54; 22% more, against a 10% target"
+          "value": "66 a day versus 54, up 22% and ahead of a 10% goal"
         },
         {
-          "label": "Hip fracture surgery within 48 hours",
-          "value": "72.5%, up from 40% a year earlier"
+          "label": "Hip fracture repair within 48 hours",
+          "value": "72.5% of patients, versus 40% a year ago"
         },
         {
           "label": "Outpatient CT",
-          "value": "4.4 patients an hour, up from 2.6; highest of 10 similar Ontario hospitals"
+          "value": "4.4 patients scanned per hour versus 2.6; best of 10 comparable Ontario hospitals"
         },
         {
           "label": "Outpatient MRI productivity",
-          "value": "Third among 10 similar hospitals"
+          "value": "Third of 10 comparable hospitals"
         }
       ]
     },
     {
       "kind": "p",
-      "text": "The hospital said patients who go home spend about an hour less in the emergency department, and 23 patients went home instead of being admitted with the help of a new dispositionist doctor and the Urgent Medicine Clinic. These gains came while the emergency department saw 6 to 8% more patients a day. Six new anesthesiologists have joined since April, so 8 to 11 operating rooms now run at each site every weekday, up from six. Since Nov. 23, CT appointments have been moved out of peak times, including new midnight appointments."
+      "text": "The hospital also said patients who go home spend about 60 minutes less in the emergency department, and 23 patients went home rather than being admitted, helped by a new dispositionist physician and the Urgent Medicine Clinic. This came while the emergency department treated 6 to 8% more people each day. Since April, six new anesthesiologists let each site open 8 to 11 operating rooms every weekday, versus six previously. Since Nov. 23, CT bookings have shifted away from peak hours, including new midnight slots."
     },
     {
       "kind": "section",
-      "heading": "What's next",
-      "id": "what-s-next"
+      "heading": "Coming next",
+      "id": "whats-next"
     },
     {
       "kind": "list",
       "items": [
-        "Emergency care: a 16-hour Patient Family Liaison in December, right-sized nurse staffing in the new year, and getting admitted patients to an inpatient bed sooner.",
-        "Surgery: 72 surgeries a day projected in 2027, about 1,500 more a year, with new vascular, thoracic and orthopaedic surgeons and more anesthesiologists being recruited.",
-        "Imaging: MRI at the Ouellette Campus runs 16 hours a day starting in January, adding about 75 appointments a week, and up to 5,000 more CT appointments a year can be added in the new year."
+        "Emergency care: a Patient Family Liaison working 16 hours a day in December, nurse staffing adjusted in the new year, and faster moves of admitted patients to inpatient beds.",
+        "Surgery: a projected 72 surgeries a day in 2027, about 1,500 added annually, as the hospital recruits new vascular, thoracic and orthopaedic surgeons and more anesthesiologists.",
+        "Imaging: from January, Ouellette Campus MRI will operate 16 hours daily, adding about 75 appointments weekly, and capacity for as many as 5,000 extra CT appointments yearly opens in the new year."
       ]
     },
     {
       "kind": "p",
-      "text": "WRH will report its next results to the Board and community in March 2027."
+      "text": "WRH plans to report again to its board and the community in March 2027."
     }
   ],
   "sources": [
@@ -94,8 +94,8 @@
   "slug": "windsor-wrh-emergency-surgery-imaging-results-december-4",
   "review": {
     "status": "approved",
-    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "author": "WindsorIQ Newsroom",
   "publishedAt": "2026-12-07",

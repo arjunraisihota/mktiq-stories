@@ -2,49 +2,58 @@
   "slug": "whitby-north-american-steel-25000-industrial-energy-challenge-grant-natural-gas",
   "review": {
     "status": "approved",
-    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Whitby steel racking maker wins $25,000 grant to cut natural gas use",
-  "homeHeadline": "Whitby steel racking maker wins $25,000 energy grant",
-  "dek": "North American Steel will use a $25,000 grant from the Town of Whitby and Enbridge Gas Ontario to install air curtains on its dry-off oven.",
-  "summary": "North American Steel won a $25,000 Whitby energy grant to reduce natural gas use at its Whitby plant.",
+  "headline": "Whitby steel maker gets $25,000 to trim its natural gas use",
+  "homeHeadline": "Whitby steel racking firm wins $25,000 energy grant",
+  "dek": "North American Steel is the first winner of the town's Industrial Energy Challenge. It plans oven air curtains that could cut gas use by about 7 per cent a year, with work due early in 2027.",
+  "summary": "Whitby and Enbridge Gas Ontario gave North American Steel $25,000 through a new pilot to cut gas use at its Whitby plant. The upgrade is expected to finish in early 2027.",
   "tldr": [
-    "The Town and Enbridge Gas Ontario awarded North American Steel a $25,000 grant.",
-    "The company is the inaugural winner of the Town's Industrial Energy Challenge pilot.",
-    "Air curtains at the dry-off oven are expected to reduce natural gas use by up to about seven per cent each year."
+    "The town and Enbridge Gas Ontario are jointly funding $25,000 for North American Steel.",
+    "It is the first winner of Whitby's Industrial Energy Challenge pilot.",
+    "Air curtains on a drying oven should save up to roughly 7 per cent of gas annually, with completion expected in early 2027."
   ],
-  "whyItMatters": "Drying and curing account for about 90 per cent of the company's natural gas use, and the Town said the pilot supports practical projects that help local industrial businesses stay competitive.",
-  "whatsNext": "The source does not give a completion date for the air curtain installation.",
+  "whyItMatters": "Drying and curing finished racks takes about 90 per cent of the firm's gas, so even a small efficiency gain cuts costs. The town ties the program to its net-zero target for 2045.",
+  "whatsNext": "The company expects to finish the project in early 2027.",
   "eventDate": "2026-09-29",
   "topic": "business",
   "alsoIn": [],
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Whitby manufacturer wins $25,000 natural gas efficiency grant",
-  "seoDescription": "North American Steel in Whitby receives a $25,000 Industrial Energy Challenge grant from the Town and Enbridge Gas Ontario to cut natural gas use.",
+  "seoTitle": "Whitby steel maker wins $25,000 energy grant",
+  "seoDescription": "North American Steel won Whitby's first Industrial Energy Challenge grant, $25,000 with Enbridge Gas Ontario, to cut natural gas use at its oven.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "The award",
+      "id": "the-award"
     },
     {
       "kind": "p",
-      "text": "The Town of Whitby and Enbridge Gas Ontario awarded a $25,000 grant to North American Steel to help it reduce natural gas use, lower operating costs and improve efficiency at its Whitby facility. The company is the inaugural winner of the Town's first Industrial Energy Challenge, a pilot program for practical projects at local industrial businesses."
+      "text": "Whitby and Enbridge Gas Ontario have jointly granted $25,000 to North American Steel. The money is meant to lower the company's natural gas use and operating costs at its Whitby plant. The firm is the first winner of the town's new Industrial Energy Challenge, a pilot for practical efficiency projects at local industry."
     },
     {
       "kind": "section",
-      "heading": "The project",
-      "id": "the-project"
+      "heading": "What the money buys",
+      "id": "what-the-money-buys"
     },
     {
       "kind": "p",
-      "text": "North American Steel manufactures steel racking systems at its Whitby facility, which has operated since 1972. Racks are powder coated and then placed in large industrial ovens to dry and cure the finish, a process that accounts for approximately 90 per cent of the company's natural gas use."
+      "text": "North American Steel makes steel racking and has been in Whitby since 1972. Racks are powder coated, then heated in large ovens so the finish dries and cures. That step makes up about 90 per cent of the company's gas consumption."
     },
     {
       "kind": "p",
-      "text": "Through the grant, the company will install air curtains at the entrance and exit of its dry-off oven. The air curtains are meant to keep heat inside the oven and remove excess water from the steel before it enters, which the Town said could reduce natural gas use by up to about seven per cent each year."
+      "text": "The grant pays for air curtains at both ends of the dry-off oven. They hold heat in and strip excess water off the steel before it goes in, which the town says could reduce gas use by up to roughly 7 per cent each year."
+    },
+    {
+      "kind": "section",
+      "heading": "Timing and context",
+      "id": "timing-and-context"
+    },
+    {
+      "kind": "p",
+      "text": "The town expects the project to be done in early 2027. The challenge supports Whitby's Climate Emergency Response Plan and its goal of net-zero emissions by 2045, and it also feeds into the Invest Whitby economic development strategy."
     }
   ],
   "sources": [

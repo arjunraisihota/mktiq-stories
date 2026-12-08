@@ -1,53 +1,54 @@
 {
-  "headline": "St. Catharines Fire Services urges shoppers to check lithium-ion gifts for safety marks",
-  "homeHeadline": "Fire Services: check safety marks on rechargeable gifts",
-  "dek": "St. Catharines Fire Services says to look for a recognized certification mark on rechargeable gifts such as e-bikes, e-scooters and cordless tools, especially when buying online.",
-  "summary": "St. Catharines Fire Services reminds holiday shoppers to check for CSA, cUL or cETL marks on lithium-ion products and to charge and dispose of batteries safely.",
+  "headline": "Buying a rechargeable gift? St. Catharines fire crews say check the label",
+  "homeHeadline": "Fire crews: look for a safety mark on battery gifts",
+  "dek": "Deputy Fire Chief Andrea DeJong says shoppers should confirm a certification mark on e-bikes, e-scooters, cordless tools and chargers, particularly when ordering online.",
+  "summary": "St. Catharines Fire Services is asking holiday shoppers to confirm a recognized safety mark before buying gifts powered by lithium-ion batteries, and to dispose of old batteries properly.",
   "tldr": [
-    "Look for a Canadian electrical certification mark such as CSA, cUL or cETL on plug-in products and chargers.",
-    "If an online listing does not show the mark, ask the seller for a photo of the label on the exact model.",
-    "Take used batteries to a Niagara Region recycling depot or participating retailer, not household garbage, Blue Bins or Green Bins."
+    "Plug-in items and separately sold chargers should carry a CSA, cUL or cETL mark on the product.",
+    "Not seeing the mark in an online listing? Ask the seller to send a photo of the label on that exact model.",
+    "Old batteries belong at a Niagara Region depot or a participating store, never in garbage, Blue Bins or Green Bins."
   ],
-  "whyItMatters": "Fire Services says lithium-ion batteries can overheat and catch fire if damaged, modified or charged improperly.",
+  "whyItMatters": "Lithium-ion batteries that are damaged, altered or charged the wrong way can overheat and start fires, and fire services say such fires are becoming more common.",
   "eventDate": "2026-12-02",
   "topic": "town-hall",
   "townWide": true,
-  "seoTitle": "St. Catharines Fire: check lithium-ion battery gift safety",
-  "seoDescription": "St. Catharines Fire Services reminds holiday shoppers to look for CSA, cUL or cETL marks on rechargeable gifts and charge batteries safely.",
+  "seoTitle": "St. Catharines fire: check safety marks on battery gifts",
+  "seoDescription": "Before buying e-bikes, scooters, cordless tools or chargers this season, St. Catharines Fire Services says look for a CSA, cUL or cETL mark.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "The reminder",
+      "id": "the-reminder"
     },
     {
       "kind": "p",
-      "text": "St. Catharines Fire Services is reminding residents to look for recognized safety certification marks when buying rechargeable gifts this season, especially online. Lithium-ion batteries power items such as rechargeable toys, cordless tools, e-bikes and e-scooters."
+      "text": "With holiday shopping under way, St. Catharines Fire Services wants buyers to check for a recognized certification mark on anything powered by a lithium-ion battery. That covers toys, cordless tools, e-bikes and e-scooters. Deputy Fire Chief Andrea DeJong said the safest move is to check before purchase and ask the seller for a label photo if an online listing hides it."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "Shopping checklist",
+      "id": "shopping-checklist"
     },
     {
       "kind": "list",
       "items": [
-        "For products that plug into a wall outlet, including wall chargers sold separately, look for a Canadian electrical certification mark such as CSA, cUL or cETL on the item itself.",
-        "If an online listing does not show the mark, ask the seller for a clear photo of the label on the exact model.",
-        "Use the battery and charger that came with the device. For a replacement e-bike, e-scooter or cordless tool battery, contact the original manufacturer or retailer.",
-        "Charge where you can keep an eye on the device, away from exits and off soft surfaces such as beds and couches, and unplug it when fully charged.",
-        "Stop using a battery that swells, leaks or becomes unusually hot.",
-        "Keep batteries out of household garbage, Blue Bins and Green Bins. Take them to a Niagara Region recycling depot or participating retailer."
+        "Plug-in products and chargers sold on their own should show a Canadian mark such as CSA, cUL or cETL on the item.",
+        "Ordering online and cannot see the mark? Request a photo of the label for the specific model.",
+        "Stick with the battery and charger supplied with the device. If a replacement is needed for an e-bike, e-scooter or cordless tool, go back to the maker or retailer."
       ]
     },
     {
       "kind": "section",
-      "heading": "What's next",
-      "id": "whats-next"
+      "heading": "Charging and disposal",
+      "id": "charging-and-disposal"
     },
     {
-      "kind": "p",
-      "text": "More information is at stcatharines.ca/FireSafety."
+      "kind": "list",
+      "items": [
+        "Follow the maker's charging directions, stay nearby, keep devices away from exits and off couches and beds, and unplug once full.",
+        "If a battery bulges, leaks or gets unusually hot, stop using it.",
+        "Drop used batteries at a Niagara Region recycling depot or a participating retailer. Household garbage, Blue Bins and Green Bins are not allowed."
+      ]
     }
   ],
   "sources": [
@@ -62,10 +63,11 @@
   "slug": "st-catharines-fire-services-lithium-ion-battery-safety-gift-shopping",
   "review": {
     "status": "approved",
-    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "author": "StCatharinesIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "whatsNext": "The city's fire safety page at stcatharines.ca/FireSafety has more on battery safety."
 }

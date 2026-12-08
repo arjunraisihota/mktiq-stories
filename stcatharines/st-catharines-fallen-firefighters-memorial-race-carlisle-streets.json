@@ -2,48 +2,66 @@
   "slug": "st-catharines-fallen-firefighters-memorial-race-carlisle-streets",
   "review": {
     "status": "approved",
-    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "St. Catharines opens Fallen Firefighters Memorial at Race and Carlisle streets",
-  "homeHeadline": "Fallen Firefighters Memorial opens downtown",
-  "dek": "The memorial near the FirstOntario Performing Arts Centre honours St. Catharines firefighters who died in the line of duty or from work-related illnesses, and volunteer firefighters before 1919.",
-  "summary": "A new memorial at Race and Carlisle streets honours St. Catharines firefighters who died on duty or from work-related illness; it was unveiled Sept. 29.",
+  "headline": "St. Catharines opens firefighters' memorial downtown at Race and Carlisle",
+  "homeHeadline": "New fallen firefighters memorial opens downtown",
+  "dek": "The memorial, unveiled Sept. 29 near the FirstOntario Performing Arts Centre, remembers firefighters lost on duty or to work-related illness. A donor drive paid for it.",
+  "summary": "St. Catharines opened a downtown memorial on Sept. 29 for firefighters who died serving the city. It sits at Race and Carlisle streets and was funded by private donors.",
   "tldr": [
-    "The memorial is at the corner of Race and Carlisle streets, near the FirstOntario Performing Arts Centre.",
-    "It features bronze statues of a male and a female firefighter and a granite wall with bronze plaques bearing names.",
-    "It honours volunteer firefighters who served before Local 485 was established in 1919."
+    "The memorial stands at Race and Carlisle streets, next to the FirstOntario Performing Arts Centre.",
+    "Two bronze firefighter statues and a granite wall of bronze name plaques anchor the site.",
+    "A task force raised $400,000 for the project; the task force chair said private donations passed $500,000."
   ],
-  "whyItMatters": "It adds a permanent public memorial downtown for the city's fallen firefighters.",
+  "whyItMatters": "The city now has a permanent public place to remember its firefighters, including volunteers who served before 1919.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-09-29",
   "author": "StCatharinesIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Fallen Firefighters Memorial opens downtown",
-  "seoDescription": "The memorial near the FirstOntario Performing Arts Centre honours St. Catharines firefighters who died in the line of duty or from work-related illnesses, and v",
+  "seoTitle": "St. Catharines firefighters memorial opens at Race and Carlisle",
+  "seoDescription": "A new memorial for fallen St. Catharines firefighters opened Sept. 29 at Race and Carlisle streets, paid for by a donor campaign.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
+      "heading": "What opened",
       "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "The City of St. Catharines unveiled the St. Catharines Fallen Firefighters Memorial on Tuesday, Sept. 29, at a downtown parkette at the corner of Race and Carlisle streets near the FirstOntario Performing Arts Centre. City officials, the Fallen Firefighters Memorial Task Force and members of the St. Catharines Professional Firefighters Association gathered for the unveiling."
+      "text": "The City of St. Catharines unveiled its Fallen Firefighters Memorial on Tuesday, Sept. 29, in a downtown parkette at Race and Carlisle streets, by the FirstOntario Performing Arts Centre. City officials, task force members and union representatives (Local 485) attended."
     },
     {
       "kind": "section",
-      "heading": "Key details",
+      "heading": "Who it honours",
       "id": "key-details"
     },
     {
       "kind": "list",
       "items": [
-        "Honours: members of St. Catharines Fire Services who died in the line of duty or from work-related illnesses, and volunteer firefighters who died serving in various wards and townships before the firefighters association was established in 1919.",
-        "Design: bronze statues of a male and a female firefighter, a granite wall with bronze plaques of names, flag poles, custom metal signage, fire hydrant bollards, trees, benches and a concrete pad with a Maltese Cross."
+        "City fire service members who died on duty or from illnesses tied to the job.",
+        "Volunteer firefighters who died serving various wards and townships before the union local formed in 1919."
       ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is there",
+      "id": "design"
+    },
+    {
+      "kind": "p",
+      "text": "Visitors will find two bronze firefighter statues (one male, one female), a granite wall of bronze name plaques, flag poles, benches, trees, fire-hydrant bollards and a large concrete Maltese Cross."
+    },
+    {
+      "kind": "section",
+      "heading": "Who paid",
+      "id": "funding"
+    },
+    {
+      "kind": "p",
+      "text": "A city task force worked with CFC Supply on design and installation, chose the site and ran a donor campaign targeting $400,000 to cover costs. Task force chair Barry Katzman said more than $500,000 came from the private sector. Local 485 pledged $50,000, among the earliest large gifts."
     }
   ],
   "sources": [
@@ -54,5 +72,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-09-29"
     }
-  ]
+  ],
+  "whatsNext": "The memorial is open now in a city parkette downtown."
 }

@@ -2,54 +2,59 @@
   "slug": "st-catharines-tree-of-giving-campaign-december-13-2026",
   "review": {
     "status": "approved",
-    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "StCatharinesIQ Newsroom",
   "neighbourhoods": [],
-  "headline": "St. Catharines Tree of Giving collects gifts for children until Dec. 13",
-  "homeHeadline": "Tree of Giving gift drive runs to Dec. 13",
-  "dek": "The city's 29th annual Tree of Giving supports Community Care of St. Catharines and Thorold. Gifts and donations can be dropped off at city facilities.",
-  "summary": "The 29th annual Tree of Giving collects unwrapped gifts, gift cards and money for children up to 16 until Dec. 13.",
+  "headline": "St. Catharines gift drive for kids ends Sunday, Dec. 13",
+  "homeHeadline": "Tree of Giving drive wraps up Dec. 13",
+  "dek": "The city's 29th Tree of Giving collects toys, gift cards and cash for Community Care of St. Catharines and Thorold. Eight city sites take drop-offs.",
+  "summary": "St. Catharines is gathering new gifts, gift cards and donations for children up to 16 through Dec. 13 in support of Community Care of St. Catharines and Thorold.",
   "tldr": [
-    "The campaign runs Nov. 12 to Dec. 13 and benefits Community Care of St. Catharines and Thorold.",
-    "It collects unwrapped gifts, gift cards or money for children up to 16 years old.",
-    "Drop-off sites include City Hall, the Kiwanis Aquatics Centre and several community centres."
+    "The drive began Nov. 12 and closes Sunday, Dec. 13, benefiting Community Care.",
+    "The city wants new, unwrapped gifts, gift cards or cash for kids 16 and under.",
+    "Eight city facilities take drop-offs, including City Hall and the Kiwanis Aquatics Centre."
   ],
-  "whyItMatters": "Residents have until Dec. 13 to give, in person or online, to families supported by Community Care.",
-  "whatsNext": "The campaign ends Sunday, Dec. 13.",
+  "whyItMatters": "Only days remain to give. The city says the gifts help local families who need support at the holidays.",
+  "whatsNext": "The last day to donate is Sunday, Dec. 13.",
   "eventDate": "2026-11-12",
   "topic": "neighbourhoods",
   "townWide": true,
-  "seoTitle": "St. Catharines Tree of Giving runs to Dec. 13",
-  "seoDescription": "St. Catharines' 29th annual Tree of Giving collects gifts and donations for Community Care until Dec. 13. See the drop-off locations.",
+  "seoTitle": "St. Catharines Tree of Giving: donate by Dec. 13",
+  "seoDescription": "Drop off gifts or give online for St. Catharines' 29th Tree of Giving by Dec. 13. The money and gifts go to Community Care.",
   "keyDates": [
     {
       "date": "2026-12-13",
       "precision": "day",
-      "label": "Tree of Giving campaign ends",
+      "label": "Last day to donate to Tree of Giving",
       "kind": "deadline"
     }
   ],
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "How it works",
+      "id": "how-it-works"
     },
     {
       "kind": "p",
-      "text": "The City of St. Catharines launched its 29th annual Tree of Giving campaign on Nov. 12. It runs to Sunday, Dec. 13, and supports Community Care of St. Catharines and Thorold for children up to 16 years old."
+      "text": "The city kicked off its 29th annual Tree of Giving on Nov. 12 and keeps collecting through Sunday, Dec. 13. Gifts and donations are meant for children up to age 16 and go to Community Care."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "What to give",
+      "id": "what-to-give"
     },
     {
       "kind": "p",
-      "text": "The city is accepting unwrapped gifts, gift cards or money. Suggested gifts include toys, books, art and craft supplies, puzzles, sports equipment and games, and gift cards of about $25."
+      "text": "Community Care suggests plush toys, books, puzzles, games, sports gear and art or craft materials. Gift cards worth about $25 for fast food, local cinemas, clothing, beauty and sporting-goods stores also work."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to drop off",
+      "id": "where-to-drop-off"
     },
     {
       "kind": "list",
@@ -66,7 +71,7 @@
     },
     {
       "kind": "p",
-      "text": "Residents can also scan the QR codes on posters and donation bins to give online. More information is at stcatharines.ca/TreeOfGiving or 905-688-5600."
+      "text": "To give money online, scan the QR code on a Tree of Giving poster or donation bin with a phone. Age-based gift ideas and the donation portal are at stcatharines.ca/TreeOfGiving; the city's main line is 905-688-5600."
     }
   ],
   "sources": [

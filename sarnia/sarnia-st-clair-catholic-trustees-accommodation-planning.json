@@ -2,19 +2,19 @@
   "slug": "sarnia-st-clair-catholic-trustees-accommodation-planning",
   "review": {
     "status": "approved",
-    "by": "SarniaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "St. Clair Catholic trustees start term with accommodation planning, $2.1M surplus",
-  "homeHeadline": "St. Clair Catholic board starts new term",
-  "dek": "At their first regular meeting of the 2026-2030 term on Dec. 1, St. Clair Catholic trustees heard about accommodation planning. The board also reported a 2025-26 operating surplus of $2,129,360.",
-  "summary": "St. Clair Catholic trustees began their 2026-2030 term on Dec. 1 with a presentation on accommodation planning, after the board reported a $2.13 million operating surplus.",
+  "headline": "St. Clair Catholic board's new term opens with school accommodation planning",
+  "homeHeadline": "St. Clair Catholic trustees start new term",
+  "dek": "At their Dec. 1 meeting, the first of the 2026-2030 term, trustees heard a presentation on accommodation planning. The board also posted a $2.13-million operating surplus for 2025-26.",
+  "summary": "St. Clair Catholic's new trustees met for the first time in regular session on Dec. 1 and heard about accommodation planning. The board closed 2025-26 with a $2,129,360 surplus.",
   "tldr": [
-    "The first regular board meeting of the 2026-2030 term was Dec. 1.",
-    "Trustees received a presentation on accommodation planning; the 2024-2028 Long-Term Capital Plan guides facility decisions.",
-    "The board reported a 2025-26 operating surplus of $2,129,360."
+    "Dec. 1 was the first regular meeting of the 2026-2030 board.",
+    "Trustees saw a presentation on accommodation planning; the 2024-2028 Long-Term Capital Plan frames facility decisions.",
+    "The board reported a $2,129,360 operating surplus for fiscal 2025-26."
   ],
-  "whyItMatters": "Accommodation planning shapes decisions about school buildings and renewal spending across Sarnia-Lambton and Chatham-Kent.",
+  "whyItMatters": "Decisions on accommodation affect which school buildings the board keeps, upgrades or sells across Sarnia-Lambton and Chatham-Kent, though the board announced no specific changes.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-02",
   "author": "SarniaIQ Newsroom",
@@ -22,20 +22,20 @@
   "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "St. Clair Catholic trustees begin 2026-2030 term",
-  "seoDescription": "St. Clair Catholic trustees opened their new term Dec. 1 with accommodation planning; the board reported a $2.13 million operating surplus.",
+  "seoDescription": "St. Clair Catholic trustees held their first regular meeting of the new term on Dec. 1; the board reported a $2.13-million operating surplus.",
   "body": [
     {
       "kind": "section",
       "heading": "New term",
-      "id": "new-term"
+      "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "The St. Clair Catholic Board of Trustees held the first regular meeting of its 2026-2030 term on Dec. 1. Trustees received a presentation on the importance of accommodation planning. The board said the 2024-2028 Long-Term Capital Plan continues to provide information about future accommodation needs and serve as a framework for facility decisions. Trustees also received a report on progress and budget forecasts for projects approved between April and June."
+      "text": "The St. Clair Catholic District School Board's trustees held their first regular meeting of the 2026-2030 term on Dec. 1. They watched a presentation on why accommodation planning matters for sound, cost-conscious choices. The board noted that its 2024-2028 Long-Term Capital Plan still outlines future space needs and guides facility decisions. They also got a status and budget report on projects greenlit in the spring."
     },
     {
       "kind": "p",
-      "text": "John Van Heck was acclaimed Chair and Brenda Rumble Vice-Chair at the board's inaugural meeting on Nov. 17 in Wallaceburg, where trustees for the 2026-30 term were sworn in. Trustees Jennifer McCann and Anthony Iafrate represent the City of Sarnia and the Village of Point Edward."
+      "text": "At the Nov. 17 inaugural meeting in Wallaceburg, trustees were sworn in. John Van Heck was acclaimed chair and Brenda Rumble vice-chair, each for a one-year term. Jennifer McCann and Anthony Iafrate represent Sarnia and Point Edward."
     },
     {
       "kind": "section",
@@ -44,11 +44,7 @@
     },
     {
       "kind": "p",
-      "text": "At a special meeting on Nov. 12, trustees approved the 2025-26 financial statements. The board reported an operating surplus of $2,129,360 for the year, which ran from Sept. 1, 2025 to Aug. 31, 2026."
-    },
-    {
-      "kind": "p",
-      "text": "The sale of the former St. Ursula Catholic School in November 2025 and Georges P. Vanier Catholic School in August 2026 generated a combined $3,252,058 in proceeds of disposition. The board says those funds have been deferred to address future renewal needs for remaining schools."
+      "text": "At a Nov. 12 special meeting, the outgoing board approved the 2025-26 financial statements and reported a $2,129,360 operating surplus for its fiscal year, which ran Sept. 1, 2025 to Aug. 31, 2026. Two school sales, St. Ursula (November 2025) and Georges P. Vanier (August 2026), brought in $3,252,058 together. The board says the proceeds are deferred to cover renewal needs at its remaining schools."
     }
   ],
   "sources": [
@@ -73,5 +69,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-18"
     }
-  ]
+  ],
+  "whatsNext": "The board did not announce any accommodation decisions. Further plans would come at future board meetings."
 }

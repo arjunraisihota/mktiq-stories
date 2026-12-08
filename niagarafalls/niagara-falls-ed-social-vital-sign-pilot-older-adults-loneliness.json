@@ -2,41 +2,41 @@
   "slug": "niagara-falls-ed-social-vital-sign-pilot-older-adults-loneliness",
   "review": {
     "status": "approved",
-    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Niagara Falls ED pilot screens older adults for loneliness; 51% screen positive",
-  "homeHeadline": "Niagara Falls ED screens older patients for loneliness",
-  "dek": "Niagara Health says 55 patients aged 65 and older were screened in the first seven weeks of a social prescribing pilot at the Niagara Falls Emergency Department.",
-  "summary": "Niagara Health's pilot at the Niagara Falls ED screened 55 patients aged 65 and older; 51 per cent screened positive for loneliness or isolation.",
+  "headline": "Niagara Health tests loneliness screening for seniors in Falls ED",
+  "homeHeadline": "Falls ED pilot checks older patients for isolation",
+  "dek": "In seven weeks, nurse practitioners screened 55 patients aged 65 and up. About half were flagged, and some can now be referred to a Niagara Region outreach worker.",
+  "summary": "A Niagara Health and Niagara Region pilot at the Niagara Falls Emergency Department screens seniors for loneliness and links those at risk with community programs.",
   "tldr": [
-    "The Social Vital Sign pilot launched at the Niagara Falls Emergency Department in October.",
-    "In the first seven weeks, 55 patients were screened and 51 per cent screened positive for social isolation or loneliness.",
-    "Patients identified as at risk can be referred to a Niagara Region Senior Outreach Community Worker."
+    "The Social Vital Sign pilot began at the Niagara Falls ED in October.",
+    "Of 55 patients screened in its first seven weeks, 51 per cent showed signs of isolation or loneliness.",
+    "At-risk patients can be sent to a Niagara Region seniors outreach worker for follow-up."
   ],
-  "whyItMatters": "Social isolation and loneliness can affect both physical and mental health, and the pilot links older patients to community supports after they leave the emergency department.",
+  "whyItMatters": "Loneliness can hurt both physical and mental health. The pilot uses an ED visit as a chance to connect older people with support after they go home.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-03",
   "author": "NiagaraFallsIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Niagara Falls ED pilot finds loneliness in older patients",
-  "seoDescription": "Niagara Health's Social Vital Sign pilot at the Niagara Falls ED screened 55 patients aged 65 and older in its first seven weeks.",
+  "seoTitle": "Niagara Falls ED pilot screens seniors for loneliness",
+  "seoDescription": "Niagara Health and Niagara Region are screening patients 65 and over in the Niagara Falls ED for isolation. Of 55 screened, 51 per cent were at risk.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "What the pilot does",
+      "id": "what-the-pilot-does"
     },
     {
       "kind": "p",
-      "text": "The Social Vital Sign Program, a partnership between Niagara Health and Niagara Region, was launched at the Niagara Falls Emergency Department in October. The program focuses on patients aged 65 and older who may be experiencing loneliness or social isolation, which can affect both physical and mental health."
+      "text": "Niagara Health and Niagara Region are running the Social Vital Sign Program at the Niagara Falls Emergency Department. It began in October and targets patients 65 and over who may be lonely or socially isolated, conditions linked to poorer physical and mental health."
     },
     {
       "kind": "section",
-      "heading": "Early results",
-      "id": "early-results"
+      "heading": "First numbers",
+      "id": "first-numbers"
     },
     {
       "kind": "facts",
@@ -47,7 +47,7 @@
           "value": "Niagara Falls Emergency Department"
         },
         {
-          "label": "Launched",
+          "label": "Start",
           "value": "October 2026"
         },
         {
@@ -55,32 +55,32 @@
           "value": "55"
         },
         {
-          "label": "Screened positive for social isolation or loneliness",
+          "label": "Screened as isolated or lonely",
           "value": "51 per cent"
         }
       ]
     },
     {
       "kind": "p",
-      "text": "Niagara Health said the early results show the need is substantial. Nurse practitioners in the Geriatric Emergency Medicine program use a standardized assessment to look at a patient's support network, activities, living arrangements and social connections."
+      "text": "Niagara Health says these early figures point to a real need. Nurse practitioners from the hospital's Geriatric Emergency Medicine program ask a standard set of questions about a patient's support network, activities, living situation and social contacts."
     },
     {
       "kind": "section",
-      "heading": "How referrals work",
-      "id": "how-referrals-work"
+      "heading": "Where patients go next",
+      "id": "where-patients-go-next"
     },
     {
       "kind": "p",
-      "text": "Patients identified as at risk can be referred directly to a Niagara Region Senior Outreach Community Worker. The worker meets one-on-one with the patient to identify goals and interests, then connects them with seniors' programming, recreation, wellness services, transportation supports and other community resources."
+      "text": "A patient judged at risk can be referred straight to a Niagara Region Seniors Outreach Community Worker. That worker meets the person one on one, learns their goals and interests, and then points them to seniors' programs, recreation, wellness services, transportation help and other local resources."
     },
     {
       "kind": "section",
-      "heading": "Funding and partners",
-      "id": "funding-and-partners"
+      "heading": "Who is behind it",
+      "id": "who-is-behind-it"
     },
     {
       "kind": "p",
-      "text": "Niagara Health is one of three healthcare organizations in Canada taking part in the Social Vital Sign Program, a multi-site initiative funded by The Waltons Trust. The local social prescribing pilot is supported by funding from Healthcare Insurance Reciprocal of Canada (HIROC) and Mitacs."
+      "text": "Niagara Health is one of three health organizations in Canada in the multi-site Social Vital Sign Program, which The Waltons Trust funds. The Niagara pilot also receives money from Healthcare Insurance Reciprocal of Canada (HIROC) and Mitacs."
     }
   ],
   "sources": [
@@ -91,5 +91,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-03"
     }
-  ]
+  ],
+  "whatsNext": "Niagara Health has not announced a wider rollout or end date for the pilot. The hospital says partners from across Canada recently met to compare early lessons."
 }

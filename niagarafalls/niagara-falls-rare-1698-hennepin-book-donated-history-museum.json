@@ -2,19 +2,19 @@
   "slug": "niagara-falls-rare-1698-hennepin-book-donated-history-museum",
   "review": {
     "status": "approved",
-    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Rare 1698 Hennepin book donated to Niagara Falls History Museum",
-  "homeHeadline": "Rare 1698 book on Niagara Falls donated to city museum",
-  "dek": "Bob and Vera Gale donated a rare 1698 edition of a Father Louis Hennepin book, which includes an early illustration of the Falls, to the city's History Museum.",
-  "summary": "Bob and Vera Gale donated a rare 1698 edition of a Father Louis Hennepin book to the Niagara Falls History Museum.",
+  "headline": "Couple donates rare 1698 Hennepin book to Niagara Falls museum",
+  "homeHeadline": "Rare 1698 Hennepin book given to Falls museum",
+  "dek": "Bob and Vera Gale gave the History Museum a 1698 English-language edition containing an early European image and description of the Falls. The handover date has now passed.",
+  "summary": "Niagara Falls announced on Nov. 9 that Bob and Vera Gale are donating a rare 1698 book by Father Louis Hennepin to the city's History Museum. The formal handover was set for Nov. 12.",
   "tldr": [
-    "Bob and Vera Gale donated a rare 1698 edition of A New Discovery of a Vast Country in America by Father Louis Hennepin.",
-    "The museum was scheduled to formally receive the donation on Thursday, Nov. 12, at 2 p.m.",
-    "The City said the book is thought to be a rare first issue of the 1698 English edition."
+    "The Gales are giving the museum an edition of Louis Hennepin's A New Discovery of a Vast Country in America, printed in 1698.",
+    "The city's Nov. 9 release said the museum would formally accept it on Nov. 12 at 2 p.m. That date is now past, and the release does not report how it went.",
+    "The city believes it is a first issue of the English edition."
   ],
-  "whyItMatters": "The City said the book includes the first known written description and illustration of Niagara Falls recorded by a European.",
+  "whyItMatters": "The book contains what the city calls the earliest known European written account and picture of Niagara Falls, so it adds a notable piece to the local collection.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-11-09",
   "author": "NiagaraFallsIQ Newsroom",
@@ -22,34 +22,38 @@
   "neighbourhoods": [],
   "townWide": true,
   "seoTitle": "Rare 1698 Hennepin book donated to Niagara Falls museum",
-  "seoDescription": "Bob and Vera Gale donated a rare 1698 edition of a Father Louis Hennepin book to the Niagara Falls History Museum.",
+  "seoDescription": "Bob and Vera Gale are donating a 1698 edition of Father Louis Hennepin's book, with an early picture of the Falls, to the Niagara Falls History Museum.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "The donation",
+      "id": "the-donation"
     },
     {
       "kind": "p",
-      "text": "The City of Niagara Falls History Museum was set to receive a rare 1698 edition of A New Discovery of a Vast Country in America, written by French missionary and explorer Father Louis Hennepin. The donation comes from Bob and Vera Gale. The City said the formal handover was scheduled for Thursday, Nov. 12, at 2 p.m."
+      "text": "In a Nov. 9 release, the City of Niagara Falls said Bob and Vera Gale are donating a 1698 edition of A New Discovery of a Vast Country in America to the Niagara Falls History Museum. The author, Father Louis Hennepin, was a French missionary and explorer. The city says the volume has both historical and monetary value."
+    },
+    {
+      "kind": "p",
+      "text": "The release set the formal handover for Thursday, Nov. 12, 2026, at 2 p.m. That date has passed, and the city's page does not describe the event or say where the book will be kept or shown."
     },
     {
       "kind": "section",
-      "heading": "Why it matters",
-      "id": "why-it-matters"
+      "heading": "Why the book is notable",
+      "id": "why-the-book-is-notable"
     },
     {
       "kind": "p",
-      "text": "The City said the book includes the first known written description and illustration of Niagara Falls recorded by a European. Hennepin's account, published in London in 1698, describes his travels through the Great Lakes region with French explorer René-Robert Cavelier, Sieur de La Salle. Their journey started in 1678 and reached the Mississippi River."
+      "text": "The city says it carries the earliest known European text and picture of Niagara Falls. It was printed in London in 1698 and recounts Hennepin's trip through the Great Lakes region with explorer René-Robert Cavelier, Sieur de La Salle, a journey that began in 1678 and ran as far as the Mississippi River."
     },
     {
       "kind": "p",
-      "text": "The City said Hennepin's account was widely read across Europe and helped inspire generations of travellers to visit the Falls. His early illustration introduced the natural wonder to audiences long before photography existed."
+      "text": "The city adds that the account sold well across Europe and drew many travellers to the Falls, years before photography. It believes this copy is a first issue of the 1698 English edition."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "Quick facts",
+      "id": "quick-facts"
     },
     {
       "kind": "facts",
@@ -57,7 +61,7 @@
       "rows": [
         {
           "label": "Book",
-          "value": "1698 edition, A New Discovery of a Vast Country in America"
+          "value": "A New Discovery of a Vast Country in America, 1698 edition"
         },
         {
           "label": "Author",
@@ -69,17 +73,17 @@
         },
         {
           "label": "Scheduled handover",
-          "value": "Thursday, Nov. 12, 2026, 2 p.m."
+          "value": "Thursday, Nov. 12, 2026, 2 p.m. (now past)"
         },
         {
-          "label": "Location",
-          "value": "City of Niagara Falls History Museum"
+          "label": "Recipient",
+          "value": "Niagara Falls History Museum"
         }
       ]
     },
     {
       "kind": "p",
-      "text": "The City said the book is thought to be a rare first issue of the 1698 English edition and a valuable addition to the museum collection. The City thanked the donors for helping preserve an important part of the city's history. Questions go to the City's Manager of Museums and Heritage."
+      "text": "The city thanked the donors. Media questions go to Suzanne Moase, Manager of Museums and Heritage."
     }
   ],
   "sources": [
@@ -90,5 +94,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-09"
     }
-  ]
+  ],
+  "whatsNext": "The city has not said whether or when the book will go on display. Questions can go to the city's Manager of Museums and Heritage."
 }

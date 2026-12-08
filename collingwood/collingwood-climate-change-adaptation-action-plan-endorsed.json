@@ -2,63 +2,72 @@
   "slug": "collingwood-climate-change-adaptation-action-plan-endorsed",
   "review": {
     "status": "approved",
-    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Collingwood Council endorses Climate Change Adaptation Action Plan with 19 actions",
-  "homeHeadline": "Council endorses climate adaptation plan",
-  "dek": "The Town said on Oct. 5 that Council endorsed a plan with 19 actions under three themes to prepare for heavier rain, flooding, heat and shoreline erosion. Actions will be phased in through Town budgets and work plans.",
-  "summary": "Collingwood Council endorsed a Climate Change Adaptation Action Plan with 19 actions, which the Town will advance through budgets and work plans.",
+  "headline": "Collingwood council backs a 19-action climate adaptation plan",
+  "homeHeadline": "Collingwood backs climate adaptation plan",
+  "dek": "The town says its plan targets heavier rain, flooding, heat and shoreline erosion. Actions will roll out gradually through budgets and work plans, with no costs or timelines given.",
+  "summary": "Collingwood council has endorsed a climate adaptation plan with 19 actions in three groups, announced Oct. 5. Spending decisions will come later through regular budgets.",
   "tldr": [
-    "The Town said on Oct. 5 that Council endorsed the Climate Change Adaptation Action Plan.",
-    "The plan has 19 actions under three themes: People and Community, Services and Operations, and Natural Environment.",
-    "Actions will be advanced over time through Town work plans, budgets, asset management and other approved projects."
+    "Council endorsed the town's Climate Change Adaptation Action Plan, announced Oct. 5.",
+    "Its 19 actions fall into People and Community, Services and Operations, and Natural Environment.",
+    "Work will phase in through town budgets, work plans and asset management, so no price tag is attached yet."
   ],
-  "whyItMatters": "The plan guides how the Town prepares roads, stormwater systems and natural areas for weather it says is already affecting the community.",
+  "whyItMatters": "The plan sets how the town readies roads, stormwater systems and natural areas for weather it says is already hitting Collingwood, and it should shape upcoming budget choices.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-10-05",
   "author": "CollingwoodIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Collingwood endorses Climate Change Adaptation Plan",
-  "seoDescription": "Collingwood Council endorsed a Climate Change Adaptation Action Plan with 19 actions on heavier rain, flooding, heat and erosion, the Town said on Oct. 5.",
+  "seoTitle": "Collingwood endorses climate adaptation plan",
+  "seoDescription": "Collingwood council endorsed a plan with 19 actions to prepare for flooding, heavy rain, heat and erosion. Projects will come through town budgets.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "what-s-happening"
+      "heading": "The decision",
+      "id": "the-decision"
     },
     {
       "kind": "p",
-      "text": "The Town of Collingwood said on Oct. 5 that Council has endorsed its Climate Change Adaptation Action Plan. The Town describes it as a practical roadmap for weather changes already affecting the community, including heavier rainfall, flooding, hotter summers, shoreline erosion and warmer winters."
+      "text": "Collingwood's town council has signed on to its Climate Change Adaptation Action Plan, the town announced on Oct. 5. The town calls it a working guide for dealing with changes already visible locally: heavier rain, flooding, hotter summers, erosion along the shoreline and milder winters. Mayor Hamlin said planning early protects people, property and services and can lower emergency repair costs."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "What is in the plan",
+      "id": "what-is-in-the-plan"
     },
     {
       "kind": "p",
-      "text": "The plan is a living document with 19 actions organized under three themes: People and Community, Services and Operations, and Natural Environment. It was informed by local climate data, technical analysis, input from Town staff and regional partners, and community feedback. The actions aim to:"
+      "text": "The plan is meant to be updated over time. It holds 19 actions grouped into People and Community, Services and Operations, and Natural Environment. The town built it from local climate data, technical analysis, staff and regional partner input and public feedback. Its goals include:"
     },
     {
       "kind": "list",
       "items": [
-        "Reduce risks from heavier rain, flooding and extreme heat.",
-        "Keep roads, stormwater systems, buildings and other municipal services working reliably.",
-        "Protect parks, trails, wetlands, the shoreline and other natural areas.",
-        "Strengthen emergency planning and response, and share practical information with residents."
+        "Lowering the risk from intense rain, flooding and heat.",
+        "Keeping roads, stormwater systems, buildings and other services dependable.",
+        "Safeguarding parks, trails, wetlands, the shoreline and other natural areas.",
+        "Improving emergency planning and sharing practical advice with residents and partners."
       ]
     },
     {
       "kind": "section",
-      "heading": "What's next",
-      "id": "what-s-next"
+      "heading": "What happens now",
+      "id": "what-happens-now"
     },
     {
       "kind": "p",
-      "text": "The Town said Council's endorsement moves the plan into implementation. Actions will be advanced over time through Town work plans, budgets, asset management and other approved projects, and individual investments will come forward through the regular budget process. The notice gives no costs or timelines for the 19 actions."
+      "text": "Endorsement moves the plan to the delivery stage. Actions will be taken up gradually through work plans, budgets, asset management and other approved projects, and each investment will still go through the usual budget process. The announcement gives no costs or dates for the 19 actions."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents can do",
+      "id": "what-residents-can-do"
+    },
+    {
+      "kind": "p",
+      "text": "The town suggests making a household emergency plan, checking drainage around your property, keeping eavestroughs and downspouts clear, and looking in on neighbours during extreme weather."
     }
   ],
   "sources": [
@@ -69,5 +78,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-10-05"
     }
-  ]
+  ],
+  "whatsNext": "Individual projects will appear in future town budgets. Residents can read the plan at collingwood.ca/climate-adaptation-action-plan."
 }

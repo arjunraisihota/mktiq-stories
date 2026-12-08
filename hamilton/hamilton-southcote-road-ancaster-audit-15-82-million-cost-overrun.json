@@ -1,46 +1,46 @@
 {
   "eventDate": "2026-10-01",
-  "headline": "Audit: Ancaster's Southcote Road project cost $2.5 million more than awarded",
-  "homeHeadline": "Southcote Road audit finds 19% cost increase",
-  "dek": "In an Oct. 1 release, the City's Auditor General said the 1.5-kilometre Southcote Road-Garner Road reconstruction finished in 2024 at $15.82 million against a $13.32 million contract, and made 10 recommendations.",
-  "summary": "Hamilton's Auditor General says the Southcote Road capital project in Ancaster cost 19 per cent more than its contract and cites weak oversight and change management.",
+  "headline": "Hamilton auditor says Southcote Road project ran $2.5M over contract",
+  "homeHeadline": "Southcote Road audit: 19% over contract",
+  "dek": "The city's Auditor General says the Ancaster road rebuild finished in 2024 at $15.82 million, well above its $13.32 million award, and lists 10 fixes.",
+  "summary": "An audit by Hamilton's Auditor General found the Southcote Road rebuild in Ancaster cost 19 per cent more than its awarded contract, pointing to weak project controls.",
   "tldr": [
-    "The Southcote Road project was awarded in August 2022 for $13.32 million and finished in 2024 at $15.82 million, up $2.5 million or 19 per cent.",
-    "The Auditor General made 10 recommendations on project oversight, accountability and value for money.",
-    "The work covered about 1.5 kilometres of the Southcote Road-Garner Road corridor to Highway 403 in Ancaster."
+    "Awarded in August 2022 at $13.32 million, the job closed out in 2024 at $15.82 million, up $2.5 million.",
+    "The auditor made 10 recommendations covering oversight, accountability and value for money.",
+    "The work rebuilt roughly 1.5 km of Southcote Road and Garner Road toward Highway 403."
   ],
-  "whyItMatters": "The audit looks at how the City tracked and controlled costs on a road, watermain and stormwater project paid for with public money.",
+  "whyItMatters": "Public money paid for the overrun, and the audit shows where city tracking of costs and changes broke down on a road, watermain and stormwater job.",
   "topic": "development",
   "townWide": false,
-  "seoTitle": "Southcote Road audit: Ancaster project cost 19% over contract",
-  "seoDescription": "Hamilton's Auditor General found weak oversight on the Southcote Road project in Ancaster, which cost $15.82 million against a $13.32 million contract.",
+  "seoTitle": "Southcote Road audit: Ancaster job 19% over contract",
+  "seoDescription": "Hamilton's Auditor General says the Southcote Road rebuild in Ancaster cost $15.82 million against a $13.32 million award and made 10 recommendations.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "whats-happening"
+      "heading": "What the audit says",
+      "id": "what-the-audit-says"
     },
     {
       "kind": "p",
-      "text": "The City of Hamilton's Office of the Auditor General announced on Oct. 1 that it had completed an audit of the Southcote Road capital project. The contract was awarded in August 2022 for $13.32 million and the work was completed in 2024 at a final cost of $15.82 million. That is $2.5 million, or 19 per cent, above the award."
+      "text": "Hamilton's Office of the Auditor General released an audit on Oct. 1, 2026 of the Southcote Road capital project in Ancaster. The contract was awarded in August 2022 at $13.32 million. Work wrapped up in 2024 and the final bill was $15.82 million, which is $2.5 million (19 per cent) higher."
     },
     {
       "kind": "section",
-      "heading": "What the audit found",
-      "id": "what-it-found"
+      "heading": "Why costs grew",
+      "id": "why-costs-grew"
     },
     {
       "kind": "p",
-      "text": "The Auditor General found that governance and oversight processes for the project were informal and immature. The office said this contributed to poor scope management, change management and contingency planning. Inadequate budget monitoring and job-cost reporting limited the City's ability to identify and respond to cost increases."
+      "text": "The auditor described the project's management structure as loose and underdeveloped. That led to weak handling of scope, changes and contingency money. Thin budget monitoring and job-cost reporting meant the city could not easily spot or react to rising costs."
     },
     {
       "kind": "p",
-      "text": "The audit also found significant communication gaps within Public Works and between that division and Procurement, which led to an avoidable error in the tendering process."
+      "text": "The audit also found that Public Works and Procurement did not communicate well, and that gap produced a preventable mistake when the work was tendered."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "Project snapshot",
+      "id": "project-snapshot"
     },
     {
       "kind": "facts",
@@ -52,7 +52,7 @@
         },
         {
           "label": "Scope",
-          "value": "About 1.5 km: roadworks, watermain and stormwater infrastructure"
+          "value": "About 1.5 km of road, watermain and stormwater work"
         },
         {
           "label": "Contract awarded",
@@ -74,7 +74,7 @@
     },
     {
       "kind": "p",
-      "text": "City management asked the Auditor General to review how the project evolved and whether it was delivered in a way that achieved value for money. The City's release says management has already taken steps to strengthen how infrastructure projects are delivered."
+      "text": "City management itself asked the auditor to look at how the job unfolded and whether taxpayers got value for money. The city says it has already started improving how it delivers infrastructure work."
     }
   ],
   "sources": [
@@ -89,10 +89,11 @@
   "slug": "hamilton-southcote-road-ancaster-audit-15-82-million-cost-overrun",
   "review": {
     "status": "approved",
-    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "HamiltonIQ Newsroom",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "whatsNext": "City staff say they have already begun tightening how infrastructure projects are run. The full report, AUD26008, is on the city's website."
 }

@@ -2,26 +2,26 @@
   "slug": "peterborough-trent-prhc-natalie-beavis-research-grant-older-adult-patient-flow",
   "review": {
     "status": "approved",
-    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "PeterboroughIQ Newsroom",
   "neighbourhoods": [],
   "townWide": false,
-  "headline": "Trent and PRHC grant funds study of older-adult patient flow",
-  "homeHeadline": "Trent-PRHC grant funds older-adult patient flow study",
-  "dek": "The Natalie Beavis Collaborative Grant program provides up to $21,525 in total funding. The team will study alternate level of care, patient flow and care trajectories for older adults.",
-  "summary": "Trent University and Peterborough Regional Health Centre announced a collaborative research grant for a project on older adults, patient flow and care trajectories.",
+  "headline": "Trent and PRHC team up on data study of older patients' care",
+  "homeHeadline": "Trent-PRHC grant backs older-adult care study",
+  "dek": "A team from the hospital and the university won this year's Natalie Beavis grant. Funding tops out at $21,525.",
+  "summary": "Trent University and the Peterborough hospital named the winners of their joint research grant, a data project on how older adults move through care.",
   "tldr": [
-    "The team is led by Sarah Berges and Laura Driscoll of PRHC and Dr. Quazi Abidur Rahman of Trent University.",
-    "The project is Data-Driven Patient Profiling to Understand ALC, Patient Flow, and Care Trajectories in Older Adults.",
-    "The program provides up to $21,525 in total funding for up to 12 months, including embedded student research trainees."
+    "The team: Sarah Berges and Laura Driscoll of PRHC, with Dr. Quazi Abidur Rahman, a Trent computer science professor.",
+    "The project uses patient data to profile older adults and track ALC, patient flow and care trajectories.",
+    "Funding of up to $21,525 covers up to 12 months, with student researchers embedded for four to six months."
   ],
-  "whyItMatters": "The research aims to support earlier care planning and reduce avoidable delays in transitions of care.",
+  "whyItMatters": "The partners hope the findings lead to earlier care planning and fewer avoidable delays when older patients move between care settings.",
   "topic": "town-hall",
-  "seoTitle": "Trent and PRHC grant funds study of older-adult patient flow",
-  "seoDescription": "The Natalie Beavis Collaborative Grant, with up to $21,525 in total funding, supports a project combining hospital and data-analytics expertise to understand al",
+  "seoTitle": "Trent, PRHC grant funds older-adult patient flow study",
+  "seoDescription": "Trent and PRHC gave the Natalie Beavis grant to a data study of how older adults move through care. Funding tops out at $21,525.",
   "eventDate": "2026-11-10",
   "body": [
     {
@@ -31,11 +31,11 @@
     },
     {
       "kind": "p",
-      "text": "Trent University and Peterborough Regional Health Centre announced on Nov. 10 the recipients of this year's Natalie Beavis Collaborative Grant. The team is led by Sarah Berges and Laura Driscoll of PRHC and Dr. Quazi Abidur Rahman, a professor in Trent's Computer Sciences department."
+      "text": "On Nov. 10, Trent and Peterborough Regional Health Centre (PRHC) named the latest winners of the Natalie Beavis Collaborative Grant. Sarah Berges and Laura Driscoll of PRHC lead the winning team alongside Dr. Quazi Abidur Rahman, who teaches computer science at Trent."
     },
     {
       "kind": "p",
-      "text": "Their project, Data-Driven Patient Profiling to Understand ALC, Patient Flow, and Care Trajectories in Older Adults, will combine PRHC's clinical and health system expertise with Trent's data analytics expertise. ALC refers to alternate level of care. The goal is to better understand the characteristics and care trajectories of older adults, which the organizations say will support earlier care planning, reduce avoidable delays in transitions of care and inform how healthcare and community services are organized."
+      "text": "Their project, titled Data-Driven Patient Profiling to Understand ALC, Patient Flow, and Care Trajectories in Older Adults, pairs hospital records and clinical know-how from PRHC with Trent's data analysis skills. The aim is to map who older patients are and how their care unfolds, so planning can start earlier, avoidable delays between care settings shrink, and health and community services can be organized to suit different groups."
     },
     {
       "kind": "section",
@@ -44,7 +44,7 @@
     },
     {
       "kind": "p",
-      "text": "The grant is named for Natalie Beavis, a Trent alumna and former PRHC director. The program provides up to $21,525 in total funding, including $14,025 in cash support and $5,000 to $7,500 in matching funds through Mitacs programs. Projects run up to 12 months with embedded student research trainees. A committee of senior leaders from both organizations selected the project."
+      "text": "The grant honours Natalie Beavis, a Trent alumna and past PRHC director who backed joint research. Funding tops out at $21,525: $14,025 in cash plus $5,000 to $7,500 in matching money through Mitacs Accelerate or Business Strategy Internship programs. Projects can run up to 12 months and include student trainees on internships of four to six months. A committee of senior leaders from both institutions chose the winner for its collaboration, equity considerations and potential for follow-up research."
     }
   ],
   "sources": [
@@ -55,5 +55,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-10"
     }
-  ]
+  ],
+  "whatsNext": "The Nov. 10 announcement covers the award only; it gives no results or date for them."
 }

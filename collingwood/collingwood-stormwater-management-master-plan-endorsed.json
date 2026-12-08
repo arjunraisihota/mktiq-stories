@@ -2,58 +2,58 @@
   "slug": "collingwood-stormwater-management-master-plan-endorsed",
   "review": {
     "status": "approved",
-    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Collingwood endorses 25-year Stormwater Management Master Plan",
-  "homeHeadline": "Council endorses 25-year stormwater master plan",
-  "dek": "Council endorsed the Stormwater Management Master Plan on Sept. 14, setting a long-term framework for flood risk and drainage investment. The 30-day review period ended Oct. 21.",
-  "summary": "Council endorsed a Stormwater Management Master Plan on Sept. 14 to guide flood-risk reduction and drainage infrastructure over the next 25 years.",
+  "headline": "Collingwood council backs 25-year stormwater master plan",
+  "homeHeadline": "Council signs off on 25-year stormwater plan",
+  "dek": "Council endorsed the Stormwater Management Master Plan on Sept. 14. Public review of the final report ended Oct. 21.",
+  "summary": "Collingwood's council endorsed a master plan for stormwater on Sept. 14, giving the Town a 25-year framework for flood risk and drainage spending.",
   "tldr": [
-    "Council endorsed the Stormwater Management Master Plan on Sept. 14, 2026.",
-    "The final report had a 30-day review period that ended Oct. 21.",
-    "Staff are directed to consider the recommendations through future capital plans and operating budgets."
+    "Council endorsed the plan on Sept. 14, 2026.",
+    "The final report was open for 30 days of public review, ending Oct. 21.",
+    "Staff will weigh the plan's recommendations in future capital and operating budgets."
   ],
-  "whyItMatters": "The plan sets the framework for future drainage and flood-risk investment; individual projects still need their own approvals.",
-  "whatsNext": "The Town said individual construction and development projects will continue through the usual planning, budget, regulatory, environmental and Council approval processes.",
+  "whyItMatters": "Flooding and heavier rainfall drive the plan. It helps rank flood-reduction work, but it funds nothing by itself: each project still needs its own approvals.",
+  "whatsNext": "Staff bring recommendations into later budget talks, and every construction or development project still goes through its own planning, budget, regulatory, environmental and council steps.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-10-22",
   "author": "CollingwoodIQ Newsroom",
   "topic": "development",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Collingwood endorses Stormwater Management Master Plan",
-  "seoDescription": "Council endorsed the Stormwater Management Master Plan on Sept. 14, setting a long-term framework for flood risk and drainage investment. The 30-day review peri",
+  "seoTitle": "Collingwood council backs 25-year stormwater master plan",
+  "seoDescription": "Collingwood council endorsed its Stormwater Management Master Plan on Sept. 14. The Town says it will guide flood and drainage work for 25 years.",
   "keyDates": [
     {
       "date": "2026-09-14",
       "precision": "day",
-      "label": "Council endorsed the plan",
+      "label": "Council endorsed stormwater master plan",
       "kind": "milestone"
     }
   ],
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
-      "id": "what-s-happening"
+      "heading": "What happened",
+      "id": "what-happened"
     },
     {
       "kind": "p",
-      "text": "Collingwood Council endorsed the Stormwater Management Master Plan on Sept. 14, 2026. The Town said the plan sets a long-term framework to manage flood risks, guide infrastructure planning and prepare for growth and changing weather over the next 25 years. The final report was then available for a 30-day review that concluded Oct. 21."
+      "text": "Collingwood's council endorsed its Stormwater Management Master Plan on Sept. 14, 2026. The Town describes it as a 25-year guide for handling flood risk, planning infrastructure and coping with growth and shifting weather. After the vote, residents had 30 days, through Oct. 21, to review the final report."
     },
     {
       "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
+      "heading": "What is in the plan",
+      "id": "what-is-in-the-plan"
     },
     {
       "kind": "p",
-      "text": "The plan reflects several years of work examining the town's stormwater system, waterways, drainage infrastructure, flood-prone areas and future development, using technical studies, modelling, surveys and public engagement. It identifies risks, evaluates solutions and recommends mitigation measures and implementation strategies."
+      "text": "Several years of study went into it: the town's drainage system, waterways, flood-prone spots and expected development, examined through technical studies, modelling, surveys and public engagement. It names risks, tests possible fixes and sets out ways to reduce them and carry them out. The Town says it works alongside its Climate Change Adaptation Plan, and that more intense rainfall is part of the thinking."
     },
     {
       "kind": "p",
-      "text": "Council directed staff to consider implementing the recommendations through future capital plans and operating budget deliberations. The recommendations may also inform infrastructure renewal, development reviews and applications for outside funding."
+      "text": "Council told staff to consider the recommendations in coming capital plans and operating budgets. They may also shape infrastructure renewal, development reviews and bids for outside funding."
     },
     {
       "kind": "section",
@@ -62,7 +62,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town said individual construction and development projects will continue to go through the usual planning, budget, regulatory, environmental and Council approval processes."
+      "text": "No single plan removes flood risk, the Town cautions. Individual building and development projects continue through the usual planning, budget, regulatory, environmental and council processes. The Town has a project page on collingwood.ca."
     }
   ],
   "sources": [

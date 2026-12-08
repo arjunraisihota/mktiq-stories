@@ -2,49 +2,49 @@
   "slug": "sarnia-st-john-fisher-forest-school-addition-funding",
   "review": {
     "status": "approved",
-    "by": "SarniaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
-  "headline": "Province approves $6.16M for St. John Fisher Catholic School addition in Forest",
-  "homeHeadline": "Forest school addition gets $6.16M approval",
-  "dek": "The Ministry of Education approved $6,156,808 for a six-classroom addition, expanded child care and a new parking lot at St. John Fisher Catholic School in Forest, the St. Clair Catholic board said on Sept. 9.",
-  "summary": "The Ministry of Education approved $6,156,808 for a six-classroom addition and 18 new child care spaces at St. John Fisher Catholic School in Forest.",
+  "headline": "Province OKs $6.16M for St. John Fisher school addition in Forest",
+  "homeHeadline": "Forest school gets $6.16M for expansion",
+  "dek": "The Education Ministry's approval covers six new classrooms, more child care space and a new lot at St. John Fisher Catholic School, the St. Clair Catholic board announced Sept. 9.",
+  "summary": "Ontario's Education Ministry approved $6,156,808 to expand St. John Fisher Catholic School in Forest, with six classrooms and 18 child care spaces.",
   "tldr": [
-    "The Ministry of Education approved $6,156,808.",
-    "The project adds six classrooms, 92 pupil places and 18 child care spaces.",
-    "It also includes a kindergarten classroom upgrade and a new 13-space parking lot."
+    "The Ministry approval totals $6,156,808.",
+    "The project adds 92 pupil places and 18 child care spaces.",
+    "Scope also includes two reworked classrooms for child care, a kindergarten room upgrade and a 13-space parking lot."
   ],
-  "whyItMatters": "The addition adds school and child care capacity in Forest, in the St. Clair Catholic board's Sarnia-Lambton area.",
+  "whyItMatters": "More room for students and young children in Forest. The board says the money sits within a $1.6-billion provincial investment in schools.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-09-09",
   "author": "SarniaIQ Newsroom",
   "topic": "schools",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Funding approved for St. John Fisher addition",
-  "seoDescription": "The province approved $6.16 million for a six-classroom addition and 18 child care spaces at St. John Fisher Catholic School in Forest.",
+  "seoTitle": "Ontario approves $6.16M for St. John Fisher school addition",
+  "seoDescription": "The province approved $6,156,808 to add six classrooms and 18 child care spaces at St. John Fisher Catholic School in Forest.",
   "body": [
     {
       "kind": "section",
-      "heading": "What was approved",
-      "id": "what-was-approved"
+      "heading": "What the money covers",
+      "id": "what-the-money-covers"
     },
     {
       "kind": "p",
-      "text": "The Ministry of Education has approved more than $6.1 million, specifically $6,156,808, for an upgrade and expansion of St. John Fisher Catholic School in Forest, the St. Clair Catholic District School Board said on Sept. 9."
+      "text": "The St. Clair Catholic District School Board said on Sept. 9 that the Ministry of Education approved $6,156,808 for an expansion of St. John Fisher Catholic School in Forest."
     },
     {
       "kind": "list",
       "items": [
-        "A six-classroom addition",
-        "Renovation and repurposing of two existing classrooms to expand child care programming",
+        "Six new classrooms",
+        "Two existing classrooms reworked to widen child care",
         "Upgrades to a kindergarten classroom",
-        "A new 13-space parking lot"
+        "A new parking lot with 13 spaces"
       ]
     },
     {
       "kind": "p",
-      "text": "The project will increase the school's capacity by 92 pupil places and add 18 new child care spaces."
+      "text": "Capacity grows by 92 pupil places, and child care by 18 spaces. The board says the funding sits within a province-wide $1.6-billion schools investment."
     },
     {
       "kind": "section",
@@ -53,7 +53,7 @@
     },
     {
       "kind": "p",
-      "text": "The board's announcement does not give a construction start date or completion date. St. Clair Catholic serves Sarnia-Lambton and Chatham-Kent; the school is in Forest, not in the city of Sarnia."
+      "text": "The announcement gives no construction start or completion date."
     }
   ],
   "sources": [
@@ -64,5 +64,6 @@
       "retrieved": "2026-12-07",
       "published": "2026-09-09"
     }
-  ]
+  ],
+  "whatsNext": "The board's Sept. 9 announcement gives no start or finish date."
 }

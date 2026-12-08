@@ -1,41 +1,42 @@
 {
   "slug": "brantford-general-hospital-choosing-wisely-canada-quality-improvement-hospital-one-of-three-ontario",
-  "headline": "Brant Community Healthcare System recognized as Choosing Wisely Canada hospital",
-  "homeHeadline": "BCHS earns Choosing Wisely Canada recognition",
-  "dek": "Brant Community Healthcare System has been recognized as a Choosing Wisely Canada Hospital with Quality Improvement Status, one of just three hospitals in Ontario with the designation, it said Nov. 4.",
-  "summary": "Brant Community Healthcare System was recognized as a Choosing Wisely Canada Hospital with Quality Improvement Status, one of three Ontario hospitals with the designation.",
+  "headline": "Brant hospital system earns Choosing Wisely Canada quality status",
+  "homeHeadline": "Brant hospitals win Choosing Wisely Canada recognition",
+  "dek": "Brant Community Healthcare System, which runs Brantford General and The Willett in Paris, says only three Ontario hospitals hold the designation. It announced the news on Nov. 4.",
+  "summary": "Brant Community Healthcare System announced on Nov. 4 that it is a Choosing Wisely Canada Hospital with Quality Improvement Status, one of three in Ontario.",
   "tldr": [
-    "BCHS is one of three Ontario hospitals with the Quality Improvement designation.",
-    "One initiative asked whether all routine elective surgery patients need the same preoperative blood tests."
+    "BCHS says it is one of just three Ontario hospitals with the quality improvement designation.",
+    "The program aims to cut tests and treatments patients do not need.",
+    "One BCHS project examined whether all routine elective surgery patients need identical blood tests before surgery."
   ],
-  "whyItMatters": "Choosing Wisely Canada works with health-care organizations to reduce unnecessary tests, treatments and procedures.",
+  "whyItMatters": "The recognition signals an effort to avoid unnecessary tests and procedures, which can spare patients needless care and save hospital resources.",
   "eventDate": "2026-11-04",
   "topic": "neighbourhoods",
   "townWide": true,
-  "seoTitle": "BCHS named Choosing Wisely Canada hospital",
-  "seoDescription": "Brant Community Healthcare System is one of three Ontario hospitals recognized with Choosing Wisely Canada Quality Improvement Status.",
+  "seoTitle": "Brant hospital system earns Choosing Wisely Canada status",
+  "seoDescription": "Brant Community Healthcare System is one of three Ontario hospitals recognized with Choosing Wisely Canada Quality Improvement status.",
   "body": [
     {
       "kind": "section",
-      "heading": "What's happening",
+      "heading": "What was announced",
       "id": "whats-happening"
     },
     {
       "kind": "p",
-      "text": "Brant Community Healthcare System (BCHS), which runs Brantford General Hospital and The Willett Urgent Care Centre in Paris, said on Nov. 4 that it has been recognized as a Choosing Wisely Canada Hospital with Quality Improvement Status. The hospital says it is one of just three hospitals in Ontario with the recognition."
+      "text": "Brant Community Healthcare System (BCHS) said on Nov. 4 that Choosing Wisely Canada has named it a Hospital with Quality Improvement Status. BCHS operates Brantford General Hospital and The Willett Urgent Care Centre in Paris. It says just three hospitals in Ontario hold this recognition."
     },
     {
       "kind": "section",
-      "heading": "Key details",
+      "heading": "What it means",
       "id": "key-details"
     },
     {
       "kind": "p",
-      "text": "Choosing Wisely Canada works with health-care organizations to reduce unnecessary tests, treatments and procedures. Hospitals earn the designation through initiatives such as Using Blood Wisely and Using Labs Wisely and quality improvement projects based on the program's recommendations."
+      "text": "Choosing Wisely Canada works with health organizations nationwide to reduce tests, treatments and procedures that patients do not need, and to support honest conversations between patients and clinicians. Hospitals qualify by taking part in efforts such as Using Blood Wisely and Using Labs Wisely, and by running improvement projects built on the program's recommendations and toolkits."
     },
     {
       "kind": "p",
-      "text": "One BCHS project asked whether all patients undergoing routine elective surgery need the same preoperative blood tests. The post does not give results."
+      "text": "One BCHS project asked whether every patient headed for routine elective surgery really needs the same pre-surgery blood work. The announcement does not report what it found."
     }
   ],
   "sources": [
@@ -49,10 +50,11 @@
   ],
   "review": {
     "status": "approved",
-    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "author": "BrantfordIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "whatsNext": "BCHS has not published results for its blood-test project in the post. More is in its InsideBCHS newsletter."
 }

@@ -2,37 +2,41 @@
   "slug": "richmond-hill-dave-barrow-civic-square-construction-yonge-major-mackenzie",
   "review": {
     "status": "approved",
-    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "legacy-rewrite-editor",
+    "at": "2026-12-08"
   },
   "publishedAt": "2026-12-07",
   "author": "RichmondHillIQ Newsroom",
   "neighbourhoods": [],
-  "headline": "Richmond Hill broke ground on Dave Barrow Civic Square in July; construction runs to 2027",
-  "homeHeadline": "Dave Barrow Civic Square: groundbreaking held, construction under way",
-  "dek": "Richmond Hill held a groundbreaking July 15 for a park beside the Central Library with an outdoor stage, a winter rink and trails. The City says construction runs until the end of 2027.",
-  "summary": "Richmond Hill started construction in July on Dave Barrow Civic Square at Yonge Street and Major Mackenzie Drive West, with work expected to continue through the end of 2027.",
+  "headline": "Dave Barrow Civic Square construction under way in Richmond Hill",
+  "homeHeadline": "Dave Barrow Civic Square work under way",
+  "dek": "Council broke ground July 15 on the park at Yonge Street and Major Mackenzie Drive West. The City's project page now points to an early 2028 finish.",
+  "summary": "Richmond Hill has started building Dave Barrow Civic Square beside the Central Library. A July release said work would last to the end of 2027, but the project page now says early 2028.",
   "tldr": [
-    "Construction began after a July 15 groundbreaking, at the southwest corner of Yonge Street and Major Mackenzie Drive West.",
-    "The City says work runs from summer 2026 until the end of 2027.",
-    "Plans include an outdoor amphitheatre, a seasonal skating rink, an events plaza and trails."
+    "Council held a groundbreaking July 15; the City's project page lists construction as under way.",
+    "The City's two pages differ on timing: the July release says summer 2026 to end of 2027, the project page says late summer 2026 to early 2028, weather permitting.",
+    "The park is to include an outdoor stage, a winter rink that turns into an events lawn, a plaza, trails and a teaching garden."
   ],
-  "whyItMatters": "The square will be the city’s sixth destination park and is meant to serve as a gateway to the historic Village area beside the Central Library.",
+  "whyItMatters": "It will be the city's sixth destination park, a gateway to the historic Village area at one of Richmond Hill's busiest corners.",
   "eventDate": "2026-07-15",
   "topic": "development",
   "townWide": true,
-  "seoTitle": "Dave Barrow Civic Square groundbreaking, Richmond Hill",
-  "seoDescription": "Richmond Hill broke ground July 15 on Dave Barrow Civic Square at Yonge Street and Major Mackenzie Drive West; construction is to run to the end of 2027.",
+  "seoTitle": "Dave Barrow Civic Square: Richmond Hill construction under way",
+  "seoDescription": "Richmond Hill is building Dave Barrow Civic Square at Yonge Street and Major Mackenzie Drive West. The City's project page targets early 2028.",
   "status": "under-implementation",
   "body": [
     {
       "kind": "section",
       "heading": "What's happening",
-      "id": "whats-happening"
+      "id": "what-s-happening"
     },
     {
       "kind": "p",
-      "text": "The City of Richmond Hill said in July that it was starting construction of Dave Barrow Civic Square, and its Parks Projects page now lists construction as underway. Council held a groundbreaking July 15 at the southwest corner of Yonge Street and Major Mackenzie Drive West, on green space beside the Richmond Hill Public Library’s Central Branch. Members of former Mayor Dave Barrow’s family attended."
+      "text": "Richmond Hill council held a groundbreaking on July 15 for Dave Barrow Civic Square, a park planned beside the Central Branch of the town's public library, on the southwest corner of Yonge Street and Major Mackenzie Drive West. Family of former Mayor Dave Barrow attended. The City's Parks Projects page now lists construction as under way."
+    },
+    {
+      "kind": "p",
+      "text": "The City's two pages differ on schedule. The July news release said building would run from summer 2026 to the end of 2027 (and elsewhere said work was expected to start in the fall). The Parks Projects page, read Dec. 8, expects a late-summer 2026 start and an early-2028 finish, weather permitting."
     },
     {
       "kind": "section",
@@ -42,11 +46,11 @@
     {
       "kind": "list",
       "items": [
-        "The Richmond Hill Bowl and Bowl Stage, an outdoor amphitheatre and permanent stage",
+        "An outdoor amphitheatre with a permanent stage, called the Richmond Hill Bowl",
         "Illuminated Richmond Hill letters with programmable lighting",
-        "A seasonal skating rink that converts to an events lawn",
+        "A refrigerated winter skating rink that turns into an events lawn in other seasons",
         "An events plaza and terrace",
-        "Woodlands, a pollinator meadow, a natural grass meadow and a marsh, linked by trails",
+        "Woodlands, meadows and a marsh linked by new trails",
         "A teaching garden"
       ]
     },
@@ -65,7 +69,7 @@
         },
         {
           "label": "Construction",
-          "value": "Summer 2026 to end of 2027 (City)"
+          "value": "Started 2026; City pages say end of 2027 or early 2028"
         },
         {
           "label": "Park plan approved",
@@ -73,13 +77,13 @@
         },
         {
           "label": "Status",
-          "value": "Under construction"
+          "value": "Under construction, per the City's Parks Projects page"
         }
       ]
     },
     {
       "kind": "p",
-      "text": "The park preserves the existing memorial bench and Dave Barrow’s sandblasted quote. Barrow served Richmond Hill for more than 30 years, including as mayor from 2006 to 2021."
+      "text": "The design keeps the existing memorial bench and Barrow's sandblasted quote. Barrow served the town for more than 30 years and was mayor from 2006 to 2021."
     }
   ],
   "sources": [
@@ -96,5 +100,6 @@
       "url": "https://www.richmondhill.ca/ParksProjects",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "whatsNext": "Check richmondhill.ca/ParksProjects for current timing; the page expects an early 2028 finish."
 }
