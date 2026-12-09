@@ -1,0 +1,90 @@
+{
+  "slug": "kingston-transit-changes-routes-jan-to-intended-to-improve-service",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "Kingston Transit changes 4 routes from Jan. 4 to intended to improve service reliability",
+  "homeHeadline": "Kingston Transit changes 4 routes from Jan. 4 to intended to improve",
+  "dek": "New timetables are at KingstonTransit.ca, or call 613-546-0000.",
+  "summary": "New timetables are at KingstonTransit.ca, or call 613-546-0000.",
+  "tldr": [
+    "Timetables: KingstonTransit.ca.",
+    "Questions: 613-546-0000."
+  ],
+  "whyItMatters": "Riders on the routes listed should check the new timetables before Jan. 4.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "17:58",
+  "author": "KingstonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kingston Transit changes 4 routes from Jan. 4 to intended",
+  "seoDescription": "New timetables are at KingstonTransit.ca, or call 613-546-0000.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Service changes take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Kingston Transit changes 4 routes on Monday, Jan. 4, in response to intended to improve service reliability."
+    },
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "the-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Monday, Jan. 4"
+        },
+        {
+          "label": "Contact",
+          "value": "613-546-0000"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "The routes",
+      "id": "the-routes"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Express 501/502: minor schedule updates.",
+        "Express 701/702: minor schedule updates.",
+        "Route 4: minor schedule updates.",
+        "Route 10: minor schedule updates."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the City of Kingston, linked under Sources."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "Kingston Transit announces January service updates to support reliable travel",
+      "url": "https://www.cityofkingston.ca/news/posts/kingston-transit-announces-january-service-updates-to-support-reliable-travel/",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "clarington-bowmanville-hospital-main-entrance-to-close-temporarily-in",
+  "review": {
+    "status": "approved",
+    "by": "ClaringtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "Bowmanville Hospital main entrance to close temporarily in December",
+  "homeHeadline": "Bowmanville Hospital main entrance to close temporarily",
+  "dek": "Parking changes take effect Friday, December 18, 2026, when most of the existing hospital lot becomes part of the construction site.",
+  "summary": "Main entrance closes for up to five days the week of Monday, December 14; parking changes start Friday, December 18.",
+  "tldr": [
+    "Alternate entrances during the closure are the Eye Care Centre, the Staff Stairwell across from the gazebo, and the Emergency Department.",
+    "Pick-ups and drop-offs under 15 minutes are free during the closure.",
+    "Major construction is expected to start in early 2027, and Lakeridge Health will keep sharing updates."
+  ],
+  "whyItMatters": "Residents visiting Bowmanville Hospital should allow extra travel time and use the new lots and walking routes to reach the entrances.",
+  "whatsNext": "Major construction is expected to start in early 2027, and Lakeridge Health will keep sharing updates as the redevelopment progresses.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "17:58",
+  "author": "ClaringtonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "seoTitle": "Bowmanville Hospital entrance closure and parking changes",
+  "seoDescription": "Bowmanville Hospital main entrance closes up to five days from December 14. New parking lots start December 18. Details from Lakeridge Health.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Main entrance closes for up to five days while the canopy is removed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "New parking arrangements take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Lakeridge Health says the main entrance to Bowmanville Hospital will close for up to five days while crews remove the canopy, starting the week of Monday, December 14, 2026. During that week, team members, patients and families should use one of these alternate entrances:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Eye Care Centre entrance",
+        "Staff Stairwell entrance, across from the gazebo",
+        "Emergency Department entrance, for use only when needed so emergency access stays clear"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Patient pick-up and drop-off move to the Eye Care Centre entrance during the closure. Pick-ups and drop-offs under 15 minutes are free, and temporary signs will guide patients and visitors to the alternate entrances."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking changes",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "As of Friday, December 18, 2026, most of the existing hospital lot becomes part of the construction site. Accessible permit and short-stay parking stays onsite, and these areas will be available:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Patients and visitors: Queen Street Lot, entered from 6 Queen Street",
+        "Accessible permit and short-stay parking: Prince Street Lot and the Eye Care Centre lot, for Eye Care Centre patients and visitors only",
+        "Lakeridge Health team: the north part of the Queen Street Lot, entered from St. George Street, and the temporary Galbraith Court Lot at 100 Galbraith Court"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Leave more time to park and walk in, and follow the marked pedestrian routes and posted signs. Lakeridge Health suggests transit, taxi services or carpooling where possible, and an updated map is at lh.ca/parkingupdates."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Lakeridge Health",
+      "title": "Parking Changes and Temporary Main Entrance Closure Ahead at Bowmanville Hospital",
+      "url": "https://www.lh.ca/news-and-stories/posts/parking-changes-and-temporary-main-entrance-closure-ahead-at-bowmanville-hospital/",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-09"
+    }
+  ]
+}
