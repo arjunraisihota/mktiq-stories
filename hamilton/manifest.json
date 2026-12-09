@@ -1,6 +1,16 @@
 {
- "version": "2026-12-09T01:56:17.460Z",
+ "version": "2026-12-09T02:31:09.885Z",
  "stories": [
+  {
+   "slug": "hamilton-1310-south-service-road-249-homes-zoning-application",
+   "v": "5275c8a3d1",
+   "d": "2026-10-26"
+  },
+  {
+   "slug": "hamilton-166-186-ferguson-avenue-north-seven-towers-2191-units-application",
+   "v": "86e4cea8a6",
+   "d": "2026-01-13"
+  },
   {
    "slug": "hamilton-184-homewood-avenue-six-unit-three-storey-rezoning-comments-due-dec-25",
    "v": "9302148624",
@@ -20,6 +30,16 @@
    "slug": "hamilton-2051-population-projection-840808-ministry-of-finance-above-official-plan-forecast",
    "v": "4b599fed7f",
    "d": "2026-07-20"
+  },
+  {
+   "slug": "hamilton-228-mcneilly-road-1069-highway-8-stoney-creek-111-townhouses-public-meeting-december-1-2026",
+   "v": "01035cfef5",
+   "d": "2026-11-19"
+  },
+  {
+   "slug": "hamilton-388-392-concession-street-10-storey-176-units-application",
+   "v": "3c9d7af896",
+   "d": "2026-06-05"
   },
   {
    "slug": "hamilton-5-13-lake-avenue-south-council-motion-discontinue-affordable-housing-december-9-2026",
@@ -87,6 +107,11 @@
    "d": "2026-09-01"
   },
   {
+   "slug": "hamilton-election-day-2026-polls-id-results",
+   "v": "b79adbfbfa",
+   "d": "2026-10-21"
+  },
+  {
    "slug": "hamilton-electric-vehicle-parking-zoning-rules-no-longer-enforced-bill-98",
    "v": "e1f61e2fc9",
    "d": "2026-09-25"
@@ -122,6 +147,11 @@
    "d": "2026-11-17"
   },
   {
+   "slug": "hamilton-hsr-annual-customer-survey-closes-november-1",
+   "v": "6b6dcb74b9",
+   "d": "2026-10-25"
+  },
+  {
    "slug": "hamilton-hsr-explained-fares-transfers-service-alerts",
    "v": "0e3c19a3f8",
    "d": "2026-10-25"
@@ -140,6 +170,11 @@
    "slug": "hamilton-huntington-park-pool-closed-dec-8-to-jan-6-ancaster-warm-pool-closed-until-spring-2027",
    "v": "971a58c56a",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "hamilton-hwdsb-human-rights-equity-advisory-committee-parent-applications-november-20",
+   "v": "cc6da82556",
+   "d": "2026-11-09"
   },
   {
    "slug": "hamilton-liquor-licence-applications-westdale-cafe-eds-sports-bar-ancaster-funeral-home-december-2026",
@@ -172,6 +207,11 @@
    "d": "2026-10-20"
   },
   {
+   "slug": "hamilton-national-housing-day-november-20-2026-city-hall",
+   "v": "9bcbd8159b",
+   "d": "2026-11-01"
+  },
+  {
    "slug": "hamilton-patty-crunch-halal-smash-burgers-opens-85-john-street-south-downtown",
    "v": "360417444b",
    "d": "2026-10-29"
@@ -195,6 +235,11 @@
    "slug": "hamilton-powell-park-birch-avenue-redevelopment-consultation-2026",
    "v": "bcf5ee3458",
    "d": "2026-09-29"
+  },
+  {
+   "slug": "hamilton-pro-hockey-ahl-islanders-affiliate-harry-howell-pwhl-morgan-firestone-arena",
+   "v": "ebc77467f5",
+   "d": "2026-05-14"
   },
   {
    "slug": "hamilton-redeemer-university-master-of-arts-reformed-thought-applications-december-fall-2027",
@@ -245,6 +290,16 @@
    "slug": "hamilton-stormwater-pond-upper-james-dickenson-english-church-diesel-spill-cleanup-491675",
    "v": "d468031ad2",
    "d": "2026-11-23"
+  },
+  {
+   "slug": "hwcdsb-trustees-elect-mark-valvasori-chair-john-valvasori-vice-chair-inaugural-meeting-november-17-2026",
+   "v": "f58f499e05",
+   "d": "2026-11-17"
+  },
+  {
+   "slug": "hwdsb-trustees-elect-todd-white-chair-abby-zaitley-vice-chair-inaugural-meeting-november-16-2026",
+   "v": "1a8106236e",
+   "d": "2026-11-16"
   }
  ],
  "removed": []

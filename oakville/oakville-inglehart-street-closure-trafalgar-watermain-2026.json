@@ -1,0 +1,127 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "slug": "oakville-inglehart-street-closure-trafalgar-watermain-2026",
+  "headline": "Inglehart Street closed for four weeks from October 27 for Halton Region watermain work",
+  "dek": "Inglehart Street North, between Trafalgar Road and Cornwall Road, will be closed from October 27 to November 24, 2026 for watermain and wastewater improvements. Local access will be maintained.",
+  "summary": "Month-long closure of Inglehart Street North for Region watermain and wastewater work.",
+  "tldr": [
+    "Inglehart Street North closes from October 27 to November 24, 2026 for Halton Region watermain and wastewater main improvements.",
+    "Local access will be maintained; through traffic should use Trafalgar Road, Cornwall Road, Reynolds Street and Spruce Street.",
+    "Contact Access Halton at 905-825-6000 for questions."
+  ],
+  "whyItMatters": "Drivers who use Inglehart Street between Trafalgar and Cornwall will need to find an alternate route for a month.",
+  "publishedAt": "2026-10-14",
+  "updatedAt": "2026-12-08",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Inglehart Street closed Oct. 27 to Nov. 24: watermain work",
+  "seoDescription": "Inglehart Street North in Oakville was closed Oct. 27 to Nov. 24, 2026 for Halton Region water and wastewater work on Trafalgar Road. Status and detours.",
+  "keyDates": [
+    {
+      "date": "2026-10-27",
+      "precision": "day",
+      "label": "Closure begins",
+      "calendarLabel": "Inglehart Street North closes for watermain work",
+      "event": "inglehart-street-north-closure-2026",
+      "detail": "Inglehart Street North, Trafalgar Road to Cornwall Road.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-24",
+      "precision": "day",
+      "label": "Closure ends",
+      "calendarLabel": "Inglehart Street North closure ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Update, Dec. 8, 2026",
+      "id": "update-2026-12-08"
+    },
+    {
+      "kind": "p",
+      "text": "The November 24 end date given below has passed. Halton Region's project page, updated November 27, reports that the first phase of watermain construction is complete, including portions of Trafalgar Road between Inglehart Street North and Cornwall Road, and lists no current closure of Inglehart Street North. It restricts two northbound lanes on Trafalgar Road between Inglehart Street North and Cornwall Road from November 2, 2026 until project completion, currently anticipated in December 2027, and night work in the Trafalgar and Cornwall area until December 18, from 7 p.m. to 5 a.m."
+    },
+    {
+      "kind": "p",
+      "text": "Update, November 1: Halton Region's project page, updated October 30, says short closures are now expected on Inglehart Street North at both its Trafalgar Road and Cornwall Road ends, with one entrance to the street kept open at all times. During closures at the Cornwall end, eastbound Cornwall Road traffic for Inglehart is detoured south on Reynolds Street, west on Spruce Street and north on Trafalgar Road; during closures at the Trafalgar end, northbound Trafalgar Road traffic for Inglehart is detoured east on Cornwall Road. The closure to through traffic still runs to November 24. Separately, from Monday, November 2, Trafalgar Road will be down to one lane in each direction between Inglehart Street North and Cornwall Road until the project is complete, currently anticipated in December 2027. OakvilleIQ's November 1 story has the details."
+    },
+    {
+      "kind": "section",
+      "heading": "What is happening",
+      "id": "what"
+    },
+    {
+      "kind": "p",
+      "text": "Inglehart Street North, from Trafalgar Road to Cornwall Road, will be closed starting Tuesday, October 27, 2026 for the Halton Region Trafalgar Road Watermain and Wastewater Main Improvements project, the Town of Oakville said in an October 13 service disruption notice. The closure is expected to last until Tuesday, November 24."
+    },
+    {
+      "kind": "section",
+      "heading": "Detour and local access",
+      "id": "detour"
+    },
+    {
+      "kind": "p",
+      "text": "Local access to properties along Inglehart Street will be maintained during the work. Through traffic should follow the posted detour: Trafalgar Road, Cornwall Road, Reynolds Street and Spruce Street."
+    },
+    {
+      "kind": "section",
+      "heading": "Contact",
+      "id": "contact"
+    },
+    {
+      "kind": "p",
+      "text": "The work is a Halton Region project. Questions should be directed to Access Halton at 905-825-6000."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Trafalgar Road Water and Wastewater Improvements, South Oakville",
+      "url": "https://www.halton.ca/for-residents/infrastructure-and-growth/road-water-wastewater-construction/trafalgar-water-wastewater-improvements",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Inglehart Street starting October 27, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-inglehart-street-starting-october-27-2026/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-14"
+    },
+    {
+      "publisher": "Halton Region",
+      "title": "Trafalgar Road Water and Wastewater Improvements, South Oakville",
+      "url": "https://www.halton.ca/for-residents/infrastructure-and-growth/road-water-wastewater-construction/trafalgar-water-wastewater-improvements",
+      "retrieved": "2026-11-01"
+    }
+  ],
+  "relatedStories": [
+    "trafalgar-road-lane-restrictions-inglehart-cornwall-2026-2027"
+  ],
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "text": "Added the project status as of December 8, per Halton Region's project page updated November 27; linked the road closures guide."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Closures now:",
+      "label": "Oakville road closures",
+      "href": "/road-closures/"
+    }
+  ],
+  "newsDate": "2026-10-14"
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T01:56:17.457Z",
+ "version": "2026-12-09T02:31:09.883Z",
  "stories": [
   {
    "slug": "brant-hills-library-reopens-october-2026",
@@ -102,9 +102,19 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "burlington-lake-ontario-shoreline-flood-erosion-mapping-open-house-nov-17-2026",
+   "v": "d24d2add4b",
+   "d": "2026-11-05"
+  },
+  {
    "slug": "burlington-loose-leaf-collection-nov-9-2026-zone-dates",
    "v": "640f15fa05",
    "d": "2026-10-23"
+  },
+  {
+   "slug": "burlington-new-street-closed-november-18-2026-strathcona-drive-belvenia-road-fire-captain-memorial",
+   "v": "2e6fd7c94b",
+   "d": "2026-11-17"
   },
   {
    "slug": "burlington-outdoor-tennis-pickleball-courts-close-dec-9",
@@ -137,6 +147,11 @@
    "d": "2026-05-02"
   },
   {
+   "slug": "burlington-school-info-nights-kindergarten-fall-2026",
+   "v": "e48053da6c",
+   "d": "2026-10-09"
+  },
+  {
    "slug": "burlington-transit-fare-change-january-1-2026",
    "v": "579d44d007",
    "d": "2025-12-11"
@@ -162,9 +177,19 @@
    "d": "2026-10-02"
   },
   {
+   "slug": "halton-appleby-line-no-2-side-road-mcea-study-pic-nov-2026",
+   "v": "f440d43eb2",
+   "d": "2026-11-09"
+  },
+  {
    "slug": "shake-shack-burlington-4511-dundas-street-opening-december-2026",
    "v": "b8cf53817c",
    "d": "2026-11-03"
+  },
+  {
+   "slug": "spruce-avenue-closure-extended-roadwork-2027",
+   "v": "2f9494be57",
+   "d": "2026-09-29"
   }
  ],
  "removed": []

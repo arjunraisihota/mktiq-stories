@@ -1,0 +1,113 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-25"
+  },
+  "slug": "oakville-transit-november-1-2026-schedule-updates",
+  "headline": "Oakville Transit changes trip times on five routes from November 1, and Route 14A is back on its regular routing",
+  "dek": "From Sunday, November 1, one trip each on Routes 3, 28 and 37/37A and morning school-day service on Routes 80/80N and 84 get new times. Route 14A returned to its regular routing on October 20 after the RioCan Centre construction ended.",
+  "summary": "Oakville Transit updates trip times on five routes from November 1; Route 14A is back on its regular routing.",
+  "tldr": [
+    "From Sunday, November 1, Oakville Transit updates the 6:16 a.m. Route 3 trip from South Oakville Centre and the 4:45 p.m. eastbound Route 28 trip from Bronte GO.",
+    "The 9:35 a.m. westbound Route 37/37A trip from Uptown Core Terminal, the 7 a.m. Route 80/80N morning service and the 7:36 a.m. Route 84 trip from Clearview also change.",
+    "Route 14A returned to its regular routing on October 20; stops #2253 and #2321 are back in service."
+  ],
+  "whyItMatters": "A trip that leaves at a different time than your habit can mean a missed bus on November 1, and the notice only says which trips changed, so riders need to check the route page.",
+  "publishedAt": "2026-10-25",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "glen-abbey",
+    "glenorchy"
+  ],
+  "seoTitle": "Oakville Transit Nov 1 schedule changes on five routes",
+  "seoDescription": "Oakville Transit updates trip times on Routes 3, 28, 37/37A, 80/80N and 84 from Nov. 1, 2026. Route 14A returned to regular routing Oct. 20.",
+  "keyDates": [
+    {
+      "date": "2026-11-01",
+      "precision": "day",
+      "label": "Updated trip times start on Routes 3, 28, 37/37A, 80/80N and 84",
+      "detail": "Check the updated timetable for your route on oakvilletransit.ca.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Five routes, specific trips",
+      "id": "november-1"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit's October 20 notice says trip times on five routes will be updated starting Sunday, November 1, 2026, and asks riders to check their schedules. The notice names specific trips rather than whole routes. It does not say what the old and new times are, so OakvilleIQ has not stated them; each route has its own updated timetable page on the transit website."
+    },
+    {
+      "kind": "facts",
+      "caption": "Trips updated from November 1, 2026 (Oakville Transit notice)",
+      "rows": [
+        {
+          "label": "Route 3, Third Line",
+          "value": "The trip leaving South Oakville Centre at 6:16 a.m."
+        },
+        {
+          "label": "Route 28, Glen Abbey North",
+          "value": "The eastbound trip leaving Bronte GO at 4:45 p.m."
+        },
+        {
+          "label": "Route 37/37A, Glenorchy",
+          "value": "The westbound trip leaving Uptown Core Terminal at 9:35 a.m."
+        },
+        {
+          "label": "Route 80/80N, Holy Trinity S.S.",
+          "value": "The morning service leaving at 7 a.m."
+        },
+        {
+          "label": "Route 84, Oakville Trafalgar H.S.",
+          "value": "The morning service from Clearview leaving at 7:36 a.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Route 14A is back on its regular routing",
+      "id": "route-14a"
+    },
+    {
+      "kind": "p",
+      "text": "A second notice dated October 20 says Route 14A resumed its regular routing effective immediately, because construction at the RioCan Centre has finished. Stops #2253 and #2321 are back in service. The notice links the earlier detour notice, which began September 24, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit lists its office at 430 Wyecroft Road and its phone line as 905-815-2020."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Schedule updates to multiple routes effective November 1, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/schedule-updates-to-multiple-routes-effective-november-1-2026/",
+      "published": "2026-10-20",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "Oakville Transit",
+      "title": "Route 14A resuming regular routing effective October 20, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/route-14a-resuming-regular-routing-effective-october-20-2026/",
+      "published": "2026-10-20",
+      "retrieved": "2026-10-25"
+    }
+  ],
+  "relatedStories": [
+    "oakville-transit-october-2026-detours-delays",
+    "oakville-transit-september-2026-service-changes"
+  ],
+  "seeAlso": [
+    {
+      "lead": "Current routes and alerts:",
+      "label": "Oakville Transit routes and service",
+      "href": "/transit/"
+    }
+  ],
+  "newsDate": "2026-10-25"
+}

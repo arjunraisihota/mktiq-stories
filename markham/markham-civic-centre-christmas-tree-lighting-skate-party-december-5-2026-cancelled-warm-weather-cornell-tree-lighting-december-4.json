@@ -1,0 +1,113 @@
+{
+  "slug": "markham-civic-centre-christmas-tree-lighting-skate-party-december-5-2026-cancelled-warm-weather-cornell-tree-lighting-december-4",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Markham cancels the Dec. 5 Civic Centre tree lighting and skate party, citing warm weather",
+  "dek": "The City says unseasonably warm temperatures affected preparations for the outdoor rink and the event will not be rescheduled; the Cornell tree lighting is listed for December 4.",
+  "summary": "Markham cancelled its December 5 Civic Centre tree lighting and skate party.",
+  "tldr": [
+    "The City says the Saturday, December 5 Christmas Tree Lighting and Skate Party at the Markham Civic Centre is cancelled.",
+    "The reason given is unseasonably warm temperatures affecting preparations for the outdoor rink.",
+    "The City's calendar lists the Cornell Tree Lighting on Friday, December 4 at 6:30 p.m. at The Mews Park."
+  ],
+  "whyItMatters": "Families planning for December 5 at the Civic Centre should not go; the City says there is no new date.",
+  "whatsNext": "The City lists the Cornell tree lighting for December 4 and Olde Tyme Christmas in Unionville starting December 5.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:44",
+  "eventDate": "2026-12-02",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Markham Dec. 5 tree lighting and skate party cancelled",
+  "seoDescription": "Markham cancelled the Dec. 5 Civic Centre tree lighting and skate party due to warm weather. Cornell's tree lighting is Dec. 4.",
+  "keyDates": [
+    {
+      "date": "2026-12-04",
+      "precision": "day",
+      "label": "Cornell Tree Lighting, The Mews Park",
+      "kind": "milestone",
+      "detail": "Listed 6:30 p.m. at 115 Country Glen Road.",
+      "time": "18:30"
+    },
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "Civic Centre Christmas Tree Lighting and Skate Party (cancelled)",
+      "kind": "milestone",
+      "detail": "Cancelled; the City says it will not be rescheduled."
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Update, Dec. 8, 2026",
+      "id": "update-2026-12-08"
+    },
+    {
+      "kind": "p",
+      "text": "The December 4 and December 5 dates have now passed. As of December 8, the City of Markham's event page for the Civic Centre Christmas Tree Lighting and Skate Party still says the December 5 event was cancelled and would not be rescheduled. The page gives no date for next year's event. Watch the City's event listings at markham.ca for 2027 dates once they are posted."
+    },
+    {
+      "kind": "section",
+      "heading": "The cancellation",
+      "id": "cancelled"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Markham's event page says that, due to unseasonably warm temperatures affecting preparations for the outdoor skating rink at the Markham Civic Centre, the Christmas Tree Lighting and Skate Party on Saturday, December 5 has been cancelled and will not be rescheduled."
+    },
+    {
+      "kind": "section",
+      "heading": "Other tree lightings on the City's calendar",
+      "id": "others"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Cornell Tree Lighting: Friday, December 4, 2026 at 6:30 p.m. in The Mews Park, 115 Country Glen Road, with hot chocolate and a countdown beside Cornell's volunteer-maintained skating rinks, according to the City's listing.",
+        "Olde Tyme Christmas tree lighting in Unionville: Saturday, December 5, listed at Crosby Memorial Community Centre, 210 Main Street. The Unionville BIA lists it for 6 to 6:30 p.m."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City's pages do not say whether either of these events is affected by the weather. Check the City's event listings before heading out."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Christmas Tree Lighting and Skate Party",
+      "url": "https://www.markham.ca/about-city-markham/events/christmas-tree-lighting-and-skate-party",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Christmas Tree Lighting and Skate Party",
+      "url": "https://www.markham.ca/about-city-markham/events/christmas-tree-lighting-and-skate-party",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Cornell Tree Lighting",
+      "url": "https://www.markham.ca/about-city-markham/events/event-listings/cornell-tree-lighting",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Unionville BIA",
+      "title": "Olde Tyme Christmas on Main Street Unionville",
+      "url": "https://unionville.ca/olde-tyme-christmas-on-main-street-unionville/",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "updatedAt": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "text": "Verified on the City of Markham's event page on December 8: the December 5 Civic Centre tree lighting and skate party remains listed as cancelled and not rescheduled, and no date for next year is posted. The Cornell and Unionville dates in the story have also passed."
+    }
+  ]
+}

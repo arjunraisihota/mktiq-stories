@@ -1,6 +1,16 @@
 {
- "version": "2026-12-09T01:56:17.462Z",
+ "version": "2026-12-09T02:31:09.887Z",
  "stories": [
+  {
+   "slug": "hdsb-milton-education-village-boundary-review",
+   "v": "47e5739f75",
+   "d": "2026-09-09"
+  },
+  {
+   "slug": "milton-2026-election-night-results-when-and-where",
+   "v": "ce53e28771",
+   "d": "2026-10-25"
+  },
   {
    "slug": "milton-2026-election-results-george-minakakis-mayor",
    "v": "fa6cc784a1",
@@ -10,6 +20,11 @@
    "slug": "milton-2026-road-construction",
    "v": "7a4dce8c9e",
    "d": "2026-10-08"
+  },
+  {
+   "slug": "milton-2027-budget-phone-survey-forum-research-november-2-27",
+   "v": "8c4c12e7a6",
+   "d": "2026-11-01"
   },
   {
    "slug": "milton-campbellville-christmas-parade-guelph-line-closure-december-20",
@@ -42,6 +57,11 @@
    "d": "2026-10-22"
   },
   {
+   "slug": "milton-data-centre-planning-study-interim-control-bylaw-defeated",
+   "v": "a6d578448f",
+   "d": "2026-09-14"
+  },
+  {
    "slug": "milton-hdsb-plan-elementary-utilization-154-per-cent-2040-boundary-reviews-milton-heights-martin-street",
    "v": "29bd123db9",
    "d": "2025-12-01"
@@ -60,6 +80,11 @@
    "slug": "milton-massage-therapist-charged-sexual-assault-additional-victim-november-2026",
    "v": "927896ca9e",
    "d": "2026-11-19"
+  },
+  {
+   "slug": "milton-omagh-three-draft-options-old-britannia-road-building-heights-survey-2026",
+   "v": "b93fd32fc6",
+   "d": "2026-11-10"
   },
   {
    "slug": "milton-property-tax-portal-launch-2026",

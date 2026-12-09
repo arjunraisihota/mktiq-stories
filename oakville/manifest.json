@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T01:56:17.465Z",
+ "version": "2026-12-09T02:31:09.890Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -7,9 +7,19 @@
    "d": "2026-10-09"
   },
   {
+   "slug": "falgarwood-joshua-creek-boundary-review",
+   "v": "1e8b1208dd",
+   "d": "2026-09-05"
+  },
+  {
    "slug": "halton-regional-chair-appointed-not-elected-2026",
    "v": "0ac63a4785",
    "d": "2026-10-21"
+  },
+  {
+   "slug": "halton-school-boards-advisory-committees-recruiting-2026",
+   "v": "23f6560ffa",
+   "d": "2026-10-20"
   },
   {
    "slug": "hdsb-ap-ib-istem-apex-applications-november-30-2026",
@@ -107,9 +117,19 @@
    "d": "2026-11-09"
   },
   {
+   "slug": "oakville-election-night-what-to-watch-2026",
+   "v": "c04be8f403",
+   "d": "2026-10-20"
+  },
+  {
    "slug": "oakville-fall-loose-leaf-collection-2026",
    "v": "91bca50b1c",
    "d": "2026-10-09"
+  },
+  {
+   "slug": "oakville-fireworks-by-law-bronte-youth-gatherings-higher-fines-2026",
+   "v": "d96d223055",
+   "d": "2026-04-27"
   },
   {
    "slug": "oakville-growth-study-2051-159600-residents-68100-homes-strategic-growth-areas",
@@ -142,9 +162,19 @@
    "d": "2026-11-26"
   },
   {
+   "slug": "oakville-how-to-vote-2026-election",
+   "v": "7fe47d2b41",
+   "d": "2026-10-14"
+  },
+  {
    "slug": "oakville-hydro-2027-rates-application-bill-decrease",
    "v": "6524b418e1",
    "d": "2026-10-20"
+  },
+  {
+   "slug": "oakville-inglehart-street-closure-trafalgar-watermain-2026",
+   "v": "2735235627",
+   "d": "2026-10-14"
   },
   {
    "slug": "oakville-khalsa-gate-old-bronte-road-reconstruction-construction-2027-completion-march-2028",
@@ -177,6 +207,11 @@
    "d": "2026-11-18"
   },
   {
+   "slug": "oakville-october-2026-road-closures",
+   "v": "ee177582f2",
+   "d": "2026-10-10"
+  },
+  {
    "slug": "oakville-remembrance-day-2026-ceremonies",
    "v": "438353b924",
    "d": "2026-10-10"
@@ -207,9 +242,24 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "oakville-transit-november-1-2026-schedule-updates",
+   "v": "c08e30a394",
+   "d": "2026-10-25"
+  },
+  {
+   "slug": "oakville-transit-october-2026-detours-delays",
+   "v": "7b30f3606d",
+   "d": "2026-10-10"
+  },
+  {
    "slug": "oakville-transit-stop-2109-trafalgar-dundas-moves-15-metres-south-dec-15",
    "v": "0084c39c8f",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "oakville-ward-1-southeast-campus-of-parks-study-2026",
+   "v": "75361a48df",
+   "d": "2026-11-09"
   },
   {
    "slug": "oakville-west-river-wastewater-pumping-station-study-resumes-public-meeting-january-27-2027",
