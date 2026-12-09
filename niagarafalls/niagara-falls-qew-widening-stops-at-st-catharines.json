@@ -1,0 +1,83 @@
+{
+  "slug": "niagara-falls-qew-widening-stops-at-st-catharines",
+  "review": {
+    "status": "approved",
+    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "QEW widening toward Niagara would stop at St. Catharines, Government of Ontario says",
+  "homeHeadline": "QEW widening toward Niagara would stop at St. Catharines",
+  "dek": "The Government of Ontario is starting design and environmental assessment work to widen the QEW, which it calls a key corridor serving Niagara Falls.",
+  "summary": "Ontario is starting design work on a QEW widening that ends at Highway 406 in St. Catharines.",
+  "tldr": [
+    "The widening runs 45 kilometres, starting at the Burlington Skyway.",
+    "It includes one high-occupancy vehicle lane in each direction.",
+    "One more general-purpose lane depends on traffic analysis."
+  ],
+  "whyItMatters": "The added lanes end before Niagara Falls, but they cover the stretch that drivers and visitors use to reach the city from Hamilton and Burlington.",
+  "whatsNext": "The design and environmental assessment will help settle the scope and finish the engineering needed before construction begins.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "00:32",
+  "newsDate": "2026-12-08",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "QEW widening and Niagara Falls: what Ontario is planning",
+  "seoDescription": "Ontario is starting design and environmental assessment work to widen the QEW from the Burlington Skyway to Highway 406 in St. Catharines.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What it means for Niagara Falls",
+      "id": "niagara-falls"
+    },
+    {
+      "kind": "p",
+      "text": "The widened stretch stops at Highway 406 in St. Catharines. The province ties the project to tourism and to congestion on the route into Niagara Region."
+    },
+    {
+      "kind": "quote",
+      "text": "By advancing the expansion of the QEW, we’re helping get drivers out of gridlock, supporting better transportation to unlock Destination Niagara and keeping workers on the job in the face of tariffs and economic uncertainty.",
+      "attribution": "Prabmeet Sarkaria, Minister of Transportation"
+    },
+    {
+      "kind": "facts",
+      "caption": "What the province has stated",
+      "rows": [
+        {
+          "label": "Length",
+          "value": "45 kilometres"
+        },
+        {
+          "label": "New lanes",
+          "value": "One high-occupancy vehicle (HOV) lane in each direction"
+        },
+        {
+          "label": "Possible extra lane",
+          "value": "One general-purpose lane, if traffic analysis supports it"
+        },
+        {
+          "label": "Provincial roads spending",
+          "value": "$31 billion over the next decade, across Ontario"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is not settled",
+      "id": "not-settled"
+    },
+    {
+      "kind": "p",
+      "text": "The province says this stage will help finalize the project's scope. Construction follows only after the required engineering is complete."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Beginning Work to Expand QEW from Burlington Skyway to St. Catharines",
+      "url": "https://news.ontario.ca/en/release/1008380/ontario-beginning-work-to-expand-qew-from-burlington-skyway-to-st-catharines",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-08"
+    }
+  ]
+}

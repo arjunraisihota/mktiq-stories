@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T04:21:22.032Z",
+ "version": "2026-12-09T05:32:57.455Z",
  "stories": [
   {
    "slug": "hamilton-1310-south-service-road-249-homes-zoning-application",
@@ -300,6 +300,11 @@
    "slug": "hwdsb-trustees-elect-todd-white-chair-abby-zaitley-vice-chair-inaugural-meeting-november-16-2026",
    "v": "1a8106236e",
    "d": "2026-11-16"
+  },
+  {
+   "slug": "province-of-ontario-plans-more-qew-lanes-through-hamilton",
+   "v": "bbbb60b82f",
+   "d": "2026-12-08"
   }
  ],
  "removed": []

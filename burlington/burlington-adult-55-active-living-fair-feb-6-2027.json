@@ -1,0 +1,98 @@
+{
+  "slug": "burlington-adult-55-active-living-fair-feb-6-2027",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "Adult 55+ Active Living Fair comes to Tansley Woods on Feb. 6, 2027",
+  "homeHeadline": "Adult 55+ Active Living Fair comes to Tansley Woods on Feb. 6",
+  "dek": "The City of Burlington is hosting a fair for older adults with a tradeshow, educational seminars and a free warm lunch.",
+  "summary": "Burlington's Adult 55+ Active Living Fair is on Saturday, February 6, 2027, at Tansley Woods.",
+  "tldr": [
+    "It runs from 10 a.m. to 2 p.m. on Saturday, February 6, 2027.",
+    "Three seminar sessions are scheduled between 10:15 a.m. and 2 p.m.",
+    "Tansley Woods Community Centre is on Burlington Transit's Route 12."
+  ],
+  "whyItMatters": "Older adults can learn about home care, volunteer programs and regional and municipal services in one visit.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "00:32",
+  "newsDate": "2026-12-08",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Adult 55+ Active Living Fair Burlington: Feb. 6, 2027",
+  "seoDescription": "Burlington's Adult 55+ Active Living Fair is Saturday, February 6, 2027, 10 a.m. to 2 p.m. at Tansley Woods Community Centre, with a free warm lunch.",
+  "keyDates": [
+    {
+      "date": "2027-02-06",
+      "precision": "day",
+      "label": "Adult 55+ Active Living Fair at Tansley Woods Community Centre",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "facts",
+      "caption": "Schedule and location",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, February 6, 2027"
+        },
+        {
+          "label": "Place",
+          "value": "Tansley Woods Community Centre, 1996 Itabashi Way"
+        },
+        {
+          "label": "Tradeshow",
+          "value": "10 a.m. to 2 p.m."
+        },
+        {
+          "label": "Seminar session 1",
+          "value": "10:15 a.m. to 11 a.m."
+        },
+        {
+          "label": "Seminar session 2",
+          "value": "11:15 a.m. to noon"
+        },
+        {
+          "label": "Seminar session 3",
+          "value": "1:15 p.m. to 2 p.m."
+        },
+        {
+          "label": "Lunch",
+          "value": "Noon to 1 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Getting there",
+      "id": "getting-there"
+    },
+    {
+      "kind": "p",
+      "text": "Seniors 65 and older ride Burlington Transit free every day with a PRESTO card. For trip help, call Burlington Transit customer service at 905-639-0550."
+    },
+    {
+      "kind": "section",
+      "heading": "Who is paying",
+      "id": "funding"
+    },
+    {
+      "kind": "p",
+      "text": "Funding comes from the Ministry of Seniors and Accessibility and the Older Adult Centres' Association of Ontario."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Adult 55&#x2B; Active Living Fair",
+      "url": "https://www.burlington.ca/news-and-notices/posts/upcoming-festivals-and-events/adult-55plus-active-living-fair/",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-08"
+    }
+  ]
+}

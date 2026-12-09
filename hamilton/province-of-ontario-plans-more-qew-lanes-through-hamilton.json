@@ -1,0 +1,78 @@
+{
+  "slug": "province-of-ontario-plans-more-qew-lanes-through-hamilton",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "Province of Ontario plans more QEW lanes through Hamilton",
+  "homeHeadline": "Province of Ontario plans more QEW lanes through Hamilton",
+  "dek": "The Province of Ontario is starting design and environmental assessment work to widen the QEW, a project it says will raise highway capacity through Hamilton.",
+  "summary": "Ontario is starting design work on a QEW widening that would add capacity through Hamilton.",
+  "tldr": [
+    "The widening runs 45 kilometres, from the Burlington Skyway to Highway 406 in St. Catharines.",
+    "It includes one high-occupancy vehicle lane in each direction.",
+    "One more general-purpose lane depends on traffic analysis."
+  ],
+  "whyItMatters": "Hamilton sits at the start of the stretch, so drivers here would see the added lanes on their trips toward Grimsby and Niagara once construction happens.",
+  "whatsNext": "The design and environmental assessment will help settle the scope and finish the engineering needed before construction begins.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "00:32",
+  "newsDate": "2026-12-08",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "QEW widening through Hamilton: what Ontario is planning",
+  "seoDescription": "Ontario is starting design and environmental assessment work to widen the QEW through Hamilton, from the Burlington Skyway to St. Catharines.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What it means in Hamilton",
+      "id": "hamilton"
+    },
+    {
+      "kind": "p",
+      "text": "The province made the announcement in Hamilton. It names Hamilton first among the four communities where capacity would increase, followed by Grimsby, Beamsville and St. Catharines."
+    },
+    {
+      "kind": "facts",
+      "caption": "What the province has stated",
+      "rows": [
+        {
+          "label": "Length",
+          "value": "45 kilometres"
+        },
+        {
+          "label": "New lanes",
+          "value": "One high-occupancy vehicle (HOV) lane in each direction"
+        },
+        {
+          "label": "Possible extra lane",
+          "value": "One general-purpose lane, if traffic analysis supports it"
+        },
+        {
+          "label": "Provincial roads spending",
+          "value": "$31 billion over the next decade, across Ontario"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is not settled",
+      "id": "not-settled"
+    },
+    {
+      "kind": "p",
+      "text": "The province says this stage will help finalize the project's scope. Construction follows only after the required engineering is complete."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Ontario Beginning Work to Expand QEW from Burlington Skyway to St. Catharines",
+      "url": "https://news.ontario.ca/en/release/1008380/ontario-beginning-work-to-expand-qew-from-burlington-skyway-to-st-catharines",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-08"
+    }
+  ]
+}

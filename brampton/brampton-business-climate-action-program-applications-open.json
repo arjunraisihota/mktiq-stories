@@ -1,0 +1,99 @@
+{
+  "slug": "brampton-business-climate-action-program-applications-open",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "City of Brampton invites businesses to apply for Business Climate Action Program",
+  "homeHeadline": "Brampton invites businesses to apply for Business Climate Action Program",
+  "dek": "On Monday, December 7, 2026, the City of Brampton invited local businesses to request a place in the next round of its free Business Climate Action Program.",
+  "summary": "Brampton businesses can submit an Expression of Interest to join the free Business Climate Action Program.",
+  "tldr": [
+    "Ten Brampton businesses per year are selected for the program.",
+    "Participants receive expert-led site assessments valued at $3,000.",
+    "Between 2024 and 2026, the program's assessments identified more than $750,000 in potential cost savings."
+  ],
+  "whyItMatters": "Businesses that are starting or advancing sustainability efforts can identify practical projects to lower energy use and operating costs.",
+  "whatsNext": "After submitting an Expression of Interest, the applicant is invited to a first meeting with Invest Brampton and Partners in Project Green.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "00:32",
+  "newsDate": "2026-12-07",
+  "author": "BramptonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Business Climate Action Program Brampton applications",
+  "seoDescription": "Brampton businesses can apply for the free Business Climate Action Program, with site assessments, action plans and incentive guidance.",
+  "keyDates": [
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "label": "Showcase at The Rose recognizes 10 businesses from the 2025 cohort",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Brampton's Economic Development Office runs the program with the Toronto and Region Conservation Authority (TRCA) and its Partners in Project Green. The City pays all program costs, so businesses face no financial barrier to joining."
+    },
+    {
+      "kind": "section",
+      "heading": "What participants receive",
+      "id": "what-participants-receive"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Expert-led site assessments valued at $3,000, at no charge",
+        "Customized action plans with practical steps for energy efficiency, lower greenhouse gas emissions and operations",
+        "Guidance on incentives and resources for sustainability projects",
+        "Support for sustainability goals and long-term business resilience and competitiveness"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Interested businesses submit an Expression of Interest through the program website. Ten Brampton businesses are selected each year, based on their fit with the program, commitment to the assessment process and interest in advancing sustainability."
+    },
+    {
+      "kind": "facts",
+      "caption": "Program results, 2024 to 2026",
+      "rows": [
+        {
+          "label": "Site assessments completed",
+          "value": "21"
+        },
+        {
+          "label": "Energy performance opportunities identified",
+          "value": "152"
+        },
+        {
+          "label": "Potential cost savings identified",
+          "value": "More than $750,000"
+        },
+        {
+          "label": "Potential incentives identified",
+          "value": "$1.3 million"
+        },
+        {
+          "label": "Natural gas consumption reduction opportunities",
+          "value": "1.7 million cubic metres"
+        },
+        {
+          "label": "Greenhouse gas emissions reduction opportunities",
+          "value": "3,387 tonnes of CO₂e"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "City of Brampton invites local businesses to apply for the next intake of the Business Climate Action Program",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/News-Release.aspx/1760",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-07"
+    }
+  ]
+}
