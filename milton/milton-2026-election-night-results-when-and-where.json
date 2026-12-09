@@ -165,12 +165,6 @@
     "milton-2026-election-certified-candidates"
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Election night, October 26, has passed; the Town says the Mayor and Council were sworn in on November 16, 2026."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "The election:",
@@ -183,5 +177,11 @@
       "href": "/council/"
     }
   ],
-  "newsDate": "2026-10-25"
+  "newsDate": "2026-10-25",
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Election night, October 26, has passed; the Town says the Mayor and Council were sworn in on November 16, 2026."
+    }
+  ]
 }

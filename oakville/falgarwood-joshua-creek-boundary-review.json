@@ -270,12 +270,6 @@
       "kind": "meeting"
     }
   ],
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Added the trustees' November 3 decision, per HDSB's review page updated November 27; linked the boundary tracker."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Tracking it:",
@@ -283,5 +277,11 @@
       "href": "/trackers/school-boundaries/falgarwood-joshua-creek/"
     }
   ],
-  "newsDate": "2026-09-05"
+  "newsDate": "2026-09-05",
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Added the trustees' November 3 decision, per HDSB's review page updated November 27; linked the boundary tracker."
+    }
+  ]
 }

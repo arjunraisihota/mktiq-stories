@@ -137,17 +137,17 @@
     "oakville-closing-this-week-2026-11-05"
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "The November 20, 2026 event and its road closures have passed. As of December 8, the Downtown Oakville BIA's events page lists no date for a 2027 Light Up the Night."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "More holiday events this season:",
       "label": "Oakville holiday events guide",
       "href": "/holiday-events/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "The November 20, 2026 event and its road closures have passed. As of December 8, the Downtown Oakville BIA's events page lists no date for a 2027 Light Up the Night."
     }
   ]
 }

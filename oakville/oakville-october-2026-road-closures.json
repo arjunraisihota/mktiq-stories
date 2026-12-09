@@ -189,12 +189,6 @@
     }
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Added that every scheduled end date has passed and corrected the Spruce Street end date, per the Town's notices; linked the road closures guide."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Closures now:",
@@ -202,5 +196,11 @@
       "href": "/road-closures/"
     }
   ],
-  "newsDate": "2026-10-10"
+  "newsDate": "2026-10-10",
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Added that every scheduled end date has passed and corrected the Spruce Street end date, per the Town's notices; linked the road closures guide."
+    }
+  ]
 }

@@ -156,17 +156,17 @@
     "bronte-waterfront-strategy-council-endorsed-may-2026"
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Added the permitted fireworks dates from the Town's by-law page and linked the fireworks guide."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Every year:",
       "label": "Oakville fireworks rules and permitted dates",
       "href": "/fireworks/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Added the permitted fireworks dates from the Town's by-law page and linked the fireworks guide."
     }
   ]
 }

@@ -101,17 +101,17 @@
     }
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Added a note that the December 4, 2026 tree lighting is over and that the City has not posted a date for next year; pointed to the holiday events page."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Every year:",
       "label": "Holiday events in Guelph",
       "href": "/holiday-events/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Added a note that the December 4, 2026 tree lighting is over and that the City has not posted a date for next year; pointed to the holiday events page."
     }
   ]
 }

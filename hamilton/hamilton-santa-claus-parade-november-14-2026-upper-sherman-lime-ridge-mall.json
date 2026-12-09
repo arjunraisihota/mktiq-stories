@@ -116,17 +116,17 @@
     "hamilton-holiday-events-november-13-28-2026-tree-lightings-markets-holiday-train"
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Added a note that the November 14, 2026 date has passed and where the City posts event dates, per the City's events calendar."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Every year:",
       "label": "Hamilton Santa Claus parade guide",
       "href": "/santa-claus-parade/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Added a note that the November 14, 2026 date has passed and where the City posts event dates, per the City's events calendar."
     }
   ]
 }

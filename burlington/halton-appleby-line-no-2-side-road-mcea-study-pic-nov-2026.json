@@ -164,12 +164,6 @@
     "burlington-traffic-bylaw-55-2026-stop-signs-right-on-red",
     "burlington-what-to-know-oct-26-nov-9-2026"
   ],
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Halton Region's project page now describes the online Public Information Centre as having taken place from November 9 to 30, 2026; the study is listed as on-going and no next step or date is posted."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Bigger projects:",
@@ -177,5 +171,11 @@
       "href": "/major-road-projects/"
     }
   ],
-  "newsDate": "2026-11-09"
+  "newsDate": "2026-11-09",
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Halton Region's project page now describes the online Public Information Centre as having taken place from November 9 to 30, 2026; the study is listed as on-going and no next step or date is posted."
+    }
+  ]
 }

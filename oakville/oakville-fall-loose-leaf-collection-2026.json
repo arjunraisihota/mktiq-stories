@@ -159,17 +159,17 @@
   "relatedStories": [
     "oakville-driveway-windrow-snow-clearing-2026"
   ],
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "The Town's 2026 fall loose leaf program was scheduled to run October 26 to December 4, and that window has now passed. The Town's loose leaf page covers the 2026 program only and gives no 2027 dates; it says the Town reviews its service areas each year. Uncollected leaves can be bagged for Halton Region's regular yard waste pickup."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Every year:",
       "label": "Yard waste and leaf collection in Oakville",
       "href": "/yard-waste/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "The Town's 2026 fall loose leaf program was scheduled to run October 26 to December 4, and that window has now passed. The Town's loose leaf page covers the 2026 program only and gives no 2027 dates; it says the Town reviews its service areas each year. Uncollected leaves can be bagged for Halton Region's regular yard waste pickup."
     }
   ]
 }

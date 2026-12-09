@@ -115,17 +115,17 @@
     }
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "The November 21, 2026 event date has passed. The Bronte Village BIA's event page, checked December 8, lists no date for a 2027 tree lighting; its free Saturday on-street parking runs to December 26."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "More holiday events this season:",
       "label": "Oakville holiday events guide",
       "href": "/holiday-events/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "The November 21, 2026 event date has passed. The Bronte Village BIA's event page, checked December 8, lists no date for a 2027 tree lighting; its free Saturday on-street parking runs to December 26."
     }
   ]
 }

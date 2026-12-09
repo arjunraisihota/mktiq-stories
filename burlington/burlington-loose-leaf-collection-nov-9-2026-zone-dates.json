@@ -145,17 +145,17 @@
     }
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "The 2026 loose-leaf schedule ended with Zone 3's week of November 23 to 27. As of December 8 the City of Burlington's Leaf Collection page posts no extension and no 2027 dates."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "For the zone dates each fall and Halton Region's yard waste rules, see",
       "label": "Burlington leaf collection and yard waste pickup",
       "href": "/yard-waste/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "The 2026 loose-leaf schedule ended with Zone 3's week of November 23 to 27. As of December 8 the City of Burlington's Leaf Collection page posts no extension and no 2027 dates."
     }
   ]
 }

@@ -143,12 +143,6 @@
     "riverstone-park-preferred-design"
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Corrected the survey close date (now December 6, not November 27) and added the next phases, per the Town's project page."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Parks across town:",
@@ -156,5 +150,11 @@
       "href": "/parks/"
     }
   ],
-  "newsDate": "2026-11-09"
+  "newsDate": "2026-11-09",
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Corrected the survey close date (now December 6, not November 27) and added the next phases, per the Town's project page."
+    }
+  ]
 }

@@ -122,17 +122,17 @@
     }
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Added a note that the December 5, 2026 parade date has passed and that next year's date has not been posted, per the organizer's site."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Every year:",
       "label": "Santa Claus parades in Caledon",
       "href": "/santa-claus-parade/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Added a note that the December 5, 2026 parade date has passed and that next year's date has not been posted, per the organizer's site."
     }
   ]
 }

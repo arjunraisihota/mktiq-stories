@@ -162,11 +162,11 @@
       "href": "/transit/"
     }
   ],
-  "updates": [
+  "newsDate": "2026-10-25",
+  "corrections": [
     {
       "date": "2026-12-08",
       "text": "The survey has closed. The City's Engage Hamilton page, last updated November 30, says the survey is officially closed, that the City is reviewing the results and that prize winners will be announced; the winners list still reads \"To Be Announced\". The page gives no date for publishing results. Headline, dek, summary and search description updated from \"now runs to\" to past tense."
     }
-  ],
-  "newsDate": "2026-10-25"
+  ]
 }

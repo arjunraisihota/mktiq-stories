@@ -143,12 +143,6 @@
     "milton-recreation-culture-user-fee-study-2026"
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Registration opened on the Town of Milton's announced schedule: residents from December 1 at 7 a.m. and non-residents from December 3 at 7 a.m. The Town's November 20 post, checked December 8, shows no change to those dates."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "For how Milton recreation registration works each season, see",
@@ -156,5 +150,11 @@
       "href": "/recreation/"
     }
   ],
-  "newsDate": "2026-11-20"
+  "newsDate": "2026-11-20",
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Registration opened on the Town of Milton's announced schedule: residents from December 1 at 7 a.m. and non-residents from December 3 at 7 a.m. The Town's November 20 post, checked December 8, shows no change to those dates."
+    }
+  ]
 }

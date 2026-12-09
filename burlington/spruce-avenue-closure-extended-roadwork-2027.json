@@ -137,12 +137,6 @@
       "retrieved": "2026-10-08"
     }
   ],
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "The City's project page now says the Spruce Avenue road closure at Shoreacres Creek has been extended to April or May 2027 because of problems in the final stage of the watermain tunnelling beneath the creek."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Current closures:",
@@ -153,6 +147,12 @@
       "lead": "Bigger projects:",
       "label": "Major road projects",
       "href": "/major-road-projects/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "The City's project page now says the Spruce Avenue road closure at Shoreacres Creek has been extended to April or May 2027 because of problems in the final stage of the watermain tunnelling beneath the creek."
     }
   ]
 }

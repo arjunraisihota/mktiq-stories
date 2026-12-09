@@ -110,12 +110,6 @@
   "relatedStories": [
     "trafalgar-road-lane-restrictions-inglehart-cornwall-2026-2027"
   ],
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "Added the project status as of December 8, per Halton Region's project page updated November 27; linked the road closures guide."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Closures now:",
@@ -123,5 +117,11 @@
       "href": "/road-closures/"
     }
   ],
-  "newsDate": "2026-10-14"
+  "newsDate": "2026-10-14",
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "Added the project status as of December 8, per Halton Region's project page updated November 27; linked the road closures guide."
+    }
+  ]
 }

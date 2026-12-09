@@ -199,12 +199,6 @@
     "milton-what-to-know-nov-2-to-22-school-boundary-vote-council-swearing-in-deadlines"
   ],
   "updatedAt": "2026-12-08",
-  "updates": [
-    {
-      "date": "2026-12-08",
-      "text": "All of the events listed here were scheduled between November 15 and December 5, 2026, and those dates have passed. The Milton Santa Claus Parade committee's site thanks attendees of the 2026 parade and lists the 2027 date and theme as still to be determined. The Miracle on Main Street page, hosted by the Downtown Milton BIA, lists the 2026 festival only."
-    }
-  ],
   "seeAlso": [
     {
       "lead": "Every year:",
@@ -215,6 +209,12 @@
       "lead": "Every year:",
       "label": "Holiday events in Milton",
       "href": "/holiday-events/"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-08",
+      "text": "All of the events listed here were scheduled between November 15 and December 5, 2026, and those dates have passed. The Milton Santa Claus Parade committee's site thanks attendees of the 2026 parade and lists the 2027 date and theme as still to be determined. The Miracle on Main Street page, hosted by the Downtown Milton BIA, lists the 2026 festival only."
     }
   ]
 }
