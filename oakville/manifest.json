@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T19:42:55.699Z",
+ "version": "2026-12-09T01:42:54.241Z",
  "stories": [
   {
    "slug": "oakville-152-wilson-street-six-storey-222-unit-retirement-home-site-plan-amica",
@@ -140,6 +140,16 @@
    "slug": "oakville-west-river-wastewater-pumping-station-study-resumes-public-meeting-january-27-2027",
    "v": "4334694825",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "paris-baguette-north-oakville-270-hays-boulevard-opening-november-2026",
+   "v": "11044a080c",
+   "d": "2026-11-12"
+  },
+  {
+   "slug": "shake-shack-oakville-275-hays-boulevard-opening-november-2026",
+   "v": "539d6cd7ab",
+   "d": "2026-11-03"
   }
  ],
  "removed": []

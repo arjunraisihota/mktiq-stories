@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T19:42:55.689Z",
+ "version": "2026-12-09T01:42:54.240Z",
  "stories": [
   {
    "slug": "burlington-127-plains-road-west-25-storey-tower-refused-appealed",
@@ -130,6 +130,11 @@
    "slug": "burlington-waterfront-parking-garage-414-locust-street-elevator-out-of-service-until-december-31-2026",
    "v": "f81bb02861",
    "d": "2026-07-29"
+  },
+  {
+   "slug": "shake-shack-burlington-4511-dundas-street-opening-december-2026",
+   "v": "b8cf53817c",
+   "d": "2026-11-03"
   }
  ],
  "removed": []

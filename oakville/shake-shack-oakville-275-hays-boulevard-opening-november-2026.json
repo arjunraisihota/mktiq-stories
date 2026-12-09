@@ -1,0 +1,113 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ growth session (automated correction checked against the businesses' own pages; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "slug": "shake-shack-oakville-275-hays-boulevard-opening-november-2026",
+  "headline": "Shake Shack is now open in north Oakville at 275 Hays Blvd., its first Halton restaurant",
+  "dek": "The burger chain's first Halton restaurant is open every day until 11 p.m., with shorter hours on Christmas and New Year's.",
+  "summary": "Shake Shack is open at 275 Hays Blvd. in north Oakville, 11 a.m. to 11 p.m. daily.",
+  "tldr": [
+    "Shake Shack's Oakville restaurant at 275 Hays Boulevard is open: Shake Shack Canada announced November 18, 2026 as opening day, and the restaurant is now on the chain's list of Canadian locations",
+    "It opens at 11 a.m. and closes at 11 p.m. every day; holiday hours are 11 a.m. to 8 p.m. on December 24 and 25, December 31 and January 1",
+    "A second Halton restaurant, at 4511 Dundas Street in Burlington, is also open after a December 4 opening the chain announced; a London drive-thru is planned for 2027"
+  ],
+  "whyItMatters": "It is the chain's first Halton Region restaurant and part of the new retail cluster filling in around Dundas Street and Trafalgar Road in north Oakville.",
+  "publishedAt": "2026-11-03",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "business",
+  "alsoIn": [],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Shake Shack Oakville, 275 Hays Blvd: now open, hours, menu",
+  "seoDescription": "Shake Shack is open at 275 Hays Blvd in north Oakville, 11 a.m. to 11 p.m. daily. Christmas and New Year's hours, phone number and what's on the menu.",
+  "keyDates": [
+    {
+      "date": "2026-11-18",
+      "precision": "day",
+      "label": "Shake Shack Oakville opening day, as announced by Shake Shack Canada",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Now open: address and hours",
+      "id": "hours"
+    },
+    {
+      "kind": "p",
+      "text": "Shake Shack's Oakville restaurant is at 275 Hays Boulevard, in the plaza near Dundas Street and Trafalgar Road in north Oakville. Shake Shack Canada announced a November 18, 2026 opening, and the restaurant now appears on the chain's list of Canadian locations."
+    },
+    {
+      "kind": "p",
+      "text": "The chain lists the same hours every day of the week, opening at 11 a.m. and closing at 11 p.m. The restaurant's phone number is 289-529-0964."
+    },
+    {
+      "kind": "section",
+      "heading": "Christmas and New Year's hours",
+      "id": "holiday-hours"
+    },
+    {
+      "kind": "p",
+      "text": "Shake Shack Canada lists holiday hours of 11 a.m. to 8 p.m. on Christmas Eve, Christmas Day, New Year's Eve and New Year's Day, and 11 a.m. to 11 p.m. on Boxing Day."
+    },
+    {
+      "kind": "section",
+      "heading": "Menu and concept",
+      "id": "menu"
+    },
+    {
+      "kind": "p",
+      "text": "Shake Shack is a fast-casual chain that started in New York City. Shake Shack Canada says its restaurants serve the ShackBurger, made with a custom Canadian Angus beef blend, along with chicken sandwiches, crinkle-cut fries, shakes and frozen custard. Prices and the full menu are on the chain's website and ordering app."
+    },
+    {
+      "kind": "section",
+      "heading": "The other Halton location",
+      "id": "other"
+    },
+    {
+      "kind": "p",
+      "text": "Shake Shack Canada announced a December 4, 2026 opening for its Burlington restaurant at 4511 Dundas Street, which is also on the chain's location list. A London location with a drive-thru is planned for 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Shake Shack Canada",
+      "title": "Canadian locations",
+      "url": "https://shakeshack.ca/locations",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Retail Insider",
+      "title": "Shake Shack Canada announces opening dates for Oakville and Burlington",
+      "url": "https://retail-insider.com/bulletin/2026/11/shake-shack-canada-announces-opening-dates-for-oakville-and-burlington/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Retail Insider",
+      "title": "Shake Shack Expanding in Ontario with New Locations in Oakville, Burlington and London",
+      "url": "https://retail-insider.com/retail-insider/2026/08/shake-shack-expanding-in-ontario-with-new-locations-in-oakville-burlington-and-london/",
+      "retrieved": "2026-11-03"
+    },
+    {
+      "publisher": "insauga",
+      "title": "American burger chain expands into two southern Ontario locations",
+      "url": "https://www.insauga.com/american-burger-chain-expands-into-two-southern-ontario-locations/",
+      "retrieved": "2026-11-03"
+    }
+  ],
+  "relatedStories": [
+    "paris-baguette-north-oakville-270-hays-boulevard-opening-november-2026"
+  ],
+  "homeHeadline": "Shake Shack is now open at 275 Hays Blvd. in north Oakville",
+  "updatedAt": "2026-12-08",
+  "newsDate": "2026-11-03",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "text": "Updated after the opening: Shake Shack Canada now lists the Oakville restaurant as a location, so this story now gives its hours, holiday hours and phone number instead of a reported opening date."
+    }
+  ]
+}
