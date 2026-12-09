@@ -160,7 +160,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "The window for extended on-street parking exception requests has closed for 2026. The Town's parking exceptions page lists the window as April 15 to November 14 and says applications outside it are not accepted and fees are not returned; the page does not give a 2027 date. The winter-storm rules and the 13 park lots for 48-hour parking are unchanged on the Town's winter parking page."
+      "text": "The window for extended on-street parking exception requests has closed for 2026. The Town's parking exceptions page lists the window as April 15 to November 14 and says applications outside it are not accepted and fees are not returned; the page does not give a 2027 date. The winter-storm rules and the 13 park lots for 48-hour parking are unchanged on the Town's winter parking page.",
+      "kind": "status"
     }
   ]
 }

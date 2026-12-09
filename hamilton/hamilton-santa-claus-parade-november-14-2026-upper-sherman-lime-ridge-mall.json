@@ -126,7 +126,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added a note that the November 14, 2026 date has passed and where the City posts event dates, per the City's events calendar."
+      "text": "Added a note that the November 14, 2026 date has passed and where the City posts event dates, per the City's events calendar.",
+      "kind": "status"
     }
   ]
 }

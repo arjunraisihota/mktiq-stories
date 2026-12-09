@@ -103,7 +103,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added a note that the December 5, 2026 detour window has passed and that no Argyle detour is listed on London Transit's detours page; no date for next year has been posted."
+      "text": "Added a note that the December 5, 2026 detour window has passed and that no Argyle detour is listed on London Transit's detours page; no date for next year has been posted.",
+      "kind": "status"
     }
   ]
 }

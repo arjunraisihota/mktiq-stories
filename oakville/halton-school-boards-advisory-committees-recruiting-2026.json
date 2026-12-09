@@ -142,7 +142,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added that the HDSB application deadlines have passed and that no new intake date is posted, per the board's pages read December 8."
+      "text": "Added that the HDSB application deadlines have passed and that no new intake date is posted, per the board's pages read December 8.",
+      "kind": "status"
     }
   ]
 }

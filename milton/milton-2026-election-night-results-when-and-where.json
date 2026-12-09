@@ -181,7 +181,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Election night, October 26, has passed; the Town says the Mayor and Council were sworn in on November 16, 2026."
+      "text": "Election night, October 26, has passed; the Town says the Mayor and Council were sworn in on November 16, 2026.",
+      "kind": "status"
     }
   ]
 }

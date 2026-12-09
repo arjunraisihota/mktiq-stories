@@ -131,7 +131,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Applications closed on December 4, 2026. The City of Mississauga's citizen appointments page now says there are no vacancies, and no date for a next intake is posted."
+      "text": "Applications closed on December 4, 2026. The City of Mississauga's citizen appointments page now says there are no vacancies, and no date for a next intake is posted.",
+      "kind": "status"
     }
   ]
 }

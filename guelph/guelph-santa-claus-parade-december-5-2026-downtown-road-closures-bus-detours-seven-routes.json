@@ -154,7 +154,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added a note that the December 5, 2026 parade and closures are over and that no date for next year has been posted, per the organizer's site."
+      "text": "Added a note that the December 5, 2026 parade and closures are over and that no date for next year has been posted, per the organizer's site.",
+      "kind": "status"
     }
   ]
 }

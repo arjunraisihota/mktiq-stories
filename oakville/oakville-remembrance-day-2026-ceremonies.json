@@ -143,7 +143,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "All three ceremonies listed here were scheduled for November 8 and November 11, 2026, and those dates have passed. The Town's Remembrance Day page lists the 2026 ceremonies only and gives no 2027 dates; it links to the Royal Canadian Legion for ceremony details."
+      "text": "All three ceremonies listed here were scheduled for November 8 and November 11, 2026, and those dates have passed. The Town's Remembrance Day page lists the 2026 ceremonies only and gives no 2027 dates; it links to the Royal Canadian Legion for ceremony details.",
+      "kind": "status"
     }
   ]
 }

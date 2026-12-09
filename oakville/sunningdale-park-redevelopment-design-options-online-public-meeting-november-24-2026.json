@@ -169,7 +169,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added the concept vote, open until December 18, 2026, and the Town's project timeline, per the Town of Oakville's Sunningdale Park Redevelopment page."
+      "text": "Added the concept vote, open until December 18, 2026, and the Town's project timeline, per the Town of Oakville's Sunningdale Park Redevelopment page.",
+      "kind": "status"
     }
   ]
 }

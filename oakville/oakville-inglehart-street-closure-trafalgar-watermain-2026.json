@@ -121,7 +121,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added the project status as of December 8, per Halton Region's project page updated November 27; linked the road closures guide."
+      "text": "Added the project status as of December 8, per Halton Region's project page updated November 27; linked the road closures guide.",
+      "kind": "status"
     }
   ]
 }

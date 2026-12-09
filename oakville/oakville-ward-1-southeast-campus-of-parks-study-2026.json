@@ -154,7 +154,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Corrected the survey close date (now December 6, not November 27) and added the next phases, per the Town's project page."
+      "text": "The Town kept the survey open past the November 27 close it first announced: its project page says the survey closed on Sunday, December 6, 2026. Added the next phases, per the Town's project page.",
+      "kind": "status"
     }
   ]
 }

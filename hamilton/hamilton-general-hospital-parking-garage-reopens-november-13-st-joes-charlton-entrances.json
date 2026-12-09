@@ -135,7 +135,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added a status check: the HHS parking page no longer shows a closure notice and lists the parking office back at Level A, per Hamilton Health Sciences."
+      "text": "Added a status check: the HHS parking page no longer shows a closure notice and lists the parking office back at Level A, per Hamilton Health Sciences.",
+      "kind": "status"
     }
   ]
 }

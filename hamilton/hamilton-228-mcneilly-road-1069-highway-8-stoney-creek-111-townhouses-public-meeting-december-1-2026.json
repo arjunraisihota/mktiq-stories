@@ -161,7 +161,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "The Planning Committee public meeting scheduled for December 1, 2026 and the November 30 comment date have passed. The City's notice, unchanged since November 19, does not report the outcome, and the committee's decision was not checked against the meeting record. Dek, summary and search description now describe the meeting as scheduled rather than upcoming."
+      "text": "The Planning Committee public meeting scheduled for December 1, 2026 and the November 30 comment date have passed. The City's notice, unchanged since November 19, does not report the outcome, and the committee's decision was not checked against the meeting record. Dek, summary and search description now describe the meeting as scheduled rather than upcoming.",
+      "kind": "status"
     }
   ]
 }

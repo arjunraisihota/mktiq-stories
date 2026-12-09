@@ -158,7 +158,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "The comment date of November 18, 2026 has passed. The City's notice, which was last updated on October 26 and still carries the same wording on December 8, says a public meeting is not yet scheduled and that a separate notice will be mailed to confirm the date. The City's newest notices, from November 25 to December 7, include no such notice for this site. Headline, summary and search title updated so they no longer present the deadline as open."
+      "text": "The comment date of November 18, 2026 has passed. The City's notice, which was last updated on October 26 and still carries the same wording on December 8, says a public meeting is not yet scheduled and that a separate notice will be mailed to confirm the date. The City's newest notices, from November 25 to December 7, include no such notice for this site. Headline, summary and search title updated so they no longer present the deadline as open.",
+      "kind": "status"
     }
   ]
 }

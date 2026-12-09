@@ -103,7 +103,8 @@
     },
     {
       "date": "2026-12-08",
-      "text": "Added the status of the October notices as of December 8, per Oakville Transit's service updates pages, and linked the transit guide."
+      "text": "Added the status of the October notices as of December 8, per Oakville Transit's service updates pages, and linked the transit guide.",
+      "kind": "status"
     }
   ],
   "sources": [

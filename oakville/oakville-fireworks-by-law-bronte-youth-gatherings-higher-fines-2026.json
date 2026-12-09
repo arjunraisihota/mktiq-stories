@@ -166,7 +166,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "Added the permitted fireworks dates from the Town's by-law page and linked the fireworks guide."
+      "text": "Added the permitted fireworks dates from the Town's by-law page and linked the fireworks guide.",
+      "kind": "status"
     }
   ]
 }

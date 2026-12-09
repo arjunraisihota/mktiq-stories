@@ -133,7 +133,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "The one-morning closure of New Street and Belvenia Road on November 18 is over; the City's notice is no longer online and no later New Street closure appears in its current road closure notices."
+      "text": "The one-morning closure of New Street and Belvenia Road on November 18 is over; the City's notice is no longer online and no later New Street closure appears in its current road closure notices.",
+      "kind": "status"
     }
   ]
 }

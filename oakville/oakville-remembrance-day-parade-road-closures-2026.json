@@ -162,7 +162,8 @@
   "corrections": [
     {
       "date": "2026-12-08",
-      "text": "The November 11, 2026 closures have ended. The Town's Remembrance Day page lists the 2026 ceremonies only and gives no 2027 dates; the Town posts road-closure notices for the parade in its service disruptions section when the date is set."
+      "text": "The November 11, 2026 closures have ended. The Town's Remembrance Day page lists the 2026 ceremonies only and gives no 2027 dates; the Town posts road-closure notices for the parade in its service disruptions section when the date is set.",
+      "kind": "status"
     }
   ]
 }
