@@ -1,0 +1,113 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-11-26"
+  },
+  "slug": "oakville-holiday-lights-by-the-lake-coronation-park-december-1-2026-to-february-15-2027",
+  "headline": "Holiday Lights by the Lake returns to Coronation Park from December 1 to February 15",
+  "dek": "The Town's free waterfront light display comes back to Coronation Park on December 1, 2026 and runs to February 15, 2027, with more than 90 illuminated trees and 130,000 LED lights, the Town says.",
+  "summary": "Holiday Lights by the Lake runs at Coronation Park from December 1, 2026 to February 15, 2027; admission is free.",
+  "tldr": [
+    "Holiday Lights by the Lake returns to Coronation Park from December 1, 2026 to February 15, 2027; the Town describes it as free and family-friendly.",
+    "The Town lists more than 90 illuminated trees, 130,000 LED lights, more than 100 light displays, 13 spotlight and laser features and a decorated bandshell.",
+    "The display is supported by Oakville Hydro; the Town's release does not give nightly hours."
+  ],
+  "whyItMatters": "It is one of the Town's free winter outings, open for about 11 weeks across the holidays and into February.",
+  "publishedAt": "2026-11-26",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Holiday Lights by the Lake 2026: Coronation Park dates",
+  "seoDescription": "Holiday Lights by the Lake returns to Oakville's Coronation Park Dec. 1, 2026 to Feb. 15, 2027: free, 90-plus lit trees and 130,000 LED lights.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Holiday Lights by the Lake opens at Coronation Park",
+      "detail": "The Town says the display runs from December 1, 2026 to February 15, 2027.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-15",
+      "precision": "day",
+      "label": "Last day of Holiday Lights by the Lake",
+      "detail": "The Town lists February 15, 2027 as the end of the display.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Dates and place",
+      "id": "when"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says Holiday Lights by the Lake is returning to Coronation Park from December 1, 2026 to February 15, 2027. The Town calls it a free, family-friendly attraction that turns the waterfront park into a winter destination."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Town's November 24, 2026 release",
+      "rows": [
+        {
+          "label": "Where",
+          "value": "Coronation Park, on the Oakville waterfront"
+        },
+        {
+          "label": "When",
+          "value": "December 1, 2026 to February 15, 2027"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        },
+        {
+          "label": "Nightly hours",
+          "value": "Not given in the Town's release"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is on display",
+      "id": "display"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "More than 90 illuminated trees",
+        "130,000 LED lights",
+        "More than 100 light displays",
+        "13 spotlight and laser features",
+        "A fully decorated bandshell and an illuminated Santa and reindeer display"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the display uses LED lighting throughout and that LED lights use up to 75 per cent less energy and last longer than incandescent bulbs. The event is supported by Oakville Hydro, which the release says connects residents with rebates and incentives through the Save on Energy program."
+    },
+    {
+      "kind": "quote",
+      "text": "Holiday Lights by the Lake provides a beautiful backdrop for families and friends to connect, explore the waterfront, and create lasting memories throughout the season.",
+      "attribution": "Mayor Jeff Knoll"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Holiday Lights by the Lake returns to brighten Oakville's waterfront this winter",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/holiday-lights-by-the-lake-returns-to-brighten-oakville-s-waterfront-this-winter/",
+      "published": "2026-11-24",
+      "retrieved": "2026-11-24"
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "For every Oakville holiday light display and event:",
+      "label": "Oakville holiday events",
+      "href": "/holiday-events/"
+    }
+  ]
+}

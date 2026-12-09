@@ -1,0 +1,131 @@
+{
+  "slug": "milton-2026-road-construction",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-10-08"
+  },
+  "headline": "Milton's $57.8-million construction year: what is scheduled this fall",
+  "dek": "The Town of Milton is spending $57.8 million on roads, bridges and stormwater work in 2026. Resurfacing and the Appleby Line work run through the fall, Nipissing Road and Childs Drive continue into 2027, and major Fifth Line work is planned to start in 2027.",
+  "summary": "Milton's 2026 roadwork continues into fall; bigger Fifth Line and Nipissing jobs run into 2027.",
+  "tldr": [
+    "The Town of Milton is investing $57.8 million in infrastructure in 2026, including road reconstruction, resurfacing, bike lanes, sidewalks and storm sewers.",
+    "The Asphalt Overlay Program and the Appleby Line work are expected to continue through fall 2026.",
+    "Nipissing Road and Childs Drive work is expected to finish in fall 2027; major Fifth Line construction is planned to start in 2027."
+  ],
+  "whyItMatters": "These projects decide where Milton drivers, cyclists and pedestrians will meet closures and lane restrictions this fall and into 2027.",
+  "publishedAt": "2026-10-08",
+  "author": "MiltonIQ Newsroom",
+  "topic": "transit",
+  "alsoIn": [
+    "town-hall"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton road construction 2026: what's scheduled this fall",
+  "seoDescription": "Milton is investing $57.8 million in 2026 infrastructure. Resurfacing and Appleby Line work run through fall; Nipissing Road and Fifth Line go into 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The 2026 program",
+      "id": "program"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton announced in May that it is investing $57.8 million in infrastructure projects through 2026. The work ranges from road reconstruction, resurfacing and intersection improvements to new bike lanes, more sidewalks, curb and gutter upkeep, storm sewer repairs and bridge maintenance. The Town's 2026 Projects page says the total reflects the 2026 approved budget, and that some projects being completed this year were approved in earlier budgets."
+    },
+    {
+      "kind": "p",
+      "text": "The Town warns residents to expect road closures and lane restrictions on both main arterial roads and residential streets, and says it coordinates timing with Halton Region and private-sector work where it can. Residents directly affected by a project are to receive notice before construction starts."
+    },
+    {
+      "kind": "section",
+      "heading": "Still running this fall",
+      "id": "this-fall"
+    },
+    {
+      "kind": "facts",
+      "caption": "2026 projects with work scheduled into the fall, as listed by the Town of Milton",
+      "rows": [
+        {
+          "label": "Asphalt Overlay Program (various streets)",
+          "value": "Asphalt replacement with localized curb, gutter and sidewalk repairs; May through fall 2026"
+        },
+        {
+          "label": "Appleby Line (Derry Road to south of the hairpin turn)",
+          "value": "Urbanization, drainage improvements, localized retaining walls and traffic calming; May through fall 2026"
+        },
+        {
+          "label": "Retaining wall, Millside Drive and Main Street",
+          "value": "Retaining wall reconstruction; planned for summer and fall 2026"
+        },
+        {
+          "label": "Nipissing Road and Childs Drive",
+          "value": "Nipissing reconstruction and Childs Drive widening from Ontario Street to Nipissing Road; under way, expected complete fall 2027"
+        },
+        {
+          "label": "Fifth Line (Derry Road to Britannia Road)",
+          "value": "Utility relocations in 2026 ahead of widening and urbanization; major construction planned from 2027 over multiple years"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Nipissing Road and Childs Drive project includes road widening, urbanization, a sidewalk, a multi-use pathway and additional turning lanes. On Fifth Line, the 2026 utility work is preliminary: the Town says the major widening will run over several years once it begins."
+    },
+    {
+      "kind": "section",
+      "heading": "Other 2026 work",
+      "id": "other-work"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The Expanded Asphalt Program on First Line Nassagaweya and No. 2 Side Road, with asphalt rehabilitation and paved-shoulder improvements, was scheduled for June through September.",
+        "Traffic calming and raised crosswalks near schools and on collector roads, including speed cushions, were scheduled for July and August.",
+        "Smaller jobs on the list, scheduled for spring and summer, include Morobel Drive and Pearl Street drainage work, a guiderail replacement program, Thompson Road path improvements and signals at Esquesing Line and No. 5 Side Road, a joint project with Halton Hills."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Next on the list: Sixth Line",
+      "id": "sixth-line"
+    },
+    {
+      "kind": "p",
+      "text": "Separately, the Town is studying Sixth Line from Britannia Road to Highway 401 through a Schedule C Municipal Class Environmental Assessment, building on its 2024 Transportation Master Plan Update, which identified a need for transportation improvements in northeast Milton. The first online engagement opened in April 2026. The project page lists a second public engagement as tentative for November 2026 and study completion as tentative for April 2027."
+    },
+    {
+      "kind": "note",
+      "text": "Project timings are the Town of Milton's own anticipated windows and can shift with weather and tendering. The Town publishes a road closure map and a road construction map for current closures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "2026 Projects",
+      "url": "https://www.milton.ca/parking-transportation/road-construction/2026-projects/",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Town of Milton investing $57.8 million in infrastructure in 2026",
+      "url": "https://www.milton.ca/news/posts/town-of-milton-investing-578-million-in-infrastructure-in-2026/",
+      "published": "2026-05-01",
+      "retrieved": "2026-10-08"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Sixth Line Municipal Class Environmental Assessment",
+      "url": "https://www.letstalkmilton.ca/sixth-line-ea",
+      "retrieved": "2026-10-08"
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "For the Tremaine Road Highway 401 interchange and other road work:",
+      "label": "Milton major road projects",
+      "href": "/major-road-projects/"
+    }
+  ]
+}

@@ -1,6 +1,21 @@
 {
- "version": "2026-12-08T19:42:55.698Z",
+ "version": "2026-12-09T01:56:17.462Z",
  "stories": [
+  {
+   "slug": "milton-2026-election-results-george-minakakis-mayor",
+   "v": "fa6cc784a1",
+   "d": "2026-10-26"
+  },
+  {
+   "slug": "milton-2026-road-construction",
+   "v": "7a4dce8c9e",
+   "d": "2026-10-08"
+  },
+  {
+   "slug": "milton-campbellville-christmas-parade-guelph-line-closure-december-20",
+   "v": "2e5131df96",
+   "d": "2026-10-30"
+  },
   {
    "slug": "milton-cedar-hedge-road-full-closure-mcgibbon-drive-elsworthy-crossing-december-7-11-2026",
    "v": "0e0831fbb5",
@@ -32,6 +47,11 @@
    "d": "2025-12-01"
   },
   {
+   "slug": "milton-holiday-events-2026-santa-claus-parade-holiday-train-miracle-on-main",
+   "v": "1e49535960",
+   "d": "2026-11-05"
+  },
+  {
    "slug": "milton-hpg-precision-manufacturer-6670-fifth-line-derry-green-200-employees",
    "v": "461b64886c",
    "d": "2026-10-21"
@@ -42,9 +62,19 @@
    "d": "2026-11-19"
   },
   {
+   "slug": "milton-property-tax-portal-launch-2026",
+   "v": "76ab75b455",
+   "d": "2026-06-03"
+  },
+  {
    "slug": "milton-pur-and-simple-liquor-licence-application-1216-steeles-ave-e",
    "v": "d9a2fda300",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "milton-remembrance-day-2026-evergreen-cemetery-victoria-park-cenotaph",
+   "v": "c045a91fe5",
+   "d": "2026-11-01"
   },
   {
    "slug": "milton-transit-fares-rise-jan-1-2027",
@@ -62,9 +92,24 @@
    "d": "2026-09-08"
   },
   {
+   "slug": "milton-tremaine-road-renamed-gaetan-road-carton-lane",
+   "v": "db854e60ae",
+   "d": "2026-06-22"
+  },
+  {
    "slug": "milton-ward-2-applications-560-main-street-east-towers-588-units-esquesing-line-warehouse-terminal",
    "v": "a04b4ec27d",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "milton-winter-recreation-program-registration-opens-december-1-2026",
+   "v": "c844a0ef5d",
+   "d": "2026-11-20"
+  },
+  {
+   "slug": "milton-winter-storm-parking-rules-park-lots-extended-exceptions",
+   "v": "822eaead39",
+   "d": "2026-10-25"
   }
  ],
  "removed": []

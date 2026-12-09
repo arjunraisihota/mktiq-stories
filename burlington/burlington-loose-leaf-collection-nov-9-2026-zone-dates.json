@@ -1,0 +1,161 @@
+{
+  "slug": "burlington-loose-leaf-collection-nov-9-2026-zone-dates",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Burlington's 2026 loose-leaf collection ran Nov. 9 to 27, one pick-up week per zone",
+  "dek": "The City's three-week loose-leaf program runs November 9 to 27, with each of three zones collected in a single week. Leaves must go out no more than two days before pick-up and keep clear of walkways, bike lanes and drains.",
+  "summary": "Loose-leaf pick-up runs Nov. 9 to 27, one week per zone.",
+  "tldr": [
+    "Zone 1 is collected November 9 to 13, Zone 2 November 16 to 20 and Zone 3 November 23 to 27.",
+    "Leaves go out loose at the curb no more than two days before your zone's pick-up, with no branches or debris mixed in.",
+    "The City's Lot Maintenance By-law now allows fines where leaf piles block sidewalks or bike lanes or create flooding hazards."
+  ],
+  "whyItMatters": "Each zone gets one pick-up week, and leaves put out late or mixed with branches will not be collected, so timing matters.",
+  "publishedAt": "2026-10-25",
+  "eventDate": "2026-10-23",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington loose-leaf collection 2026: dates by zone",
+  "seoDescription": "Burlington's loose-leaf collection runs Nov. 9-27, 2026: Zone 1 Nov. 9-13, Zone 2 Nov. 16-20, Zone 3 Nov. 23-27. What to do, what is fined, and weather delays.",
+  "keyDates": [
+    {
+      "date": "2026-11-09",
+      "precision": "week-of",
+      "label": "Loose-leaf collection, Zone 1",
+      "detail": "November 9 to 13.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-16",
+      "precision": "week-of",
+      "label": "Loose-leaf collection, Zone 2",
+      "detail": "November 16 to 20.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-11-23",
+      "precision": "week-of",
+      "label": "Loose-leaf collection, Zone 3",
+      "detail": "November 23 to 27.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Update, Dec. 8, 2026",
+      "id": "update-2026-12-08"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington's 2026 loose-leaf collection was scheduled to end with Zone 3's week of November 23 to 27, and as of December 8 the City's Leaf Collection page lists no extension or delay. The City has not announced 2027 zone dates; it posts each year's schedule and zone map at burlington.ca/leafcollection. Leaves left over should be bagged for Halton Region's yard waste collection on garbage day, which the City says ends in December."
+    },
+    {
+      "kind": "section",
+      "heading": "The schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Burlington's loose-leaf collection program starts on Monday, November 9. The city is divided into three collection zones, and each zone has one pick-up week. Residents can check the City's leaf collection schedule and zone map to find their zone."
+    },
+    {
+      "kind": "facts",
+      "caption": "Loose-leaf collection, fall 2026",
+      "rows": [
+        {
+          "label": "Zone 1",
+          "value": "November 9 to 13"
+        },
+        {
+          "label": "Zone 2",
+          "value": "November 16 to 20"
+        },
+        {
+          "label": "Zone 3",
+          "value": "November 23 to 27"
+        },
+        {
+          "label": "Placement",
+          "value": "At the curb, shoulder or boulevard, no more than two days before your zone's date"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City says leaves put out after your collection date will not be picked up if crews have already finished your street, and that the program is weather-dependent: freezing rain or snow can delay or cancel it."
+    },
+    {
+      "kind": "section",
+      "heading": "How to set leaves out",
+      "id": "how-to"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Rake leaves to the edge of the curb or roadway in a loose pile, no more than two days before your pick-up date.",
+        "Keep piles free of branches and debris. The City says leaves mixed with debris and branches will not be collected.",
+        "Do not place leaves in bike lanes, on sidewalks or pathways, or over storm drains, catch basins or ditches.",
+        "Move basketball nets, cars and other obstructions off the road during your pick-up dates, and keep garbage bags, bins, blue boxes and green carts off the piles."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Fines and the tracking map",
+      "id": "fines-and-map"
+    },
+    {
+      "kind": "p",
+      "text": "In 2025 the City amended its Lot Maintenance By-law (No. 49-2022) to include fines for leaves placed in a way that blocks sidewalks or bike lanes or creates flooding hazards. The City says fines may apply for significant obstructions that block access or visibility. It also runs an interactive Collection Tracking Map, updated through the day, that shows collection progress by zone. If the map shows only half a street collected, the City says crews may have finished for the day and will return the next day."
+    },
+    {
+      "kind": "section",
+      "heading": "Delays, and what to do after",
+      "id": "delays"
+    },
+    {
+      "kind": "p",
+      "text": "If collection is delayed or cancelled, residents can call 905-335-7777 for updates, which are also posted at burlington.ca/leafcollection and on the City's social media channels. Once the program ends, remaining leaves should be bagged for Halton Region's yard waste collection, which the City says ends in December and runs on garbage day. The City also suggests mulching leaves with a lawnmower or composting them, and Halton Region's waste management site accepts leaves in paper bags or in bulk."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Leaf Collection",
+      "url": "https://www.burlington.ca/en/home-property-and-environment/leaf-collection.aspx",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Three-week loose-leaf collection program begins Nov. 9",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/three-week-loose-leaf-collection-program-begins-nov-9/",
+      "published": "2026-10-23",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Leaf Collection",
+      "url": "https://www.burlington.ca/en/home-property-and-environment/leaf-collection.aspx",
+      "retrieved": "2026-10-25"
+    }
+  ],
+  "updatedAt": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "text": "The 2026 loose-leaf schedule ended with Zone 3's week of November 23 to 27. As of December 8 the City of Burlington's Leaf Collection page posts no extension and no 2027 dates."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "For the zone dates each fall and Halton Region's yard waste rules, see",
+      "label": "Burlington leaf collection and yard waste pickup",
+      "href": "/yard-waste/"
+    }
+  ]
+}

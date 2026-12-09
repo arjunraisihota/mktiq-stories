@@ -1,0 +1,147 @@
+{
+  "slug": "milton-property-tax-portal-launch-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-11-10"
+  },
+  "headline": "Milton's online Property Tax Portal went live on June 3, 2026: what owners can do in it and what they need to register",
+  "dek": "Registered owners can see balances, bills and payments back to January 1, 2026, switch to eBilling and set up Autopay. Signing up takes an email address and three details from the 2026 final tax bill.",
+  "summary": "Milton launched an online Property Tax Portal on June 3, 2026 for balances, bills, eBilling and Autopay.",
+  "tldr": [
+    "The Town launched the Property Tax Portal on June 3, 2026, starting with owners who already received eBills.",
+    "It shows tax details, balances, payments and notices from January 1, 2026 onward and handles eBilling, mailing-address changes and Autopay.",
+    "To link a property you need the roll number, the property access code and the owner name exactly as printed on the tax bill."
+  ],
+  "whyItMatters": "Every Milton property owner can now check a tax balance, pull up a bill or change a pre-authorized payment online at any hour, once the property is linked to an account.",
+  "publishedAt": "2026-11-10",
+  "eventDate": "2026-06-03",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Property Tax Portal: how to register and use it",
+  "seoDescription": "Milton's online Property Tax Portal launched June 3, 2026. What it shows, how to register with your roll number and access code, and how to set up Autopay.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What launched",
+      "id": "launch"
+    },
+    {
+      "kind": "p",
+      "text": "On June 3, 2026, the Town of Milton announced that its new Property Tax Portal was live. The Town described it as a secure site, open at any hour, where registered property owners can manage their tax accounts themselves. The Town's 2026 budget material lists the property tax system and its public portal among multi-year technology projects funded in earlier capital budgets and expected to launch in 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The rollout was phased. The Town said owners who already received their bills by eBilling would be invited to register in June 2026, with wider promotion planned for later that summer."
+    },
+    {
+      "kind": "section",
+      "heading": "What you can do in it",
+      "id": "features"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "View current and previous property tax details, from January 1, 2026 onward.",
+        "Check the account balance and review payments and transactions.",
+        "Open and print statements, bills and adjustment notices; tax notices are available for 2026 onward.",
+        "Generate a statement of account for a chosen date range within your period of ownership.",
+        "Switch tax notices to eBilling, or request a change of mailing address.",
+        "Enrol in Autopay, or change or cancel a plan and its banking details.",
+        "Add more than one property to a single login."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "register"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's instructions describe two steps. First, create a user: choose Sign Up on the portal's login page, enter an email address, which becomes the login ID, set a password, and click the verification link the portal emails to you. The Town suggests checking the junk folder if the message does not arrive."
+    },
+    {
+      "kind": "p",
+      "text": "Second, link the property. At first login the portal emails a verification code, then asks for three things as they appear on the most recent tax bill: the property roll number, entered without dashes or spaces; the property access code; and the property owner name. The Town notes that information from the 2026 final tax bill is required to register."
+    },
+    {
+      "kind": "facts",
+      "caption": "Setting up payments and delivery in the portal, from the Town's instructions",
+      "rows": [
+        {
+          "label": "eBilling",
+          "value": "Delivery Method & Mailing Address, then Update Delivery Method, then choose eBilling for tax notices"
+        },
+        {
+          "label": "Autopay plans offered",
+          "value": "Instalment, Monthly End, Monthly Mid and Monthly Semi"
+        },
+        {
+          "label": "Autopay needs",
+          "value": "Financial institution, branch transit and account numbers, and a photo of a void cheque or direct deposit form"
+        },
+        {
+          "label": "Autopay approval",
+          "value": "The Tax Department reviews each request and emails when enrolment is confirmed"
+        },
+        {
+          "label": "Mailing address",
+          "value": "Submitted as a request through the portal rather than changed instantly"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where it stands now",
+      "id": "status"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 9, 2026, the portal is open to any registered owner and the Town's Property Tax Portal page carries the full step-by-step instructions. The Town's Digital Transformation page lists it among services in use. The release's Milton.ca/TaxPortal link points to that page. The Town has not published how many owners have signed up."
+    },
+    {
+      "kind": "p",
+      "text": "The portal is a way to see bills and arrange payment; the Town's announcement describes no change to when taxes are due or how they are calculated."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Town of Milton launches new Property Tax Portal",
+      "url": "https://www.milton.ca/news/posts/town-of-milton-launches-new-property-tax-portal/",
+      "published": "2026-06-03",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Property Tax Portal",
+      "url": "https://www.milton.ca/home-property/property-taxes/property-tax-portal/",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Budget Highlights",
+      "url": "https://www.milton.ca/your-government/budget-and-finance/budget-highlights/",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "publisher": "Town of Milton",
+      "title": "Digital Transformation and Customer Experience",
+      "url": "https://www.milton.ca/business-development/digital-transformation-and-customer-experience/",
+      "retrieved": "2026-11-09"
+    }
+  ],
+  "relatedStories": [
+    "milton-2026-budget-finalized-december-2025",
+    "milton-redesigned-website-launch-2026"
+  ],
+  "seeAlso": [
+    {
+      "lead": "For due dates, rates and how to pay:",
+      "label": "Milton property tax",
+      "href": "/property-tax/"
+    }
+  ]
+}

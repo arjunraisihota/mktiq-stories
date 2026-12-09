@@ -1,6 +1,21 @@
 {
- "version": "2026-12-09T01:42:54.241Z",
+ "version": "2026-12-09T01:56:17.465Z",
  "stories": [
+  {
+   "slug": "bronte-road-regional-road-25-six-lane-widening-study",
+   "v": "9b85c9819f",
+   "d": "2026-10-09"
+  },
+  {
+   "slug": "halton-regional-chair-appointed-not-elected-2026",
+   "v": "0ac63a4785",
+   "d": "2026-10-21"
+  },
+  {
+   "slug": "hdsb-ap-ib-istem-apex-applications-november-30-2026",
+   "v": "14e2e3463f",
+   "d": "2026-11-01"
+  },
   {
    "slug": "oakville-152-wilson-street-six-storey-222-unit-retirement-home-site-plan-amica",
    "v": "cdf67fdb1e",
@@ -22,6 +37,11 @@
    "d": "2026-11-24"
   },
   {
+   "slug": "oakville-apex-athletic-academy",
+   "v": "83e8ea7d0b",
+   "d": "2026-10-04"
+  },
+  {
    "slug": "oakville-blades-60th-anniversary-game-december-10-christmas-game-december-23",
    "v": "670812996e",
    "d": "2026-11-04"
@@ -30,6 +50,11 @@
    "slug": "oakville-bridge-road-reconstruction-lees-lane-sherin-drive-fourteen-mile-creek-bridge-2027-2028",
    "v": "6c8542dd30",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "oakville-bronte-village-tree-lighting-november-2026",
+   "v": "4cd3411363",
+   "d": "2026-10-14"
   },
   {
    "slug": "oakville-bronte-waterfront-property-acquisition-48-bronte-road",
@@ -52,14 +77,39 @@
    "d": "2025-10-31"
   },
   {
+   "slug": "oakville-council-2027-budget-direction",
+   "v": "557de6d501",
+   "d": "2026-09-05"
+  },
+  {
    "slug": "oakville-council-dec-14-jelinek-rink-internal-audit-oec-update-financial-results",
    "v": "1d3a4bc341",
    "d": "2026-12-04"
   },
   {
+   "slug": "oakville-council-meeting-calendar-nov-2026-jan-2027",
+   "v": "6da5bdf4c7",
+   "d": "2026-10-21"
+  },
+  {
+   "slug": "oakville-council-november-18-vote-ask-ontario-revoke-midtown-zoning-orders",
+   "v": "d4472f73a5",
+   "d": "2026-11-17"
+  },
+  {
    "slug": "oakville-delmanor-1280-dundas-street-west-eight-storey-senior-residence-site-plan-third-submission",
    "v": "1470ff200e",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "oakville-downtown-light-up-the-night-2026",
+   "v": "ef161a8e2d",
+   "d": "2026-11-09"
+  },
+  {
+   "slug": "oakville-fall-loose-leaf-collection-2026",
+   "v": "91bca50b1c",
+   "d": "2026-10-09"
   },
   {
    "slug": "oakville-growth-study-2051-159600-residents-68100-homes-strategic-growth-areas",
@@ -87,6 +137,16 @@
    "d": "2026-11-24"
   },
   {
+   "slug": "oakville-holiday-lights-by-the-lake-coronation-park-december-1-2026-to-february-15-2027",
+   "v": "ea5d194e7c",
+   "d": "2026-11-26"
+  },
+  {
+   "slug": "oakville-hydro-2027-rates-application-bill-decrease",
+   "v": "6524b418e1",
+   "d": "2026-10-20"
+  },
+  {
    "slug": "oakville-khalsa-gate-old-bronte-road-reconstruction-construction-2027-completion-march-2028",
    "v": "0fd50e4ee0",
    "d": "2026-12-07"
@@ -110,6 +170,21 @@
    "slug": "oakville-mccraney-creek-culvert-lakeshore-road-west-bronte-closure-2027-reconstruction-2027-2029",
    "v": "45130bc397",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "oakville-museum-holiday-2026-erchless-estate-tree-lighting-november-20-santa-candlelight-tours",
+   "v": "7d7660f960",
+   "d": "2026-11-18"
+  },
+  {
+   "slug": "oakville-remembrance-day-2026-ceremonies",
+   "v": "438353b924",
+   "d": "2026-10-10"
+  },
+  {
+   "slug": "oakville-remembrance-day-parade-road-closures-2026",
+   "v": "9c600b714d",
+   "d": "2026-10-28"
   },
   {
    "slug": "oakville-settlers-road-home-invasion-police-seek-two-suspects",
@@ -150,6 +225,16 @@
    "slug": "shake-shack-oakville-275-hays-boulevard-opening-november-2026",
    "v": "539d6cd7ab",
    "d": "2026-11-03"
+  },
+  {
+   "slug": "sunningdale-park-redevelopment-design-options-online-public-meeting-november-24-2026",
+   "v": "3f833d49db",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "wyecroft-road-extension-under-construction",
+   "v": "deadd27b91",
+   "d": "2026-09-06"
   }
  ],
  "removed": []

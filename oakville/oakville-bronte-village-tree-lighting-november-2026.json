@@ -1,0 +1,131 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "slug": "oakville-bronte-village-tree-lighting-november-2026",
+  "headline": "Bronte Village Tree Lighting returns November 21 with live music, a holiday market and Santa at the Market Square",
+  "dek": "The Bronte BIA’s \"At Home in Bronte for the Holidays\" event runs 3 p.m. to 7 p.m. on Saturday, November 21 at Bronte Market Square. The community tree lighting is at 5:30 p.m.",
+  "summary": "Bronte Village Tree Lighting on November 21: holiday market, live music, Santa, community tree lighting at 5:30 p.m.",
+  "tldr": [
+    "The Bronte Village Tree Lighting event runs 3 p.m. to 7 p.m. on Saturday, November 21 at Bronte Market Square, 2445 Lakeshore Road West.",
+    "The community tree lighting is at 5:30 p.m.; the event includes a holiday market, live caroling, family activities and food vendors.",
+    "Free parking at the Ontario Street waterfront lot and free on-street municipal parking every Saturday from November 21 to December 26."
+  ],
+  "whyItMatters": "A date, time and parking guide for one of Bronte’s largest annual community events.",
+  "publishedAt": "2026-10-14",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "business"
+  ],
+  "neighbourhoods": [
+    "bronte"
+  ],
+  "townWide": false,
+  "seoTitle": "Bronte Village Tree Lighting: November 21, 2026",
+  "seoDescription": "Bronte Village Tree Lighting at Market Square, Nov. 21, 3–7 p.m. Holiday market, Santa, live music and community tree lighting at 5:30.",
+  "keyDates": [
+    {
+      "date": "2026-11-21",
+      "precision": "day",
+      "label": "Bronte Village Tree Lighting",
+      "detail": "3 p.m. to 7 p.m. at Bronte Market Square, 2445 Lakeshore Road West. Tree lighting at 5:30 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Update, Dec. 8, 2026",
+      "id": "update-2026-12-08"
+    },
+    {
+      "kind": "p",
+      "text": "The 2026 Bronte Village Tree Lighting was set for Saturday, November 21, and that date has passed. As of December 8, the Bronte Village BIA's event page lists no date for a 2027 tree lighting; the BIA posts its events at bronte-village.ca. Its offer of free on-street municipal parking in Bronte every Saturday to December 26, with the Honk Mobile code BRONTEFREE, still applies. For other holiday events in Oakville this season, see OakvilleIQ's holiday events guide."
+    },
+    {
+      "kind": "section",
+      "heading": "The event",
+      "id": "event"
+    },
+    {
+      "kind": "p",
+      "text": "The Bronte BIA’s annual \"At Home in Bronte for the Holidays\" tree lighting event returns on Saturday, November 21, 2026 from 3 p.m. to 7 p.m. at Bronte Market Square, 2445 Lakeshore Road West. The community tree lighting is at 5:30 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "What to expect",
+      "id": "activities"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Santa and Mrs. Claus at the “Merry Moments Booth,” with photos and a North Pole mailbox for children’s letters.",
+        "Live music and caroling by the Circle of Harmony Chorus, Gigi Noche and The Tempus Choral Society.",
+        "The “A Sprinkle of Cheer” holiday market with local vendors.",
+        "Family activities: wreath making, games and colouring.",
+        "Food vendors including BeaverTails, Shircuterie Co., PRESSED Sandwiches, The Flavour Fox and Farm Boy (Bronte).",
+        "Stargazing with the Bronte Astronomers."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The event’s community giving partner is The Lighthouse for Grieving Children, a charity supporting grieving children, youth and families."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking",
+      "id": "parking"
+    },
+    {
+      "kind": "facts",
+      "caption": "Parking options listed by the Bronte BIA",
+      "rows": [
+        {
+          "label": "Waterfront lot",
+          "value": "Free parking at the Ontario Street waterfront lot"
+        },
+        {
+          "label": "On-street",
+          "value": "Free on-street municipal parking every Saturday from November 21 to December 26 — use Honk Mobile code BRONTEFREE"
+        },
+        {
+          "label": "Underground",
+          "value": "The Village off Bronte Road, in designated “Retail Visitor” spaces"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Bronte Village BIA",
+      "title": "Where the Holidays Feel Like Home: Bronte Village Tree Lighting Celebration (re-checked)",
+      "url": "https://bronte-village.ca/where-the-holidays-feel-like-home-bronte-village-tree-lighting-celebration/",
+      "published": "2026-10-13",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "Bronte Village BIA",
+      "title": "Where the Holidays Feel Like Home: Bronte Village Tree Lighting Celebration",
+      "url": "https://bronte-village.ca/where-the-holidays-feel-like-home-bronte-village-tree-lighting-celebration/",
+      "published": "2026-10-13",
+      "retrieved": "2026-10-14"
+    }
+  ],
+  "updatedAt": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "text": "The November 21, 2026 event date has passed. The Bronte Village BIA's event page, checked December 8, lists no date for a 2027 tree lighting; its free Saturday on-street parking runs to December 26."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "More holiday events this season:",
+      "label": "Oakville holiday events guide",
+      "href": "/holiday-events/"
+    }
+  ]
+}

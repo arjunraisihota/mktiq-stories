@@ -1,10 +1,15 @@
 {
- "version": "2026-12-08T19:42:55.696Z",
+ "version": "2026-12-09T01:56:17.460Z",
  "stories": [
   {
    "slug": "hamilton-184-homewood-avenue-six-unit-three-storey-rezoning-comments-due-dec-25",
    "v": "9302148624",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "hamilton-2026-election-results-keanin-loomis-mayor",
+   "v": "512202c75e",
+   "d": "2026-10-27"
   },
   {
    "slug": "hamilton-2027-arts-awards-nominations-open-until-january-10-creator-awards-2500",
@@ -62,9 +67,19 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "hamilton-december-2026-holiday-events-markets-tree-lightings-santa-parades-toy-drive",
+   "v": "76c3da0143",
+   "d": "2026-11-17"
+  },
+  {
    "slug": "hamilton-drinking-water-fluoridation-pause-woodward-plant-end-of-2026",
    "v": "c1130a2440",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "hamilton-dundas-valley-haudenosaunee-deer-harvest-november-2-december-3",
+   "v": "82240ae990",
+   "d": "2026-10-29"
   },
   {
    "slug": "hamilton-eastwood-arena-111-burlington-street-east-reopened-sept-21-future-report-coming",
@@ -82,6 +97,16 @@
    "d": "2026-10-23"
   },
   {
+   "slug": "hamilton-general-hospital-parking-garage-reopens-november-13-st-joes-charlton-entrances",
+   "v": "0b257b1b5d",
+   "d": "2026-11-05"
+  },
+  {
+   "slug": "hamilton-grade-8-high-school-information-nights-november-2026-hwdsb-hwcdsb",
+   "v": "dc7d57c688",
+   "d": "2026-11-06"
+  },
+  {
    "slug": "hamilton-health-sciences-cardia-ai-tool-routine-care-hamilton-general-cardiac-testing",
    "v": "6b90a37c4a",
    "d": "2026-11-12"
@@ -90,6 +115,16 @@
    "slug": "hamilton-health-sciences-oh-west-ct-mri-central-intake-office-juravinski-27-hospitals",
    "v": "c589de5895",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "hamilton-holiday-garbage-collection-christmas-2026-christmas-tree-pickup-january",
+   "v": "d831f27874",
+   "d": "2026-11-17"
+  },
+  {
+   "slug": "hamilton-hsr-explained-fares-transfers-service-alerts",
+   "v": "0e3c19a3f8",
+   "d": "2026-10-25"
   },
   {
    "slug": "hamilton-hsr-holiday-service-christmas-day-last-trips-9-p-m-routes-12-42-no-service-new-years-day-sunday-schedule",
@@ -132,6 +167,11 @@
    "d": "2026-11-02"
   },
   {
+   "slug": "hamilton-mountain-dental-clinic-upper-james-closed-until-november-20",
+   "v": "a091f309db",
+   "d": "2026-10-20"
+  },
+  {
    "slug": "hamilton-patty-crunch-halal-smash-burgers-opens-85-john-street-south-downtown",
    "v": "360417444b",
    "d": "2026-10-29"
@@ -160,6 +200,11 @@
    "slug": "hamilton-redeemer-university-master-of-arts-reformed-thought-applications-december-fall-2027",
    "v": "2a121a40a9",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "hamilton-santa-claus-parade-november-14-2026-upper-sherman-lime-ridge-mall",
+   "v": "b9334e5053",
+   "d": "2026-11-01"
   },
   {
    "slug": "hamilton-short-term-rentals-must-collect-4-per-cent-municipal-accommodation-tax-since-july-1",

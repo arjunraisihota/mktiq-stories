@@ -1,0 +1,132 @@
+{
+  "slug": "hamilton-santa-claus-parade-november-14-2026-upper-sherman-lime-ridge-mall",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "Hamilton Santa Claus Parade is Saturday, November 14 at 2 p.m., from Upper Sherman Avenue to Lime Ridge Mall",
+  "dek": "The City's event listing says the parade starts at Upper Sherman Avenue and Acadia Drive, heads north on Upper Sherman and west on Limeridge Road East, and ends at Lime Ridge Mall's south side parking lot, with a tree lighting to follow.",
+  "summary": "Hamilton's Santa Claus Parade runs November 14, 2 to 4 p.m., on Upper Sherman to Lime Ridge Mall.",
+  "tldr": [
+    "The Hamilton Santa Claus Parade runs Saturday, November 14, from 2 to 4 p.m., and is a free outdoor event, the City's listing says.",
+    "It runs north on Upper Sherman Avenue to Limeridge Road East, then west to Lime Ridge Mall Road, ending at the mall's south side parking lot.",
+    "Mission Services collects non-perishable food and financial donations at the parade. Road closures and HSR detours were not posted as of November 1."
+  ],
+  "whyItMatters": "The parade uses Upper Sherman Avenue and Limeridge Road East on a Saturday afternoon, and as of November 1 the City had not posted road closures or HSR detours for it.",
+  "publishedAt": "2026-11-01",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "alsoIn": [
+    "transit"
+  ],
+  "neighbourhoods": [],
+  "townWide": false,
+  "homepagePin": {
+    "until": "2026-11-14",
+    "note": "Parade is Saturday Nov 14; holds the lead through parade day, then auto-drops."
+  },
+  "seoTitle": "Hamilton Santa Claus Parade 2026: Nov. 14 route and time",
+  "seoDescription": "Hamilton's Santa Claus Parade is Saturday, November 14, 2 to 4 p.m., from Upper Sherman Avenue and Acadia Drive to Lime Ridge Mall. The route and details.",
+  "keyDates": [
+    {
+      "date": "2026-11-14",
+      "time": "14:00",
+      "precision": "day",
+      "label": "Hamilton Santa Claus Parade, Upper Sherman Avenue to Lime Ridge Mall",
+      "detail": "2 to 4 p.m.; a Santa tree lighting follows at Lime Ridge Mall.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Update, Dec. 8, 2026",
+      "id": "update-2026-12-08"
+    },
+    {
+      "kind": "p",
+      "text": "The November 14, 2026 parade date has passed. The City of Hamilton posts event dates on its events calendar; no date for the 2027 parade had been published there that we could confirm as of December 8. This story is kept as a record of the 2026 route and time."
+    },
+    {
+      "kind": "section",
+      "heading": "Date, time and route",
+      "id": "route"
+    },
+    {
+      "kind": "p",
+      "text": "The Hamilton Santa Claus Parade begins at 2 p.m. on Saturday, November 14, 2026, according to the City of Hamilton's events calendar, which lists it from 2 to 4 p.m. as a free outdoor event. The listing says the route is the same as last year's."
+    },
+    {
+      "kind": "list",
+      "ordered": true,
+      "items": [
+        "Start at Upper Sherman Avenue and Acadia Drive.",
+        "North on Upper Sherman Avenue to Limeridge Road East.",
+        "West on Limeridge Road to Lime Ridge Mall Road.",
+        "End at the mall's south side parking lot."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "After the parade, and the food drive",
+      "id": "after"
+    },
+    {
+      "kind": "p",
+      "text": "A Santa tree lighting follows the parade, with other related events at Lime Ridge Mall, the listing says, without giving times. The parade also opens with its annual food drive: Mission Services will collect non-perishable food items and financial donations."
+    },
+    {
+      "kind": "section",
+      "heading": "Road closures and transit",
+      "id": "closures"
+    },
+    {
+      "kind": "p",
+      "text": "As of November 1, the City's list of scheduled road closures had no entry for the parade, and HSR's schedules and detours page listed no detour for November 14. The parade's route runs along Upper Sherman Avenue and Limeridge Road East, so check both pages closer to the day."
+    },
+    {
+      "kind": "note",
+      "text": "The City's listing names the starting point as Upper Sherman and Acadia Drive in its location details and as Upper Sherman Avenue and Acadia Road in its route description. It links to a route map on the organizer's own website, which this story did not use. Other holiday parades and tree lightings this month are in our holiday events roundup."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Hamilton Santa Claus Parade",
+      "url": "https://www.hamilton.ca/things-do/festivals-events/events-calendar/hamilton-santa-claus-parade",
+      "published": "2026-10-26",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "Scheduled Lane Restrictions & Road Closures",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/driving-traffic/lane-restrictions-and-road-closures",
+      "published": "2026-10-30",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "publisher": "City of Hamilton",
+      "title": "HSR Schedules & Detours",
+      "url": "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours",
+      "retrieved": "2026-11-01"
+    }
+  ],
+  "relatedStories": [
+    "hamilton-holiday-events-november-13-28-2026-tree-lightings-markets-holiday-train"
+  ],
+  "updatedAt": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "text": "Added a note that the November 14, 2026 date has passed and where the City posts event dates, per the City's events calendar."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Every year:",
+      "label": "Hamilton Santa Claus parade guide",
+      "href": "/santa-claus-parade/"
+    }
+  ]
+}

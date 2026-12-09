@@ -1,6 +1,11 @@
 {
- "version": "2026-12-09T01:42:54.240Z",
+ "version": "2026-12-09T01:56:17.457Z",
  "stories": [
+  {
+   "slug": "brant-hills-library-reopens-october-2026",
+   "v": "fd0cffb2da",
+   "d": "2026-10-08"
+  },
   {
    "slug": "burlington-127-plains-road-west-25-storey-tower-refused-appealed",
    "v": "174c63e0bc",
@@ -97,6 +102,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "burlington-loose-leaf-collection-nov-9-2026-zone-dates",
+   "v": "640f15fa05",
+   "d": "2026-10-23"
+  },
+  {
    "slug": "burlington-outdoor-tennis-pickleball-courts-close-dec-9",
    "v": "341f388566",
    "d": "2026-12-04"
@@ -117,6 +127,21 @@
    "d": "2026-09-13"
   },
   {
+   "slug": "burlington-remembrance-day-2026-procession-cenotaph-service",
+   "v": "04042fd8c2",
+   "d": "2026-11-01"
+  },
+  {
+   "slug": "burlington-robert-bateman-community-centre-opening-phase-2-plan-2027",
+   "v": "aaf25a2e88",
+   "d": "2026-05-02"
+  },
+  {
+   "slug": "burlington-transit-fare-change-january-1-2026",
+   "v": "579d44d007",
+   "d": "2025-12-11"
+  },
+  {
    "slug": "burlington-tyendinaga-trail-opens-ribbon-cutting-december-18",
    "v": "16070c07d0",
    "d": "2026-12-04"
@@ -130,6 +155,11 @@
    "slug": "burlington-waterfront-parking-garage-414-locust-street-elevator-out-of-service-until-december-31-2026",
    "v": "f81bb02861",
    "d": "2026-07-29"
+  },
+  {
+   "slug": "burlington-windrow-clearing-registration-2026",
+   "v": "9093c88c52",
+   "d": "2026-10-02"
   },
   {
    "slug": "shake-shack-burlington-4511-dundas-street-opening-december-2026",

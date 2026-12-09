@@ -1,0 +1,148 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ newsroom: published before the move to the shared template",
+    "at": "2026-10-20"
+  },
+  "slug": "oakville-hydro-2027-rates-application-bill-decrease",
+  "headline": "Oakville Hydro asks the OEB for 2027 rates that would trim a typical household's bill by 74 cents a month",
+  "dek": "Filed August 17 as OEB file EB-2026-0063, the annual application pairs a 2.4 per cent inflation-based rise in distribution rates with lower transmission rates and a credit to clear old variance accounts. If approved, the new rates take effect January 1, 2027.",
+  "summary": "Oakville Hydro's 2027 rate application, before the OEB, would cut a typical 750 kWh household bill by $0.74 a month.",
+  "tldr": [
+    "A residential customer using 750 kWh a month would pay $138.40 instead of $139.13 on time-of-use pricing, a decrease of $0.74 or 0.53 per cent, if approved as filed.",
+    "A small business using 2,000 kWh a month would see its bill fall $2.30, or 0.64 per cent; larger non-residential customers would see decreases of about 9 per cent.",
+    "The OEB received the application on August 17, 2026 and intends to decide it without a hearing; Oakville Hydro has asked for rates effective January 1, 2027."
+  ],
+  "whyItMatters": "Oakville Hydro delivers power to roughly 79,000 homes and businesses in town, and this filing sets the delivery portion of every one of those bills for 2027.",
+  "publishedAt": "2026-10-20",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "alsoIn": [
+    "business",
+    "housing"
+  ],
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Hydro 2027 rates: typical bill down 74 cents",
+  "seoDescription": "Oakville Hydro's 2027 rate application (OEB file EB-2026-0063) would lower a typical household bill by $0.74 a month and a small-business bill by $2.30.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Proposed effective date for Oakville Hydro's 2027 rates",
+      "detail": "Subject to an Ontario Energy Board decision; rates become interim if no decision by then.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is being asked for",
+      "id": "what-is-asked"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Hydro Electricity Distribution Inc., the Town-owned company that delivers electricity within Oakville, filed its annual rate application with the Ontario Energy Board on August 17, 2026. The regulator assigned it file number EB-2026-0063 on August 28 and said an OEB employee acting under delegated authority intends to decide the application without holding a hearing. Oakville Hydro itself asked for a written hearing and for its current rates to be declared interim if a decision is not in place by January 1, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The filing is an annual index adjustment rather than a full review of the utility's costs. It applies the OEB's 2027 price-cap formula to the distribution rates approved last December: a 3.0 per cent inflation factor, less a 0.6 per cent stretch factor and a zero productivity factor, for a net 2.4 per cent increase in distribution charges. The proposed residential monthly service charge would be $36.44."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the bill still falls",
+      "id": "why-the-bill-falls"
+    },
+    {
+      "kind": "p",
+      "text": "Two other parts of the application pull in the opposite direction. Oakville Hydro proposes to lower its retail transmission service rates, which pass through the cost of the provincial transmission grid, by an average of 3.5 per cent across all classes. It also asks to clear the balances in its Group 1 variance accounts as of December 31, 2025, with interest to the end of 2026, through a one-year rate rider; for residential customers that rider is a credit of 0.37 cents per kilowatt-hour running until December 31, 2027. The application also seeks to recover lost revenue from conservation programs and to continue existing service charges and loss factors."
+    },
+    {
+      "kind": "facts",
+      "caption": "Bill impacts if approved as filed (Oakville Hydro 2027 Rate Application, Appendix 2)",
+      "rows": [
+        {
+          "label": "Residential, 750 kWh/month, time-of-use",
+          "value": "$139.13 now → $138.40; −$0.74, −0.53%"
+        },
+        {
+          "label": "General service under 50 kW, 2,000 kWh/month",
+          "value": "$359.63 → $357.33; −$2.30, −0.64%"
+        },
+        {
+          "label": "General service 50–999 kW, 200,000 kWh/month",
+          "value": "$38,590 → $35,075; −$3,515, −9.1%"
+        },
+        {
+          "label": "General service 1,000 kW and over, 1,000,000 kWh/month",
+          "value": "$185,421 → $168,157; −$17,264, −9.3%"
+        },
+        {
+          "label": "Distribution rate adjustment",
+          "value": "+2.4% (3.0% inflation − 0.6% stretch factor)"
+        },
+        {
+          "label": "Retail transmission rates",
+          "value": "−3.5% on average across classes"
+        },
+        {
+          "label": "Effective date requested",
+          "value": "January 1, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "The figures are total bills including the energy commodity, HST and the 23.5 per cent Ontario Electricity Rebate, calculated on the OEB's standard bill-impact template. The commodity price itself is set by the province, not by this application, so a change to time-of-use or tiered prices in 2027 would alter the actual bill."
+    },
+    {
+      "kind": "section",
+      "heading": "Context",
+      "id": "context"
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Hydro's current rates were approved by the OEB on December 11, 2025 under file EB-2025-0016, after a draft decision on December 1; in a comment on that draft the utility said it serves approximately 79,000 customers. The OEB directed Oakville Hydro to post the 2027 application prominently on its website, which it has done on its Regulatory Affairs page. A decision on the 2026 application came in mid-December; if the 2027 file follows a similar path, a decision would be expected before the January 1 effective date."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Hydro",
+      "title": "Oakville Hydro 2027 Rate Application (EB-2026-0063)",
+      "url": "https://www.oakvillehydro.com/sites/oakvillehydro/files/2026-08/Oakville%20Hydro%202027%20Rate%20Application.pdf",
+      "published": "2026-08-17",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Oakville Hydro",
+      "title": "Regulatory Affairs",
+      "url": "https://www.oakvillehydro.com/about-us/about-oakville-hydro/regulatory-affairs",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Ontario Energy Board",
+      "title": "EB-2026-0063 Oakville Hydro Electricity Distribution Inc. – Application for 2027 Rates (letter of direction, August 28, 2026)",
+      "url": "https://www.rds.oeb.ca/CMWebDrawer/Record/953881/File/document",
+      "published": "2026-08-28",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "publisher": "Oakville Hydro",
+      "title": "EB-2025-0016 Application for 2026 Rates – comments on draft decision and rate order (December 3, 2025)",
+      "url": "https://www.rds.oeb.ca/CMWebDrawer/Record/923932/File/document",
+      "published": "2025-12-03",
+      "retrieved": "2026-10-20"
+    }
+  ],
+  "relatedStories": [
+    "oakville-mid-year-finances-khalsa-gate-hydro-burial-dropped",
+    "oakville-data-centre-320-mw-grid"
+  ],
+  "seeAlso": [
+    {
+      "lead": "For current Oakville electricity rates:",
+      "label": "Oakville hydro rates, explained",
+      "href": "/electricity-rates/"
+    }
+  ]
+}

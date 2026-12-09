@@ -1,0 +1,109 @@
+{
+  "slug": "london-ltc-detours-argyle-santa-claus-parade-saturday-december-5-2026-routes-2b-7-17-91",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
+    "at": "2026-12-08"
+  },
+  "headline": "London Transit detours Routes 2B, 7, 17 and 91 for the Argyle Santa Claus Parade on Saturday, December 5",
+  "dek": "The detours run from 3 p.m. until about 5:30 p.m. Stops along Clarke Road and Dundas Street close, and London Transit says no temporary stops will be set up.",
+  "summary": "LTC detours four routes around Argyle Mall, 3 to 5:30 p.m. December 5.",
+  "tldr": [
+    "Routes 2B, 7, 17 and 91 are on detour on Saturday, December 5, from 3 p.m. until about 5:30 p.m., London Transit says.",
+    "Buses reach Argyle Mall by way of Clarke Road, Wavell Street, Dundas Street and nearby streets, and stops along Clarke Road and Dundas Street are closed.",
+    "London Transit says it will not install temporary or alternate stops because the detour is large and short."
+  ],
+  "whyItMatters": "Riders of these four routes in east London should expect different bus routing and closed stops for about two and a half hours on Saturday afternoon.",
+  "publishedAt": "2026-12-03",
+  "publishedTime": "02:22",
+  "author": "LondonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "London bus detours Dec. 5: Argyle Santa Claus Parade",
+  "seoDescription": "London Transit detours Routes 2B, 7, 17 and 91 on Saturday, December 5, from 3 p.m. to about 5:30 p.m. for the Argyle Santa Claus Parade. Stops are closed.",
+  "keyDates": [
+    {
+      "date": "2026-12-05",
+      "precision": "day",
+      "label": "LTC detours for the Argyle Santa Claus Parade",
+      "detail": "Routes 2B, 7, 17 and 91, 3 p.m. to about 5:30 p.m.",
+      "kind": "milestone",
+      "time": "15:00"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Update, Dec. 8, 2026",
+      "id": "update-2026-12-08"
+    },
+    {
+      "kind": "p",
+      "text": "The December 5, 2026 detours for the Argyle Santa Claus Parade ran from 3 p.m. to about 5:30 p.m. and have ended. London Transit's detours and stop closures page, last checked December 8, does not list a detour for Routes 7, 17 or 91, and London Transit has not posted a date for next year's parade. That page lists only detours of a week or more, so check realtime.londontransit.ca for current changes."
+    },
+    {
+      "kind": "section",
+      "heading": "When and which routes",
+      "id": "when"
+    },
+    {
+      "kind": "p",
+      "text": "London Transit says the Argyle Santa Claus Parade takes place on Saturday, December 5, 2026, from 3 p.m. until approximately 5:30 p.m., and that Routes 2B, 7, 17 and 91 will be on detour during that time. The commission's festive detours page treats it as one of the holiday events that will cause temporary detours this season. The page does not describe the parade route itself; it lists only the bus detours and closed stops."
+    },
+    {
+      "kind": "section",
+      "heading": "How each route is detoured",
+      "id": "routes"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 2B eastbound: uses Dundas, Hale, Brydges and Wavell, then Clarke Road to Argyle Mall, and returns by Wavell to Dundas. Westbound it runs by way of Dundas, Wavell, Clarke Road to Argyle Mall, then Wavell, Brydges and Highbury Avenue back to Dundas.",
+        "Route 7: eastbound on Wavell, then onto Clarke Road to Argyle Mall, then out of the mall to its westbound routing.",
+        "Route 17: eastbound by way of Culver, Clarke Road, Oxford Street, Industrial, Dundas and Wavell to Argyle Mall, and back out by Wavell, Dundas, Industrial, Oxford Street and Clarke Road to Culver.",
+        "Route 91: eastbound on Oxford Street, Industrial, Dundas and Wavell to Argyle Mall, and back out by Wavell, Dundas, Industrial and Oxford Street."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Closed stops",
+      "id": "stops"
+    },
+    {
+      "kind": "p",
+      "text": "London Transit lists closed stops on Clarke Road at Dundas, Avalon, Parkhurst, Pacific, Culver, Whitney and Churchill, and at Clarke Road Secondary School. It also lists closed stops on Dundas Street at Hale, First, Second, Third, Saskatoon, Calgary, Beatrice, Clarke, Eastwood and Arvilla, one on Highbury at Dundas, and three on Second at Hartlet and Dundas. Stop numbers are on the commission's page."
+    },
+    {
+      "kind": "note",
+      "text": "London Transit says no temporary or alternate stops will be installed because of the large scale and short duration of the detour, and points riders to its real-time page, realtime.londontransit.ca, for current bus information."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London Transit Commission",
+      "title": "Detours & Stop Closures (re-checked)",
+      "url": "https://www.londontransit.ca/detours-stop-closures/",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "publisher": "London Transit Commission",
+      "title": "Holiday Festive Event Detours",
+      "url": "https://www.londontransit.ca/festive-detours/",
+      "retrieved": "2026-12-03"
+    }
+  ],
+  "updatedAt": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "text": "Added a note that the December 5, 2026 detour window has passed and that no Argyle detour is listed on London Transit's detours page; no date for next year has been posted."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Every year:",
+      "label": "Santa Claus parades in London",
+      "href": "/santa-claus-parade/"
+    }
+  ]
+}
