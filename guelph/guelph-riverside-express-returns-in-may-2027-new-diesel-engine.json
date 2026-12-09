@@ -1,0 +1,95 @@
+{
+  "slug": "guelph-riverside-express-returns-in-may-2027-new-diesel-engine",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "Riverside Express returns in May 2027 with a new diesel engine",
+  "homeHeadline": "Riverside Express returns in May 2027 with new diesel engine",
+  "dek": "Electrification of the train is on hold for now, after cost estimates for an electric motor rose quickly.",
+  "summary": "The Riverside Express returns Friday, May 21, 2027, with a new diesel engine.",
+  "tldr": [
+    "Season passes for 2027 are on sale from Tuesday, December 1, 2026, at $23.43 plus HST.",
+    "The diesel engine replacement comes to $45,000.",
+    "Track replacement, a storage building and a new loading platform are planned for fall 2027."
+  ],
+  "whyItMatters": "Residents who ride the train can expect it to be back in service from Friday, May 21, 2027.",
+  "whatsNext": "A construction notice with more details will be posted to guelph.ca closer to the work start date.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "18:02",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "seoTitle": "Riverside Park train returns May 2027 with a new engine",
+  "seoDescription": "The Riverside Express returns Friday, May 21, 2027, with a new diesel engine. Season pass sales and details from the City of Guelph.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Season passes for 2027 go on sale",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-05-21",
+      "precision": "day",
+      "label": "Riverside Express returns to service",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Guelph says the Riverside Express in Riverside Park returns to service on Friday, May 21, 2027. The train gets a new diesel engine, new hydraulics and a fresh coat of paint styled after how it looked in the 80s."
+    },
+    {
+      "kind": "p",
+      "text": "Early planning in 2026 looked at retrofitting an electric motor, but its estimated cost climbed past the diesel option, so the city chose a diesel engine for now. The city says the electric option remains open, and it will revisit the project when the time and cost are right."
+    },
+    {
+      "kind": "facts",
+      "caption": "Engine estimates and contact",
+      "rows": [
+        {
+          "label": "Electric motor retrofit estimate",
+          "value": "Over $225,000"
+        },
+        {
+          "label": "Diesel engine replacement",
+          "value": "$45,000"
+        },
+        {
+          "label": "Parks contact",
+          "value": "Gene Matthews, General Manager, Parks, City of Guelph, 519-822-1260 ext. 3337"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Season passes for the train and carousel for 2027 are on sale from Tuesday, December 1, 2026, at the 2026 price of $23.43 plus HST, before 2027 rates take effect. Passes are non-refundable and sold at these locations:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "1 Carden Street, ServiceGuelph",
+        "21 Imperial Road South, West End Community Centre",
+        "683 Woolwich Street, Evergreen Seniors Community Centre",
+        "151 Victoria Road North, Victoria Road Recreation Centre",
+        "260 Poppy Drive West, South End Community Centre"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Once the train closes for the season in fall 2027, the city expects to replace the track and build a storage building and a new loading platform."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Keeping the Riverside Express on Track: A Riverside Park Train Update",
+      "url": "https://guelph.ca/2026/12/keeping-the-riverside-express-on-track-a-riverside-park-train-update/",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-09"
+    }
+  ]
+}
