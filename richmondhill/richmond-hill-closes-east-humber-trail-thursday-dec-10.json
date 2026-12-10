@@ -1,0 +1,83 @@
+{
+  "slug": "richmond-hill-closes-east-humber-trail-thursday-dec-10",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-09"
+  },
+  "headline": "Richmond Hill closes East Humber Trail Thursday, Dec. 10",
+  "homeHeadline": "Richmond Hill closes East Humber Trail Thursday, Dec. 10",
+  "dek": "East Humber Trail in Richmond Hill will be closed between Penny Place and Oak Ridges Meadow Park on Thursday, Dec. 10.",
+  "summary": "East Humber Trail in Richmond Hill will be closed between Penny Place and Oak Ridges Meadow Park on Thursday, Dec. 10.",
+  "tldr": [
+    "Closes Thursday, Dec. 10 between Penny Place and Oak Ridges Meadow Park.",
+    "Questions: access@richmondhill.ca or 905-771-8800."
+  ],
+  "whyItMatters": "Drivers who use East Humber Trail in Richmond Hill need another way around on Dec. 10.",
+  "publishedAt": "2026-12-09",
+  "publishedTime": "19:16",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "seoTitle": "Richmond Hill closes East Humber Trail Thursday, Dec. 10",
+  "seoDescription": "East Humber Trail in Richmond Hill will be closed between Penny Place and Oak Ridges Meadow Park on Thursday, Dec. 10.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "East Humber Trail closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill will close East Humber Trail in Richmond Hill for boardwalk inspection and repair."
+    },
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "the-details"
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Thursday, Dec. 10"
+        },
+        {
+          "label": "Limits",
+          "value": "Penny Place to Oak Ridges Meadow Park"
+        },
+        {
+          "label": "Reason",
+          "value": "Boardwalk inspection and repair"
+        },
+        {
+          "label": "Contact",
+          "value": "access@richmondhill.ca or 905-771-8800"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the City of Richmond Hill, linked under Sources."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Notice of Temporary Closure: East Humber Trail at Penny Place",
+      "url": "https://www.richmondhill.ca/news/posts/notice-of-temporary-closure-east-humber-trail-at-penny-place/",
+      "retrieved": "2026-12-09",
+      "published": "2026-12-09"
+    }
+  ]
+}
