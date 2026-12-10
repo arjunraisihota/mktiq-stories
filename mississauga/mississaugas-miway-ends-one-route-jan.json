@@ -1,0 +1,66 @@
+{
+  "slug": "mississaugas-miway-ends-one-route-jan",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-10"
+  },
+  "headline": "Mississauga's MiWay ends one route from Jan. 4",
+  "homeHeadline": "Mississauga's MiWay ends one route from Jan. 4",
+  "dek": "New timetables are at miway.ca.",
+  "summary": "New timetables are at miway.ca.",
+  "tldr": [
+    "Timetables: miway.ca."
+  ],
+  "whyItMatters": "Riders on the routes listed should check the new timetables before Jan. 4.",
+  "publishedAt": "2026-12-10",
+  "publishedTime": "13:13",
+  "newsDate": "2026-12-07",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga's MiWay ends one route from Jan. 4",
+  "seoDescription": "New timetables are at miway.ca.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Service changes take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "MiWay ends one route on Monday, Jan. 4."
+    },
+    {
+      "kind": "section",
+      "heading": "The routes",
+      "id": "the-routes"
+    },
+    {
+      "kind": "p",
+      "text": "Ending: Route 18 Derry."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the City of Mississauga, linked under Sources."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "MiWay route 18 Derry: Starting Monday, January 4, Route 18 Derry will be discontinued. Customers can continue travelling to their destination by…",
+      "url": "https://www.mississauga.ca/miway-transit/service-updates/#alert-1564c6106c40",
+      "retrieved": "2026-12-10",
+      "published": "2026-12-07"
+    }
+  ]
+}
