@@ -1,0 +1,94 @@
+{
+  "slug": "brantford-mayor-carpenter-not-use-strong-mayor-powers-this-council",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-10"
+  },
+  "headline": "Mayor Carpenter will not use Strong Mayor powers this council term",
+  "homeHeadline": "Mayor Carpenter will not use Strong Mayor powers this term",
+  "dek": "Brantford Mayor Richard Carpenter has decided not to exercise Strong Mayor powers and will delegate those he can for the 2026–2030 term, effective December 1, 2026.",
+  "summary": "Mayor Carpenter delegates Strong Mayor powers to council and the Chief Administrative Officer for 2026–2030.",
+  "tldr": [
+    "Some powers go to City Council, covering committee creation and structure.",
+    "Other powers go to the Chief Administrative Officer, with the mayor consulted on major changes across more than one commission.",
+    "The Province of Ontario extended Strong Mayor powers to Brantford in July 2023."
+  ],
+  "whyItMatters": "The mayor says collaboration and consultation will remain central to how he makes decisions.",
+  "publishedAt": "2026-12-10",
+  "publishedTime": "13:09",
+  "newsDate": "2026-12-08",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford Strong Mayor powers: Carpenter delegates them",
+  "seoDescription": "Mayor Richard Carpenter will not exercise Strong Mayor powers and will delegate them to City Council and the Chief Administrative Officer for 2026–2030.",
+  "keyDates": [
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "label": "Delegation of Strong Mayor powers takes effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The decision",
+      "id": "decision"
+    },
+    {
+      "kind": "p",
+      "text": "In a statement posted by the City of Brantford on Tuesday, December 8, 2026, Mayor Richard Carpenter said he will not exercise Strong Mayor powers. Instead he is delegating the powers the legislation allows, for the 2026–2030 term of council."
+    },
+    {
+      "kind": "p",
+      "text": "The Province of Ontario gave these powers to Brantford in July 2023. The mayor said they were meant to help advance provincial priorities on housing and infrastructure maintenance."
+    },
+    {
+      "kind": "section",
+      "heading": "Who gets which powers",
+      "id": "delegation"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "City Council takes the powers tied to the Chief Administrative Officer, plus those for creating and structuring council committees.",
+        "The Chief Administrative Officer takes the powers tied to the city's organizational structure and applicable employment matters, and the mayor must be consulted on significant organizational changes affecting more than one commission."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The mayor noted that some powers under the legislation cannot be delegated."
+    },
+    {
+      "kind": "section",
+      "heading": "Media contact",
+      "id": "contact"
+    },
+    {
+      "kind": "facts",
+      "caption": "Office of the Mayor",
+      "rows": [
+        {
+          "label": "Telephone",
+          "value": "519-759-4150 ext. 5728"
+        },
+        {
+          "label": "Email",
+          "value": "officeofthemayor@brantford.ca"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Statement from Mayor Richard Carpenter regarding Strong Mayor powers",
+      "url": "https://www.brantford.ca/news/posts/statement-from-mayor-richard-carpenter-regarding-strong-mayor-powers/",
+      "retrieved": "2026-12-10",
+      "published": "2026-12-08"
+    }
+  ]
+}
