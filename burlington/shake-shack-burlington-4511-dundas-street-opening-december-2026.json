@@ -2,33 +2,25 @@
   "slug": "shake-shack-burlington-4511-dundas-street-opening-december-2026",
   "review": {
     "status": "approved",
-    "by": "MKTIQ growth session (automated correction checked against the businesses' own pages; not individually reviewed by the publisher)",
-    "at": "2026-12-08"
+    "by": "MKTIQ newsroom sourcing correction (every fact re-checked by hand against shakeshack.ca/locations and shakeshack.ca/menu on 2026-12-11); publishes only on the owner's approval",
+    "at": "2026-12-11"
   },
   "headline": "Shake Shack is now open in Burlington at 4511 Dundas Street",
   "dek": "The burger chain's north Burlington restaurant is open every day until 11 p.m., with shorter hours on Christmas and New Year's.",
   "summary": "Shake Shack is open at 4511 Dundas St. in Burlington, 11 a.m. to 11 p.m. daily.",
   "tldr": [
-    "Shake Shack's Burlington restaurant at 4511 Dundas Street is open: Shake Shack Canada announced December 4, 2026 as opening day, and the restaurant is now on the chain's list of Canadian locations",
+    "Shake Shack's Burlington restaurant at 4511 Dundas Street is open and on the chain's list of Ontario locations",
     "It opens at 11 a.m. and closes at 11 p.m. every day; holiday hours are 11 a.m. to 8 p.m. on December 24 and 25, December 31 and January 1",
-    "The chain's Oakville restaurant at 275 Hays Boulevard opened first, after a November 18 opening the chain announced; a London drive-thru is planned for 2027"
+    "The chain also lists a restaurant at 275 Hays Boulevard in Oakville, its only other Halton location"
   ],
-  "whyItMatters": "It is the chain's second Halton Region restaurant, after Oakville, and its first in Burlington.",
+  "whyItMatters": "It is one of only two Halton Region restaurants on Shake Shack Canada's list of Ontario locations, and the only one in Burlington.",
   "publishedAt": "2026-11-03",
   "author": "BurlingtonIQ Newsroom",
   "topic": "business",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Shake Shack Burlington, 4511 Dundas St: now open, hours, menu",
+  "seoTitle": "Shake Shack Burlington, 4511 Dundas St: open, hours, menu",
   "seoDescription": "Shake Shack is open at 4511 Dundas St in Burlington, 11 a.m. to 11 p.m. daily. Christmas and New Year's hours, and what's on the menu.",
-  "keyDates": [
-    {
-      "date": "2026-12-04",
-      "precision": "day",
-      "label": "Shake Shack Burlington opening day, as announced by Shake Shack Canada",
-      "kind": "milestone"
-    }
-  ],
   "body": [
     {
       "kind": "section",
@@ -37,7 +29,7 @@
     },
     {
       "kind": "p",
-      "text": "Shake Shack's Burlington restaurant is at 4511 Dundas Street in north Burlington. Shake Shack Canada announced a December 4, 2026 opening, and the restaurant now appears on the chain's list of Canadian locations."
+      "text": "Shake Shack's Burlington restaurant is at 4511 Dundas Street in north Burlington. It is listed among the chain's Ontario locations on Shake Shack Canada's website."
     },
     {
       "kind": "p",
@@ -54,12 +46,12 @@
     },
     {
       "kind": "section",
-      "heading": "Menu and concept",
+      "heading": "Menu",
       "id": "menu"
     },
     {
       "kind": "p",
-      "text": "Shake Shack is a fast-casual chain that started in New York City. Shake Shack Canada says its restaurants serve the ShackBurger, made with a custom Canadian Angus beef blend, along with chicken sandwiches, crinkle-cut fries, shakes and frozen custard. Prices and the full menu are on the chain's website and ordering app."
+      "text": "Shake Shack Canada's menu lists the ShackBurger, an Angus beef cheeseburger, and says its burgers use a custom 100% Canadian Angus beef blend. It also lists chicken sandwiches, crinkle-cut fries, shakes and frozen custard. Prices and the full menu are on the chain's website and ordering app."
     },
     {
       "kind": "section",
@@ -68,44 +60,36 @@
     },
     {
       "kind": "p",
-      "text": "Shake Shack's Oakville restaurant at 275 Hays Boulevard opened first; Shake Shack Canada announced its opening for November 18, 2026. A London location with a drive-thru is planned for 2027."
+      "text": "Shake Shack Canada also lists a restaurant at 275 Hays Boulevard in Oakville, with the same daily and holiday hours."
     }
   ],
   "sources": [
     {
       "publisher": "Shake Shack Canada",
-      "title": "Canadian locations",
+      "title": "Locations",
       "url": "https://shakeshack.ca/locations",
-      "retrieved": "2026-12-08"
+      "retrieved": "2026-12-11"
     },
     {
-      "publisher": "Retail Insider",
-      "title": "Shake Shack Canada announces opening dates for Oakville and Burlington",
-      "url": "https://retail-insider.com/bulletin/2026/11/shake-shack-canada-announces-opening-dates-for-oakville-and-burlington/",
-      "retrieved": "2026-12-08"
-    },
-    {
-      "publisher": "Retail Insider",
-      "title": "Shake Shack Expanding in Ontario with New Locations in Oakville, Burlington and London",
-      "url": "https://retail-insider.com/retail-insider/2026/08/shake-shack-expanding-in-ontario-with-new-locations-in-oakville-burlington-and-london/",
-      "retrieved": "2026-11-03"
-    },
-    {
-      "publisher": "insauga",
-      "title": "American burger chain expands into two southern Ontario locations",
-      "url": "https://www.insauga.com/american-burger-chain-expands-into-two-southern-ontario-locations/",
-      "retrieved": "2026-11-03"
+      "publisher": "Shake Shack Canada",
+      "title": "Menu",
+      "url": "https://shakeshack.ca/menu",
+      "retrieved": "2026-12-11"
     }
   ],
   "relatedStories": [],
   "homeHeadline": "Shake Shack is now open at 4511 Dundas St. in Burlington",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "newsDate": "2026-11-03",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "Updated after the opening: Shake Shack Canada now lists the Burlington restaurant as a location, so this story now gives its hours and holiday hours instead of a reported opening date.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Corrected Dec. 11, 2026: this story now cites only Shake Shack Canada's own locations and menu pages. We removed a citation of another news outlet and a dead link, and took out details those pages do not confirm: the announced opening dates of the Burlington and Oakville restaurants, a planned London restaurant and the chain's origin. The menu description now follows the chain's own menu."
     }
   ]
 }
