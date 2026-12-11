@@ -1,0 +1,57 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "oshawa-pre-authorized-tax-plan-no-more-mailed-interim-bills-e-billing",
+  "headline": "Oshawa stops mailing interim tax bills to pre-authorized payment customers",
+  "dek": "Property owners on the Pre-Authorized Tax Payment plan will still get a final tax bill by mail; interim bills move to e-billing.",
+  "summary": "Oshawa property owners on the P.T.P. plan will no longer receive a mailed interim tax bill with their upcoming withdrawal amount.",
+  "tldr": [
+    "The City says the change reduces mailing costs as postage rises.",
+    "Owners can register for E-Billing to keep receiving interim bills, by email.",
+    "To confirm a withdrawal amount, call Service Oshawa at 905-436-3311."
+  ],
+  "whyItMatters": "Owners on automatic tax withdrawals will no longer get a paper notice of the amount unless they switch to e-billing.",
+  "publishedAt": "2026-12-11",
+  "author": "OshawaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa ends mailed interim tax bills for P.T.P. plan",
+  "seoDescription": "Oshawa property owners on the Pre-Authorized Tax Payment plan will no longer get mailed interim tax bills. E-Billing is the alternative.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is changing",
+      "id": "change"
+    },
+    {
+      "kind": "p",
+      "text": "Property owners enrolled in the City of Oshawa's Pre-Authorized Tax Payment (P.T.P.) Plan will no longer receive a mailed interim tax bill showing their upcoming withdrawal amount, the City said on December 9, 2026. It says the change will reduce mailing costs as postage rates continue to rise. Final tax bills will still be mailed."
+    },
+    {
+      "kind": "section",
+      "heading": "What owners can do",
+      "id": "options"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Register for the City's E-Billing program to keep getting interim bills. E-Bills are emailed for both interim and final bills and contain the same information as paper bills; registration applies from the next property tax cycle.",
+        "To confirm a P.T.P. withdrawal amount, contact Service Oshawa at 905-436-3311 or service@oshawa.ca.",
+        "To enrol in the P.T.P. plan, update banking information or cancel, use the Paying Property Taxes webpage on oshawa.ca."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Changes to pre-authorized property tax payment notices",
+      "url": "https://www.oshawa.ca/news/posts/changes-to-pre-authorized-property-tax-payment-notices/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-09"
+    }
+  ]
+}

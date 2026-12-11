@@ -1,0 +1,69 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "halton-hills-cook-estate-heritage-designation-appeal-jan-10",
+  "headline": "Halton Hills designates Cook Estate at 11820 10 Side Road under Heritage Act",
+  "dek": "Council passed the designation by-law on December 7, 2026; appeals to the Ontario Land Tribunal are due by 4:30 p.m. on January 10, 2027.",
+  "summary": "Halton Hills Council passed a by-law on December 7, 2026, designating 11820 10 Side Road, known as the Cook Estate, under the Ontario Heritage Act.",
+  "tldr": [
+    "The Town's earlier notice describes a late nineteenth-century Gothic Revival farmhouse in Ashgrove.",
+    "Objectors can appeal to the Ontario Land Tribunal by filing with the Town Clerk.",
+    "The Town's notice sets the appeal deadline at 4:30 p.m. on January 10, 2027."
+  ],
+  "whyItMatters": "Anyone who objects to the designation has a fixed window to file an appeal.",
+  "publishedAt": "2026-12-11",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Hills designates Cook Estate, 11820 10 Side Road",
+  "seoDescription": "Halton Hills Council designated the Cook Estate at 11820 10 Side Road on December 7, 2026. Appeals to the Ontario Land Tribunal are due January 10, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-10",
+      "precision": "day",
+      "label": "Appeal deadline to the Ontario Land Tribunal, 4:30 p.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The designation",
+      "id": "designation"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Halton Hills says Council passed Designation By-law 2026-0081 on December 7, 2026. It designates the property at 11820 10 Side Road, known as the Cook Estate, under Section 29(1), Part IV, of the Ontario Heritage Act. The Town posted the notice on December 11, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "In an earlier notice of intention dated August 14, 2026, the Town described the property as a late nineteenth-century Gothic Revival farmhouse associated with the Cook and Barnes families and an important part of Ashgrove's historic rural and agricultural landscape."
+    },
+    {
+      "kind": "section",
+      "heading": "How to appeal",
+      "id": "appeal"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone who objects can appeal to the Ontario Land Tribunal by filing a notice of appeal with the Town Clerk, through the Tribunal's e-file service by selecting Halton Hills as the Approval Authority, or by mail to 1 Halton Hills Dr., Halton Hills, ON L7G 5G2. The notice sets the deadline at 4:30 p.m. on January 10, 2027. Filings made after 4:30 p.m. are treated as received the next business day."
+    },
+    {
+      "kind": "p",
+      "text": "The appeal must state the objection and the reasons for it and be accompanied by the Tribunal's fee, if applicable. A copy of the by-law and schedules can be requested through the Town's Manager of Heritage Planning."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Notice of Passage of Designating By-law: 11820 10 Side Road",
+      "url": "https://www.haltonhills.ca/town-hall/news/notice-of-passage-of-designating-by-law-11820-10-side-road",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

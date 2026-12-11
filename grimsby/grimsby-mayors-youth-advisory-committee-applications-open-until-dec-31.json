@@ -1,0 +1,97 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "grimsby-mayors-youth-advisory-committee-applications-open-until-dec-31",
+  "headline": "Grimsby seeks youth applicants for Mayor's Youth Advisory Committee",
+  "dek": "Grimsby residents aged 13 to 19 can apply to the Mayor's Youth Advisory Committee until Thursday, December 31, 2026.",
+  "summary": "The Town of Grimsby is accepting applications for its Mayor's Youth Advisory Committee until Thursday, December 31, 2026.",
+  "tldr": [
+    "Members advise Council and help develop programs, activities and community events for youth.",
+    "The committee meets monthly; meeting times and locations will be shared later.",
+    "Applicants must be Grimsby residents between 13 and 19."
+  ],
+  "whyItMatters": "Local teenagers can take a formal role in advising Council on matters that affect young people.",
+  "whatsNext": "Meeting times and location details will be shared at a later date.",
+  "publishedAt": "2026-12-11",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Grimsby Mayor's Youth Advisory Committee applications",
+  "seoDescription": "Grimsby youth aged 13 to 19 can apply to the Mayor's Youth Advisory Committee until Thursday, December 31, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Applications close for the Mayor's Youth Advisory Committee",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "About the committee",
+      "id": "about"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby is bringing back its Mayor's Youth Advisory Committee, known as MYAC, and is inviting local youth between 13 and 19 to apply. Members identify matters that affect young people, advise Council, and help develop programs, activities and community events."
+    },
+    {
+      "kind": "p",
+      "text": "The Town lists these reasons to join:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Share ideas and advocate for youth in Grimsby",
+        "Plan and organize community events",
+        "Develop leadership and team-building skills",
+        "Earn volunteer hours and build a resume",
+        "Meet new people"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to apply",
+      "id": "apply"
+    },
+    {
+      "kind": "facts",
+      "caption": "Key details",
+      "rows": [
+        {
+          "label": "Who can apply",
+          "value": "Grimsby residents aged 13 to 19"
+        },
+        {
+          "label": "Application deadline",
+          "value": "Thursday, December 31, 2026"
+        },
+        {
+          "label": "Meetings",
+          "value": "Monthly; times and location to be shared later"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Details and the application are on the Town's Mayor's Youth Advisory Committee page at grimsby.ca/town-hall/boards-and-committees/mayors-youth-advisory-committee."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Applications Now Open for the Mayor's Youth Advisory Committee",
+      "url": "https://www.grimsby.ca/news/post/applications-now-open-for-the-mayor-s-youth-advisory-committee/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ],
+  "relatedStories": [
+    "grimsby-committees-and-boards-recruitment-2026-2030-term"
+  ]
+}

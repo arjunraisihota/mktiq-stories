@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "peel-airport-road-sanitary-trunk-sewer-class-ea-notice-of-commencement",
+  "headline": "Peel starts environmental study on Airport Road sanitary trunk sewer",
+  "dek": "The Schedule B study covers new wastewater infrastructure in the South Caledon and North Brampton area.",
+  "summary": "Peel Region's study looks at adding wastewater capacity along Airport Road, part of its Flow | South Caledon Program.",
+  "tldr": [
+    "The study addresses capacity limits in the existing Airport Road sanitary trunk sewer area.",
+    "Two public information centres are planned; the first is expected in spring 2027.",
+    "The study is part of Peel's Flow | South Caledon Program."
+  ],
+  "whyItMatters": "Residents in South Caledon and North Brampton can follow the study and give input as sewer routes and construction methods are weighed.",
+  "whatsNext": "The first public information centre is expected in spring 2027; a separate notice will give the date.",
+  "publishedAt": "2026-12-11",
+  "author": "CaledonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peel Airport Road sanitary trunk sewer study, South Caledon",
+  "seoDescription": "Peel Region has started a Schedule B environmental assessment for wastewater capacity along Airport Road in South Caledon and North Brampton.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Peel is studying",
+      "id": "study"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Region has started a Schedule B Municipal Class Environmental Assessment for new wastewater infrastructure in the South Caledon and North Brampton area. The study aims to address capacity limits in the existing Airport Road sanitary trunk sewer area, support planned growth and look at ways to add wastewater capacity along Airport Road."
+    },
+    {
+      "kind": "p",
+      "text": "It will identify a preferred solution by considering potential sewer alignments, construction methods, tunnelling and shaft requirements, property needs, costs and phasing. It is part of Peel's Flow | South Caledon Program, which groups several water and wastewater projects to support growth in southern Caledon, and builds on earlier work including Peel's 2026 Water and Wastewater Master Plan."
+    },
+    {
+      "kind": "section",
+      "heading": "Public input",
+      "id": "input"
+    },
+    {
+      "kind": "p",
+      "text": "Two public information centres will be held. The first is expected in spring 2027 and will present identified problems or opportunities, existing conditions, potential constraints and the Class EA process. The second will present alternative solutions, evaluation results and a preliminary preferred solution, including the proposed trunk sewer alignment. A Project File Report will be available for public comment once the study is complete."
+    },
+    {
+      "kind": "p",
+      "text": "Comments are welcome throughout. Contacts are Guilherme (Will) Vieira Cerqueira, project manager, Environmental Assessments and Studies, Peel Region, 437-717-9051, will.cerqueira@peelregion.ca; and Sandra Anastasio, senior project manager, GEI Consulting Canada Ltd., 416-428-2836, sanastasio@geiconsultants.com."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Peel",
+      "title": "Notice of commencement Airport Road Sanitary Trunk Sewer",
+      "url": "https://www.peelregion.ca/public-notices/notice-commencement-airport-road-sanitary-trunk-sewer",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

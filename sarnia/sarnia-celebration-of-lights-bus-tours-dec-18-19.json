@@ -1,0 +1,99 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "sarnia-celebration-of-lights-bus-tours-dec-18-19",
+  "headline": "Sarnia Transit runs Celebration of Lights bus tours on Dec. 18 and 19",
+  "dek": "Tickets are $3.25 each and sold in advance at City Hall Customer Service starting Monday, December 14.",
+  "summary": "Sarnia Transit offers one-hour holiday lights bus tours on Friday, December 18, and Saturday, December 19, 2026.",
+  "tldr": [
+    "New this year are a North Pole tour of north-end properties and a South Pole tour of south-end properties.",
+    "Tours leave Clearwater Terminal at six times each evening, from 5:45 to 8:15 p.m.",
+    "Non-perishable food donations are collected for the Inn of the Good Shepherd."
+  ],
+  "whyItMatters": "Families can book a seat on a ticketed bus ride through Sarnia's decorated neighbourhoods, with tickets going on sale Monday.",
+  "publishedAt": "2026-12-11",
+  "author": "SarniaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Sarnia Celebration of Lights bus tours Dec. 18 and 19",
+  "seoDescription": "Sarnia Transit's Celebration of Lights bus tours run Dec. 18 and 19, 2026. Tickets are $3.25 and go on sale Monday, December 14, at City Hall.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Celebration of Lights bus tour tickets go on sale",
+      "kind": "registration"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Celebration of Lights bus tours, first night",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Celebration of Lights bus tours, second night",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Tour details",
+      "id": "tours"
+    },
+    {
+      "kind": "p",
+      "text": "Sarnia Transit's annual Celebration of Lights bus tours take riders through Sarnia to see decorated homes and holiday light displays. This year there are two tours: a North Pole tour of north-end properties and a South Pole tour of south-end properties. Each tour is about one hour long and leaves from Clearwater Terminal."
+    },
+    {
+      "kind": "facts",
+      "caption": "When",
+      "rows": [
+        {
+          "label": "Dates",
+          "value": "Friday, December 18, and Saturday, December 19, 2026"
+        },
+        {
+          "label": "North Pole tour departures",
+          "value": "5:45, 6:15, 6:45, 7:15, 7:45 and 8:15 p.m."
+        },
+        {
+          "label": "South Pole tour departures",
+          "value": "5:45, 6:15, 6:45, 7:15, 7:45 and 8:15 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Tickets",
+      "id": "tickets"
+    },
+    {
+      "kind": "p",
+      "text": "Tickets are $3.25 per person and must be bought in advance. They go on sale on Monday, December 14, 2026, at City Hall Customer Service, 8:30 a.m. to 4:30 p.m., Monday to Friday. They are first come, first served, non-refundable and valid only for the stated tour, date and departure time. Each person occupying a seat needs a ticket; children on a lap do not."
+    },
+    {
+      "kind": "section",
+      "heading": "Before you go",
+      "id": "before"
+    },
+    {
+      "kind": "p",
+      "text": "Passengers should arrive at Clearwater Terminal at least five minutes before departure, because buses leave promptly. All buses are wheelchair accessible; riders who need a wheelchair space should say so when buying a ticket. Non-perishable food donations will be collected for the Inn of the Good Shepherd."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Sarnia",
+      "title": "2026 Celebration of Lights Bus Tour",
+      "url": "https://www.sarnia.ca/public-notices/2026-celebration-of-lights-bus-tour/",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

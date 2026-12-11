@@ -1,0 +1,82 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "oshawa-community-awards-2027-nominations-close-dec-30",
+  "headline": "Oshawa takes nominations for 2027 Community Awards until Dec. 30",
+  "dek": "Nominations for the awards close at 4 p.m. on Wednesday, December 30, 2026; recipients will be recognized at a spring 2027 council meeting.",
+  "summary": "The City of Oshawa is accepting nominations for the 2027 Oshawa Community Awards until 4 p.m. on December 30.",
+  "tldr": [
+    "Categories include accessibility, volunteering, community legend, arts and culture, and equity and inclusion.",
+    "Culture Counts has three categories and the equity and inclusion award has four.",
+    "Recipients will be recognized at a council meeting in spring 2027."
+  ],
+  "whyItMatters": "Residents and groups can put forward people and organizations for civic recognition before the holiday break.",
+  "publishedAt": "2026-12-11",
+  "author": "OshawaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa Community Awards 2027 nominations close Dec. 30",
+  "seoDescription": "Oshawa is taking nominations for the 2027 Community Awards until 4 p.m. on Wednesday, December 30, 2026. Categories and how to nominate.",
+  "keyDates": [
+    {
+      "date": "2026-12-30",
+      "precision": "day",
+      "label": "Nominations close for the 2027 Oshawa Community Awards, 4 p.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The awards",
+      "id": "awards"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Oshawa is accepting nominations for the 2027 Oshawa Community Awards, which recognize people, businesses and organizations that contribute to the community. Nominations close at 4 p.m. on Wednesday, December 30, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "Award categories",
+      "rows": [
+        {
+          "label": "Accessibility Improvement Award",
+          "value": "Efforts to improve accessibility and inclusion in Oshawa"
+        },
+        {
+          "label": "Citizen Volunteer Award",
+          "value": "Individuals who have volunteered with an organization for at least five years"
+        },
+        {
+          "label": "Community Legend Award",
+          "value": "A person, organization or group with a significant grassroots impact through arts and culture, sports or local initiatives"
+        },
+        {
+          "label": "Culture Counts Awards",
+          "value": "Professional Artist, Emerging Artist, and Innovation and Creation Champion"
+        },
+        {
+          "label": "Diversity, Equity and Inclusion Champions Award",
+          "value": "Individual, Youth, Organization and Business Champion categories"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Recipients will be recognized by Oshawa City Council at a meeting in spring 2027. Eligibility details and nomination forms are at oshawa.ca/Awards."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Nominate Oshawa's Community Leaders and Changemakers",
+      "url": "https://www.oshawa.ca/news/posts/nominate-oshawa-s-community-leaders-and-changemakers/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-10"
+    }
+  ]
+}

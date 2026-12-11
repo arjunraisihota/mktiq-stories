@@ -1,0 +1,75 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "peel-west-brampton-water-wastewater-capacity-study-notice",
+  "headline": "Peel starts environmental study on west Brampton water and sewer capacity",
+  "dek": "Peel Region has begun a Schedule C Municipal Class Environmental Assessment for a second water main and a new trunk sewer in west Brampton.",
+  "summary": "Peel's study covers a second water transmission main and a new trunk sewer to serve growth in west Brampton to 2051.",
+  "tldr": [
+    "The study would twin the West Brampton Transmission Main between the Meadowvale North Pumping Station and the West Brampton Reservoir.",
+    "A new trunk sewer would supplement the existing Credit Valley Trunk Sewer.",
+    "The first public information centre is expected in spring 2027."
+  ],
+  "whyItMatters": "Residents and businesses can give input on route options before Peel chooses preferred water main and sewer routes.",
+  "whatsNext": "A notice of the first public information centre, expected in spring 2027, will give the date and details.",
+  "publishedAt": "2026-12-11",
+  "author": "BramptonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peel west Brampton water and wastewater capacity study",
+  "seoDescription": "Peel Region has started a Schedule C environmental assessment for a second water main and new trunk sewer in west Brampton. First public meeting expected in spring 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What Peel is studying",
+      "id": "study"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Region has started a Schedule C Municipal Class Environmental Assessment study for water and wastewater capacity improvements in the west Brampton area. The notice of commencement says new infrastructure is needed so residents and businesses have reliable access to clean drinking water as the region grows."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Increase water and wastewater delivery capacity in west Brampton to address growth to 2051.",
+        "Build a second water transmission main alongside the existing West Brampton Transmission Main, between the Meadowvale North Pumping Station and the West Brampton Reservoir.",
+        "Build a new trunk sewer to supplement the existing Credit Valley Trunk Sewer.",
+        "Include the related water and wastewater infrastructure needed for future growth."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How the study will run",
+      "id": "process"
+    },
+    {
+      "kind": "p",
+      "text": "The study follows the 2024 Schedule C process: consultation with Indigenous communities, agencies, stakeholders and the public; technical studies; an evaluation of sewer and watermain route options, including environmental impacts and mitigation; and identification of preferred routes."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "participate"
+    },
+    {
+      "kind": "p",
+      "text": "Two public information centres will be held. The first is expected in spring 2027, with a separate notice issued closer to the date. When the study is finished, an Environmental Study Report will be available for public review and comment."
+    },
+    {
+      "kind": "p",
+      "text": "Comments are welcome throughout the study. Contacts are Guilherme (Will) Vieira Cerqueira, project manager, Water and Wastewater Infrastructure Planning, Peel Region, 437-717-9051, will.cerqueira@peelregion.ca; and Dania Chehab, consultant project manager, GHD Ltd., 647-553-6893, dania.chehab@ghd.com. Anyone needing accommodations to comment can contact the Peel project manager."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Peel",
+      "title": "Notice of commencement Brampton West water and wastewater capacity improvements",
+      "url": "https://www.peelregion.ca/public-notices/notice-commencement-brampton-west-water-wastewater-capacity-improvements",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

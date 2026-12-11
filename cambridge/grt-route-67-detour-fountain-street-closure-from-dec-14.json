@@ -1,0 +1,84 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "grt-route-67-detour-fountain-street-closure-from-dec-14",
+  "headline": "GRT Route 67 detoured around Fountain Street closure starting Dec. 14",
+  "dek": "Fountain Street between King Street and Cherry Blossom Road is closed for about five days from Monday, December 14, 2026.",
+  "summary": "Grand River Transit's Route 67 will use alternate stops while Fountain Street is closed from Monday, December 14.",
+  "tldr": [
+    "The closure is Fountain Street from King Street to Cherry Blossom Road.",
+    "GRT lists the duration as approximately five days from Monday, December 14, 2026.",
+    "Both directions of Route 67 have closed stops with alternates."
+  ],
+  "whyItMatters": "Route 67 riders who use stops on Fountain Street need to board at the alternate stops listed by GRT.",
+  "publishedAt": "2026-12-11",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "GRT Route 67 detour, Fountain Street closure Dec. 14",
+  "seoDescription": "Grand River Transit Route 67 is detoured from Monday, December 14, 2026, for about five days while Fountain Street is closed from King to Cherry Blossom.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Route 67 detour begins (approximately five days)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The detour",
+      "id": "detour"
+    },
+    {
+      "kind": "p",
+      "text": "Grand River Transit says Route 67 will be detoured from Monday, December 14, 2026, for approximately five days because Fountain Street between King Street and Cherry Blossom Road is closed."
+    },
+    {
+      "kind": "facts",
+      "caption": "Route 67 outbound, to Sportsworld Station",
+      "rows": [
+        {
+          "label": "Closed: 3934 Fountain / Marmel",
+          "value": "Use 1628 King / Fountain"
+        },
+        {
+          "label": "Closed: 3742 Fountain / Comdev Soccer Park",
+          "value": "Use 3935 Cherry Blossom / Fountain"
+        }
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Route 67 inbound, to Cambridge Centre Station",
+      "rows": [
+        {
+          "label": "Closed: 3941 Fountain / Comdev Soccer Park",
+          "value": "Use 2312 Cherry Blossom / Fountain"
+        },
+        {
+          "label": "Closed: 3942 Fountain / Marmel",
+          "value": "Use 1584 King / Fountain"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "GRT's alert includes a detour map, posted at grt.ca under Alerts and Detours."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Grand River Transit",
+      "title": "Detour: Fountain St - King St to Cherry Blossom Rd - CLOSED",
+      "url": "https://www.grt.ca/alerts-and-detours/posts/detour-fountain-st-king-st-to-cherry-blossom-rd-closed/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}
