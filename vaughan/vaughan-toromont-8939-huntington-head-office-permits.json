@@ -1,0 +1,132 @@
+{
+  "slug": "vaughan-toromont-8939-huntington-head-office-permits",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (four permit records re-read 2026-12-11; publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "headline": "Vaughan issues permits for Toromont office and warehouse at 8939 Huntington",
+  "homeHeadline": "Permits issued for $88.8M Toromont office project in Vaughan",
+  "dek": "Three permits approved Dec. 9 list an estimated $88.8 million in construction for a corporate office and warehouse, a utility building and a wash bay in Ward 2.",
+  "summary": "City of Vaughan building permit records show three permits approved on Dec. 9 for 8939 Huntington in Ward 2, for a new corporate office and warehouse, a utility building and a wash bay for Toromont Industries. The estimated construction values listed total about $88.8 million.",
+  "tldr": [
+    "Three building permits for 8939 Huntington were approved Dec. 9, 2026, according to the City's permit records.",
+    "The permit descriptions name Toromont Industries: a corporate office (Building A) and warehouse and shop (Building B), a utility building with a spray booth (Building C) and a wash bay (Building D).",
+    "Estimated construction values in the records: $82,060,000, $6,211,924 and $563,657. These are estimates filed with the permits, not final costs."
+  ],
+  "whyItMatters": "The permits cover a large corporate office and warehouse project in Ward 2, with about $88.8 million in estimated construction value listed in the records.",
+  "publishedAt": "2026-12-11",
+  "eventDate": "2026-12-09",
+  "author": "VaughanIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Toromont office and warehouse permits, 8939 Huntington",
+  "seoDescription": "Vaughan approved three building permits Dec. 9 for a Toromont Industries office, warehouse, utility building and wash bay at 8939 Huntington, about $88.8M.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Three building permits approved",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's happening",
+      "id": "whats-happening"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Vaughan's building permit records show three permits approved on Dec. 9, 2026, for 8939 Huntington in Ward 2. The permit descriptions say the work is for Toromont Industries."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Building A and Building B, permit 24 140573: a new office building and a warehouse and shop, shell and interiors. The office is listed at 8,239.99 square metres of gross floor area; the shop with mezzanine at 3,783.53 square metres. Estimated construction value: $82,060,000. Status in the records: under construction.",
+        "Building C, permit 24 141072: a new utility building with a spray booth, 1,497.21 square metres in total including a mezzanine. Estimated value: $6,211,924. Status: issued.",
+        "Building D, permit 24 141078: a new wash bay building of 402.9 square metres. Estimated value: $563,657. Status: issued."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Together the three estimates come to about $88.8 million. Estimated construction value is the figure recorded with the permit; it is not a final project cost."
+    },
+    {
+      "kind": "section",
+      "heading": "Earlier permits on the site",
+      "id": "earlier-permits"
+    },
+    {
+      "kind": "p",
+      "text": "The records also list a site-servicing plumbing permit approved June 4, 2025, which describes the project as a new Toromont Industries corporate office headquarters and warehouse. The applications for the three main permits were received in December 2024."
+    },
+    {
+      "kind": "section",
+      "heading": "About the building category",
+      "id": "building-category"
+    },
+    {
+      "kind": "p",
+      "text": "The City's open data lists the utility building and the wash bay under the category \"Gov't buildings other than offices.\" The permit descriptions themselves say the buildings are for Toromont Industries, and nothing in the records describes a government use."
+    },
+    {
+      "kind": "section",
+      "heading": "What we don't know yet",
+      "id": "not-yet-known"
+    },
+    {
+      "kind": "p",
+      "text": "The permit records do not say when the buildings are expected to open, how many people will work there, or whether the company is moving from another location."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Address",
+          "value": "8939 Huntington, Vaughan (Ward 2)"
+        },
+        {
+          "label": "Project",
+          "value": "Corporate office, warehouse and shop, utility building and wash bay for Toromont Industries"
+        },
+        {
+          "label": "Permits approved",
+          "value": "Dec. 9, 2026"
+        },
+        {
+          "label": "Estimated values",
+          "value": "$82,060,000; $6,211,924; $563,657 (about $88.8 million in total)"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Building permit 24 140573 000 00-C, 8939 Huntington",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/v_Permit_/FeatureServer/0/query?where=Permit_Number%3D%2724%20140573%20000%2000-C%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Building permit 24 141072 000 00-C, 8939 Huntington",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/v_Permit_/FeatureServer/0/query?where=Permit_Number%3D%2724%20141072%20000%2000-C%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Building permit 24 141078 000 00-C, 8939 Huntington",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/v_Permit_/FeatureServer/0/query?where=Permit_Number%3D%2724%20141078%20000%2000-C%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "City of Vaughan",
+      "title": "Plumbing permit 24 141284 000 00-PL (site servicing), 8939 Huntington",
+      "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/v_Permit_/FeatureServer/0/query?where=Permit_Number%3D%2724%20141284%20000%2000-PL%27&outFields=*&returnGeometry=false&f=html",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

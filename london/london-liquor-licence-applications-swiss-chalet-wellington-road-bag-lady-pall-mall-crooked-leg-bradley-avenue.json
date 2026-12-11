@@ -2,27 +2,28 @@
   "slug": "london-liquor-licence-applications-swiss-chalet-wellington-road-bag-lady-pall-mall-crooked-leg-bradley-avenue",
   "review": {
     "status": "approved",
-    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
-    "at": "2026-12-07"
+    "by": "LondonIQ Newsroom (update checked by hand against the AGCO public notice list and guide, 2026-12-11; publishes only on the owner's approval)",
+    "at": "2026-12-11"
   },
   "publishedAt": "2026-12-07",
   "author": "LondonIQ Newsroom",
   "neighbourhoods": [],
-  "headline": "Three London liquor licence applications are open for comment, including Swiss Chalet on Wellington Road",
-  "homeHeadline": "Three London liquor licence applications open for comment",
-  "dek": "The AGCO lists a new application for 1105 Wellington Rd., a new application for 2206 Bradley Ave. and a change application for 474 Pall Mall St.",
-  "summary": "Three London liquor licence applications are listed for public comment with the AGCO, with deadlines from Dec. 17 to Jan. 3.",
+  "headline": "Six London liquor licence applications are open for comment, including Swiss Chalet",
+  "homeHeadline": "Six London liquor licence applications open for comment",
+  "dek": "The AGCO lists new applications for Wellington Road, Bradley Avenue, Wonderland Road North, Richmond Street and Dundas Street, and a change application for Pall Mall Street.",
+  "summary": "Six London liquor licence applications are listed for public comment with the AGCO, with deadlines from Dec. 17 to Jan. 7.",
   "tldr": [
     "Swiss Chalet, 1105 Wellington Rd., has a new indoor liquor sales licence application with a Jan. 3 deadline.",
     "The Crooked Leg Espresso Bar inside County Paws Dogplex, 2206 Bradley Ave., has a new application with a Dec. 17 deadline.",
-    "The Bag Lady, 474 Pall Mall St., has a change application with a Dec. 19 deadline."
+    "The Bag Lady, 474 Pall Mall St., has a change application with a Dec. 19 deadline.",
+    "Added Dec. 11: Quan Xa Viet Kitchen, 611 Wonderland Rd. N. (Dec. 23), Prince Al's, 620 Richmond St. (Jan. 6), and The Moss House, 630 Dundas St. (Jan. 7), all new indoor applications."
   ],
   "whyItMatters": "Residents can send comments on a licence application to the AGCO before each deadline.",
-  "whatsNext": "The first deadline is Dec. 17 for the Bradley Avenue application.",
+  "whatsNext": "The first deadline is Dec. 17 for the Bradley Avenue application; the last is Jan. 7 for Dundas Street.",
   "topic": "business",
   "townWide": false,
   "seoTitle": "London liquor licence applications open for comment",
-  "seoDescription": "The AGCO lists liquor licence applications for 1105 Wellington Rd., 2206 Bradley Ave. and 474 Pall Mall St. in London, with deadlines to Jan. 3.",
+  "seoDescription": "The AGCO lists six London liquor licence applications open for comment, on Wellington, Bradley, Pall Mall, Wonderland, Richmond and Dundas, deadlines to Jan. 7.",
   "keyDates": [
     {
       "date": "2026-12-17",
@@ -37,9 +38,27 @@
       "kind": "deadline"
     },
     {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Comment deadline: 611 Wonderland Rd. N.",
+      "kind": "deadline"
+    },
+    {
       "date": "2027-01-03",
       "precision": "day",
       "label": "Comment deadline: 1105 Wellington Rd.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-06",
+      "precision": "day",
+      "label": "Comment deadline: 620 Richmond St.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Comment deadline: 630 Dundas St.",
       "kind": "deadline"
     }
   ],
@@ -51,7 +70,7 @@
     },
     {
       "kind": "p",
-      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists three London liquor licence applications undergoing public notice. These are applications only; the listing does not say any application has been approved."
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists six London liquor licence applications undergoing public notice. These are applications only; the listing does not say any application has been approved."
     },
     {
       "kind": "section",
@@ -68,12 +87,41 @@
     },
     {
       "kind": "section",
-      "heading": "What's next",
-      "id": "whats-next"
+      "heading": "Three more applications",
+      "id": "three-more-applications"
     },
     {
       "kind": "p",
-      "text": "The AGCO's public notice data lists the deadline for objections and submissions for each application. Details on how to submit comments are on the AGCO's website."
+      "text": "Update, Dec. 11: the AGCO public notice list, checked Dec. 11, also includes three new liquor sales licence applications in London, all covering indoor areas."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Quan Xa Viet Kitchen, 611 Wonderland Rd. N., Suite 4C (AGCO file 4010580): submissions deadline Dec. 23, 2026.",
+        "Prince Al's, listed as previously London Katsuya, Units B and C, 620 Richmond St. (AGCO file 4015266): submissions deadline Jan. 6, 2027.",
+        "The Moss House, 630 Dundas St. (AGCO file 4013971): submissions deadline Jan. 7, 2027."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "how-to-comment"
+    },
+    {
+      "kind": "p",
+      "text": "According to the AGCO's public notice guide, an objection can be filed by a resident of the municipality where the premises is located, or by the municipality. Objections are filed online through iAGCO, where the application can be found without an account, and must be received before the deadline."
+    },
+    {
+      "kind": "p",
+      "text": "The AGCO asks objectors for their name, address and phone number, the basis for the objection and whether they would attend a meeting or hearing. Anonymous submissions are not formally considered. The AGCO directs concerns about parking or garbage to the City, and says objections should relate to the impact of the sale and service of alcohol."
+    },
+    {
+      "kind": "p",
+      "text": "If no valid objections are received by the deadline, the application proceeds through licensing. If the Registrar finds an objection is not frivolous or vexatious, the AGCO either sets up a public meeting or issues a Notice of Proposal to Review, which can be appealed to the Licence Appeal Tribunal."
+    },
+    {
+      "kind": "p",
+      "text": "Source: Alcohol and Gaming Commission of Ontario. © King's Printer for Ontario."
     }
   ],
   "sources": [
@@ -81,8 +129,22 @@
       "publisher": "Alcohol and Gaming Commission of Ontario",
       "title": "Liquor Applications Undergoing Public Notice",
       "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv",
-      "retrieved": "2026-12-07",
+      "retrieved": "2026-12-11",
       "published": "2026-12-07"
+    },
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Public Notice Process: a guide for objecting to a Liquor Sales Licence application in your municipality",
+      "url": "https://www.agco.ca/en/alcohol/public-notice-process-guide-objecting-liquor-sales-licence-application-your-municipality",
+      "retrieved": "2026-12-11"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-11",
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "text": "Added three newer applications on the AGCO's public notice list (611 Wonderland Rd. N., 620 Richmond St. and 630 Dundas St.) and how to comment, from the AGCO's public notice guide."
+    }
+  ],
+  "newsDate": "2026-12-07"
 }

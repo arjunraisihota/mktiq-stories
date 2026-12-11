@@ -1,0 +1,101 @@
+{
+  "slug": "windsor-regional-hospital-flu-outbreak-visitor-limits",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (release re-read by hand 2026-12-11; publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "headline": "Windsor Regional Hospital limits visitors on flu outbreak units at both campuses",
+  "homeHeadline": "WRH limits visitors on flu outbreak units",
+  "dek": "Visits on 4 North at Met Campus and 6 East and 6 West at Ouellette Campus are limited to two visitors at a time, all over 16. The hospital says both campuses are over capacity.",
+  "summary": "Windsor Regional Hospital says influenza outbreaks have been declared in some areas, and it is asking that visits on 4 North at Met Campus and the sixth floor (6 East and 6 West) at Ouellette Campus be limited to no more than two visitors at a time, only visitors above 16 years of age. It says both campuses are over capacity, with longer than expected wait times.",
+  "tldr": [
+    "Units under influenza outbreak status: 4 North at Met Campus, and the sixth floor (6 East and 6 West) at Ouellette Campus.",
+    "On those units, the hospital asks that visitation be limited to no more than two visitors at a time and only visitors above 16 years of age.",
+    "WRH says both the Met and Ouellette campuses are over capacity, with longer than expected wait times."
+  ],
+  "whyItMatters": "Families planning to visit patients on the affected units need to know the limits before they go.",
+  "publishedAt": "2026-12-11",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor Regional Hospital flu outbreak visitor limits",
+  "seoDescription": "WRH limits visits on flu outbreak units 4 North (Met) and 6 East/6 West (Ouellette) to two visitors over 16 at a time. Both campuses are over capacity.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "WRH announces visitor restrictions and overcapacity",
+      "kind": "announcement"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Visitor limits",
+      "id": "visitor-limits"
+    },
+    {
+      "kind": "p",
+      "text": "Windsor Regional Hospital (WRH) said Dec. 10 that a surge in respiratory cases has led to influenza outbreaks in some areas of the hospital. Visitor restrictions are being put in place on units under outbreak status."
+    },
+    {
+      "kind": "facts",
+      "caption": "Units under outbreak status",
+      "rows": [
+        {
+          "label": "Met Campus",
+          "value": "4 North"
+        },
+        {
+          "label": "Ouellette Campus",
+          "value": "Sixth floor, 6 East and 6 West"
+        },
+        {
+          "label": "Visitors",
+          "value": "No more than two at a time"
+        },
+        {
+          "label": "Age",
+          "value": "Only visitors above 16 years of age"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "On those units, the hospital asks that visits be limited to no more than two visitors at a time, and only visitors above 16 years of age. The release does not say how long the restrictions will last. It points to the hospital's Visiting Hours page for its visiting guidelines; on Dec. 11 that page described general respiratory-season rules for outbreak areas and the paediatric and NICU units, but did not name the units listed in the release."
+    },
+    {
+      "kind": "section",
+      "heading": "Overcapacity and wait times",
+      "id": "overcapacity"
+    },
+    {
+      "kind": "p",
+      "text": "WRH says a significant increase in patient volumes has left both the Met and Ouellette campuses over capacity as respiratory season develops locally, with longer than expected wait times and overcapacity on inpatient units. The hospital lists alternatives to its emergency departments and current wait times on its Emergency Services page."
+    },
+    {
+      "kind": "section",
+      "heading": "What we don't know yet",
+      "id": "not-yet-known"
+    },
+    {
+      "kind": "p",
+      "text": "The release does not give the number of outbreak cases, when the outbreaks were declared, or when the restrictions are expected to lift."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "Visitation Rules in Place Amid Influenza Outbreaks",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15494",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "relatedStories": [
+    "windsor-wrh-pediatrics-nicu-seasonal-visitor-restrictions-december-2026"
+  ],
+  "newsDate": "2026-12-10"
+}
