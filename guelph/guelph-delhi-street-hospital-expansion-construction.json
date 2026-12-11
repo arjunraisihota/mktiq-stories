@@ -1,0 +1,71 @@
+{
+  "slug": "guelph-delhi-street-hospital-expansion-construction",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Delhi St. lane shifts at Guelph General Hospital for about a week from Dec. 14",
+  "homeHeadline": "Delhi St. lane shifts at hospital from Dec. 14",
+  "dek": "Two-way traffic stays open, but parking is reduced and the east sidewalk at 115 Delhi St. closes for about a week.",
+  "summary": "Water service and paving work at 115 Delhi St. for the Guelph General Hospital expansion starts on or about Dec. 14 and should take about a week, with lane shifts and reduced parking.",
+  "tldr": [
+    "Starts on or about Dec. 14; about one week, weather permitting.",
+    "Two-way traffic maintained with lane shifts; fewer on-street parking spaces.",
+    "East sidewalk at 115 Delhi St. closed; no transit or waste collection changes."
+  ],
+  "whyItMatters": "Hospital visitors, patients' families and neighbours will face lane shifts, less parking and a closed sidewalk.",
+  "whatsNext": "Work begins on or about Monday, Dec. 14.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-14",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Delhi St. lane shifts at Guelph hospital from Dec. 14",
+  "seoDescription": "Water service and paving at 115 Delhi St. for the Guelph General Hospital expansion: lane shifts, less parking, east sidewalk closed from about Dec. 14.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Work starts on or about this date, about one week",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Drivers on Delhi Street near Guelph General Hospital should expect lane shifts and delays for about a week starting on or about Monday, Dec. 14, weather permitting."
+    },
+    {
+      "kind": "p",
+      "text": "Contractor Kieswetter Excavating will install a new water service at 115 Delhi St. and repave the road, as part of work supporting the hospital's expansion, according to a City of Guelph construction notice."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Two-way traffic will be kept at all times, with lane shifts.",
+        "Some on-street parking spaces on Delhi Street will be blocked off.",
+        "The east sidewalk at 115 Delhi St. will be closed; pedestrians can cross at 150 Delhi St. or at Eramosa Road to use the west sidewalk.",
+        "No changes to Guelph Transit or waste collection."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Questions go to the City of Guelph; more information is at guelph.ca/construction. GuelphIQ has also covered the hospital's lobby renovation and its redevelopment plans."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Construction notice: 115 Delhi Street - Guelph General Hospital expansion",
+      "url": "https://guelph.ca/2026/12/construction-notice-115-delhi-street-guelph-general-hospital-expansion/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "relatedStories": [
+    "guelph-general-hospital-kohli-welcome-centre-lobby-construction-entrance-hours-january-2027",
+    "guelph-general-hospital-redevelopment-update-speedvale-phase-2-18-million-provincial-7-1-million"
+  ]
+}

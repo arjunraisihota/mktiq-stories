@@ -1,0 +1,77 @@
+{
+  "slug": "barrie-no-parking-blue-forest-lily-adam",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Barrie to consider no-parking rules on parts of Blue Forest, Lily and Adam streets Dec. 16",
+  "homeHeadline": "No-parking rules proposed for three Barrie streets",
+  "dek": "Staff recommend the changes and Bill 110 is on the Dec. 16 council agenda. Nothing has been approved.",
+  "summary": "Barrie council is scheduled to consider Bill 110 on Dec. 16, adding no-parking-anytime rules on sections of Blue Forest Crescent, Lily Drive and Adam Street.",
+  "tldr": [
+    "Proposed: no parking anytime on sections of Blue Forest Cres., both sides of Lily Dr. and the north side of Adam St. from Johnson St. to Varden Ave.",
+    "Staff reports DEV-022-2026 and DEV-023-2026 go to General Committee Dec. 16; Bill 110 is on the council agenda the same day.",
+    "Not in effect until the by-law passes; start date not yet confirmed."
+  ],
+  "whyItMatters": "People who live on or visit these streets would lose on-street parking on the affected sections if the by-law passes.",
+  "whatsNext": "Council is scheduled to consider Bill 110 on Wednesday, Dec. 16.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-16",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "status": "proposed",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Barrie no-parking plan: Blue Forest, Lily, Adam streets",
+  "seoDescription": "Barrie council has Bill 110 on Dec. 16, adding no parking anytime on parts of Blue Forest Cres., Lily Dr. and Adam St. Nothing approved yet.",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "General Committee and council consider the parking changes (Bill 110)",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Barrie council is scheduled to consider a by-law on Wednesday, Dec. 16, that would add no-parking-anytime rules on parts of three streets. Nothing has been approved."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Blue Forest Crescent, north and west side from Lily Drive for 495 metres, and north and east side from Lily Drive for 460 metres; and Lily Drive, both sides from Mapleview Drive East to Blue Forest Crescent. Both are in the Dunsire Homes subdivision at 700 Mapleview Dr. E. (staff report DEV-022-2026).",
+        "Adam Street, north side, from Johnson Street to Varden Avenue (staff report DEV-023-2026)."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Both are staff recommendations to General Committee on Dec. 16. The same day's council agenda lists Bill 110, which would amend Traffic By-law 2020-107 to put both changes in place. Residents and visitors could not park on those sections at any time once the by-law passes and signs are posted."
+    },
+    {
+      "kind": "p",
+      "text": "The staff reports are PDFs that were not available to BarrieIQ, so the reasons for the changes and the start date are not yet confirmed. BarrieIQ will update this article after the vote."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "DEV-022-2026 - Subdivision Parking Control - Dunsire Homes (General Committee agenda, Dec. 16, 2026)",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=9990c6a5-de4c-476d-9e3d-17cc488051bc&Agenda=Agenda&lang=English&Item=4985&Tab=attachments",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "DEV-023-2026 - Adam Street No Parking Anytime (General Committee agenda, Dec. 16, 2026)",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=9990c6a5-de4c-476d-9e3d-17cc488051bc&Agenda=Agenda&lang=English&Item=5151&Tab=attachments",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Bill 110 (City Council agenda, Dec. 16, 2026)",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=b5e6784e-bdf0-4161-a355-a0c6630ee15b&Agenda=Agenda&lang=English&Item=5329&Tab=attachments",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

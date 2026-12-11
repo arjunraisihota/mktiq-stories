@@ -1,0 +1,104 @@
+{
+  "slug": "porter-london-cancun-dec-17-montego-bay-dec-18-flights",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Porter's London flights to Cancun and Montego Bay are scheduled to start Dec. 17 and 18",
+  "homeHeadline": "Porter adds Cancun and Montego Bay flights from London",
+  "dek": "The seasonal routes from London International Airport follow Fort Lauderdale, which began Nov. 18, and Orlando, scheduled from Nov. 19. Porter says five domestic routes are planned for spring 2027.",
+  "summary": "Porter Airlines' seasonal nonstop flights from London International Airport to Cancun are scheduled to start Dec. 17 and to Montego Bay, Jamaica, on Dec. 18, according to the airport's Nov. 18 release. Fort Lauderdale service began Nov. 18, and Orlando service was scheduled to begin Nov. 19. Porter says it plans five domestic routes from London in spring 2027 but has not given dates.",
+  "tldr": [
+    "Cancun: scheduled to start Dec. 17, up to four flights a week at peak.",
+    "Montego Bay: scheduled to start Dec. 18, up to two flights a week at peak.",
+    "Fort Lauderdale began Nov. 18 and Orlando was scheduled to start Nov. 19; Edmonton, Halifax, Montreal, Ottawa and Vancouver are planned for spring 2027, with no dates announced."
+  ],
+  "whyItMatters": "Travellers in the London area can fly nonstop to four winter sun destinations from London International Airport this season.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-17",
+  "author": "LondonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Porter London to Cancun Dec. 17, Montego Bay Dec. 18",
+  "seoDescription": "Porter's seasonal nonstop flights from London International Airport to Cancun and Montego Bay are scheduled to start Dec. 17 and Dec. 18. Five domestic routes planned for 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "First scheduled London-Cancun flight",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "First scheduled London-Montego Bay flight",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The new routes",
+      "id": "new-routes"
+    },
+    {
+      "kind": "p",
+      "text": "Porter Airlines is scheduled to begin seasonal nonstop service from London International Airport (YXU) to Cancun, Mexico, on Dec. 17 and to Montego Bay, Jamaica, on Dec. 18, according to a Nov. 18 release from the airport. They are the third and fourth of four southern routes Porter announced from London; Fort Lauderdale service began Nov. 18, and Orlando was scheduled to follow Nov. 19. The Fort Lauderdale flight was Porter's first ever from London."
+    },
+    {
+      "kind": "facts",
+      "caption": "Porter's winter routes from London",
+      "rows": [
+        {
+          "label": "Fort Lauderdale",
+          "value": "Started Nov. 18; up to 4 flights a week at peak"
+        },
+        {
+          "label": "Orlando",
+          "value": "Scheduled from Nov. 19; up to 3 flights a week at peak"
+        },
+        {
+          "label": "Cancun",
+          "value": "Scheduled from Dec. 17; up to 4 flights a week at peak"
+        },
+        {
+          "label": "Montego Bay",
+          "value": "Scheduled from Dec. 18; up to 2 flights a week at peak"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The release says the winter routes use 132-seat Embraer E195-E2 aircraft. Vacation packages with Porter flights to Cancun and Jamaica are sold through Transat."
+    },
+    {
+      "kind": "section",
+      "heading": "Planned domestic routes",
+      "id": "domestic-routes"
+    },
+    {
+      "kind": "p",
+      "text": "Porter says five domestic routes from London, to Edmonton, Halifax, Montreal, Ottawa and Vancouver, are planned to launch in spring 2027. These are announced plans; the release gives no start dates or frequencies."
+    },
+    {
+      "kind": "section",
+      "heading": "What we don't know yet",
+      "id": "not-yet-known"
+    },
+    {
+      "kind": "p",
+      "text": "The figures above come from the airport's Nov. 18 release. Schedules can change; LondonIQ has not checked them against Porter's current booking schedule. Travellers should confirm flight times and days at flyporter.com."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London International Airport",
+      "title": "Porter launches 4 sun destinations from London, Ont.",
+      "url": "https://flyyxu.ca/press-releases/porter-launches-4-sun-destinations-from-london-ont/",
+      "published": "2026-11-18",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "caledon-16673-mount-pleasant-road-nine-estate-lots",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Nine estate lots proposed at 16673 Mount Pleasant Rd. in Palgrave, with a moraine rezoning",
+  "homeHeadline": "Nine estate lots proposed on Mount Pleasant Rd. in Palgrave",
+  "dek": "The applications would raise allowed density and rezone part of the site from an Oak Ridges Moraine environmental zone. They are under review; nothing is approved.",
+  "summary": "Caledon has received Official Plan, rezoning and subdivision applications for nine estate lots at 16673 Mount Pleasant Rd. in Palgrave. The Town says they are under review; no meeting date is set.",
+  "tldr": [
+    "Applications POPA 2026-0009, RZ 2026-0012 and 21T-26010C propose nine estate lots at 16673 Mount Pleasant Rd.",
+    "Part of the site would be rezoned from Environmental Policy Area 2 - Oak Ridges Moraine to Estate Residential.",
+    "Under review by the Town; no public meeting date announced."
+  ],
+  "whyItMatters": "The proposal would allow more homes than current Palgrave Estates policy permits and rezone moraine environmental land, and residents can comment before any decision.",
+  "whatsNext": "The Town is reviewing the applications; no public meeting date has been announced.",
+  "publishedAt": "2026-12-10",
+  "author": "CaledonIQ Newsroom",
+  "topic": "development",
+  "status": "under-review",
+  "neighbourhoods": [
+    "Palgrave"
+  ],
+  "townWide": false,
+  "seoTitle": "Nine estate lots proposed at 16673 Mount Pleasant Rd.",
+  "seoDescription": "Caledon is reviewing applications for nine estate lots in Palgrave, including rezoning part of the site from an Oak Ridges Moraine environmental zone.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Notice of application issued",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Caledon has received applications to allow nine estate lots at 16673 Mount Pleasant Rd., in the Palgrave Estates Residential Community. The Town says the applications are under review; nothing has been approved and no public meeting date has been set."
+    },
+    {
+      "kind": "section",
+      "heading": "What's proposed",
+      "id": "whats-proposed"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "An Official Plan amendment (POPA 2026-0009) adding a site-specific policy to raise the residential density allowed in Policy Area 2 so nine lots would be permitted.",
+        "A zoning by-law amendment (RZ 2026-0012) to rezone part of the land from Environmental Policy Area 2 - Oak Ridges Moraine (EPA2-ORM) to a site-specific Estate Residential zone, with standards for lot area, building area and building locations.",
+        "A draft plan of subdivision (21T-26010C) for nine estate lots, a road network and protected environmental features."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The applications were filed by planning consultant Gagnon Walker Domes Ltd. on behalf of the landowner. The Town says the concept plan is subject to change."
+    },
+    {
+      "kind": "section",
+      "heading": "How to have a say",
+      "id": "have-a-say"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's project page for 16673 Mount Pleasant Road has the proposed amendments, supporting studies and information on appeal rights. Residents can contact the lead planner at Town Hall, weekdays 8:30 a.m. to 4:30 p.m., or follow the file at caledon.ca/en/business-development/16673-mount-pleasant-road. CaledonIQ will report when a public meeting is scheduled."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Caledon",
+      "title": "Notice of Application - POPA 2026-0009, RZ 2026-0012, and 21T-26010C",
+      "url": "https://www.caledon.ca/en/news/notice-application-popa-2026-0009-rz-2026-0012-and-21t-26010c",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

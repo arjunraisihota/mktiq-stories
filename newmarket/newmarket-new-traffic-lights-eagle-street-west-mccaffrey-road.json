@@ -1,0 +1,61 @@
+{
+  "slug": "newmarket-new-traffic-lights-eagle-street-west-mccaffrey-road",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "New traffic lights now working at Eagle Street West and McCaffrey Road",
+  "dek": "The Town of Newmarket says the signals were installed and activated to improve safety and access to and from McCaffrey Road.",
+  "summary": "The Town of Newmarket says new traffic lights at Eagle Street West and McCaffrey Road are installed and switched on. The Town says the signals are meant to improve safety and give more controlled access to McCaffrey Road and nearby parking and access areas.",
+  "tldr": [
+    "Traffic lights are now installed and working at Eagle Street West and McCaffrey Road, the Town said Dec. 9.",
+    "The Town says the signals give more controlled access to and from McCaffrey Road and the adjacent parking and access areas.",
+    "Project details are at heynewmarket.ca/EagleSignalization."
+  ],
+  "whyItMatters": "Drivers, cyclists and pedestrians who use the intersection now need to follow signals where there were none before.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-09",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "New traffic lights at Eagle St. W. and McCaffrey Rd.",
+  "seoDescription": "Newmarket has installed and activated new traffic lights at Eagle Street West and McCaffrey Road to improve safety and access to McCaffrey Road.",
+  "keyDates": [
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "label": "Town announces the signals are activated",
+      "kind": "announcement"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "what-changed"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket said in a Dec. 9 notice that it has installed and switched on new traffic lights at Eagle Street West and McCaffrey Road."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the project is meant to improve traffic operations and safety at the intersection and to better handle vehicles entering and leaving McCaffrey Road and the adjacent parking and access areas. It says the signals should give more predictable traffic movements and clearer right-of-way for drivers, pedestrians and other road users."
+    },
+    {
+      "kind": "p",
+      "text": "More information is on the Town's project page at heynewmarket.ca/EagleSignalization. The notice does not give the project's cost or the exact date the lights were switched on."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "New traffic lights at Eagle Street West and McCaffrey Road Intersection",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-12-09-new-traffic-lights-eagle-street-west-mccaffrey-road",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T04:21:22.031Z",
+ "version": "2026-12-11T04:19:36.424Z",
  "stories": [
   {
    "slug": "acton-downtown-go-station-area-secondary-plan",
@@ -85,6 +85,11 @@
    "slug": "halton-region-tremaine-road-highway-401-interchange-opens-december-2026-milton-halton-hills-connection",
    "v": "f877714503",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "hdsb-2026-27-revised-budget-deficit-plan",
+   "v": "65dedffd73",
+   "d": "2026-12-10"
   }
  ],
  "removed": []

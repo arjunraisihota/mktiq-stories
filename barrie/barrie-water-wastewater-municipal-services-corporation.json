@@ -1,0 +1,127 @@
+{
+  "slug": "barrie-water-wastewater-municipal-services-corporation",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Barrie staff recommend next steps on a corporation to run water and wastewater",
+  "homeHeadline": "Barrie weighs a separate corporation for water and wastewater",
+  "dek": "General Committee hears Deloitte's business case Dec. 16. Staff recommend approving it, consulting the public and setting aside $1.5 million for detailed planning; Council has the final say.",
+  "summary": "City of Barrie staff recommend that General Committee approve a Deloitte business case for a municipal services corporation to deliver water and wastewater services, endorse guiding principles including continued municipal ownership, and fund $1.5 million in due diligence and consultation. General Committee considers it Dec. 16; no decision has been made.",
+  "tldr": [
+    "Staff Report IGM-012-2026 recommends approving a business case, prepared by Deloitte LLP, for a municipal services corporation (MSC) for water and wastewater.",
+    "Recommended principles include keeping water and wastewater assets in municipal ownership and preserving Council oversight.",
+    "Staff also recommend public consultation, a $1.5-million capital project and a 24-month temporary project manager. General Committee meets Dec. 16; recommendations then go to Council."
+  ],
+  "whyItMatters": "The recommended principles include keeping water and wastewater assets in municipal ownership and protecting ratepayer interests. The recommendations would start detailed planning and public consultation; they would not by themselves create a corporation.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-16",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Barrie water and wastewater corporation business case",
+  "seoDescription": "Barrie staff recommend approving a Deloitte business case for a municipal services corporation for water and wastewater. General Committee meets Dec. 16.",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "General Committee meeting, 4:30 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's proposed",
+      "id": "whats-proposed"
+    },
+    {
+      "kind": "p",
+      "text": "Barrie's General Committee will consider Staff Report IGM-012-2026, Municipal Services Corporation Business Case for Water and Wastewater Services, on Wednesday, Dec. 16. Deloitte, which prepared the business case, is listed to present it at the start of the meeting. The recommendations below are staff recommendations; no decision has been made."
+    },
+    {
+      "kind": "p",
+      "text": "Staff recommend that the business case on establishing a municipal services corporation (MSC) for water and wastewater be approved, and that Council endorse principles to guide setting one up. As listed on the agenda, the principles are to:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "deliver safe, reliable, environmentally responsible and sustainable services",
+        "keep municipal ownership of water and wastewater assets",
+        "preserve local accountability, Council oversight and public transparency",
+        "protect the City's financial position by allocating existing and future assets, liabilities and debt appropriately between the City and the MSC, and protect ratepayer interests",
+        "support long-term infrastructure stewardship and regulatory compliance",
+        "recognize the importance of workforce expertise and operational excellence"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Recommended next steps and costs",
+      "id": "next-steps-costs"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Public and stakeholder consultation, and a high-level asset transfer policy under Ontario Regulation 599/06, with results reported back to Council.",
+        "A new capital project of $1,500,000 for due diligence, public consultation and implementation planning for the potential MSC, funded half from the Water Capital Reserve and half from the Wastewater Capital Reserve.",
+        "One full-time temporary project manager for 24 months, at a total cost of $364,441, paid from that capital project."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What's next",
+      "id": "whats-next"
+    },
+    {
+      "kind": "p",
+      "text": "General Committee meets Wednesday, Dec. 16, at 4:30 p.m. in Council Chambers. The agenda says General Committee's recommended motions go forward to the next City Council meeting for consideration; Council makes the decision. The agenda does not give that Council date."
+    },
+    {
+      "kind": "section",
+      "heading": "What we don't know yet",
+      "id": "not-yet-known"
+    },
+    {
+      "kind": "p",
+      "text": "The staff report, the business case and Deloitte's presentation are posted as documents that could not be read for this article. Why the change is being considered, any expected effect on water and wastewater bills, and how the corporation would be governed are not yet known."
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "Report",
+          "value": "IGM-012-2026, Municipal Services Corporation Business Case for Water and Wastewater Services"
+        },
+        {
+          "label": "Status",
+          "value": "Staff recommendation; General Committee then Council"
+        },
+        {
+          "label": "Proposed spending",
+          "value": "$1.5 million capital project, including a $364,441 temporary project manager"
+        },
+        {
+          "label": "Meeting",
+          "value": "General Committee, Wednesday, Dec. 16, 4:30 p.m., Council Chambers"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "General Committee agenda, December 16, 2026: IGM-012-2026",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=9990c6a5-de4c-476d-9e3d-17cc488051bc&Agenda=Agenda&lang=English&Item=5331&Tab=attachments",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Presentation by Deloitte concerning Staff Report IGM-012-2026",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=9990c6a5-de4c-476d-9e3d-17cc488051bc&Agenda=Agenda&lang=English&Item=5338&Tab=attachments",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

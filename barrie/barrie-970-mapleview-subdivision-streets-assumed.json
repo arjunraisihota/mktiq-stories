@@ -1,0 +1,58 @@
+{
+  "slug": "barrie-970-mapleview-subdivision-streets-assumed",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Barrie council to consider assuming eight streets in the 970 Mapleview subdivision",
+  "homeHeadline": "Barrie to vote on assuming 970 Mapleview streets",
+  "dek": "Bill 111 on the Dec. 16 council agenda would assume the streets and services in Plan 51M-1194. It has not been passed.",
+  "summary": "Bill 111 on Barrie council's Dec. 16 agenda would assume eight streets and the as-constructed services in the 970 Mapleview Inc. subdivision (Plan 51M-1194).",
+  "tldr": [
+    "Bill 111 would assume Oxford Rd., Ludlow Dr., Terry Fox Dr., Lincoln Dr., Nottingham Rd., Alnwick St., Bannister Rd. and Valleybrook Rd.",
+    "It would also accept the subdivision's as-constructed services.",
+    "Council considers it Dec. 16; not yet passed."
+  ],
+  "whyItMatters": "Assumption is when the City formally takes over roads and services a developer built.",
+  "whatsNext": "Council is scheduled to consider Bill 111 on Wednesday, Dec. 16.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-16",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "status": "proposed",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Barrie to vote on assuming 970 Mapleview subdivision streets",
+  "seoDescription": "Bill 111 would have Barrie assume Terry Fox Dr., Oxford Rd., Ludlow Dr. and five other streets in Plan 51M-1194. Council considers it Dec. 16.",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Council considers Bill 111",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Barrie council has a by-law on its Wednesday, Dec. 16, agenda to assume the streets and services in the 970 Mapleview Inc. subdivision, registered as Plan 51M-1194. It has not yet been passed."
+    },
+    {
+      "kind": "p",
+      "text": "Bill 111 would accept the as-constructed services in the plan and assume these streets for public use: Oxford Road, Ludlow Drive, Terry Fox Drive, Lincoln Drive, Nottingham Road, Alnwick Street, Bannister Road and Valleybrook Road."
+    },
+    {
+      "kind": "p",
+      "text": "Assumption is the step in which a municipality formally takes over roads and services built by a developer. The agenda item does not describe any change in day-to-day service for residents, and BarrieIQ has not confirmed one. This item will be updated after the vote."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Bill 111 (City Council agenda, Dec. 16, 2026)",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=b5e6784e-bdf0-4161-a355-a0c6630ee15b&Agenda=Agenda&lang=English&Item=5112&Tab=attachments",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

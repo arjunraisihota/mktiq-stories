@@ -1,0 +1,106 @@
+{
+  "slug": "oshawa-ritson-road-north-lane-restrictions-oral-health-clinic-closed-dec-18-drt-stop-832",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Oshawa: Ritson Rd. N. lane restrictions, oral health clinic closed Dec. 18, DRT stop moved",
+  "homeHeadline": "Ritson Rd. N. lane restrictions, clinic closure and a moved bus stop",
+  "dek": "Three Region of Durham and Durham Region Transit notices affect Oshawa residents over the next few weeks.",
+  "summary": "The Region of Durham has daytime lane restrictions on Ritson Road North in Oshawa until Jan. 16, 2027, while crews build a temporary sidewalk. The Region's Oral Health Clinic at 200 John St. W. is closed Friday, Dec. 18. Durham Region Transit stop #832 on Taunton Road westbound at Stevenson Road is moved about 100 metres west until Dec. 18 at 6 p.m.",
+  "tldr": [
+    "Ritson Road North, Conlin Road East to 850 metres north of Britannia Avenue East: daytime lane restrictions in both directions until Jan. 16, 2027, weather permitting.",
+    "Durham Region Health Department's Oral Health Clinic, 200 John St. W., is closed Friday, Dec. 18, and reopens Monday, Dec. 21, at 8:30 a.m.",
+    "DRT stop #832, Taunton westbound at Stevenson (routes 905 and 915), is moved about 100 metres west until Friday, Dec. 18, at 6 p.m."
+  ],
+  "whyItMatters": "Drivers on Ritson Road North, clinic patients and riders on two DRT routes need to plan around these changes.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-18",
+  "author": "OshawaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Oshawa: Ritson Rd. N. lanes, clinic closed Dec. 18, DRT stop",
+  "seoDescription": "Ritson Road North lane restrictions in Oshawa until Jan. 16, Region's oral health clinic closed Dec. 18, and DRT stop 832 moved until Dec. 18.",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Oral Health Clinic closed; DRT stop #832 relocation ends at 6 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Oral Health Clinic reopens, 8:30 a.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-16",
+      "precision": "day",
+      "label": "Ritson Road North lane restrictions scheduled to end",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Ritson Road North lane restrictions",
+      "id": "ritson-road"
+    },
+    {
+      "kind": "p",
+      "text": "The Region of Durham says there are north- and southbound lane restrictions on Ritson Road North (Regional Road 16) from Conlin Road East to 850 metres north of Britannia Avenue East while crews build a temporary sidewalk. The work is daytime only and is scheduled to continue until Jan. 16, 2027; the Region says bad weather may affect the schedule. Drivers are asked to watch for pedestrians, cyclists and work crews. Current construction is mapped at durham.ca/TrafficWatch."
+    },
+    {
+      "kind": "section",
+      "heading": "Oral Health Clinic closed Dec. 18",
+      "id": "oral-health-clinic"
+    },
+    {
+      "kind": "p",
+      "text": "The Durham Region Health Department's Oral Health Clinic at 200 John St. W. will be closed Friday, Dec. 18, from 8 a.m. to 4 p.m. for a general staff meeting. It reopens Monday, Dec. 21, at 8:30 a.m."
+    },
+    {
+      "kind": "section",
+      "heading": "DRT stop #832 moved",
+      "id": "drt-stop"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region Transit has temporarily relocated stop #832, Taunton westbound at Stevenson, to about 100 metres west of the Stevenson Road intersection, on the far side of the traffic signals. The relocation, which serves routes 905 and 915, runs from Thursday, Dec. 3, at 6 a.m. to Friday, Dec. 18, at 6 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "What we don't know yet",
+      "id": "not-yet-known"
+    },
+    {
+      "kind": "p",
+      "text": "The Region's notice does not say why the temporary sidewalk is needed on Ritson Road North, and DRT's notice does not give the reason for the stop relocation."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Lane restrictions on Ritson Road North in Oshawa",
+      "url": "https://www.durham.ca/news/posts/lane-restrictions-on-ritson-road-north-in-oshawa-1/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "publisher": "Region of Durham",
+      "title": "Oral Health Clinic in Oshawa will be closed on December 18",
+      "url": "https://www.durham.ca/news/posts/oral-health-clinic-in-oshawa-will-be-closed-on-december-18/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Extended temporary stop relocation - Stop #832 - Taunton Westbound @ Stevenson",
+      "url": "https://www.durhamregiontransit.com/news/posts/extended-temporary-stop-relocation-stop-832-taunton-westbound-stevenson/",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

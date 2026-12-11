@@ -1,0 +1,61 @@
+{
+  "slug": "barrie-north-west-boundary-roads-speed-limit-review",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Barrie staff recommend 60 km/h on four road sections near the north-west city limits",
+  "homeHeadline": "Barrie proposes 60 km/h on four roads at city limits",
+  "dek": "Report DEV-024-2026, titled Boundary Expansion Speed Limit Review, goes to General Committee Dec. 16. It is a staff recommendation; council decides.",
+  "summary": "City of Barrie staff recommend adding sections of Sunnidale Road, Anne Street North, Ferndale Drive North and Wilson Drive to the list of 60 km/h roads in the Rates of Speed By-law. General Committee considers the report Dec. 16.",
+  "tldr": [
+    "Report DEV-024-2026, Boundary Expansion Speed Limit Review, recommends 60 km/h maximums on four road sections.",
+    "Three sections run to the city limits; the Ferndale Drive North section ends at Sunnidale Road.",
+    "General Committee meets Dec. 16 at 4:30 p.m.; its recommendations go to Council."
+  ],
+  "whyItMatters": "Drivers on these sections would see a set 60 km/h maximum if the by-law change is approved.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-16",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Barrie proposes 60 km/h on four roads at city limits",
+  "seoDescription": "Barrie staff recommend 60 km/h on parts of Sunnidale Rd., Anne St. N., Ferndale Dr. N. and Wilson Dr. General Committee considers it Dec. 16.",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "General Committee meeting, 4:30 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Barrie staff recommend 60 km/h limits on four road sections at or near the city limits. The change would amend the Rates of Speed By-law 2002-191 by adding the four sections to its list of roads with a 60 km/h maximum speed. The item is Report DEV-024-2026, Boundary Expansion Speed Limit Review, on the General Committee agenda for Wednesday, Dec. 16. It is a staff recommendation; no decision has been made."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Sunnidale Road, from 310 metres west of Livingstone Street West to the city limits",
+        "Anne Street North, from 68 metres north of Neelands Street to the city limits",
+        "Ferndale Drive North, from 155 metres north of Livingstone Street West to Sunnidale Road",
+        "Wilson Drive, from Sunnidale Road to the city limits"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "General Committee meets at 4:30 p.m. in Council Chambers. Its recommendations go to the next City Council meeting for a decision. The staff report could not be read for this article, so the current limits on these sections and the reasons for the change are not yet known."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "General Committee agenda, December 16, 2026: DEV-024-2026 Boundary Expansion Speed Limit Review",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=9990c6a5-de4c-476d-9e3d-17cc488051bc&Agenda=Agenda&lang=English&Item=5328&Tab=attachments",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "collingwood-2027-community-grants",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Collingwood opens 2027 community grants; applications close Feb. 12",
+  "homeHeadline": "Collingwood 2027 community grants: apply by Feb. 12",
+  "dek": "Groups can apply to one of two programs. In-kind grants are now part of financial grants, and total funding depends on the 2027 budget.",
+  "summary": "Collingwood's two 2027 community grant programs are open until Feb. 12. Applicants may apply to only one, and total funding is subject to council approving the 2027 budget.",
+  "tldr": [
+    "Applications for the Council Community Grant and the Community Recreation and Culture Grant close Feb. 12.",
+    "Apply to one program only; in-kind grants are now folded into financial grants.",
+    "Virtual information sessions Jan. 12, 13, 19 and 20; register at grants@collingwood.ca."
+  ],
+  "whyItMatters": "Local groups need the deadline and the new rules to plan their applications.",
+  "whatsNext": "Applications close Friday, Feb. 12.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2027-02-12",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood 2027 community grants open until Feb. 12",
+  "seoDescription": "Collingwood's 2027 community grants close Feb. 12. Apply to one of two programs; in-kind grants are now part of financial grants.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Applications open",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Virtual information session, 2 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Virtual information session, 7 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-19",
+      "precision": "day",
+      "label": "Virtual information session, 2 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-20",
+      "precision": "day",
+      "label": "Virtual information session, 7 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-02-12",
+      "precision": "day",
+      "label": "Applications close",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood is taking applications for its 2027 community grants until Friday, Feb. 12. Applications opened Dec. 10."
+    },
+    {
+      "kind": "p",
+      "text": "There are two programs, and an organization may apply to only one; applications sent to both will not be accepted."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Council Community Grant: for organizations or individuals whose work brings a social, economic or environmental benefit to Collingwood or supports the Town's strategic initiatives. It is funded from the Town's annual operating budget.",
+        "Community Recreation and Culture Grant: for initiatives that encourage participation in arts, culture, recreation, sport, and health and well-being. Applications are reviewed by a community volunteer evaluation committee."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "New for 2027, in-kind grants have been folded into the financial grants. The Town says funding levels are the same, and successful applicants will use their grant to pay the Town directly for services. The total available depends on council approving the 2027 municipal budget."
+    },
+    {
+      "kind": "p",
+      "text": "The Town is holding four virtual information sessions on the recreation and culture grant: Jan. 12 and Jan. 19 at 2 p.m., and Jan. 13 and Jan. 20 at 7 p.m. Register by emailing grants@collingwood.ca. Applications are made through collingwood.ca/grants."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Town of Collingwood Announces 2027 Community Grant Programs",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/town-collingwood-announces-2027-community-grant-programs",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

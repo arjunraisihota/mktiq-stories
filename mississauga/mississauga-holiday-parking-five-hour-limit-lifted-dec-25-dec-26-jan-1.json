@@ -1,0 +1,122 @@
+{
+  "slug": "mississauga-holiday-parking-five-hour-limit-lifted-dec-25-dec-26-jan-1",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (published on the publisher's instruction after source revalidation)",
+    "at": "2026-12-10"
+  },
+  "headline": "Mississauga lifts five-hour street parking limit on Christmas, Boxing Day and New Year's",
+  "homeHeadline": "Mississauga holiday parking rules for Dec. 25, Dec. 26 and Jan. 1",
+  "dek": "Cars may stay on the street past five hours from 8 a.m. to midnight on the three holidays, but posted signs still apply and a Citywide Winter Parking Restriction overrides the exemption.",
+  "summary": "The City of Mississauga says vehicles can be left on the street for more than five hours between 8 a.m. and midnight on Dec. 25, Dec. 26 and Jan. 1. Posted signs still apply, and no on-street parking is allowed if a Citywide Winter Parking Restriction is declared. Free parking in Port Credit and Clarkson runs until Jan. 15.",
+  "tldr": [
+    "On Christmas Day, Boxing Day and New Year's Day, the five-hour on-street limit does not apply between 8 a.m. and midnight. Posted signs and other restrictions still do.",
+    "If a Citywide Winter Parking Restriction is declared, on-street parking is not allowed, holidays included; vehicles left on the road face a $150 fine and may be towed.",
+    "Overnight guests need a temporary parking permit, online or through 311. Parking is free in Port Credit and Clarkson until Jan. 15, 2027."
+  ],
+  "whyItMatters": "Residents hosting holiday guests need to know when cars can stay on the street past five hours and when that exemption stops applying.",
+  "publishedAt": "2026-12-10",
+  "eventDate": "2026-12-25",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "Port Credit",
+    "Clarkson"
+  ],
+  "townWide": true,
+  "seoTitle": "Mississauga holiday parking rules: Dec. 25, 26 and Jan. 1",
+  "seoDescription": "Mississauga lifts its five-hour street parking limit 8 a.m. to midnight on Dec. 25, Dec. 26 and Jan. 1, unless a winter parking restriction is declared.",
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Christmas Day: five-hour limit lifted 8 a.m. to midnight",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "Boxing Day: five-hour limit lifted 8 a.m. to midnight",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "New Year's Day: five-hour limit lifted 8 a.m. to midnight",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-15",
+      "precision": "day",
+      "label": "Free parking in Port Credit and Clarkson ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes on the holidays",
+      "id": "what-changes"
+    },
+    {
+      "kind": "p",
+      "text": "On Christmas Day, Boxing Day and New Year's Day, vehicles may stay parked on Mississauga streets beyond the usual five-hour limit between 8 a.m. and midnight, the City said in a notice published Dec. 10. The exemption does not override posted signs or other parking restrictions."
+    },
+    {
+      "kind": "p",
+      "text": "The exemption also ends if the City declares a Citywide Winter Parking Restriction. While a restriction is in effect, parking on city streets is not allowed, and the City says this applies on statutory holidays and religious observances as well. Temporary and residential paid parking permits are suspended during a restriction, including in 15-hour parking zones. The City says vehicles left on the road can be fined $150 and towed."
+    },
+    {
+      "kind": "section",
+      "heading": "Overnight guests",
+      "id": "overnight-guests"
+    },
+    {
+      "kind": "p",
+      "text": "With a temporary parking permit, a guest's vehicle can stay on a residential street past the five-hour limit and through the overnight ban from 2 to 6 a.m. The City says to request it before guests arrive. Permits are not valid on private property, where no-parking signs are posted, or while a Citywide Winter Parking Restriction is in effect."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Online: the Temporary Parking Permit page on mississauga.ca.",
+        "By phone: 311, or 905-615-4311 from outside the city, Monday to Friday, 7 a.m. to 7 p.m."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Free parking in Port Credit and Clarkson",
+      "id": "port-credit-clarkson"
+    },
+    {
+      "kind": "p",
+      "text": "Parking is free in the Port Credit and Clarkson areas until Jan. 15, 2027. The City says the pay and display machines there will be bagged."
+    },
+    {
+      "kind": "section",
+      "heading": "Watch for fake QR codes",
+      "id": "qr-codes"
+    },
+    {
+      "kind": "p",
+      "text": "The City says it does not use QR code stickers on parking machines. Anyone who sees one on a City machine should not scan it and should report it to 311."
+    },
+    {
+      "kind": "section",
+      "heading": "How to know if a restriction is declared",
+      "id": "restriction-alerts"
+    },
+    {
+      "kind": "p",
+      "text": "The City announces Citywide Winter Parking Restrictions on its website and social media channels. Residents can sign up for parking restriction alerts, and winter parking information is at mississauga.ca/snow and mississauga.ca/snowparking."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Know before you go: Parking tips for the holidays",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/know-before-you-go-parking-tips-for-the-holidays/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

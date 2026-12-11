@@ -1,6 +1,11 @@
 {
- "version": "2026-12-09T23:02:34.935Z",
+ "version": "2026-12-11T04:19:36.423Z",
  "stories": [
+  {
+   "slug": "guelph-ballet-jorgen-swan-lake-river-run",
+   "v": "420f910bb4",
+   "d": "2026-12-10"
+  },
   {
    "slug": "guelph-council-december-15-2026-100-norfolk-street-library-sale-consent-court-services-prosecutions",
    "v": "62567bbc72",
@@ -10,6 +15,11 @@
    "slug": "guelph-council-december-15-2026-paramedic-budget-adjustment-3-9-million-erin-station-lease-q3-report",
    "v": "677ea40b79",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "guelph-delhi-street-hospital-expansion-construction",
+   "v": "79c81f2357",
+   "d": "2026-12-10"
   },
   {
    "slug": "guelph-emergency-response-network-request-for-interest-submissions-close-jan-22-2027",
@@ -30,6 +40,11 @@
    "slug": "guelph-grade-10-students-host-third-annual-race-to-zero-climate",
    "v": "836ca40729",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "guelph-heritage-designations-mctague-liverpool-college",
+   "v": "665defad3e",
+   "d": "2026-12-10"
   },
   {
    "slug": "guelph-homecoming-working-group-university-police-city-hospital-unsanctioned-gatherings",

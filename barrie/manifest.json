@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T18:48:59.238Z",
+ "version": "2026-12-11T04:19:36.421Z",
  "stories": [
   {
    "slug": "barrie-126-130-ardagh-road-128-unit-five-storey-apartment-rezoning-ward-6",
@@ -47,9 +47,19 @@
    "d": "2026-10-29"
   },
   {
+   "slug": "barrie-970-mapleview-subdivision-streets-assumed",
+   "v": "f103f5daf8",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "barrie-allandale-community-planning-permit-bylaw-45-day-approvals",
    "v": "9570b1aacd",
    "d": "2026-07-16"
+  },
+  {
+   "slug": "barrie-capital-plan-8-3-million-reduction",
+   "v": "428e49a8fc",
+   "d": "2026-12-10"
   },
   {
    "slug": "barrie-city-resurfacing-18-4-km-roads-2026-pavement-management-program",
@@ -87,6 +97,16 @@
    "d": "2026-10-09"
   },
   {
+   "slug": "barrie-no-parking-blue-forest-lily-adam",
+   "v": "e4fba353c7",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "barrie-north-west-boundary-roads-speed-limit-review",
+   "v": "c4a184ab08",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "barrie-opens-winter-recreation-and-culture-registration-dec-8",
    "v": "170ed2e29d",
    "d": "2026-12-04"
@@ -122,9 +142,24 @@
    "d": "2026-07-14"
   },
   {
+   "slug": "barrie-veterans-unity-flag-city-hall",
+   "v": "856da9e50a",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "barrie-water-wastewater-master-plans-2051-study-area-expanded-annexed-lands-public-information-centre",
    "v": "3849432bbd",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "barrie-water-wastewater-municipal-services-corporation",
+   "v": "404e951b9a",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "barrie-winter-operations-overnight-parking-fines",
+   "v": "a957f0d032",
+   "d": "2026-12-10"
   },
   {
    "slug": "barrie-winter-recreation-culture-registration-opens-dec-8",
