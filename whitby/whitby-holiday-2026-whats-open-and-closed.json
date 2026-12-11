@@ -1,0 +1,113 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "whitby-holiday-2026-whats-open-and-closed",
+  "headline": "Whitby lists holiday closures for Town Hall, recreation, library and waste",
+  "dek": "Town Hall closes at 4:30 p.m. on Wednesday, December 23, and reopens Tuesday, December 29; the CRC pool is closed December 14 to 27.",
+  "summary": "The Town of Whitby lists facility, library, waste collection and Christmas tree pick-up changes for the holidays.",
+  "tldr": [
+    "The Whitby Public Library is closed Thursday, December 24, through Sunday, December 27.",
+    "No waste collection on Friday, December 25, or Friday, January 1; pick-ups move to the next day.",
+    "All Town facilities and the library are closed Friday, January 1."
+  ],
+  "whyItMatters": "Residents can plan visits, swims and garbage days around the holiday closures.",
+  "publishedAt": "2026-12-11",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby holiday hours 2026: what's open and closed",
+  "seoDescription": "Whitby's 2026 holiday schedule: Town Hall closes Dec. 23, library closed Dec. 24 to 27, CRC pool closed Dec. 14 to 27, plus waste and tree collection dates.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "CRC pool closes for maintenance (through Dec. 27)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Town Hall and Garden Street Branch close at 4:30 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Town Hall and services",
+      "id": "services"
+    },
+    {
+      "kind": "p",
+      "text": "Town Hall and the Garden Street Branch will close for in-person and phone services at 4:30 p.m. on Wednesday, December 23, and reopen at 8:30 a.m. on Tuesday, December 29."
+    },
+    {
+      "kind": "section",
+      "heading": "Recreation facilities",
+      "id": "recreation"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Thursday, December 24: the Whitby Civic Recreation Complex Health Club is open until noon. All Town recreation programs, including swimming lessons, are cancelled, and other Town recreation facilities are closed.",
+        "Friday, December 25, and Saturday, December 26: all Town recreation facilities and programs are closed.",
+        "Thursday, December 31: the Civic Recreation Complex and Health Club close at noon and drop-in swims end at 11:30 a.m. Iroquois Park Sports Centre and Fieldgate Sports Complex close at 4 p.m. The Brooklin Community Centre is closed, and the Brooklin Library is open until 5 p.m. All Town recreation programs are cancelled.",
+        "A New Year's Eve Skate runs from 12:30 to 2:30 p.m. at Iroquois Park Sports Centre.",
+        "Friday, January 1: all Town facilities and the Whitby Public Library are closed."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "CRC pool closure",
+      "id": "pool"
+    },
+    {
+      "kind": "p",
+      "text": "The pool at the Whitby Civic Recreation Complex is closed for maintenance from Monday, December 14, through Sunday, December 27, with aquatic programs cancelled. Regular programming resumes Monday, December 28. Aquatic drop-in programs are available at the Anne Ottenbrite pool at Iroquois Park Sports Centre and at Fieldgate Sports Complex during the closure."
+    },
+    {
+      "kind": "section",
+      "heading": "Library",
+      "id": "library"
+    },
+    {
+      "kind": "p",
+      "text": "All Whitby Public Library locations are closed from Thursday, December 24, to Sunday, December 27. Book returns stay open and digital content is available at WhitbyLibrary.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "Waste and Christmas trees",
+      "id": "waste"
+    },
+    {
+      "kind": "p",
+      "text": "There is no waste collection on Friday, December 25, or Friday, January 1. Collections scheduled for December 25 move to Saturday, December 26, and those scheduled for January 1 move to Saturday, January 2."
+    },
+    {
+      "kind": "p",
+      "text": "Christmas trees will be collected in blue (odd-numbered) areas from January 25 to 29 and in yellow (even-numbered) areas from January 18 to 22. Remove tinsel, decorations, wire, stands and bags, and cut trees longer than 3 metres (10 feet) in half. The Town cannot collect trees frozen in snowbanks."
+    },
+    {
+      "kind": "section",
+      "heading": "Taxes",
+      "id": "taxes"
+    },
+    {
+      "kind": "p",
+      "text": "On Monday, January 4, the Tax Division will complete year-end processing. Tax payments can still be made at Town Hall, but manual receipts will be issued, and tax account information and statements of account will be unavailable for most of the day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "2026 Holiday Season - What's Open And Closed",
+      "url": "https://www.whitby.ca/news/posts/2026-holiday-season-what-s-open-and-closed/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

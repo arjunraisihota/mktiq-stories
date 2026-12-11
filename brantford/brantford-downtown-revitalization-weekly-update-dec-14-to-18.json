@@ -1,0 +1,92 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "brantford-downtown-revitalization-weekly-update-dec-14-to-18",
+  "headline": "Brantford crews aim to reopen downtown roads Friday, Dec. 18, weather permitting",
+  "dek": "Crews will finish underground work, curbs and base asphalt on Brant Avenue and Dalhousie Street, then return in early 2027.",
+  "summary": "Brantford's downtown revitalization crews plan underground, curb and base-asphalt work from December 14 to 18, 2026.",
+  "tldr": [
+    "Roads are tentatively scheduled to temporarily open on Friday, December 18, 2026, weather permitting.",
+    "Crews are expected back in early 2027 for electrical and hardscaping work.",
+    "A single-lane closure on Colborne Street remains while surface restoration is done."
+  ],
+  "whyItMatters": "Drivers can expect the current detours and restrictions through the week, with a planned reopening on Friday.",
+  "publishedAt": "2026-12-11",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford downtown revitalization update, Dec. 14 to 18",
+  "seoDescription": "Brantford's downtown crews finish underground work and base asphalt Dec. 14 to 18, 2026. Roads tentatively reopen Friday, December 18.",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Downtown roads tentatively reopen, weather permitting",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "This week's work",
+      "id": "work"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford says that from December 14 to 18, 2026, crews will complete underground installations, curb installation and base asphalt paving on Brant Avenue and Dalhousie Street as part of the Downtown Revitalization project. Existing traffic conditions along Brant Avenue, Dalhousie Street and Colborne Street remain in place for now."
+    },
+    {
+      "kind": "p",
+      "text": "Roads are tentatively scheduled to temporarily open on Friday, December 18, 2026, weather permitting. Crews are expected to return in early 2027 to complete electrical and hardscaping work."
+    },
+    {
+      "kind": "section",
+      "heading": "Progress so far",
+      "id": "progress"
+    },
+    {
+      "kind": "facts",
+      "caption": "Infrastructure installed to date",
+      "rows": [
+        {
+          "label": "Sanitary",
+          "value": "970 metres, at depths of up to 14 metres"
+        },
+        {
+          "label": "Watermain",
+          "value": "550 metres"
+        },
+        {
+          "label": "Storm",
+          "value": "320 metres"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Traffic",
+      "id": "traffic"
+    },
+    {
+      "kind": "p",
+      "text": "Existing detour routes stay in place. A single-lane closure on Colborne Street will remain while surface restorations are completed. The City encourages drivers to use both lanes and take turns at the merge point. Veterans Memorial Parkway remains open without construction obstructions."
+    },
+    {
+      "kind": "p",
+      "text": "The City says affected businesses have been notified and remain open, including those on Dalhousie Street west of King Street. Closure information and an interactive map are at Brantford.ca/RoadClosures; email updates are available at Brantford.ca/Subscribe."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Downtown Revitalization Project weekly update: December 14 to 18, 2026",
+      "url": "https://www.brantford.ca/news/posts/downtown-revitalization-project-weekly-update-december-14-to-18-2026/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

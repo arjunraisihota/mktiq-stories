@@ -1,0 +1,94 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "kingston-special-events-expression-of-interest-jan-31",
+  "headline": "Kingston launches annual process for outdoor special events; Jan. 31 deadline",
+  "dek": "Organizers of events over 500 people on City property must send an Expression of Interest by January 31, 2027.",
+  "summary": "Kingston's new annual Expression of Interest is the first step for events needing City permits, services or approvals.",
+  "tldr": [
+    "Events with expected attendance over 500 must submit by Sunday, January 31, 2027.",
+    "Smaller events can submit by that date or on a rolling basis at least three months ahead.",
+    "A virtual Q&A for organizers is Monday, January 11, 2027, at 5 p.m."
+  ],
+  "whyItMatters": "Festival, race and block party organizers who need City permits or road closures now start with a single early step.",
+  "publishedAt": "2026-12-11",
+  "author": "KingstonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kingston special events: Expression of Interest due Jan. 31",
+  "seoDescription": "Kingston's new annual Expression of Interest is due January 31, 2027, for outdoor events expected to draw over 500 people. Virtual Q&A January 11.",
+  "keyDates": [
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Virtual Q&A session for special event organizers, 5 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-31",
+      "precision": "day",
+      "label": "Expression of Interest deadline for events over 500 attendees",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The new process",
+      "id": "process"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kingston is introducing an annual Expression of Interest (EOI) process as the first step for events that need City permits, services or approvals. Organizers share early details such as expected attendance, preferred dates and location, and elements that may need City review, including food vendors, stages, amplified sound and road closures."
+    },
+    {
+      "kind": "p",
+      "text": "After review and conditional approval of an EOI, organizers are invited to complete a Special Event application package. The City is also introducing a new event classification framework that ties review requirements to an event's size and complexity."
+    },
+    {
+      "kind": "section",
+      "heading": "Deadlines",
+      "id": "deadlines"
+    },
+    {
+      "kind": "facts",
+      "caption": "Key dates",
+      "rows": [
+        {
+          "label": "Events over 500 expected attendees",
+          "value": "Submit an EOI by Sunday, January 31, 2027"
+        },
+        {
+          "label": "Events under 500",
+          "value": "Invited to submit by that date; also accepted on a rolling basis, at least three months before the event"
+        },
+        {
+          "label": "Virtual Q&A for organizers",
+          "value": "Monday, January 11, 2027, at 5 p.m. (register on Zoom)"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Small gatherings",
+      "id": "small"
+    },
+    {
+      "kind": "p",
+      "text": "Gatherings of fewer than 100 people, such as picnics, family celebrations and photo sessions, can keep using the City's Park Booking process. The City has an online questionnaire to help organizers work out whether they need a Special Event or Park permit."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "New annual Expression of Interest process launches for outdoor special events on City property including parks, roadways and Springer Market Square",
+      "url": "https://www.cityofkingston.ca/news/posts/new-annual-expression-of-interest-process-launches-for-outdoor-special-events-on-city-property-including-parks-roadways-and-springer-market-square/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-08"
+    }
+  ]
+}

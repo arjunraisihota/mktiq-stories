@@ -1,0 +1,92 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "guelph-mcquillans-bridge-study-complete-comments-until-jan-13",
+  "headline": "Guelph's McQuillan's Bridge study favours rehabilitation; comments open until Jan. 13",
+  "dek": "The City says the preferred solution is to rehabilitate and strengthen the closed heritage bridge; a 30-day review of the report runs to January 13, 2027.",
+  "summary": "Guelph has completed its environmental assessment for McQuillan's Bridge (Structure 116) and opened the report for review.",
+  "tldr": [
+    "The bridge is a designated heritage structure that was closed to public use in January 2025 because of its poor condition.",
+    "The review period runs from December 9, 2026, to Wednesday, January 13, 2027.",
+    "Subject to comments and approvals, the City intends to proceed with the project."
+  ],
+  "whyItMatters": "Residents can read the report and comment before the City moves ahead with rehabilitating the bridge.",
+  "publishedAt": "2026-12-11",
+  "author": "GuelphIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph McQuillan's Bridge study: comments due Jan. 13",
+  "seoDescription": "Guelph's McQuillan's Bridge (Structure 116) study prefers rehabilitation. The Project File Report is open for comment until January 13, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Comment period on the McQuillan's Bridge Project File Report ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The study result",
+      "id": "result"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph says it has completed a Schedule B Municipal Class Environmental Assessment for McQuillan's Bridge, also called Structure 116. The bridge is a designated heritage structure that was closed to public use in January 2025 due to its poor condition."
+    },
+    {
+      "kind": "p",
+      "text": "After studying alternatives, the City determined the preferred solution is to rehabilitate and strengthen the existing structure. Subject to comments received and necessary approvals, it intends to proceed as outlined in the Project File Report."
+    },
+    {
+      "kind": "section",
+      "heading": "Review period",
+      "id": "review"
+    },
+    {
+      "kind": "facts",
+      "caption": "Project File Report",
+      "rows": [
+        {
+          "label": "Review period",
+          "value": "December 9, 2026, to January 13, 2027 (30 days)"
+        },
+        {
+          "label": "Where to read it",
+          "value": "City project webpage, guelph.ca/victoria-road-stone-road-and-structure-116-municipal-class-environmental-assessment-study/"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The study covered phases 1 and 2 of the Municipal Class EA process, including consultation with agencies, Indigenous communities and the public, and an assessment of environmental and cultural heritage impacts."
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "comment"
+    },
+    {
+      "kind": "p",
+      "text": "Comments or accommodation requests go to the study team before January 13, 2027: Kate Berry, project manager, Transportation Planning, 519-822-1260 ext. 4177; Nancy Hui, project manager, Transportation Planning, 519-822-1260 ext. 3607; or Mishaal Rizwan, environmental planner at R.J. Burnside and Associates Limited, 226-343-7014."
+    },
+    {
+      "kind": "p",
+      "text": "Concerns about potential adverse impacts on constitutionally protected Aboriginal and Treaty rights can be raised by written request to the Minister of the Environment, Conservation and Parks and the Director of the Environmental Assessment Branch, as set out in the notice."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Notice of study completion: McQuillan's Bridge (Structure 116) environmental assessment",
+      "url": "https://guelph.ca/2026/12/notice-of-study-completion-mcquillans-bridge-structure-116-environmental-assessment/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-09"
+    }
+  ]
+}

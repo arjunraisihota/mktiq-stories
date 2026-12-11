@@ -1,0 +1,73 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "cambridge-notice-of-intention-to-designate-15-properties-heritage",
+  "headline": "Cambridge council intends to designate 15 properties under the Heritage Act",
+  "dek": "The notice lists homes, a church, a school and other buildings; objections go to the City Clerk within 30 days.",
+  "summary": "Cambridge City Council has given notice it intends to designate 15 properties as having cultural heritage value or interest.",
+  "tldr": [
+    "The properties include Wanner Mennonite Church at 1725 Beaverdale Road and Manchester Public School at 455 Dundas Street North.",
+    "Anyone can object by emailing the City Clerk at clerks@cambridge.ca.",
+    "The City's staff contact is Scott Abbott, 519-513-6433."
+  ],
+  "whyItMatters": "Owners and neighbours of the listed properties have a 30-day window to object in writing.",
+  "publishedAt": "2026-12-11",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge intends to designate 15 heritage properties",
+  "seoDescription": "Cambridge City Council has given notice of intent to designate 15 properties under the Ontario Heritage Act. Objections go to the City Clerk within 30 days.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The notice",
+      "id": "notice"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Cambridge published a notice on December 10, 2026, under section 29 of the Ontario Heritage Act, saying City Council intends to designate the following properties as having cultural heritage value or interest:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "1725 Beaverdale Road: Wanner Mennonite Church (1938), a neo-gothic church",
+        "150-152 Beverly Street: an 1865 Italianate building",
+        "89 Salisbury Avenue: a 1901 Edwardian house",
+        "12 St. Andrews Street: an 1875 workers' cottage",
+        "10 St. Andrews Street: an 1875 workers' cottage",
+        "6-8 St. Andrews Street: timber (c. 1840-45) and stone-clad (c. 1850) structures",
+        "15 Albert Street: a stone residence (c. 1890)",
+        "1 Ashton Street: the 1987 \"Silo House\"",
+        "91 Queen Street East: a 1908 Edwardian dwelling",
+        "879 Avenue Road: \"Big Trees\", a Georgian-style home (c. 1840)",
+        "153 Fountain Street North: a vernacular house (c. 1880)",
+        "148 Grand Avenue South: a house (c. 1890)",
+        "29 Elliot Street: a two-storey granite Gothic Revival dwelling (c. 1875)",
+        "12 Adam Street: the Michael Bergey House (c. 1870)",
+        "455 Dundas Street North: Manchester Public School (1916-17)"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Objections",
+      "id": "objections"
+    },
+    {
+      "kind": "p",
+      "text": "Any person may object by emailing the City Clerk at clerks@cambridge.ca within 30 days, stating reasons and relevant facts. The staff contact is Scott Abbott, 519-513-6433, abbotts@cambridge.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Notice of Intention to Designate",
+      "url": "https://www.cambridge.ca/news/posts/notice-of-intention-to-designate/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-10"
+    }
+  ]
+}

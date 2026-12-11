@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "collingwood-museum-closed-tuesday-dec-15-gallery-maintenance",
+  "headline": "Collingwood Museum closed Tuesday, Dec. 15, for gallery maintenance",
+  "dek": "The museum reopens for regular hours on Wednesday, December 16, 2026, the Town of Collingwood says.",
+  "summary": "The Collingwood Museum is closed Tuesday, December 15, 2026, for gallery maintenance.",
+  "tldr": [
+    "The closure is for gallery maintenance.",
+    "Regular hours resume on Wednesday, December 16, 2026.",
+    "The Town points to the museum's website and Facebook page for service impacts."
+  ],
+  "whyItMatters": "Anyone planning a visit to the museum in the middle of next week needs to avoid Tuesday.",
+  "publishedAt": "2026-12-11",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood Museum closed Dec. 15 for maintenance",
+  "seoDescription": "The Collingwood Museum is closed Tuesday, December 15, 2026, for gallery maintenance and reopens Wednesday, December 16.",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Collingwood Museum closed for gallery maintenance",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The closure",
+      "id": "closure"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood says the Collingwood Museum will be closed on Tuesday, December 15, 2026, while gallery maintenance is done. The museum will reopen for regular hours on Wednesday, December 16, 2026."
+    },
+    {
+      "kind": "facts",
+      "caption": "Museum closure",
+      "rows": [
+        {
+          "label": "Closed",
+          "value": "Tuesday, December 15, 2026"
+        },
+        {
+          "label": "Reason",
+          "value": "Gallery maintenance"
+        },
+        {
+          "label": "Reopens",
+          "value": "Wednesday, December 16, 2026, regular hours"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says any additional service disruptions will be announced as early as possible and suggests checking the museum's website or Facebook page for service impacts."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Temporary Service Disruption: Collingwood Museum",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/temporary-service-disruption-collingwood-museum",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-10"
+    }
+  ]
+}

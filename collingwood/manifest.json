@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T04:19:36.423Z",
+ "version": "2026-12-11T23:12:58.696Z",
  "stories": [
   {
    "slug": "collingwood-2024-official-plan-in-effect-ontario-land-tribunal",
@@ -72,6 +72,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "collingwood-free-transit-new-years-eve-6-pm-to-1-am",
+   "v": "8b29e01adf",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "collingwood-gateway-centre-hurontario-poplar-sideroad-approvals",
    "v": "8c6ecb9e5e",
    "d": "2026-05-27"
@@ -80,6 +85,11 @@
    "slug": "collingwood-highway-26-drainage-cranberry-trail-west-public-information-centre-dec-8",
    "v": "a4620d539a",
    "d": "2026-11-26"
+  },
+  {
+   "slug": "collingwood-museum-closed-tuesday-dec-15-gallery-maintenance",
+   "v": "f21af13bb4",
+   "d": "2026-12-11"
   },
   {
    "slug": "collingwood-outdoor-rink-roof-project-council-funding-update",

@@ -1,0 +1,70 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "cambridge-central-park-preston-candyland-saturday-dec-12",
+  "headline": "Candyland returns to Central Park in Preston on Saturday, Dec. 12",
+  "dek": "The free Winterfest event runs from 10 a.m. to 4 p.m. with games, face painting, live entertainment and free parking in downtown Preston.",
+  "summary": "Cambridge's free Candyland event is at Central Park in Preston on Saturday, December 12, 2026, 10 a.m. to 4 p.m.",
+  "tldr": [
+    "The hot chocolate station is open from 10 a.m. to 2 p.m.",
+    "Live entertainment starts at 10 a.m.; Santa and mascot Willy Melt are among the wandering characters.",
+    "Candyland is part of Winterfest, which runs through December 31."
+  ],
+  "whyItMatters": "It is a free, family-oriented event on Saturday with parking available near the park.",
+  "publishedAt": "2026-12-11",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Candyland at Central Park, Preston, Saturday, Dec. 12",
+  "seoDescription": "Cambridge's free Candyland Winterfest event is Saturday, December 12, 2026, 10 a.m. to 4 p.m., at Central Park in Preston.",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Candyland at Central Park, Preston, 10 a.m. to 4 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What to expect",
+      "id": "expect"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Cambridge says Candyland returns to Central Park in Preston on Saturday, December 12, from 10 a.m. to 4 p.m. The free event features interactive games for all ages, candy-themed decor for photos, face painting in holiday designs and a hot chocolate station open from 10 a.m. to 2 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Entertainment",
+      "id": "entertainment"
+    },
+    {
+      "kind": "p",
+      "text": "Live entertainment begins at 10 a.m. with Tinsel & Jingle, Aria the Snow Dragon, stunt ventriloquist Tim Holland and magician Chase Whims. Wandering characters, including Santa and Winterfest mascot Willy Melt, will be in the park."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking and more",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "Free parking is available in downtown Preston near the park. The Preston Towne Centre BIA sponsors the event. Candyland is part of Winterfest, which runs through December 31; full details are at cambridge.ca/Winterfest."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Central Park transforms into Candyland this Saturday",
+      "url": "https://www.cambridge.ca/news/posts/central-park-transforms-into-candyland-this-saturday/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "london-new-years-eve-in-the-park-victoria-park-dec-31",
+  "headline": "London's New Year's Eve in the Park returns to Victoria Park on Dec. 31",
+  "dek": "The free countdown runs from 7 p.m. to midnight on Thursday, December 31, with two fireworks shows, local music and a family hour.",
+  "summary": "London's New Year's Eve in the Park is on Thursday, December 31, 2026, from 7 p.m. to midnight at Victoria Park.",
+  "tldr": [
+    "Family Hour starts at 7 p.m. with children's entertainment, skating and hot chocolate.",
+    "The kids' countdown and fireworks are at 8 p.m.; live music starts at 8:30 p.m.",
+    "A midnight countdown is followed by fireworks."
+  ],
+  "whyItMatters": "It is the City's main New Year's Eve gathering, with an early evening option for families with young children.",
+  "publishedAt": "2026-12-11",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London New Year's Eve in the Park, Victoria Park, Dec. 31",
+  "seoDescription": "London's New Year's Eve in the Park runs 7 p.m. to midnight on Thursday, December 31, 2026, at Victoria Park, with fireworks at 8 p.m. and midnight.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve in the Park, Victoria Park, 7 p.m. to midnight",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is planned",
+      "id": "plan"
+    },
+    {
+      "kind": "p",
+      "text": "The City of London says its annual New Year's Eve in the Park, presented by Old Oak Properties, returns to Victoria Park on Thursday, December 31, from 7 p.m. to midnight. The evening includes live local entertainment, light projections, a 360-degree photo booth and two fireworks shows presented by Drewlo Holdings."
+    },
+    {
+      "kind": "section",
+      "heading": "Schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "facts",
+      "caption": "Evening at a glance",
+      "rows": [
+        {
+          "label": "7 p.m.",
+          "value": "Family Hour begins, with children's entertainment by local artist Saidat, ice skating, free hot chocolate and a photo with a superhero"
+        },
+        {
+          "label": "8 p.m.",
+          "value": "Kids' countdown and fireworks; Family Hour activities end"
+        },
+        {
+          "label": "8:30 p.m.",
+          "value": "Live music begins"
+        },
+        {
+          "label": "Midnight",
+          "value": "Countdown to 2027, followed by fireworks"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The live music lineup includes Casper Marcus and Friends, La Tribu del Colocho and the Forest City London Music Awards Allstars."
+    },
+    {
+      "kind": "section",
+      "heading": "More information",
+      "id": "more"
+    },
+    {
+      "kind": "p",
+      "text": "The City directs residents to london.ca/NewYears for details. The event is supported by the City and its sponsors, including Old Oak Properties, London Hydro and Drewlo Holdings."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "New Year's Eve in the Park presented by Old Oak Properties returns to Victoria Park",
+      "url": "https://london.ca/newsroom/new-years-eve-park-presented-old-oak-properties-returns-victoria-park-1",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-10"
+    }
+  ]
+}

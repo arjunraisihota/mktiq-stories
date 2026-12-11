@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "niagara-falls-cityview-portal-unavailable-dec-11-to-dec-14",
+  "headline": "Niagara Falls CityView portal offline from Friday evening to Monday morning",
+  "dek": "The City says the portal will be unavailable from the evening of Friday, December 11, to the morning of Monday, December 14, for system upgrades.",
+  "summary": "Permit and development applications cannot be submitted or managed on the CityView portal from Friday evening to Monday morning.",
+  "tldr": [
+    "The outage starts the evening of Friday, December 11, 2026.",
+    "It ends the morning of Monday, December 14, 2026.",
+    "The City is doing system upgrades."
+  ],
+  "whyItMatters": "Builders, developers and homeowners with permit or development applications need to plan around the weekend outage.",
+  "publishedAt": "2026-12-11",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls CityView portal offline Dec. 11 to 14",
+  "seoDescription": "The CityView portal in Niagara Falls is unavailable from Friday evening, December 11, to Monday morning, December 14, 2026, for system upgrades.",
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "label": "CityView portal goes offline for upgrades (evening)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "CityView portal expected back (morning)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The outage",
+      "id": "outage"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Niagara Falls says the CityView portal will be temporarily unavailable from the evening of Friday, December 11, 2026, to the morning of Monday, December 14, 2026, while it completes system upgrades."
+    },
+    {
+      "kind": "p",
+      "text": "During that time, users will not be able to open the portal to submit or manage permit and development applications."
+    },
+    {
+      "kind": "p",
+      "text": "The City apologized for the inconvenience."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "CityView Portal: Scheduled Maintenance",
+      "url": "https://niagarafalls.ca/news/posts/cityview-portal-scheduled-maintenance/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

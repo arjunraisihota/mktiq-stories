@@ -1,0 +1,83 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "kingston-outdoor-rink-volunteer-program-expands",
+  "headline": "Kingston opens volunteer roles at 12 City-operated outdoor rinks",
+  "dek": "Residents can now apply individually to help clear snow and keep rinks clean; the City's staff still flood and maintain the ice.",
+  "summary": "Kingston is expanding its outdoor rink volunteer program so residents can apply individually for City-operated rinks.",
+  "tldr": [
+    "Volunteers support ice maintenance staff by clearing snow and keeping the rink area clean and safe.",
+    "Training and equipment are provided.",
+    "The deadline for the separate community rink volunteer program has passed for 2026/2027."
+  ],
+  "whyItMatters": "Residents who want to help keep neighbourhood rinks open and tidy this winter now have an individual way to sign up.",
+  "publishedAt": "2026-12-11",
+  "author": "KingstonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kingston outdoor rink volunteers: apply individually",
+  "seoDescription": "Kingston residents can now apply individually to volunteer at 12 City-operated outdoor rinks, clearing snow and keeping rinks clean. Training provided.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is changing",
+      "id": "change"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kingston is widening its outdoor rink volunteer program. Alongside the existing program, in which volunteer teams run certain neighbourhood rinks, residents can now apply on their own to volunteer at designated City-operated outdoor rinks."
+    },
+    {
+      "kind": "p",
+      "text": "Rinks in the program:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "City Park",
+        "Victoria Park",
+        "Polson Park",
+        "McBurney Park",
+        "Woodbine Park",
+        "O'Connor Park",
+        "Kingston East Community Centre",
+        "Markers Acres",
+        "Third Avenue Park",
+        "Henderson Park",
+        "Shannon Corners Park",
+        "Cataraqui Woods Park"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What volunteers do",
+      "id": "role"
+    },
+    {
+      "kind": "p",
+      "text": "Volunteers give extra support to City ice maintenance staff by clearing snow and helping keep the rink and surrounding area clean and safe. City staff remain responsible for flooding and maintaining the ice. Training and equipment are provided."
+    },
+    {
+      "kind": "section",
+      "heading": "How to apply",
+      "id": "apply"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can fill out a volunteer application form under the \"How to apply\" section of the City's Primary and Secondary Ice Rink Volunteer page. The existing community rink volunteer program continues at approved community rinks, but its 2026/2027 application deadline has passed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "City expands outdoor rink volunteer program to welcome more winter helpers",
+      "url": "https://www.cityofkingston.ca/news/posts/city-expands-outdoor-rink-volunteer-program-to-welcome-more-winter-helpers/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-08"
+    }
+  ]
+}

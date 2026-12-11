@@ -1,0 +1,104 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "brampton-new-years-eve-garden-square-josh-ross-fireworks-dec-31",
+  "headline": "Brampton's free New Year's Eve event at Garden Square features Josh Ross",
+  "dek": "The City's celebration starts at 7:30 p.m. on Thursday, December 31, 2026, with live music, food trucks and midnight fireworks.",
+  "summary": "Brampton's free New Year's Eve celebration is at Garden Square, 12 Main St. N., on Thursday, December 31, 2026, at 7:30 p.m.",
+  "tldr": [
+    "Country artist Josh Ross headlines; Jay Martin hosts, with DJ Johnny Rivex, Elyse Saunders and Blue Ridge Band.",
+    "Fireworks go off at midnight, presented by Tim Hortons.",
+    "Brampton Transit is free after 7 p.m. and downtown parking garages are free."
+  ],
+  "whyItMatters": "It is the City's annual free New Year's Eve event in the downtown core.",
+  "publishedAt": "2026-12-11",
+  "author": "BramptonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton New Year's Eve at Garden Square with Josh Ross",
+  "seoDescription": "Brampton's free New Year's Eve celebration is Thursday, December 31, 2026, 7:30 p.m. at Garden Square, with Josh Ross and midnight fireworks.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Brampton New Year's Eve celebration, Garden Square, 7:30 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Event details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Brampton New Year's Eve celebration",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Thursday, December 31, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "7:30 p.m."
+        },
+        {
+          "label": "Location",
+          "value": "Garden Square, 12 Main St. N."
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brampton says the event has live entertainment, food trucks and vendors. Visitors can also skate outdoors at Gage Park, weather permitting."
+    },
+    {
+      "kind": "section",
+      "heading": "Lineup",
+      "id": "lineup"
+    },
+    {
+      "kind": "p",
+      "text": "Jay Martin hosts. The evening features DJ Johnny Rivex, a performance by Brampton artist Elyse Saunders and an appearance by Blue Ridge Band, leading to a headline performance by JUNO Award-winning Canadian country artist Josh Ross. Fireworks at midnight are presented by Tim Hortons."
+    },
+    {
+      "kind": "p",
+      "text": "The City says Bell, CAA and Tim Hortons are sponsors of the family-friendly event."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting there",
+      "id": "getting-there"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Free parking is offered in downtown garages and lots, including the City Hall garage (2 Wellington St. W.), West Tower garage (41 George St.), John Street garage (16 John St.), Market Square garage (1 Theatre Ln.) and Nelson Square garage with the George Street North surface lot (2 Diplock Ln.).",
+        "Brampton Transit is free on New Year's Eve after 7 p.m., with extended service through the night.",
+        "Road closures run from 5 p.m. on Thursday, December 31, 2026, to 1 a.m. on Friday, January 1, 2027, on Main Street (Nelson Street/Theatre Lane to Wellington Street) and Queen Street (George Street to Theatre Lane/Chapel Street). Theatre Lane, from Main Street North to Queen Street, is closed from 11 p.m. to 12:15 a.m."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Details are at brampton.ca/newyearseve."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Ring in 2027 with the City of Brampton and enjoy a free concert headlined by Josh Ross",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/News-Release.aspx/1761",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-10"
+    }
+  ]
+}

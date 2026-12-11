@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08T19:42:55.699Z",
+ "version": "2026-12-11T23:12:58.746Z",
  "stories": [
   {
    "slug": "peterborough-2027-waste-management-calendar-pickup-locations",
@@ -65,6 +65,11 @@
    "slug": "peterborough-impaired-driving-plaza-collision-george-rink-dec-4",
    "v": "322b3fb8de",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "peterborough-kinsmen-18000-riverview-accessible-playground",
+   "v": "b57138e105",
+   "d": "2026-12-11"
   },
   {
    "slug": "peterborough-little-lake-loop-7-5-million-extension-crescent-haggart-street",

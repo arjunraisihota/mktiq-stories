@@ -1,0 +1,78 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "collingwood-free-transit-new-years-eve-6-pm-to-1-am",
+  "headline": "Collingwood offers free transit on New Year's Eve from 6 p.m. to 1 a.m.",
+  "dek": "All Collingwood transit routes will be free on Thursday, December 31, 2026, between 6 p.m. and 1 a.m.",
+  "summary": "Collingwood Transit will run free on all routes from 6 p.m. to 1 a.m. on Thursday, December 31, 2026.",
+  "tldr": [
+    "The free service applies to all routes.",
+    "It runs from 6 p.m. on Thursday, December 31, 2026, until 1 a.m.",
+    "The Town describes the service as for residents and tourists."
+  ],
+  "whyItMatters": "Anyone heading out on New Year's Eve in Collingwood can ride across town without paying a fare during the evening window.",
+  "publishedAt": "2026-12-11",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free Collingwood transit on New Year's Eve 2026",
+  "seoDescription": "Collingwood is offering free transit on all routes from 6 p.m. to 1 a.m. on Thursday, December 31, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Free transit on all routes, 6 p.m. to 1 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood is offering free transit on all routes on New Year's Eve. The free service starts at 6 p.m. on Thursday, December 31, 2026, and ends at 1 a.m."
+    },
+    {
+      "kind": "facts",
+      "caption": "New Year's Eve transit",
+      "rows": [
+        {
+          "label": "Routes",
+          "value": "All routes"
+        },
+        {
+          "label": "Fare",
+          "value": "Free"
+        },
+        {
+          "label": "Hours",
+          "value": "6 p.m. to 1 a.m."
+        },
+        {
+          "label": "Date",
+          "value": "Thursday, December 31, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the service is for both Collingwood residents and tourists."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Free New Year's Eve Transit from 6:00 p.m. to 1:00 a.m.",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/free-new-years-eve-transit-600-pm-100-am",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-09"
+    }
+  ]
+}

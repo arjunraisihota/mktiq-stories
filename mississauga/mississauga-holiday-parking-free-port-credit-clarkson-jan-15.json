@@ -1,0 +1,88 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "mississauga-holiday-parking-free-port-credit-clarkson-jan-15",
+  "headline": "Mississauga offers free parking in Port Credit and Clarkson until Jan. 15",
+  "dek": "Overnight on-street limits are relaxed on Christmas Day, Boxing Day and New Year's Day, and the City reminds drivers about winter parking restrictions and scams.",
+  "summary": "The City of Mississauga lists holiday parking rules, free parking in Port Credit and Clarkson until January 15, 2027, and a QR code scam warning.",
+  "tldr": [
+    "On December 25, December 26 and January 1, cars may stay beyond the five-hour on-street limit between 8 a.m. and midnight.",
+    "All Pay and Display machines in Port Credit and Clarkson are bagged; parking is free until January 15, 2027.",
+    "The City does not use QR code stickers on parking machines; report any to 311."
+  ],
+  "whyItMatters": "Drivers can plan around the holiday relaxations, free parking areas and the winter parking restriction.",
+  "publishedAt": "2026-12-11",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga holiday parking rules and free parking Jan. 15",
+  "seoDescription": "Mississauga's holiday parking tips: relaxed on-street limits Dec. 25, Dec. 26 and Jan. 1, free parking in Port Credit and Clarkson until Jan. 15, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-15",
+      "precision": "day",
+      "label": "Free parking in Port Credit and Clarkson ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Holiday rules",
+      "id": "rules"
+    },
+    {
+      "kind": "p",
+      "text": "On Christmas Day, Boxing Day and New Year's Day, vehicles may stay parked on the street beyond the five-hour limit between 8 a.m. and midnight. This does not override posted signs or other parking restrictions. If the City declares a Citywide Winter Parking Restriction, on-street parking is not permitted."
+    },
+    {
+      "kind": "section",
+      "heading": "Overnight guests",
+      "id": "guests"
+    },
+    {
+      "kind": "p",
+      "text": "Residents expecting overnight guests can request a temporary parking permit before the guests arrive, online on the City's Temporary Parking Permit webpage or by calling 311 (905-615-4311 from outside the city) Monday to Friday from 7 a.m. to 7 p.m. A permit allows parking on a residential street beyond the five-hour limit and during the 2 to 6 a.m. prohibited period. Permits are not valid on private property, where prohibited-parking signs are posted, or during a Citywide Winter Parking Restriction."
+    },
+    {
+      "kind": "section",
+      "heading": "Free parking",
+      "id": "free"
+    },
+    {
+      "kind": "p",
+      "text": "Drivers can park for free in the Port Credit and Clarkson areas until January 15, 2027. Pay and Display machines are bagged, so no payment is needed."
+    },
+    {
+      "kind": "section",
+      "heading": "Scam warning",
+      "id": "scam"
+    },
+    {
+      "kind": "p",
+      "text": "The City says it does not use QR code stickers on parking machines. Payment instructions are on the machine's screen or on City signage. At paid locations, options shown on the machine include coins, payment apps such as Apple Pay or Google Wallet, and Visa, Mastercard and American Express; PayByPhone is also available in Streetsville. A QR code sticker on a City machine should not be scanned and should be reported to 311."
+    },
+    {
+      "kind": "section",
+      "heading": "Winter parking restrictions",
+      "id": "winter"
+    },
+    {
+      "kind": "p",
+      "text": "When the City declares a Citywide Winter Parking Restriction, parking on city streets is not allowed and temporary and residential paid parking permits are suspended. The restriction also applies on statutory holidays and religious observances. Vehicles left on the road face a $150 fine and may be towed. Announcements are posted on the City's website and social media; more information is at mississauga.ca/snow and mississauga.ca/parking."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Know before you go: Parking tips for the holidays",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/know-before-you-go-parking-tips-for-the-holidays/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-10"
+    }
+  ]
+}

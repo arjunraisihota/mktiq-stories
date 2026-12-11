@@ -1,0 +1,85 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "peterborough-kinsmen-18000-riverview-accessible-playground",
+  "headline": "Kinsmen Club of Peterborough donates $18,000 to Riverview accessible playground",
+  "dek": "The money comes from the club's Father's Day Car Show over the past two years and goes toward an accessible playground at Riverview Park and Zoo.",
+  "summary": "The Kinsmen Club of Peterborough is giving $18,000 toward an accessible playground at Riverview Park and Zoo.",
+  "tldr": [
+    "The donation is the proceeds of two years of the club's Father's Day Car Show.",
+    "The club says the show has drawn thousands of visitors to Riverview Park and Zoo on Father's Day.",
+    "The release quotes the mayor, the club president and a Riverview Park and Zoo manager."
+  ],
+  "whyItMatters": "Families with children of different abilities may eventually have a more accessible play space at Riverview Park and Zoo.",
+  "publishedAt": "2026-12-11",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kinsmen donate $18,000 to Riverview accessible playground",
+  "seoDescription": "The Kinsmen Club of Peterborough donated $18,000 from its Father's Day Car Show toward an accessible playground at Riverview Park and Zoo.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The donation",
+      "id": "donation"
+    },
+    {
+      "kind": "p",
+      "text": "The Kinsmen Club of Peterborough has donated $18,000 toward an accessible playground at Riverview Park and Zoo, according to a City of Peterborough news release dated December 11, 2026. The playground is meant for children of all abilities."
+    },
+    {
+      "kind": "facts",
+      "caption": "Donation details",
+      "rows": [
+        {
+          "label": "Amount",
+          "value": "$18,000"
+        },
+        {
+          "label": "Project",
+          "value": "Accessible playground, Riverview Park and Zoo"
+        },
+        {
+          "label": "Source of funds",
+          "value": "Club's Father's Day Car Show, past two years"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where the money came from",
+      "id": "funds"
+    },
+    {
+      "kind": "p",
+      "text": "The club says the car show brings together classic car owners, enthusiasts and families, and that funds come from sponsorships, vehicle entrance donations and food sales. It says Kinsmen members give thousands of volunteer hours to run it."
+    },
+    {
+      "kind": "section",
+      "heading": "What was said",
+      "id": "said"
+    },
+    {
+      "kind": "quote",
+      "text": "This is community supporting community at its best.",
+      "attribution": "Mayor Michael Eamon"
+    },
+    {
+      "kind": "p",
+      "text": "Bob Hall, president of the Kinsmen Club of Peterborough, said the club is proud the car show allowed it to contribute to the project. Mary Kate Whibbs, operations support manager with Riverview Park and Zoo, said community support and volunteers are moving the accessible playground vision closer to reality."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Kinsmen Club of Peterborough Donates $18,000 Toward Accessible Playground at Riverview Park and Zoo",
+      "url": "https://www.peterborough.ca/news/posts/kinsmen-club-of-peterborough-donates-18-000-toward-accessible-playground-at-riverview-park-and-zoo/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "london-secondary-school-zoning-1925-richmond-st-2080-pelkey",
+  "headline": "London receives zoning application for secondary school at 1925 Richmond St.",
+  "dek": "The proposal would allow a three-storey school for about 2,000 pupils and create three residential lots on Pelkey Road.",
+  "summary": "A zoning change is proposed at 1925 Richmond Street and 2080 Pelkey Road for a three-storey secondary school with a childcare facility.",
+  "tldr": [
+    "The school would hold approximately 2,000 pupils and include an integrated childcare facility.",
+    "The land would also be split into three residential lots fronting Pelkey Road.",
+    "The Planning and Environment Committee will consider it at a future public meeting; the date is not yet set."
+  ],
+  "whyItMatters": "Neighbours and residents can send comments to the City planner before a public meeting date is announced.",
+  "publishedAt": "2026-12-11",
+  "author": "LondonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London zoning application: secondary school, Richmond St.",
+  "seoDescription": "London has received a zoning application to allow a three-storey secondary school for about 2,000 pupils at 1925 Richmond Street and 2080 Pelkey Road.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The application",
+      "id": "application"
+    },
+    {
+      "kind": "p",
+      "text": "The City of London has received an application, listed in its December 10, 2026 public notices, for 1925 Richmond Street and 2080 Pelkey Road. The proposed zoning change would permit a three-storey secondary school for approximately 2,000 pupils, with an integrated childcare facility, and would create three residential lots fronting Pelkey Road."
+    },
+    {
+      "kind": "facts",
+      "caption": "File details",
+      "rows": [
+        {
+          "label": "Addresses",
+          "value": "1925 Richmond Street and 2080 Pelkey Road"
+        },
+        {
+          "label": "Zoning file",
+          "value": "Z-26143"
+        },
+        {
+          "label": "Related consent file",
+          "value": "B-26032 (to sever and convey lands between the two addresses)"
+        },
+        {
+          "label": "Planner",
+          "value": "O. Prentice"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The notice says the land is now zoned Urban Reserve and a holding Residential R1 zone. The proposal would move it to a Community Facility special provision zone, a Residential R1 zone and a holding Residential R1 special provision zone. The City may also consider other zoning options."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens next",
+      "id": "next"
+    },
+    {
+      "kind": "p",
+      "text": "The Planning and Environment Committee will consider the application at a future public meeting. The date and time will be posted on the City's Public Notices webpage."
+    },
+    {
+      "kind": "p",
+      "text": "Comments can be sent by phone, mail or email to the assigned planner. Mail goes to City of London, Planning and Development, P.O. Box 5035, 300 Dufferin Ave., London, ON N6A 4L9. People who want to speak at a public participation meeting can register by emailing PPMClerks@london.ca or calling 519-661-2489, ext. 7100."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Public Notices - December 10, 2026",
+      "url": "https://london.ca/newsroom/public-notice/public-notices-december-10-2026",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-10"
+    }
+  ]
+}

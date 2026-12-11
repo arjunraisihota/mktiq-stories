@@ -1,0 +1,126 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "aurora-lions-park-renovation-survey-open-until-jan-5-2027",
+  "headline": "Aurora seeks public input on Lions Park renovation; survey closes Jan. 5",
+  "dek": "The Town of Aurora has opened an online survey on renovating the Lions Park field at 91 George Street, with responses due by Tuesday, January 5, 2027.",
+  "summary": "Aurora is asking residents to weigh in on renovating the Lions Park field at 91 George Street by Tuesday, January 5, 2027.",
+  "tldr": [
+    "The field was formerly the George Street School field; the existing Lions Park is at 39 Reuben Street.",
+    "An early concept for the site includes a playground, a full basketball court, a shade structure and pathways.",
+    "The Town lists park construction starting in May 2028 and a park opening in September 2028."
+  ],
+  "whyItMatters": "Residents near Yonge Street and Wellington Street can shape the design of the park before the Town moves to a formal concept.",
+  "publishedAt": "2026-12-11",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Lions Park renovation survey open until Jan. 5",
+  "seoDescription": "Aurora is seeking public input on renovating the Lions Park field at 91 George Street. The survey closes Tuesday, January 5, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "Lions Park renovation survey closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the Town is asking",
+      "id": "ask"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora is collecting public comments on a renovation of the Lions Park field, which used to be the George Street School field, at 91 George Street. Feedback will help guide the project from a formal concept design through to construction."
+    },
+    {
+      "kind": "p",
+      "text": "The existing Lions Park is at 39 Reuben Street, has frontage on Kennedy Street West and includes the Tannery Creek ravine."
+    },
+    {
+      "kind": "section",
+      "heading": "What the early plan includes",
+      "id": "plan"
+    },
+    {
+      "kind": "p",
+      "text": "A preliminary concept was drawn up when the Town acquired the land from the school board. It responds to the Parks and Recreation Master Plan's call for a playground and a multi-use full basketball court in the southwest part of the Yonge Street and Wellington Street area."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Playground",
+        "Multi-use basketball full court",
+        "Shade structure",
+        "Pathway system"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the design should maintain and enhance the Tannery Creek ravine and leave buffer areas next to neighbouring homes."
+    },
+    {
+      "kind": "section",
+      "heading": "Project timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "facts",
+      "caption": "Stages listed by the Town",
+      "rows": [
+        {
+          "label": "Initial public engagement",
+          "value": "December 2026 (current stage)"
+        },
+        {
+          "label": "Budget approval",
+          "value": "First quarter of 2027"
+        },
+        {
+          "label": "Design consultant retained",
+          "value": "Second quarter of 2027"
+        },
+        {
+          "label": "Public information and comments on detailed design",
+          "value": "Third quarter of 2027"
+        },
+        {
+          "label": "Design completed and construction tendered",
+          "value": "January 2028"
+        },
+        {
+          "label": "Park construction starts",
+          "value": "May 2028"
+        },
+        {
+          "label": "Park opens",
+          "value": "September 2028"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how"
+    },
+    {
+      "kind": "p",
+      "text": "The survey is on the Engage Aurora website and is open until Tuesday, January 5, 2027. Questions can go to Gary Greidanus, Senior Landscape Architect with the Town of Aurora, at 365-500-3133 or ggreidanus@aurora.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora (Engage Aurora)",
+      "title": "Lions Park Renovation",
+      "url": "https://engageaurora.ca/lionspark",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-09"
+    }
+  ]
+}

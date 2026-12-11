@@ -1,0 +1,70 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "kitchener-fire-12-days-of-holiday-fire-safety-tips",
+  "headline": "Kitchener Fire shares 12 holiday fire safety tips",
+  "dek": "Kitchener Fire's annual 12 Days of Holiday Fire Safety campaign covers trees, lights, candles, heaters, cooking, smoking and alarms.",
+  "summary": "The City of Kitchener and Kitchener Fire urge residents to take simple precautions with holiday decorations, cooking and heating.",
+  "tldr": [
+    "Fresh trees should get water every day and sit away from heat.",
+    "Space heaters should stay at least one metre (three feet) from anything that can burn.",
+    "More holiday fire safety information is at KitchenerFire.ca."
+  ],
+  "whyItMatters": "Holiday decorations, candles, cooking and heating are everyday fire risks, and the City's tips are simple steps to reduce them at home.",
+  "publishedAt": "2026-12-11",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener Fire holiday fire safety tips",
+  "seoDescription": "Kitchener Fire's 12 holiday fire safety tips cover Christmas trees, lights, candles, space heaters, cooking, smoking and smoke and carbon monoxide alarms.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The tips",
+      "id": "tips"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kitchener and Kitchener Fire published the campaign on Friday, December 11, 2026. The 12 tips cover decorations, candles, heating, cooking, smoking and alarms."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Give fresh trees water every day and place them well away from heat.",
+        "Look over electrical cords and light strings before putting them up.",
+        "Use extension cords carefully, and never run them beneath rugs.",
+        "Put candles out when you leave the room or head to bed.",
+        "Store matches and lighters where children cannot reach them.",
+        "Give space heaters at least one metre (three feet) of clearance from anything that can burn.",
+        "Stay in the kitchen while cooking, and switch off burners if you have to step away.",
+        "Smoke outdoors, use a deep, sturdy ashtray and be sure smoking materials are completely out.",
+        "Do not cook or smoke after drinking or using drugs; line up a sober ride home.",
+        "Test your smoke alarms.",
+        "Test carbon monoxide alarms and swap in new batteries where needed.",
+        "Make or rehearse a home fire escape plan."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to learn more",
+      "id": "more"
+    },
+    {
+      "kind": "p",
+      "text": "More holiday fire safety information is available at KitchenerFire.ca. The City of Kitchener can be reached at 519-741-2345 or info@kitchener.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Celebrate safely with 12 holiday fire safety tips from Kitchener Fire",
+      "url": "https://www.kitchener.ca/news/posts/celebrate-safely-with-12-holiday-fire-safety-tips-from-kitchener-fire/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T17:43:25.808Z",
+ "version": "2026-12-11T23:12:58.725Z",
  "stories": [
   {
    "slug": "fanshawe-college-opens-wsib-centre-excellence-immersive-technologies-simulation-workplace-safety",
@@ -47,6 +47,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "london-new-years-eve-in-the-park-victoria-park-dec-31",
+   "v": "18c554b95d",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "london-police-cold-case-1968-jacqueline-dunleavy-homicide-solved-dna-genealogy",
    "v": "b6c0ede754",
    "d": "2026-11-23"
@@ -70,6 +75,11 @@
    "slug": "london-police-warn-payment-card-frauds-taxi-rideshare-food-delivery-pin-card-switching",
    "v": "8d67060bc5",
    "d": "2026-11-26"
+  },
+  {
+   "slug": "london-secondary-school-zoning-1925-richmond-st-2080-pelkey",
+   "v": "f1a9a3fe63",
+   "d": "2026-12-11"
   },
   {
    "slug": "london-transit-draft-2027-service-plan-proposes-route-7-15-24-25-37-changes",

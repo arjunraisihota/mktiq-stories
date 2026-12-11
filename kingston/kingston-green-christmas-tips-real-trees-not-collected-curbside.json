@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom staging (facts re-read against the cited page on 2026-12-11 through the approved-source reader; staged for the owner, publishes only on the owner's approval)",
+    "at": "2026-12-11"
+  },
+  "slug": "kingston-green-christmas-tips-real-trees-not-collected-curbside",
+  "headline": "Kingston urges less holiday waste; real trees are not collected curbside",
+  "dek": "The City of Kingston is offering ideas for a greener Christmas and says real trees can be composted at two drop-off sites.",
+  "summary": "The City of Kingston shares tips to cut holiday waste, and says Christmas trees will not be collected curbside.",
+  "tldr": [
+    "Real trees can go to the yard waste site at 199 Lappan's Ln. or Tomlinson Organics at 2069 Joyceville Rd.",
+    "Decorations must be removed from trees before drop-off.",
+    "The City's goal is to divert 65 per cent of household waste."
+  ],
+  "whyItMatters": "Knowing in advance that trees will not be picked up at the curb helps residents plan their drop-off after the holidays.",
+  "publishedAt": "2026-12-11",
+  "author": "KingstonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kingston green Christmas tips and tree drop-off sites",
+  "seoDescription": "Kingston says real Christmas trees are not collected curbside; drop them at 199 Lappan's Ln. or Tomlinson Organics, 2069 Joyceville Rd.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Ideas from the City",
+      "id": "ideas"
+    },
+    {
+      "kind": "p",
+      "text": "Adam Mueller, the City's operations manager for public works and solid waste, says the holidays can be a time of excess, but residents can choose options that cut waste and packaging and save energy. The City's goal is to divert 65 per cent of Kingston's household waste."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Wrap gifts in reusable or recyclable materials such as fabric, brown paper, newspaper, gift boxes or bags. The City says wrapping paper can now be recycled, but reusable options are better.",
+        "Buy from secondhand stores and re-gift items you will not use.",
+        "Choose decorations that can be repurposed or composted.",
+        "Buy local to cut emissions and support small businesses.",
+        "Plan meals to use leftovers, and when hosting, use reusable dishes and cutlery and ask guests to bring containers for leftovers.",
+        "Soiled paper plates and similar paper products can go in the green bin."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Real Christmas trees",
+      "id": "trees"
+    },
+    {
+      "kind": "p",
+      "text": "The City says real trees will not be collected curbside. Residents can compost them at the yard waste disposal site at 199 Lappan's Ln. or at Tomlinson Organics, 2069 Joyceville Rd. Remove all decorations first."
+    },
+    {
+      "kind": "p",
+      "text": "Artificial trees can be donated to secondhand stores and charities or sold online."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "No matter the weather, make it a green Christmas this holiday season",
+      "url": "https://www.cityofkingston.ca/news/posts/no-matter-the-weather-make-it-a-green-christmas-this-holiday-season/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}
