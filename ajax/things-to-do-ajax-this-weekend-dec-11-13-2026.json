@@ -1,0 +1,265 @@
+{
+  "slug": "things-to-do-ajax-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Ajax this weekend, Dec. 11–13",
+  "dek": "12 events in Ajax from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Christmas Family Storytime and A Very Michael Christmas starring Jay Davis.",
+  "summary": "12 listings for Dec. 11–13, among them Christmas Family Storytime and A Very Michael Christmas starring Jay Davis.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Christmas Family Storytime, Main Branch – Ajax Public Library",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "19:00",
+      "label": "A Very Michael Christmas starring Jay Davis, Ajax Centre for the Arts",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "time": "19:00",
+      "label": "Retro Reels: Willy Wonka and the Chocolate Factory (55th Anniversary), Ajax Centre for the Arts",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendars of Town of Ajax and Ajax Public Library. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 11",
+      "id": "friday-dec-11"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Ajax Chess Club",
+          "value": "6:30 to 8:30 p.m., Main Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Retro Reels: Willy Wonka and the Chocolate Factory (55th Anniversary)",
+          "value": "7 to 9 p.m., Ajax Centre for the Arts, 78 Church St. S. Listed by Town of Ajax."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Postsecondary Study Hall",
+          "value": "9 a.m. to 7 p.m.; Sunday 9 a.m. to 7 p.m., Audley Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Christmas Family Storytime",
+          "value": "10 a.m. to noon, Main Branch – Ajax Public Library, 55 Harwood Avenue South. Listed by Town of Ajax."
+        },
+        {
+          "label": "Stay Connected",
+          "value": "Main Branch, 10 a.m. to noon; Audley Branch, Sunday 10 a.m. to noon. Listed by Ajax Public Library."
+        },
+        {
+          "label": "EarlyON Family Music & Movement",
+          "value": "10:30 to 11:30 a.m., Main Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Ontario Tech STEM Workshop",
+          "value": "10:30 a.m. to noon, Audley Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Needle Felting for Calm & Creativity",
+          "value": "2 to 3:30 p.m., Main Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Tween Tech: Recording Rockstars",
+          "value": "2 to 3 p.m., McLean Branch & Makerspace. Listed by Ajax Public Library."
+        },
+        {
+          "label": "A Very Michael Christmas starring Jay Davis",
+          "value": "7 to 8:30 p.m., Ajax Centre for the Arts, 78 Church St. S. Listed by Town of Ajax."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 13",
+      "id": "sunday-dec-13"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Beyond Barriers Art Show Viewings",
+          "value": "9 a.m. to noon, Main Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Sundays Are for Makers",
+          "value": "9 a.m. to 5 p.m., McLean Branch & Makerspace. Listed by Ajax Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The AjaxIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: Town of Ajax and Durham Tourism (Region of Durham)."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "AjaxIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "AjaxIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Town of Ajax: events calendar",
+      "url": "https://ajax.ca/events-calendar/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Ajax Public Library: events calendar",
+      "url": "https://ajaxlibrary.libnet.info/events",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Ajax Chess Club",
+      "url": "https://ajaxlibrary.libnet.info/event/4419454",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Town of Ajax",
+      "title": "Retro Reels: Willy Wonka and the Chocolate Factory (55th Anniversary)",
+      "url": "https://ajax.ca/event/retro-reels-willy-wonka-and-the-chocolate-factory-55th-anniversary/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Postsecondary Study Hall",
+      "url": "https://ajaxlibrary.libnet.info/event/4418447",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Postsecondary Study Hall",
+      "url": "https://ajaxlibrary.libnet.info/event/4418448",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Town of Ajax",
+      "title": "Christmas Family Storytime",
+      "url": "https://ajax.ca/event/christmas-family-storytime/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Stay Connected",
+      "url": "https://ajaxlibrary.libnet.info/event/4464159",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Stay Connected",
+      "url": "https://ajaxlibrary.libnet.info/event/4464183",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "EarlyON Family Music & Movement",
+      "url": "https://ajaxlibrary.libnet.info/event/4418247",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Ontario Tech STEM Workshop",
+      "url": "https://ajaxlibrary.libnet.info/event/4418328",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Needle Felting for Calm & Creativity",
+      "url": "https://ajaxlibrary.libnet.info/event/4465531",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Tween Tech: Recording Rockstars",
+      "url": "https://ajaxlibrary.libnet.info/event/4418354",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Town of Ajax",
+      "title": "A Very Michael Christmas starring Jay Davis",
+      "url": "https://ajax.ca/event/buble-christmas/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Beyond Barriers Art Show Viewings",
+      "url": "https://ajaxlibrary.libnet.info/event/4470772",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Sundays Are for Makers",
+      "url": "https://ajaxlibrary.libnet.info/event/4418483",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Town of Ajax",
+      "title": "Town of Ajax: events calendar",
+      "url": "https://ajax.ca/explore/things-to-do/arts-culture-heritage/ajax-centre-for-the-arts/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Tourism (Region of Durham)",
+      "title": "Durham Tourism (Region of Durham): events calendar",
+      "url": "https://calendar.durham.ca/tourismevents",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "things-to-do-guelph-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Guelph this weekend, Dec. 11–13",
+  "dek": "4 events in Guelph from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Holly Cole Swinging Christmas and Elvis’ Wonderful World of Christmas – Legacy Tour.",
+  "summary": "4 listings for Dec. 11–13, among them Holly Cole Swinging Christmas and Elvis’ Wonderful World of Christmas – Legacy Tour.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "time": "19:30",
+      "label": "Holly Cole Swinging Christmas",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "20:00",
+      "label": "Elvis’ Wonderful World of Christmas – Legacy Tour",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "time": "15:00",
+      "label": "Home for the Holidays: A Festive Celebration with Guelph Symphony Orchestra",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendars of River Run Centre (City of Guelph) and Sleeman Centre (City of Guelph). Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 11",
+      "id": "friday-dec-11"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Guelph Storm vs Saginaw",
+          "value": "7 p.m. Listed by Sleeman Centre (City of Guelph)."
+        },
+        {
+          "label": "Holly Cole Swinging Christmas",
+          "value": "7:30 p.m. Listed by River Run Centre (City of Guelph)."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Elvis’ Wonderful World of Christmas – Legacy Tour",
+          "value": "8 p.m. Listed by River Run Centre (City of Guelph)."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 13",
+      "id": "sunday-dec-13"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Home for the Holidays: A Festive Celebration with Guelph Symphony Orchestra",
+          "value": "3 p.m. Listed by River Run Centre (City of Guelph)."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The GuelphIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: Downtown Guelph Business Association."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "GuelphIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "GuelphIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "River Run Centre (City of Guelph)",
+      "title": "River Run Centre (City of Guelph): events calendar",
+      "url": "https://riverrun.ca/events/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Sleeman Centre (City of Guelph)",
+      "title": "Sleeman Centre (City of Guelph): events calendar",
+      "url": "https://thesleemancentre.com/events/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Sleeman Centre (City of Guelph)",
+      "title": "Guelph Storm vs Saginaw",
+      "url": "https://thesleemancentre.com/event/guelph-storm-vs-saginaw-3/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "River Run Centre (City of Guelph)",
+      "title": "Holly Cole Swinging Christmas",
+      "url": "https://riverrun.ca/events/holly-cole-swinging-christmas/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "River Run Centre (City of Guelph)",
+      "title": "Elvis’ Wonderful World of Christmas – Legacy Tour",
+      "url": "https://riverrun.ca/events/wwoc-legacy-tour/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "River Run Centre (City of Guelph)",
+      "title": "Home for the Holidays: A Festive Celebration with Guelph Symphony Orchestra",
+      "url": "https://riverrun.ca/events/home-for-the-holidays-with-gso/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Downtown Guelph Business Association",
+      "title": "Downtown Guelph Business Association: events calendar",
+      "url": "https://downtownguelph.com/events/",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

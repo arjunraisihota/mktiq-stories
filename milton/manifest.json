@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T04:19:36.426Z",
+ "version": "2026-12-11T04:51:05.864Z",
  "stories": [
   {
    "slug": "hdsb-2026-27-revised-budget-deficit-plan",
@@ -140,6 +140,11 @@
    "slug": "milton-winter-storm-parking-rules-park-lots-extended-exceptions",
    "v": "22df38169d",
    "d": "2026-10-25"
+  },
+  {
+   "slug": "things-to-do-milton-this-weekend-dec-11-13-2026",
+   "v": "effe414b63",
+   "d": "2026-12-11"
   }
  ],
  "removed": []

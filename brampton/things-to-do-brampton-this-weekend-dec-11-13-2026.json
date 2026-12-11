@@ -1,0 +1,279 @@
+{
+  "slug": "things-to-do-brampton-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Brampton this weekend, Dec. 11–13",
+  "dek": "8 events in Brampton from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Family Storytime, Kids Discovery Club and Brampton Coffee 'n' Code.",
+  "summary": "8 listings for Dec. 11–13, among them Family Storytime and Kids Discovery Club.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "BramptonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:30",
+      "label": "Family Storytime, Cyril Clark",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "14:00",
+      "label": "Kids Discovery Club, Springdale",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "11:00",
+      "label": "Brampton Coffee 'n' Code, Springdale",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendar of Brampton Library. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 11",
+      "id": "friday-dec-11"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Extended After Hours Study Hall",
+          "value": "Springdale, 6 to 10 p.m.; Gore Meadows, 6 to 10 p.m.; South Fletcher's, 6 to 10 p.m. Listed by Brampton Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Family Storytime",
+          "value": "Cyril Clark, 10:30 to 11 a.m.; South Fletcher's, 10:30 to 11 a.m.; Gore Meadows, 11 a.m. to noon; more times and places on the organizer's page. Listed by Brampton Library."
+        },
+        {
+          "label": "Brampton Coffee 'n' Code",
+          "value": "11 a.m. to 1 p.m., Springdale. Listed by Brampton Library."
+        },
+        {
+          "label": "Kids Discovery Club",
+          "value": "Springdale, 2 to 3:30 p.m.; Gore Meadows, 2 to 3:30 p.m.; Cyril Clark, 2 to 3:30 p.m.; more times and places on the organizer's page. Listed by Brampton Library."
+        },
+        {
+          "label": "After Hours Study Hall",
+          "value": "Springdale, 6 to 10 p.m.; Four Corners, 6 to 10 p.m.; Gore Meadows, 6 to 10 p.m.; more times and places on the organizer's page. Listed by Brampton Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 13",
+      "id": "sunday-dec-13"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "LEGO® Mania",
+          "value": "Springdale, 2 to 3 p.m.; Cyril Clark, 2 to 3 p.m.; South Fletcher's, 2 to 3 p.m.; more times and places on the organizer's page. Listed by Brampton Library."
+        },
+        {
+          "label": "LEGO® Mania & Game On",
+          "value": "2 to 4 p.m., Four Corners. Listed by Brampton Library."
+        },
+        {
+          "label": "Game On",
+          "value": "Gore Meadows, 2:30 to 3:30 p.m.; Chinguacousy, 2:30 to 3:30 p.m. Listed by Brampton Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The BramptonIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: City of Brampton, City of Brampton (Brampton On Stage) and Toronto and Region Conservation Authority."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "BramptonIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "BramptonIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Brampton Library",
+      "title": "Brampton Library: events calendar",
+      "url": "https://bramlib.libnet.info/events",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Extended After Hours Study Hall",
+      "url": "https://bramlib.libnet.info/event/18024993",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Extended After Hours Study Hall",
+      "url": "https://bramlib.libnet.info/event/18025183",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Extended After Hours Study Hall",
+      "url": "https://bramlib.libnet.info/event/18025213",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Family Storytime",
+      "url": "https://bramlib.libnet.info/event/17178397",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Family Storytime",
+      "url": "https://bramlib.libnet.info/event/17183109",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Family Storytime",
+      "url": "https://bramlib.libnet.info/event/17170984",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Brampton Coffee 'n' Code",
+      "url": "https://bramlib.libnet.info/event/17170228",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Kids Discovery Club",
+      "url": "https://bramlib.libnet.info/event/17170418",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Kids Discovery Club",
+      "url": "https://bramlib.libnet.info/event/17171273",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Kids Discovery Club",
+      "url": "https://bramlib.libnet.info/event/17178416",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "After Hours Study Hall",
+      "url": "https://bramlib.libnet.info/event/18024994",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "After Hours Study Hall",
+      "url": "https://bramlib.libnet.info/event/18025144",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "After Hours Study Hall",
+      "url": "https://bramlib.libnet.info/event/18025184",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "LEGO® Mania",
+      "url": "https://bramlib.libnet.info/event/17170462",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "LEGO® Mania",
+      "url": "https://bramlib.libnet.info/event/17178432",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "LEGO® Mania",
+      "url": "https://bramlib.libnet.info/event/17184197",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "LEGO® Mania & Game On",
+      "url": "https://bramlib.libnet.info/event/17179438",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Game On",
+      "url": "https://bramlib.libnet.info/event/17171327",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Brampton Library",
+      "title": "Game On",
+      "url": "https://bramlib.libnet.info/event/17183094",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "City of Brampton",
+      "title": "City of Brampton: events calendar",
+      "url": "https://www.brampton.ca/EN/Arts-Culture-Tourism/Festivals-and-Events/Calendar/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "City of Brampton (Brampton On Stage)",
+      "title": "City of Brampton (Brampton On Stage): events calendar",
+      "url": "https://tickets.brampton.ca/Online/default.asp",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "publisher": "Toronto and Region Conservation Authority",
+      "title": "Toronto and Region Conservation Authority: events calendar",
+      "url": "https://trca.ca/events-calendar/",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

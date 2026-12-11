@@ -1,0 +1,225 @@
+{
+  "slug": "things-to-do-burlington-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Burlington this weekend, Dec. 11–13",
+  "dek": "6 events in Burlington from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Family Storytime, Family STEAM Time and Knit 'n' Natter.",
+  "summary": "6 listings for Dec. 11–13, among them Family Storytime and Family STEAM Time.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:30",
+      "label": "Family Storytime, Central",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "14:00",
+      "label": "Family STEAM Time, New Appleby",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Knit 'n' Natter, Aldershot",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendar of Burlington Public Library. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Knit 'n' Natter",
+          "value": "10 a.m. to noon, Aldershot. Listed by Burlington Public Library."
+        },
+        {
+          "label": "Family Storytime",
+          "value": "Central, 10:30 to 11 a.m.; Alton, 10:30 to 11 a.m.; Tansley Woods, 10:30 to 11 a.m.; more times and places on the organizer's page. Listed by Burlington Public Library."
+        },
+        {
+          "label": "Doodle Drawing Meetup",
+          "value": "1:30 to 3 p.m., Tansley Woods. Listed by Burlington Public Library."
+        },
+        {
+          "label": "Family STEAM Time",
+          "value": "New Appleby, 2 to 4 p.m.; Tansley Woods, Sunday 10:30 to 11:30 a.m.; Aldershot, Sunday 2 to 4 p.m. Listed by Burlington Public Library."
+        },
+        {
+          "label": "The Grinch Movie Matinee",
+          "value": "2 to 4 p.m., Central. Listed by Burlington Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 13",
+      "id": "sunday-dec-13"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Tech Cafe",
+          "value": "10 a.m. to noon, Central. Listed by Burlington Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The BurlingtonIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: The Burlington Performing Arts Centre, Art Gallery of Burlington, Burlington Downtown Business Association, Aldershot Village BIA, Royal Botanical Gardens and Conservation Halton."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "BurlingtonIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "BurlingtonIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Burlington Public Library: events calendar",
+      "url": "https://attend.bpl.on.ca/events",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Knit 'n' Natter",
+      "url": "https://attend.bpl.on.ca/event/15715112",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Family Storytime",
+      "url": "https://attend.bpl.on.ca/event/17438392",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Family Storytime",
+      "url": "https://attend.bpl.on.ca/event/17648693",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Family Storytime",
+      "url": "https://attend.bpl.on.ca/event/17697879",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Doodle Drawing Meetup",
+      "url": "https://attend.bpl.on.ca/event/17781070",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Family STEAM Time",
+      "url": "https://attend.bpl.on.ca/event/18050543",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Family STEAM Time",
+      "url": "https://attend.bpl.on.ca/event/17696093",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Family STEAM Time",
+      "url": "https://attend.bpl.on.ca/event/17626753",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "The Grinch Movie Matinee",
+      "url": "https://attend.bpl.on.ca/event/17895554",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Tech Cafe",
+      "url": "https://attend.bpl.on.ca/event/17173779",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "The Burlington Performing Arts Centre",
+      "title": "The Burlington Performing Arts Centre: events calendar",
+      "url": "https://burlingtonpac.ca/events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Art Gallery of Burlington",
+      "title": "Art Gallery of Burlington: events calendar",
+      "url": "https://agb.life/events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Burlington Downtown Business Association",
+      "title": "Burlington Downtown Business Association: events calendar",
+      "url": "https://burlingtondowntown.ca/all-events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Aldershot Village BIA",
+      "title": "Aldershot Village BIA: events calendar",
+      "url": "https://aldershotbia.com/events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Royal Botanical Gardens",
+      "title": "Royal Botanical Gardens: events calendar",
+      "url": "https://www.rbg.ca/events-experiences/events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Conservation Halton",
+      "title": "Conservation Halton: events calendar",
+      "url": "https://www.conservationhalton.ca/events/",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

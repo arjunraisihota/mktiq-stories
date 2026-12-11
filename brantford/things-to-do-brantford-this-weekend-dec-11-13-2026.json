@@ -1,0 +1,203 @@
+{
+  "slug": "things-to-do-brantford-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Brantford this weekend, Dec. 11–13",
+  "dek": "7 events in Brantford from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Why Not Youth Centre (ages 13-18), Candlelight Christmas Celebration and BSO Christmas Classics.",
+  "summary": "7 listings for Dec. 11–13, among them Why Not Youth Centre (ages 13-18) and Candlelight Christmas Celebration.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "time": "17:00",
+      "label": "Why Not Youth Centre (ages 13-18)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "17:00",
+      "label": "Candlelight Christmas Celebration, Bell Homestead National Historic Site",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "19:30",
+      "label": "BSO Christmas Classics, Sanderson Centre for the Performing Arts",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendars of City of Brantford and Discover Brantford (City of Brantford). Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 11",
+      "id": "friday-dec-11"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Why Not Youth Centre (ages 13-18)",
+          "value": "5 to 9 p.m.; Saturday 5 to 9 p.m., 368 Colborne St. Listed by City of Brantford."
+        },
+        {
+          "label": "Legends of Motown at The Sanderson Centre",
+          "value": "7 to 10 p.m., 88 Dalhousie Street. Listed by City of Brantford."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Candlelight Christmas Celebration",
+          "value": "5 to 8 p.m., Bell Homestead National Historic Site, 94 Tutela Heights rd. Listed by Discover Brantford (City of Brantford)."
+        },
+        {
+          "label": "BSO Christmas Classics",
+          "value": "7:30 p.m., Sanderson Centre for the Performing Arts, 88 Dalhousie St. Listed by Discover Brantford (City of Brantford)."
+        },
+        {
+          "label": "Golden Chocolate Symphony",
+          "value": "7:30 to 9 p.m., 88 Dalhousie St. Listed by City of Brantford."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 13",
+      "id": "sunday-dec-13"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Mrs. Bell's Little Christmas",
+          "value": "Noon to 4 p.m., Bell Homestead National Historic Site, 94 Tutela Heights rd. Listed by Discover Brantford (City of Brantford)."
+        },
+        {
+          "label": "Branford Bulldogs vs North Bay Battalion",
+          "value": "2 to 5 p.m., TD Civic Centre, 79 Market St. Listed by Discover Brantford (City of Brantford)."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The BrantfordIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: Bell Homestead National Historic Site (City of Brantford)."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "BrantfordIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "BrantfordIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "City of Brantford: events calendar",
+      "url": "https://calendar.brantford.ca/default/Month",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "Discover Brantford (City of Brantford)",
+      "title": "Discover Brantford (City of Brantford): events calendar",
+      "url": "https://calendar.brantford.ca/discoverbrantford",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Why Not Youth Centre (ages 13-18)",
+      "url": "https://calendar.brantford.ca/default/Detail/2026-12-11-1700-Why-Not-Youth-Centre-ages-13-18",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Why Not Youth Centre (ages 13-18)",
+      "url": "https://calendar.brantford.ca/default/Detail/2026-12-12-1700-Why-Not-Youth-Centre-ages-13-18",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Legends of Motown at The Sanderson Centre",
+      "url": "https://calendar.brantford.ca/default/Detail/2026-12-11-1900-Legends-of-Motown-at-The-Sanderson-Centre",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "Discover Brantford (City of Brantford)",
+      "title": "Candlelight Christmas Celebration",
+      "url": "https://calendar.brantford.ca/discoverbrantford/Detail/2026-12-12-1700-Candlelight-Christmas-Celebration",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "publisher": "Discover Brantford (City of Brantford)",
+      "title": "BSO Christmas Classics",
+      "url": "https://calendar.brantford.ca/discoverbrantford/Detail/2026-12-12-1930-BSO-Christmas-Classics",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "City of Brantford",
+      "title": "Golden Chocolate Symphony",
+      "url": "https://calendar.brantford.ca/default/Detail/2026-12-12-1930-Golden-Chocolate-Symphony",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "Discover Brantford (City of Brantford)",
+      "title": "Mrs. Bell's Little Christmas",
+      "url": "https://calendar.brantford.ca/discoverbrantford/Detail/2026-12-13-1200-Mrs-Bells-Little-Christmas",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "Discover Brantford (City of Brantford)",
+      "title": "Branford Bulldogs vs North Bay Battalion",
+      "url": "https://calendar.brantford.ca/discoverbrantford/Detail/2026-12-13-1400-Branford-Bulldogs-vs-North-Bay-Battalion",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "publisher": "Bell Homestead National Historic Site (City of Brantford)",
+      "title": "Bell Homestead National Historic Site (City of Brantford): events calendar",
+      "url": "https://www.brantford.ca/things-to-do/arts-and-culture/museums-and-galleries/bell-homestead/special-events-and-programs/",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T04:19:36.423Z",
+ "version": "2026-12-11T04:51:05.863Z",
  "stories": [
   {
    "slug": "guelph-ballet-jorgen-swan-lake-river-run",
@@ -155,6 +155,11 @@
    "slug": "guelph-wyndham-street-reopens-by-dec-18-temporary-winter-road-angled-parking-macdonell-lot-two-hours-free",
    "v": "cd1a5ab372",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "things-to-do-guelph-this-weekend-dec-11-13-2026",
+   "v": "9b81c6e40c",
+   "d": "2026-12-11"
   }
  ],
  "removed": []

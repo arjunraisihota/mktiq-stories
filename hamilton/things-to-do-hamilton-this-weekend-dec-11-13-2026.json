@@ -1,0 +1,337 @@
+{
+  "slug": "things-to-do-hamilton-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Hamilton this weekend, Dec. 11–13",
+  "dek": "14 events in Hamilton from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Holiday Storytime, Family Storytime: Get Ready to Read and Family Stay and Play.",
+  "summary": "14 listings for Dec. 11–13, among them Holiday Storytime and Family Storytime: Get Ready to Read.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "11:00",
+      "label": "Holiday Storytime, Waterdown Branch",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Family Storytime: Get Ready to Read, Westdale Branch",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:30",
+      "label": "Family Stay and Play, Westdale Branch",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendar of Hamilton Public Library. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "LEGO Build and Play",
+          "value": "West Harbour Branch, all day; Ancaster Branch, 9 a.m. to noon; Stoney Creek Branch, 11 a.m. to 2 p.m.; more times and places on the organizer's page. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Math Quest",
+          "value": "9 a.m. to noon, Terryberry Branch. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Craft Cart",
+          "value": "Sherwood Branch, 10 a.m. to 2 p.m.; Parkdale Branch, 10 a.m. to noon; Terryberry Branch, 2:30 to 3:30 p.m.; more times and places on the organizer's page. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Family Storytime: Get Ready to Read",
+          "value": "Westdale Branch, 10 to 10:30 a.m.; Central Library, 10 to 10:30 a.m.; West Harbour Branch, 2 to 2:30 p.m. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Graphic Design with Canva",
+          "value": "10 to 11 a.m., Central Library. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Imagination Stations",
+          "value": "Binbrook Branch, 10 a.m. to noon; Dundas Branch, 10 a.m. to noon; Red Hill Branch, 10:30 to 11:30 a.m.; more times and places on the organizer's page. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Medicine Wheel Teachings with Elaine Lee",
+          "value": "10 a.m. to noon, West Harbour Branch. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Family Stay and Play",
+          "value": "10:30 to 11 a.m., Westdale Branch. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Live Holiday Music at Dundas",
+          "value": "10:30 to 11:30 a.m., Dundas Branch. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Make and Create - Holiday Ornament",
+          "value": "Saltfleet Branch, 10:30 to 11:30 a.m.; Stoney Creek Branch, 3 to 4 p.m. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Holiday Storytime",
+          "value": "11 to 11:30 a.m., Waterdown Branch. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Family Movies at Saltfleet",
+          "value": "2 to 4 p.m., Saltfleet Branch. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Family Movies at Turner Park",
+          "value": "2 to 4 p.m., Turner Park Branch. Listed by Hamilton Public Library."
+        },
+        {
+          "label": "Queer Parent Meet Up x All Out Collective",
+          "value": "2 to 3 p.m., Kenilworth Branch. Listed by Hamilton Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The calendars list 11 more events for the weekend, including library programs and drop-ins, on the HamiltonIQ events page."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: Tourism Hamilton, Hamilton Civic Museums, Parks Canada, Art Gallery of Hamilton, Theatre Aquarius, Royal Botanical Gardens, Downtown Dundas BIA and Supercrawl."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "HamiltonIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "HamiltonIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Hamilton Public Library: events calendar",
+      "url": "https://events.hpl.ca/events",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "LEGO Build and Play",
+      "url": "https://events.hpl.ca/event/17417120",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "LEGO Build and Play",
+      "url": "https://events.hpl.ca/event/17421250",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "LEGO Build and Play",
+      "url": "https://events.hpl.ca/event/17403672",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Math Quest",
+      "url": "https://events.hpl.ca/event/17393289",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Craft Cart",
+      "url": "https://events.hpl.ca/event/17399248",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Craft Cart",
+      "url": "https://events.hpl.ca/event/17400139",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Craft Cart",
+      "url": "https://events.hpl.ca/event/17435170",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Family Storytime: Get Ready to Read",
+      "url": "https://events.hpl.ca/event/17349469",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Family Storytime: Get Ready to Read",
+      "url": "https://events.hpl.ca/event/17671677",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Family Storytime: Get Ready to Read",
+      "url": "https://events.hpl.ca/event/17677525",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Graphic Design with Canva",
+      "url": "https://events.hpl.ca/event/17584301",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Imagination Stations",
+      "url": "https://events.hpl.ca/event/17397331",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Imagination Stations",
+      "url": "https://events.hpl.ca/event/17441025",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Imagination Stations",
+      "url": "https://events.hpl.ca/event/17408264",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Medicine Wheel Teachings with Elaine Lee",
+      "url": "https://events.hpl.ca/event/17715147",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Family Stay and Play",
+      "url": "https://events.hpl.ca/event/17349533",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Live Holiday Music at Dundas",
+      "url": "https://events.hpl.ca/event/17512263",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Make and Create - Holiday Ornament",
+      "url": "https://events.hpl.ca/event/17478978",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Make and Create - Holiday Ornament",
+      "url": "https://events.hpl.ca/event/17228966",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Holiday Storytime",
+      "url": "https://events.hpl.ca/event/17440430",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Family Movies at Saltfleet",
+      "url": "https://events.hpl.ca/event/17312833",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Family Movies at Turner Park",
+      "url": "https://events.hpl.ca/event/17421664",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "Queer Parent Meet Up x All Out Collective",
+      "url": "https://events.hpl.ca/event/17431801",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Tourism Hamilton",
+      "title": "Tourism Hamilton: events calendar",
+      "url": "https://tourismhamilton.com/events-calendar/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Hamilton Civic Museums",
+      "title": "Hamilton Civic Museums: events calendar",
+      "url": "https://hamiltoncivicmuseums.ca/museum-events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Parks Canada",
+      "title": "Parks Canada: events calendar",
+      "url": "https://parks.canada.ca/lhn-nhs/on/haida/activ/calendrier-calendar",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Art Gallery of Hamilton",
+      "title": "Art Gallery of Hamilton: events calendar",
+      "url": "https://www.artgalleryofhamilton.com/whats-on/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Theatre Aquarius",
+      "title": "Theatre Aquarius: events calendar",
+      "url": "https://theatreaquarius.org/whats-on/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Royal Botanical Gardens",
+      "title": "Royal Botanical Gardens: events calendar",
+      "url": "https://www.rbg.ca/events-experiences/featured-experiences/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Downtown Dundas BIA",
+      "title": "Downtown Dundas BIA: events calendar",
+      "url": "https://downtowndundas.ca/news-and-events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Supercrawl",
+      "title": "Supercrawl: events calendar",
+      "url": "https://supercrawl.ca/",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

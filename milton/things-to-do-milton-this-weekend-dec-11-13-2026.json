@@ -1,0 +1,287 @@
+{
+  "slug": "things-to-do-milton-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Milton this weekend, Dec. 11–13",
+  "dek": "14 events in Milton from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Family Storytime @ Sherwood, Bookmarks and Cards for the Hospital and Family Storytime @ Main.",
+  "summary": "14 listings for Dec. 11–13, among them Family Storytime @ Sherwood and Bookmarks and Cards for the Hospital.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "09:45",
+      "label": "Family Storytime @ Sherwood, Sherwood Branch",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Bookmarks and Cards for the Hospital, Main Library",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:15",
+      "label": "Family Storytime @ Main, Main Library",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendar of Milton Public Library. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Family Storytime @ Sherwood",
+          "value": "9:45 to 10:15 a.m., Sherwood Branch. Listed by Milton Public Library."
+        },
+        {
+          "label": "Bookmarks and Cards for the Hospital",
+          "value": "10 to 11:30 a.m., Main Library. Listed by Milton Public Library."
+        },
+        {
+          "label": "Family Storytime @ Main",
+          "value": "10:15 to 10:45 a.m., Main Library. Listed by Milton Public Library."
+        },
+        {
+          "label": "Play Hive @ Sherwood",
+          "value": "10:15 a.m. to noon; Sunday 11 a.m. to noon, Sherwood Branch. Listed by Milton Public Library."
+        },
+        {
+          "label": "Plaza Dance (Guangchangwu 广场舞) @ Sherwood",
+          "value": "10:30 to 11:30 a.m., Sherwood Community Centre. Listed by Milton Public Library."
+        },
+        {
+          "label": "Play Hive @ Main",
+          "value": "10:45 to 11:45 a.m.; Sunday noon to 1 p.m., Main Library. Listed by Milton Public Library."
+        },
+        {
+          "label": "Coding with mBots",
+          "value": "11 a.m. to noon, Main Library. Listed by Milton Public Library."
+        },
+        {
+          "label": "Creative Connections @ Main",
+          "value": "2 to 3:30 p.m.; Sunday 2 to 3:30 p.m., Main Library. Listed by Milton Public Library."
+        },
+        {
+          "label": "Jingle Bell Storytime @ Sherwood",
+          "value": "2 to 2:45 p.m., Sherwood Branch. Listed by Milton Public Library."
+        },
+        {
+          "label": "Teen Tech: Sublimation Ornaments",
+          "value": "2 to 3:30 p.m., Sherwood Branch. Listed by Milton Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 13",
+      "id": "sunday-dec-13"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Winter Craft Take 'n' Make @ Sherwood & Main",
+          "value": "All day, Sherwood Branch. Listed by Milton Public Library."
+        },
+        {
+          "label": "Learn to code with Dash",
+          "value": "11 to 11:45 a.m., Main Library. Listed by Milton Public Library."
+        },
+        {
+          "label": "Sunday Family Storytime @ Sherwood",
+          "value": "11 to 11:30 a.m., Sherwood Branch. Listed by Milton Public Library."
+        },
+        {
+          "label": "Sunday Family Storytime @ Main",
+          "value": "11:30 a.m. to noon, Main Library. Listed by Milton Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The calendars list 2 more events for the weekend, including library programs and drop-ins, on the MiltonIQ events page."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: FirstOntario Arts Centre Milton, Conservation Halton, Downtown Milton BIA and Halton Agricultural Society."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "MiltonIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "MiltonIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Milton Public Library",
+      "title": "Milton Public Library: events calendar",
+      "url": "https://beinspired.libcal.com/calendar/programcalendar",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Family Storytime @ Sherwood",
+      "url": "https://beinspired.libcal.com/event/3950886",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Bookmarks and Cards for the Hospital",
+      "url": "https://beinspired.libcal.com/event/4105364",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Family Storytime @ Main",
+      "url": "https://beinspired.libcal.com/event/3950990",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Play Hive @ Sherwood",
+      "url": "https://beinspired.libcal.com/event/3954271",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Play Hive @ Sherwood",
+      "url": "https://beinspired.libcal.com/event/4039289",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Plaza Dance (Guangchangwu 广场舞) @ Sherwood",
+      "url": "https://beinspired.libcal.com/event/4051763",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Play Hive @ Main",
+      "url": "https://beinspired.libcal.com/event/3954221",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Play Hive @ Main",
+      "url": "https://beinspired.libcal.com/event/4039325",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Coding with mBots",
+      "url": "https://beinspired.libcal.com/calendar/programcalendar/mBot",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Creative Connections @ Main",
+      "url": "https://beinspired.libcal.com/event/4034229",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Creative Connections @ Main",
+      "url": "https://beinspired.libcal.com/event/4035344",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Jingle Bell Storytime @ Sherwood",
+      "url": "https://beinspired.libcal.com/event/4035226",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Teen Tech: Sublimation Ornaments",
+      "url": "https://beinspired.libcal.com/event/4032503",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Winter Craft Take 'n' Make @ Sherwood & Main",
+      "url": "https://beinspired.libcal.com/event/4098994",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Learn to code with Dash",
+      "url": "https://beinspired.libcal.com/calendar/programcalendar/dash",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Sunday Family Storytime @ Sherwood",
+      "url": "https://beinspired.libcal.com/event/4048530",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Milton Public Library",
+      "title": "Sunday Family Storytime @ Main",
+      "url": "https://beinspired.libcal.com/event/4039307",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "FirstOntario Arts Centre Milton",
+      "title": "FirstOntario Arts Centre Milton: events calendar",
+      "url": "https://www.firstontarioartscentremilton.ca/performances/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Conservation Halton",
+      "title": "Conservation Halton: events calendar",
+      "url": "https://www.conservationhalton.ca/events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Downtown Milton BIA",
+      "title": "Downtown Milton BIA: events calendar",
+      "url": "https://downtownmilton.com/milton-events/",
+      "retrieved": "2026-11-27"
+    },
+    {
+      "publisher": "Halton Agricultural Society",
+      "title": "Halton Agricultural Society: events calendar",
+      "url": "https://www.miltonfair.com/halton-agricultural-society/calendar/",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

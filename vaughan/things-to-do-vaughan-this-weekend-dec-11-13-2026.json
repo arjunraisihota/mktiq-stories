@@ -1,0 +1,177 @@
+{
+  "slug": "things-to-do-vaughan-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Vaughan this weekend, Dec. 11–13",
+  "dek": "6 events in Vaughan from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Breakfast with Santa at Dave & Buster's, Winter Wonders and Santa at The Village.",
+  "summary": "6 listings for Dec. 11–13, among them Breakfast with Santa at Dave & Buster's and Winter Wonders.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "VaughanIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "08:00",
+      "label": "Breakfast with Santa at Dave & Buster's, Dave & Buster's",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Winter Wonders, Kortright Centre for Conservation",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "12:00",
+      "label": "Santa at The Village, Village at Black Creek",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendar of Tourism Vaughan. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 11",
+      "id": "friday-dec-11"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Photos with Santa at Promenade Mall",
+          "value": "Under way, runs to Dec. 24, Promenade Mall, 1 Promenade Circle. Listed by Tourism Vaughan."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Breakfast with Santa at Dave & Buster's",
+          "value": "8 to 10 a.m., Dave & Buster's, 120 Interchange Way. Listed by Tourism Vaughan."
+        },
+        {
+          "label": "Winter Wonders",
+          "value": "10 a.m. to 1 p.m., Kortright Centre for Conservation, 9550 Pine Valley Drive. Listed by Tourism Vaughan."
+        },
+        {
+          "label": "Santa at The Village",
+          "value": "Noon to 4 p.m., Village at Black Creek, 1000 Murray Ross Parkway. Listed by Tourism Vaughan."
+        },
+        {
+          "label": "WinterFest at Canada's Wonderland",
+          "value": "3 to 9 p.m., Canada's Wonderland, 1 Canada's Wonderland Drive. Listed by Tourism Vaughan."
+        },
+        {
+          "label": "Festive Nights at The Village",
+          "value": "6 to 9 p.m., The Village at Black Creek, 1000 Murray Ross Parkway. Listed by Tourism Vaughan."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The VaughanIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "p",
+      "text": "Other local organizers post events on their own calendars: Vaughan Economic Development and Kortright Centre for Conservation."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "VaughanIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "VaughanIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Tourism Vaughan",
+      "title": "Tourism Vaughan: events calendar",
+      "url": "https://visitvaughan.ca/calendar/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Tourism Vaughan",
+      "title": "Photos with Santa at Promenade Mall",
+      "url": "https://visitvaughan.ca/calendar/event/photos-with-santa-at-promenade-mall/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Tourism Vaughan",
+      "title": "Breakfast with Santa at Dave & Buster's",
+      "url": "https://visitvaughan.ca/calendar/event/breakfast-with-santa-at-dave-busters/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Tourism Vaughan",
+      "title": "Winter Wonders",
+      "url": "https://visitvaughan.ca/calendar/event/winter-wonders/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Tourism Vaughan",
+      "title": "Santa at The Village",
+      "url": "https://visitvaughan.ca/calendar/event/santa-at-the-village-1/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Tourism Vaughan",
+      "title": "WinterFest at Canada's Wonderland",
+      "url": "https://visitvaughan.ca/calendar/event/winterfest-at-canada-s-wonderland-2/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Tourism Vaughan",
+      "title": "Festive Nights at The Village",
+      "url": "https://visitvaughan.ca/calendar/event/festive-nights-at-the-village-1/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Vaughan Economic Development",
+      "title": "Vaughan Economic Development: events calendar",
+      "url": "https://vaughanbusiness.ca/events/",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "publisher": "Kortright Centre for Conservation",
+      "title": "Kortright Centre for Conservation: events calendar",
+      "url": "https://kortright.org/whats-on/calendar/",
+      "retrieved": "2026-11-28"
+    }
+  ]
+}

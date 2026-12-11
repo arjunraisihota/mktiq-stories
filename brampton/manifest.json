@@ -1,5 +1,5 @@
 {
- "version": "2026-12-09T05:32:57.453Z",
+ "version": "2026-12-11T04:51:05.860Z",
  "stories": [
   {
    "slug": "brampton-2026-municipal-election-certified-results-turnout-28-77-per-cent",
@@ -65,6 +65,11 @@
    "slug": "brampton-transit-service-changes-january-4-new-route-219-school-special",
    "v": "39acb09a67",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "things-to-do-brampton-this-weekend-dec-11-13-2026",
+   "v": "f15574fcb7",
+   "d": "2026-12-11"
   }
  ],
  "removed": []

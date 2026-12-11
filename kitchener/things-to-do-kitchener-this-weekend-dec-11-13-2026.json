@@ -1,0 +1,141 @@
+{
+  "slug": "things-to-do-kitchener-this-weekend-dec-11-13-2026",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated weekly roundup from official event calendars)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "Things to do in Kitchener this weekend, Dec. 11–13",
+  "dek": "4 events in Kitchener from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Opening Celebration - Bas Jan Ader: I'm searching..., Christkindl Market and Kitchener Rangers vs Oshawa Generals.",
+  "summary": "4 listings for Dec. 11–13, among them Opening Celebration - Bas Jan Ader: I'm searching... and Christkindl Market.",
+  "publishedAt": "2026-12-11",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "time": "19:00",
+      "label": "Opening Celebration - Bas Jan Ader: I'm searching..., Kitchener-Waterloo Art Gallery",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "time": "00:00",
+      "label": "Christkindl Market, Kitchener City Hall",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-11",
+      "precision": "day",
+      "time": "19:00",
+      "label": "Kitchener Rangers vs Oshawa Generals, The Aud",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 11, through Sunday, Dec. 13, on the official calendar of Explore Waterloo Region. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 11",
+      "id": "friday-dec-11"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Kitchener Rangers vs Oshawa Generals",
+          "value": "7 p.m., The Aud, 400 East Ave. Listed by Explore Waterloo Region."
+        },
+        {
+          "label": "Opening Celebration - Bas Jan Ader: I'm searching...",
+          "value": "7 to 10 p.m., Kitchener-Waterloo Art Gallery, 101 Queen Street N. Listed by Explore Waterloo Region."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 12",
+      "id": "saturday-dec-12"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Christkindl Market",
+          "value": "Times on the organizer's page, Kitchener City Hall, 200 King Street West. Listed by Explore Waterloo Region."
+        },
+        {
+          "label": "Hupfield & Lujan Performance, Followed by Curator Tour",
+          "value": "2 to 3:30 p.m., Kitchener-Waterloo Art Gallery, 101 Queen Street N. Listed by Explore Waterloo Region."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The KitchenerIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "KitchenerIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "KitchenerIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Explore Waterloo Region: events calendar",
+      "url": "https://explorewaterloo.ca/events/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Kitchener Rangers vs Oshawa Generals",
+      "url": "https://explorewaterloo.ca/event/kitchener-rangers-vs-oshawa-generals/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Opening Celebration - Bas Jan Ader: I'm searching...",
+      "url": "https://explorewaterloo.ca/event/opening-celebration-bas-jan-ader-im-searching/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Christkindl Market",
+      "url": "https://explorewaterloo.ca/event/christkindl-market/2026-12-12/",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Hupfield & Lujan Performance, Followed by Curator Tour",
+      "url": "https://explorewaterloo.ca/event/hupfield-lujan-performance-followed-by-curator-tour/",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}
