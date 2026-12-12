@@ -5,11 +5,11 @@
     "by": "OakvilleIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Oakville Transit moves stop 2109 at Trafalgar and Dundas 15 metres south on Dec. 15",
+  "headline": "Oakville Transit moves stop 2109 at Trafalgar and Dundas 15 metres south on Dec. 18",
   "dek": "Route 1 riders will find the stop in a new spot, while the Transit online tools keep the old location until March 2027.",
-  "summary": "Oakville Transit will relocate stop 2109, at Trafalgar Road and Dundas Street East, about 15 metres south of Dundas on Tuesday, Dec. 15. The Town cites infrastructure upgrades; Route 1 Trafalgar is the affected route.",
+  "summary": "Oakville Transit will relocate stop 2109, at Trafalgar Road and Dundas Street East, about 15 metres south of Dundas on Friday, Dec. 18. The Town cites infrastructure upgrades; Route 1 Trafalgar is the affected route.",
   "tldr": [
-    "From Tuesday, Dec. 15, stop 2109 sits about 15 metres south of Dundas Street.",
+    "From Friday, Dec. 18, stop 2109 sits about 15 metres south of Dundas Street.",
     "Route 1 Trafalgar is the only route listed.",
     "Online trip tools keep showing the old stop until March 2027."
   ],
@@ -19,13 +19,13 @@
   "topic": "transit",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Oakville Transit stop 2109 moves south on Dec. 15",
-  "seoDescription": "Oakville Transit is moving stop 2109 at Trafalgar Road and Dundas Street East about 15 metres south on Dec. 15; Route 1 is affected.",
-  "eventDate": "2026-12-15",
+  "seoTitle": "Oakville Transit stop 2109 moves south on Dec. 18",
+  "seoDescription": "Oakville Transit is moving stop 2109 at Trafalgar Road and Dundas Street East about 15 metres south on Dec. 18; Route 1 is affected.",
+  "eventDate": "2026-12-18",
   "dateKind": "announcement",
   "keyDates": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "precision": "day",
       "label": "Stop 2109 moves about 15 metres south of Dundas Street",
       "kind": "milestone"
@@ -39,7 +39,7 @@
     },
     {
       "kind": "p",
-      "text": "Oakville Transit is shifting stop 2109, now at Trafalgar Road and Dundas Street East, roughly 15 metres to the south of Dundas Street. The change takes effect Tuesday, Dec. 15, and the notice attributes it to infrastructure upgrades."
+      "text": "Oakville Transit is shifting stop 2109, now at Trafalgar Road and Dundas Street East, roughly 15 metres to the south of Dundas Street. The change takes effect Friday, Dec. 18, and the notice attributes it to infrastructure upgrades."
     },
     {
       "kind": "facts",
@@ -55,7 +55,7 @@
         },
         {
           "label": "Effective",
-          "value": "Tuesday, Dec. 15, 2026"
+          "value": "Friday, Dec. 18, 2026"
         },
         {
           "label": "Route",
@@ -86,9 +86,24 @@
     {
       "publisher": "Oakville Transit",
       "title": "Bus stop 2109 at Trafalgar and Dundas relocated starting December 15, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/bus-stop-2109-being-relocated-effective-december-18-2026/",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "Oakville Transit",
+      "title": "Bus stop 2109 at Trafalgar and Dundas relocated starting December 15, 2026",
       "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/bus-stop-2109-at-trafalgar-and-dundas-relocated-starting-december-15-2026/",
       "published": "2026-12-07",
       "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Oakville Transit changed the date in a notice dated Dec. 11: the stop now moves on Friday, Dec. 18, not Tuesday, Dec. 15.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
