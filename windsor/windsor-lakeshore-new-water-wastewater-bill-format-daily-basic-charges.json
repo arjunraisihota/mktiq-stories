@@ -38,11 +38,12 @@
   ],
   "newsDate": "2026-12-05",
   "seoTitle": "Lakeshore's new water bill format",
-  "seeAlso": [
+  "corrections": [
     {
-      "lead": "For billing basics, see the",
-      "label": "water bills page",
-      "href": "/water-bills/"
+      "date": "2026-12-12",
+      "text": "Removed a link to a water bills page that covers City of Windsor charges, not Lakeshore's.",
+      "kind": "status"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-12"
 }

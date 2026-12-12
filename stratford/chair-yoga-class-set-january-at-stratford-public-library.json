@@ -87,8 +87,15 @@
       "publisher": "Stratford Public Library",
       "title": "Chair Yoga",
       "url": "https://splibrary.ca/chair-yoga",
-      "retrieved": "2026-12-11",
-      "published": "2026-12-11"
+      "retrieved": "2026-12-11"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Removed a publication date of December 11, 2026 shown for the library source. The library's event page does not give one.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

@@ -6,7 +6,7 @@
     "at": "2026-12-12"
   },
   "headline": "The Artisanal House Pour cafe opens on Waterloo Street",
-  "dek": "The Downtown Stratford BIA says the new coffee shop makes its food and drinks in-house.",
+  "dek": "The Downtown Stratford BIA says the new coffee shop makes much of its menu itself.",
   "summary": "A new cafe, The Artisanal House Pour, has opened on Waterloo Street, the Downtown Stratford BIA says.",
   "publishedAt": "2026-12-12",
   "author": "StratfordIQ Newsroom",
@@ -20,7 +20,7 @@
     },
     {
       "kind": "p",
-      "text": "The BIA says the menu is homemade, including syrups for espresso drinks and bases for London Fogs and chai lattes."
+      "text": "The BIA says much of the menu is homemade, including syrups for espresso drinks and bases for London Fogs and chai lattes. The exceptions it lists are gluten-free baked goods, croissants and sourdough bread."
     }
   ],
   "sources": [
@@ -32,5 +32,13 @@
       "published": "2026-12-08"
     }
   ],
-  "newsDate": "2026-12-08"
+  "newsDate": "2026-12-08",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said the cafe makes its food and drinks in-house without noting exceptions. The BIA says gluten-free baked goods, croissants and sourdough bread are not among the homemade items.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
