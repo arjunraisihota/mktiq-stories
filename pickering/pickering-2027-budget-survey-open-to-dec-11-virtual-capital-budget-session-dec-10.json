@@ -5,33 +5,26 @@
     "by": "PickeringIQ Newsroom (owner editorial approval 2026-12-08; sources re-read and fact-checked by the verification editor; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Pickering's 2027 budget survey closes Dec. 11, and a livestream is set for Dec. 10",
-  "dek": "The city's finance director takes questions in a livestream on Thursday, Dec. 10, 7 to 8 p.m., and the priorities survey closes Friday, Dec. 11.",
-  "summary": "Pickering residents can answer a 2027 budget priorities survey until Dec. 11 and put questions to the city's finance director in a livestream on Dec. 10, 7 to 8 p.m.",
+  "headline": "Pickering takes comments on draft 2027 capital budget until Jan. 4",
+  "dek": "Pickering's 2027 budget priorities survey closed on Dec. 11 and the Dec. 10 virtual presentation has been held; feedback on the draft capital budget is open until Jan. 4.",
+  "summary": "Pickering's 2027 budget priorities survey closed on Dec. 11 and the Dec. 10 virtual presentation has been held; feedback on the draft capital budget is open until Jan. 4.",
   "tldr": [
-    "The 2027 Budget Priorities Survey on Let's Talk Pickering closes Friday, Dec. 11, 2026.",
-    "The director of finance and treasurer answers questions in a livestream on Thursday, Dec. 10, 7 to 8 p.m.",
-    "As of Dec. 8, the city's budget page links the staff-recommended draft 2027 capital budget and 2028-2031 forecast; the mayor's proposed budgets are due Jan. 29, 2027."
+    "Comments on the Senior Staff Recommended Draft 2027 Capital Budget run Dec. 9 to Jan. 4, 2027, on Let's Talk Pickering.",
+    "The budget priorities survey closed Friday, Dec. 11.",
+    "The Dec. 10 virtual presentation can be watched on the City's Facebook or YouTube channels."
   ],
-  "whyItMatters": "Survey answers go to the finance director and the mayor while the 2027 budget is being prepared, so these two steps are the way to weigh in before the mayor's proposed budgets appear.",
+  "whyItMatters": "Residents can still comment on the draft capital budget before the mayor's proposed budgets appear.",
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Pickering 2027 budget survey closes Dec. 11; livestream Dec. 10",
-  "seoDescription": "Pickering's 2027 budget priorities survey runs to Dec. 11, and the finance director answers resident questions in a livestream on Dec. 10 at 7 p.m.",
-  "eventDate": "2026-12-10",
+  "seoTitle": "Pickering draft 2027 capital budget: comment by Jan. 4",
+  "seoDescription": "Pickering's 2027 budget priorities survey closed on Dec. 11 and the Dec. 10 virtual presentation has been held; feedback on the draft capital budget is open until Jan. 4.",
   "dateKind": "public-meeting",
   "keyDates": [
     {
-      "date": "2026-12-10",
+      "date": "2027-01-04",
       "precision": "day",
-      "label": "Livestreamed 2027 capital budget presentation and questions, 7 to 8 p.m.",
-      "kind": "meeting"
-    },
-    {
-      "date": "2026-12-11",
-      "precision": "day",
-      "label": "2027 Budget Priorities Survey closes",
+      "label": "Feedback on the draft 2027 capital budget closes",
       "kind": "deadline"
     },
     {
@@ -44,47 +37,15 @@
   "body": [
     {
       "kind": "p",
-      "text": "Pickering is gathering resident input on its 2027 budget. The city announced the ways to take part in a Nov. 18 news release."
-    },
-    {
-      "kind": "section",
-      "heading": "Budget priorities survey",
-      "id": "budget-priorities-survey"
+      "text": "Pickering is taking feedback on the Senior Staff Recommended Draft 2027 Capital Budget and 2028-2031 Capital Forecast from Dec. 9 to Jan. 4, 2027, on the City's Let's Talk Pickering budget page: https://letstalkpickering.ca/budget."
     },
     {
       "kind": "p",
-      "text": "The 2027 Budget Priorities Survey, hosted on the city's Let's Talk Pickering site, has been open since Nov. 18 and closes on Friday, Dec. 11. The city says responses are passed to its director of finance and treasurer and to the mayor as the 2027 budget takes shape."
-    },
-    {
-      "kind": "section",
-      "heading": "Livestream on Dec. 10",
-      "id": "livestream-on-dec-10"
+      "text": "The 2027 Budget Priorities Survey closed on Friday, Dec. 11. The virtual budget presentation with the director of finance and treasurer was held on Thursday, Dec. 10; the City says it can be watched on its Facebook or YouTube channels."
     },
     {
       "kind": "p",
-      "text": "On Thursday, Dec. 10, from 7 to 8 p.m., the director of finance and treasurer will present the senior staff's recommended draft of the 2027 capital budget online and answer questions. The city will stream it on its Facebook page and YouTube channel. Residents can ask questions during the stream or email them beforehand to socialmedia@pickering.ca."
-    },
-    {
-      "kind": "section",
-      "heading": "Draft capital budget",
-      "id": "draft-capital-budget"
-    },
-    {
-      "kind": "p",
-      "text": "The city's release said the draft capital budget and forecast would be put on its website on Dec. 7 for public review. As of Dec. 8, the Let's Talk Pickering budget page links a document titled Senior Staff Recommended Draft 2027 Capital Budget & 2028 - 2031 Capital Forecast. The page does not give a posting date or summarize what the draft contains."
-    },
-    {
-      "kind": "p",
-      "text": "The mayor's proposed 2027 capital budget and forecast, along with the 2027 current budget, are scheduled to go on the city's website on Jan. 29, 2027. A separate comment period on the draft 2027 user fees ended on Nov. 30."
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
-    },
-    {
-      "kind": "p",
-      "text": "Source: City of Pickering news release dated Nov. 18, 2026 (https://www.pickering.ca/news/posts/help-shape-pickering-s-2027-budget/) and the city's Let's Talk Pickering budget project, read Dec. 8, 2026 (https://letstalkpickering.ca/budget)."
+      "text": "The mayor's proposed 2027 capital budget and forecast, along with the 2027 current budget, are scheduled to go on the City's website on Jan. 29, 2027."
     }
   ],
   "sources": [
@@ -103,5 +64,14 @@
     }
   ],
   "author": "PickeringIQ Newsroom",
-  "publishedAt": "2026-12-08"
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated: the priorities survey closed Dec. 11 and the Dec. 10 presentation has been held. Feedback on the draft capital budget is open until Jan. 4.",
+      "kind": "status"
+    }
+  ],
+  "newsDate": "2026-11-18"
 }

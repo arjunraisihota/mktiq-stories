@@ -5,10 +5,10 @@
     "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-09"
   },
-  "headline": "Kingston Transit changes 4 routes from Jan. 4 to intended to improve service reliability",
-  "homeHeadline": "Kingston Transit changes 4 routes from Jan. 4 to intended to improve",
-  "dek": "New timetables are at KingstonTransit.ca, or call 613-546-0000.",
-  "summary": "New timetables are at KingstonTransit.ca, or call 613-546-0000.",
+  "headline": "Kingston Transit adjusts schedules on several routes from Jan. 4",
+  "homeHeadline": "Kingston Transit schedule changes start Jan. 4",
+  "dek": "Minor schedule updates take effect Monday, Jan. 4, on Express 501/502, Express 701/702, Route 4 and Route 10; service frequency does not change.",
+  "summary": "Minor schedule updates take effect Monday, Jan. 4, on Express 501/502, Express 701/702, Route 4 and Route 10; service frequency does not change.",
   "tldr": [
     "Timetables: KingstonTransit.ca.",
     "Questions: 613-546-0000."
@@ -20,8 +20,8 @@
   "topic": "transit",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Kingston Transit changes 4 routes from Jan. 4 to intended",
-  "seoDescription": "New timetables are at KingstonTransit.ca, or call 613-546-0000.",
+  "seoTitle": "Kingston Transit schedule changes from Jan. 4",
+  "seoDescription": "Minor schedule updates take effect Monday, Jan. 4, on Express 501/502, Express 701/702, Route 4 and Route 10; service frequency does not change.",
   "keyDates": [
     {
       "date": "2027-01-04",
@@ -33,7 +33,7 @@
   "body": [
     {
       "kind": "p",
-      "text": "Kingston Transit changes 4 routes on Monday, Jan. 4, in response to intended to improve service reliability."
+      "text": "Kingston Transit makes minor schedule updates to the routes below from Monday, Jan. 4, 2027. The City says the updates are intended to improve service reliability and there are no changes to service frequency on these routes."
     },
     {
       "kind": "section",
@@ -85,6 +85,14 @@
       "url": "https://www.cityofkingston.ca/news/posts/kingston-transit-announces-january-service-updates-to-support-reliable-travel/",
       "retrieved": "2026-12-09",
       "published": "2026-12-09"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Fixed a garbled headline and first sentence: the City says the minor schedule updates are intended to improve service reliability.",
+      "kind": "status"
     }
   ]
 }

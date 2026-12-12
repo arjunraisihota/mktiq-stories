@@ -7,12 +7,12 @@
   },
   "headline": "McMichael gallery in Kleinburg closed until 2029; grounds open on foot per FAQ",
   "dek": "The gallery's FAQ says the grounds and Humber River trails are open on foot until further notice; the collection database and classroom programs continue online and in schools.",
-  "summary": "The McMichael Canadian Art Collection in Kleinburg closed to the public on July 26, 2026 for a redevelopment it expects to finish in 2029. Its FAQ says the grounds are open on foot until further notice, though the separate grounds page still speaks of access only through summer 2026. A members-only virtual talk runs Dec. 21.",
+  "summary": "The McMichael Canadian Art Collection in Kleinburg closed to the public on July 26, 2026 for a redevelopment it expects to finish in 2029. Its FAQ says the grounds are open on foot until further notice, though the separate grounds page still speaks of access only through summer 2026. A free virtual talk, with registration required, runs Dec. 21.",
   "tldr": [
     "Gallery closed since July 26, 2026; return expected in 2029, timeline still being set.",
     "Grounds and trails open on foot 'until further notice'; trails through the construction site are closed, Humber River trails stay open. Parking lot and driveway are closed to cars.",
     "Non-member options: collection database online, Art2Go classroom program, YouTube archive of past talks.",
-    "Members only: virtual talk on Maria Chapdelaine, Dec. 21, 3 to 4 p.m."
+    "Free virtual talk on Maria Chapdelaine, Dec. 21, 3 to 4 p.m.; registration required."
   ],
   "whyItMatters": "Visitors cannot tour the building until 2029, so the grounds, online collection and school programs are the open options.",
   "publishedAt": "2026-12-08",
@@ -20,8 +20,8 @@
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "McMichael Kleinburg closed for rebuild; Dec. 21 member talk",
-  "seoDescription": "The McMichael Canadian Art Collection in Kleinburg is closed for redevelopment, due for completion in 2029; a members-only talk is Dec. 21.",
+  "seoTitle": "McMichael Kleinburg closed for rebuild; Dec. 21 virtual talk",
+  "seoDescription": "The McMichael Canadian Art Collection in Kleinburg is closed for redevelopment, due for completion in 2029; a free virtual talk is Dec. 21.",
   "eventDate": "2026-12-21",
   "dateKind": "upcoming-event",
   "keyDates": [
@@ -60,12 +60,12 @@
     },
     {
       "kind": "section",
-      "heading": "Members",
-      "id": "members"
+      "heading": "Virtual talk on Dec. 21",
+      "id": "virtual-talk"
     },
     {
       "kind": "p",
-      "text": "A docent-led virtual talk on Clarence Gagnon's Maria Chapdelaine paintings, 54 miniature snowy Christmas scenes from the 1930s, runs Monday, Dec. 21, 3 to 4 p.m. on Zoom. It is members only; register through the event page, https://mcmichael.com/event/virtual-talk-maria-chapdelaine/ . Memberships are paused during the closure and resume for the remaining term on reopening. Questions: membership@mcmichael.com or 905-893-1121."
+      "text": "A docent-led virtual talk on Clarence Gagnon's Maria Chapdelaine paintings, 54 miniature snowy Christmas scenes from the 1930s, runs Monday, Dec. 21, 3 to 4 p.m. on Zoom. The event page lists admission as free; register through it, https://mcmichael.com/event/virtual-talk-maria-chapdelaine/ . Memberships are paused during the closure and resume for the remaining term on reopening. Questions: membership@mcmichael.com or 905-893-1121."
     },
     {
       "kind": "section",
@@ -114,6 +114,14 @@
       "url": "https://mcmichael.com/press-release/mcmichael-canadian-art-collection-announces-temporary-closure-on-july-26-2026-to-begin-landmark-redevelopment/",
       "retrieved": "2026-12-08",
       "published": "2026-07-16"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said the Dec. 21 virtual talk was for members only. The gallery's event page lists it as free, with registration required.",
+      "kind": "status"
     }
   ]
 }

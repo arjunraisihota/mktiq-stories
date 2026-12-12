@@ -5,22 +5,22 @@
     "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Kingston fireworks launch from Point Frederick at 9 p.m. New Year's Eve",
-  "dek": "The City suggests watching from Confederation Park; as of Dec. 8, its event page listed no closure, parking or transit details.",
-  "summary": "The City of Kingston lists New Year's Eve fireworks at 9 p.m. on Thursday, Dec. 31, 2026, launched from Point Frederick, with Confederation Park recommended for the best view.",
+  "headline": "Kingston New Year's Eve fireworks at 9 p.m.; transit free all day",
+  "dek": "The City suggests watching from Confederation Park, where street parking is limited.",
+  "summary": "The City of Kingston lists New Year's Eve fireworks at 9 p.m. on Thursday, Dec. 31, 2026, recommends Confederation Park for viewing, and says Kingston Transit is free all day.",
   "tldr": [
-    "Fireworks: Thursday, Dec. 31, 9 p.m., launched from Point Frederick.",
-    "Best view, per the City: Confederation Park.",
-    "As of Dec. 8, the event page listed no road closures, parking or transit details; call the City at 613-546-0000 or email contactus@cityofkingston.ca."
+    "Fireworks: Thursday, Dec. 31, 9 p.m.; best viewing, per the City, is Confederation Park.",
+    "Kingston Transit is free all day; the N1 night route runs until about 3 a.m.",
+    "Street parking near the park is limited; municipal lots are within a 10-minute walk."
   ],
-  "whyItMatters": "Anyone planning a downtown evening has the start time and the viewing spot the City recommends; as of Dec. 8, the City's event page gave no closure, parking or transit details.",
+  "whyItMatters": "Anyone heading downtown can plan around the start time, free transit and limited parking.",
   "publishedAt": "2026-12-08",
   "author": "KingstonIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Kingston New Year's Eve fireworks: 9 p.m., Confederation Park",
-  "seoDescription": "Kingston's New Year's Eve fireworks go up from Point Frederick at 9 p.m. on Dec. 31. The City suggests watching at Confederation Park.",
+  "seoTitle": "Kingston New Year's Eve fireworks: 9 p.m., free transit",
+  "seoDescription": "Kingston's New Year's Eve fireworks are at 9 p.m. Dec. 31. Watch from Confederation Park; Kingston Transit is free all day.",
   "eventDate": "2026-12-31",
   "dateKind": "upcoming-event",
   "keyDates": [
@@ -34,14 +34,13 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Kingston lists New Year's Eve fireworks launched from Point Frederick at 9 p.m. on Thursday, Dec. 31, 2026, and recommends Confederation Park for the best view."
+      "text": "The City of Kingston lists a New Year's Eve fireworks display over Lake Ontario at 9 p.m. on Thursday, Dec. 31, 2026, and recommends Confederation Park, across from City Hall at 216 Ontario St., for the best view."
     },
     {
       "kind": "list",
       "items": [
-        "Launch site: Point Frederick.",
-        "Viewing: Confederation Park, the City's recommendation.",
-        "Nearby: free skating at Springer Market Square, weather permitting, plus downtown restaurants and cafes."
+        "Nearby: free skating at Springer Market Square, weather permitting, plus downtown restaurants and cafes.",
+        "Accessibility: the City says Confederation Park is fully accessible, with accessible washrooms in the lower Market Wing of City Hall."
       ]
     },
     {
@@ -50,8 +49,17 @@
       "id": "getting-there"
     },
     {
+      "kind": "list",
+      "items": [
+        "Kingston Transit is free all day on Dec. 31. The N1 night route runs until about 3 a.m.",
+        "Most routes follow a Saturday schedule. Express 501/502 runs every 15 minutes from the start of the day until 7 p.m., and Route 12 runs at peak times only between Downtown and CFB Kingston.",
+        "The downtown transfer point at Brock and Bagot streets is about an eight-minute walk from the park.",
+        "Street parking around the park is limited; several municipal lots are within a 10-minute walk."
+      ]
+    },
+    {
       "kind": "p",
-      "text": "As of Dec. 8, the City's event page gave no road closures, parking or transit details, and no backup date. Ask the City on 613-546-0000 or at contactus@cityofkingston.ca. Springer Market Square details: https://www.cityofkingston.ca/arts-culture-and-events/springer-market-square/ ."
+      "text": "Questions: 613-546-0000 or contactus@cityofkingston.ca."
     }
   ],
   "sources": [
@@ -60,6 +68,14 @@
       "title": "New Year's Eve",
       "url": "https://www.cityofkingston.ca/arts-culture-and-events/city-calendar-and-events/feature-events/new-years-eve/",
       "retrieved": "2026-12-08"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated from the City's event page, which now lists free transit and parking information. Removed the Point Frederick launch site, which the page does not state.",
+      "kind": "status"
     }
   ]
 }

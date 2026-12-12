@@ -5,79 +5,50 @@
     "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-10"
   },
-  "headline": "Pickering to hold Notice of Extension - Clearside Park Playground reconstruction",
-  "homeHeadline": "Pickering to hold Notice of Extension - Clearside Park Playground",
-  "dek": "The session is set for Monday, Nov. 16 at Clearside Park.",
-  "summary": "The session is set for Monday, Nov. 16 at Clearside Park.",
+  "headline": "Clearside Park playground closed for reconstruction until about Dec. 18",
+  "homeHeadline": "Clearside Park playground closed until about Dec. 18",
+  "dek": "The playground at Clearside Park is closed for reconstruction, with the work scheduled from Nov. 16 to Friday, Dec. 18.",
+  "summary": "The playground at Clearside Park is closed for reconstruction, with the work scheduled from Nov. 16 to Friday, Dec. 18.",
   "tldr": [
-    "Where: Clearside Park."
+    "Clearside Park playground: closed Monday, Nov. 16 to Friday, Dec. 18, 2026.",
+    "The work includes new play equipment and new safety surfacing.",
+    "The City says the dates are estimates and may change."
   ],
-  "whyItMatters": "The work affects Clearside Park playground, and residents can still weigh in.",
+  "whyItMatters": "Families who use the playground need another place to play while it is closed.",
   "publishedAt": "2026-12-10",
   "publishedTime": "13:09",
   "newsDate": "2026-12-09",
   "author": "PickeringIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
-  "seoTitle": "Pickering to hold Notice",
-  "seoDescription": "The session is set for Monday, Nov. 16 at Clearside Park.",
+  "seoTitle": "Clearside Park playground closed to about Dec. 18",
+  "seoDescription": "The playground at Clearside Park is closed for reconstruction, with the work scheduled from Nov. 16 to Friday, Dec. 18.",
   "keyDates": [
     {
       "date": "2026-11-16",
       "precision": "day",
-      "label": "Notice",
-      "kind": "meeting"
+      "label": "Playground closure and reconstruction begins",
+      "kind": "milestone"
     },
     {
       "date": "2026-12-18",
       "precision": "day",
-      "label": "Notice",
-      "kind": "meeting"
+      "label": "Scheduled end of the closure",
+      "kind": "milestone"
     }
   ],
   "body": [
     {
       "kind": "p",
-      "text": "The City of Pickering has scheduled a Notice of Extension - Clearside Park Playground reconstruction on Monday, Nov. 16 at Monday, covering Clearside Park playground."
-    },
-    {
-      "kind": "section",
-      "heading": "The details",
-      "id": "the-details"
-    },
-    {
-      "kind": "facts",
-      "caption": "At a glance",
-      "rows": [
-        {
-          "label": "When",
-          "value": "Monday, Nov. 16 at Monday and 1 more date"
-        },
-        {
-          "label": "Where",
-          "value": "Clearside Park"
-        }
-      ]
+      "text": "The City of Pickering says the playground at Clearside Park is temporarily closed for reconstruction, scheduled from Monday, Nov. 16 to Friday, Dec. 18, 2026."
     },
     {
       "kind": "p",
-      "text": "The playground will be temporarily closed at Clearside Park for its reconstruction, including new play equipment and replacement of the existing engineered wood fibre safety surfacing."
-    },
-    {
-      "kind": "list",
-      "items": [
-        "Monday, Nov. 16 at Monday.",
-        "Friday, Dec. 18 at Friday."
-      ]
-    },
-    {
-      "kind": "section",
-      "heading": "Go deeper",
-      "id": "go-deeper"
+      "text": "The work includes new play equipment and replacement of the existing engineered wood fibre safety surfacing."
     },
     {
       "kind": "p",
-      "text": "Read the original notice from the City of Pickering, linked under Sources."
+      "text": "The City says project dates are estimates and may be adjusted because of weather, contractor and material availability, or unforeseen site conditions. Its service disruption line is 1-866-278-9993."
     }
   ],
   "sources": [
@@ -87,6 +58,14 @@
       "url": "https://www.pickering.ca/news/posts/notice-of-extension-clearside-park-playground/",
       "retrieved": "2026-12-10",
       "published": "2026-12-09"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version described this construction notice as a meeting or session. It is a playground closure for reconstruction, scheduled from Nov. 16 to Dec. 18.",
+      "kind": "status"
     }
   ]
 }

@@ -5,7 +5,7 @@
     "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Newmarket 2027 fee schedules go to council Dec. 14, effective Jan. 1",
+  "headline": "Newmarket 2027 fees go to council Dec. 14, proposed from Jan. 1",
   "dek": "Staff propose updated fees across 13 schedules, from recreation and building permits to water and stormwater rates.",
   "summary": "Newmarket council takes up the 2027 user fee schedules at 1 p.m. on Monday, Dec. 14. Staff recommend that 11 fee schedules be adopted by by-law and that water, wastewater and stormwater rates, which rise within delegated authority, also be adopted, all effective Jan. 1, 2027.",
   "tldr": [
@@ -20,7 +20,7 @@
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Newmarket 2027 fees and charges: council Dec. 14, effective Jan. 1",
+  "seoTitle": "Newmarket 2027 fees: council Dec. 14, proposed from Jan. 1",
   "seoDescription": "Newmarket council considers 2027 fees for recreation, parks, building, planning, licensing, water and stormwater on Dec. 14, to take effect Jan. 1, 2027.",
   "eventDate": "2026-12-14",
   "dateKind": "public-meeting",
@@ -54,7 +54,7 @@
     },
     {
       "kind": "p",
-      "text": "The agenda page does not state any individual fee or percentage change. The report and schedules, which this story did not open, carry the dollar amounts: https://pub-newmarket.escribemeetings.com/filestream.ashx?DocumentId=58723. The biggest increases and who pays them cannot be named until those schedules are read."
+      "text": "The agenda page does not state any individual fee or percentage change. The report and schedules carry the dollar amounts: https://pub-newmarket.escribemeetings.com/filestream.ashx?DocumentId=58723."
     },
     {
       "kind": "section",
@@ -63,7 +63,7 @@
     },
     {
       "kind": "p",
-      "text": "Staff ask that the fee adjustments take full effect on Jan. 1, 2027. The Town's Nov. 20 notice describes the proposed adjustments as made under the Treasurer's delegated authority; the agenda motion uses that delegated-authority wording only for the water, wastewater and stormwater schedules (K and L). Council has not voted on this item; the Dec. 7 committee outcome is not known to us."
+      "text": "Staff ask that the fee adjustments take full effect on Jan. 1, 2027. The Town's Nov. 20 notice describes the proposed adjustments as made under the Treasurer's delegated authority; the agenda motion uses that delegated-authority wording only for the water, wastewater and stormwater schedules (K and L). Council has not yet voted on the fees."
     },
     {
       "kind": "section",
@@ -102,6 +102,14 @@
       "url": "https://pub-newmarket.escribemeetings.com/Meeting.aspx?Id=1ec7655a-2303-4627-9e33-ce58a19887d2&Agenda=Agenda&lang=English",
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The headline now says the Jan. 1 start date is proposed; council has not yet voted on the fees.",
+      "kind": "status"
     }
   ]
 }

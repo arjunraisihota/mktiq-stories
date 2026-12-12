@@ -20,7 +20,7 @@
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Clarington Dec. 14 public meeting: 118 townhouses, 388 North Scugog Court",
+  "seoTitle": "Clarington Dec. 14 meeting: 118 townhouses on Scugog Court",
   "seoDescription": "Clarington's Planning and Development Committee holds a 6:30 p.m. public meeting Dec. 14 on 118 townhouses at 388 North Scugog Court, plus a Bill 140 landfill report.",
   "eventDate": "2026-12-14",
   "dateKind": "public-meeting",
@@ -53,7 +53,7 @@
     },
     {
       "kind": "p",
-      "text": "Report PDS-083-26, Proposed Changes to Municipal Support Requirements for Landfill Projects in Bill 140, sits on the consent agenda with one attachment. The agenda page does not give the recommendation or what the changes would require of municipalities. The report, not opened for this story, is at https://pub-clarington.escribemeetings.com/filestream.ashx?DocumentId=66241. Nothing is listed under items for separate discussion or new business."
+      "text": "Report PDS-083-26, Proposed Changes to Municipal Support Requirements for Landfill Projects in Bill 140, sits on the consent agenda with one attachment to the report. The agenda page does not give the recommendation or what the changes would require of municipalities. The report, not opened for this story, is at https://pub-clarington.escribemeetings.com/filestream.ashx?DocumentId=66241. The revised agenda also lists, for separate discussion, a Courtice waterfront land agreement deferred from Dec. 7, and a confidential item on a Courtice Shores land exchange agreement."
     },
     {
       "kind": "section",
@@ -107,6 +107,14 @@
       "title": "PDS-083-26 (Bill 140 landfill; linked, not opened)",
       "url": "https://pub-clarington.escribemeetings.com/filestream.ashx?DocumentId=66241",
       "retrieved": "2026-12-08"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated for the revised agenda, which adds a Courtice waterfront land agreement and a confidential Courtice Shores land exchange item.",
+      "kind": "status"
     }
   ]
 }

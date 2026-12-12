@@ -12,7 +12,7 @@
     "Council meets Monday, Dec. 14, 7 to 9 p.m., at Town Hall, 150 Mary Street, in person and by live stream.",
     "By-law 097-2026 provides for an interim tax levy in 2027; By-law 102-2026 authorizes 2027 borrowing until taxes are collected. The agenda page does not state dollar amounts for either.",
     "Winter control renewals and extensions for 2026/2027 total $2,793,454 before HST, and a sidewalk snow-clearing renewal is $402,909 before HST; both are reports received for information.",
-    "To speak, submit the Town's online delegation form by noon two business days before the meeting, which is noon Thursday, Dec. 10."
+    "The deadline to ask to speak, noon on Thursday, Dec. 10, has passed."
   ],
   "whyItMatters": "The interim levy by-law is the 2027 tax-levy item on council's agenda, and the subsidy report could lead to help with outdoor upkeep for low-income seniors. Nothing is decided until council votes.",
   "publishedAt": "2026-12-08",
@@ -20,7 +20,7 @@
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Milton council Dec. 14: 2027 interim tax levy by-law, winter control, subsidy",
+  "seoTitle": "Milton council Dec. 14: interim levy, winter contracts",
   "seoDescription": "Milton council's Dec. 14 agenda has a 2027 interim tax levy by-law, $2.79M in winter control renewals, a seniors outdoor maintenance subsidy report and Community Fund allocations.",
   "eventDate": "2026-12-14",
   "dateKind": "public-meeting",
@@ -86,7 +86,7 @@
       "kind": "list",
       "items": [
         "Watch: the meeting is hybrid; the public can view the live stream or attend in person.",
-        "Speak: complete the Town's online delegation form at https://forms.milton.ca/Community/Delegate-Request-Application by noon, two business days before the meeting.",
+        "Speak: the Town's online delegation form was due by noon two business days before the meeting, which was Thursday, Dec. 10. That deadline has passed.",
         "Read the full agenda and attachments: https://pub-milton.escribemeetings.com/Meeting.aspx?Id=c3a2c1d3-3ada-4f5c-ab65-5287d0a517f8&Agenda=Agenda&lang=English"
       ]
     },
@@ -124,6 +124,14 @@
       "title": "ES-046-26 Property Maintenance Subsidy Program (attachment linked from the agenda; not opened)",
       "url": "https://pub-milton.escribemeetings.com/filestream.ashx?DocumentId=17551",
       "retrieved": "2026-12-08"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The deadline to ask to speak at the Dec. 14 meeting, noon Dec. 10, has passed.",
+      "kind": "status"
     }
   ]
 }
