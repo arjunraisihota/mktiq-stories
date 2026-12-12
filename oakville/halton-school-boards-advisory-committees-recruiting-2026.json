@@ -5,13 +5,13 @@
     "at": "2026-12-08"
   },
   "slug": "halton-school-boards-advisory-committees-recruiting-2026",
-  "headline": "Both Halton school boards are recruiting parents, students and residents for advisory committees, with HDSB deadlines on October 30 and November 15",
-  "dek": "HDSB wants community members and organizations for its Special Education Advisory Committee by October 30, and parents and students for its mental-health committee by November 15. HCDSB is taking nominations for the SEAC formed after the October 26 election.",
-  "summary": "HDSB and HCDSB are seeking advisory committee members; HDSB deadlines are October 30 and November 15.",
+  "headline": "Halton school boards sought advisory members; HDSB deadlines have passed",
+  "dek": "HDSB sought members for its Special Education Advisory Committee by October 30, 2026, and for its mental-health committee by November 15. HCDSB invited applications for the SEAC formed after the October 26 election.",
+  "summary": "HDSB advisory committee application deadlines of October 30 and November 15, 2026 have passed.",
   "tldr": [
-    "HDSB is recruiting up to three community representatives and local organizations for its Special Education Advisory Committee; expressions of interest are due October 30, 2026.",
-    "Its Mental Health Strategy Advisory Committee wants two elementary and two secondary parents plus two Grade 7–8 and two Grade 9–12 students, by November 15, 2026.",
-    "HCDSB is inviting local associations and Catholic school supporters to apply for the SEAC appointed after the October 26 election; members sit for the four-year board term."
+    "HDSB sought up to three community representatives and local organizations for its Special Education Advisory Committee; expressions of interest were due October 30, 2026.",
+    "Its Mental Health Strategy Advisory Committee sought two elementary and two secondary parents plus two Grade 7-8 and two Grade 9-12 students, by November 15, 2026.",
+    "HCDSB invited local associations and Catholic school supporters to apply for the SEAC appointed after the October 26 election; members sit for the four-year board term."
   ],
   "whyItMatters": "These committees are the formal route for Oakville families to shape special-education, mental-health and equity decisions at both boards, and seats come open only every few years.",
   "publishedAt": "2026-10-20",
@@ -137,12 +137,17 @@
     "oakville-kindergarten-2027-registration-open-houses",
     "oakville-how-to-vote-2026-election"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "newsDate": "2026-10-20",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "Added that the HDSB application deadlines have passed and that no new intake date is posted, per the board's pages read December 8.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Both HDSB deadlines have passed. Headline, dek, summary and key points now use the past tense.",
       "kind": "status"
     }
   ]
