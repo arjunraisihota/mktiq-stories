@@ -1,0 +1,154 @@
+{
+  "slug": "burlington-council-agenda-dec-15-2026",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated agenda digest from the official agenda, passed by automated checks; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "What's on Burlington council's agenda for Dec. 15",
+  "dek": "Burlington council meets Tuesday, Dec. 15, at 9:30 a.m. The agenda lists 18 items of business, including 61-2026: A by-law to levy 2027 interim taxes and establish penalty and interest rates.",
+  "summary": "18 items on the Dec. 15 agenda, among them 61-2026: A by-law to levy 2027 interim taxes and establish penalty and interest rates.",
+  "whatsNext": "Burlington council meets Tuesday, Dec. 15 at 9:30 a.m..",
+  "publishedAt": "2026-12-11",
+  "eventDate": "2026-12-15",
+  "dateKind": "public-meeting",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "time": "09:30",
+      "label": "Burlington council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Burlington has published the agenda for the Dec. 15 meeting. The business it gives a subject for is below, in the agenda's own words and grouped by kind."
+    },
+    {
+      "kind": "p",
+      "text": "The meeting starts at 9:30 a.m., according to the City of Burlington meeting calendar. The calendar gives the location as Council Chambers, City Hall, second floor."
+    },
+    {
+      "kind": "section",
+      "heading": "Budget, taxes and fees",
+      "id": "budget-taxes-and-fees"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "59-2026: A by-law to authorize a request for the issuing of debentures by the Regional Municipality of Halton for a Confidential Land Acquisition."
+        },
+        {
+          "label": "Item",
+          "value": "60-2026: A by–law to authorize the temporary borrowings of monies from the Royal Bank of Canada and Scotiabank."
+        },
+        {
+          "label": "Item",
+          "value": "61-2026: A by-law to levy 2027 interim taxes and establish penalty and interest rates."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Planning and development",
+      "id": "planning-and-development"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "Christian Heritage Month: December 2026."
+        },
+        {
+          "label": "Report DGM-29-26",
+          "value": "Staff supplemental memo regarding Post-Bill 23 heritage strategy and Register removals."
+        },
+        {
+          "label": "Item",
+          "value": "64-2026: A by-law to amend By-law 24-2018, being a by-law to adopt Grow Bold: Burlington Official Plan."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other reports and business",
+      "id": "other-reports-and-business"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "Staff Recognition."
+        },
+        {
+          "label": "Item",
+          "value": "Special Olympics Burlington."
+        },
+        {
+          "label": "Item (2)",
+          "value": "Council Workshop Committee meeting of November 17, 2026. The agenda lists 1 more of the same kind."
+        },
+        {
+          "label": "Item",
+          "value": "Council Workshop Committee meeting of December 7, 2026."
+        },
+        {
+          "label": "Item",
+          "value": "Committee of the Whole meeting of December 8, 2026."
+        },
+        {
+          "label": "Report LLS-43-26",
+          "value": "Appointments to Pipeline to Permit Committee."
+        },
+        {
+          "label": "Item",
+          "value": "Council Information November 27, 2026."
+        },
+        {
+          "label": "Report LLS-39-26",
+          "value": "Staff supplemental memo regarding 2027 council and committee meeting calendar."
+        },
+        {
+          "label": "Report CSS-22-26",
+          "value": "Staff supplemental memo regarding Freeman Station update and recommended path forward."
+        },
+        {
+          "label": "Item",
+          "value": "62-2026: A by-law to appoint Hearing Officers and establish their remuneration for the purposes of By-law 40-2016, the Parking Administrative Monetary Penalties By-law, and to repeal By-law 20-2023, the Screening and Hearing Officer By-law."
+        },
+        {
+          "label": "Item",
+          "value": "63-2026: A by-law to amend By-law 40-2016, the Parking Administrative Monetary Penalties By-law by replacing the definitions of “Hearing Officer” and “Screening Officer”."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Before the meeting",
+      "id": "before-the-meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Nothing on this agenda has been decided yet. The staff reports and attachments are on the agenda page, linked under Sources. BurlingtonIQ lists only the agenda's own titles and leaves out procedure, such as the adoption of minutes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Regular Meeting of Council agenda, December 15, 2026",
+      "url": "https://burlingtonpublishing.escribemeetings.com/Meeting.aspx?Id=5126b0dc-4de4-4866-a028-728c5c79d576&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}
