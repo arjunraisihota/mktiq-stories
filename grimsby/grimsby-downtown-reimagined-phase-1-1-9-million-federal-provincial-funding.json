@@ -14,7 +14,7 @@
   "topic": "development",
   "townWide": true,
   "seoTitle": "Downtown Reimagined Phase 1: $1.9M watermain project",
-  "seoDescription": "Grimsby's Downtown Reimagined Phase 1 replaces aging watermains with $1.9M in federal and provincial funding. Phase 2 session is Dec. 10.",
+  "seoDescription": "Grimsby's Downtown Reimagined Phase 1 replaces aging watermains with $1.9M in federal and provincial funding. A Phase 2 session was set for Dec. 10.",
   "keyDates": [],
   "body": [
     {
@@ -83,5 +83,13 @@
   },
   "author": "GrimsbyIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The Phase 2 information session date, Dec. 10, has passed; updated the wording.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

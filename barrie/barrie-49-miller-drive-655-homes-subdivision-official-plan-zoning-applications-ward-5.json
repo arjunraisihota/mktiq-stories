@@ -45,7 +45,7 @@
       "rows": [
         {
           "label": "Total homes",
-          "value": "655"
+          "value": "655 as reported; the unit types below add to 665"
         },
         {
           "label": "Street townhouses",
@@ -99,5 +99,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-09-22"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The unit types listed in this story (270, 145 and 250) add to 665, not the 655 total it gives. We could not re-read the City's page to settle which figure is right.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

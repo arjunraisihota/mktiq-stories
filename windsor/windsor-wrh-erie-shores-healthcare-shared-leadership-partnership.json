@@ -1,6 +1,6 @@
 {
-  "headline": "Windsor Regional Hospital and Erie Shores HealthCare to share CEO and CFO from Sept. 1",
-  "homeHeadline": "WRH and Erie Shores HealthCare to share CEO and CFO",
+  "headline": "Windsor Regional and Erie Shores announced shared CEO and CFO from Sept. 1",
+  "homeHeadline": "WRH and Erie Shores announced shared CEO and CFO",
   "dek": "The two hospitals said in July the administrative partnership would save roughly $2 million a year, with separate boards and no change to clinical services.",
   "summary": "Windsor Regional Hospital and Erie Shores HealthCare said in July they would share executive leadership from Sept. 1, with projected savings of about $2 million a year.",
   "tldr": [
@@ -12,8 +12,8 @@
   "eventDate": "2026-07-21",
   "topic": "town-hall",
   "townWide": true,
-  "seoTitle": "WRH, Erie Shores HealthCare share CEO, CFO",
-  "seoDescription": "Windsor Regional Hospital and Erie Shores HealthCare share a CEO and CFO from Sept. 1 under a partnership expected to save about $2 million a year.",
+  "seoTitle": "WRH, Erie Shores HealthCare announced shared CEO, CFO",
+  "seoDescription": "Windsor Regional Hospital and Erie Shores HealthCare announced in July a shared CEO and CFO from Sept. 1, with savings of about $2 million a year expected.",
   "body": [
     {
       "kind": "section",
@@ -63,5 +63,13 @@
   },
   "author": "WindsorIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Reworded the headline, which still described the Sept. 1 start of the shared CEO and CFO roles as upcoming.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

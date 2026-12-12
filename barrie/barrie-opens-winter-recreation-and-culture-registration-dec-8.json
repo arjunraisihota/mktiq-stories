@@ -5,21 +5,21 @@
     "by": "BarrieIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Barrie opens winter recreation and culture registration Dec. 8",
-  "dek": "The City of Barrie says registration for winter recreation and culture programming opens Tuesday, Dec. 8.",
-  "summary": "The City of Barrie says registration for winter recreation and culture programming opens Tuesday, Dec. 8.",
+  "headline": "Barrie winter recreation and culture registration was set to open Dec. 8",
+  "dek": "The City of Barrie said registration for winter recreation and culture programming would open Tuesday, Dec. 8.",
+  "summary": "The City of Barrie said registration for winter recreation and culture programming would open Tuesday, Dec. 8.",
   "tldr": [
-    "Residents can register for City of Barrie winter recreation and culture programming starting Tuesday, December 8."
+    "Registration for City of Barrie winter recreation and culture programming was set to open Tuesday, Dec. 8."
   ],
-  "whyItMatters": "Spots can fill after Dec. 8, so families who want winter recreation and culture programming should be ready.",
+  "whyItMatters": "The registration opening date has passed, so families should check with the City for remaining spots.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-04",
   "author": "BarrieIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Barrie opens winter recreation and culture registration Dec.",
-  "seoDescription": "The City of Barrie says registration for winter recreation and culture programming opens Tuesday, Dec. 8.",
+  "seoTitle": "Barrie winter recreation registration was set for Dec. 8",
+  "seoDescription": "The City of Barrie said registration for winter recreation and culture programming would open Tuesday, Dec. 8.",
   "keyDates": [
     {
       "date": "2026-12-08",
@@ -52,5 +52,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-04"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The Dec. 8 registration date has passed; reworded the lines that described it as upcoming.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

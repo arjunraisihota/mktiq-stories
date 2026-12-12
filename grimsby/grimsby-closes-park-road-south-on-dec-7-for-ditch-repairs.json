@@ -5,25 +5,33 @@
     "by": "GrimsbyIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Grimsby closes Park Road South on Dec. 7 for ditch repairs",
-  "dek": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue closes Monday, Dec. 7.",
-  "summary": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue closes Monday, Dec. 7.",
+  "headline": "Grimsby closes part of Park Road South for ditch repairs Dec. 7 to 18",
+  "dek": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue is closed for ditch repairs from Monday, Dec. 7, to Friday, Dec. 18, with one-way northbound access kept for local traffic.",
+  "summary": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue is closed for ditch repairs from Monday, Dec. 7, to Friday, Dec. 18, with one-way northbound access kept for local traffic.",
   "tldr": [
-    "Park Road South closed Dec. 7."
+    "Park Road South between Ridge Road East and Bell Avenue is scheduled to be closed from Dec. 7 to Dec. 18.",
+    "One-way northbound access is to be kept for local traffic.",
+    "Detours are in place; the Town suggests Mountain Road."
   ],
-  "whyItMatters": "Anyone who uses Park Road South needs another way around on Monday, Dec. 7.",
+  "whyItMatters": "Drivers who use this stretch of Park Road South need another route until the work is done.",
   "publishedAt": "2026-12-07",
   "author": "GrimsbyIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Grimsby closes Park Road South on Dec. 7 for ditch repairs",
-  "seoDescription": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue closes Monday, Dec. 7.",
+  "seoTitle": "Park Road South closure in Grimsby, Dec. 7 to 18",
+  "seoDescription": "The Town of Grimsby says Park Road South between Ridge Road East and Bell Avenue is closed for ditch repairs from Monday, Dec. 7, to Friday, Dec. 18.",
   "keyDates": [
     {
       "date": "2026-12-07",
       "precision": "day",
       "label": "Park Road South closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Scheduled end of closure",
       "kind": "milestone"
     }
   ],
@@ -35,7 +43,7 @@
     },
     {
       "kind": "p",
-      "text": "The closure is for ditch repairs."
+      "text": "The closure is for ditch repairs, road condition improvements and drainage concerns. The Town says detours are in place, suggests Mountain Road as an alternate and says the road may stay closed overnight as required."
     },
     {
       "kind": "facts",
@@ -46,8 +54,8 @@
           "value": "Park Road South between Ridge Road East and Bell Avenue"
         },
         {
-          "label": "Starts",
-          "value": "Monday, Dec. 7"
+          "label": "When",
+          "value": "Monday, Dec. 7 to Friday, Dec. 18"
         },
         {
           "label": "Reason",
@@ -63,5 +71,14 @@
       "url": "https://www.grimsby.ca/news/post/road-closure-park-road-south-for-ditch-repairs/",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The closure is not limited to Dec. 7: the Town's notice schedules it from Dec. 7 to Dec. 18.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "newsDate": "2026-12-03"
 }

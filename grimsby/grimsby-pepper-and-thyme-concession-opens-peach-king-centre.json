@@ -22,7 +22,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town said Pepper & Thyme has opened a concession at the Major Refrigeration Peach King Centre, the Town of Grimsby said on Sept. 9. The business began with a soft launch that evening to provide concessions for the centre's events and games."
+      "text": "Pepper & Thyme has opened a concession at the Major Refrigeration Peach King Centre, the Town of Grimsby said on Sept. 9. The business began with a soft launch that evening to provide concessions for the centre's events and games."
     },
     {
       "kind": "section",
@@ -55,5 +55,13 @@
   },
   "author": "GrimsbyIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Fixed a sentence that attributed the announcement to the Town twice.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

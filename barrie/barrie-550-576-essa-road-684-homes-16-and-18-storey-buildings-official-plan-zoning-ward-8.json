@@ -11,7 +11,7 @@
   "summary": "Saverino Developments seeks Official Plan and zoning changes at 550 to 576 Essa Road in Barrie for 684 new homes in 16- and 18-storey towers and townhouses.",
   "tldr": [
     "The plan adds a 16-storey building with 294 homes, an 18-storey building with 306 homes and 84 townhouses.",
-    "An existing 104-unit mid-rise at 558 Essa Road would be kept; a separate site plan change adds 16 homes to it.",
+    "The mid-rise at 558 Essa Road would be kept; a separate site plan change would add 16 homes to it, taking it from 88 to 104.",
     "A public meeting was held June 3, 2026; council dates are listed as to be scheduled."
   ],
   "whyItMatters": "The application asks to redesignate the land from Neighbourhood Area to High Density, which is a change to the City's land-use plan, and has not been decided.",
@@ -65,7 +65,7 @@
         },
         {
           "label": "Existing mid-rise kept",
-          "value": "104 homes at 558 Essa Road"
+          "value": "558 Essa Road, 104 homes after adding 16"
         },
         {
           "label": "Application received",
@@ -99,5 +99,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-08-13"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Clarified that the mid-rise at 558 Essa Road would grow from 88 to 104 homes; it is not 104 homes before the 16 are added.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

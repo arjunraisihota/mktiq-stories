@@ -17,7 +17,7 @@
     "More than 80 per cent of ballots were cast online; turnout was about 27.98 per cent.",
     "The new Council term runs Nov. 15, 2026 to Nov. 14, 2030."
   ],
-  "whyItMatters": "The new term of Council began Nov. 15, and the City said regular meetings resume Dec. 2.",
+  "whyItMatters": "The new term of Council began Nov. 15, and the City said regular meetings were to resume Dec. 2.",
   "eventDate": "2026-10-28",
   "topic": "town-hall",
   "townWide": true,
@@ -109,5 +109,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-18"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The Dec. 2 restart date for regular Council meetings has passed; updated the wording.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

@@ -22,8 +22,8 @@
   "eventDate": "2026-11-27",
   "topic": "development",
   "townWide": true,
-  "seoTitle": "Richmond Hill reviews 287-unit apartment plan at Yonge Street and",
-  "seoDescription": "Applications for 13232-13234 Yonge St. and 14-16 Elm Grove Ave. propose a 10-storey apartment building with retail and 64 stacked townhouses. A public meeting n",
+  "seoTitle": "Richmond Hill: 287-unit plan at Yonge and Elm Grove",
+  "seoDescription": "Applications for 13232-13234 Yonge St. and 14-16 Elm Grove Ave. propose a 10-storey apartment building with retail and 64 stacked townhouses.",
   "status": "proposed",
   "body": [
     {
@@ -68,12 +68,12 @@
     },
     {
       "kind": "section",
-      "heading": "About the public meeting notice",
+      "heading": "Public meeting",
       "id": "about-the-public-meeting-notice"
     },
     {
       "kind": "p",
-      "text": "On Nov. 27 the City posted a notice of a Council public meeting on these applications. The meeting date printed on the notice is earlier than the posting date, and the City has not published an outcome, so this story does not give a meeting date."
+      "text": "The City's notice, dated Aug. 20, scheduled a Council public meeting on these applications for Tuesday, Sept. 15, at 6 p.m. The page carrying it shows a Nov. 27 posting date. The notice and the July announcement give no decision."
     },
     {
       "kind": "p",
@@ -95,5 +95,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-07-09"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Added the Sept. 15 Council public meeting date printed on the City's notice, which the story had left out.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
