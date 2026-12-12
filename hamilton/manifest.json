@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T14:34:45.969Z",
+ "version": "2026-12-12T14:56:54.797Z",
  "stories": [
   {
    "slug": "city-of-hamilton-economic-development-survey-open-until-friday",
@@ -150,6 +150,11 @@
    "slug": "hamilton-health-sciences-cardia-ai-tool-routine-care-hamilton-general-cardiac-testing",
    "v": "6b90a37c4a",
    "d": "2026-11-12"
+  },
+  {
+   "slug": "hamilton-health-sciences-central-intake-ct-mri-appointments",
+   "v": "d686aac7aa",
+   "d": "2026-12-07"
   },
   {
    "slug": "hamilton-health-sciences-oh-west-ct-mri-central-intake-office-juravinski-27-hospitals",

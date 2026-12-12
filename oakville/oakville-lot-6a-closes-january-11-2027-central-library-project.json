@@ -1,0 +1,49 @@
+{
+  "slug": "oakville-lot-6a-closes-january-11-2027-central-library-project",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Downtown Oakville parking Lot 6A closes Jan. 11 for new library work",
+  "dek": "The municipal lot beside 193 Church Street closes for the new Central Library project, with a second lot expected to follow in mid-2027.",
+  "summary": "Municipal parking Lot 6A at Randall and George streets will close starting Jan. 11, 2027, to support construction of the new Central Library branch, the Town of Oakville says.",
+  "publishedAt": "2026-12-12",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Oakville will close municipal parking Lot 6A, next to the former post office building at 193 Church Street, to all vehicles starting Monday, Jan. 11, 2027. The lot is reached from 200 Randall Street."
+    },
+    {
+      "kind": "p",
+      "text": "The former post office is the future home of the new Central Library branch. Construction fencing will be installed around the site."
+    },
+    {
+      "kind": "p",
+      "text": "A second lot, Lot 6 at 186 Randall Street, is also expected to be needed for the project. The Town gives a tentative closure date of July 5, 2027, and says it will confirm details in advance."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Parking lot closure for new Central Library project",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-public-notices-archive/parking-lot-closure-for-new-central-library-project/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-10"
+    }
+  ],
+  "newsDate": "2026-12-10",
+  "keyDates": [
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Parking Lot 6A closes",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Oakville parking Lot 6A closes Jan. 11"
+}

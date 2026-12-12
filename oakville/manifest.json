@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T14:34:45.976Z",
+ "version": "2026-12-12T14:56:54.818Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -197,6 +197,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "oakville-lot-6a-closes-january-11-2027-central-library-project",
+   "v": "5cab1c19a4",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "oakville-marine-drive-traffic-calming-resurfacing-bronte-road-third-line-spring-2027",
    "v": "459d11edc1",
    "d": "2026-06-03"
@@ -215,6 +220,11 @@
    "slug": "oakville-october-2026-road-closures",
    "v": "0bb27db76d",
    "d": "2026-10-10"
+  },
+  {
+   "slug": "oakville-qep-pool-closed-december-21-to-24-2026",
+   "v": "ff54e3245c",
+   "d": "2026-12-11"
   },
   {
    "slug": "oakville-remembrance-day-2026-ceremonies",

@@ -1,0 +1,44 @@
+{
+  "slug": "oakville-qep-pool-closed-december-21-to-24-2026",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Queen Elizabeth Park pool to close Dec. 21 to 24",
+  "dek": "The Town of Oakville says the closure is for the installation of aquatic blocks on the pool deck.",
+  "summary": "The pool at Queen Elizabeth Park Community and Cultural Centre will close at 2 p.m. on Dec. 21 and remain closed through Dec. 24, the Town of Oakville says.",
+  "publishedAt": "2026-12-12",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The pool at Queen Elizabeth Park Community and Cultural Centre will close at 2 p.m. on Monday, Dec. 21, and will stay closed on Dec. 22, 23 and 24."
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says the closure is needed to install aquatic blocks on the pool deck. It refers swimmers to its Swimming web page for times at other pools."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "QEP pool temporarily closed December 21 to 24, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/qep-pool-temporarily-closed-december-21-to-24-2026/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Queen Elizabeth Park pool closes at 2 p.m.",
+      "kind": "milestone"
+    }
+  ]
+}

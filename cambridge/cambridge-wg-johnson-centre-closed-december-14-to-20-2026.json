@@ -1,0 +1,51 @@
+{
+  "slug": "cambridge-wg-johnson-centre-closed-december-14-to-20-2026",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "W.G. Johnson Centre closed Dec. 14 to 20 for sewer line repairs",
+  "dek": "The City of Cambridge expects to reopen the facility on Monday, Dec. 21.",
+  "summary": "The W.G. Johnson Centre will be closed from Dec. 14 to 20 for required maintenance and sewer line repairs, the City of Cambridge says.",
+  "publishedAt": "2026-12-12",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Cambridge will close the W.G. Johnson Centre from Dec. 14 to 20 because of required maintenance and sewer line repairs."
+    },
+    {
+      "kind": "p",
+      "text": "All programs, services and the front desk will be unavailable. The City expects to welcome people back on Monday, Dec. 21."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Facility Closure",
+      "url": "https://www.cambridge.ca/news/posts/facility-closure/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-04"
+    }
+  ],
+  "newsDate": "2026-12-04",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "W.G. Johnson Centre closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Expected reopening",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "W.G. Johnson Centre closed Dec. 14 to 20"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "oshawa-harmony-trail-closed-king-street-east-to-bond-street-east",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Part of Oshawa's Harmony Trail closed until further notice",
+  "dek": "The closed section runs between King Street East and Bond Street East.",
+  "summary": "The City of Oshawa says Harmony Trail is closed between King Street East and Bond Street East until further notice.",
+  "publishedAt": "2026-12-12",
+  "author": "OshawaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Oshawa says the section of Harmony Trail between King Street East and Bond Street East is closed until further notice."
+    },
+    {
+      "kind": "p",
+      "text": "The notice does not give a reason or a reopening date. Questions can be sent to Service Oshawa at service@oshawa.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Portion of Harmony Trail closed",
+      "url": "https://www.oshawa.ca/news/posts/portion-of-harmony-trail-closed-2/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
+    }
+  ],
+  "newsDate": "2026-12-07"
+}

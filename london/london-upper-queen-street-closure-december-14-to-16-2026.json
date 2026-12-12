@@ -1,0 +1,55 @@
+{
+  "slug": "london-upper-queen-street-closure-december-14-to-16-2026",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Upper Queen Street to close near Commissioners Road Dec. 14 to 16",
+  "dek": "Crews will make an emergency private drain connection repair between Commissioners Road East and Chiddington Avenue.",
+  "summary": "Upper Queen Street will be closed between Commissioners Road East and Chiddington Avenue from Dec. 14 to 16 for an emergency repair, the City of London says.",
+  "publishedAt": "2026-12-12",
+  "author": "LondonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London will close Upper Queen Street between Commissioners Road East and Chiddington Avenue from Monday, Dec. 14, to Wednesday, Dec. 16, while crews complete an emergency private drain connection repair."
+    },
+    {
+      "kind": "p",
+      "text": "The bike lane in both directions and the east sidewalk will also be closed. The west sidewalk will stay open to pedestrians."
+    },
+    {
+      "kind": "p",
+      "text": "The City suggests allowing extra travel time and checking the London Transit Commission website for bus schedules and detours."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Temporary closure on Upper Queen Street between Commissioners Road East and Chiddington Avenue",
+      "url": "https://london.ca/newsroom/public-service-announcement/temporary-closure-upper-queen-street-between-commissioners",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Last scheduled day of closure",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Upper Queen Street closure Dec. 14 to 16"
+}

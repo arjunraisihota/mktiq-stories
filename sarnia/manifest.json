@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T14:34:45.989Z",
+ "version": "2026-12-12T14:56:54.832Z",
  "stories": [
   {
    "slug": "sarnia-adopt-a-driveway-volunteers-wanted-snow-clearing-seniors-residents-with-disabilities",
@@ -17,6 +17,11 @@
    "d": "2026-06-12"
   },
   {
+   "slug": "sarnia-brights-grove-library-campaign-passes-1-million",
+   "v": "2e8ee0cd72",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "sarnia-ceeh-petrolia-emergency-department-redevelopment-construction",
    "v": "1cac2cbea2",
    "d": "2026-10-21"
@@ -25,6 +30,16 @@
    "slug": "sarnia-celebration-of-lights-bus-tours-dec-18-19",
    "v": "9c7b3e324b",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "sarnia-cpxp-green-hydrogen-project-2-3-million-funding",
+   "v": "73c3b0df32",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "sarnia-gladwish-drive-extension-mcgregor-sideroad-paved",
+   "v": "346ad9b7b8",
+   "d": "2026-12-09"
   },
   {
    "slug": "sarnia-lambton-college-joyce-family-foundation-endowment",

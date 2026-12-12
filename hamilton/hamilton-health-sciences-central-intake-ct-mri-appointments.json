@@ -1,0 +1,41 @@
+{
+  "slug": "hamilton-health-sciences-central-intake-ct-mri-appointments",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "CT and MRI referrals now go through a Hamilton Health Sciences central office",
+  "dek": "The intake program covers a network of 27 hospitals and 40 sites and went live Nov. 2.",
+  "summary": "Hamilton Health Sciences says a centralized intake program it leads now routes CT and MRI referrals to available appointments across 27 hospitals in Ontario Health West.",
+  "publishedAt": "2026-12-12",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Hamilton Health Sciences (HHS) says a centralized intake program for diagnostic imaging, led by HHS at the Juravinski Hospital, went live on Nov. 2."
+    },
+    {
+      "kind": "p",
+      "text": "Providers send CT and MRI referrals to a single office, which routes them to a hospital based on patient needs, wait times and available capacity. The office considers participating hospitals within a 45-to-80-kilometre range of a patient's home."
+    },
+    {
+      "kind": "p",
+      "text": "The network includes 27 hospitals and 40 sites in an area that reaches from Windsor to Niagara and up to Grey-Bruce and Owen Sound, according to HHS."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Health Sciences",
+      "title": "More equitable imaging appointments for patients across the region",
+      "url": "https://www.hamiltonhealthsciences.ca/share/news-ohwest-centralintake-7dec26/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
+    }
+  ],
+  "newsDate": "2026-12-07",
+  "seoTitle": "Central intake now routes CT and MRI referrals"
+}
