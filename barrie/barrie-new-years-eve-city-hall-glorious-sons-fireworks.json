@@ -1,0 +1,72 @@
+{
+  "slug": "barrie-new-years-eve-city-hall-glorious-sons-fireworks",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "The Glorious Sons to play Barrie's New Year's Eve party",
+  "dek": "Free programming runs 5 to 9 p.m. outside City Hall, with two fireworks shows.",
+  "summary": "Barrie's free New Year's Eve celebration on Dec. 31 will run from 5 to 9 p.m. outside City Hall at 70 Collier Street, with The Glorious Sons on stage at 8 p.m. and fireworks at 7 and 9 p.m., the City says.",
+  "tldr": [
+    "The event is free, Dec. 31, 5 to 9 p.m., at 70 Collier Street.",
+    "A low-impact fireworks show is set for 7 p.m. and a finale for 9 p.m.",
+    "The Glorious Sons take the stage at 8 p.m."
+  ],
+  "whyItMatters": "Residents planning New Year's Eve downtown have the timing for the music and both fireworks shows.",
+  "publishedAt": "2026-12-12",
+  "newsDate": "2026-12-04",
+  "author": "BarrieIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie New Year's Eve 2026: The Glorious Sons, fireworks",
+  "seoDescription": "Barrie's free New Year's Eve event runs 5 to 9 p.m. at City Hall with The Glorious Sons and two fireworks shows.",
+  "eventDate": "2026-12-31",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve celebration, 5 to 9 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Barrie says family programming begins at 5 p.m. outside City Hall in downtown Barrie."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "5 p.m.: family programming starts",
+        "7 p.m.: low-impact fireworks",
+        "8 p.m.: The Glorious Sons",
+        "9 p.m.: fireworks finale"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "More information is at barrie.ca/NYE."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Barrie at https://www.barrie.ca/government/news-notices/media-releases/glorious-sons-headline-barries-nye-celebration."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "The Glorious Sons to headline Barrie’s NYE Celebration",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/glorious-sons-headline-barries-nye-celebration",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "hpedsb-winter-break-dec-21-jan-1-board-closure-dec-24-2026",
+  "review": {
+    "status": "approved",
+    "by": "BellevilleIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "HPEDSB winter break runs Dec. 21 to Jan. 1",
+  "dek": "Board offices and facilities close from Dec. 24; students return Jan. 4.",
+  "summary": "Hastings Prince Edward District School Board says winter break runs from Monday, Dec. 21, to Friday, Jan. 1, with all board offices and facilities closed from Dec. 24, and classes resuming Monday, Jan. 4.",
+  "tldr": [
+    "Winter break is Dec. 21 to Jan. 1.",
+    "All board offices and facilities close Dec. 24 to Jan. 1.",
+    "Students and staff return Monday, Jan. 4."
+  ],
+  "whyItMatters": "Belleville families with children in public schools can plan child care and any board business around these dates.",
+  "publishedAt": "2026-12-12",
+  "newsDate": "2026-12-09",
+  "author": "BellevilleIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HPEDSB winter break 2026: Dec. 21 to Jan. 1",
+  "seoDescription": "HPEDSB winter break is Dec. 21 to Jan. 1; board offices close from Dec. 24 and schools reopen Jan. 4, 2027.",
+  "eventDate": "2026-12-21",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Winter break starts",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Board offices and facilities close",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Classes resume",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The dates are set out in a Dec. 9 letter to families from the board's Chief Executive Officer."
+    },
+    {
+      "kind": "p",
+      "text": "The letter also presents the 2026 CEO Annual Report, which covers the 2025-2026 school year, the first year of the board's 2025-2030 Multi-Year Strategic Plan."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Hastings Prince Edward District School Board at https://www.hpedsb.on.ca/cms/One.aspx?portalId=8476458&pageId=23150038."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hastings Prince Edward District School Board",
+      "title": "Letter to families from Chief Executive Officer Katherine MacIver, December 2026",
+      "url": "https://www.hpedsb.on.ca/cms/One.aspx?portalId=8476458&pageId=23150038",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ]
+}

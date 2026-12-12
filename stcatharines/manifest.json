@@ -1,6 +1,11 @@
 {
- "version": "2026-12-09T05:32:57.456Z",
+ "version": "2026-12-12T15:07:20.262Z",
  "stories": [
+  {
+   "slug": "city-of-st-catharines-hamilton-niagara-top-employer-2027",
+   "v": "6626072cb7",
+   "d": "2026-12-08"
+  },
   {
    "slug": "st-catharines-109-st-paul-crescent-rodman-hall-annex-10-unit-development",
    "v": "846b874dc0",
@@ -85,6 +90,11 @@
    "slug": "st-catharines-province-will-not-activate-drao-flood-assistance",
    "v": "a5aff3558f",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "st-catharines-public-library-holiday-hours-2026",
+   "v": "ff44a78ca0",
+   "d": "2026-11-23"
   },
   {
    "slug": "st-catharines-qew-widening-ends-at-highway-406",

@@ -1,0 +1,91 @@
+{
+  "slug": "grimsby-park-road-south-more-closures-until-dec-18-woolverton-reopened",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "More Park Road South restrictions in Grimsby to Dec. 18",
+  "dek": "Two stretches have new local-access limits, and Woolverton Road has reopened.",
+  "summary": "Grimsby says additional restrictions are in place on Park Road South, with construction between Bell Avenue and Ridge Road East continuing until Dec. 18 and repairs between Elm Tree Road East and Sobye Road expected to finish by Dec. 16.",
+  "tldr": [
+    "Bell Avenue to Ridge Road East: local access only weekdays 7 a.m. to 5 p.m., to Dec. 18.",
+    "Elm Tree Road East to Sobye Road: local residents and businesses only; repairs expected done by Dec. 16.",
+    "Woolverton Road has reopened."
+  ],
+  "whyItMatters": "Drivers who use Park Road South should plan another route next week.",
+  "publishedAt": "2026-12-12",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Grimsby Park Road South closures until Dec. 18",
+  "seoDescription": "Park Road South in Grimsby has added restrictions until Dec. 18; use Church Road or Mountain Road as alternates.",
+  "eventDate": "2026-12-18",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Elm Tree Road East to Sobye Road repairs expected complete",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Bell Avenue to Ridge Road East work continues until this date",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town posted the update on Dec. 11."
+    },
+    {
+      "kind": "section",
+      "heading": "Bell Avenue to Ridge Road East",
+      "id": "bell-avenue-to-ridge-road-east"
+    },
+    {
+      "kind": "p",
+      "text": "Access is restricted to local residents Monday to Friday from 7 a.m. to 5 p.m. Outside those hours one-way northbound travel will be permitted where possible, and overnight full closures may be required."
+    },
+    {
+      "kind": "section",
+      "heading": "Elm Tree Road East to Sobye Road",
+      "id": "elm-tree-road-east-to-sobye-road"
+    },
+    {
+      "kind": "p",
+      "text": "Road base repairs and a maintenance hole rebuild have a full closure immediately south of the driveway at 374 Park Road South. The Town suggests Church Road as an alternate."
+    },
+    {
+      "kind": "section",
+      "heading": "Ditch repairs",
+      "id": "ditch-repairs"
+    },
+    {
+      "kind": "p",
+      "text": "The previously announced closure for ditch repairs stays in effect until Dec. 18, with Mountain Road as the suggested alternate. The Town says Woolverton Road has reopened."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Town of Grimsby at https://www.grimsby.ca/news/post/construction-and-road-closure-update-park-road-south/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Construction and Road Closure Update – Park Road South",
+      "url": "https://www.grimsby.ca/news/post/construction-and-road-closure-update-park-road-south/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ]
+}

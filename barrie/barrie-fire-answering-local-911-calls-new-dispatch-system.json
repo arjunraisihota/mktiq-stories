@@ -1,0 +1,62 @@
+{
+  "slug": "barrie-fire-answering-local-911-calls-new-dispatch-system",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Barrie Fire now answers the city's 911 calls first",
+  "dek": "The City says residents should keep dialling 911 as usual; a new dispatch platform also went in Dec. 1.",
+  "summary": "The City of Barrie says Barrie Fire and Emergency Service began answering 911 calls originating in the city on Dec. 1, a service previously provided by the Ontario Provincial Police, and there is no change to how people request help.",
+  "tldr": [
+    "Local 911 calls are now first answered at Barrie Fire's emergency communications centre.",
+    "Operators there determine what is needed and connect callers to the right service.",
+    "A new computer-aided dispatch system replaced technology in place for about 26 years."
+  ],
+  "whyItMatters": "Anyone in Barrie calling 911 now reaches a local centre first, using the same number.",
+  "publishedAt": "2026-12-12",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie Fire now answers local 911 calls first",
+  "seoDescription": "Since Dec. 1, Barrie Fire answers 911 calls from within the city. Residents should keep dialling 911 as usual, the City says.",
+  "dateKind": "announcement",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City announced the change on Dec. 11 along with upgrades to its emergency communications systems."
+    },
+    {
+      "kind": "p",
+      "text": "At the same time, the fire service introduced Motorola Solutions Canada's PremierOne computer-aided dispatch platform, which the City says gives staff better tools to manage incidents, identify fire resources and share information with responding firefighters."
+    },
+    {
+      "kind": "section",
+      "heading": "The communications centre",
+      "id": "the-communications-centre"
+    },
+    {
+      "kind": "p",
+      "text": "The centre operates around the clock and serves Barrie and 23 municipal fire services. The City says it answered more than 80,000 calls and dispatched more than 35,000 emergency incidents in 2025."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Barrie at https://www.barrie.ca/government/news-notices/media-releases/barrie-fire-marks-major-milestone-emergency-services-modernization."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Barrie Fire marks major milestone in emergency services modernization",
+      "url": "https://www.barrie.ca/government/news-notices/media-releases/barrie-fire-marks-major-milestone-emergency-services-modernization",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "belleville-glanmore-aglow-night-tour-dec-16-flicker-and-glow-exhibit",
+  "review": {
+    "status": "approved",
+    "by": "BellevilleIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Glanmore Aglow night tour returns in Belleville Dec. 16",
+  "dek": "The evening also opens a lamp and lantern exhibit that runs to March 31.",
+  "summary": "Glanmore National Historic Site's annual nighttime Christmas tour, Glanmore Aglow, returns on Wednesday, Dec. 16, launching the Flicker & Glow exhibit of more than 300 objects from the Dr. Paul Lamp Collection, the City of Belleville says.",
+  "tldr": [
+    "Glanmore Aglow is Wednesday evening, Dec. 16, at 257 Bridge St. E.",
+    "Entry is timed, with special event ticket pricing, and tickets are sold at Glanmore.ca.",
+    "Flicker & Glow runs Dec. 16 to March 31."
+  ],
+  "whyItMatters": "People wanting to see the decorated museum after dark need a ticket for a timed entry.",
+  "publishedAt": "2026-12-12",
+  "author": "BellevilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Glanmore Aglow returns Dec. 16 in Belleville",
+  "seoDescription": "Glanmore's nighttime Christmas tour returns Dec. 16 with timed tickets and opens a lamp and lantern exhibit running to March 31.",
+  "eventDate": "2026-12-16",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Glanmore Aglow and exhibit opening",
+      "kind": "event"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Flicker & Glow exhibit ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The tour kicks off the museum's Winter's Light series and features live music, the City says."
+    },
+    {
+      "kind": "p",
+      "text": "The exhibit, Flicker & Glow: Sixty Years of the Dr. Paul Lamp Collection, highlights more than 300 lamps and lanterns."
+    },
+    {
+      "kind": "section",
+      "heading": "Later in the series",
+      "id": "later-in-the-series"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A winter solstice themed escape room style experience, mid-January to March",
+        "Light and Lore Festival, Jan. 31 to Feb. 1",
+        "Heritage Week, Feb. 13 to 21",
+        "March Break activities, March 13 to 19"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Glanmore National Historic Site of Canada at https://www.glanmore.ca/news/posts/celebrate-winters-light-at-glanmore/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Glanmore National Historic Site of Canada",
+      "title": "Celebrate Winter’s Light at Glanmore",
+      "url": "https://www.glanmore.ca/news/posts/celebrate-winters-light-at-glanmore/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

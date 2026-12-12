@@ -1,0 +1,76 @@
+{
+  "slug": "aurora-town-square-holiday-performances-dec-17-to-21-2026",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Holiday shows at Aurora Town Square, Dec. 17 to 21",
+  "dek": "The listings include a stage play, jazz and Elvis tribute Christmas shows and a Celtic dance program.",
+  "summary": "Aurora Town Square's December listings include Anne of Green Gables on Dec. 17 and 18, Emilie-Claire Barlow's holiday show on Dec. 19, an Elvis tribute Christmas special on Dec. 20 and A Celtic Christmas on Dec. 21.",
+  "tldr": [
+    "Dec. 17 and 18: Anne of Green Gables, a non-musical play.",
+    "Dec. 19: Emilie-Claire Barlow Holiday Show.",
+    "Dec. 20: Elvis tribute Christmas special; Dec. 21: A Celtic Christmas."
+  ],
+  "whyItMatters": "Residents looking for a holiday outing have several ticketed dates at the town's performance hall.",
+  "publishedAt": "2026-12-12",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Town Square holiday shows, Dec. 17 to 21",
+  "seoDescription": "Aurora Town Square lists holiday performances Dec. 17 to 21, from Anne of Green Gables to A Celtic Christmas. Tickets required.",
+  "eventDate": "2026-12-17",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "Anne of Green Gables begins",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "A Celtic Christmas",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "All of these are listed for the Davide De Simone Performance Hall."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Dec. 17 and 18: Marquee Theatrical Productions presents Anne of Green Gables, based on L. M. Montgomery's novel.",
+        "Dec. 19: Aurora Cultural Centre presents the Emilie-Claire Barlow Holiday Show.",
+        "Dec. 20: The Music of Elvis Christmas Special with Blue Suede and a 12-piece band.",
+        "Dec. 21: Aroon Academy presents A Celtic Christmas, with Irish dancing, Celtic music and storytelling."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Ticket links are on the Aurora Town Square listings page."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Aurora Town Square at https://www.auroratownsquare.ca/events-tickets/whats-on/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Aurora Town Square",
+      "title": "What's On",
+      "url": "https://www.auroratownsquare.ca/events-tickets/whats-on/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

@@ -1,10 +1,15 @@
 {
- "version": "2026-12-12T01:39:01.977Z",
+ "version": "2026-12-12T15:07:20.247Z",
  "stories": [
   {
    "slug": "belleville-driver-charged-dangerous-operation-moira-street-west-elgin-street-dec-3",
    "v": "efea7efbec",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "belleville-glanmore-aglow-night-tour-dec-16-flicker-and-glow-exhibit",
+   "v": "cf91093fc4",
+   "d": "2026-12-12"
   },
   {
    "slug": "belleville-hpedsb-declares-queen-victoria-quinte-secondary-sir-winston-churchill-schools-surplus",
@@ -75,6 +80,11 @@
    "slug": "belleville-rural-transit-federal-2-8-million-two-hybrid-buses-three-minibuses",
    "v": "f8c29bc515",
    "d": "2026-10-16"
+  },
+  {
+   "slug": "hpedsb-winter-break-dec-21-jan-1-board-closure-dec-24-2026",
+   "v": "43a099b0c2",
+   "d": "2026-12-09"
   }
  ],
  "removed": []

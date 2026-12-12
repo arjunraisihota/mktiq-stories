@@ -1,0 +1,87 @@
+{
+  "slug": "st-catharines-public-library-holiday-hours-2026",
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "St. Catharines library sets holiday closures",
+  "dek": "Branches close early on Christmas Eve and New Year's Eve and stay closed Dec. 25, 26, 28 and Jan. 1.",
+  "summary": "St. Catharines Public Library will close at 2 p.m. on Dec. 24 and Dec. 31 and will be closed Dec. 25, 26, 28 and Jan. 1, the library says.",
+  "tldr": [
+    "Closing time is 2 p.m. on Dec. 24 and Dec. 31.",
+    "Closed Dec. 25, 26, 28 and Jan. 1, including the Port Dalhousie branch.",
+    "No Sunday hours Dec. 20 or 27 at the Dr. Huq branch and Port Plus service."
+  ],
+  "whyItMatters": "Anyone planning to pick up holds or use a branch over the holidays should check the closures first.",
+  "publishedAt": "2026-12-12",
+  "newsDate": "2026-11-23",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "St. Catharines library holiday hours 2026",
+  "seoDescription": "St. Catharines Public Library closes early Dec. 24 and 31 and is closed Dec. 25, 26, 28 and Jan. 1.",
+  "eventDate": "2026-12-24",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Close at 2 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "Closed in lieu of Boxing Day",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Close at 2 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Closed",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "list",
+      "items": [
+        "Thursday, Dec. 24: closed at 2 p.m.",
+        "Friday, Dec. 25 and Saturday, Dec. 26: closed",
+        "Monday, Dec. 28: closed",
+        "Thursday, Dec. 31: closed at 2 p.m.",
+        "Friday, Jan. 1: closed"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Sunday hours are paused on Dec. 20 and 27 at the Dr. Huq Family Library Branch and the Port Plus service. The library says digital materials remain available through services including Hoopla, cloudLibrary and Kanopy."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from St. Catharines Public Library at https://www.myscpl.ca/news/posts/heads-up-about-our-2026-holiday-hours/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "St. Catharines Public Library",
+      "title": "Heads up about our 2026 holiday hours",
+      "url": "https://www.myscpl.ca/news/posts/heads-up-about-our-2026-holiday-hours/",
+      "retrieved": "2026-12-12",
+      "published": "2026-11-23"
+    }
+  ]
+}
