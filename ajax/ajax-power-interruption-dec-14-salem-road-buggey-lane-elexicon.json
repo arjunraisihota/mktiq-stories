@@ -1,0 +1,84 @@
+{
+  "slug": "ajax-power-interruption-dec-14-salem-road-buggey-lane-elexicon",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Power off Dec. 14 on part of Salem Road and Buggey Lane in Ajax",
+  "dek": "Elexicon Energy has scheduled the interruption from 6:30 a.m. to 6:30 p.m. on Monday.",
+  "summary": "Elexicon Energy has scheduled a power interruption in part of Ajax on Monday, Dec. 14, from 6:30 a.m. to 6:30 p.m., affecting Salem Road north of Taunton to Buggey Lane and Buggey Lane from Salem Road to 5th Concession, the Town of Ajax says.",
+  "tldr": [
+    "The interruption runs Monday, Dec. 14, 6:30 a.m. to 6:30 p.m.",
+    "It covers Salem Road north of Taunton to Buggey Lane, and Buggey Lane from Salem Road to 5th Concession.",
+    "Elexicon Energy posts updates at elexiconenergy.com/outages."
+  ],
+  "whyItMatters": "Homes and businesses on these stretches can plan ahead for a day without power.",
+  "publishedAt": "2026-12-12",
+  "newsDate": "2026-12-09",
+  "author": "AjaxIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax power interruption Dec. 14: Salem Road, Buggey Lane",
+  "seoDescription": "Scheduled Elexicon power interruption Dec. 14, 6:30 a.m. to 6:30 p.m., on parts of Salem Road and Buggey Lane in Ajax, the Town says.",
+  "eventDate": "2026-12-14",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Power off 6:30 a.m. to 6:30 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Ajax is advising residents and businesses of a scheduled power interruption by Elexicon Energy on Monday, Dec. 14."
+    },
+    {
+      "kind": "section",
+      "heading": "Affected areas",
+      "id": "affected-areas"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Salem Road north of Taunton to Buggey Lane",
+        "Buggey Lane, from Salem Road to 5th Concession"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Before the outage",
+      "id": "before-the-outage"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says people who rely on medical devices supported by electricity, or who have computer equipment, an electric sump pump, an electric garage door opener or a monitored security system, should make arrangements ahead of time."
+    },
+    {
+      "kind": "p",
+      "text": "Elexicon Energy can be reached at 905-427-9870 or 1-888-420-0070, Monday to Friday from 8:30 a.m. to 4:30 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Town of Ajax at https://ajax.ca/news-notices/notice-of-scheduled-power-interruption-december-14-2026/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Notice of Scheduled Power Interruption – December 14, 2026",
+      "url": "https://ajax.ca/news-notices/notice-of-scheduled-power-interruption-december-14-2026/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ]
+}
