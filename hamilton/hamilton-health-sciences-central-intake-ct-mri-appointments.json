@@ -7,7 +7,7 @@
   },
   "headline": "CT and MRI referrals now go through a Hamilton Health Sciences central office",
   "dek": "The intake program covers a network of 27 hospitals and 40 sites and went live Nov. 2.",
-  "summary": "Hamilton Health Sciences says a centralized intake program it leads now routes CT and MRI referrals to available appointments across 27 hospitals in Ontario Health West.",
+  "summary": "Hamilton Health Sciences says a central intake office now takes CT and MRI referrals for 27 hospitals in Ontario Health West, with regional load balancing to begin in March 2027.",
   "publishedAt": "2026-12-12",
   "author": "HamiltonIQ Newsroom",
   "topic": "neighbourhoods",
@@ -20,7 +20,7 @@
     },
     {
       "kind": "p",
-      "text": "Providers send CT and MRI referrals to a single office, which routes them to a hospital based on patient needs, wait times and available capacity. The office considers participating hospitals within a 45-to-80-kilometre range of a patient's home."
+      "text": "Providers send CT and MRI referrals to a single office. According to an HHS Share story, in the initial phase each referral goes to the hospital site the referring physician names on the requisition. Regional load balancing begins in March 2027; it will weigh service availability, patient location, wait times and ability to travel, and look for the earliest appointment within about 45 to 80 kilometres of a patient's home."
     },
     {
       "kind": "p",
@@ -34,8 +34,22 @@
       "url": "https://www.hamiltonhealthsciences.ca/share/news-ohwest-centralintake-7dec26/",
       "retrieved": "2026-12-12",
       "published": "2026-12-07"
+    },
+    {
+      "publisher": "Hamilton Health Sciences",
+      "title": "27 hospital organizations work together for more equitable access to CTs and MRIs",
+      "url": "https://www.hamiltonhealthsciences.ca/share/more-equitable-access-ct-mri/",
+      "retrieved": "2026-12-12"
     }
   ],
   "newsDate": "2026-12-07",
-  "seoTitle": "Central intake now routes CT and MRI referrals"
+  "seoTitle": "Central intake now routes CT and MRI referrals",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said referrals are already routed by wait times and capacity to hospitals within 45 to 80 kilometres of a patient's home. HHS says that in the first phase they go to the site named by the referring physician, and regional load balancing begins in March 2027.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

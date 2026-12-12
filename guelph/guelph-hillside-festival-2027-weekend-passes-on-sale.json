@@ -20,7 +20,11 @@
     },
     {
       "kind": "p",
-      "text": "For 2027, the non-profit festival is replacing its date-based early bird pricing with limited-number tiers, so each price is available until that tier sells out. Discounted youth and senior passes are available now instead of in winter."
+      "text": "For 2027, the non-profit festival is replacing its date-based early bird pricing with limited-number tiers. Discounted youth and senior passes are available now instead of in winter."
+    },
+    {
+      "kind": "p",
+      "text": "The festival's tickets page says Tier 1 weekend passes are available until Dec. 31 or while quantities last. Senior and youth weekend passes are available while weekend pass quantities last."
     }
   ],
   "sources": [
@@ -30,8 +34,30 @@
       "url": "https://hillsidefestival.ca/hillside-festival-2027-tix/",
       "retrieved": "2026-12-12",
       "published": "2026-12-10"
+    },
+    {
+      "publisher": "Hillside Festival",
+      "title": "Tickets",
+      "url": "https://hillsidefestival.ca/tickets/",
+      "retrieved": "2026-12-12"
     }
   ],
   "newsDate": "2026-12-10",
-  "seoTitle": "Hillside 2027 passes on sale"
+  "seoTitle": "Hillside 2027 passes on sale",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Last day for Tier 1 weekend passes, unless sold out sooner",
+      "kind": "deadline"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said each price is available until its tier sells out. The festival's tickets page says Tier 1 weekend passes are available until Dec. 31 or while quantities last.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
