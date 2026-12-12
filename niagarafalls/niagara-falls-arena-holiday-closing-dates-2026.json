@@ -6,10 +6,10 @@
   },
   "slug": "niagara-falls-arena-holiday-closing-dates-2026",
   "headline": "Niagara Falls arenas list holiday closing dates and skating cancellations",
-  "dek": "The City lists arena closures on Dec. 24, 25 and 26 and Jan. 1, and an early close at the Gale Centre on Dec. 31.",
+  "dek": "The City lists arena closures on Dec. 24, 25, 26 and 31 and Jan. 1, with the Gale Centre closing at 3 p.m. on Dec. 31.",
   "summary": "Holiday closing dates for Niagara Falls arenas, and the public skating sessions the City has marked as cancelled in December.",
   "tldr": [
-    "Arena closing dates: Dec. 24, 25, 26 and Jan. 1; on Dec. 31 the Gale Centre closes at 3 p.m.",
+    "Arena closing dates: Dec. 24, 25, 26, 31 and Jan. 1; on Dec. 31 the Gale Centre closes at 3 p.m.",
     "Gale Arena public skating is cancelled Dec. 27; Chippawa Willoughby's is cancelled Dec. 26.",
     "Adult and senior skating at Gale is cancelled Dec. 24, 28 and 29."
   ],
@@ -33,7 +33,7 @@
     {
       "date": "2026-12-31",
       "precision": "day",
-      "label": "Gale Centre closes at 3 p.m.",
+      "label": "Arena holiday closing; Gale Centre closes at 3 p.m.",
       "kind": "event"
     },
     {
@@ -128,5 +128,13 @@
       "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/public-skating-and-ice-schedule/",
       "retrieved": "2026-12-12"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version left Dec. 31 out of the arena closing dates near the top of this story. The City lists Dec. 31 among its arena closing dates and notes that the Gale Centre closes at 3 p.m. that day.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
