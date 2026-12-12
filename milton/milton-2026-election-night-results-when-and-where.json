@@ -9,9 +9,9 @@
   "dek": "The Town of Milton said preliminary results would go online shortly after polls closed on Monday, October 26, and be shown in person. The Clerk was due to confirm official results the next day; Council was sworn in November 16.",
   "summary": "Polls closed at 8 p.m. October 26; the Town posted unofficial results online and the new Council was sworn in November 16.",
   "tldr": [
-    "Polls close at 8 p.m. on Monday, October 26, and the Town says preliminary results will be posted on its website shortly afterward.",
-    "A public results viewing is being held in the foyer of the FirstOntario Arts Centre Milton, with doors opening at 7:30 p.m.",
-    "Election night results are unofficial; the Town Clerk is to confirm the official results on Tuesday, October 27."
+    "Polls closed at 8 p.m. on Monday, October 26, 2026, and the Town said preliminary results would be posted on its website shortly afterward.",
+    "A public results viewing was scheduled in the foyer of the FirstOntario Arts Centre Milton, with doors opening at 7:30 p.m.",
+    "Election night results were unofficial; the Town Clerk certified the official results on October 28."
   ],
   "whyItMatters": "Anyone waiting on an election night result should know that the figures first posted are unofficial and that the Town names its own results page as the online source.",
   "publishedAt": "2026-10-25",
@@ -164,7 +164,7 @@
     "milton-2026-election-how-to-vote",
     "milton-2026-election-certified-candidates"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "The election:",
@@ -182,6 +182,11 @@
     {
       "date": "2026-12-08",
       "text": "Election night, October 26, has passed; the Town says the Mayor and Council were sworn in on November 16, 2026.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Key points now use the past tense and give the October 28 certification date.",
       "kind": "status"
     }
   ]

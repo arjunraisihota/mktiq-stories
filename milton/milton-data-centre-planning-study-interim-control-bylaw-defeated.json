@@ -5,7 +5,7 @@
     "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Milton Council orders a made-in-Milton planning study of AI data centres but rejects a one-year town-wide pause",
+  "headline": "Milton orders a data centre planning study, rejects a one-year town-wide pause",
   "dek": "On September 14, Milton Council split a notice of motion on AI data centres: it directed staff to study how to plan for data centres, and defeated a one-year interim control by-law that would have barred new ones across the town.",
   "summary": "Milton will study how to regulate data centres; a one-year town-wide pause was defeated.",
   "tldr": [
@@ -39,7 +39,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town of Milton says the 2026-2030 Mayor and Council were sworn in on November 16, 2026, and that Council resumes regular business at its first scheduled meeting on December 14, 2026. That corrects the November 15 start date given below. The Town's pages checked on December 8 do not give a date for the staff report on data centres,."
+      "text": "The Town of Milton says the 2026-2030 Mayor and Council were sworn in on November 16, 2026, and that Council resumes regular business at its first scheduled meeting on December 14, 2026. The term itself began on November 15, 2026, as given below. The Town's pages checked on December 8 do not give a date for the staff report on data centres."
     },
     {
       "kind": "section",
@@ -172,12 +172,18 @@
       "retrieved": "2026-10-12"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "The new Council was sworn in on November 16, 2026 and meets next on December 14; no staff report date on the data centre study was found on the Town pages checked.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The December 8 update said the swearing-in corrected the November 15 term start. It does not: the term began November 15, 2026, and Council was sworn in on November 16.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-12"
 }

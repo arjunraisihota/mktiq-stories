@@ -12,7 +12,7 @@
       "notre-dame-catholic-secondary-school"
     ]
   },
-  "headline": "Burlington's Catholic high schools hold Grade 8 nights Oct. 15, 22 and 29 as kindergarten sign-ups for 2027 begin",
+  "headline": "Burlington Catholic high schools held Grade 8 nights as 2027 kindergarten sign-ups began",
   "dek": "Corpus Christi, Assumption and Notre Dame held Grade 8 information evenings in October, the Catholic board's Burlington kindergarten open house was October 15, and the public board says kindergarten registration for September 2027 is now open.",
   "summary": "Burlington Grade 8 nights and kindergarten open houses and registration for 2027.",
   "tldr": [
@@ -22,7 +22,7 @@
   ],
   "whyItMatters": "Families choosing a Grade 9 program or starting kindergarten in September 2027 face decisions this fall, and these sessions are where the boards explain the options.",
   "publishedAt": "2026-10-09",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "author": "BurlingtonIQ Newsroom",
   "topic": "schools",
   "neighbourhoods": [],
@@ -229,6 +229,11 @@
     {
       "date": "2026-12-08",
       "text": "The Grade 8 evenings and the Catholic board's open house have taken place; the Halton District School Board's site now says kindergarten registration for 2027-2028 is open, and its AP, APEX, IB and I-STEM application window closed November 30.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The Grade 8 evenings have passed; the headline now uses the past tense.",
       "kind": "status"
     }
   ]

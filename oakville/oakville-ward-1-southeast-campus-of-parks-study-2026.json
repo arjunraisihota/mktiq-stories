@@ -5,11 +5,11 @@
     "at": "2026-12-08"
   },
   "slug": "oakville-ward-1-southeast-campus-of-parks-study-2026",
-  "headline": "Oakville's 'Campus of Parks' study of Ward 1's lakeside southeast: the survey closed December 6",
+  "headline": "Oakville's Ward 1 'Campus of Parks' survey closed December 6",
   "dek": "The Town wants to plan the community parks, parkettes, trails and open spaces south of the QEW between Bronte Road and Third Line as one connected network. A resident survey ran from November 9 to December 6, the first of three rounds of public input.",
-  "summary": "Oakville opens a Nov. 9 to 27 survey for a Campus of Parks study of Ward 1's lakeside southeast.",
+  "summary": "Oakville's survey for a Campus of Parks study of Ward 1's lakeside southeast closed December 6.",
   "tldr": [
-    "A survey on the area's parks, trails and open spaces is open from November 9 to 27, 2026.",
+    "A survey on the area's parks, trails and open spaces was open from November 9 to December 6, 2026.",
     "The study covers everything south of the QEW to Lake Ontario, between Bronte Road and Third Line, in Ward 1.",
     "Two public meetings are tentatively planned for early 2027, and any changes would go through the capital budget."
   ],
@@ -76,8 +76,8 @@
           "value": "Community parks, neighbourhood parks, parkettes, trails and open spaces, treated as one connected network"
         },
         {
-          "label": "Phase 1 (now)",
-          "value": "Public survey, November 9 to 27, 2026, online through the Town's project page"
+          "label": "Phase 1",
+          "value": "Public survey, November 9 to December 6, 2026 (first listed as closing November 27)"
         },
         {
           "label": "Phase 2",
@@ -142,7 +142,7 @@
     "worthington-park-playground-consultation-2026",
     "riverstone-park-preferred-design"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Parks across town:",
@@ -155,6 +155,11 @@
     {
       "date": "2026-12-08",
       "text": "The Town kept the survey open past the November 27 close it first announced: its project page says the survey closed on Sunday, December 6, 2026. Added the next phases, per the Town's project page.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The summary, first key point and phase table still gave November 27 as the survey close. The survey closed on December 6, 2026.",
       "kind": "status"
     }
   ]

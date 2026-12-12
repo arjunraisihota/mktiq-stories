@@ -6,8 +6,8 @@
     "at": "2026-12-08"
   },
   "headline": "Burlington's 2026 loose-leaf collection ran Nov. 9 to 27, one pick-up week per zone",
-  "dek": "The City's three-week loose-leaf program runs November 9 to 27, with each of three zones collected in a single week. Leaves must go out no more than two days before pick-up and keep clear of walkways, bike lanes and drains.",
-  "summary": "Loose-leaf pick-up runs Nov. 9 to 27, one week per zone.",
+  "dek": "The City's three-week loose-leaf program was scheduled for November 9 to 27, with each of three zones collected in a single week. Leaves had to go out no more than two days before pick-up and keep clear of walkways, bike lanes and drains.",
+  "summary": "Loose-leaf pick-up was scheduled for Nov. 9 to 27, one week per zone.",
   "tldr": [
     "Zone 1 is collected November 9 to 13, Zone 2 November 16 to 20 and Zone 3 November 23 to 27.",
     "Leaves go out loose at the curb no more than two days before your zone's pick-up, with no branches or debris mixed in.",
@@ -144,7 +144,7 @@
       "retrieved": "2026-10-25"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "For the zone dates each fall and Halton Region's yard waste rules, see",
@@ -157,6 +157,12 @@
       "date": "2026-12-08",
       "text": "The 2026 loose-leaf schedule ended with Zone 3's week of November 23 to 27. As of December 8 the City of Burlington's Leaf Collection page posts no extension and no 2027 dates.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The collection weeks have passed; the dek and summary now use the past tense.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-25"
 }

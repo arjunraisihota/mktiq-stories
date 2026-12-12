@@ -5,7 +5,7 @@
     "at": "2026-12-08"
   },
   "slug": "oakville-election-night-what-to-watch-2026",
-  "headline": "What to watch on Oakville's election night: a five-way mayoral race, 18 contested ballots and six seats already decided",
+  "headline": "Oakville's election night preview: five for mayor, 18 contested ballots",
   "dek": "Oakville voted on Monday, October 26. This preview, written before the vote, covers the five-way mayoral race, the contested ballots and how results would post; the Town Clerk certified the results on October 27.",
   "summary": "A guide to Oakville's October 26 election night: the races, the acclaimed seats, where results post and what comes next.",
   "tldr": [
@@ -15,7 +15,7 @@
   ],
   "whyItMatters": "This is the night Oakville picks the Council that will set the 2027 budget and decide the town's growth files for the next four years, and three of its 15 seats were settled before a vote was cast.",
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "author": "OakvilleIQ Newsroom",
   "topic": "town-hall",
   "alsoIn": [
@@ -75,7 +75,7 @@
     },
     {
       "kind": "p",
-      "text": "Voting is over. The Town Clerk certified the results of the October 26, 2026 municipal election on October 27: Jeff Knoll was elected Mayor, and 60,638 ballots were cast, a 34.26 per cent turnout. The new term of office runs from November 16, 2026 to November 15, 2030. The Town lists every elected Council member and school board trustee in its release. This story was written before the vote and is kept as a record of what to watch."
+      "text": "Voting is over. The Town Clerk certified the results of the October 26, 2026 municipal election on October 27: Jeff Knoll was elected Mayor, and 60,638 ballots were cast, a 34.26 per cent turnout. Under the Municipal Elections Act the new term began on November 15, 2026; the Town's release dates it from the November 16 inaugural meeting, to November 15, 2030. The Town lists every elected Council member and school board trustee in its release. This story was written before the vote and is kept as a record of what to watch."
     },
     {
       "kind": "section",
@@ -250,6 +250,11 @@
     {
       "date": "2026-12-08",
       "text": "Added the certified result of the October 26 election, per the Town Clerk's October 27 release.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The December 8 update gave November 16 as the start of the new term, contradicting the October 27 correction. The term began November 15, 2026; November 16 was the inaugural meeting.",
       "kind": "status"
     }
   ],

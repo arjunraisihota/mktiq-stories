@@ -14,7 +14,7 @@
     "Bolton Kin, a volunteer service club, organizes it with donor and community support."
   ],
   "whyItMatters": "Spectators and drivers can plan around a late-morning parade on Bolton's main street.",
-  "whatsNext": "The parade begins at 11 a.m. on Saturday, December 5.",
+  "whatsNext": "The December 5, 2026 parade date has passed. As of December 8, the organizer had not posted a date for next year.",
   "publishedAt": "2026-12-02",
   "publishedTime": "16:22",
   "author": "CaledonIQ Newsroom",
@@ -121,7 +121,7 @@
       "retrieved": "2026-12-02"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Every year:",
@@ -134,6 +134,12 @@
       "date": "2026-12-08",
       "text": "Added a note that the December 5, 2026 parade date has passed and that next year's date has not been posted, per the organizer's site.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The parade date has passed; the \"what's next\" line now says so.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-12-02"
 }

@@ -9,11 +9,11 @@
   "dek": "Burlington Public Library's Brant Hills Branch, closed from September 8 while the roof and HVAC at Brant Hills Community Centre were replaced, is open again with its regular hours.",
   "summary": "Brant Hills Branch is open again after its fall closure for roof and HVAC work.",
   "tldr": [
-    "Brant Hills Branch has been closed since September 8, including its book drop, while the roof and HVAC are replaced.",
+    "Brant Hills Branch closed on September 8, 2026, including its book drop, for roof and HVAC replacement.",
     "The library planned to reopen the branch on Thursday, October 15, after extending the closure; the branch is now open again.",
-    "Due dates for items borrowed from Brant Hills have been extended to October 15."
+    "Due dates for items borrowed from Brant Hills were extended to October 15."
   ],
-  "whyItMatters": "Brant Hills users have been without their branch and its book drop since September 8, and both their loans and the branch's drop-in programs are tied to the October 15 reopening.",
+  "whyItMatters": "Brant Hills users were without their branch and its book drop from September 8 while the work was done.",
   "publishedAt": "2026-10-08",
   "author": "BurlingtonIQ Newsroom",
   "topic": "neighbourhoods",
@@ -119,12 +119,17 @@
       "retrieved": "2026-10-08"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "newsDate": "2026-10-08",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "The Brant Hills Branch is open again. Burlington Public Library's locations page now lists the branch with its regular hours and no closure notice.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The branch is open again; key points and \"why it matters\" no longer describe the closure as continuing.",
       "kind": "status"
     }
   ]

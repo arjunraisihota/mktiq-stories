@@ -5,13 +5,13 @@
     "at": "2026-12-08"
   },
   "slug": "halton-regional-chair-appointed-not-elected-2026",
-  "headline": "Halton's Regional Chair will be appointed by the Province for 2026–2030. Oakville's regional councillors are still on the ballot",
-  "dek": "Under the Better Regional Governance Act, 2026, the Province will appoint Halton's Regional Chair and give the role new \"strong chair\" powers. Council size changes only in Niagara and Simcoe, so Oakville still elects its councillors on October 26.",
-  "summary": "The Province will appoint Halton's Regional Chair for 2026–2030 with strong-chair powers; Oakville still elects its councillors.",
+  "headline": "Ann Mulvale is Halton Regional Chair for 2026-2030, a post the Province now appoints",
+  "dek": "Under the Better Regional Governance Act, 2026, the Province appoints Halton's Regional Chair and gives the role \"strong chair\" powers. Halton Region's council page names Ann Mulvale; Oakville's councillors were still elected on October 26.",
+  "summary": "Halton Region names Ann Mulvale as the provincially appointed Regional Chair for 2026-2030, with strong-chair powers.",
   "tldr": [
     "Bill 100, the Better Regional Governance Act, 2026, received Royal Assent on May 7 and lets the Province appoint Halton's Regional Chair for the 2026–2030 term.",
     "The appointed chair gets strong-chair powers modelled on strong-mayor powers, including hiring the regional CAO, proposing the budget and vetoing certain by-laws.",
-    "The Province's briefing changes council size only in Niagara and Simcoe; Oakville still elects Town and Regional Councillors in Wards 2, 4, 5 and 7 on October 26."
+    "Oakville elected its Town and Regional Councillors on October 26, 2026; the Province's briefing changed council size only in Niagara and Simcoe."
   ],
   "whyItMatters": "Halton Regional Council decides Regional services and taxes that Oakville residents pay for, so how its chair is chosen changes who steers the Regional budget.",
   "publishedAt": "2026-10-21",
@@ -19,7 +19,7 @@
   "topic": "town-hall",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Halton Regional Chair to be appointed, not elected",
+  "seoTitle": "Halton Regional Chair: Ann Mulvale, appointed",
   "seoDescription": "Halton Region names Ann Mulvale as Regional Chair for 2026–2030, a post the Province now appoints with strong-chair powers. What changes for Oakville.",
   "seeAlso": [
     {
@@ -150,7 +150,7 @@
         },
         {
           "label": "Appointee named",
-          "value": "Not announced as of October 21"
+          "value": "Ann Mulvale (named on Halton Region's Regional Council page, read December 8)"
         }
       ]
     },
@@ -176,12 +176,12 @@
         {
           "label": "Election Day",
           "detail": "October 26: Oakville elects its mayor and ward councillors; the chair is not on the ballot.",
-          "state": "now"
+          "state": "done"
         },
         {
           "label": "New term",
           "detail": "The 2026–2030 term begins November 15; current chairs keep their roles until new councils are sworn in.",
-          "state": "next"
+          "state": "now"
         }
       ]
     }
@@ -222,12 +222,18 @@
     "oakville-2026-municipal-election-candidates",
     "oakville-election-night-what-to-watch-2026"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "Halton Region's Regional Council page now names Ann Mulvale as Halton Regional Chair for the Council term that runs from November 2026 to November 2030.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Headline, dek, summary and tables still said the chair would be appointed and councillors were still on the ballot. The election is over and Halton Region names Ann Mulvale as Regional Chair.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-21"
 }

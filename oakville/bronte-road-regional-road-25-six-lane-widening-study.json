@@ -7,13 +7,13 @@
   "slug": "bronte-road-regional-road-25-six-lane-widening-study",
   "headline": "Halton's study: six lanes for Bronte Road north of Wyecroft; comments closed Oct. 14",
   "dek": "Halton Region's environmental study for Regional Road 25 — Bronte Road in Oakville — from Speers Road to Derry Road recommends six lanes from Wyecroft Road north, keeps four lanes south of it, and puts construction at $250.4 million.",
-  "summary": "Halton's Bronte Road study recommends six lanes from Wyecroft north; comments close October 14.",
+  "summary": "Halton's Bronte Road study recommends six lanes from Wyecroft north; comments closed October 14, 2026.",
   "tldr": [
     "Halton Region's completed study recommends widening Regional Road 25, Bronte Road in Oakville, from four to six lanes between Wyecroft Road and Derry Road in Milton.",
     "The four lanes between Speers and Wyecroft stay; the plan adds multi-use paths and cycle tracks and protects the roughly 300-year-old white oak at 1179 Bronte Road.",
-    "The study is open for a 30-day review until October 14, 2026; construction is estimated at $250.4 million and would start at the south end, Speers Road to Highway 407."
+    "The 30-day review closed on October 14, 2026; construction is estimated at $250.4 million and would start at the south end, Speers Road to Highway 407."
   ],
-  "whyItMatters": "The study sets the future shape of Bronte Road north of Speers Road — lanes, paths, intersections and the land needed — before detailed design begins, and the review period is open now.",
+  "whyItMatters": "The study sets the future shape of Bronte Road north of Speers Road (lanes, paths, intersections and the land needed) before detailed design begins.",
   "publishedAt": "2026-10-09",
   "author": "OakvilleIQ Newsroom",
   "topic": "transit",
@@ -149,12 +149,18 @@
     "william-halton-parkway-opens",
     "wyecroft-road-extension-under-construction"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "The public review period for the Environmental Study Report ran from September 14 to October 14, 2026, and has closed. Halton Region's study page, checked December 8, still lists the notice of completion and the report, shows the study status as on-going, and posts no later step. Under the notice, the Region intends to proceed to detailed design and construction subject to comments received and necessary approvals.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The comment period closed on October 14, 2026. Summary, key points and \"why it matters\" no longer describe it as open.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-09"
 }

@@ -5,7 +5,7 @@
     "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Hamilton Santa Claus Parade is Saturday, November 14 at 2 p.m., from Upper Sherman Avenue to Lime Ridge Mall",
+  "headline": "Hamilton Santa Claus Parade was set for Nov. 14, ending at Lime Ridge Mall",
   "dek": "The City's event listing says the parade starts at Upper Sherman Avenue and Acadia Drive, heads north on Upper Sherman and west on Limeridge Road East, and ends at Lime Ridge Mall's south side parking lot, with a tree lighting to follow.",
   "summary": "Hamilton's Santa Claus Parade runs November 14, 2 to 4 p.m., on Upper Sherman to Lime Ridge Mall.",
   "tldr": [
@@ -27,7 +27,7 @@
     "note": "Parade is Saturday Nov 14; holds the lead through parade day, then auto-drops."
   },
   "seoTitle": "Hamilton Santa Claus Parade 2026: Nov. 14 route and time",
-  "seoDescription": "Hamilton's Santa Claus Parade is Saturday, November 14, 2 to 4 p.m., from Upper Sherman Avenue and Acadia Drive to Lime Ridge Mall. The route and details.",
+  "seoDescription": "Hamilton's 2026 Santa Claus Parade was set for Saturday, November 14, 2 to 4 p.m., from Upper Sherman Avenue and Acadia Drive to Lime Ridge Mall.",
   "keyDates": [
     {
       "date": "2026-11-14",
@@ -115,7 +115,7 @@
   "relatedStories": [
     "hamilton-holiday-events-november-13-28-2026-tree-lightings-markets-holiday-train"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Every year:",
@@ -128,6 +128,12 @@
       "date": "2026-12-08",
       "text": "Added a note that the November 14, 2026 date has passed and where the City posts event dates, per the City's events calendar.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The November 14, 2026 parade date has passed; the headline and search description now use the past tense.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-11-01"
 }

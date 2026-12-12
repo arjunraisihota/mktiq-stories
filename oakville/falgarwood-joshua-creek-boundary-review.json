@@ -7,15 +7,15 @@
   "slug": "falgarwood-joshua-creek-boundary-review",
   "headline": "A pocket of Joshua Creek is being moved back to its home school",
   "dek": "Trustees started a boundary review in June to return students near Dundas East and Prince Michael Drive from Falgarwood to Joshua Creek. On November 3 they approved the move from September 2027.",
-  "summary": "One pocket of housing would move back to its home school. Trustees vote on November 3.",
+  "summary": "Trustees voted on November 3, 2026 to move one pocket of housing back to its home school from September 2027.",
   "tldr": [
     "Trustees began a boundary review in June 2026 to move students near Dundas East and Prince Michael Drive from Falgarwood back to Joshua Creek.",
-    "The options on the table are the status quo or redrawing the English catchment boundaries.",
-    "Update, November 1: staff recommend Option 1, effective September 2027, and trustees vote on November 3; three current Falgarwood students live in the area."
+    "The options were the status quo or redrawing the English catchment boundaries.",
+    "Trustees approved Option 1 on November 3, 2026, effective September 2027."
   ],
-  "whyItMatters": "It decides which school children in one Joshua Creek pocket attend, and Halton residents can ask to speak to trustees before the November 3 vote.",
+  "whyItMatters": "It changes which school children in one Joshua Creek pocket attend from September 2027.",
   "publishedAt": "2026-09-05",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "author": "OakvilleIQ Newsroom",
   "topic": "schools",
   "alsoIn": [
@@ -175,8 +175,8 @@
         },
         {
           "label": "Trustee decision",
-          "detail": "Option 1 is before trustees on 3 November 2026, with requests to speak due by noon on 2 November.",
-          "state": "now"
+          "detail": "Trustees approved Option 1 on 3 November 2026.",
+          "state": "done"
         },
         {
           "label": "Implementation",
@@ -282,6 +282,11 @@
     {
       "date": "2026-12-08",
       "text": "Added the trustees' November 3 decision, per HDSB's review page updated November 27; linked the boundary tracker.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Trustees approved Option 1 on November 3, 2026. Summary, key points, \"why it matters\" and the timeline no longer describe the vote as upcoming.",
       "kind": "status"
     }
   ]

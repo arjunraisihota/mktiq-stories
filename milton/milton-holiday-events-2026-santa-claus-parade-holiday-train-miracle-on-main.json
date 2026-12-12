@@ -5,7 +5,7 @@
     "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Milton's holiday season: Santa Claus Parade November 15, CPKC Holiday Train at Glen Eden November 20, Miracle on Main Street December 5",
+  "headline": "Milton holidays 2026: parade Nov. 15, Holiday Train Nov. 20, Main Street Dec. 5",
   "dek": "Milton's big holiday events of 2026: the Santa Claus Parade on Main Street on Sunday, November 15, the CPKC Holiday Train at Glen Eden on Friday, November 20, Walk to Bethlehem November 21 and 22, and Miracle on Main Street on December 5.",
   "summary": "Parade November 15, Holiday Train November 20, Walk to Bethlehem November 21–22, Miracle on Main December 5.",
   "tldr": [
@@ -13,7 +13,7 @@
     "The CPKC Holiday Train stops at Glen Eden, 5234 Kelso Road, on Friday, November 20, from 5 to 5:30 p.m., with MAGIC and MARIS; CPKC asks for food or cash donations.",
     "Miracle on Main Street, a free festival and toy drive, runs on Main Street on Saturday, December 5, from noon to 5 p.m."
   ],
-  "whyItMatters": "Three of the four events collect food, toys or letters for Santa, so knowing what to bring, and that parade road closures have not yet been posted, helps families plan.",
+  "whyItMatters": "Three of the four events were set to collect food, toys or letters for Santa.",
   "publishedAt": "2026-11-05",
   "author": "MiltonIQ Newsroom",
   "topic": "neighbourhoods",
@@ -198,7 +198,7 @@
     "halton-kelso-conservation-area-beach-road-38-trees-council-november-4",
     "milton-what-to-know-nov-2-to-22-school-boundary-vote-council-swearing-in-deadlines"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Every year:",
@@ -216,6 +216,12 @@
       "date": "2026-12-08",
       "text": "All of the events listed here were scheduled between November 15 and December 5, 2026, and those dates have passed. The Milton Santa Claus Parade committee's site thanks attendees of the 2026 parade and lists the 2027 date and theme as still to be determined. The Miracle on Main Street page, hosted by the Downtown Milton BIA, lists the 2026 festival only.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Removed wording that treated the November 15 parade road closures as still to come.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-11-05"
 }

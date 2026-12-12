@@ -5,7 +5,7 @@
     "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Guelph Santa Claus Parade Saturday, Dec. 5: downtown closures 3 to 9 p.m., seven bus routes detour",
+  "headline": "Guelph Santa Claus Parade, Dec. 5: downtown closures and seven bus detours",
   "dek": "The parade starts at 5:30 p.m. Routes 3, 9, 10, 11, 20, 98 and 99 are detoured while downtown roads are closed, with several stops moved to Guelph Central Station platforms.",
   "summary": "Downtown Guelph closures and bus detours for the December 5 Santa Claus Parade.",
   "tldr": [
@@ -14,7 +14,7 @@
     "Routes 3 Westmount, 9 Waterloo, 10 Paisley, 11 Silvercreek, 20 Northwest Industrial, 98 Speedvale and 99 Mainline are detoured."
   ],
   "whyItMatters": "Bus riders may need to board at a different stop, and drivers should expect closed streets downtown from mid-afternoon.",
-  "whatsNext": "Downtown closures begin at 3 p.m. on Saturday, December 5, and the parade starts at 5:30 p.m.",
+  "whatsNext": "The December 5, 2026 parade and closures have passed. As of December 8, no date for next year had been posted.",
   "publishedAt": "2026-12-02",
   "publishedTime": "16:29",
   "eventDate": "2026-12-01",
@@ -143,7 +143,7 @@
       "retrieved": "2026-12-02"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Every year:",
@@ -156,6 +156,12 @@
       "date": "2026-12-08",
       "text": "Added a note that the December 5, 2026 parade and closures are over and that no date for next year has been posted, per the organizer's site.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The parade date has passed; the \"what's next\" line now says so.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-12-02"
 }

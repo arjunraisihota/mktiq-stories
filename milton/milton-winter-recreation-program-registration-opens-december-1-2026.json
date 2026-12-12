@@ -9,11 +9,11 @@
   "dek": "The Town of Milton says winter program listings go online Tuesday, November 24 at 7 a.m. Residents can register from December 1 at 7 a.m. and non-residents from Thursday, December 3 at 7 a.m. An account is needed to register.",
   "summary": "Milton winter recreation registration opened Dec. 1 for residents and Dec. 3 for non-residents.",
   "tldr": [
-    "Resident registration for Town of Milton winter recreation programs opens Tuesday, December 1, 2026 at 7 a.m.",
-    "Program listings are available online from Tuesday, November 24 at 7 a.m.; non-resident registration opens Thursday, December 3 at 7 a.m.",
+    "Resident registration for Town of Milton winter recreation programs opened Tuesday, December 1, 2026 at 7 a.m.",
+    "Program listings went online Tuesday, November 24 at 7 a.m.; non-resident registration opened Thursday, December 3 at 7 a.m.",
     "An account is required to register, and the Town recommends creating one before registration day."
   ],
-  "whyItMatters": "Families who want a place in swimming lessons or other winter programs have a week to browse the listings and set up an account before registration opens.",
+  "whyItMatters": "Registration for swimming lessons and other winter programs is now open to residents and non-residents, and an account is needed to register.",
   "publishedAt": "2026-11-20",
   "author": "MiltonIQ Newsroom",
   "topic": "town-hall",
@@ -142,7 +142,7 @@
     "milton-school-pa-day-november-27-winter-break-december-21-2026-camps",
     "milton-recreation-culture-user-fee-study-2026"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "For how Milton recreation registration works each season, see",
@@ -155,6 +155,11 @@
     {
       "date": "2026-12-08",
       "text": "Registration opened on the Town of Milton's announced schedule: residents from December 1 at 7 a.m. and non-residents from December 3 at 7 a.m. The Town's November 20 post, checked December 8, shows no change to those dates.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Key points now say registration has opened rather than that it opens.",
       "kind": "status"
     }
   ]

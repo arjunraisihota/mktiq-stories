@@ -62,6 +62,10 @@
       "text": "The City's comment date of November 18, 2026 for this application has passed. As of December 8, the City's notice still says a public meeting is not yet scheduled and that a separate notice will confirm the date and how to take part. The Planning Act appeal-rights wording in the notice is unchanged, and the details below are as the City posted them on October 26."
     },
     {
+      "kind": "p",
+      "text": "On the related file, DPA-2026-00343, the City's September notice now says the public meeting will not be held on December 1, 2026, and that a new date will be announced."
+    },
+    {
       "kind": "section",
       "heading": "What is proposed",
       "id": "proposal"
@@ -154,12 +158,18 @@
       "href": "/development/applications/"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "The comment date of November 18, 2026 has passed. The City's notice, which was last updated on October 26 and still carries the same wording on December 8, says a public meeting is not yet scheduled and that a separate notice will be mailed to confirm the date. The City's newest notices, from November 25 to December 7, include no such notice for this site. Headline, summary and search title updated so they no longer present the deadline as open.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Added that the City called off the December 1 public meeting on the related file, DPA-2026-00343, per that file's notice as read December 12.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-28"
 }

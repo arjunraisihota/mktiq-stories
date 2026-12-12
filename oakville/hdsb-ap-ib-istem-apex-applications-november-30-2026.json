@@ -5,22 +5,22 @@
     "at": "2026-11-01"
   },
   "slug": "hdsb-ap-ib-istem-apex-applications-november-30-2026",
-  "headline": "HDSB applications for AP, IB, I-STEM and the APEX athlete academy are open until November 30",
-  "dek": "HDSB takes applications for four specialized programs, open across Ontario, until 11:59 p.m. November 30. In Oakville they are offered at White Oaks, T.A. Blakelock, Garth Webb, Abbey Park, Iroquois Ridge, Oakville Trafalgar and the new Sixth Line school.",
-  "summary": "HDSB's AP, IB, I-STEM and APEX applications close November 30 at 11:59 p.m.; applicants hear back by December 4.",
+  "headline": "HDSB applications for AP, IB, I-STEM and the APEX athlete academy closed November 30",
+  "dek": "HDSB took applications for four specialized programs, open across Ontario, until 11:59 p.m. November 30, 2026. In Oakville they are offered at White Oaks, T.A. Blakelock, Garth Webb, Abbey Park, Iroquois Ridge, Oakville Trafalgar and the new Sixth Line school.",
+  "summary": "HDSB's AP, IB, I-STEM and APEX applications closed November 30, 2026.",
   "tldr": [
-    "Applications for the HDSB's Advanced Placement, International Baccalaureate, I-STEM and APEX programs opened October 30 and close at 11:59 p.m. on November 30.",
-    "Schools tell applicants where they stand by December 4, and December 11 is the last day to accept a spot, the board says.",
+    "Applications for the HDSB's Advanced Placement, International Baccalaureate, I-STEM and APEX programs opened October 30 and closed at 11:59 p.m. on November 30, 2026.",
+    "The board's timeline had schools telling applicants where they stood by December 4, with December 11, 2026 the last day to accept a spot.",
     "In Oakville, IB is at White Oaks, I-STEM at T.A. Blakelock and APEX at the new school at 4020 Sixth Line; six Oakville schools are listed for AP."
   ],
-  "whyItMatters": "Families of Grade 8 students choosing a secondary program have one month to apply, and the board says these programs are open to students anywhere in Ontario.",
+  "whyItMatters": "These are secondary programs Grade 8 students can choose, and the board says they are open to students anywhere in Ontario.",
   "publishedAt": "2026-11-01",
   "author": "OakvilleIQ Newsroom",
   "topic": "schools",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "HDSB AP, IB, I-STEM and APEX applications close Nov. 30",
-  "seoDescription": "Apply to HDSB's AP, IB, I-STEM or APEX programs by 11:59 p.m. Nov. 30, 2026. Key dates and which Oakville high schools offer each program.",
+  "seoTitle": "HDSB AP, IB, I-STEM, APEX applications closed Nov. 30",
+  "seoDescription": "HDSB applications for AP, IB, I-STEM and APEX closed Nov. 30, 2026. Key dates and which Oakville high schools offer each program.",
   "keyDates": [
     {
       "date": "2026-11-30",
@@ -48,8 +48,12 @@
   ],
   "body": [
     {
+      "kind": "p",
+      "text": "Update, December 12, 2026: The application window closed at 11:59 p.m. on November 30. The board's published timeline gave December 4 for schools to tell applicants their status and December 11 as the last day to accept a spot; both dates have passed. The details below are as published before the deadline."
+    },
+    {
       "kind": "section",
-      "heading": "What is open",
+      "heading": "What was open",
       "id": "what"
     },
     {
@@ -158,5 +162,14 @@
       "label": "Oakville high school programs: AP, IB, iSTEM and Apex",
       "href": "/high-school-programs/"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Applications closed on November 30, 2026. Headline, dek, summary and key points no longer describe them as open.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "newsDate": "2026-11-01"
 }

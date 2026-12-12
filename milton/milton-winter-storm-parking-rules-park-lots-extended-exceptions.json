@@ -11,7 +11,7 @@
   "tldr": [
     "During a winter storm Milton suspends street parking exception permits and says no cars can be parked on its roads; cars left out may be ticketed or towed.",
     "Thirteen named park lots allow parking for 48 hours while permits are suspended. As a guideline, a forecast of 10 cm or more of snow triggers a suspension.",
-    "Requests for extended on-street exceptions beyond the usual 25 a year run only until November 14, per the Town's page."
+    "Requests for extended on-street exceptions beyond the usual 25 a year closed for 2026; the Town's page lists the window as April 15 to November 14."
   ],
   "whyItMatters": "Milton limits street parking to five hours and bans it from 2 to 6 a.m. unless posted, so households that rely on exceptions need a plan for the days the Town cancels them.",
   "publishedAt": "2026-10-25",
@@ -149,7 +149,7 @@
   "relatedStories": [
     "milton-windrow-removal-program-2026-registration"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Parking rules:",
@@ -162,6 +162,12 @@
       "date": "2026-12-08",
       "text": "The window for extended on-street parking exception requests has closed for 2026. The Town's parking exceptions page lists the window as April 15 to November 14 and says applications outside it are not accepted and fees are not returned; the page does not give a 2027 date. The winter-storm rules and the 13 park lots for 48-hour parking are unchanged on the Town's winter parking page.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The extended-exception request window closed for 2026; the third key point now says so.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-25"
 }

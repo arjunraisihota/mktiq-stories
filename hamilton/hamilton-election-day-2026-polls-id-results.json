@@ -13,9 +13,9 @@
     "The City reported 34,996 advance ballots through October 18, plus 722 at City Hall's Ballot-on-Demand poll October 13 to 16, against 30,893 advance ballots in 2022.",
     "The City Clerk has released the certified 2026 results; the City's results page lists the official result for every seat."
   ],
-  "whyItMatters": "Voters can use any location in their ward, so the nearest poll will do, and a voter without ID can still vote by signing a declaration of identity.",
+  "whyItMatters": "Voters could use any location in their ward, and a voter without ID could still vote by signing a declaration of identity.",
   "publishedAt": "2026-10-25",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "eventDate": "2026-10-21",
   "author": "HamiltonIQ Newsroom",
   "topic": "town-hall",
@@ -130,7 +130,7 @@
     },
     {
       "kind": "note",
-      "text": "HamiltonIQ will not call races. Results shown on election night are not final until the City Clerk certifies them. We will point to the City's published results once the City says where they are."
+      "text": "HamiltonIQ will not call races. Results shown on election night are not final until the City Clerk certifies them."
     }
   ],
   "sources": [
@@ -204,6 +204,12 @@
       "date": "2026-12-08",
       "text": "The election has taken place and the results are certified. The City's 2026 Election Results page lists 147,299 ballots cast, a turnout of 31.61 per cent, and the official mayoral result. Headline, dek, summary, search description and the first key point now use past tense.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Removed wording written before election day that said HamiltonIQ would point to results once the City said where they were.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-25"
 }

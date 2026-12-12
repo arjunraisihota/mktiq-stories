@@ -5,17 +5,17 @@
     "at": "2026-12-08"
   },
   "slug": "oakville-how-to-vote-2026-election",
-  "headline": "How to vote in Oakville's October 26 municipal election: advance polls, Election Day, proxy and curbside options",
+  "headline": "How voting worked in Oakville's Oct. 26 election: advance, proxy and curbside",
   "dek": "Voting closed on October 26, 2026. This guide records the advance-poll, Election Day, curbside and proxy options the Town offered; the Clerk certified the results on October 27.",
   "summary": "How to vote in Oakville's 2026 election: advance polls until Oct. 18, Election Day Oct. 26, proxy and curbside options.",
   "tldr": [
-    "Advance voting runs at multiple locations until Saturday, October 18; the Town's elections site lists locations and hours.",
-    "On Election Day, Monday, October 26, voters can vote at any location in their ward.",
-    "Curbside voting is available on Election Day and proxy voting requires a form certified by the Town Clerk."
+    "Advance voting ran at multiple locations until Sunday, October 18, 2026.",
+    "On Election Day, Monday, October 26, voters could vote at any location in their ward.",
+    "Curbside voting was offered on Election Day, and proxy voting required a form certified by the Town Clerk."
   ],
-  "whyItMatters": "Several voting options close before October 26, and voters who know the rules and deadlines can avoid a wasted trip.",
+  "whyItMatters": "This is a record of the voting options the Town offered for the October 26, 2026 election.",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "author": "OakvilleIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
@@ -84,7 +84,7 @@
     },
     {
       "kind": "p",
-      "text": "Advance voting runs at multiple locations across the Town until Saturday, October 18. The Town's October 13 release does not list specific addresses or hours on the page itself, directing voters instead to the Town's elections site for locations."
+      "text": "Advance voting ran at multiple locations across the Town until Sunday, October 18. The Town's October 13 release does not list specific addresses or hours on the page itself, directing voters instead to the Town's elections site for locations."
     },
     {
       "kind": "section",
@@ -190,6 +190,11 @@
     {
       "date": "2026-12-08",
       "text": "Added that voting has closed and the certified result, per the Town Clerk's October 27 release; linked the results page.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said advance voting ran until Saturday, October 18. October 18, 2026 was a Sunday.",
       "kind": "status"
     }
   ],

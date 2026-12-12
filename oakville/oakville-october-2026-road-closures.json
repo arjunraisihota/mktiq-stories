@@ -5,15 +5,15 @@
     "at": "2026-12-08"
   },
   "slug": "oakville-october-2026-road-closures",
-  "headline": "Oakville road closures this fall: Margaret Drive extended to October 23, Macdonald Road and Spruce Street next",
-  "dek": "The Town of Oakville has extended the Margaret Drive and Elmwood Road closures to October 23. Two sections of Macdonald Road, Spruce Street and Sherin Drive are also closed or about to close, each with a posted detour.",
-  "summary": "Five Oakville road closures this fall, with the dates and detours the Town has posted.",
+  "headline": "Oakville fall road closures: Margaret Drive, Macdonald, Spruce and Sherin",
+  "dek": "The Town extended the Margaret Drive and Elmwood Road closures to October 23, 2026, and posted closures with detours for two sections of Macdonald Road, Spruce Street and Sherin Drive.",
+  "summary": "Five Oakville road closures from fall 2026, with the dates and detours the Town posted.",
   "tldr": [
-    "The Margaret Drive and Elmwood Road closures for site servicing work now run to Friday, October 23, two weeks longer than first scheduled.",
-    "Macdonald Road closes between Reynolds Street and Allan Street from October 19 to 30 for final asphalt restoration; Spruce Street follows from October 26 to November 30.",
-    "Sherin Drive is closed from Rebecca Street to Bridge Road until November 14 for Halton Region wastewater main work."
+    "The Margaret Drive and Elmwood Road closures for site servicing work were extended to Friday, October 23, two weeks longer than first scheduled.",
+    "Macdonald Road was set to close between Reynolds Street and Allan Street from October 19 to 30 for final asphalt restoration, and Spruce Street from October 26.",
+    "Sherin Drive was set to close from Rebecca Street to Bridge Road until November 14 for Halton Region wastewater main work."
   ],
-  "whyItMatters": "Every closure keeps local access, but the detours last for weeks, and on Macdonald Road and Spruce Street driveway access will be limited.",
+  "whyItMatters": "Each closure kept local access, but the detours ran for weeks, and the Town warned driveway access would be limited on Macdonald Road and Spruce Street.",
   "publishedAt": "2026-10-10",
   "author": "OakvilleIQ Newsroom",
   "topic": "transit",
@@ -188,7 +188,7 @@
       "retrieved": "2026-10-10"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Closures now:",
@@ -201,6 +201,11 @@
     {
       "date": "2026-12-08",
       "text": "Added that every scheduled end date has passed and corrected the Spruce Street end date, per the Town's notices; linked the road closures guide."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "All scheduled closure dates have passed. Headline, dek, summary and key points no longer describe them as upcoming.",
+      "kind": "status"
     }
   ]
 }

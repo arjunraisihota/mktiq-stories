@@ -13,7 +13,7 @@
     "The fee is $150 plus HST, with a 50 per cent reduction for eligible residents, who self-attest this season.",
     "Windrows are to be cleared within 32 hours after snowfall ends for snowfalls of 7.5 cm or more."
   ],
-  "whyItMatters": "Residents who cannot clear the snow ridge a plow leaves at the end of the driveway must sign up by November 7, or sooner if spots run out, because the City does not accept late registrations.",
+  "whyItMatters": "The program clears the plow ridge at the end of the driveway for registered households; the City does not accept late registrations.",
   "publishedAt": "2026-10-08",
   "eventDate": "2026-10-02",
   "author": "BurlingtonIQ Newsroom",
@@ -24,10 +24,10 @@
   "seoDescription": "Burlington windrow clearing registration, extended to Nov. 21, 2026, has closed. $150 + HST, 50% off if eligible. Service runs Dec. 1 to March 31.",
   "keyDates": [
     {
-      "date": "2026-11-07",
+      "date": "2026-11-21",
       "precision": "day",
-      "label": "Windrow clearing registration closes",
-      "detail": "Or earlier if spots fill.",
+      "label": "Windrow clearing registration closed",
+      "detail": "Extended from November 7.",
       "kind": "deadline"
     },
     {
@@ -149,12 +149,18 @@
       "retrieved": "2026-10-08"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "The City of Burlington extended registration for the 2026-2027 Windrow Clearing Program to November 21, and that deadline has passed. The City says late registrations cannot be accommodated; the service runs December 1 to March 31.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Registration was extended to November 21, 2026 and has closed; \"why it matters\" and the key date still gave November 7.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-08"
 }

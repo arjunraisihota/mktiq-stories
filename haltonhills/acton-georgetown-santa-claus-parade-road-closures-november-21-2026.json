@@ -5,7 +5,7 @@
     "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Santa Claus parade road closures on Saturday: Acton from 12:30 p.m., Georgetown from 4:30 p.m.",
+  "headline": "Nov. 21 Santa parade road closures: Acton 12:30 p.m., Georgetown 4:30 p.m.",
   "dek": "The Town of Halton Hills has posted the streets that close for the two Santa Claus parades on Saturday, November 21. Sections of Highway 7 are closed in both towns: in Acton from 12:30 to 2:30 p.m. and in Georgetown from 4:30 to 7:30 p.m.",
   "summary": "Acton streets close 12:30 to 2:30 p.m. and Georgetown streets 4:30 to 7:30 p.m. on November 21.",
   "tldr": [
@@ -183,7 +183,7 @@
     "acton-georgetown-santa-claus-parades-november-21-2026",
     "halton-hills-winter-overnight-parking-ban-2026"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Every year:",
@@ -196,6 +196,12 @@
       "date": "2026-12-08",
       "text": "The November 21, 2026 parade closures have passed and the Town's notices for them are no longer in force. The Town's notice page for the Georgetown parade, dated November 19, 2026, lists the Georgetown Lions Club as organizer. The Town has not published 2027 parade dates; it posts road-closure notices in the News section of haltonhills.ca (haltonhills.ca/town-hall/news) as events approach.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The headline said \"on Saturday\" without a date. It now names November 21, 2026.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-11-20"
 }

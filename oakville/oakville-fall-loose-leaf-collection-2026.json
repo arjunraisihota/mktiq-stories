@@ -9,13 +9,13 @@
   "dek": "The Town's curbside loose leaf collection was scheduled from October 26 to December 4, with each zone visited on set weeks. Leaves had to be out by 7 a.m. on the first day of the zone's week, and not more than seven days before it.",
   "summary": "Oakville's fall loose leaf collection was scheduled October 26 to December 4, 2026, zone by zone; the program has ended for the year.",
   "tldr": [
-    "The Town of Oakville's fall loose leaf collection runs from Monday, October 26 to Friday, December 4, 2026, in designated neighbourhoods.",
+    "The Town of Oakville's fall loose leaf collection was scheduled from Monday, October 26 to Friday, December 4, 2026, in designated neighbourhoods.",
     "Zones 1, 2, 3 and 7 are collected in weeks one, three and five; zones 4, 5, 6 and 8 in weeks two, four and six; zones A, B and C once, in late November.",
     "Put leaves on the boulevard or shoulder by 7 a.m. on the first day of your zone's week, and not more than seven days early."
   ],
   "whyItMatters": "Leaves put out late, mixed with branches or piled over a catch basin are not collected, and the crew does not come back until your zone's next scheduled week.",
   "publishedAt": "2026-10-09",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "author": "OakvilleIQ Newsroom",
   "topic": "neighbourhoods",
   "alsoIn": [
@@ -171,6 +171,12 @@
       "date": "2026-12-08",
       "text": "The Town's 2026 fall loose leaf program was scheduled to run October 26 to December 4, and that window has now passed. The Town's loose leaf page covers the 2026 program only and gives no 2027 dates; it says the Town reviews its service areas each year. Uncollected leaves can be bagged for Halton Region's regular yard waste pickup.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The collection window has passed; the first key point now uses the past tense.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-09"
 }

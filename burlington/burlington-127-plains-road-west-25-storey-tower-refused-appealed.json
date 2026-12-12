@@ -1,5 +1,5 @@
 {
-  "headline": "127 Plains Rd. W.: Council refused the Aldershot tower in 2025; City page now says approve",
+  "headline": "127 Plains Rd. W. tower, refused by Council, now shows as approved at tribunal",
   "homeHeadline": "127 Plains Rd. W. tower shown as approved at Ontario Land Tribunal",
   "dek": "Council refused Losani's 24-storey, 240-home proposal on Aug. 13, 2025. The City's project page, updated Nov. 24, 2026, now shows Approved at OLT, with a tribunal decision dated Sept. 29, 2026.",
   "summary": "City page now shows the 127 Plains Rd. W. tower as approved at the Ontario Land Tribunal after Council refused it.",
@@ -122,6 +122,13 @@
     {
       "date": "2026-12-07",
       "text": "Updated to reflect the City's project page, which now shows the proposal as approved at the Ontario Land Tribunal. The Nov. 11 version reported the file as appealed."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Reworded the headline, which read \"City page now says approve\".",
+      "kind": "status"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-12",
+  "newsDate": "2026-11-11"
 }

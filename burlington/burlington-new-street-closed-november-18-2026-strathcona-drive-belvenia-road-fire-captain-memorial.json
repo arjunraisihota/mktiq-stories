@@ -5,15 +5,15 @@
     "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "New Street closes between Strathcona Drive and Belvenia Road on Wednesday morning for a Burlington Fire memorial",
-  "dek": "The City says New Street will be fully closed from about 9:15 to 11:30 a.m. on November 18 for a funeral procession and memorial for Acting Burlington Fire Captain Tony Vono. Part of Belvenia Road closes from 9:15 to 9:45 a.m.",
-  "summary": "New Street is closed between Strathcona Drive and Belvenia Road on November 18 from about 9:15 to 11:30 a.m., the City says.",
+  "headline": "New Street closure set for Nov. 18 for a Burlington Fire memorial",
+  "dek": "The City said New Street would be fully closed from about 9:15 to 11:30 a.m. on November 18, 2026 for a funeral procession and memorial for Acting Burlington Fire Captain Tony Vono, with part of Belvenia Road closed from 9:15 to 9:45 a.m.",
+  "summary": "New Street was set to close between Strathcona Drive and Belvenia Road on November 18, 2026, from about 9:15 to 11:30 a.m.",
   "tldr": [
-    "New Street is fully closed between Strathcona Drive and Belvenia Road from approximately 9:15 a.m. to 11:30 a.m. on Wednesday, November 18, 2026, the City says.",
-    "Belvenia Road is closed between Longmoor Drive and New Street from 9:15 a.m. to 9:45 a.m. for a memorial march.",
-    "Burlington Transit will be on detour during the closures, and the City asks drivers to follow posted detour signs and allow extra time."
+    "New Street was scheduled to close between Strathcona Drive and Belvenia Road from about 9:15 to 11:30 a.m. on Wednesday, November 18, 2026, the City said.",
+    "Belvenia Road was to close between Longmoor Drive and New Street from 9:15 to 9:45 a.m. for a memorial march.",
+    "The City said Burlington Transit would be on detour during the closures."
   ],
-  "whyItMatters": "New Street is closed to traffic for more than two hours on a weekday morning, with Burlington Transit on detour, and residents along the route may have brief delays getting in and out.",
+  "whyItMatters": "The notice covered more than two hours of a weekday morning, with Burlington Transit on detour and possible access delays for residents along the route.",
   "publishedAt": "2026-11-17",
   "author": "BurlingtonIQ Newsroom",
   "topic": "transit",
@@ -23,7 +23,7 @@
   "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "New Street closed Nov. 18: Strathcona to Belvenia, 9:15 a.m.",
-  "seoDescription": "New Street in Burlington is closed between Strathcona Dr. and Belvenia Rd. on Nov. 18, 2026, about 9:15 to 11:30 a.m., for a Burlington Fire memorial.",
+  "seoDescription": "Burlington's notice closed New Street between Strathcona Drive and Belvenia Road on Nov. 18, 2026, about 9:15 to 11:30 a.m., for a Burlington Fire memorial.",
   "keyDates": [
     {
       "date": "2026-11-18",
@@ -121,7 +121,7 @@
       "retrieved": "2026-11-17"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "seeAlso": [
     {
       "lead": "Current closures:",
@@ -134,6 +134,11 @@
     {
       "date": "2026-12-08",
       "text": "The one-morning closure of New Street and Belvenia Road on November 18 is over; the City's notice is no longer online and no later New Street closure appears in its current road closure notices.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The closure was on November 18, 2026 only. Headline, dek, summary and key points no longer describe it as upcoming.",
       "kind": "status"
     }
   ]

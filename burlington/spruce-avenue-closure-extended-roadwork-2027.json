@@ -13,9 +13,9 @@
     "The City says supply-chain issues and utility conflicts delayed the watermain, pushing Spruce Avenue road work to 2027, with completion expected in spring or summer.",
     "Update, November 19: leaf pickup in the project area, scheduled for November 23 to 27, will instead be done by the contractor in early December."
   ],
-  "whyItMatters": "Drivers and residents around Spruce Avenue face a closure that runs into December and a second construction season next year.",
+  "whyItMatters": "Drivers and residents around Spruce Avenue face a closure that now runs to April or May 2027 and a second construction season.",
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "eventDate": "2026-09-29",
   "author": "BurlingtonIQ Newsroom",
   "topic": "transit",
@@ -28,10 +28,10 @@
   "seoDescription": "Burlington's Spruce Avenue closure at Shoreacres Creek is extended to April or May 2027 after watermain tunnelling delays; road work finishes by summer 2027.",
   "keyDates": [
     {
-      "date": "2026-12-01",
+      "date": "2027-04-01",
       "precision": "month",
-      "label": "Spruce Avenue watermain work expected to finish",
-      "detail": "The extended road closure lasts until this work is complete.",
+      "label": "Spruce Avenue closure expected to end (April or May 2027)",
+      "detail": "The City's extended estimate for reopening the closed section.",
       "kind": "milestone"
     }
   ],
@@ -154,6 +154,12 @@
       "date": "2026-12-08",
       "text": "The City's project page now says the Spruce Avenue road closure at Shoreacres Creek has been extended to April or May 2027 because of problems in the final stage of the watermain tunnelling beneath the creek.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "\"Why it matters\" and the key date still had the closure ending in December 2026. The City now says April or May 2027.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-10-08"
 }

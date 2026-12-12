@@ -5,16 +5,16 @@
     "at": "2026-09-06"
   },
   "slug": "wyecroft-road-extension-under-construction",
-  "headline": "When does the Wyecroft Road bridge open? Halton Region says Friday, November 20, 2026",
-  "dek": "Halton Region says the Wyecroft Road extension and its bridge across Bronte Creek into Burlington open to traffic on the evening of Friday, November 20, 2026. Intermittent construction work and lane restrictions may continue.",
-  "summary": "Halton Region says the four-lane bridge over Bronte Creek opens the evening of November 20, 2026.",
+  "headline": "The Wyecroft Road bridge into Burlington is open, Halton Region says",
+  "dek": "Halton Region's project page says the Wyecroft Road extension and its bridge across Bronte Creek are open to the public; the Region announced a November 20, 2026 opening. Intermittent construction work and lane restrictions may continue.",
+  "summary": "Halton Region says the four-lane Wyecroft Road bridge over Bronte Creek is open; it announced a November 20 opening.",
   "tldr": [
-    "Halton Region says the Wyecroft Road extension and its four-lane bridge over Bronte Creek into Burlington open to traffic on the evening of November 20, 2026.",
+    "Halton Region announced the Wyecroft Road extension and its four-lane bridge over Bronte Creek into Burlington would open after 6 p.m. on November 20, 2026; its project page now says they are open to the public.",
     "The Region says intermittent construction work may continue after the opening and lane restrictions may be implemented."
   ],
-  "whyItMatters": "The new crossing adds a cross-boundary route into Burlington, and residents now have an opening date.",
+  "whyItMatters": "The crossing adds a cross-boundary route between Oakville and Burlington.",
   "publishedAt": "2026-09-06",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-12",
   "author": "OakvilleIQ Newsroom",
   "topic": "transit",
   "alsoIn": [
@@ -27,8 +27,8 @@
   "trackerItems": [
     "wyecroft-extension"
   ],
-  "seoTitle": "When does the Wyecroft Road bridge open? November 20, 2026",
-  "seoDescription": "Halton Region says the Wyecroft Road bridge over Bronte Creek opens to traffic the evening of November 20, 2026. What was built and what it changes.",
+  "seoTitle": "Wyecroft Road bridge to Burlington is open",
+  "seoDescription": "Halton Region's Wyecroft Road extension and bridge over Bronte Creek, set to open the evening of November 20, 2026, is open. What was built.",
   "keyDates": [
     {
       "date": "2026-11-20",
@@ -160,7 +160,7 @@
         {
           "label": "Opening",
           "detail": "Halton Region says the road and bridge open to traffic on the evening of November 20, 2026.",
-          "state": "now"
+          "state": "done"
         },
         {
           "label": "Remaining work",
@@ -207,5 +207,13 @@
       "label": "Wyecroft Road bridge over Bronte Creek opens",
       "href": "/news/wyecroft-road-extension-bridge-bronte-creek-opens-november-20-2026-oakville-burlington/"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The bridge has opened. Headline, dek, summary and key points no longer ask when it will.",
+      "kind": "status"
+    }
+  ],
+  "newsDate": "2026-09-06"
 }
