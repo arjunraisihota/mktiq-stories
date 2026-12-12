@@ -1,0 +1,41 @@
+{
+  "slug": "south-niagara-hospital-well-certification-design-2028",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "South Niagara Hospital is pursuing WELL building certification, with 2028 opening",
+  "dek": "Niagara Health says it is on track to be the first hospital in Canada to earn the designation.",
+  "summary": "Niagara Health says it is on track to be the first hospital in Canada to earn the designation.",
+  "publishedAt": "2026-12-12",
+  "author": "WellandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Niagara Health says the South Niagara Hospital is enrolled to pursue WELL Certification, a building standard covering things such as air and water quality, access to nature, light and comfort."
+    },
+    {
+      "kind": "p",
+      "text": "The project received WELL precertification in 2024, and Niagara Health anticipates full certification after the hospital opens in 2028. It says the hospital is on track to be the first in Canada to achieve the designation."
+    },
+    {
+      "kind": "p",
+      "text": "The design includes 14 therapeutic gardens and terraces."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara Health",
+      "title": "\"We're not just building a hospital\": South Niagara Hospital on track to become Canada's First WELL Certified Hospital",
+      "url": "https://www.niagarahealth.on.ca/site/news/2026/12/01/were-not-just-building-a-hospital-south-niagara-hospital-on-track-to-become-canadas-first-well-certified-hospital",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-01"
+    }
+  ],
+  "newsDate": "2026-12-01",
+  "seoTitle": "South Niagara Hospital pursues WELL certification"
+}

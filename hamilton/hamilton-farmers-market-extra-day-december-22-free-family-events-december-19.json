@@ -1,0 +1,74 @@
+{
+  "slug": "hamilton-farmers-market-extra-day-december-22-free-family-events-december-19",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Hamilton Farmers' Market adds Dec. 22 market day and plans free Dec. 19 events",
+  "dek": "Regular operating hours resume Saturday, Jan. 2, 2027, the market says.",
+  "summary": "Regular operating hours resume Saturday, Jan. 2, 2027, the market says.",
+  "publishedAt": "2026-12-12",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Hamilton Farmers' Market says it will open on Tuesday, Dec. 22, as an extra market day before Christmas, and resume regular operating hours on Saturday, Jan. 2, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "On Saturday, Dec. 19, a free drop-in ornament decorating activity for all ages runs from 10 a.m. to 2 p.m. in the York Boulevard event space."
+    },
+    {
+      "kind": "p",
+      "text": "The same day, a free storytime with gritLIT features author Zalika Reid-Benta reading her picture book The Twelve Days of Jamaican Christmas at 10:15 and 11:15 a.m."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Farmers' Market",
+      "title": "2026 Holiday Hours",
+      "url": "https://hamiltonfarmersmarket.ca/holiday-hours-2026/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-04"
+    },
+    {
+      "publisher": "Hamilton Farmers' Market",
+      "title": "Ornament decorating",
+      "url": "https://hamiltonfarmersmarket.ca/ornament-decorating-2026/",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "Hamilton Farmers' Market",
+      "title": "Christmas Storytime with gritLIT",
+      "url": "https://hamiltonfarmersmarket.ca/sat-dec-19-christmas-storytime-with-gritlit/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "newsDate": "2026-12-04",
+  "seeAlso": [
+    {
+      "lead": "More:",
+      "label": "Holiday events in Hamilton",
+      "href": "/holiday-events/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Free family events",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Extra market day",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Hamilton Farmers' Market adds Dec. 22 market day"
+}

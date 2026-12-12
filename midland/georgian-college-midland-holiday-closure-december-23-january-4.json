@@ -1,0 +1,55 @@
+{
+  "slug": "georgian-college-midland-holiday-closure-december-23-january-4",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Georgian College, including its Midland library, closes Dec. 23 for the holidays",
+  "dek": "All Georgian campuses reopen Monday, Jan. 4, 2027, the college says.",
+  "summary": "All Georgian campuses reopen Monday, Jan. 4, 2027, the college says.",
+  "publishedAt": "2026-12-12",
+  "author": "MidlandIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Georgian College says all of its campuses will close for the holiday season at the end of the business day on Wednesday, Dec. 23, and reopen on Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The college says the Midland campus library follows the same dates, closing at the end of the day Dec. 23 and reopening Jan. 4."
+    },
+    {
+      "kind": "p",
+      "text": "Some services will continue remotely or with adjusted hours during the break, so students should check the college's holiday list before counting on a particular service."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Georgian College",
+      "title": "What's open and closed for the holidays 2026",
+      "url": "https://www.georgiancollege.ca/blog/newsroom/whats-open-and-closed-for-the-holidays-2026/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Campuses close at end of business day",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Campuses reopen",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Georgian College Midland closes Dec. 23 to Jan. 4"
+}

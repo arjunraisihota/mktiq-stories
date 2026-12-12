@@ -1,0 +1,66 @@
+{
+  "slug": "selwyn-holiday-office-landfill-waste-link-bus-schedule-2026",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Selwyn moves Christmas and New Year's Day garbage pickup to Saturdays",
+  "dek": "The township also lists holiday closures for its office, Smith Landfill and The Link bus.",
+  "summary": "The township also lists holiday closures for its office, Smith Landfill and The Link bus.",
+  "publishedAt": "2026-12-12",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Selwyn Township says garbage and recycling collection for Friday, Dec. 25, will take place Saturday, Dec. 26, and collection for Friday, Jan. 1, will take place Saturday, Jan. 2. Other routes are unchanged."
+    },
+    {
+      "kind": "p",
+      "text": "The municipal office closes at noon on Dec. 24, stays closed Dec. 25 to Jan. 1 and returns to regular hours Jan. 2."
+    },
+    {
+      "kind": "p",
+      "text": "Smith Landfill is open 9 a.m. to 1 p.m. on Dec. 24 and 31, closed Dec. 25 to 28 and Jan. 1, and open 9 a.m. to 4 p.m. on Dec. 29 and 30."
+    },
+    {
+      "kind": "p",
+      "text": "The Link bus will not run Dec. 25 to 27 or Jan. 1 and 2, and it ends early on Dec. 24 and 31."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Selwyn Township",
+      "title": "Holiday Hours & Waste Collection Changes",
+      "url": "https://www.selwyntownship.ca/news/posts/holiday-hours-waste-collection-changes/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-01"
+    }
+  ],
+  "newsDate": "2026-12-01",
+  "seeAlso": [
+    {
+      "lead": "More:",
+      "label": "Peterborough-area yard waste and collection",
+      "href": "/yard-waste/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "Christmas Day collection moves here",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "New Year's Day collection moves here",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Selwyn holiday garbage pickup and closures 2026"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "burlington-snake-road-reconstruction-completion-end-of-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Snake Road work in Burlington now due to be largely done at end of December",
+  "dek": "The City says the project from Old York Road to the CN Rail bridge ran into delays.",
+  "summary": "The City says the project from Old York Road to the CN Rail bridge ran into delays.",
+  "publishedAt": "2026-12-12",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Burlington says Snake Road reconstruction, from Old York Road to the CN Rail bridge at the city limit, will be substantially completed at the end of December 2026. It says the project experienced some delays."
+    },
+    {
+      "kind": "p",
+      "text": "The work includes full asphalt replacement, replacing steel beam guiderail and localized storm culvert replacement. The City says speed tables have been installed within the project limits in response to residents' concerns about speed and safety."
+    },
+    {
+      "kind": "p",
+      "text": "Construction signs will be posted, and the City asks drivers to obey them. Project updates are posted on the City's website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "Snake Road Minor Reconstruction",
+      "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/snake-road-minor-reconstruction/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-10"
+    }
+  ],
+  "newsDate": "2026-12-10",
+  "seeAlso": [
+    {
+      "lead": "More:",
+      "label": "Burlington road closures",
+      "href": "/road-closures/"
+    }
+  ],
+  "seoTitle": "Snake Road work, Burlington: end of December"
+}

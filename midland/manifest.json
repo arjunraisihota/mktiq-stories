@@ -1,6 +1,11 @@
 {
- "version": "2026-12-12T15:03:06.073Z",
+ "version": "2026-12-12T19:17:54.926Z",
  "stories": [
+  {
+   "slug": "georgian-college-midland-holiday-closure-december-23-january-4",
+   "v": "17050d01eb",
+   "d": "2026-12-09"
+  },
   {
    "slug": "midland-150-albert-street-pickleball-facility-zoning-public-meeting-dec-9",
    "v": "47f344c338",
@@ -110,6 +115,16 @@
    "slug": "midland-winter-road-and-sidewalk-clearing-targets-plow-tracker-carts-hydrants",
    "v": "80dcaba2ad",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "penetanguishene-2027-budget-draft-one-council-december-9",
+   "v": "3d16a43e2d",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "waypoint-at-home-ontario-health-quality-innovation-award",
+   "v": "f26f780572",
+   "d": "2026-12-03"
   }
  ],
  "removed": []

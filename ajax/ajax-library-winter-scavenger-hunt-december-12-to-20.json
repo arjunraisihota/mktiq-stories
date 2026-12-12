@@ -1,0 +1,60 @@
+{
+  "slug": "ajax-library-winter-scavenger-hunt-december-12-to-20",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Ajax library scavenger hunt runs Dec. 12 to 20 at all branches",
+  "dek": "The library also lists holiday craft and movie sessions on Dec. 28 and 30.",
+  "summary": "The library also lists holiday craft and movie sessions on Dec. 28 and 30.",
+  "publishedAt": "2026-12-12",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Ajax Public Library's Sheldon's Winter Wonderland Scavenger Hunt runs from Saturday, Dec. 12, to Sunday, Dec. 20, at all branches."
+    },
+    {
+      "kind": "p",
+      "text": "Participants pick up an entry form at any branch, look for Sheldon and hand in the completed form at a front desk for a chance to win a prize pack. The library says winners will be contacted Dec. 29."
+    },
+    {
+      "kind": "p",
+      "text": "The holiday listing also includes New Year crafts at McLean Branch on Monday, Dec. 28, from 10 to 11:30 a.m., and a holiday craft and movie session at Main Branch on Wednesday, Dec. 30, from 9:30 a.m. to noon."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Winter Wonderland Holiday Events",
+      "url": "https://ajaxlibrary.ca/holidayevents",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "More:",
+      "label": "Holiday events in Ajax",
+      "href": "/holiday-events/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "Scavenger hunt begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Scavenger hunt ends",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Ajax library scavenger hunt, Dec. 12 to 20"
+}

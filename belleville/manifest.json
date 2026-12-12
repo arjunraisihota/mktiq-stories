@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T15:07:20.247Z",
+ "version": "2026-12-12T19:17:54.898Z",
  "stories": [
   {
    "slug": "belleville-driver-charged-dangerous-operation-moira-street-west-elgin-street-dec-3",
@@ -85,6 +85,11 @@
    "slug": "hpedsb-winter-break-dec-21-jan-1-board-closure-dec-24-2026",
    "v": "43a099b0c2",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "hpedsb-words-matter-second-year-harmony-movement",
+   "v": "a42fc609ce",
+   "d": "2026-12-03"
   }
  ],
  "removed": []

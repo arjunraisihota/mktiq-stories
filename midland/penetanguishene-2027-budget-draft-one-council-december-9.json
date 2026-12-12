@@ -1,0 +1,53 @@
+{
+  "slug": "penetanguishene-2027-budget-draft-one-council-december-9",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Penetanguishene council keeps community funding requests in 2027 draft budget",
+  "dek": "Figures, including $547,457 for the public library, are still subject to final approval.",
+  "summary": "Figures, including $547,457 for the public library, are still subject to final approval.",
+  "publishedAt": "2026-12-12",
+  "author": "MidlandIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Penetanguishene council held its first 2027 budget meeting on Dec. 9 and approved leaving community financial requests in the budget for further consideration."
+    },
+    {
+      "kind": "p",
+      "text": "They include $547,457 for the Penetanguishene Public Library's operating budget, $148,299 for the Severn Sound Environmental Association and $43,400 for the Huronia Airport Commission."
+    },
+    {
+      "kind": "p",
+      "text": "The library board and the association are asked to present their requests at the Draft #2 meeting on Jan. 13, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says items in the first draft do not represent final approval and may be changed, deferred or removed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Penetanguishene",
+      "title": "Special Council Highlights: December 9, 2026",
+      "url": "https://www.penetanguishene.ca/news/special-council-highlights-december-9-2026/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-10"
+    }
+  ],
+  "newsDate": "2026-12-10",
+  "keyDates": [
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Budget Draft #2 meeting",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Penetanguishene 2027 draft budget: first meeting"
+}

@@ -1,6 +1,11 @@
 {
- "version": "2026-12-12T15:02:26.688Z",
+ "version": "2026-12-12T19:17:54.940Z",
  "stories": [
+  {
+   "slug": "fleming-college-panama-ifarhu-agreement-sutherland-campus",
+   "v": "55b9406204",
+   "d": "2026-12-08"
+  },
   {
    "slug": "peterborough-2027-waste-management-calendar-pickup-locations",
    "v": "deae94eb53",
@@ -30,6 +35,11 @@
    "slug": "peterborough-building-faster-fund-1-65-million-545-housing-starts-2025",
    "v": "9887c3fd9d",
    "d": "2026-07-15"
+  },
+  {
+   "slug": "peterborough-city-square-outdoor-skating-on-hold-warm-weather",
+   "v": "42226fc66d",
+   "d": "2026-12-09"
   },
   {
    "slug": "peterborough-council-dec-7-175-murray-heritage-transit-driver-barriers-third-budget-session",
@@ -140,6 +150,11 @@
    "slug": "peterborough-water-master-plan-underway-drinking-water-system-growth-2051",
    "v": "0da449d53f",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "selwyn-holiday-office-landfill-waste-link-bus-schedule-2026",
+   "v": "7cc5116c18",
+   "d": "2026-12-01"
   }
  ],
  "removed": []

@@ -1,0 +1,68 @@
+{
+  "slug": "oakville-halton-2027-budget-drop-in-sessions-january-2027",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Halton's 2027 budget proposal: Oakville drop-in sessions set for Jan. 7 and 9",
+  "dek": "Comments through the Region's budget feedback form are due Jan. 12.",
+  "summary": "Comments through the Region's budget feedback form are due Jan. 12.",
+  "publishedAt": "2026-12-12",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Halton Region released its staff-proposed 2027 Budget and Business Plan on Dec. 11. It includes a $13.3 million increase, to $159.5 million, for water and wastewater state-of-good-repair work, and $12.0 million to implement new curbside collection contracts and invest in waste system improvements."
+    },
+    {
+      "kind": "p",
+      "text": "Oakville has a drop-in session Thursday, Jan. 7, from 7 to 8 p.m. at Town Hall, 1225 Trafalgar Rd. Another is listed for Saturday, Jan. 9, from 10 to 11 a.m. at the Halton Regional Centre, 1151 Bronte Rd., and a virtual session follows that day from 1 to 2 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "Residents can send comments through the budget feedback form until Jan. 12, email budget@halton.ca or call 311. Regional Council is scheduled to consider the Chair's proposed budget on Feb. 10, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Staff-Proposed 2027 Budget and Business Plan",
+      "url": "https://www.halton.ca/news/media-releases/2026/staff-proposed-2027-budget-and-business-plan",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11",
+  "seeAlso": [
+    {
+      "lead": "Related:",
+      "label": "Oakville's 2027 town budget",
+      "href": "/town-hall/budget-2027/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Oakville drop-in session",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Feedback form closes",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-10",
+      "precision": "day",
+      "label": "Council considers proposed budget",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Halton 2027 budget: Oakville drop-ins Jan. 7 and 9"
+}

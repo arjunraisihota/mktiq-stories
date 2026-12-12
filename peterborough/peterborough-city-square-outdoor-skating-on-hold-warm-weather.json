@@ -1,0 +1,48 @@
+{
+  "slug": "peterborough-city-square-outdoor-skating-on-hold-warm-weather",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Warm weather delays outdoor skating at Peterborough's Quaker Foods City Square",
+  "dek": "As of Dec. 9, the City said the rink will open once temperatures allow.",
+  "summary": "As of Dec. 9, the City said the rink will open once temperatures allow.",
+  "publishedAt": "2026-12-12",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Peterborough said on Dec. 9 that outdoor skating at Quaker Foods City Square, 215 Charlotte St., was on hold because of warm weather."
+    },
+    {
+      "kind": "p",
+      "text": "Crews need a sustained stretch of cold to prepare and maintain the ice. The City said it is monitoring conditions and will open the rink as soon as temperatures allow."
+    },
+    {
+      "kind": "p",
+      "text": "In the meantime, the City points skaters to weekly drop-in skating at the Miskin Law Community Complex, 271 Lansdowne St. W. Schedules and costs are at peterborough.ca/arenas."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Outdoor skating at Quaker Foods City Square on hold due to warm weather",
+      "url": "https://www.peterborough.ca/news/posts/outdoor-skating-at-quaker-foods-city-square-on-hold-due-to-warm-weather/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09",
+  "seeAlso": [
+    {
+      "lead": "More:",
+      "label": "Peterborough recreation",
+      "href": "/recreation/"
+    }
+  ],
+  "seoTitle": "Peterborough City Square skating delayed"
+}

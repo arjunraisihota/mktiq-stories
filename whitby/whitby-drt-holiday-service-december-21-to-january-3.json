@@ -1,0 +1,64 @@
+{
+  "slug": "whitby-drt-holiday-service-december-21-to-january-3",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "DRT holiday schedules start Dec. 21; Route 905 runs less often from Whitby Station",
+  "dek": "Several Durham Region Transit routes move to a holiday weekday schedule until Jan. 3.",
+  "summary": "Several Durham Region Transit routes move to a holiday weekday schedule until Jan. 3.",
+  "publishedAt": "2026-12-12",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Durham Region Transit says it will adjust schedules from Dec. 21, 2026, to Jan. 3, 2027, because fewer people travel over the holidays."
+    },
+    {
+      "kind": "p",
+      "text": "On weekdays in that period, Routes 216, 301, 319, 900, 901, 902, 905, 915 and 916 follow a holiday weekday schedule, and Routes 920 and 921 are suspended. Other routes keep their regular weekday schedules."
+    },
+    {
+      "kind": "p",
+      "text": "Route 905 between Whitby Station and Windfields Farm Drive will run every 30 minutes instead of every 15."
+    },
+    {
+      "kind": "p",
+      "text": "Special and weekend schedules apply on some dates, including Dec. 25 and 26 and Jan. 1, so check DRT's page before travelling."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Service updates",
+      "url": "https://www.durhamregiontransit.com/routes-and-schedules/december-2026-service-updates/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "More:",
+      "label": "Whitby transit",
+      "href": "/transit/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Holiday schedules begin",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Last day of holiday schedules",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Whitby DRT holiday schedules, Dec. 21 to Jan. 3"
+}

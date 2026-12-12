@@ -1,0 +1,54 @@
+{
+  "slug": "pickering-drt-route-118-extends-wonder-drive-seaton-january-4-2027",
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "DRT Route 118 to run via Wonder Drive in Seaton from Jan. 4",
+  "dek": "Durham Region Transit also plans trip time adjustments on Routes 112, 900 and 920.",
+  "summary": "Durham Region Transit also plans trip time adjustments on Routes 112, 900 and 920.",
+  "publishedAt": "2026-12-12",
+  "author": "PickeringIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Durham Region Transit says Route 118 will be extended to operate via Wonder Drive in Seaton, effective Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Trip times on Route 118 will be adjusted to fit the added travel. DRT lists the new schedule as coming soon."
+    },
+    {
+      "kind": "p",
+      "text": "Some trip times will also be adjusted on Routes 112, 900 and 920 to improve reliability, according to the same notice."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Service updates",
+      "url": "https://www.durhamregiontransit.com/routes-and-schedules/december-2026-service-updates/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "More:",
+      "label": "Pickering transit",
+      "href": "/transit/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "January service changes take effect",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "DRT Route 118 to use Wonder Drive from Jan. 4"
+}
