@@ -1,0 +1,79 @@
+{
+  "slug": "conservation-halton-christmas-tree-drop-off-jan-9-2027",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Conservation Halton takes used Christmas trees Jan. 9 for creek restoration",
+  "dek": "The drop-off is at the authority's Britannia Road office parking lot in Burlington, 9:30 a.m. to 2 p.m.",
+  "summary": "Residents can drop off Christmas trees at 2596 Britannia Road, Burlington, on Saturday, Jan. 9, 2027, to be used in local creek restoration.",
+  "tldr": [
+    "The drop-off runs Saturday, Jan. 9, from 9:30 a.m. to 2 p.m.",
+    "The site is 2596 Britannia Road in Burlington.",
+    "Remove all ornaments, tinsel and decorations first."
+  ],
+  "whyItMatters": "It gives Milton households a way to put a used tree to work in local watersheds.",
+  "publishedAt": "2026-12-12",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Christmas tree drop-off for creek restoration Jan. 9",
+  "seoDescription": "Conservation Halton accepts used Christmas trees Jan. 9, 2027, at 2596 Britannia Road, Burlington, for creek restoration.",
+  "eventDate": "2027-01-09",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2027-01-09",
+      "precision": "day",
+      "label": "Christmas tree drop-off, 9:30 a.m. to 2 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Conservation Halton says donated trees help improve aquatic habitat, stabilize stream banks and support healthier watersheds."
+    },
+    {
+      "kind": "facts",
+      "caption": "Christmas Tree Drop-off",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, Jan. 9, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "9:30 a.m. to 2 p.m."
+        },
+        {
+          "label": "Place",
+          "value": "Conservation Halton Administration Office parking lot, 2596 Britannia Road, Burlington"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Trees must be free of ornaments, tinsel and decorations before they are donated."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Conservation Halton at https://www.conservationhalton.ca/event/annual-christmas-tree-drop-off-2/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Conservation Halton",
+      "title": "Annual Christmas Tree Drop-off",
+      "url": "https://www.conservationhalton.ca/event/annual-christmas-tree-drop-off-2/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

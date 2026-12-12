@@ -1,0 +1,89 @@
+{
+  "slug": "richmond-hill-2027-recreation-registration-dates",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Richmond Hill residents can register for spring 2027 programs from Feb. 23",
+  "dek": "Winter program registration is already open; summer sign-up starts May 25 for residents.",
+  "summary": "The City of Richmond Hill says winter program registration is open, with resident registration for spring 2027 on Feb. 23 and for summer 2027 on May 25.",
+  "tldr": [
+    "Winter program registration is open now.",
+    "Spring 2027: residents Feb. 23, non-residents March 2.",
+    "Summer 2027: residents May 25, non-residents June 1."
+  ],
+  "whyItMatters": "Residents get a week's head start on non-residents for spring and summer programs.",
+  "publishedAt": "2026-12-12",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Richmond Hill 2027 recreation registration dates",
+  "seoDescription": "Richmond Hill winter registration is open; residents register for spring 2027 from Feb. 23 and summer from May 25.",
+  "eventDate": "2027-02-23",
+  "dateKind": "registration",
+  "keyDates": [
+    {
+      "date": "2027-02-23",
+      "precision": "day",
+      "label": "Resident spring registration",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-05-25",
+      "precision": "day",
+      "label": "Resident summer registration",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "facts",
+      "caption": "Registration dates",
+      "rows": [
+        {
+          "label": "Winter programs",
+          "value": "Open now"
+        },
+        {
+          "label": "Spring 2027, residents",
+          "value": "Tuesday, Feb. 23, 2027"
+        },
+        {
+          "label": "Spring 2027, non-residents",
+          "value": "Tuesday, March 2, 2027"
+        },
+        {
+          "label": "Summer 2027, residents",
+          "value": "Tuesday, May 25, 2027"
+        },
+        {
+          "label": "Summer 2027, non-residents",
+          "value": "Tuesday, June 1, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Programs are searched and booked through the city's ActiveRH online registration system. Staff at local community centres can help, or residents can email recreation@richmondhill.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Richmond Hill at https://www.richmondhill.ca/parks-recreation-culture/recreation-and-sports/register-for-recreation-programs/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Register for Recreation Programs",
+      "url": "https://www.richmondhill.ca/parks-recreation-culture/recreation-and-sports/register-for-recreation-programs/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

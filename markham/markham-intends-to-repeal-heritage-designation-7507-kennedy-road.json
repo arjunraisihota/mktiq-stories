@@ -1,0 +1,71 @@
+{
+  "slug": "markham-intends-to-repeal-heritage-designation-7507-kennedy-road",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Markham plans to repeal heritage designation of 7507 Kennedy Road house",
+  "dek": "The city cites an Ontario Land Tribunal decision from April; objections are due Jan. 10, 2027.",
+  "summary": "A notice dated Dec. 11 says Markham Council intends to repeal By-law 2024-145, which designates the John and Elizabeth Smith House at 7507 Kennedy Road.",
+  "tldr": [
+    "The repeal would remove the property's heritage status.",
+    "The city says it follows an Ontario Land Tribunal decision dated April 23, 2026.",
+    "Written objections must reach the City Clerk by 4:30 p.m. on Jan. 10, 2027."
+  ],
+  "whyItMatters": "Anyone may object, and Council considers objections in its deliberation.",
+  "publishedAt": "2026-12-12",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Markham to repeal 7507 Kennedy Road heritage designation",
+  "seoDescription": "Markham gives notice it intends to repeal the heritage designation of 7507 Kennedy Road. Objections are due Jan. 10, 2027.",
+  "dateKind": "announcement",
+  "newsDate": "2026-12-11",
+  "keyDates": [
+    {
+      "date": "2027-01-10",
+      "precision": "day",
+      "label": "Objections due by 4:30 p.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Markham has given notice under the Ontario Heritage Act that Council intends to repeal By-law 2024-145 in its entirety. The by-law designates the John and Elizabeth Smith House at 7507 Kennedy Road."
+    },
+    {
+      "kind": "p",
+      "text": "According to the notice, the step follows the tribunal's April 23, 2026, decision, which found the city had acted outside its legislated authority under subsection 29(1) of the Act."
+    },
+    {
+      "kind": "section",
+      "heading": "How to object",
+      "id": "how-to-object"
+    },
+    {
+      "kind": "p",
+      "text": "A Notice of Objection, with reasons and relevant facts, can be emailed to clerkspublic@markham.ca, sent by registered mail or dropped off at the Clerk's Department, 101 Town Centre Blvd. The deadline is 4:30 p.m. on Jan. 10, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Markham at https://www.markham.ca/sites/default/files/2026-12/Municipal%20Notice%20-%207507%20Kennedy%20Road.pdf."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Notice of Intention to Repeal a Designation By-law, 7507 Kennedy Road",
+      "url": "https://www.markham.ca/sites/default/files/2026-12/Municipal%20Notice%20-%207507%20Kennedy%20Road.pdf",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ]
+}

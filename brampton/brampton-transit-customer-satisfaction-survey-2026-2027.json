@@ -1,0 +1,60 @@
+{
+  "slug": "brampton-transit-customer-satisfaction-survey-2026-2027",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Brampton Transit asks riders to rate its service until Jan. 29",
+  "dek": "The short customer satisfaction survey opened Dec. 10.",
+  "summary": "Brampton Transit's Customer Satisfaction Survey is open from Thursday, Dec. 10, 2026, to Friday, Jan. 29, 2027.",
+  "tldr": [
+    "The survey closes Jan. 29, 2027.",
+    "It asks about the services Brampton Transit provides and how they could be better."
+  ],
+  "whyItMatters": "Riders have about seven weeks to say what should improve.",
+  "publishedAt": "2026-12-12",
+  "author": "BramptonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton Transit rider survey open until Jan. 29",
+  "seoDescription": "Brampton Transit's customer satisfaction survey is open from Dec. 10, 2026, to Jan. 29, 2027.",
+  "dateKind": "announcement",
+  "newsDate": "2026-12-10",
+  "keyDates": [
+    {
+      "date": "2027-01-29",
+      "precision": "day",
+      "label": "Survey closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Brampton says the short survey is designed to help identify opportunities for improvement and support work to enhance service."
+    },
+    {
+      "kind": "p",
+      "text": "The link is on the City's Transit Updates page. The Brampton Transit Contact Centre, 905-874-2999, can provide more information."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Brampton at https://www.brampton.ca/EN/residents/transit/service-alerts/Pages/Transit-Updates.aspx."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Transit Updates: Customer Satisfaction Survey",
+      "url": "https://www.brampton.ca/EN/residents/transit/service-alerts/Pages/Transit-Updates.aspx",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

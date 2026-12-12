@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T17:46:36.675Z",
+ "version": "2026-12-12T19:15:00.202Z",
  "stories": [
   {
    "slug": "brampton-2026-municipal-election-certified-results-turnout-28-77-per-cent",
@@ -30,6 +30,11 @@
    "slug": "brampton-feddev-ontario-funding-produce-counter-van-der-graaf-peel-businesses",
    "v": "e78fbe87d6",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "brampton-heart-lake-bus-terminal-reopens-routes-return",
+   "v": "3c4c8b671b",
+   "d": "2026-12-07"
   },
   {
    "slug": "brampton-library-all-branches-closed-dec-24-25-26-31-and-jan-1",
@@ -67,9 +72,24 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "brampton-transit-customer-satisfaction-survey-2026-2027",
+   "v": "809b638ed9",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "brampton-transit-service-changes-january-4-new-route-219-school-special",
    "v": "39acb09a67",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "pama-brampton-winter-break-programs-musical-workshops-holiday-hours",
+   "v": "2bd9a831ce",
+   "d": "2026-11-25"
+  },
+  {
+   "slug": "peel-airport-road-sanitary-trunk-sewer-study-north-brampton",
+   "v": "c25213be37",
+   "d": "2026-12-10"
   },
   {
    "slug": "peel-west-brampton-water-wastewater-capacity-study-notice",

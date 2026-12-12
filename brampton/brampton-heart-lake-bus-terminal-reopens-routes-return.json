@@ -1,0 +1,62 @@
+{
+  "slug": "brampton-heart-lake-bus-terminal-reopens-routes-return",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Brampton's Heart Lake bus terminal reopens and routes move back",
+  "dek": "The City set the reopening for Monday, Dec. 7, returning stops for Routes 2, 7 and 28 and school specials.",
+  "summary": "Brampton Transit's Heart Lake Bus Terminal was set to reopen on Monday, Dec. 7, 2026, with temporarily relocated route stops moving back to the terminal.",
+  "tldr": [
+    "Route 2 Main and Route 28/28A Wanless stops return to the terminal.",
+    "Route 7 northbound and Route 7/7A southbound Kennedy stops also return.",
+    "School special routes 201, 202, 203, 204 and 218 are included."
+  ],
+  "whyItMatters": "Riders using the temporary on-street stops need to board at the terminal again.",
+  "publishedAt": "2026-12-12",
+  "author": "BramptonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Heart Lake bus terminal reopens in Brampton",
+  "seoDescription": "Brampton Transit's Heart Lake Bus Terminal reopening, set for Dec. 7, returns stops for Routes 2, 7, 28 and school specials.",
+  "newsDate": "2026-12-07",
+  "body": [
+    {
+      "kind": "p",
+      "text": "According to the City of Brampton, these route stops are being relocated back to the terminal effective Monday, Dec. 7:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Route 2 Main",
+        "Route 7 Kennedy northbound",
+        "Route 7/7A Kennedy southbound",
+        "Route 28/28A Wanless",
+        "School special routes 201, 202, 203, 204 and 218"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Riders who need help can call the Brampton Transit Contact Centre at 905-874-2999."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Brampton at https://www.brampton.ca/EN/residents/transit/service-alerts/Pages/Transit-Updates.aspx."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Transit Updates: Reopening of the Heart Lake Bus Terminal",
+      "url": "https://www.brampton.ca/EN/residents/transit/service-alerts/Pages/Transit-Updates.aspx",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

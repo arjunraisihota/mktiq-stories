@@ -1,0 +1,95 @@
+{
+  "slug": "crawford-lake-winter-in-the-longhouse-dec-21-jan-3",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Crawford Lake offers winter Longhouse Village tours Dec. 21 to Jan. 3",
+  "dek": "Conservation Halton's guided program runs twice a day in Milton, except on Christmas Day.",
+  "summary": "Winter in the Longhouse, a guided program at Crawford Lake Conservation Area, runs daily from Dec. 21, 2026, to Jan. 3, 2027, except Dec. 25.",
+  "tldr": [
+    "Sessions run 11 a.m. to 12:30 p.m. and 2 to 3:30 p.m.",
+    "The price is $12 per person plus gate fees; children under 2 are free.",
+    "It is booked as an add-on to a Crawford Lake park reservation."
+  ],
+  "whyItMatters": "It is a program in Milton that falls across the school winter break.",
+  "publishedAt": "2026-12-12",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Winter in the Longhouse at Crawford Lake, Dec. 21 to Jan. 3",
+  "seoDescription": "Guided winter tours of the Longhouse Village at Crawford Lake in Milton run Dec. 21 to Jan. 3, except Christmas Day.",
+  "eventDate": "2026-12-21",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Winter in the Longhouse begins",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Last day of the program",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Conservation Halton says the guided visit to the Longhouse Village explains what daily life was like in the winter months more than 600 years ago, including seasonal preparations, food, warmth and community life."
+    },
+    {
+      "kind": "facts",
+      "caption": "Winter in the Longhouse",
+      "rows": [
+        {
+          "label": "Dates",
+          "value": "Dec. 21, 2026, to Jan. 3, 2027, daily except Dec. 25"
+        },
+        {
+          "label": "Times",
+          "value": "11 a.m. to 12:30 p.m.; 2 to 3:30 p.m."
+        },
+        {
+          "label": "Place",
+          "value": "Crawford Lake Conservation Area, Milton"
+        },
+        {
+          "label": "Price",
+          "value": "$12 per person plus gate fees; under 2 free"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The program includes the guided village tour, winter tree identification, a fireside gathering, hot chocolate and a wood-branded souvenir. To book, make a Crawford Lake reservation and add the Winter in the Longhouse tour."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Conservation Halton at https://www.conservationhalton.ca/event/winter-in-the-longhouse/2026-12-21/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Conservation Halton",
+      "title": "Winter in the Longhouse",
+      "url": "https://www.conservationhalton.ca/event/winter-in-the-longhouse/2026-12-21/",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "Conservation Halton",
+      "title": "Crawford Lake",
+      "url": "https://www.conservationhalton.ca/parks/crawford-lake/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "markham-2027-recreation-registration-dates",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Markham's 2027 recreation dates: summer camp sign-up starts Feb. 9",
+  "dek": "Registration for winter programs and swim lessons opened Dec. 1; spring sign-up starts Feb. 23.",
+  "summary": "The City of Markham lists registration start times of Feb. 9 for summer camps, Feb. 23 for spring programs and June 1 for summer programs, each at 6:30 a.m.",
+  "tldr": [
+    "Winter programs and swim lessons opened for registration Dec. 1.",
+    "Summer camp registration starts Feb. 9 at 6:30 a.m.",
+    "Spring programs and swim lessons open Feb. 23."
+  ],
+  "whyItMatters": "Families can note the 2027 sign-up dates in advance.",
+  "publishedAt": "2026-12-12",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Markham 2027 recreation and camp registration dates",
+  "seoDescription": "Markham recreation registration: summer camps Feb. 9, spring programs Feb. 23 and summer programs June 1, 2027.",
+  "eventDate": "2027-02-09",
+  "dateKind": "registration",
+  "keyDates": [
+    {
+      "date": "2027-02-09",
+      "precision": "day",
+      "label": "Summer camp registration starts",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-23",
+      "precision": "day",
+      "label": "Spring program registration starts",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-06-01",
+      "precision": "day",
+      "label": "Summer program registration starts",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "facts",
+      "caption": "2027 registration dates",
+      "rows": [
+        {
+          "label": "Winter programs and swim lessons",
+          "value": "Open since Dec. 1, 2026"
+        },
+        {
+          "label": "Summer camps",
+          "value": "Preview from Feb. 1; register from Feb. 9, 6:30 a.m."
+        },
+        {
+          "label": "Spring programs and swim lessons",
+          "value": "Preview from Feb. 1; register from Feb. 23, 6:30 a.m."
+        },
+        {
+          "label": "Summer programs and swim lessons",
+          "value": "Preview from May 10; register from June 1, 6:30 a.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Registration is online through the city's program registration system after creating an account, or by phone at 905-477-5530."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Markham at https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/registration-and-general-information."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Registration and General Information",
+      "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/registration-and-general-information",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

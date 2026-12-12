@@ -1,0 +1,73 @@
+{
+  "slug": "richmond-hill-outdoor-skating-rinks-2026-27-locations-hours",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Richmond Hill lists four outdoor skating spots; all showed closed Dec. 12",
+  "dek": "They are the Richmond Green Skate Trail, a new Bayview Hill rink, Mill Pond and Lake Wilcox.",
+  "summary": "Richmond Hill's outdoor skating page lists the Richmond Green Skate Trail, the new Bayview Hill Skating Rink, Mill Pond and Lake Wilcox, each marked closed when checked Dec. 12.",
+  "tldr": [
+    "All four showed as closed on Dec. 12; check status before going.",
+    "The skate trail and Bayview Hill rink are free and open 10 a.m. to 10 p.m. daily, weather permitting.",
+    "The conditions hotline is 905-771-5490."
+  ],
+  "whyItMatters": "The rinks depend on the weather, so the city's status listing is the thing to check first.",
+  "publishedAt": "2026-12-12",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Richmond Hill outdoor skating rinks: locations and hours",
+  "seoDescription": "Richmond Hill's outdoor skating spots, hours and conditions hotline. All were listed as closed on Dec. 12.",
+  "body": [
+    {
+      "kind": "facts",
+      "caption": "Outdoor skating",
+      "rows": [
+        {
+          "label": "Richmond Green Skate Trail",
+          "value": "250-metre loop, 1300 Elgin Mills Rd. E."
+        },
+        {
+          "label": "Bayview Hill Skating Rink",
+          "value": "114 Spadina Rd., outside Bayview Hill Community Centre"
+        },
+        {
+          "label": "Mill Pond",
+          "value": "Mill Street and Trench Street"
+        },
+        {
+          "label": "Lake Wilcox",
+          "value": "North end of Lake Wilcox Park, by the Richmond Hill Canoe Club"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Admission to the skate trail and Bayview Hill rink is free and no registration is needed. Skaters bring their own skates, and hockey or shinny is not permitted. Children nine and under must be accompanied on the ice by a guardian 14 or older, and helmets are mandatory for children five and under. Both are unsupervised."
+    },
+    {
+      "kind": "p",
+      "text": "Mill Pond and Lake Wilcox have natural ice. The city says the only natural water bodies it monitors are Mill Pond and the city-run rink on Lake Wilcox, not the whole lake."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Richmond Hill at https://www.richmondhill.ca/parks-recreation-culture/recreation-and-sports/skating/outdoor-skating/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Outdoor Skating",
+      "url": "https://www.richmondhill.ca/parks-recreation-culture/recreation-and-sports/skating/outdoor-skating/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

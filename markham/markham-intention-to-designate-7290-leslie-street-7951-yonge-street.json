@@ -1,0 +1,83 @@
+{
+  "slug": "markham-intention-to-designate-7290-leslie-street-7951-yonge-street",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Markham moves to designate houses on Leslie and Yonge streets as heritage",
+  "dek": "Notices cover 7290 Leslie St. and 7951 Yonge St.; objections are due Dec. 24.",
+  "summary": "Markham Council intends to designate the Herbert and Sadie Pugsley Log House at 7290 Leslie Street and the Samuel and Mary Francis House at 7951 Yonge Street under the Ontario Heritage Act.",
+  "tldr": [
+    "The city dated both notices Nov. 24.",
+    "Written objections are due by 4:30 p.m. on Dec. 24.",
+    "If an objection is received, the matter goes back to Council."
+  ],
+  "whyItMatters": "The deadline to object to either designation is Dec. 24.",
+  "publishedAt": "2026-12-12",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Markham heritage notices: 7290 Leslie and 7951 Yonge",
+  "seoDescription": "Markham intends to designate 7290 Leslie Street and 7951 Yonge Street under the Ontario Heritage Act; objections due Dec. 24.",
+  "dateKind": "announcement",
+  "newsDate": "2026-11-24",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Objections due by 4:30 p.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The two properties",
+      "id": "properties"
+    },
+    {
+      "kind": "p",
+      "text": "The Herbert and Sadie Pugsley Log House, 7290 Leslie St., is described as a locally rare and early example of a mid-1940s ranch bungalow built of squared logs. The notice says it has stood in the German Mills Creek valley since about 1946 and was the Baha'i organization's first place of worship in the area."
+    },
+    {
+      "kind": "p",
+      "text": "The Samuel and Mary Francis House, 7951 Yonge St., is described as a locally rare, altered example of an early 20th-century Edwardian Classical dwelling in a variation of the American Foursquare form, standing since about 1916."
+    },
+    {
+      "kind": "section",
+      "heading": "How to object",
+      "id": "how-to-object"
+    },
+    {
+      "kind": "p",
+      "text": "Objections, with reasons and relevant facts, can be emailed to clerkspublic@markham.ca, sent by registered mail or dropped off at the Clerk's Department, 101 Town Centre Blvd., by 4:30 p.m. on Dec. 24."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from City of Markham at https://www.markham.ca/sites/default/files/2026-11/7290%20Leslie%20Street.pdf."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Markham",
+      "title": "Notice of Intention to Designate, 7290 Leslie Street",
+      "url": "https://www.markham.ca/sites/default/files/2026-11/7290%20Leslie%20Street.pdf",
+      "retrieved": "2026-12-12",
+      "published": "2026-11-24"
+    },
+    {
+      "publisher": "City of Markham",
+      "title": "Notice of Intention to Designate, 7951 Yonge Street",
+      "url": "https://www.markham.ca/sites/default/files/2026-11/7951%20Yonge%20Street.pdf",
+      "retrieved": "2026-12-12",
+      "published": "2026-11-24"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "pama-brampton-winter-break-programs-musical-workshops-holiday-hours",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "PAMA lines up a family musical, workshops and drop-in art over winter break",
+  "dek": "The Brampton gallery, museum and archives has activities from Dec. 19 to Jan. 3.",
+  "summary": "The Peel Art Gallery, Museum and Archives (PAMA) has announced a family musical on Dec. 19, family workshops and drop-in studio time over the winter break.",
+  "tldr": [
+    "Across the Americas in 80 Days is on Saturday, Dec. 19, from 11 a.m. to 1:30 p.m.",
+    "Workshops run Dec. 20, Jan. 2 and Jan. 3, and require registration.",
+    "PAMA is closed Dec. 25, Dec. 26 and Jan. 1."
+  ],
+  "whyItMatters": "It is a winter break option for Brampton families.",
+  "publishedAt": "2026-12-12",
+  "author": "BramptonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "PAMA winter break programs in Brampton, Dec. 19 to Jan. 3",
+  "seoDescription": "PAMA in Brampton has a family musical Dec. 19, workshops and drop-in art over winter break, with holiday hours.",
+  "eventDate": "2026-12-19",
+  "dateKind": "upcoming-event",
+  "newsDate": "2026-11-25",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Family musical at PAMA",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Camera obscura workshop",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The musical is included with admission, and PAMA members attend free. Registration is recommended because space is limited."
+    },
+    {
+      "kind": "section",
+      "heading": "Workshops and studio time",
+      "id": "workshops"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Snow globe workshop: Sunday, Dec. 20, 2 to 3:30 p.m.",
+        "Make your own squishy: Saturday, Jan. 2, 2 to 3:30 p.m.",
+        "Camera obscura: Sunday, Jan. 3, 2 to 3:30 p.m.",
+        "Drop-in abstract art: Dec. 21 to 24",
+        "Drop-in watercolour winter landscapes: Dec. 29 to 31"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The family workshops are recommended for ages 6 to 12 and cost $5 plus HST for the public, not including admission; members attend free. An adult must supervise. Drop-in studio time is included with admission."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday hours",
+      "id": "hours"
+    },
+    {
+      "kind": "p",
+      "text": "PAMA is open 10 a.m. to 2 p.m. on Dec. 24 and Dec. 31, and closed Dec. 25, Dec. 26 and Jan. 1."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Peel Art Gallery, Museum and Archives at https://pama.peelregion.ca/news/create-winter-break-memories-pama."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Peel Art Gallery, Museum and Archives",
+      "title": "Create winter break memories at PAMA",
+      "url": "https://pama.peelregion.ca/news/create-winter-break-memories-pama",
+      "retrieved": "2026-12-12",
+      "published": "2026-11-25"
+    }
+  ]
+}
