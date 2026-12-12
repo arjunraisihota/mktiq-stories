@@ -11,7 +11,7 @@
   "summary": "21 files on 20 properties go before Hamilton's Committee of Adjustment on Dec. 10.",
   "tldr": [
     "Committee of Adjustment meeting 26-17 runs from 9:30 a.m. to 4:30 p.m. on Thursday, Dec. 10, in Council Chambers at Hamilton City Hall.",
-    "The agenda lists 21 files on 20 properties in Wards 2, 6, 8, 10, 11, 12, 13 and 15; seven are in Glanbrook (Ward 11)."
+    "The agenda lists 21 files on 20 properties in Wards 2, 6, 8, 10, 11, 12, 13 and 15; six are in Glanbrook (Ward 11)."
   ],
   "whyItMatters": "Committee of Adjustment decisions on severances and minor variances change what can be built on individual lots, including in residents' own neighbourhoods.",
   "whatsNext": "The committee hears the files on Dec. 10; each file's hearing notice and staff report are attached to the agenda.",
@@ -101,5 +101,14 @@
       "url": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=45eed0fa-1fca-41a2-90ac-07b7f7534859&Agenda=Agenda&lang=English",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the number of files in Glanbrook (Ward 11) on the agenda: six, not seven.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "newsDate": "2026-12-07"
 }

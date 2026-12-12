@@ -1,7 +1,7 @@
 {
   "slug": "hamilton-eastwood-arena-111-burlington-street-east-reopened-sept-21-future-report-coming",
-  "headline": "Eastwood Arena reopened after repairs; City says it is near the end of its service life",
-  "homeHeadline": "Eastwood Arena: repairs done, future decision pending",
+  "headline": "Eastwood Arena was set to reopen Sept. 21; City says it is near end of service life",
+  "homeHeadline": "Eastwood Arena: reopening set, future decision pending",
   "dek": "The City said the 111 Burlington St. E. arena was scheduled to reopen Sept. 21 after a closure that began in April. Staff say it is nearing the end of its useful life and promised a report on its future.",
   "summary": "Hamilton said Eastwood Arena was due to reopen Sept. 21 after roof, boiler and other repairs, and that a report on whether to keep it is coming to Council.",
   "tldr": [
@@ -14,7 +14,7 @@
   "eventDate": "2026-09-01",
   "topic": "neighbourhoods",
   "townWide": false,
-  "seoTitle": "Eastwood Arena reopened Sept. 21; report on its future due",
+  "seoTitle": "Eastwood Arena set to reopen Sept. 21; future report due",
   "seoDescription": "Eastwood Arena at 111 Burlington St. E. was set to reopen Sept. 21 after repairs. The City says it is near the end of its life; a report is coming.",
   "body": [
     {
@@ -74,5 +74,13 @@
   },
   "author": "HamiltonIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Changed the headline: the City's Sept. 1 update gave Sept. 21 as the scheduled reopening date, and we have not confirmed that the arena reopened that day.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

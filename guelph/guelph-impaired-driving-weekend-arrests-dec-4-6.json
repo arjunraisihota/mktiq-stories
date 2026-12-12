@@ -10,7 +10,7 @@
   "neighbourhoods": [],
   "author": "GuelphIQ Newsroom",
   "topic": "neighbourhoods",
-  "headline": "Guelph police arrest two impaired drivers; urge a safe-ride plan",
+  "headline": "Guelph police arrest two on impaired-driving allegations; urge a safe-ride plan",
   "dek": "Police say each driver's licence was suspended for 90 days. Charges are allegations.",
   "summary": "Guelph police say two drivers were arrested on impaired-driving allegations between Friday night and early Sunday. Police urge anyone who drinks or uses cannabis not to drive and to call 911 about suspected impaired drivers.",
   "tldr": [
@@ -48,5 +48,13 @@
       "retrieved": "2026-12-08",
       "published": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Changed the headline to say the two drivers were arrested on allegations that have not been proven in court.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

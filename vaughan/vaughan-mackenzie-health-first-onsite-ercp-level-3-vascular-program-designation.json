@@ -36,7 +36,7 @@
     {
       "kind": "list",
       "items": [
-        "ERCP: this winter the hospital completed its first on-site endoscopic retrograde cholangiopancreatography, used to diagnose and treat conditions of the liver, gallbladder, bile ducts and pancreas. Patients previously often had to be transferred to other hospitals. Mackenzie Health is expanding the service throughout the year.",
+        "ERCP: the hospital has completed its first on-site endoscopic retrograde cholangiopancreatography, used to diagnose and treat conditions of the liver, gallbladder, bile ducts and pancreas. Patients previously often had to be transferred to other hospitals. Mackenzie Health is expanding the service throughout the year.",
         "Vascular: Ontario Health recently designated the hospital a Level 3 Vascular Program, which the column says provides local, 24/7 care for conditions affecting blood vessels. The hospital also partners with CritiCall Ontario on vascular emergencies.",
         "Cardiac: a pacemaker device follow-up clinic opened late last year at Mackenzie Richmond Hill Hospital, the first step in a multi-year plan to become an advanced cardiac centre.",
         "Robotics: the hospital's vision includes a robotic surgery program; no date is given."
@@ -60,5 +60,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-09-09"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Removed the words \"this winter\" about the first on-site ERCP. They came from a Sept. 9 column and did not refer to the current winter.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

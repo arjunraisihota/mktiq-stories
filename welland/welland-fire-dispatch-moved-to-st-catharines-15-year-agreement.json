@@ -1,6 +1,6 @@
 {
   "headline": "Welland fire dispatch to move to St. Catharines under 15-year deal, City said in July",
-  "homeHeadline": "Welland fire dispatch handled by St. Catharines",
+  "homeHeadline": "Welland fire dispatch move to St. Catharines set for July",
   "dek": "The City said in July that Welland Fire and Emergency Services would move its fire dispatch on July 15 to a Next Generation 911 communications centre run by the City of St. Catharines under a 15-year agreement. Residents still call 911.",
   "summary": "Welland said in July that fire dispatch would move to the City of St. Catharines on July 15 under a 15-year agreement; the City says how residents call for help has not changed.",
   "tldr": [
@@ -12,8 +12,8 @@
   "eventDate": "2026-07-10",
   "topic": "town-hall",
   "townWide": true,
-  "seoTitle": "Welland fire dispatch moves to St. Catharines, July 15",
-  "seoDescription": "Welland Fire and Emergency Services moved its dispatch to St. Catharines on July 15 under a 15-year agreement. Residents still call 911.",
+  "seoTitle": "Welland fire dispatch to move to St. Catharines July 15",
+  "seoDescription": "Welland said its fire dispatch would move to St. Catharines on July 15 under a 15-year agreement. Residents still call 911.",
   "body": [
     {
       "kind": "section",
@@ -64,5 +64,13 @@
   },
   "author": "WellandIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Reworded the short headline and search description: the City's July 10 release announced the dispatch move as scheduled for July 15, not as completed.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
