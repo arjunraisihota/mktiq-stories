@@ -12,7 +12,7 @@
   "tldr": [
     "The memorial stands at Race and Carlisle streets, next to the FirstOntario Performing Arts Centre.",
     "Two bronze firefighter statues and a granite wall of bronze name plaques anchor the site.",
-    "A task force raised $400,000 for the project; the task force chair said private donations passed $500,000."
+    "A task force campaign aimed to raise $400,000; its chair said more than $500,000 was donated from the private sector."
   ],
   "whyItMatters": "The city now has a permanent public place to remember its firefighters, including volunteers who served before 1919.",
   "publishedAt": "2026-12-07",
@@ -21,7 +21,7 @@
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "St. Catharines firefighters memorial opens at Race and Carlisle",
+  "seoTitle": "Firefighters memorial opens at Race and Carlisle streets",
   "seoDescription": "A new memorial for fallen St. Catharines firefighters opened Sept. 29 at Race and Carlisle streets, paid for by a donor campaign.",
   "body": [
     {
@@ -73,5 +73,13 @@
       "published": "2026-09-29"
     }
   ],
-  "whatsNext": "The memorial is open now in a city parkette downtown."
+  "whatsNext": "The memorial is open now in a city parkette downtown.",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected a summary point: $400,000 was the fundraising campaign target, not the amount reported raised. The task force chair said more than $500,000 was donated from the private sector.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
