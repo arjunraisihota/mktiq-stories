@@ -7,15 +7,15 @@
   },
   "headline": "Welland Committee of Adjustment to hear consent and variance applications Dec. 16",
   "homeHeadline": "Welland Committee of Adjustment hearing Dec. 16",
-  "dek": "The committee will consider six applications at 5 p.m. on Dec. 16, covering properties on Broadway, Gaiser Road, Walts Street and Clare Avenue. Written comments are due by Dec. 10.",
-  "summary": "Welland's Committee of Adjustment will hold a Dec. 16 public hearing on six consent and minor variance applications; written comments are due Dec. 10.",
+  "dek": "The committee will consider six applications at 5 p.m. on Dec. 16, covering properties on Broadway, Gaiser Road, Walts Street and Clare Avenue. The deadline for written comments was Dec. 10.",
+  "summary": "Welland's Committee of Adjustment will hold a Dec. 16 public hearing on six consent and minor variance applications; the deadline for written comments was Dec. 10.",
   "tldr": [
     "Hearing: 5 p.m., Wednesday, Dec. 16, Council Chambers, 60 East Main Street; livestreamed.",
     "Applications cover 396 Broadway, 698 Gaiser Road, 144 Walts Street and 782-784 Clare Avenue.",
-    "Written comments are due to the Secretary-Treasurer by Thursday, Dec. 10."
+    "The deadline for written comments to the Secretary-Treasurer was Thursday, Dec. 10."
   ],
   "whyItMatters": "Residents can speak at the hearing or send written comments before it; only those who ask in writing are notified of the decision.",
-  "whatsNext": "Written comments are due Dec. 10 and the hearing is Dec. 16 at 5 p.m.",
+  "whatsNext": "Written comments were due Dec. 10, and the hearing is Dec. 16 at 5 p.m.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-16",
   "author": "WellandIQ Newsroom",
@@ -23,7 +23,7 @@
   "neighbourhoods": [],
   "townWide": true,
   "seoTitle": "Welland Committee of Adjustment hearing Dec. 16",
-  "seoDescription": "Welland's Committee of Adjustment will hear consent and minor variance applications on Dec. 16; written comments are due Dec. 10.",
+  "seoDescription": "Welland's Committee of Adjustment will hear consent and minor variance applications on Dec. 16; the deadline for written comments was Dec. 10.",
   "keyDates": [
     {
       "date": "2026-12-10",
@@ -73,7 +73,7 @@
     },
     {
       "kind": "p",
-      "text": "Residents can attend in person or send written comments to the Secretary-Treasurer, Committee of Adjustment, by Thursday, Dec. 10 (cofa@welland.ca, 905-735-1700 x 2258). Those who want notice of the decision must request it in writing."
+      "text": "Residents can attend in person to speak. The deadline for written comments to the Secretary-Treasurer, Committee of Adjustment, was Thursday, Dec. 10 (cofa@welland.ca, 905-735-1700 x 2258). Those who want notice of the decision must request it in writing."
     },
     {
       "kind": "section",
@@ -94,5 +94,13 @@
       "published": "2026-11-26"
     }
   ],
-  "newsDate": "2026-11-26"
+  "newsDate": "2026-11-26",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated to show that the Dec. 10 deadline for written comments has passed. The Dec. 16 hearing is unchanged.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

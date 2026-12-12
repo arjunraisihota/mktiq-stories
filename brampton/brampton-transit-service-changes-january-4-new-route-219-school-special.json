@@ -11,7 +11,7 @@
   "summary": "Brampton Transit adds school-special Route 219 and adjusts weekday schedules on seven routes effective Monday, Jan. 4.",
   "tldr": [
     "Effective Monday, Jan. 4, Brampton Transit adds Route 219, a school special serving St. Marguerite d'Youville Secondary School and Louise Arbour Secondary School.",
-    "Weekday schedules change on Routes 501 Züm Queen, 6 James Potter, 7/7A Kennedy, 13 Grenoble, 28/28A Wanless, 30 Airport and 58 Financial.",
+    "Weekday schedules change on Routes 501 Züm Queen, 6 James Potter, 7/7A Kennedy, 13 Avondale, 28/28A Wanless, 30 Airport and 58 Financial.",
     "The City says the changes reflect operational changes, updated schedules, reliability and ridership demand."
   ],
   "whyItMatters": "Riders on the affected routes should check the updated schedules before service changes take effect after the holidays.",
@@ -61,7 +61,7 @@
         "501 Züm Queen",
         "6 James Potter",
         "7/7A Kennedy",
-        "13 Grenoble",
+        "13 Avondale",
         "28/28A Wanless",
         "30 Airport",
         "58 Financial"
@@ -89,5 +89,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-04"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the name of Route 13: it is 13 Avondale, not 13 Grenoble.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

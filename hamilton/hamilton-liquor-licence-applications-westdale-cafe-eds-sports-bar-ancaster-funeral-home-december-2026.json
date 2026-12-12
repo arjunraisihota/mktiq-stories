@@ -8,12 +8,12 @@
   "publishedAt": "2026-12-07",
   "author": "HamiltonIQ Newsroom",
   "neighbourhoods": [],
-  "headline": "Three Hamilton liquor sales licence applications are open for comment, with deadlines from Dec. 8",
-  "homeHeadline": "Three liquor licence applications open for comment in Hamilton",
-  "dek": "AGCO lists new applications for Westdale Cafe on King Street West, Ed's Sports Bar on King Street East and a funeral home chapel in Ancaster. These are applications, not approvals.",
-  "summary": "The AGCO's public notice list shows three new liquor sales licence applications in Hamilton and Ancaster, with submission deadlines of Dec. 8, Dec. 16 and Jan. 1.",
+  "headline": "Two Hamilton liquor licence applications still open for comment; one closed Dec. 8",
+  "homeHeadline": "Two liquor licence applications open for comment in Hamilton",
+  "dek": "AGCO lists new applications for Westdale Cafe on King Street West, Ed's Sports Bar on King Street East and a funeral home chapel in Ancaster. These are applications, not approvals. The Westdale Cafe deadline passed on Dec. 8.",
+  "summary": "The AGCO's public notice list listed three new liquor sales licence applications in Hamilton and Ancaster; the Dec. 8 deadline has passed, and two remain open until Dec. 16 and Jan. 1.",
   "tldr": [
-    "Westdale Cafe, 1004 King St. W.: submission deadline Dec. 8, indoor area.",
+    "Westdale Cafe, 1004 King St. W.: submission deadline was Dec. 8 (now closed), indoor area.",
     "Ed's Sports Bar, 597 King St. E.: deadline Dec. 16, indoor area.",
     "Dodsworth & Brown Funeral Home - Ancaster Chapel, 90 Garner Rd. E.: deadline Jan. 1, 2027, indoor and outdoor areas."
   ],
@@ -21,7 +21,7 @@
   "topic": "business",
   "townWide": true,
   "seoTitle": "Hamilton liquor licence applications open for comment",
-  "seoDescription": "AGCO lists new liquor sales licence applications for Westdale Cafe, Ed's Sports Bar and Dodsworth & Brown's Ancaster Chapel, with deadlines from Dec. 8.",
+  "seoDescription": "AGCO lists new liquor sales licence applications for Westdale Cafe, Ed's Sports Bar and Dodsworth & Brown's Ancaster Chapel, with deadlines of Dec. 16 and Jan. 1 still ahead.",
   "keyDates": [
     {
       "date": "2026-12-08",
@@ -50,7 +50,7 @@
     },
     {
       "kind": "p",
-      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists three new applications for a liquor sales licence in Hamilton and Ancaster among the applications undergoing public notice. Each is an application only; the listing does not say whether any licence will be issued."
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) listed three new applications for a liquor sales licence in Hamilton and Ancaster among the applications undergoing public notice. The deadline for the Westdale Cafe application passed on Dec. 8. Each is an application only; the listing does not say whether any licence will be issued."
     },
     {
       "kind": "facts",
@@ -87,5 +87,14 @@
       "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "newsDate": "2026-12-07",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated: the Dec. 8 submission deadline for the Westdale Cafe application has passed, leaving two of the three applications open for comment.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

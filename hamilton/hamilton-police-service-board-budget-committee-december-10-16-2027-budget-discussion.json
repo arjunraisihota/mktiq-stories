@@ -3,15 +3,15 @@
   "eventDate": "2026-12-04",
   "headline": "Hamilton police board budget committee meets Dec. 10 and Dec. 16 on the 2027 budget",
   "homeHeadline": "Police board budget committee meets Dec. 10 and 16",
-  "dek": "The Hamilton Police Service Board's Budget Committee has two more meetings listed for the 2027 budget, both at 11 a.m. at Central Station and live-streamed on YouTube.",
+  "dek": "The Hamilton Police Service Board's Budget Committee has two more meetings listed for the 2027 budget, Dec. 10 at 11 a.m. and Dec. 16 at noon, at Central Station and live-streamed on YouTube.",
   "summary": "The Hamilton Police Service Board's Budget Committee will discuss the 2027 budget on Dec. 10 and Dec. 16, according to the board's meeting agendas.",
   "tldr": [
     "The Budget Committee meets Thursday, Dec. 10, for a 2027 budget discussion, and Wednesday, Dec. 16, for a 2027 proposed budget discussion.",
-    "Both meetings run 11 a.m. to 1 p.m. at Hamilton Police Central Station, 155 King William Street.",
+    "The Dec. 10 meeting was set for 11 a.m. to 1 p.m. and the Dec. 16 meeting is set for noon to 1 p.m., at Hamilton Police Central Station, 155 King William Street.",
     "The agendas list no amounts, and each meeting includes a closed session."
   ],
   "whyItMatters": "The committee's agenda shows when the board will discuss the police budget in public ahead of the City's 2027 budget process.",
-  "whatsNext": "The committee meets Dec. 10 and Dec. 16, with the meetings live-streamed on the board's YouTube account.",
+  "whatsNext": "After the Dec. 10 date, the committee next meets Dec. 16, with the meetings live-streamed on the board's YouTube account.",
   "topic": "town-hall",
   "townWide": true,
   "seoTitle": "Hamilton police board budget committee: Dec. 10 and 16",
@@ -50,7 +50,7 @@
         },
         {
           "label": "Dec. 16",
-          "value": "Wednesday, 11 a.m. to 1 p.m. Agenda item 6: 2027 Proposed Budget Discussion. Also lists approval of the Dec. 10 minutes."
+          "value": "Wednesday, 12 to 1 p.m. Agenda item 6: 2027 Proposed Budget Discussion. Also lists approval of the Dec. 10 minutes."
         },
         {
           "label": "Where",
@@ -108,5 +108,13 @@
   },
   "publishedAt": "2026-12-07",
   "author": "HamiltonIQ Newsroom",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the Dec. 16 meeting time: the agenda lists noon to 1 p.m., not 11 a.m. to 1 p.m.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

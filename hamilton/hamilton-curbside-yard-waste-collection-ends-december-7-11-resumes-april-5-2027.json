@@ -1,20 +1,20 @@
 {
   "slug": "hamilton-curbside-yard-waste-collection-ends-december-7-11-resumes-april-5-2027",
   "eventDate": "2026-12-04",
-  "headline": "Hamilton curbside yard waste collection ends this week and resumes April 5, 2027",
-  "homeHeadline": "Hamilton curbside yard waste ends this week",
-  "dek": "The City says the week of Dec. 7 to 11 is the last for seasonal curbside yard waste pickup. Collection resumes the week of April 5, 2027, and Christmas tree pickup follows in January.",
-  "summary": "Hamilton's seasonal curbside yard waste collection ends after the week of Dec. 7 to 11 and resumes the week of April 5, 2027, the City says.",
+  "headline": "Hamilton curbside yard waste has ended for 2026, resumes week of April 5, 2027",
+  "homeHeadline": "Hamilton curbside yard waste has ended for 2026",
+  "dek": "The City says the week of Dec. 7 to 11 was the last for seasonal curbside yard waste pickup this year. Collection resumes the week of April 5, 2027, and Christmas tree pickup follows in January.",
+  "summary": "Hamilton's seasonal curbside yard waste collection ended for 2026 after the week of Dec. 7 to 11 and resumes the week of April 5, 2027, the City says.",
   "tldr": [
-    "Dec. 7 to 11 is the last week of seasonal curbside yard waste collection in 2026.",
+    "Dec. 7 to 11 was the last week of seasonal curbside yard waste collection in 2026.",
     "Curbside collection resumes the week of April 5, 2027.",
     "Yard waste is accepted free year-round at three Community Recycling Centres."
   ],
-  "whyItMatters": "Residents with leaves or branches left to clear have until their collection day this week to use curbside pickup.",
+  "whyItMatters": "Residents with leaves or branches left to clear can take them to a Community Recycling Centre until curbside pickup resumes.",
   "whatsNext": "Christmas tree pickup is planned for the weeks of Jan. 4 and Jan. 11, 2027.",
   "topic": "neighbourhoods",
   "townWide": true,
-  "seoTitle": "Hamilton yard waste pickup ends Dec. 7 to 11, resumes April 5",
+  "seoTitle": "Hamilton yard waste pickup resumes week of April 5, 2027",
   "seoDescription": "Hamilton's seasonal curbside yard waste collection ends after Dec. 7 to 11 and resumes the week of April 5, 2027. Year-round drop-off sites listed.",
   "keyDates": [
     {
@@ -87,5 +87,13 @@
   },
   "publishedAt": "2026-12-07",
   "author": "HamiltonIQ Newsroom",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated: the final curbside yard waste collections of 2026 took place the week of Dec. 7 to 11. Earlier wording said pickup was ending this week.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

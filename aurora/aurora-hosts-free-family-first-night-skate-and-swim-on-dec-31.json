@@ -31,7 +31,7 @@
   "body": [
     {
       "kind": "p",
-      "text": "The Town of Aurora is holding Family First Night at the Aurora Family Leisure Complex on Thursday, Dec. 31, with free skating and swimming."
+      "text": "As part of Family First Night on Thursday, Dec. 31, the Town of Aurora is offering free skating and swimming at the Aurora Family Leisure Complex. The evening program, from 6 p.m. to midnight, is at Aurora Town Square, 50 Victoria St."
     },
     {
       "kind": "p",
@@ -72,5 +72,14 @@
       "url": "https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/holiday-schedules/",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "newsDate": "2026-12-07",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected: the Aurora Family Leisure Complex hosts only the daytime skating and swimming; the Family First Night evening program is at Aurora Town Square.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

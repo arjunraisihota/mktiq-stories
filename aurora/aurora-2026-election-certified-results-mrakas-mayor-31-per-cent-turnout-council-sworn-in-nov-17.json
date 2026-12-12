@@ -1,15 +1,15 @@
 {
-  "headline": "Aurora's 2026-2030 council: certified results, 31% turnout, next meetings Dec. 8 and 15",
+  "headline": "Aurora's 2026-2030 council: certified results, 31% turnout, council meets Dec. 15",
   "homeHeadline": "Aurora's new council: certified results and next meetings",
-  "dek": "Aurora's clerk certified the Oct. 26 election results on Oct. 28, and council was sworn in Nov. 17. Tom Mrakas won the mayor's race with 8,526 votes. Council meets next on Dec. 8 and Dec. 15.",
+  "dek": "Aurora's clerk certified the Oct. 26 election results on Oct. 28, and council was sworn in Nov. 17. Tom Mrakas won the mayor's race with 8,526 votes. After a Dec. 8 committee meeting, council is scheduled to meet Dec. 15.",
   "summary": "Aurora certified its Oct. 26 election results: 15,773 of 50,578 electors voted. The 2026-2030 council was sworn in Nov. 17.",
   "tldr": [
     "The Town Clerk certified results showing 15,773 of 50,578 eligible electors voted in Aurora on Oct. 26, a 31 per cent turnout.",
     "Tom Mrakas received 8,526 votes for Mayor and Regional Councillor, ahead of John Gallo with 4,991.",
-    "The seven-member council was sworn in Nov. 17; Committee of the Whole meets Dec. 8 at 7 p.m. and Council Dec. 15 at 7 p.m."
+    "The seven-member council was sworn in Nov. 17; Committee of the Whole was scheduled for Dec. 8, and Council meets Dec. 15 at 7 p.m."
   ],
   "whyItMatters": "The certified results settle who sits on Aurora's council for the 2026-2030 term.",
-  "whatsNext": "Committee of the Whole meets Dec. 8 at 7 p.m., followed by Council on Dec. 15 at 7 p.m.",
+  "whatsNext": "Council is scheduled to meet Dec. 15 at 7 p.m.",
   "eventDate": "2026-10-28",
   "topic": "town-hall",
   "townWide": true,
@@ -125,5 +125,13 @@
   },
   "publishedAt": "2026-12-07",
   "author": "AuroraIQ Newsroom",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated the meeting schedule: the Dec. 8 Committee of the Whole date has passed, and the next listed meeting is Council on Dec. 15.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

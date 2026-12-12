@@ -14,7 +14,7 @@
   "topic": "transit",
   "townWide": false,
   "neighbourhoods": [],
-  "seoTitle": "Waterfront Parking Garage elevator out of service until Dec. 31",
+  "seoTitle": "Waterfront Parking Garage elevator out until Dec. 31",
   "seoDescription": "The City is replacing the elevator at the Waterfront Parking Garage at 414 Locust St.; parking levels can be reached by stairs only until the work is finished.",
   "keyDates": [
     {
@@ -63,7 +63,7 @@
     },
     {
       "kind": "p",
-      "text": "With the elevator out, anyone who cannot use stairs has no step-free route to the garage's parking levels. The City points drivers to other nearby downtown parking lots on its downtown parking page. The Burlington Chamber of Commerce also posted the closure dates on Sept. 1."
+      "text": "With the elevator out, access between parking levels is by stairs only. The Burlington Chamber of Commerce said on Sept. 1 that accessible parking spaces are available on Levels 1 and 2, and suggested nearby municipal lots for visitors who need an alternative to stairs. The City's page links to other downtown parking."
     },
     {
       "kind": "section",
@@ -97,5 +97,13 @@
     "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "author": "BurlingtonIQ Newsroom"
+  "author": "BurlingtonIQ Newsroom",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected: an earlier version said there was no step-free route to the garage's parking levels. The Burlington Chamber of Commerce says accessible spaces are available on Levels 1 and 2; access between levels is by stairs only.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

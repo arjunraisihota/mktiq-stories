@@ -5,7 +5,7 @@
     "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Midland downtown security patrol pilot runs to Dec. 31; park patrols set to end Oct. 15",
+  "headline": "Midland downtown security patrol pilot runs to Dec. 31; park patrols listed to Oct. 15",
   "homeHeadline": "Midland downtown security patrol pilot runs to Dec. 31",
   "dek": "Council approved the private security pilot on June 24, with up to $50,000 for Little Lake Park patrols and $50,000 for downtown. The Town's page says downtown patrols run weekdays through Dec. 31.",
   "summary": "Midland's private security patrol pilot has downtown patrols weekdays through Dec. 31; Little Lake Park overnight patrols were scheduled to run through Oct. 15.",
@@ -88,5 +88,13 @@
       "label": "Downtown security patrol pilot scheduled to end",
       "kind": "milestone"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated the headline wording: the scheduled Oct. 15 end date for the Little Lake Park patrols has passed.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

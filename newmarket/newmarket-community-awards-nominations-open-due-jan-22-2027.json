@@ -7,12 +7,12 @@
   },
   "headline": "Newmarket Community Awards nominations due Jan. 22",
   "homeHeadline": "Newmarket Community Awards nominations open",
-  "dek": "The Town of Newmarket is accepting nominations in nine award categories. A celebration for recipients is planned for Feb. 25, 2027.",
-  "summary": "Nominations for Newmarket's annual Community Awards are open until Jan. 22, 2027, in nine categories.",
+  "dek": "The Town of Newmarket is accepting nominations in 10 award categories. A celebration for recipients is planned for Feb. 25, 2027.",
+  "summary": "Nominations for Newmarket's annual Community Awards are open until Jan. 22, 2027, in 10 categories.",
   "tldr": [
     "Nominations are due Friday, Jan. 22, 2027.",
     "A celebration for recipients and their guests is planned for Feb. 25, 2027.",
-    "There are nine categories, including Citizen of the Year and the Raymond J. Twinney Memorial Youth Award."
+    "There are 10 categories, including Citizen of the Year and the Raymond J. Twinney Memorial Youth Award."
   ],
   "whyItMatters": "Residents can nominate neighbours, volunteers and groups for recognition.",
   "whatsNext": "Nominations close Jan. 22, 2027, and the celebration is on Feb. 25, 2027.",
@@ -23,7 +23,7 @@
   "neighbourhoods": [],
   "townWide": true,
   "seoTitle": "Newmarket Community Awards nominations due Jan. 22",
-  "seoDescription": "The Town of Newmarket is accepting nominations in nine award categories. A celebration for recipients is planned for Feb. 25, 2027.",
+  "seoDescription": "The Town of Newmarket is accepting nominations in 10 award categories. A celebration for recipients is planned for Feb. 25, 2027.",
   "keyDates": [
     {
       "date": "2027-01-22",
@@ -90,5 +90,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-04"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the number of award categories: there are 10, not nine.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
