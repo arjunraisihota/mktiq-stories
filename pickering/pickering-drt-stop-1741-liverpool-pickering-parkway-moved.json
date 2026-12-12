@@ -1,0 +1,57 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "pickering-drt-stop-1741-liverpool-pickering-parkway-moved",
+  "headline": "Route 917 stop on Liverpool Road at Pickering Parkway is temporarily moved",
+  "dek": "Durham Region Transit says the relocation of southbound Stop #1741 began December 8 and is in place until further notice.",
+  "summary": "Durham Region Transit has temporarily relocated southbound Stop #1741 at Liverpool Road and Pickering Parkway, served by Route 917.",
+  "tldr": [
+    "The change began Tuesday, December 8.",
+    "One temporary stop is on Liverpool Road southbound, north of Pickering Parkway.",
+    "Another is on Pickering Parkway westbound, east of Liverpool Road."
+  ],
+  "whyItMatters": "Route 917 riders who use this stop need to board at a temporary location.",
+  "publishedAt": "2026-12-12",
+  "author": "PickeringIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "DRT moves Stop #1741 at Liverpool and Pickering Pkwy",
+  "seoDescription": "Durham Region Transit has temporarily moved Route 917's southbound Stop #1741 at Liverpool Road and Pickering Parkway until further notice.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changed",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Durham Region Transit says Stop #1741, Liverpool southbound at Pickering Parkway, is temporarily relocated from Tuesday, December 8, 2026, until further notice. The notice applies to Route 917."
+    },
+    {
+      "kind": "section",
+      "heading": "Temporary stop locations",
+      "id": "s2"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Liverpool Road southbound at Pickering Parkway, north of Pickering Parkway.",
+        "Pickering Parkway westbound at Liverpool Road, about 100 metres east of Liverpool Road, before the entrance to the gas station."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region Transit",
+      "title": "Temporary stop relocation - Stop #1741 - Liverpool Southbound @ Pickering Parkway",
+      "url": "https://www.durhamregiontransit.com/news/posts/temporary-stop-relocation-stop-1741-liverpool-southbound-pickering-parkway/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08"
+}

@@ -1,0 +1,84 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "mississauga-council-approves-2027-fees-and-charges",
+  "headline": "Mississauga Council approves 2027 fees and charges",
+  "dek": "Most fees rise by three per cent, MiWay cash fares stay at $4.50 and new rates generally take effect January 1, 2027.",
+  "summary": "Mississauga City Council has approved the 2027 fees and charges for City services, with most fees rising by three per cent and the MiWay cash fare unchanged.",
+  "tldr": [
+    "The adult PRESTO e-purse fare rises from $3.50 to $3.65; the cash fare stays at $4.50.",
+    "The City expects the updated fees to bring in an additional $7.8 million in net revenue compared with 2026.",
+    "New rates take effect January 1, 2027, with some exceptions."
+  ],
+  "whyItMatters": "The changes affect what residents and businesses pay for transit, recreation, stormwater and other City services.",
+  "publishedAt": "2026-12-12",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga approves 2027 fees and charges",
+  "seoDescription": "Mississauga Council approved 2027 fees: most rise three per cent, the MiWay cash fare stays $4.50 and the stormwater charge goes up six per cent.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Most 2027 fees take effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was approved",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Following Budget Committee meetings on November 25 and December 9, 2026, City Council approved the 2027 fees and charges for some City services and programs, the City said on December 11. They include fees for MiWay, recreation and culture, transportation and public works, enforcement, and parks and forestry."
+    },
+    {
+      "kind": "p",
+      "text": "Most fees will increase by three per cent to keep up with inflation, while others, including fees for non-residents, will see a higher increase. The City expects an additional $7.8 million in net revenue compared with 2026, plus $3.1 million in stormwater revenue."
+    },
+    {
+      "kind": "section",
+      "heading": "MiWay fares",
+      "id": "s2"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "MiWay cash fare: unchanged at $4.50.",
+        "Adult PRESTO e-purse single fare: $3.50 to $3.65.",
+        "Youth PRESTO e-purse single fare: $2.90 to $3.05.",
+        "Adult monthly pass: $145 to $150."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Stormwater and timing",
+      "id": "s3"
+    },
+    {
+      "kind": "p",
+      "text": "The stormwater charge will increase by six per cent. The annual charge for townhomes will go from $64.45 to $68.32, and for large homes from $154.68 to $163.96."
+    },
+    {
+      "kind": "p",
+      "text": "New rates take effect January 1, 2027, with some exceptions to align with business areas. The City says its proposed 2027 Budget will be available by February 1, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Council approves program and service fees and charges for 2027",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/council-approves-program-and-service-fees-and-charges-for-2027/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11"
+}

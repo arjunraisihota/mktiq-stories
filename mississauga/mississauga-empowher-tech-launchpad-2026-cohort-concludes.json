@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "mississauga-empowher-tech-launchpad-2026-cohort-concludes",
+  "headline": "EmpowHER Tech Launchpad wraps up its 2026 program in Mississauga",
+  "dek": "IDEA Mississauga and YSpace marked the end of the 12-week accelerator for women-led technology companies on December 3.",
+  "summary": "IDEA Mississauga and YSpace held a showcase on December 3 to close the 2026 EmpowHER Tech Launchpad, a 12-week program for women-led technology companies.",
+  "tldr": [
+    "The program was open to women-led companies based in Mississauga or planning to expand into the city.",
+    "Participants had access to up to $200,000 in business resources.",
+    "The showcase included pitches from five companies selected by a panel."
+  ],
+  "whyItMatters": "The program is one of the supports available to technology founders building businesses in Mississauga.",
+  "publishedAt": "2026-12-12",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "EmpowHER Tech Launchpad 2026 concludes in Mississauga",
+  "seoDescription": "IDEA Mississauga and YSpace closed the 2026 EmpowHER Tech Launchpad, a 12-week accelerator for women-led technology companies, on December 3.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The program",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga reports that IDEA Mississauga and YSpace, York University's entrepreneurship and innovation hub, celebrated the conclusion of the 2026 EmpowHER Tech Launchpad on December 3."
+    },
+    {
+      "kind": "p",
+      "text": "Participants were Canadian-incorporated businesses, at least 51 per cent women-led, and based in Mississauga or planning to expand into the city. They had access to up to $200,000 in business resources, one-on-one mentorship, workshops and a network of women entrepreneurs."
+    },
+    {
+      "kind": "section",
+      "heading": "This year's cohort",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "The cohort included companies working in fields such as femtech, education technology, artificial intelligence and pet care. The showcase featured pitches from five participants selected by a panel of judges, investors and ecosystem leaders."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "EmpowHER Tech Launchpad 2026 supports next wave of women-led tech companies",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/empowher-tech-launchpad-2026-supports-next-wave-of-women-led-tech-companies/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
+    }
+  ],
+  "newsDate": "2026-12-07"
+}

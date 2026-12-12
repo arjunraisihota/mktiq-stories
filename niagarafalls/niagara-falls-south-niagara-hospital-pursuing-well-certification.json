@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "niagara-falls-south-niagara-hospital-pursuing-well-certification",
+  "headline": "Niagara Health says South Niagara Hospital is pursuing WELL building certification",
+  "dek": "The organization says the hospital, expected to open in 2028, is on track to be the first in Canada with the designation.",
+  "summary": "Niagara Health says the South Niagara Hospital is enrolled to pursue WELL Certification and expects full certification after the hospital opens in 2028.",
+  "tldr": [
+    "Niagara Health says the project is on track to be Canada's first WELL Certified hospital.",
+    "Plans include 14 therapeutic gardens and terraces and more than 600 new trees.",
+    "The project achieved WELL Precertification in 2024."
+  ],
+  "whyItMatters": "The design choices will shape the grounds and interiors of the new hospital serving Niagara Falls and the south of the region.",
+  "publishedAt": "2026-12-12",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "South Niagara Hospital pursues WELL certification",
+  "seoDescription": "Niagara Health says the South Niagara Hospital is on track to be Canada's first WELL Certified hospital, with certification expected after it opens in 2028.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The certification",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Niagara Health said on December 1 that the South Niagara Hospital achieved WELL Precertification through the International WELL Building Institute's WELL v2 Pilot program in 2024. Full certification is anticipated after the hospital opens in 2028."
+    },
+    {
+      "kind": "p",
+      "text": "The organization says the project is on track to become the first hospital in Canada to achieve the designation. The WELL standard looks at how buildings and organizational practices support health and wellbeing, including air and water quality, access to nature, movement, light, comfort and community."
+    },
+    {
+      "kind": "section",
+      "heading": "Design features",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "According to Niagara Health, the site will have more than 600 new trees, along with shrubs and perennial plants, 14 therapeutic gardens and terraces, walking trails and green roofs. An Indigenous Healing Space and Healing Garden, co-designed with Indigenous partners, will provide a place for ceremony and gathering."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara Health",
+      "title": "South Niagara Hospital on track to become Canada's First WELL Certified Hospital",
+      "url": "https://www.niagarahealth.on.ca/site/news/2026/12/01/were-not-just-building-a-hospital-south-niagara-hospital-on-track-to-become-canadas-first-well-certified-hospital",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-01"
+    }
+  ],
+  "newsDate": "2026-12-01"
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T14:22:46.065Z",
+ "version": "2026-12-12T15:02:26.640Z",
  "stories": [
   {
    "slug": "brant-hills-library-reopens-october-2026",
@@ -87,6 +87,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "burlington-halton-region-2027-budget-input-jan-11-session",
+   "v": "79f3e0780d",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "burlington-halton-vacant-homes-tax-no-program-burlington-opted-out-oakville-declined-august-2026",
    "v": "d8bc086e17",
    "d": "2026-08-10"
@@ -122,6 +127,11 @@
    "d": "2026-10-23"
   },
   {
+   "slug": "burlington-music-zoo-interactive-installation-performing-arts-centre",
+   "v": "f12888f861",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "burlington-new-street-closed-november-18-2026-strathcona-drive-belvenia-road-fire-captain-memorial",
    "v": "889a5e4d4b",
    "d": "2026-11-17"
@@ -145,6 +155,11 @@
    "slug": "burlington-prospect-street-area-reconstruction-protected-bike-lanes-brant-guelph-line-finish-december-2026",
    "v": "1eec34c9a9",
    "d": "2026-09-13"
+  },
+  {
+   "slug": "burlington-rbg-christmas-tree-donations-dec-29-to-jan-10",
+   "v": "8842bb756b",
+   "d": "2026-12-08"
   },
   {
    "slug": "burlington-remembrance-day-2026-procession-cenotaph-service",

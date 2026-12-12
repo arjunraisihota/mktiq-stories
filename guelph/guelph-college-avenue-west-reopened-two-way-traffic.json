@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "guelph-college-avenue-west-reopened-two-way-traffic",
+  "headline": "College Avenue West in Guelph reopens to two-way traffic",
+  "dek": "The City says this stage of water and wastewater work is complete, and both sidewalks are open.",
+  "summary": "The City of Guelph has reopened College Avenue West to two-way traffic after completing Phase 2 Stage 2 of its infrastructure work.",
+  "tldr": [
+    "Both sidewalks are open.",
+    "Guelph Transit routes 1, 2 and 15 were set to resume regular routing on December 9.",
+    "The work replaced and upgraded water and wastewater infrastructure."
+  ],
+  "whyItMatters": "Drivers, pedestrians and bus riders can return to their usual routes on this stretch.",
+  "publishedAt": "2026-12-12",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph reopens College Avenue West",
+  "seoDescription": "College Avenue West is open to two-way traffic after Guelph completed a stage of water and wastewater upgrades.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Reopening",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "In an update dated December 8, the City of Guelph said College Avenue West is open to two-way through traffic with Phase 2 Stage 2 construction complete. Both sidewalks are open."
+    },
+    {
+      "kind": "section",
+      "heading": "Transit and the work",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "Guelph Transit routes 1, 2 and 15 were to resume regular routing on December 9 at the start of service."
+    },
+    {
+      "kind": "p",
+      "text": "The City's contractor replaced and upgraded water and wastewater infrastructure from Borden Street to just east of University Avenue, as part of the College Avenue Infrastructure Improvements project."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Construction notice: College Avenue West reopened to two-way traffic",
+      "url": "https://guelph.ca/2026/12/road-closure-college-ave-went-between-rodney-blvd-and-university-ave/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08"
+}

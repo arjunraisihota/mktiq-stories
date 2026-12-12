@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "collingwood-holiday-hours-2026-town-hall-library-pool-transit",
+  "headline": "Collingwood posts holiday hours for Town Hall, library, pool and transit",
+  "dek": "Town Hall closes at noon on December 24 and resumes regular hours January 4.",
+  "summary": "The Town of Collingwood has listed holiday hours and service changes for Town offices, the museum, library, aquatic centre, arenas and transit.",
+  "tldr": [
+    "Town Hall closes at noon December 24 and reopens January 4 at 8:30 a.m.",
+    "The library is closed December 25 to 27 and January 1.",
+    "Conventional and specialized transit run every day except December 25."
+  ],
+  "whyItMatters": "Residents can plan visits and travel around the holiday closures.",
+  "publishedAt": "2026-12-12",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood holiday hours 2026",
+  "seoDescription": "Collingwood holiday hours: Town Hall closes Dec. 24 at noon to Jan. 4; library, pool, museum, arena and transit changes listed.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Town Hall closes at noon",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Town offices and facilities",
+      "id": "s1"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Town Hall, municipal offices and the Business Development Centre: closed from noon December 24 until 8:30 a.m. January 4, 2027.",
+        "Public Library: open 9 a.m. to 1 p.m. December 24 and 31; closed December 25 to 27 and January 1.",
+        "Aquatic Centre: closes at noon December 24 and 31; closed December 25 to 27 and January 1.",
+        "Central Park and Eddie Bush Memorial arenas: close at noon December 24 and 31; closed December 25, 26 and January 1.",
+        "Museum: closed December 25 to 29 and January 1, with reduced hours December 24 and 31."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Transit",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "BLINK transit operates daily throughout the holidays. Conventional and specialized transit operate daily except December 25, and all transit is free from 6 p.m. to 1 a.m. on New Year's Eve."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Holiday Hours of Operation & Service Impacts",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/holiday-hours-operation-service-impacts",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11"
+}

@@ -1,0 +1,69 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "guelph-transit-stop-closures-concrete-work-seven-routes-december",
+  "headline": "Guelph Transit closes stops on seven routes for concrete work",
+  "dek": "Stops closed from December 7 will reopen as construction is completed.",
+  "summary": "Guelph Transit has closed a number of bus stops on seven routes, starting December 7, for concrete replacement and installation work.",
+  "tldr": [
+    "Affected routes are 5, 10, 16, 19, 56U, 98 and 99.",
+    "There is no fixed end date; stops reopen as work is completed.",
+    "The advisory lists alternate stops for riders."
+  ],
+  "whyItMatters": "Riders on these routes should check whether their usual stop is closed.",
+  "publishedAt": "2026-12-12",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph Transit stop closures, December 2026",
+  "seoDescription": "Guelph Transit has closed stops on routes 5, 10, 16, 19, 56U, 98 and 99 for concrete work, with alternate stops listed.",
+  "keyDates": [
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "label": "Stop closures begin",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Routes affected",
+      "id": "s1"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "5 Goodwin",
+        "10 Paisley",
+        "16 Southgate",
+        "19 Hanlon Creek",
+        "56U Colonial",
+        "98 Speedvale",
+        "99 Mainline"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What riders should know",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the stops are closed for concrete replacement and installation work and will reopen as construction is completed. Speedvale Avenue stops account for many of the closures on Route 98. The City's advisory lists stop numbers and the alternate stops to use."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Stop Closure Advisory: December 7 to Indefinite",
+      "url": "https://guelph.ca/service-interruption/stop-closure-advisory-december-7-to-indefinite-route-5-goodwin-10-paisley-16-southgate-19-hanlon-creek-56u-colonial-98-speedvale-99-mainline/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "newsDate": "2026-12-07"
+}

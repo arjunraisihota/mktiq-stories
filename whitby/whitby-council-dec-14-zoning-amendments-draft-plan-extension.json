@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "whitby-council-dec-14-zoning-amendments-draft-plan-extension",
+  "headline": "Whitby Council to consider two rezonings and a subdivision extension on Dec. 14",
+  "dek": "Monday's agenda also includes a 2026 year-in-review presentation and a review of the last winter maintenance season.",
+  "summary": "Whitby Council's December 14 agenda includes recommendations to approve two zoning by-law amendments and to extend a draft plan of subdivision on Garden Street by three years.",
+  "tldr": [
+    "One rezoning concerns 303, 305 and 307 Mary Street East and 150 Hickory Street North.",
+    "Another concerns lands at Winchester Road East and Cachet Boulevard.",
+    "A draft plan approval at 4400 and 4440 Garden Street would be extended to December 19, 2029."
+  ],
+  "whyItMatters": "The items bear on development at three sites in Whitby; they are recommendations until Council decides.",
+  "publishedAt": "2026-12-12",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby Council agenda for Dec. 14, 2026",
+  "seoDescription": "Whitby Council's Dec. 14 agenda includes rezonings on Mary Street East and Winchester Road East and a Garden Street subdivision extension.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Regular Council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Planning items",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "The agenda for the December 14 Regular Council meeting brings forward recommendations from the Committee of the Whole."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Approve a zoning by-law amendment for 303, 305 and 307 Mary Street East and 150 Hickory Street North (file Z-10-26).",
+        "Approve a zoning by-law amendment for lands at Winchester Road East and Cachet Boulevard (file Z-20-24).",
+        "Extend draft approval of a plan of subdivision at 4400 and 4440 Garden Street by three years, to December 19, 2029 (file SW-2022-03)."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Presentations",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "Town staff are listed to present a 2026 year in review and a review of the 2025-26 winter maintenance season."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Regular Council Meeting agenda, December 14, 2026",
+      "url": "https://pub-whitby.escribemeetings.com/Meeting.aspx?Id=a4e39a2a-ae10-4004-9d73-6769d775ae02&Agenda=Merged&lang=English",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

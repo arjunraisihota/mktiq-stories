@@ -1,0 +1,96 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "burlington-halton-region-2027-budget-input-jan-11-session",
+  "headline": "Halton Region opens input on its proposed 2027 budget with Burlington session Jan. 11",
+  "dek": "Feedback on the staff-proposed Regional budget is open until January 12, 2027; a Burlington drop-in session is set for January 11.",
+  "summary": "Halton Region has released its staff-proposed 2027 Budget and Business Plan and is taking public feedback until January 12, 2027.",
+  "tldr": [
+    "The proposal includes $13.3 million more for the state of good repair of water and wastewater, for a total of $159.5 million.",
+    "A Burlington drop-in session is set for January 11.",
+    "Council is scheduled to consider the Chair's proposed budget on February 10, 2027."
+  ],
+  "whyItMatters": "The Regional budget funds services such as water, wastewater, waste collection, paramedics and housing for Burlington residents.",
+  "publishedAt": "2026-12-12",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Region 2027 budget: how to comment",
+  "seoDescription": "Halton Region's staff-proposed 2027 budget is open for feedback until Jan. 12, 2027, with drop-in sessions including one in Burlington.",
+  "keyDates": [
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Local drop-in session",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Budget feedback form closes",
+      "kind": "consultation-close"
+    },
+    {
+      "date": "2027-02-10",
+      "precision": "day",
+      "label": "Council considers the proposed budget",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Highlights",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region released the staff-proposed budget on December 11. Its highlights include:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "$13.3 million more, for a total of $159.5 million, for the state of good repair of the water and wastewater system.",
+        "$2.4 million for 10 additional positions and relief hours in Paramedic Services.",
+        "$12 million to implement new curbside collection contracts and invest in waste management.",
+        "$1.2 million for new housing opportunities and assisted housing."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can complete the Budget Feedback Form by January 12, 2027, email budget@halton.ca or call 311. The Burlington drop-in session is Monday, January 11, from 7 to 8 p.m. at Tansley Woods Community Centre, Community Room 1, 1996 Itabashi Way."
+    },
+    {
+      "kind": "p",
+      "text": "A virtual session is set for Saturday, January 9, from 1 to 2 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Next steps",
+      "id": "s3"
+    },
+    {
+      "kind": "p",
+      "text": "Staff budget presentations are set for Regional Council on January 20, 2027. The Chair's proposed budget is due by February 1, with Council consideration on February 10."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Staff-Proposed 2027 Budget and Business Plan",
+      "url": "https://www.halton.ca/news/media-releases/2026/staff-proposed-2027-budget-and-business-plan",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11"
+}

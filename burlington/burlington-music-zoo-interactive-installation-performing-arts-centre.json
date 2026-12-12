@@ -1,0 +1,49 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "burlington-music-zoo-interactive-installation-performing-arts-centre",
+  "headline": "Interactive Music Zoo installation launches at Burlington Performing Arts Centre gardens",
+  "dek": "The public art piece lets visitors make sounds with musical flowers and bongos downtown.",
+  "summary": "Burlington Downtown has announced The Music Zoo, an interactive public art installation in the front gardens of the Burlington Performing Arts Centre.",
+  "tldr": [
+    "The installation is in the front gardens of the Burlington Performing Arts Centre.",
+    "Each flower plays a different note: C, D, E or F.",
+    "No musical experience is needed to take part."
+  ],
+  "whyItMatters": "It adds a hands-on public art feature that people of all ages can try while downtown.",
+  "publishedAt": "2026-12-12",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "The Music Zoo opens in downtown Burlington",
+  "seoDescription": "The Music Zoo, an interactive musical art installation, is in the front gardens of the Burlington Performing Arts Centre.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The installation",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington Downtown announced on December 11 the launch of The Music Zoo in the front gardens of the Burlington Performing Arts Centre."
+    },
+    {
+      "kind": "p",
+      "text": "Visitors can experiment with sounds through play. Each flower plays a different note (C, D, E or F), and bongos keep time. No auditions, sheet music or musical experience are required."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Burlington Downtown Business Association",
+      "title": "Introducing The Music Zoo series",
+      "url": "https://burlingtondowntown.ca/musiczooseries/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11"
+}

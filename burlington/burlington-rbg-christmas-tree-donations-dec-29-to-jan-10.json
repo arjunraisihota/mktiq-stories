@@ -1,0 +1,72 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "burlington-rbg-christmas-tree-donations-dec-29-to-jan-10",
+  "headline": "Royal Botanical Gardens to accept Christmas trees for wetland restoration",
+  "dek": "Registered donors can drop off real trees from December 29 to January 10 in Burlington or Hamilton.",
+  "summary": "Royal Botanical Gardens is inviting the public to register to donate real Christmas trees for use in ecological restoration projects.",
+  "tldr": [
+    "Trees are accepted from December 29, 2026, through January 10, 2027.",
+    "Registration is required, and drop-off locations are on Spring Garden Road in Burlington and Old Guelph Road in Hamilton.",
+    "Trees must be free of decorations, lights, tinsel and artificial snow."
+  ],
+  "whyItMatters": "It offers Burlington households a way to put a used real tree toward local creek and wetland work.",
+  "publishedAt": "2026-12-12",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Donate your Christmas tree to RBG",
+  "seoDescription": "Royal Botanical Gardens accepts registered donations of real Christmas trees from Dec. 29 to Jan. 10 for wetland restoration.",
+  "keyDates": [
+    {
+      "date": "2026-12-29",
+      "precision": "day",
+      "label": "Tree drop-off begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-10",
+      "precision": "day",
+      "label": "Tree drop-off ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "How to donate",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Royal Botanical Gardens (RBG) says it is aiming to collect 3,000 real trees from December 29, 2026, through January 10, 2027. Registration is required at rbg.ca/donate-your-christmas-tree, and donors choose a drop-off location when they register."
+    },
+    {
+      "kind": "p",
+      "text": "Trees must be free of decorations, lights, tinsel and sprayed-on materials such as artificial snow. Artificial trees are not accepted."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the trees go",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "RBG says donated trees will be used in shoreline stabilization and bioengineering work, including restoring lower Grindstone Creek, rebuilding channels of Spencer Creek and supporting wild rice restoration in Cootes Paradise."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Royal Botanical Gardens",
+      "title": "Donate Your Christmas Tree to RBG",
+      "url": "https://www.rbg.ca/press-release-donate-your-christmas-tree-to-rbg/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08"
+}

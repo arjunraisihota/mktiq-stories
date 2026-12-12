@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "collingwood-industrial-zoning-bylaw-passed-appeal-deadline-dec-29",
+  "headline": "Collingwood passes industrial zoning changes; appeals close Dec. 29",
+  "dek": "The by-law prohibits new stand-alone commercial, office and similar uses in four industrial zones.",
+  "summary": "Collingwood Council passed By-law 2026-079 on December 7 to limit non-industrial uses on industrially zoned lands across the town.",
+  "tldr": [
+    "The by-law applies town-wide to lands zoned for industrial uses.",
+    "It affects the M1, M2, M4 and M5 zones.",
+    "Appeals to the Ontario Land Tribunal must be filed by December 29 at 4:30 p.m."
+  ],
+  "whyItMatters": "The changes affect which new uses can locate on the town's industrial lands.",
+  "publishedAt": "2026-12-12",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood industrial zoning by-law passed",
+  "seoDescription": "Collingwood passed industrial zoning changes on Dec. 7. Appeals to the Ontario Land Tribunal close Dec. 29 at 4:30 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-29",
+      "precision": "day",
+      "label": "Appeal deadline",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the by-law does",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood says the by-law implements the Official Plan as an interim step before a new comprehensive zoning by-law, to reduce further erosion of designated Employment Areas."
+    },
+    {
+      "kind": "p",
+      "text": "It prohibits new stand-alone commercial, institutional, recreational, office and similar uses, while allowing some small-scale accessory uses, in the Light Industrial (M1), General Industrial (M2), Business Park Industrial (M4) and Industrial Park (M5) zones. It includes transition provisions for some applications and existing uses."
+    },
+    {
+      "kind": "section",
+      "heading": "Appeals",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "An appeal to the Ontario Land Tribunal must be filed with the Town no later than 4:30 p.m. on December 29, 2026, and must set out the reasons for the appeal."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Notice of Passing - Industrial Zone Modifications Zoning By-law Amendment",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/notice-passing-industrial-zone-modifications-zoning-law",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09"
+}

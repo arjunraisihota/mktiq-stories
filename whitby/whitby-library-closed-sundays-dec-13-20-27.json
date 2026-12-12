@@ -1,0 +1,65 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "whitby-library-closed-sundays-dec-13-20-27",
+  "headline": "Whitby Public Library locations close on three December Sundays",
+  "dek": "All locations will be closed December 13, 20 and 27, while book returns stay open.",
+  "summary": "The Whitby Public Library says all of its locations will be closed on Sunday, December 13, Sunday, December 20, and Sunday, December 27.",
+  "tldr": [
+    "The first of the closures is Sunday, December 13.",
+    "All library locations are affected.",
+    "Book returns remain open."
+  ],
+  "whyItMatters": "Residents who usually visit on Sundays will need to plan for another day.",
+  "publishedAt": "2026-12-12",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby libraries closed Dec. 13, 20 and 27",
+  "seoDescription": "All Whitby Public Library locations are closed on Sundays Dec. 13, 20 and 27. Book returns remain open.",
+  "keyDates": [
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "First Sunday closure",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Second Sunday closure",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-27",
+      "precision": "day",
+      "label": "Third Sunday closure",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Closure dates",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "The Whitby Public Library says all library locations will be closed on Sundays, December 13, 20 and 27. Book returns will remain open."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Whitby Public Library",
+      "title": "Library Sunday closures notice",
+      "url": "https://whitbylibrary.ca/node/515",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09"
+}

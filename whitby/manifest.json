@@ -1,10 +1,15 @@
 {
- "version": "2026-12-11T23:12:58.753Z",
+ "version": "2026-12-12T15:02:26.708Z",
  "stories": [
   {
    "slug": "whitby-brock-street-vacant-buildings-demolition-temporary-downtown-parking",
    "v": "2b912015da",
    "d": "2026-09-02"
+  },
+  {
+   "slug": "whitby-council-dec-14-zoning-amendments-draft-plan-extension",
+   "v": "389ced9d42",
+   "d": "2026-12-12"
   },
   {
    "slug": "whitby-council-september-2026-highlights-dormant-sites-data-centre-defence-investment",
@@ -45,6 +50,11 @@
    "slug": "whitby-james-rowe-house-lease-terminated-301-front-street-west",
    "v": "162edc9154",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "whitby-library-closed-sundays-dec-13-20-27",
+   "v": "60e1c6bcf0",
+   "d": "2026-12-09"
   },
   {
    "slug": "whitby-north-american-steel-25000-industrial-energy-challenge-grant-natural-gas",

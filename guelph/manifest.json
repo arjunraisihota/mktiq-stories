@@ -1,10 +1,15 @@
 {
- "version": "2026-12-12T14:34:45.962Z",
+ "version": "2026-12-12T15:02:26.661Z",
  "stories": [
   {
    "slug": "guelph-ballet-jorgen-swan-lake-river-run",
    "v": "420f910bb4",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "guelph-college-avenue-west-reopened-two-way-traffic",
+   "v": "7d3fc53f29",
+   "d": "2026-12-08"
   },
   {
    "slug": "guelph-council-december-15-2026-100-norfolk-street-library-sale-consent-court-services-prosecutions",
@@ -135,6 +140,11 @@
    "slug": "guelph-transit-route-98-new-service-november-1-every-20-minutes-weekdays-new-stops",
    "v": "8b54418b50",
    "d": "2026-10-23"
+  },
+  {
+   "slug": "guelph-transit-stop-closures-concrete-work-seven-routes-december",
+   "v": "c7aa53127c",
+   "d": "2026-12-07"
   },
   {
    "slug": "guelph-vehicle-theft-stephanie-candlewood-drives-dec-6",

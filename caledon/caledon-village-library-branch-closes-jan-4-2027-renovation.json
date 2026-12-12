@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "caledon-village-library-branch-closes-jan-4-2027-renovation",
+  "headline": "Caledon Village library branch to close Jan. 4 for renovation",
+  "dek": "Saturday, January 2, will be the last day open to the public, and reopening is expected in July 2027.",
+  "summary": "Caledon Public Library will close its Caledon Village Branch on Monday, January 4, 2027, to renovate the interior.",
+  "tldr": [
+    "The last public day is Saturday, January 2.",
+    "Reopening is anticipated in July 2027.",
+    "The outside materials return stays open during the work."
+  ],
+  "whyItMatters": "Customers of the branch will need to use another location for visits and holds during the renovation.",
+  "publishedAt": "2026-12-12",
+  "author": "CaledonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Caledon Village library closing for renovation",
+  "seoDescription": "Caledon Public Library's Caledon Village Branch closes Jan. 4, 2027, for renovation, with reopening anticipated in July 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Last public day before renovation",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Branch closes",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The closure",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Caledon Public Library says the Caledon Village Branch will close on Monday, January 4, 2027, and that Saturday, January 2, will be the last day it is open to the public. Reopening is anticipated in July 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Holds and returns",
+      "id": "s2"
+    },
+    {
+      "kind": "p",
+      "text": "The outside materials return will remain open during the renovation. Holds pick-up service will end before the branch closes, and customers are encouraged to choose another Caledon Public Library branch for pick-up."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Caledon Public Library",
+      "title": "Caledon Village Branch to Undergo Renovation in 2027",
+      "url": "https://caledon.library.on.ca/cv-renos/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-01"
+    }
+  ],
+  "newsDate": "2026-12-01"
+}

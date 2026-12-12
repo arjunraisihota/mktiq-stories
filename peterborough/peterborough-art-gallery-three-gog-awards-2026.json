@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "peterborough-art-gallery-three-gog-awards-2026",
+  "headline": "Art Gallery of Peterborough receives three provincial gallery awards",
+  "dek": "The GOG Awards recognized the gallery's volunteer leadership, exhibition design and public programming.",
+  "summary": "The Art Gallery of Peterborough received three awards at the 49th Annual Galeries Ontario / Ontario Galleries Awards.",
+  "tldr": [
+    "The awards cover volunteer leadership, exhibition design and public programming.",
+    "The Museum of Closetry was recognized for exhibition design and installation.",
+    "Art + Waste in Panniqtuuq was recognized in the public program category."
+  ],
+  "whyItMatters": "The awards recognize work presented at Peterborough's public art gallery.",
+  "publishedAt": "2026-12-12",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Art Gallery of Peterborough wins three GOG Awards",
+  "seoDescription": "The Art Gallery of Peterborough received three Galeries Ontario / Ontario Galleries Awards, confirmed at a November 30 celebration.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The awards",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Peterborough said on December 8 that the Art Gallery of Peterborough received three awards at the 49th Annual Galeries Ontario / Ontario Galleries (GOG) Awards, confirmed during a celebration on November 30. One was the Volunteer of the Year Award, recognizing six years of board leadership by a former president and past president."
+    },
+    {
+      "kind": "section",
+      "heading": "Recognized projects",
+      "id": "s2"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The Museum of Closetry, which ran from April to July 2025, received the award for Exhibition Design and Installation.",
+        "Art + Waste in Panniqtuuq, which ran from July to October 2025, was recognized in the public program category."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The full list of 2026 winners is available from Galeries Ontario / Ontario Galleries."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Art Gallery of Peterborough Celebrates Three Wins at the 49th Annual GOG Awards",
+      "url": "https://www.peterborough.ca/news/posts/art-gallery-of-peterborough-celebrates-three-wins-at-the-49th-annual-gog-awards/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08"
+}

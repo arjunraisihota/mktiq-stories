@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "peterborough-fleming-college-two-drone-research-awards-camiit",
+  "headline": "Fleming College receives funding for two drone technology research projects",
+  "dek": "The college's applied research centre in Peterborough will work with two Ontario-based industry partners.",
+  "summary": "Fleming College says its Centre for Applied Machine Intelligence and Integration Technologies has secured funding for two applied research projects involving drone technology.",
+  "tldr": [
+    "Funding comes through a joint opportunity from NSERC and the Ontario Centre of Innovation.",
+    "One project studies drone detection and tracking with Tron Motors.",
+    "The other develops AI models for drone imagery with Saiwa Inc."
+  ],
+  "whyItMatters": "The work is based at the college's Sutherland Campus in Peterborough and includes opportunities for students to contribute to research.",
+  "publishedAt": "2026-12-12",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Fleming College wins two drone research awards",
+  "seoDescription": "Fleming College's applied research centre in Peterborough has funding for two drone technology projects with Ontario industry partners.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The awards",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "Fleming College announced on December 10 that its Centre for Applied Machine Intelligence and Integration Technologies (CAMIIT) secured funding for two applied research projects through a joint funding opportunity from the Natural Sciences and Engineering Research Council of Canada (NSERC) and the Ontario Centre of Innovation."
+    },
+    {
+      "kind": "section",
+      "heading": "The projects",
+      "id": "s2"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "An AI-enabled multi-sensor system for drone detection and tracking, with Tron Motors.",
+        "A drone intelligence platform for land, agriculture and critical infrastructure monitoring, with Saiwa Inc."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The centre, established in 2020, is located at Fleming's Sutherland Campus in Peterborough. The college says it also gives students opportunities to work alongside industry and research professionals."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Fleming College",
+      "title": "Fleming College Secures Two Research Awards for Canadian Defence and Dual-Use Technologies",
+      "url": "https://flemingcollege.ca/news/fleming-college-secures-two-research-awards-for-canadian-defence-and-dual-use-technologies",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-10"
+    }
+  ],
+  "newsDate": "2026-12-10"
+}

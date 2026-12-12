@@ -1,0 +1,49 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "Claude newsroom agent (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "slug": "richmondhill-mackenzie-kidney-disease-program-30-years",
+  "headline": "Mackenzie Health marks 30 years of its kidney disease program",
+  "dek": "The program began in 1996 with four dialysis stations at the Richmond Hill hospital and now serves York Region.",
+  "summary": "Mackenzie Health recently celebrated the 30th anniversary of its Chronic Kidney Disease Program at Mackenzie Richmond Hill Hospital.",
+  "tldr": [
+    "The program started in 1996 with four dialysis stations.",
+    "It now offers kidney care clinics, home dialysis options and three outpatient dialysis centres.",
+    "Mackenzie Health calls it a regional program serving patients across York Region."
+  ],
+  "whyItMatters": "The program provides specialized kidney care close to home for Richmond Hill and York Region patients.",
+  "publishedAt": "2026-12-12",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mackenzie Health kidney program turns 30",
+  "seoDescription": "Mackenzie Health marked 30 years of its Chronic Kidney Disease Program, which began with four dialysis stations at its Richmond Hill hospital.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Three decades",
+      "id": "s1"
+    },
+    {
+      "kind": "p",
+      "text": "In a December 9 update, Mackenzie Health said it recently marked 30 years of its Chronic Kidney Disease Program with a celebration at Mackenzie Richmond Hill Hospital."
+    },
+    {
+      "kind": "p",
+      "text": "The program began in 1996 with four dialysis stations at the hospital and has grown into a regional program. It offers specialized kidney care clinics and a range of dialysis options, including treatments patients can receive at home or at one of three outpatient dialysis centres."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Mackenzie Health",
+      "title": "Mackenzie Health Insider: December 2026",
+      "url": "https://www.mackenziehealth.ca/about-us/news/~478-mackenzie-health-insider-december-2026",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09"
+}

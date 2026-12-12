@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T23:12:58.732Z",
+ "version": "2026-12-12T15:02:26.674Z",
  "stories": [
   {
    "slug": "mississauga-1055-bloor-street-2121-rathburn-road-east-capreit-rental-townhouses-ward-3-applications",
@@ -57,6 +57,11 @@
    "d": "2026-10-05"
   },
   {
+   "slug": "mississauga-council-approves-2027-fees-and-charges",
+   "v": "fa913b7993",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "mississauga-council-dec-9-heritage-designation-by-laws-3509-mississauga-road-75-lakeshore-road-east",
    "v": "38dfcd730e",
    "d": "2026-12-07"
@@ -94,6 +99,11 @@
   {
    "slug": "mississauga-downtown-vision-12-acres-city-land-living-arts-centre-site-engagement-business-case-spring-2027",
    "v": "cfb2ebdcee",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "mississauga-empowher-tech-launchpad-2026-cohort-concludes",
+   "v": "983b7689cc",
    "d": "2026-12-07"
   },
   {
