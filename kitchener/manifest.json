@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T21:07:57.846Z",
+ "version": "2026-12-12T21:38:05.980Z",
  "stories": [
   {
    "slug": "kitchener-878-frederick-street-kw-habilitation-18-supportive-affordable-homes-open",
@@ -35,11 +35,6 @@
    "slug": "kitchener-city-council-2026-2030-sworn-in-election-turnout-22-17-per-cent",
    "v": "f2a573c715",
    "d": "2026-11-24"
-  },
-  {
-   "slug": "kitchener-city-hall-carl-zehr-square-skating-rink-2026-27",
-   "v": "60f408bc80",
-   "d": "2026-12-03"
   },
   {
    "slug": "kitchener-committee-of-adjustment-december-8-breckwood-place-joseph-street-st-leger-street",
@@ -202,5 +197,10 @@
    "d": "2026-11-06"
   }
  ],
- "removed": []
+ "removed": [
+  "kitchener-city-hall-carl-zehr-square-skating-rink-2026-27"
+ ],
+ "redirects": {
+  "kitchener-city-hall-carl-zehr-square-skating-rink-2026-27": "kitchener-winter-skating-city-hall-rink-overnight-parking-snow-rules"
+ }
 }
