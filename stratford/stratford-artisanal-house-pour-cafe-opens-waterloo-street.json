@@ -1,0 +1,36 @@
+{
+  "slug": "stratford-artisanal-house-pour-cafe-opens-waterloo-street",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "The Artisanal House Pour cafe opens on Waterloo Street",
+  "dek": "The Downtown Stratford BIA says the new coffee shop makes its food and drinks in-house.",
+  "summary": "A new cafe, The Artisanal House Pour, has opened on Waterloo Street, the Downtown Stratford BIA says.",
+  "publishedAt": "2026-12-12",
+  "author": "StratfordIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Artisanal House Pour has opened on Waterloo Street in Stratford, according to the Downtown Stratford Business Improvement Area. The BIA's Dec. 8 welcome said the cafe had been open just over three weeks."
+    },
+    {
+      "kind": "p",
+      "text": "The BIA says the menu is homemade, including syrups for espresso drinks and bases for London Fogs and chai lattes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Downtown Stratford Business Improvement Area",
+      "title": "Welcome The Artisanal House Pour",
+      "url": "https://downtownstratford.ca/business-spotlight/welcome-the-artisanal-house-pour/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08"
+}

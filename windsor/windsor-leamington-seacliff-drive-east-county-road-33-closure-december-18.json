@@ -1,0 +1,48 @@
+{
+  "slug": "windsor-leamington-seacliff-drive-east-county-road-33-closure-december-18",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Seacliff Drive East in Leamington expected to reopen Dec. 18",
+  "dek": "The road remains closed to through traffic, and the municipality says drivers must follow posted detours.",
+  "summary": "Leamington says Seacliff Drive East remains closed to through traffic and is expected to reopen with County Road 33 on Dec. 18, weather permitting.",
+  "publishedAt": "2026-12-12",
+  "author": "WindsorIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Municipality of Leamington says Seacliff Drive East remains closed to through traffic. It and County Road 33 are expected to reopen on Dec. 18, 2026, weather permitting and subject to construction progress."
+    },
+    {
+      "kind": "p",
+      "text": "Access to homes and businesses is maintained. West of Bevel Line, access is by Erie Street South and Seacliff Drive East; for Mersea Road 1, it is by the posted detour along Mersea Road 12."
+    },
+    {
+      "kind": "p",
+      "text": "The municipality says drivers have continued to enter closed sections and reminds them to obey posted signs."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Leamington",
+      "title": "Updated Traffic Access for Seacliff Drive East Construction Project",
+      "url": "https://www.leamington.ca/news/posts/updated-traffic-access-for-seacliff-drive-east-construction-project/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-04"
+    }
+  ],
+  "newsDate": "2026-12-04",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Expected reopening, weather permitting",
+      "kind": "milestone"
+    }
+  ]
+}

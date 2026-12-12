@@ -1,0 +1,59 @@
+{
+  "slug": "stratford-library-music-of-the-movies-february-2027",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Stratford library to run three-week film music series in February",
+  "dek": "The Friday afternoon sessions look at the scores of Casablanca, The Wizard of Oz and Top Hat.",
+  "summary": "Stratford Public Library has scheduled a three-part series on film music for Feb. 12, 19 and 26, 2027, from 2 to 3 p.m.",
+  "publishedAt": "2026-12-12",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Stratford Public Library will run Music of the Movies on three Fridays, Feb. 12, 19 and 26, 2027, from 2 to 3 p.m. in the auditorium."
+    },
+    {
+      "kind": "p",
+      "text": "The sessions, led by a retired professor of music, cover Casablanca on Feb. 12, The Wizard of Oz on Feb. 19 and Top Hat on Feb. 26, looking at how musical choices shape the experience of a film."
+    },
+    {
+      "kind": "p",
+      "text": "The library says registration is appreciated but not required."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Music of the Movies",
+      "url": "https://splibrary.ca/music-movies",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2027-02-12",
+      "precision": "day",
+      "label": "First session",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-19",
+      "precision": "day",
+      "label": "Second session",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-26",
+      "precision": "day",
+      "label": "Third session",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Stratford library film music series"
+}

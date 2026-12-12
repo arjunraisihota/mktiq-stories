@@ -1,0 +1,49 @@
+{
+  "slug": "windsor-leamington-garbage-collection-every-other-week-january-11-2027",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Leamington moves to every-other-week garbage collection Jan. 11",
+  "dek": "The change applies across the municipality; final weekly pickups run from Dec. 29 to Jan. 4.",
+  "summary": "Leamington will switch to bi-weekly garbage collection starting Monday, Jan. 11, 2027, with collection on alternate Mondays after that, the municipality says.",
+  "publishedAt": "2026-12-12",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Municipality of Leamington will move to every-other-week garbage collection on Monday, Jan. 11, 2027. Garbage will then be collected every other Monday across the municipality."
+    },
+    {
+      "kind": "p",
+      "text": "The last weekly collections are Dec. 29 for urban Tuesday routes, Dec. 30 for rural Wednesday routes, Dec. 31 for rural Thursday routes and Jan. 4 for urban Friday routes, which are rescheduled because of New Year's Day."
+    },
+    {
+      "kind": "p",
+      "text": "The municipality encourages residents to use the weekly Green Bin and bi-weekly recycling collection. Extra garbage can be taken to Essex-Windsor Solid Waste Authority Transfer Station #2 in Kingsville."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Leamington",
+      "title": "Reminder: Changes to Leamington's Garbage Collection Begin in January",
+      "url": "https://www.leamington.ca/news/posts/reminder-changes-to-leamington-s-garbage-collection-begin-in-january/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11",
+  "keyDates": [
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "First collection on the new schedule",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Leamington garbage pickup goes bi-weekly"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "windsor-lasalle-the-loop-skate-trail-open-for-2026-27-season",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "The Loop skate trail at LaSalle Landing is open for the season",
+  "dek": "Free outdoor skating is offered daily, weather and ice permitting, with skate lending on weekends until Dec. 20.",
+  "summary": "The Town of LaSalle says The Loop skate trail at 1010 Front Road is open for free skating daily from 9 a.m. to 10 p.m., weather and ice conditions permitting.",
+  "publishedAt": "2026-12-12",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Loop at LaSalle Landing, at 1010 Front Road next to the Event Centre, is open for the season, the Town of LaSalle says. Skating is free daily from 9 a.m. to 10 p.m., weather and ice conditions permitting."
+    },
+    {
+      "kind": "p",
+      "text": "A limited number of skates and skate aids can be borrowed first come, first served until Dec. 20: Fridays 6 to 9 p.m., Saturdays 11 a.m. to 9 p.m. and Sundays 11 a.m. to 4 p.m. Skaters are asked to bring their own helmet."
+    },
+    {
+      "kind": "p",
+      "text": "The Town is also offering activities on Fridays and Saturdays from 6 to 9 p.m. until Dec. 19."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of LaSalle",
+      "title": "The Loop Skate Trail is Open for the Season",
+      "url": "https://www.lasalle.ca/news/posts/the-loop-skate-trail-is-open-for-the-season/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-01"
+    }
+  ],
+  "newsDate": "2026-12-01",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Last day of the listed skate lending hours",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "The Loop skate trail in LaSalle opens"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "windsor-lasalle-new-years-eve-fireworks-vollmer-centre-december-31",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "LaSalle New Year's Eve fireworks set for 7:30 p.m. at Vollmer Centre",
+  "dek": "Road and shoulder parking will not be allowed, and the Vollmer Centre will be closed during the show.",
+  "summary": "The Town of LaSalle's New Year's Eve fireworks are scheduled for 7:30 p.m. on Dec. 31 at the Vollmer Culture and Recreation Complex.",
+  "publishedAt": "2026-12-12",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of LaSalle says its New Year's Eve fireworks show will begin at 7:30 p.m. on Thursday, Dec. 31, at the Vollmer Culture and Recreation Complex, 2121 Laurier Parkway."
+    },
+    {
+      "kind": "p",
+      "text": "Parking is available on site. Parking on the road or shoulder will not be allowed, and vehicles in no-parking areas could be ticketed or towed."
+    },
+    {
+      "kind": "p",
+      "text": "The Vollmer Centre itself will be closed during the event, with portable toilets in parking lots 1, 2, 3 and 7. The fireworks will be launched behind the outdoor pavilion near the splash pad."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of LaSalle",
+      "title": "Celebrate New Year's Eve with Spectacular Fireworks",
+      "url": "https://www.lasalle.ca/news/posts/celebrate-new-years-eve-with-spectacular-fireworks/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
+    }
+  ],
+  "newsDate": "2026-12-07",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Fireworks at 7:30 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "LaSalle New Year's Eve fireworks at Vollmer Centre"
+}

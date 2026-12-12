@@ -1,0 +1,41 @@
+{
+  "slug": "kitchener-city-hall-carl-zehr-square-skating-rink-2026-27",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Kitchener City Hall rink is open daily, with skate rentals downtown",
+  "dek": "Skates can also be borrowed free through Kitchener Public Library's lending program.",
+  "summary": "The outdoor rink at Carl Zehr Square opened Dec. 4 and operates daily from 9 a.m. to 10 p.m., weather permitting, the Downtown Kitchener BIA says.",
+  "publishedAt": "2026-12-12",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The skating rink at Kitchener City Hall, on Carl Zehr Square, was set to open for public skating on Dec. 4 and operate daily from 9 a.m. to 10 p.m., weather permitting, according to the Downtown Kitchener BIA. Change rooms are available."
+    },
+    {
+      "kind": "p",
+      "text": "The City has partnered with Toronto Skate Rental on an on-site shop offering skate, skating aid and helmet rentals and skate sharpening until the end of February, weather permitting."
+    },
+    {
+      "kind": "p",
+      "text": "Residents can also borrow skates free through Kitchener Public Library's skate lending program. Outdoor neighbourhood rinks open only when temperatures stay cold enough."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Downtown Kitchener BIA",
+      "title": "Get ready to hit the ice this winter in Kitchener",
+      "url": "https://www.downtownkitchener.ca/news/posts/get-ready-to-hit-the-ice-this-winter-in-kitchener/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-03"
+    }
+  ],
+  "newsDate": "2026-12-03",
+  "seoTitle": "Kitchener City Hall skating rink opens"
+}
