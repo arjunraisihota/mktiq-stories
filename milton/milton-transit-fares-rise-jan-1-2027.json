@@ -13,7 +13,7 @@
     "Monthly passes rise $3 for adults (to $100) and $2 for youth (to $75) and seniors (to $64).",
     "10-ticket passes are unchanged."
   ],
-  "whyItMatters": "Regular riders will pay more starting Jan. 1; 10-ticket passes are the one option whose price is not changing.",
+  "whyItMatters": "Regular riders will pay more starting Jan. 1; the Town lists 10-ticket prices as unchanged.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-11-26",
   "author": "MiltonIQ Newsroom",
@@ -92,6 +92,14 @@
       "url": "https://www.milton.ca/news/posts/milton-transit-fares-to-increase-on-jan-1-2027/",
       "retrieved": "2026-12-07",
       "published": "2026-11-26"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Removed a statement that 10-ticket passes were the only option not changing in price. The Town's page does not give previous e-ticket prices.",
+      "kind": "status"
     }
   ]
 }
