@@ -1,0 +1,62 @@
+{
+  "slug": "courtice-durham-york-energy-centre-capacity-160000-tonnes-approved",
+  "review": {
+    "status": "approved",
+    "by": "ClaringtonIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Province lets Courtice energy-from-waste site process more",
+  "dek": "The limit at the Durham York Energy Centre rises by 20,000 tonnes a year, with no expansion needed.",
+  "summary": "Ontario has approved an amendment allowing the Durham York Energy Centre in Courtice to process up to 160,000 tonnes of waste a year, 20,000 tonnes more than the previous limit, Durham Region says.",
+  "tldr": [
+    "The annual limit rises from 140,000 to 160,000 tonnes.",
+    "The Region says no facility expansion or added processing equipment is required.",
+    "More capacity means less residential waste sent elsewhere, according to the Region."
+  ],
+  "whyItMatters": "The facility is in Clarington, and the change raises how much waste it may handle each year.",
+  "publishedAt": "2026-12-12",
+  "author": "ClaringtonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Courtice energy centre approved for 160,000 tonnes a year",
+  "seoDescription": "Ontario approved a higher annual limit for the Durham York Energy Centre in Courtice, up 20,000 tonnes to 160,000.",
+  "dateKind": "announcement",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Durham Region announced the approval of the amended Environmental Compliance Approval on Dec. 11. It says the centre was built with the ability to process up to 160,000 tonnes a year using its existing equipment."
+    },
+    {
+      "kind": "section",
+      "heading": "Background",
+      "id": "background"
+    },
+    {
+      "kind": "p",
+      "text": "Durham and York Regions co-own the centre, and about 80 per cent of the household waste processed there comes from Durham. The two regions began an environmental screening process in 2019 to support the amendment, with public consultation as part of it."
+    },
+    {
+      "kind": "p",
+      "text": "The centre processes household garbage remaining after composting, recycling and reuse, and the Region says it generates enough electricity to power about 10,000 homes a year."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Regional Municipality of Durham at https://www.durham.ca/news/posts/province-approves-increased-processing-capacity-at-dyec/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Regional Municipality of Durham",
+      "title": "Province approves increased processing capacity at DYEC",
+      "url": "https://www.durham.ca/news/posts/province-approves-increased-processing-capacity-at-dyec/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ]
+}
