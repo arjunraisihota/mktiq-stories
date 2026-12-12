@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T19:15:00.227Z",
+ "version": "2026-12-12T20:05:26.214Z",
  "stories": [
   {
    "slug": "mackenzie-health-named-top-employer-greater-toronto-2027",
@@ -97,11 +97,6 @@
    "d": "2026-12-12"
   },
   {
-   "slug": "richmond-hill-public-library-extended-study-hours-central-oak-ridges-dec-22",
-   "v": "e99d021b2e",
-   "d": "2026-11-16"
-  },
-  {
    "slug": "richmond-hill-richmond-green-revitalization-master-plan-pickleball-hub",
    "v": "0be0ae4b8c",
    "d": "2026-07-17"
@@ -137,5 +132,7 @@
    "d": "2026-12-09"
   }
  ],
- "removed": []
+ "removed": [
+  "richmond-hill-public-library-extended-study-hours-central-oak-ridges-dec-22"
+ ]
 }
