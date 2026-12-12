@@ -5,23 +5,23 @@
     "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Cedar Hedge Road closed Dec. 7 to 11 between McGibbon Drive and Elsworthy Crossing",
-  "homeHeadline": "Cedar Hedge Road closed Dec. 7 to 11 for sewer work",
-  "dek": "Smart Castle Homes is installing sanitary services, and traffic detours via McGibbon Drive and Elsworthy Crossing.",
-  "summary": "Cedar Hedge Road is fully closed from McGibbon Drive to Elsworthy Crossing from Dec. 7 to Dec. 11, 2026, for sanitary servicing work.",
+  "headline": "Cedar Hedge Road closure was set for Dec. 7 to 11 near McGibbon Drive",
+  "homeHeadline": "Cedar Hedge Road sewer closure was set for Dec. 7 to 11",
+  "dek": "The Town scheduled the closure so Smart Castle Homes could install sanitary services, with a detour via McGibbon Drive and Elsworthy Crossing.",
+  "summary": "The Town scheduled a full closure of Cedar Hedge Road from McGibbon Drive to Elsworthy Crossing from Dec. 7 to Dec. 11, 2026, for sanitary servicing work.",
   "tldr": [
-    "Closure runs from 7 a.m. Dec. 7 to 7 a.m. Dec. 11.",
-    "Detour is via McGibbon Drive and Elsworthy Crossing.",
-    "Local access, delivery and transit vehicles are maintained."
+    "Closure was scheduled from 7 a.m. Dec. 7 to 7 a.m. Dec. 11.",
+    "The detour was via McGibbon Drive and Elsworthy Crossing.",
+    "Local access and access for delivery and transit vehicles were to be maintained."
   ],
-  "whyItMatters": "Drivers in the area need the detour while servicing for new homes is installed.",
+  "whyItMatters": "Drivers in the area faced a detour while servicing for new homes was scheduled.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-07",
   "author": "MiltonIQ Newsroom",
   "topic": "transit",
   "neighbourhoods": [],
-  "seoTitle": "Cedar Hedge Road closed Dec. 7 to 11 between McGibbon Drive and E",
-  "seoDescription": "Cedar Hedge Road is closed from McGibbon Drive to Elsworthy Crossing from Dec. 7 to Dec. 11, 2026, for sanitary work. Detour details inside.",
+  "seoTitle": "Cedar Hedge Road closure set for Dec. 7 to 11 in Milton",
+  "seoDescription": "Milton scheduled a closure of Cedar Hedge Road between McGibbon Drive and Elsworthy Crossing from Dec. 7 to Dec. 11, 2026, for sanitary work.",
   "keyDates": [
     {
       "date": "2026-12-07",
@@ -40,7 +40,7 @@
     },
     {
       "kind": "p",
-      "text": "Cedar Hedge Road is fully closed from McGibbon Drive to Elsworthy Crossing from 7 a.m. on Dec. 7, 2026 until 7 a.m. on Dec. 11. Smart Castle Homes is installing sanitary services for future home construction, and the Town says the location of existing infrastructure requires a full closure."
+      "text": "The Town scheduled a full closure of Cedar Hedge Road from McGibbon Drive to Elsworthy Crossing from 7 a.m. on Dec. 7, 2026 until 7 a.m. on Dec. 11, so Smart Castle Homes could install sanitary services for future home construction. It said the location of existing infrastructure required a full closure."
     },
     {
       "kind": "facts",
@@ -71,7 +71,7 @@
     },
     {
       "kind": "p",
-      "text": "Local access is maintained for affected residents, and delivery and transit vehicles will have access at all times. Dates may change with weather or construction conditions, and the Town's interactive road closure map has updates."
+      "text": "The Town said local access would be maintained for affected residents and delivery and transit vehicles would have access at all times. It said dates could change with weather or construction conditions; its interactive road closure map has updates."
     }
   ],
   "sources": [
@@ -82,5 +82,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-04"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The scheduled closure period ended at 7 a.m. on Dec. 11. The story now describes it in the past tense; whether the road reopened on schedule is not confirmed.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

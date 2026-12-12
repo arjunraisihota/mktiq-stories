@@ -10,7 +10,7 @@
   "neighbourhoods": [],
   "townWide": true,
   "headline": "Kingston said the City would take over taxi licensing on Oct. 1",
-  "homeHeadline": "City to license and regulate Kingston taxis from Oct. 1",
+  "homeHeadline": "City was to take over Kingston taxi licensing Oct. 1",
   "dek": "The City said in September that the Kingston Area Taxi Commission office would close Sept. 25 and City licensing services would reopen at 1211 John Counter Blvd. on Oct. 5.",
   "summary": "The City of Kingston said on Sept. 22 that it would take over taxi licensing and regulation from the Kingston Area Taxi Commission on Oct. 1, 2026.",
   "tldr": [
@@ -20,8 +20,8 @@
   ],
   "whyItMatters": "Under the plan, anyone who drives, owns a plate for or complains about a Kingston taxi deals with the City instead of the commission.",
   "topic": "transit",
-  "seoTitle": "Kingston takes over taxi licensing from Taxi Commission",
-  "seoDescription": "The City of Kingston took over taxicab licensing and regulation on Oct. 1. Licensing services are at 1211 John Counter Blvd.; taxi service continues.",
+  "seoTitle": "Kingston set to take over taxi licensing on Oct. 1",
+  "seoDescription": "Kingston said it would take over taxicab licensing and regulation on Oct. 1, with licensing services at 1211 John Counter Blvd.",
   "eventDate": "2026-09-22",
   "body": [
     {
@@ -65,5 +65,13 @@
       "published": "2026-09-22",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected wording that presented the Oct. 1 transfer as upcoming or confirmed: the City announced it on Sept. 22, and no later notice confirming it was found.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

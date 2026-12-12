@@ -20,7 +20,7 @@
   ],
   "whyItMatters": "Police had said information about Wynne's disappearance was shared publicly; this confirms the outcome of the search.",
   "topic": "town-hall",
-  "seoTitle": "Kingston Police identify body from Lake Ontario as John Junior Wynne",
+  "seoTitle": "John Junior Wynne identified, Kingston Police say",
   "seoDescription": "Kingston Police say the Office of the Chief Coroner identified the body recovered from Lake Ontario on Dec. 1 as John Junior Wynne, 19, who was reported missing Nov. 16.",
   "eventDate": "2026-12-04",
   "body": [
@@ -59,6 +59,21 @@
       "url": "https://www.kingstonpolice.ca/news/posts/kingston-police-provides-new-update-regarding-search-for-john-junior-wynne/",
       "published": "2026-12-04",
       "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Kingston Police",
+      "title": "Kingston Police provides update regarding search for John Junior Wynne",
+      "url": "https://www.kingstonpolice.ca/news/posts/kingston-police-provides-update-regarding-search-for-john-junior-wynne/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-02"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Added the Dec. 2 police release, the source for Mr. Wynne's age and where and when he was last seen.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

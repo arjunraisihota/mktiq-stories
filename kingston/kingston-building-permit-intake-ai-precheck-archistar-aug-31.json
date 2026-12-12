@@ -20,8 +20,8 @@
   ],
   "whyItMatters": "The City said earlier feedback on missing documents and compliance issues should mean fewer revisions and shorter processing times for applicants.",
   "topic": "development",
-  "seoTitle": "Kingston adds AI PreCheck to building permit intake",
-  "seoDescription": "Kingston began using Archistar AI PreCheck on Aug. 31 to screen building permit applications for zoning and Building Code compliance. Staff decide.",
+  "seoTitle": "Kingston planned AI PreCheck for building permit intake",
+  "seoDescription": "Kingston said it would begin using Archistar AI PreCheck on Aug. 31 to screen building permit applications for zoning and Building Code compliance.",
   "eventDate": "2026-07-30",
   "body": [
     {
@@ -70,5 +70,13 @@
       "published": "2026-07-30",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the search description: the City announced a planned Aug. 31 start; no later notice confirming the rollout was found.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

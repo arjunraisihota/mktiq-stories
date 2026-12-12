@@ -1,16 +1,16 @@
 {
-  "headline": "Mississauga Hospital redevelopment: concrete pouring begins, excavation 78% done",
-  "homeHeadline": "New Mississauga Hospital: foundations under way, 7 cranes on site",
+  "headline": "Mississauga Hospital: concrete pouring begun, excavation 78% done as of June",
+  "homeHeadline": "New Mississauga Hospital: foundations began by June",
   "dek": "Trillium Health Partners said in June that building of The Peter Gilgan Mississauga Hospital and Shah Family Hospital for Women and Children is on track and on budget, one year after groundbreaking.",
   "summary": "Trillium Health Partners reported on June 19 that concrete pouring is under way at The Peter Gilgan Mississauga Hospital site, excavation is more than 78 per cent complete and seven tower cranes are on site.",
   "tldr": [
-    "Concrete foundation, footings, walls and column work began at the Mississauga Hospital site, one year after groundbreaking.",
+    "Trillium Health Partners said on June 19 that concrete foundation, footings, walls and column work had begun at the Mississauga Hospital site, one year after groundbreaking.",
     "Excavation was more than 78 per cent complete on a 250,000-square-foot site, with seven tower cranes on site.",
     "A new roundabout off Bronte College Court was due to open in summer 2026 to give access to all entrances."
   ],
   "whyItMatters": "The project is described as one of Canada's largest hospital redevelopments and will add a women's and children's hospital inside the new Mississauga Hospital.",
   "topic": "neighbourhoods",
-  "seoTitle": "Mississauga Hospital redevelopment: concrete pouring under way",
+  "seoTitle": "Mississauga Hospital: concrete pouring begun as of June",
   "seoDescription": "Trillium Health Partners said on June 19 that concrete pouring is under way at the new Mississauga Hospital site and excavation is over 78 per cent complete.",
   "eventDate": "2026-06-19",
   "body": [
@@ -70,5 +70,13 @@
   "publishedAt": "2026-12-07",
   "author": "MississaugaIQ Newsroom",
   "neighbourhoods": [],
-  "townWide": false
+  "townWide": false,
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Dated the headline: the construction progress figures are from Trillium Health Partners' June 19 update.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

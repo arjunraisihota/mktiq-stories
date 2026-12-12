@@ -5,7 +5,7 @@
   "summary": "Windsor Regional Hospital completed a new cardiac catheterization lab with a second table and brought a second of three replacement radiation treatment machines online.",
   "tldr": [
     "The new cath lab at the Ouellette Campus adds a second table and 24-hour service; more than 17,000 square feet was renovated.",
-    "WRH said it has been sending about one patient a month to Henry Ford Hospital in Detroit for the procedure.",
+    "WRH said in June it had been sending about one patient a month to Henry Ford Hospital in Detroit for the procedure.",
     "A second of three replacement linear accelerators went live in early July; WRH said in July it was targeting February 2027 for the third."
   ],
   "whyItMatters": "WRH says the new lab will nearly eliminate the need to send cardiac patients across the border, and the new radiation machine replaces equipment at the end of its life.",
@@ -31,7 +31,7 @@
     },
     {
       "kind": "p",
-      "text": "WRH has been the only hospital in Ontario with a cardiac catheterization program using one table. As a result it sends an average of one patient a month to Henry Ford Hospital in Detroit, at a cost of $43,000 to $75,000 US per procedure, with further interventions raising costs. The new lab adds a second table and 24-hour service. Over 17,000 square feet was renovated, and the lab moved from the basement to the second floor, closer to the Emergency Department and Cardiac Care Unit. Lester Construction began the work on Sept. 3, 2024."
+      "text": "Before the new lab, WRH said, it was the only hospital in Ontario with a cardiac catheterization program using one table. As a result it had been sending an average of one patient a month to Henry Ford Hospital in Detroit, at a cost of $43,000 to $75,000 US per procedure, with further interventions raising costs. The new lab adds a second table and 24-hour service. Over 17,000 square feet was renovated, and the lab moved from the basement to the second floor, closer to the Emergency Department and Cardiac Care Unit. Lester Construction began the work on Sept. 3, 2024."
     },
     {
       "kind": "section",
@@ -67,5 +67,13 @@
   },
   "author": "WindsorIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Put the description of the one-table program and patient transfers to Detroit in the past tense, as it described the situation before the new lab.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

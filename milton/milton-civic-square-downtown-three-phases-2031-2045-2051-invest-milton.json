@@ -5,7 +5,7 @@
     "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Milton civic square plan: three phases from 2031 to 2051 for downtown around Town Hall",
+  "headline": "Milton civic square plan: three phases to 2051 for downtown around Town Hall",
   "homeHeadline": "Milton downtown civic square planned in three phases to 2051",
   "dek": "Invest Milton says the Council-approved square would replace surface parking and support mixed-use development.",
   "summary": "Milton's civic square, approved by Council in 2025, would be built in three phases through 2051, starting with a public square and Mary Street links.",
@@ -21,7 +21,7 @@
   "topic": "development",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Milton civic square plan: three phases from 2031 to 2051 for down",
+  "seoTitle": "Milton civic square plan: three phases to 2051 for downtown",
   "seoDescription": "Milton's civic square, approved in 2025, would be built in three phases through 2051, starting with a public square and Mary Street links.",
   "body": [
     {
@@ -78,5 +78,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-08-25"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the headline: the three phases run from now to 2051, with the first ending in 2031; they do not start in 2031.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

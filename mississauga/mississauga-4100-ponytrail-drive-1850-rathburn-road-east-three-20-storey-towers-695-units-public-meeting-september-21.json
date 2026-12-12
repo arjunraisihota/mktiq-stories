@@ -1,16 +1,16 @@
 {
   "headline": "Three more 20-storey towers, 695 units, proposed at Rathburn Road and Ponytrail Drive",
   "homeHeadline": "Three 20-storey towers, 695 units, proposed on Rathburn Rd. E.",
-  "dek": "The application would add to two existing 18-storey buildings and a 25-storey building approved by minor variance. A public meeting was held Sept. 21; the City's page does not report the result.",
+  "dek": "The application would add to two existing 18-storey buildings and a 25-storey building approved by minor variance. The City set a public meeting for Sept. 21; its page does not report the result.",
   "summary": "Chelsea on the Green I Limited Partnership applied to add three 20-storey apartment buildings with 695 units at 4100 Ponytrail Drive and 1850 Rathburn Road East in Ward 3.",
   "tldr": [
     "Application OZ/OPA 26-9 W3 covers 4100 Ponytrail Dr. and 1850 Rathburn Rd. E., south of Rathburn and north of Maple Ridge Dr.",
     "It proposes three 20-storey apartment buildings with 695 dwelling units, in addition to two existing 18-storey buildings and one previously approved 25-storey building.",
     "The City notice set a public meeting at the Planning and Development Committee for Sept. 21, 2026."
   ],
-  "whyItMatters": "The proposal would more than double the number of towers on the site, which now has two apartment buildings and one approved.",
+  "whyItMatters": "The proposal would add three towers to a site that has two apartment buildings and a third approved.",
   "topic": "housing",
-  "seoTitle": "Three 20-storey towers, 695 units, proposed at Ponytrail Drive",
+  "seoTitle": "Three 20-storey towers proposed at Ponytrail Drive",
   "seoDescription": "Mississauga lists an application for three 20-storey apartment buildings with 695 units at 4100 Ponytrail Drive and 1850 Rathburn Road East in Ward 3.",
   "eventDate": "2026-06-10",
   "keyDates": [
@@ -97,5 +97,13 @@
   "publishedAt": "2026-12-07",
   "author": "MississaugaIQ Newsroom",
   "neighbourhoods": [],
-  "townWide": false
+  "townWide": false,
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected wording: the City's notice set a public meeting for Sept. 21, but no page read confirms what happened at it. Also corrected the comparison of tower counts.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
