@@ -7,8 +7,8 @@
   },
   "provenance": "code",
   "headline": "Things to do in Hamilton this weekend, Dec. 11–13",
-  "dek": "14 events in Hamilton from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Holiday Storytime, Family Storytime: Get Ready to Read and Family Stay and Play.",
-  "summary": "14 listings for Dec. 11–13, among them Holiday Storytime and Family Storytime: Get Ready to Read.",
+  "dek": "13 events in Hamilton from Friday evening, Dec. 11, to Sunday, Dec. 13, as the organizers' own calendars list them, including Holiday Storytime, Family Storytime: Get Ready to Read and Family Stay and Play.",
+  "summary": "13 listings for Dec. 11–13, among them Holiday Storytime and Family Storytime: Get Ready to Read.",
   "publishedAt": "2026-12-11",
   "dateKind": "upcoming-event",
   "articleType": "event",
@@ -103,10 +103,6 @@
         {
           "label": "Family Movies at Turner Park",
           "value": "2 to 4 p.m., Turner Park Branch. Listed by Hamilton Public Library."
-        },
-        {
-          "label": "Queer Parent Meet Up x All Out Collective",
-          "value": "2 to 3 p.m., Kenilworth Branch. Listed by Hamilton Public Library."
         }
       ]
     },
@@ -280,12 +276,6 @@
       "retrieved": "2026-12-11"
     },
     {
-      "publisher": "Hamilton Public Library",
-      "title": "Queer Parent Meet Up x All Out Collective",
-      "url": "https://events.hpl.ca/event/17431801",
-      "retrieved": "2026-12-11"
-    },
-    {
       "publisher": "Tourism Hamilton",
       "title": "Tourism Hamilton: events calendar",
       "url": "https://tourismhamilton.com/events-calendar/",
@@ -333,5 +323,13 @@
       "url": "https://supercrawl.ca/",
       "retrieved": "2026-11-27"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Queer Parent Meet Up x All Out Collective, set for Saturday, Dec. 12 at Kenilworth Branch, is marked cancelled by Hamilton Public Library. It has been removed from this list.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

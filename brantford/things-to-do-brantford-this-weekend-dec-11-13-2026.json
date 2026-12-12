@@ -97,7 +97,7 @@
           "value": "Noon to 4 p.m., Bell Homestead National Historic Site, 94 Tutela Heights rd. Listed by Discover Brantford (City of Brantford)."
         },
         {
-          "label": "Branford Bulldogs vs North Bay Battalion",
+          "label": "Brantford Bulldogs vs North Bay Battalion",
           "value": "2 to 5 p.m., TD Civic Centre, 79 Market St. Listed by Discover Brantford (City of Brantford)."
         }
       ]
@@ -199,5 +199,13 @@
       "url": "https://www.brantford.ca/things-to-do/arts-and-culture/museums-and-galleries/bell-homestead/special-events-and-programs/",
       "retrieved": "2026-11-28"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the spelling of the Brantford Bulldogs, which appeared as Branford.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
