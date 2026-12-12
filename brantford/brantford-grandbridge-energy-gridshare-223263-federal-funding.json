@@ -25,6 +25,10 @@
     {
       "kind": "p",
       "text": "The utility says this helps it manage near-term capacity needs while longer-term infrastructure is developed."
+    },
+    {
+      "kind": "p",
+      "text": "Expansion to Brantford and the County of Brant is not yet approved. GrandBridge Energy says it has applied to the Ontario Energy Board to expand GridShare there, and that registration for the 2027 season opens in January."
     }
   ],
   "sources": [
@@ -37,5 +41,13 @@
     }
   ],
   "newsDate": "2026-12-04",
-  "seoTitle": "GridShare receives federal funding"
+  "seoTitle": "GridShare receives federal funding",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Added that GridShare's expansion to Brantford and the County of Brant is still an application before the Ontario Energy Board. The earlier version did not say so.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

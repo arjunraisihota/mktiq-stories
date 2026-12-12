@@ -5,7 +5,7 @@
     "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
     "at": "2026-12-12"
   },
-  "headline": "Cambridge sells archive-inspired collectibles to support hospital causes",
+  "headline": "Cambridge sells archive-inspired gifts for community and health care",
   "dek": "Prints, stickers, cards, a 2027 calendar and an ornament are sold through Upcycle Thrift.",
   "summary": "The City of Cambridge and Upcycle Thrift have released a limited run of local history gifts.",
   "publishedAt": "2026-12-12",
@@ -37,5 +37,13 @@
     }
   ],
   "newsDate": "2026-12-07",
-  "seoTitle": "Cambridge history gifts on sale"
+  "seoTitle": "Cambridge history gifts on sale",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the headline, which said the sales support hospital causes. The City says proceeds are shared between the City and Upcycle Thrift to support community initiatives and local health care.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
