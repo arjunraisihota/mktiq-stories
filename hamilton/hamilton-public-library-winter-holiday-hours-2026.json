@@ -1,0 +1,52 @@
+{
+  "slug": "hamilton-public-library-winter-holiday-hours-2026",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Hamilton libraries close Dec. 25 to 28 and on New Year's Day",
+  "dek": "Most branches are listed as open for shorter hours on Dec. 24 and 31, the library says.",
+  "summary": "Hamilton Public Library says most branches will be open 9 a.m. to 1 p.m. on Dec. 24 and 31, closed Dec. 25 to 28, and closed on Jan. 1.",
+  "publishedAt": "2026-12-12",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Hamilton Public Library's winter holiday schedule shows most branches open from 9 a.m. to 1 p.m. on Dec. 24 and Dec. 31, closed from Dec. 25 to 28, and open from 9 a.m. to 6 p.m. on Dec. 29 and 30."
+    },
+    {
+      "kind": "p",
+      "text": "All library locations are closed on New Year's Day, Jan. 1, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The library says branch holiday hours will be posted at hpl.ca/hours the week of the closures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Public Library",
+      "title": "HPL holiday closures 2026",
+      "url": "https://hpl.ca/hpl-holiday-closures-2026/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Holiday closure begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Closed for New Year's Day",
+      "kind": "milestone"
+    }
+  ]
+}

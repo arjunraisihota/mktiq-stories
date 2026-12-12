@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T14:56:54.825Z",
+ "version": "2026-12-12T15:03:26.947Z",
  "stories": [
   {
    "slug": "city-of-oshawa-online-services-paused-website-maintenance",
@@ -75,6 +75,11 @@
    "slug": "oshawa-toys-tickets-raises-13545-holiday-drive",
    "v": "66b4ad881c",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "oshawa-winter-parking-and-sidewalk-clearing-rules-2026-27",
+   "v": "003030a5aa",
+   "d": "2026-12-08"
   }
  ],
  "removed": []

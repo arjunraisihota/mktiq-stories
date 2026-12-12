@@ -1,0 +1,55 @@
+{
+  "slug": "london-planning-public-meeting-january-5-2027-wonderland-wharncliffe-bradley",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "London planning meeting Jan. 5 to hear three development proposals",
+  "dek": "They include five 12-storey apartment buildings at Old Wonderland Road and Berkshire Place.",
+  "summary": "London's Planning and Environment Committee will hold a public participation meeting on Jan. 5, 2027, on proposals for Old Wonderland Road, Wharncliffe Road South and Bradley Avenue.",
+  "publishedAt": "2026-12-12",
+  "author": "LondonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London's Planning and Environment Committee will consider the applications at a public participation meeting on Tuesday, Jan. 5, 2027, at City Hall. The City says these items will not be heard before 1 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "At 418 Old Wonderland Road and 202 Berkshire Place, the proposal is for five 12-storey apartment buildings with 643 residential units. At 700 Wharncliffe Road South, a zoning change would permit a four-storey self-storage establishment. At 1944 Bradley Avenue, a zoning amendment would adjust the boundary between two residential zones."
+    },
+    {
+      "kind": "p",
+      "text": "Written submissions for the committee's added agenda are due by 9 a.m. on Friday, Dec. 18, by mail, delivery or email to pec@london.ca. These are proposals that have not been decided."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Public Notices - December 3, 2026",
+      "url": "https://london.ca/newsroom/public-notice/public-notices-december-3-2026",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-02"
+    }
+  ],
+  "newsDate": "2026-12-02",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Written submissions due for the added agenda, 9 a.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "Public participation meeting",
+      "kind": "meeting"
+    }
+  ],
+  "seoTitle": "London planning meeting set for Jan. 5"
+}

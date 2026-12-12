@@ -1,0 +1,49 @@
+{
+  "slug": "oshawa-winter-parking-and-sidewalk-clearing-rules-2026-27",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Oshawa's overnight winter parking ban is in effect until April 1",
+  "dek": "The City is also reminding property owners of sidewalk snow and ice clearing requirements.",
+  "summary": "The City of Oshawa says on-street parking is not permitted from 2 to 6 a.m. between Dec. 1 and April 1, regardless of weather or plowing.",
+  "publishedAt": "2026-12-12",
+  "author": "OshawaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Oshawa says on-street parking is not permitted from 2 to 6 a.m. between Dec. 1 and April 1, whether or not snow is being cleared. Vehicles may be ticketed or towed. Vehicles parked on streets during salting or plowing may also be ticketed or towed at any time."
+    },
+    {
+      "kind": "p",
+      "text": "Residents and businesses must clear snow and ice from sidewalks next to their property by midnight of the first day after precipitation ends, the City says. Penalties can range from $75 to $275 per day of violation, plus removal costs."
+    },
+    {
+      "kind": "p",
+      "text": "The City also says pushing or blowing snow onto the street violates its Winter Access By-law."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Reminders for a safe winter season in Oshawa",
+      "url": "https://www.oshawa.ca/news/posts/reminders-for-a-safe-winter-season-in-oshawa-1/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08",
+  "keyDates": [
+    {
+      "date": "2027-04-01",
+      "precision": "day",
+      "label": "Overnight winter parking ban period ends",
+      "kind": "milestone"
+    }
+  ],
+  "seoTitle": "Oshawa winter parking ban and sidewalk rules"
+}
