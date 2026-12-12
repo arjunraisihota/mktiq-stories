@@ -1,7 +1,7 @@
 {
   "slug": "hamilton-short-term-rentals-must-collect-4-per-cent-municipal-accommodation-tax-since-july-1",
-  "headline": "Hamilton short-term rental operators have collected a 4% accommodation tax since July 1",
-  "homeHeadline": "Short-term rentals now collect Hamilton's 4% accommodation tax",
+  "headline": "Hamilton short-term rentals required to collect 4% accommodation tax since July 1",
+  "homeHeadline": "Short-term rentals must collect Hamilton's 4% accommodation tax",
   "dek": "Licensed short-term rental operators must collect and remit the Municipal Accommodation Tax on stays of 29 nights or less. The City says Airbnb, VRBO and Booking.com were not collecting it for Hamilton hosts.",
   "summary": "Since July 1, licensed Hamilton short-term rentals must collect a 4% Municipal Accommodation Tax; the City says booking platforms were not collecting it for them.",
   "tldr": [
@@ -14,7 +14,7 @@
   "eventDate": "2026-06-17",
   "topic": "business",
   "townWide": true,
-  "seoTitle": "Hamilton short-term rentals collect 4% accommodation tax",
+  "seoTitle": "Hamilton short-term rentals must collect 4% tax",
   "seoDescription": "Since July 1, licensed Hamilton short-term rentals must collect a 4% Municipal Accommodation Tax on stays of 29 nights or less, the City says.",
   "body": [
     {
@@ -74,5 +74,13 @@
   },
   "author": "HamiltonIQ Newsroom",
   "publishedAt": "2026-12-07",
-  "neighbourhoods": []
+  "neighbourhoods": [],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Reworded the headline: the City's June 17 update sets out the requirement to collect the tax from July 1; it does not report what operators have collected.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

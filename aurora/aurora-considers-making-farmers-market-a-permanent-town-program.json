@@ -6,11 +6,11 @@
     "at": "2026-12-07"
   },
   "headline": "Aurora considers making farmers market a permanent town program",
-  "dek": "Town staff recommend turning the 2026 pilot into a permanent program from 2027. Committee of the Whole discusses it Dec. 8; nothing has been decided.",
-  "summary": "Town of Aurora staff recommend making the Aurora Farmers Market pilot a permanent Town program in 2027. Committee of the Whole considers the report on Tuesday, Dec. 8. No decision has been made.",
+  "dek": "Town staff recommend turning the 2026 pilot into a permanent program from 2027. Committee of the Whole was scheduled to discuss it Dec. 8.",
+  "summary": "Town of Aurora staff recommend making the Aurora Farmers Market pilot a permanent Town program in 2027. The report was listed for Committee of the Whole on Tuesday, Dec. 8.",
   "tldr": [
     "Staff report CMS26-020 recommends the 2026 farmers market pilot become a permanent Town program from 2027.",
-    "This is a staff recommendation, not a decision. Committee of the Whole considers it Tuesday, Dec. 8, at 7 p.m.",
+    "This is a staff recommendation, not a decision. It was listed for Committee of the Whole on Tuesday, Dec. 8, at 7 p.m.",
     "Meetings are open in person and by live stream; see aurora.ca/participation."
   ],
   "whyItMatters": "If approved, the market's operation and staffing would become a standing Town program rather than a one-year pilot.",
@@ -21,7 +21,7 @@
   "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "Aurora farmers market permanent program proposed",
-  "seoDescription": "Aurora staff recommend making the farmers market pilot a permanent Town program in 2027. Committee of the Whole considers it Dec. 8; no decision yet.",
+  "seoDescription": "Aurora staff recommend making the farmers market pilot a permanent Town program in 2027. It was listed for Committee of the Whole on Dec. 8.",
   "keyDates": [
     {
       "date": "2026-12-08",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "p",
-      "text": "Aurora's Committee of the Whole will consider a staff recommendation to make the Aurora Farmers Market a permanent program of the Town of Aurora, starting in 2027. The item is Report No. CMS26-020, Aurora Farmers Market Pilot Project, on the Dec. 8 agenda. It is a recommendation only; no decision has been made."
+      "text": "Aurora's Committee of the Whole was scheduled to consider a staff recommendation to make the Aurora Farmers Market a permanent program of the Town of Aurora, starting in 2027. The item is Report No. CMS26-020, Aurora Farmers Market Pilot Project, on the Dec. 8 agenda. It is a staff recommendation; this article does not report a decision."
     },
     {
       "kind": "p",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "p",
-      "text": "Committee of the Whole meets Tuesday, Dec. 8, from 7 p.m. in Council Chambers at Aurora Town Hall. The meeting is open in person and by live stream on the Town's YouTube channel; details are at aurora.ca/participation. CityIQ will update this article once the outcome is confirmed."
+      "text": "Committee of the Whole was scheduled to meet Tuesday, Dec. 8, from 7 p.m. in Council Chambers at Aurora Town Hall, open in person and by live stream on the Town's YouTube channel; details are at aurora.ca/participation. This article does not report the outcome."
     },
     {
       "kind": "section",
@@ -60,7 +60,7 @@
     },
     {
       "kind": "p",
-      "text": "The staff report attached to the agenda was not available to CityIQ, so this article reflects only the agenda wording. Costs, staffing details and any schedule changes would be in that report. No decision has been made."
+      "text": "The staff report attached to the agenda was not available to AuroraIQ, so this article reflects only the agenda wording. Costs, staffing details and any schedule changes would be in that report."
     },
     {
       "kind": "facts",
@@ -93,5 +93,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-03"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated to show that the Dec. 8 committee meeting date has passed (its outcome is not reported here), and corrected the publication's name to AuroraIQ.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

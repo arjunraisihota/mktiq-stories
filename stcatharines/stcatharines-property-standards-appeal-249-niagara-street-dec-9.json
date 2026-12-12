@@ -5,15 +5,15 @@
     "by": "StCatharinesIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "St. Catharines committee to hear property standards appeal for 249 Niagara St. on Dec. 9",
-  "dek": "The electronic hearing will be streamed on the City's YouTube channel; registration to take part closes Dec. 7.",
-  "summary": "The Property Standards Committee will hear an appeal of an order for 249 Niagara Street on Wednesday, Dec. 9 at 5 p.m. Anyone who wants to take part in the electronic hearing must register by Dec. 7.",
+  "headline": "St. Catharines set Dec. 9 hearing on 249 Niagara St. property standards appeal",
+  "dek": "The electronic hearing will be streamed on the City's YouTube channel; registration to take part closed Dec. 7.",
+  "summary": "The Property Standards Committee was scheduled to hear an appeal of an order for 249 Niagara Street on Wednesday, Dec. 9 at 5 p.m. Anyone who wanted to take part in the electronic hearing had to register by Dec. 7.",
   "tldr": [
     "Hearing Wednesday, Dec. 9 at 5 p.m., held electronically and streamed live on the City's YouTube channel.",
-    "Registration to take part in the electronic hearing is due Monday, Dec. 7.",
+    "Registration to take part in the electronic hearing was due Monday, Dec. 7.",
     "The appeal concerns a Property Standards Officer's order dated Oct. 6, 2026."
   ],
-  "whyItMatters": "People who want to take part in the hearing rather than watch must register by the end of today, Dec. 7.",
+  "whyItMatters": "People who wanted to take part in the hearing rather than watch had to register by Dec. 7.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-09",
   "author": "StCatharinesIQ Newsroom",
@@ -21,7 +21,7 @@
   "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "St. Catharines property standards appeal hearing Dec. 9",
-  "seoDescription": "St. Catharines' Property Standards Committee hears an appeal of an order for 249 Niagara Street on Dec. 9 at 5 p.m. Registration to participate is due Dec. 7.",
+  "seoDescription": "St. Catharines' Property Standards Committee hears an appeal of an order for 249 Niagara Street on Dec. 9 at 5 p.m. Registration to participate closed Dec. 7.",
   "keyDates": [
     {
       "date": "2026-12-07",
@@ -44,7 +44,7 @@
     },
     {
       "kind": "p",
-      "text": "The City of St. Catharines' Property Standards Committee will hear an appeal of an order of the Property Standards Officer for 249 Niagara Street (Plan 79, Part Block H) on Wednesday, Dec. 9 at 5 p.m. The order is dated Oct. 6, 2026, and was issued under the Ontario Building Code and the City's Maintenance and Occupancy By-law 2014-248, as amended."
+      "text": "The City of St. Catharines' Property Standards Committee was scheduled to hear an appeal of an order of the Property Standards Officer for 249 Niagara Street (Plan 79, Part Block H) on Wednesday, Dec. 9 at 5 p.m. The order is dated Oct. 6, 2026, and was issued under the Ontario Building Code and the City's Maintenance and Occupancy By-law 2014-248, as amended."
     },
     {
       "kind": "section",
@@ -53,7 +53,7 @@
     },
     {
       "kind": "p",
-      "text": "The hearing is electronic and will be streamed live on the City's YouTube channel. To take part, the City's notice says to register by Dec. 7, 2026 by contacting Elaine Munro, Secretary Treasurer (905-684-7044, emunro@stcatharines.ca), or Rosa Risi, Planning Committee Co-Ordinator (905-708-0854, rrisi@stcatharines.ca). The notice does not list a separate deadline for written comments."
+      "text": "The hearing was to be held electronically and streamed live on the City's YouTube channel. To take part, the City's notice said to register by Dec. 7, 2026 by contacting Elaine Munro, Secretary Treasurer (905-684-7044, emunro@stcatharines.ca), or Rosa Risi, Planning Committee Co-Ordinator (905-708-0854, rrisi@stcatharines.ca). The notice does not list a separate deadline for written comments."
     },
     {
       "kind": "facts",
@@ -87,5 +87,13 @@
       "published": "2026-11-30"
     }
   ],
-  "newsDate": "2026-11-30"
+  "newsDate": "2026-11-30",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated to show that the Dec. 7 registration deadline and the Dec. 9 hearing date have passed. The outcome is not reported here.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

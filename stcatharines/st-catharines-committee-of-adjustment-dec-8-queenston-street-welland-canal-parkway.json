@@ -15,14 +15,14 @@
     "The hearing is Tuesday, Dec. 8, at 5 p.m. in Council Chambers at City Hall."
   ],
   "whyItMatters": "The notices ask for exceptions to the zoning by-law for large residential projects; the Committee decides at the hearing.",
-  "whatsNext": "The hearing is Dec. 8 at 5 p.m. and will be livestreamed on the City's YouTube channel.",
+  "whatsNext": "The hearing was scheduled for Dec. 8 at 5 p.m., with a livestream on the City's YouTube channel.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-08",
   "author": "StCatharinesIQ Newsroom",
   "topic": "development",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Dec. 8 variance hearings: 142 Queenston, 1620 Welland Canal Pkwy",
+  "seoTitle": "Dec. 8 variances: 142 Queenston, 1620 Welland Canal Pkwy",
   "seoDescription": "The Committee of Adjustment meets Tuesday, Dec. 8, at 5 p.m. on a tower project at 142 Queenston St. and a townhouse and apartment project at 1620 Welland Canal",
   "keyDates": [
     {
@@ -77,7 +77,7 @@
     },
     {
       "kind": "p",
-      "text": "Written comments were due to the Secretary-Treasurer by noon on Dec. 4, which has passed; people can still appear in person at the hearing to speak. Submissions become part of the public record. The notices say an appeal to the Ontario Land Tribunal may be dismissed if no written or verbal submission was made before the Committee decides. Contact: cofa@stcatharines.ca or 905-688-5601 ext. 1715."
+      "text": "Written comments were due to the Secretary-Treasurer by noon on Dec. 4; the notices said people could also appear in person at the Dec. 8 hearing to speak. Submissions become part of the public record. The notices say an appeal to the Ontario Land Tribunal may be dismissed if no written or verbal submission was made before the Committee decides. Contact: cofa@stcatharines.ca or 905-688-5601 ext. 1715."
     }
   ],
   "sources": [
@@ -95,5 +95,13 @@
       "retrieved": "2026-12-07"
     }
   ],
-  "newsDate": "2026-11-18"
+  "newsDate": "2026-11-18",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated to show that the Dec. 8 hearing date has passed; the decisions are not reported here.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
