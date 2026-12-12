@@ -5,12 +5,12 @@
     "by": "verification-editor",
     "at": "2026-12-08"
   },
-  "headline": "Niagara Falls bans street parking 2 to 6 a.m.; guests get seven free nights",
-  "dek": "Residents can request up to seven overnight stays a year per licence plate, free, with 12 hours' notice.",
-  "summary": "Niagara Falls prohibits on-street parking from 2 to 6 a.m. all year, with stricter winter enforcement. Residents can request up to seven free overnight-parking days per calendar year per licence plate online, and some homeowners can apply for a one-year permit.",
+  "headline": "Niagara Falls bans street parking 2 to 6 a.m.; guests can get seven nights a year",
+  "dek": "Residents can request up to seven overnight stays a year per licence plate, with 12 hours' notice.",
+  "summary": "Niagara Falls prohibits on-street parking from 2 to 6 a.m. all year, with stricter winter enforcement. Residents can request up to seven overnight-parking days per calendar year per licence plate online, and some homeowners can apply for a one-year permit.",
   "tldr": [
     "No on-street parking on City or Regional roads from 2 a.m. to 6 a.m., year-round unless signs say otherwise.",
-    "Request up to seven nights a year per plate, free, at least 12 hours ahead, through the online form on the City's overnight parking page: https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/",
+    "Request up to seven nights a year per plate, at least 12 hours ahead, through the online form on the City's overnight parking page: https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/",
     "Homeowners who cannot park all vehicles off-street can apply for a one-year permit via the City's parking permits page."
   ],
   "whyItMatters": "Winter enforcement is stricter, so guests, movers and contractors need an approved request or a ticket is possible.",
@@ -19,8 +19,8 @@
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Niagara Falls overnight parking ban: guest requests and permits",
-  "seoDescription": "Niagara Falls bans street parking from 2 to 6 a.m. Residents can request seven free days a year per plate, with 12 hours' notice, or apply for a permit.",
+  "seoTitle": "Niagara Falls overnight parking ban and seven-night requests",
+  "seoDescription": "Niagara Falls bans street parking from 2 to 6 a.m. Residents can request seven days a year per plate, with 12 hours' notice, or apply for a permit.",
   "newsDate": "2026-12-08",
   "body": [
     {
@@ -38,7 +38,7 @@
       "rows": [
         {
           "label": "Special request",
-          "value": "Up to seven days per calendar year per licence plate. Free. At least 12 hours' notice. Each request covers 11 p.m. to 7 a.m. the next day. The online form is linked from the City's page: https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/"
+          "value": "Up to seven days per calendar year per licence plate. At least 12 hours' notice. Each request covers 11 p.m. to 7 a.m. the next day. The online form is linked from the City's page: https://niagarafalls.ca/roads-parking-and-transportation/parking/overnight-parking/"
         },
         {
           "label": "Uses listed by the City",
@@ -81,5 +81,13 @@
       "url": "https://niagarafalls.ca/roads-parking-and-transportation/parking/parking-permits/",
       "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said the special overnight parking requests are free. The City's overnight parking and parking permits pages do not give a price for them; the free permit listed there is a separate daytime residential and visitor permit.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

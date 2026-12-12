@@ -11,7 +11,7 @@
   "townWide": false,
   "headline": "Niagara detectives in St. Catharines charge one person over two dating-app incidents",
   "dek": "Police are asking whether anyone else had a similar encounter and say reports will be handled with care.",
-  "summary": "Niagara Regional Police say detectives have arrested one person and laid four charges over two incidents involving people who met someone through an online dating app, the first on Dec. 2 in St. Catharines.",
+  "summary": "Niagara Regional Police say detectives have arrested one person and laid four charges over two incidents involving people who met someone through an online dating app, on Nov. 28 and on Dec. 2; police place the Dec. 2 meeting in St. Catharines.",
   "tldr": [
     "Police allege a person who arranged to meet someone in St. Catharines in the early hours of Wednesday, Dec. 2, was taken to a parking lot against their will and assaulted, and that their phone was taken.",
     "Police further allege cash and jewellery were stolen from that person's home, and that a second person who met the same individual on Saturday, Nov. 28 had a phone and cash stolen from their home.",
@@ -19,7 +19,7 @@
   ],
   "whyItMatters": "Detectives say the similarities between the cases make them want to hear from anyone else who met the accused. Police say every report will be handled with sensitivity and respect.",
   "topic": "neighbourhoods",
-  "seoTitle": "Niagara police charge one person over two dating-app incidents",
+  "seoTitle": "Niagara police charge one person in dating-app incidents",
   "seoDescription": "Niagara detectives say one person faces four charges over two dating-app incidents on Nov. 28 and Dec. 2. The charges are allegations.",
   "eventDate": "2026-12-05",
   "body": [
@@ -61,5 +61,13 @@
       "url": "https://www.niagarapolice.ca/news/",
       "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier summary called the Dec. 2 incident the first. The other incident police describe was earlier, on Nov. 28.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

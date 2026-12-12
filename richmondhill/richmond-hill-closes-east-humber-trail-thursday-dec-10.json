@@ -7,20 +7,20 @@
   },
   "headline": "Richmond Hill closes East Humber Trail Thursday, Dec. 10",
   "homeHeadline": "Richmond Hill closes East Humber Trail Thursday, Dec. 10",
-  "dek": "East Humber Trail in Richmond Hill will be closed between Penny Place and Oak Ridges Meadow Park on Thursday, Dec. 10.",
-  "summary": "East Humber Trail in Richmond Hill will be closed between Penny Place and Oak Ridges Meadow Park on Thursday, Dec. 10.",
+  "dek": "East Humber Trail in Richmond Hill is closed between Penny Place and Oak Ridges Meadow Park from Thursday, Dec. 10, with no reopening date given.",
+  "summary": "East Humber Trail in Richmond Hill is closed between Penny Place and Oak Ridges Meadow Park from Thursday, Dec. 10, with no reopening date given.",
   "tldr": [
-    "Closes Thursday, Dec. 10 between Penny Place and Oak Ridges Meadow Park.",
+    "Closed from Thursday, Dec. 10 between Penny Place and Oak Ridges Meadow Park.",
     "Questions: access@richmondhill.ca or 905-771-8800."
   ],
-  "whyItMatters": "Drivers who use East Humber Trail in Richmond Hill need another way around on Dec. 10.",
+  "whyItMatters": "People who use this section of East Humber Trail need another route while it is closed; the City's notice gives no reopening date.",
   "publishedAt": "2026-12-09",
   "publishedTime": "19:16",
   "author": "RichmondHillIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "seoTitle": "Richmond Hill closes East Humber Trail Thursday, Dec. 10",
-  "seoDescription": "East Humber Trail in Richmond Hill will be closed between Penny Place and Oak Ridges Meadow Park on Thursday, Dec. 10.",
+  "seoDescription": "East Humber Trail in Richmond Hill is closed between Penny Place and Oak Ridges Meadow Park from Thursday, Dec. 10, with no reopening date given.",
   "keyDates": [
     {
       "date": "2026-12-10",
@@ -32,7 +32,7 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of Richmond Hill will close East Humber Trail in Richmond Hill for boardwalk inspection and repair."
+      "text": "The City of Richmond Hill has temporarily closed a section of East Humber Trail for boardwalk inspection and repair. Its notice gives no reopening date."
     },
     {
       "kind": "section",
@@ -79,5 +79,13 @@
       "retrieved": "2026-12-09",
       "published": "2026-12-09"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said drivers would need another way around on Dec. 10. This is a trail closure, and the City's notice says the section is temporarily closed without giving a reopening date.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

@@ -13,7 +13,7 @@
     "The County's share of a property tax bill rises about $15.94 a year per $100,000 of assessed value.",
     "County-level only: the City of Windsor sets its own levies, and the County's release does not mention the City. Essex-Windsor EMS gets two more ambulances for peak periods."
   ],
-  "whyItMatters": "Windsor-area readers see this as a County decision: it governs County roads, EMS, long-term care and housing programs, and it does not change the City of Windsor's own tax levy.",
+  "whyItMatters": "This is a County decision: it covers County roads, EMS, long-term care and housing programs, and it does not change the City of Windsor's own tax levy.",
   "publishedAt": "2026-12-08",
   "author": "WindsorIQ Newsroom",
   "topic": "town-hall",
@@ -86,5 +86,13 @@
       "published": "2026-12-02",
       "retrieved": "2026-12-08"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Reworded the 'why it matters' line, which made an unsupported statement about how readers see the decision.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
