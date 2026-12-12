@@ -1,0 +1,160 @@
+{
+  "slug": "stratford-council-agenda-dec-14-2026",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated agenda digest from the official agenda, passed by automated checks; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "What's on Stratford council's agenda for Dec. 14",
+  "dek": "Stratford council meets Monday, Dec. 14, at 7 p.m. The agenda lists 30 items of business, including Award of Construction – 9 Fulton Street, Milverton Affordable Housing Project.",
+  "summary": "30 items on the Dec. 14 agenda, among them Award of Construction – 9 Fulton Street, Milverton Affordable Housing Project.",
+  "whatsNext": "Stratford council meets Monday, Dec. 14 at 7 p.m..",
+  "publishedAt": "2026-12-11",
+  "eventDate": "2026-12-14",
+  "dateKind": "public-meeting",
+  "author": "StratfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "time": "19:00",
+      "label": "Stratford council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Stratford has published the agenda for the Dec. 14 meeting. The business it gives a subject for is below, in the agenda's own words and grouped by kind."
+    },
+    {
+      "kind": "p",
+      "text": "The meeting starts at 7 p.m., according to the City of Stratford meeting calendar. The calendar gives the location as Council Chamber, City Hall."
+    },
+    {
+      "kind": "section",
+      "heading": "Planning and development",
+      "id": "planning-and-development"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Report COU26-193",
+          "value": "Recommendation Report for lands known as 444 Douro Street – Application for Zoning By-law Amendment Z03-26."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other reports and business",
+      "id": "other-reports-and-business"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Report COU26-164",
+          "value": "Update on Strong Mayor Charter Challenge."
+        },
+        {
+          "label": "Report COU26-198",
+          "value": "Award of Construction – 9 Fulton Street, Milverton Affordable Housing Project."
+        },
+        {
+          "label": "Report COU26-192",
+          "value": "Lease Extension – 270 Water Street, Discovery Centre."
+        },
+        {
+          "label": "Item",
+          "value": "Council Appointments to Committees and Boards."
+        },
+        {
+          "label": "Reports (10)",
+          "value": "Accessibility Advisory Committee Appointments 2026. The agenda lists 9 more of the same kind."
+        },
+        {
+          "label": "Report COU26-189",
+          "value": "Downtown Stratford Business Area Improvement Applications 2026."
+        },
+        {
+          "label": "Report COU26-199",
+          "value": "Integrity Commissioner Contract Extension."
+        },
+        {
+          "label": "Report COU26-183",
+          "value": "Licence of Land Use Renewal Agreement – Hydro One Corridor at Packham Soccer Fields."
+        },
+        {
+          "label": "Report COU26-184",
+          "value": "Tender Award for Pruning, Removal and Disposal of Designated Trees and Stumps in 2027."
+        },
+        {
+          "label": "Item",
+          "value": "Procedural By-law Amendment."
+        },
+        {
+          "label": "Item",
+          "value": "Dedication of Part of Orr Street as Public Highway."
+        },
+        {
+          "label": "Item",
+          "value": "Licence Renewal Agreement - Packham Road Soccer Fields."
+        },
+        {
+          "label": "Item",
+          "value": "Award Tender for the Removal of 83 Designated Trees and Stumps."
+        },
+        {
+          "label": "Item",
+          "value": "Award Tender for the Removal of 44 Designated Stumps."
+        },
+        {
+          "label": "Item",
+          "value": "Award Tender for Regular, Overtime, and Emergency Pruning Services in 2027."
+        },
+        {
+          "label": "Item",
+          "value": "Lease Agreement Extension - Discovery Centre."
+        },
+        {
+          "label": "Item",
+          "value": "Zone Change Application Z03-26 - 444 Douro Street."
+        },
+        {
+          "label": "Item",
+          "value": "Award Tender (RFT-2026-02) - Fulton Street, Milverton Affordable Housing Project."
+        },
+        {
+          "label": "Item",
+          "value": "Integrity Commissioner Service Contract Extension."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "One more item is on the full agenda."
+    },
+    {
+      "kind": "section",
+      "heading": "Before the meeting",
+      "id": "before-the-meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Nothing on this agenda has been decided yet. The staff reports and attachments are on the agenda page, linked under Sources. StratfordIQ lists only the agenda's own titles and leaves out procedure, such as the adoption of minutes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Stratford",
+      "title": "Regular Council agenda, December 14, 2026",
+      "url": "https://pub-stratford.escribemeetings.com/Meeting.aspx?Id=5b48a4fd-60cf-4b61-a62a-1b7b90d28ef3&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

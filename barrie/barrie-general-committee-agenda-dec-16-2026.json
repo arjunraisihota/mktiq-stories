@@ -1,0 +1,114 @@
+{
+  "slug": "barrie-general-committee-agenda-dec-16-2026",
+  "review": {
+    "status": "approved",
+    "by": "BarrieIQ Newsroom (automated agenda digest from the official agenda, passed by automated checks; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "What's on the Barrie General Committee agenda for Dec. 16",
+  "dek": "The Barrie General Committee meets Wednesday, Dec. 16, at 4:30 p.m. The agenda names 6 items of business by subject, including Subdivision Parking Control – Dunsire Homes, Adam Street No Parking Anytime and Boundary Expansion Speed Limit Review.",
+  "summary": "6 items on the Dec. 16 agenda, among them Subdivision Parking Control – Dunsire Homes and Adam Street No Parking Anytime.",
+  "whatsNext": "The Barrie General Committee meets Wednesday, Dec. 16 at 4:30 p.m..",
+  "publishedAt": "2026-12-11",
+  "eventDate": "2026-12-16",
+  "dateKind": "public-meeting",
+  "author": "BarrieIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "time": "16:30",
+      "label": "Barrie General Committee",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Barrie has published the agenda for the Dec. 16 meeting. The business it gives a subject for is below, in the agenda's own words and grouped by kind."
+    },
+    {
+      "kind": "p",
+      "text": "The meeting starts at 4:30 p.m., according to the City of Barrie meeting calendar. The calendar gives the location as Council Chambers."
+    },
+    {
+      "kind": "section",
+      "heading": "Budget, taxes and fees",
+      "id": "budget-taxes-and-fees"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Report CES-030-2026",
+          "value": "2026 Capital Status Report."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Planning and development",
+      "id": "planning-and-development"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Report DEV-022-2026",
+          "value": "Subdivision Parking Control – Dunsire Homes."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other reports and business",
+      "id": "other-reports-and-business"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Report DEV-023-2026",
+          "value": "Adam Street No Parking Anytime."
+        },
+        {
+          "label": "Report DEV-024-2026",
+          "value": "Boundary Expansion Speed Limit Review."
+        },
+        {
+          "label": "Report IGM-011-2026",
+          "value": "Winter Operations Review of 2025/2026 Season."
+        },
+        {
+          "label": "Report IGM-012-2026",
+          "value": "Municipal Services Corporation Business Case for Water and Wastewater Services."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The agenda also has 3 reports or presentations whose headings name only a department or a speaker. They are on the full agenda."
+    },
+    {
+      "kind": "section",
+      "heading": "Before the meeting",
+      "id": "before-the-meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Nothing on this agenda has been decided yet. The staff reports and attachments are on the agenda page, linked under Sources. BarrieIQ lists only the agenda's own titles and leaves out procedure, such as the adoption of minutes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "General Committee agenda, December 16, 2026",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=9990c6a5-de4c-476d-9e3d-17cc488051bc&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "brantford-council-agenda-dec-15-2026",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated agenda digest from the official agenda, passed by automated checks; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "What's on Brantford council's agenda for Dec. 15",
+  "dek": "Brantford council meets Tuesday, Dec. 15, at 6 p.m. The agenda lists 23 items of business, including 2027 Property Tax Policy [Financial Impact - None], 2026-481.",
+  "summary": "23 items on the Dec. 15 agenda, among them 2027 Property Tax Policy [Financial Impact - None], 2026-481.",
+  "whatsNext": "Brantford council meets Tuesday, Dec. 15 at 6 p.m..",
+  "publishedAt": "2026-12-11",
+  "eventDate": "2026-12-15",
+  "dateKind": "public-meeting",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "time": "18:00",
+      "label": "Brantford council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Brantford has published the agenda for the Dec. 15 meeting. The business it gives a subject for is below, in the agenda's own words and grouped by kind."
+    },
+    {
+      "kind": "p",
+      "text": "The meeting starts at 6 p.m., according to the City of Brantford meeting calendar. The calendar gives the location as Council Chambers, Brantford City Hall."
+    },
+    {
+      "kind": "section",
+      "heading": "Budget, taxes and fees",
+      "id": "budget-taxes-and-fees"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "2027-2030 City of Brantford Strategic Plan: Recommended Next Steps [Financial Impact: $20,000 from Council Priorities Reserve], 2026-478."
+        },
+        {
+          "label": "Item",
+          "value": "Indigenous Competency Training Program Update [Financial Impact: Net $0], 2026-457."
+        },
+        {
+          "label": "Item",
+          "value": "Year 2027 Capital Projects Funding Pre-Approvals [Financial Impact - $1,046,000], 2026-467."
+        },
+        {
+          "label": "Item",
+          "value": "Annual Update on Street Naming - 2026 [Financial Impact - $85.00], 2026-471."
+        },
+        {
+          "label": "Item",
+          "value": "McNamara Lane Dedication and Naming By-Law [Financial Impact – None], 2026-406."
+        },
+        {
+          "label": "Item",
+          "value": "Road Closing – Saxon Avenue [Financial Impact - None, 2026-409."
+        },
+        {
+          "label": "Item",
+          "value": "Road Naming By-law – Parkside Drive [Financial Impact - None], 2026-449."
+        },
+        {
+          "label": "Item",
+          "value": "Launch of the Brantford Senior of the Year Award [Financial Impact: None], 2026-455."
+        },
+        {
+          "label": "Item",
+          "value": "Indigenous Relations and Reconciliation: Community Engagement Summary [Financial Impact: None], 2026-456."
+        },
+        {
+          "label": "Item",
+          "value": "Response to Resolution Regarding Encampment Response Model and Youth Drug Prevention Initiatives [Financial Impact: None], 2026-454."
+        },
+        {
+          "label": "Item",
+          "value": "Paramedic Services Draft 2027 Budget [Financial Impact – up to $1,257,060 (14.8%) Operating Budget Increase], 2026-492."
+        },
+        {
+          "label": "Item",
+          "value": "2026 External Audit Engagement and Plan [Financial Impact - none], 2026-484."
+        },
+        {
+          "label": "Item",
+          "value": "Debenture Issuance for Long-term Financing for the Acquisition and Renovation of 36-40 Queen Street Project [Financial Impact - $1,000,000], 2026-465."
+        },
+        {
+          "label": "Item",
+          "value": "2027 Property Tax Policy [Financial Impact - None], 2026-481."
+        },
+        {
+          "label": "Item",
+          "value": "3rd Quarter Casino Update [Financial Impact -$1,121,176 revenue], 2026-470."
+        },
+        {
+          "label": "Item",
+          "value": "Quarterly Status Report of Contracts Awarded [Financial Impact – None], 2026-486."
+        },
+        {
+          "label": "Item",
+          "value": "Reserve and Reserve Fund Update Report [Financial Impact – None], 2026-460."
+        },
+        {
+          "label": "Item",
+          "value": "Update on Capital Projects [Financial Impact – Net Capital Impact of $2,087,861] , 2026-461."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Planning and development",
+      "id": "planning-and-development"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "Hindu Heritage Month - November 2026."
+        },
+        {
+          "label": "Item",
+          "value": "Christian Heritage Month - December 2026."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "3 more items are on the full agenda."
+    },
+    {
+      "kind": "section",
+      "heading": "Before the meeting",
+      "id": "before-the-meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Nothing on this agenda has been decided yet. The staff reports and attachments are on the agenda page, linked under Sources. BrantfordIQ lists only the agenda's own titles and leaves out procedure, such as the adoption of minutes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "City Council agenda, December 15, 2026",
+      "url": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=7a08cf68-5085-4cec-aba6-5967a216afa6&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

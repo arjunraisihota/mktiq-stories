@@ -1,0 +1,132 @@
+{
+  "slug": "cambridge-council-agenda-dec-15-2026",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated agenda digest from the official agenda, passed by automated checks; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "What's on Cambridge council's agenda for Dec. 15",
+  "dek": "Cambridge council meets Tuesday, Dec. 15, at 6:30 p.m. The agenda lists 10 items of business, including 2027 Interim Property Tax Levy By-Law and 2027 Municipal Act Budget Process and Timelines.",
+  "summary": "10 items on the Dec. 15 agenda, among them 2027 Interim Property Tax Levy By-Law and 2027 Municipal Act Budget Process and Timelines.",
+  "whatsNext": "Cambridge council meets Tuesday, Dec. 15 at 6:30 p.m..",
+  "publishedAt": "2026-12-11",
+  "eventDate": "2026-12-15",
+  "dateKind": "public-meeting",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "time": "18:30",
+      "label": "Cambridge council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Cambridge has published the agenda for the Dec. 15 meeting. The business it gives a subject for is below, in the agenda's own words and grouped by kind."
+    },
+    {
+      "kind": "p",
+      "text": "The meeting starts at 6:30 p.m., according to the City of Cambridge meeting calendar. The calendar gives the location as Council Chambers, Historic City Hall, 46 Dickson Street, 3rd Floor."
+    },
+    {
+      "kind": "section",
+      "heading": "Budget, taxes and fees",
+      "id": "budget-taxes-and-fees"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Report 26-011-CRS",
+          "value": "2027 Municipal Act Budget Process and Timelines."
+        },
+        {
+          "label": "Report 26-021-CFS",
+          "value": "2027 Municipal Fees and Charges."
+        },
+        {
+          "label": "Report 26-026-CFS",
+          "value": "2027 Strategic Capital Project Authorization."
+        },
+        {
+          "label": "Report 26-023-CFS",
+          "value": "2027 Interim Property Tax Levy By-Law."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Motions",
+      "id": "motions"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Motion from Mayor Hamilton",
+          "value": "Enhancing the Visitor Experience at City Hall."
+        },
+        {
+          "label": "Motion from Mayor Hamilton",
+          "value": "Establishing a Cambridge Economic Development Working Group."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other reports and business",
+      "id": "other-reports-and-business"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Report 26-013-IFS",
+          "value": "City of Cambridge / Region of Waterloo – Area Maintenance Agreement Extension."
+        },
+        {
+          "label": "Reports (2)",
+          "value": "Citizen Committee Review and Appointments Update. The agenda lists 1 more of the same kind."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "By-laws",
+      "id": "by-laws"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "By-law",
+          "value": "To provide for a 2027 Interim Tax Levy and for the payment of 2027 Interim Taxes."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Before the meeting",
+      "id": "before-the-meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Nothing on this agenda has been decided yet. The staff reports and attachments are on the agenda page, linked under Sources. CambridgeIQ lists only the agenda's own titles and leaves out procedure, such as the adoption of minutes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Council Meeting agenda, December 15, 2026",
+      "url": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=70ad03d4-8f94-451e-beb2-d756fa2b1104&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

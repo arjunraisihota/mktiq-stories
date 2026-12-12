@@ -1,0 +1,170 @@
+{
+  "slug": "london-council-agenda-dec-15-2026",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated agenda digest from the official agenda, passed by automated checks; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "provenance": "code",
+  "headline": "What's on London council's agenda for Dec. 15",
+  "dek": "London council meets Tuesday, Dec. 15, at 1 p.m. The agenda lists 110 items of business, including (2.8) Tolpuddle Housing Co-operative Inc. Capital and Operational Transitional Plan Update and (2.1) Housing Accelerator Fund - 2026 Annual Update.",
+  "summary": "110 items on the Dec. 15 agenda, among them (2.8) Tolpuddle Housing Co-operative Inc. Capital and Operational Transitional Plan Update.",
+  "whatsNext": "London council meets Tuesday, Dec. 15 at 1 p.m..",
+  "publishedAt": "2026-12-11",
+  "eventDate": "2026-12-15",
+  "dateKind": "public-meeting",
+  "author": "LondonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "time": "13:00",
+      "label": "London council meeting",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London has published the agenda for the Dec. 15 meeting. The business it gives a subject for is below, in the agenda's own words and grouped by kind."
+    },
+    {
+      "kind": "p",
+      "text": "The meeting starts at 1 p.m., according to the City of London meeting calendar. The calendar gives the location as Council Chambers - Please check the City website for additional meeting detail information."
+    },
+    {
+      "kind": "section",
+      "heading": "Budget, taxes and fees",
+      "id": "budget-taxes-and-fees"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "(2.8) Tolpuddle Housing Co-operative Inc. Capital and Operational Transitional Plan Update."
+        },
+        {
+          "label": "Item",
+          "value": "(2.9) 122 Baseline Tenant Transition Plan and Capital Repairs Update Q4."
+        },
+        {
+          "label": "Item",
+          "value": "(2.6) 2027 Authorization for Temporary Borrowing (Relates to Bill No. 14)."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Planning and development",
+      "id": "planning-and-development"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "(4.1) Re-Think Zoning Project - Deputy Mayor C. Rahman."
+        },
+        {
+          "label": "Item",
+          "value": "(3.1) City-Funded Economic Development Partners: Relationship and Reporting Overview."
+        },
+        {
+          "label": "Item",
+          "value": "(3.3) Kapil Lakhotia, President and Chief Executive Officer - London Economic Development Corporation."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Other reports and business",
+      "id": "other-reports-and-business"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Item",
+          "value": "1st Report of the Community and Protective Services Committee."
+        },
+        {
+          "label": "Item",
+          "value": "(1.1) Disclosures of Pecuniary Interest."
+        },
+        {
+          "label": "Item",
+          "value": "(1.2) Election of Vice Chair for the term ending November 30, 2027."
+        },
+        {
+          "label": "Item",
+          "value": "(2.1) 6th and 7th Reports of the Accessibility Community Advisory Committee."
+        },
+        {
+          "label": "Item",
+          "value": "(2.2) 2026 Annual Emergency Management Program Update (Relates to Bill No. 7)."
+        },
+        {
+          "label": "Item",
+          "value": "(2.4) LT-2026-399 London Fire Department Limited Tender Award for Hazardous Materials Equipment."
+        },
+        {
+          "label": "Item",
+          "value": "(2.7) Residential Rat Remediation Support Pilot Program (Relates to Bill No. 28)."
+        },
+        {
+          "label": "Item",
+          "value": "(2.10) Approval of Service Agreement with Sherwood Forest (Trinity) Housing Corp. (Relates to Bill No. 10)."
+        },
+        {
+          "label": "Item",
+          "value": "(2.3) Bicentennial Public Art Legacy Projects."
+        },
+        {
+          "label": "Item",
+          "value": "(2.5) Federation of Canadian Municipalities: Green Municipal Fund Agreement for Growing Canada's Community Canopies - Urban Forest Study (Relates to Bill No. 9)."
+        },
+        {
+          "label": "Item",
+          "value": "(2.6) Parking Enforcement Technology Upgrades ̶ Limited Tender Procurement Award."
+        },
+        {
+          "label": "Item",
+          "value": "(3.1) 9th Report of the Environmental Stewardship and Action Community Advisory Committee."
+        },
+        {
+          "label": "Item",
+          "value": "(3.2) Health and Homelessness Partnership - 2026 Research and Evaluation Update."
+        },
+        {
+          "label": "Item",
+          "value": "1st Report of the Planning and Environment Committee."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "51 more items are on the full agenda."
+    },
+    {
+      "kind": "section",
+      "heading": "Before the meeting",
+      "id": "before-the-meeting"
+    },
+    {
+      "kind": "p",
+      "text": "Nothing on this agenda has been decided yet. The staff reports and attachments are on the agenda page, linked under Sources. LondonIQ lists only the agenda's own titles and leaves out procedure, such as the adoption of minutes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Council agenda, December 15, 2026",
+      "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=8a3e8a77-1e1e-4c68-a9f6-ba5709965ec8&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}
