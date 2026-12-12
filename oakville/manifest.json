@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T01:39:01.998Z",
+ "version": "2026-12-12T14:34:45.976Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -245,6 +245,11 @@
    "slug": "oakville-speers-road-widening-fourth-line-dorval-drive-five-lanes-2026-2028",
    "v": "8cba01823a",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "oakville-trafalgar-community-centre-parking-garage-elevator-out-of-service-to-december-7-2026",
+   "v": "d8fb52ae33",
+   "d": "2026-11-26"
   },
   {
    "slug": "oakville-transit-november-1-2026-schedule-updates",

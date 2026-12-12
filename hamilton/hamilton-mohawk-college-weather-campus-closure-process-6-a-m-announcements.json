@@ -1,0 +1,71 @@
+{
+  "slug": "hamilton-mohawk-college-weather-campus-closure-process-6-a-m-announcements",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "How Mohawk College decides when weather closes its campuses",
+  "dek": "The college says it aims to announce a full-day closure by 6 a.m., and a closure during the day by 3 p.m.",
+  "summary": "Mohawk College has set out how it decides on weather closures and when it aims to announce them.",
+  "tldr": [
+    "Mohawk College says it aims to announce a weather closure no later than 6 a.m.",
+    "When campuses need to close partway through the day, it makes every effort to announce by 3 p.m.",
+    "In-person classes are cancelled during a closure, while virtual classes and services continue."
+  ],
+  "whyItMatters": "Students and employees can sign up for the college's alert service to hear about closures.",
+  "publishedAt": "2026-12-12",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "How Mohawk College decides weather closures",
+  "seoDescription": "Mohawk College has set out how it decides on weather closures and when it aims to announce them.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "When closures are announced",
+      "id": "timing"
+    },
+    {
+      "kind": "p",
+      "text": "Mohawk College says that if it looks like campuses will need to close, the goal is to announce it no later than 6 a.m. that morning. For a closure partway through the day, it makes every effort to announce by 3 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The decision for the Fennell, Stoney Creek and Airport campuses considers road conditions in and around Hamilton, public transit availability and the ability to clear walkways, roads and parking lots."
+    },
+    {
+      "kind": "section",
+      "heading": "What happens in a closure",
+      "id": "closure"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "All in-person classes and events are cancelled.",
+        "Virtual classes and services continue.",
+        "The DBARC is closed and athletic activities are cancelled.",
+        "Employees who can work remotely are expected to do so."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The college says students at the Institute for Applied Health Sciences must check both Mohawk and McMaster University notifications. If either institution closes, Mohawk classes there are cancelled."
+    },
+    {
+      "kind": "p",
+      "text": "It recommends signing up for SAM, its Security Alert Messenger service, and says students and employees should make their own assessment of whether it is safe to come to campus."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Mohawk College",
+      "title": "How Mohawk College decides when to close campuses due to weather",
+      "url": "https://www.mohawknewsdesk.ca/how-mohawk-college-decides-to-close-campuses-due-to-weather/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08"
+}

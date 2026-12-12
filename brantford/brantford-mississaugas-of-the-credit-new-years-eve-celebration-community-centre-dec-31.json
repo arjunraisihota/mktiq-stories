@@ -1,0 +1,63 @@
+{
+  "slug": "brantford-mississaugas-of-the-credit-new-years-eve-celebration-community-centre-dec-31",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Mississaugas of the Credit plan New Year's Eve celebration Dec. 31",
+  "dek": "The Mississaugas of the Credit First Nation says the family-friendly event runs from 6 p.m. to midnight at the MCFN Community Centre.",
+  "summary": "The Mississaugas of the Credit First Nation is holding a New Year's Eve celebration on Thursday, December 31.",
+  "tldr": [
+    "The celebration is Thursday, December 31, from 6 p.m. to midnight.",
+    "It is at the MCFN Community Centre.",
+    "Food will be served potluck style, and the First Nation says everyone is welcome."
+  ],
+  "whyItMatters": "It is a family-friendly option for ringing in the New Year.",
+  "publishedAt": "2026-12-12",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "MCFN New Year's Eve celebration Dec. 31",
+  "seoDescription": "The Mississaugas of the Credit First Nation is holding a New Year's Eve celebration on Thursday, December 31.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Event details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Mississaugas of the Credit First Nation is inviting people to a family-friendly New Year's Eve celebration. The notice says there will be food and a potluck-style spread, and guests are welcome to bring a dish to share."
+    },
+    {
+      "kind": "facts",
+      "caption": "New Year's Eve celebration",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Thursday, December 31"
+        },
+        {
+          "label": "Time",
+          "value": "6 p.m. to midnight"
+        },
+        {
+          "label": "Place",
+          "value": "MCFN Community Centre"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Mississaugas of the Credit First Nation",
+      "title": "New Year's Eve Celebration",
+      "url": "https://mncfn.ca/new-years-eve-celebration-2/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09"
+}

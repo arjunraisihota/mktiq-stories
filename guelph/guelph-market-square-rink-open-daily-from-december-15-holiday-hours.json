@@ -1,0 +1,72 @@
+{
+  "slug": "guelph-market-square-rink-open-daily-from-december-15-holiday-hours",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Market Square rink in Guelph opens daily starting December 15",
+  "dek": "The City of Guelph says the rink will be open seven days a week from 10 a.m. to 10 p.m., with shorter hours on some holidays.",
+  "summary": "The City of Guelph says the Market Square Rink will be open daily from 10 a.m. to 10 p.m. beginning December 15.",
+  "tldr": [
+    "The City of Guelph says the Market Square Rink opens seven days a week beginning Tuesday, December 15.",
+    "Regular hours are 10 a.m. to 10 p.m.",
+    "Hours end at 6 p.m. on December 24, 25 and 26 and on January 1."
+  ],
+  "whyItMatters": "Skaters can plan visits around the daily and holiday hours.",
+  "publishedAt": "2026-12-12",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Guelph Market Square rink open daily from Dec. 15",
+  "seoDescription": "The City of Guelph says the Market Square Rink will be open daily from 10 a.m. to 10 p.m. beginning December 15.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Hours",
+      "id": "hours"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph says the Market Square Rink will be open seven days a week from 10 a.m. to 10 p.m. beginning Tuesday, December 15."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday hours",
+      "id": "holiday"
+    },
+    {
+      "kind": "facts",
+      "caption": "Holiday operating hours",
+      "rows": [
+        {
+          "label": "December 24, 25 and 26",
+          "value": "10 a.m. to 6 p.m."
+        },
+        {
+          "label": "December 31",
+          "value": "10 a.m. to 10 p.m."
+        },
+        {
+          "label": "January 1",
+          "value": "10 a.m. to 6 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The city directs people to guelph.ca/market-square for the latest information on rink hours and operations."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Market Square rink open daily beginning December 15",
+      "url": "https://guelph.ca/2026/12/market-square-rink-open-daily-beginning-december-15/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11"
+}

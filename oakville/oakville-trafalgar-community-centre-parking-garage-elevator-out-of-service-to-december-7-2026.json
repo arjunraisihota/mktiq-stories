@@ -1,0 +1,91 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "oakville-trafalgar-community-centre-parking-garage-elevator-out-of-service-to-december-7-2026",
+  "headline": "Oakville Trafalgar Community Centre garage elevator out until mid-January",
+  "dek": "The Town of Oakville says the parking garage elevator reached from the P2 stairwell will now be out of service until mid-January 2027.",
+  "summary": "The Town of Oakville has extended the Oakville Trafalgar Community Centre garage elevator outage to mid-January 2027.",
+  "tldr": [
+    "The Town says the elevator accessible from the P2 stairwell will be out of service until mid-January 2027.",
+    "Visitors with limited mobility are encouraged to park on the first floor.",
+    "People parking on the second and third levels should use the East Stairwell; the North East Stairwell is also unavailable."
+  ],
+  "whyItMatters": "Visitors who rely on the garage elevator need to keep parking on the first floor into January.",
+  "publishedAt": "2026-11-26",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "OTCC garage elevator out until mid-January",
+  "seoDescription": "The Town of Oakville says a parking garage elevator at Oakville Trafalgar Community Centre will be out of service until mid-January 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What is closed",
+      "id": "closed"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says an unexpected issue identified during work on the third level of the parking structure at the Oakville Trafalgar Community Centre has affected the second-floor landing. The elevator accessible from the P2 stairwell will be out of service until mid-January 2027."
+    },
+    {
+      "kind": "facts",
+      "caption": "From the Town's December 9, 2026 notice",
+      "rows": [
+        {
+          "label": "Out of service",
+          "value": "Elevator accessible from the P2 stairwell, and the North East Stairwell"
+        },
+        {
+          "label": "Until",
+          "value": "Mid-January 2027"
+        },
+        {
+          "label": "Limited mobility",
+          "value": "Park on the first floor"
+        },
+        {
+          "label": "Levels 2 and 3",
+          "value": "Use the East Stairwell"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Where to park",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The Town encourages customers with limited mobility to park on the first floor for convenient access to the facility. Customers parking on the second and third levels should use the East Stairwell while the elevator and the North East Stairwell are unavailable."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Trafalgar Community Centre parking garage elevator limitations extended to January 2027",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/oakville-trafalgar-community-centre-parking-garage-elevator-limitations-extended-to-january-2027/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Oakville Trafalgar Community Centre parking garage elevator limitations November 24 to December 7, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/oakville-trafalgar-community-centre-parking-garage-elevator-limitations-november-24-to-december-7-2/",
+      "published": "2026-11-24",
+      "retrieved": "2026-11-24"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The Town of Oakville said on December 9 that the elevator limitations are extended to mid-January 2027. This story earlier gave December 7, 2026 as the end date.",
+      "kind": "status"
+    }
+  ],
+  "newsDate": "2026-11-26"
+}
