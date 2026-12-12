@@ -1,6 +1,16 @@
 {
- "version": "2026-12-11T23:19:26.918Z",
+ "version": "2026-12-12T01:39:01.937Z",
  "stories": [
+  {
+   "slug": "city-of-oshawa-online-services-paused-website-maintenance",
+   "v": "03aa8f85ac",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "lane-restrictions-on-thornton-road-north-in-oshawa-next-week",
+   "v": "75fbbbf7f5",
+   "d": "2026-12-11"
+  },
   {
    "slug": "oshawa-bank-identity-fraud-charges-ritson-road-north-dec-2",
    "v": "d04bc0401c",
@@ -22,9 +32,19 @@
    "d": "2026-10-30"
   },
   {
+   "slug": "oshawa-invites-residents-to-two-events-to-welcome-2027-on-december-31",
+   "v": "92f49fd404",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "oshawa-man-faces-36-additional-charges-sexual-assault-investigation-drps",
    "v": "17a3e77e9a",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "oshawa-mayor-responds-to-ontario-defence-industrial-strategy",
+   "v": "f4649a64c7",
+   "d": "2026-12-09"
   },
   {
    "slug": "oshawa-pre-authorized-tax-plan-no-more-mailed-interim-bills-e-billing",

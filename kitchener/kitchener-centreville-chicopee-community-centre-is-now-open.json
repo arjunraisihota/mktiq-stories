@@ -1,0 +1,71 @@
+{
+  "slug": "kitchener-centreville-chicopee-community-centre-is-now-open",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "headline": "Centreville-Chicopee Community Centre is now open",
+  "homeHeadline": "Centreville-Chicopee Community Centre is now open",
+  "dek": "The City of Kitchener says computer and printer access at the Centreville-Chicopee Community Centre is available from Tuesday, December 15, 2026.",
+  "summary": "The City of Kitchener says the Centreville-Chicopee Community Centre is open and computer access starts December 15.",
+  "tldr": [
+    "The City of Kitchener says the centre is now open after site maintenance work.",
+    "Staff worked to address the maintenance, and the city thanked residents for their patience.",
+    "Residents with questions can call 519-741-2490 for more information."
+  ],
+  "whyItMatters": "Residents who use the centre can again access computers and printers from December 15, 2026.",
+  "publishedAt": "2026-12-11",
+  "publishedTime": "18:51",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "seoTitle": "Centreville-Chicopee Community Centre open, computer access",
+  "seoDescription": "The City of Kitchener says computer and printer access at the Centreville-Chicopee Community Centre is available from Tuesday, December 15, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Computer and printer access available at the Centreville-Chicopee Community Centre",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kitchener says the Centreville-Chicopee Community Centre is now open. Staff worked to address site maintenance before the reopening."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key information",
+      "rows": [
+        {
+          "label": "Status",
+          "value": "Now open"
+        },
+        {
+          "label": "Computer and printer access",
+          "value": "Available from Tuesday, December 15, 2026"
+        },
+        {
+          "label": "More information",
+          "value": "519-741-2490"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Centreville-Chicopee Community Centre now open",
+      "url": "https://www.kitchener.ca/news/posts/centreville-chicopee-community-centre-now-open/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

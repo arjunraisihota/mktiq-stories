@@ -1,0 +1,86 @@
+{
+  "slug": "lane-restrictions-on-thornton-road-north-in-oshawa-next-week",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "headline": "Lane restrictions on Thornton Road North in Oshawa next week",
+  "homeHeadline": "Lane restrictions on Thornton Road North in Oshawa",
+  "dek": "The Region of Durham is warning Oshawa drivers of lane restrictions on Thornton Road North from Monday, December 14 to Friday, December 18.",
+  "summary": "Durham Region lane restrictions on Thornton Road North in Oshawa, Monday to Friday, for a watermain valve repair.",
+  "tldr": [
+    "The work covers Thornton Road North between points 20 metres south and 20 metres north of Prestwick Drive.",
+    "The crews are repairing a watermain valve.",
+    "Work runs day and night, and unfavourable weather may change the schedule."
+  ],
+  "whyItMatters": "Drivers on this stretch of Thornton Road North in Oshawa should expect lane changes, allow extra travel time, and watch for pedestrians, cyclists and work crews.",
+  "publishedAt": "2026-12-11",
+  "publishedTime": "18:51",
+  "author": "OshawaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Thornton Road North lane restrictions Oshawa, Dec 14-18",
+  "seoDescription": "The Region of Durham is warning Oshawa drivers of lane restrictions on Thornton Road North from Monday, December 14 to Friday, December 18.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Lane restrictions on Thornton Road North begin",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Lane restrictions on Thornton Road North end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Work details",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "Thornton Road North (Regional Road 52), from 20 metres south to 20 metres north of Prestwick Drive"
+        },
+        {
+          "label": "Hours",
+          "value": "Day and night"
+        },
+        {
+          "label": "Purpose",
+          "value": "Repair a watermain valve"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What drivers should know",
+      "id": "drivers"
+    },
+    {
+      "kind": "p",
+      "text": "The Region says the work may be disruptive and will be finished as quickly as possible. Unfavourable weather may affect the schedule."
+    },
+    {
+      "kind": "p",
+      "text": "Drivers are asked to take care for pedestrians, cyclists and work crews. A live map of construction and traffic is available at durham.ca/TrafficWatch."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region",
+      "title": "Upcoming lane restrictions on Thornton Road North in Oshawa",
+      "url": "https://www.durham.ca/news/posts/upcoming-lane-restrictions-on-thornton-road-north-in-oshawa/",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}
