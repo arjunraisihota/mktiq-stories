@@ -1,21 +1,21 @@
 {
   "slug": "oakville-heritage-notices-of-intention-14-timber-lane-176-chisholm-3275-rebecca-december-7",
-  "headline": "Oakville council to consider heritage designation notices for three properties on Dec. 7",
-  "homeHeadline": "Three heritage designation notices on Dec. 7 agenda",
-  "dek": "Planning and Development Council's consent agenda recommends notices of intention to designate 14 Timber Lane, 176 Chisholm Street and 3275 Rebecca Street.",
-  "summary": "Oakville's Planning and Development Council agenda for Dec. 7 recommends issuing notices of intention to designate three properties under the Ontario Heritage Act.",
+  "headline": "Oakville council votes to issue heritage designation notices for three properties",
+  "homeHeadline": "Council backs heritage notices for three properties",
+  "dek": "On Dec. 7, Planning and Development Council carried motions to issue notices of intention to designate 14 Timber Lane, 176 Chisholm Street and 3275 Rebecca Street.",
+  "summary": "Oakville's Planning and Development Council voted on Dec. 7 to issue notices of intention to designate three properties under the Ontario Heritage Act.",
   "tldr": [
-    "Staff recommend notices of intention to designate 14 Timber Lane, 176 Chisholm Street and 3275 Rebecca Street under Part IV of the Ontario Heritage Act.",
+    "Council carried motions to issue notices of intention to designate 14 Timber Lane, 176 Chisholm Street and 3275 Rebecca Street under Part IV of the Ontario Heritage Act.",
     "A notice of intention is a step before designation; it is not a designation.",
-    "A heritage register update report, dated Nov. 24, is also listed to be received."
+    "Council also received a heritage register update report dated Nov. 24."
   ],
   "whyItMatters": "These are the first formal steps toward designating the three properties.",
-  "whatsNext": "Council considers the items at its Dec. 7 meeting at 6:30 p.m.",
+  "whatsNext": "The notices of intention are the next step; the properties are not yet designated.",
   "eventDate": "2026-11-24",
   "topic": "neighbourhoods",
-  "status": "recommended",
-  "seoTitle": "Oakville heritage designation notices, Dec. 7 council",
-  "seoDescription": "Oakville's Dec. 7 Planning and Development Council agenda recommends notices of intention to designate 14 Timber Lane, 176 Chisholm St. and 3275 Rebecca St.",
+  "status": "approved",
+  "seoTitle": "Oakville heritage designation notices approved Dec. 7",
+  "seoDescription": "Oakville council voted Dec. 7 to issue notices of intention to designate 14 Timber Lane, 176 Chisholm St. and 3275 Rebecca St.",
   "keyDates": [
     {
       "date": "2026-12-07",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "p",
-      "text": "Oakville's Planning and Development Council meets Monday, Dec. 7, at 6:30 p.m. in the Council Chamber. Its consent agenda includes three recommendations that a Notice of Intention to Designate be issued under section 29, Part IV, of the Ontario Heritage Act for:"
+      "text": "At its Monday, Dec. 7 meeting, Oakville's Planning and Development Council carried three motions that a Notice of Intention to Designate be issued under section 29, Part IV, of the Ontario Heritage Act for:"
     },
     {
       "kind": "list",
@@ -47,7 +47,7 @@
     },
     {
       "kind": "p",
-      "text": "Each item attaches a location map, a cultural heritage evaluation report and a draft notice. The agenda also lists the Heritage Designation Project 2023-2027 and Heritage Register Update report, dated Nov. 24, with a recommendation that it be received."
+      "text": "Each item attached a location map, a cultural heritage evaluation report and a draft notice. Council also received the Heritage Designation Project 2023-2027 and Heritage Register Update report, dated Nov. 24."
     },
     {
       "kind": "section",
@@ -56,7 +56,7 @@
     },
     {
       "kind": "p",
-      "text": "These are recommendations on a consent agenda; no designation has been made. The meeting streams on the Town's website and YouTube channel."
+      "text": "The minutes record the motions as carried. A notice of intention is not a designation, and no designation by-law for these three properties is recorded at this meeting."
     }
   ],
   "review": {
@@ -74,6 +74,21 @@
       "title": "Planning and Development Council agenda, December 7, 2026",
       "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=7318ddb6-a5dc-4922-a419-070308ea7822&Agenda=Agenda&lang=English",
       "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council minutes, December 7, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=7318ddb6-a5dc-4922-a419-070308ea7822&Agenda=PostMinutes&lang=English",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated with the outcome: all three motions to issue notices of intention to designate were carried on Dec. 7, 2026, according to the meeting minutes.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

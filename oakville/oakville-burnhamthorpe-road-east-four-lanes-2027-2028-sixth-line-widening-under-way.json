@@ -5,10 +5,10 @@
     "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Burnhamthorpe Road East to become four lanes from 2027; Sixth Line widening under way",
+  "headline": "Burnhamthorpe Road East to become four lanes from 2027, near Sixth Line widening",
   "homeHeadline": "Burnhamthorpe Road East four-lane rebuild from 2027",
-  "dek": "The Town plans to urbanize Burnhamthorpe Road East in two phases starting in summer 2027 and summer 2028, while the Sixth Line widening north of Dundas is in its second phase.",
-  "summary": "Oakville plans to rebuild Burnhamthorpe Road East as a four-lane road from summer 2027, while the Sixth Line widening is already in its second phase.",
+  "dek": "The Town plans to urbanize Burnhamthorpe Road East in two phases starting in summer 2027 and summer 2028. The second phase of the Sixth Line widening north of Dundas was set to start in September 2025.",
+  "summary": "Oakville plans to rebuild Burnhamthorpe Road East as a four-lane road from summer 2027. Work on the second phase of the Sixth Line widening was set to begin in September 2025.",
   "tldr": [
     "Burnhamthorpe Road East is to become a four-lane urban road: Sixth Line to Trafalgar Road from summer 2027, William Halton Parkway to Sixth Line from summer 2028.",
     "Sixth Line phase two, Threshing Mill Boulevard to William Halton Parkway, was set to start Sept. 22, 2025.",
@@ -19,8 +19,8 @@
   "author": "OakvilleIQ Newsroom",
   "topic": "transit",
   "neighbourhoods": [],
-  "seoTitle": "Burnhamthorpe Road East to become four lanes from 2027; Sixth Lin",
-  "seoDescription": "Oakville plans a four-lane Burnhamthorpe Road East from summer 2027 in two phases; the Sixth Line widening north of Dundas is in phase two.",
+  "seoTitle": "Burnhamthorpe Road East to become four lanes from 2027",
+  "seoDescription": "Oakville plans a four-lane Burnhamthorpe Road East from summer 2027 in two phases. A second Sixth Line widening phase was set to start in 2025.",
   "body": [
     {
       "kind": "section",
@@ -29,7 +29,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town of Oakville plans to rebuild Burnhamthorpe Road East from a two-lane rural road to a four-lane urban road in two phases, with construction anticipated to begin in summer 2027 and summer 2028. Sixth Line, which crosses it, is already being widened from two lanes to four."
+      "text": "The Town of Oakville plans to rebuild Burnhamthorpe Road East from a two-lane rural road to a four-lane urban road in two phases, with construction anticipated to begin in summer 2027 and summer 2028. Sixth Line, which crosses it, is being widened from two lanes to four in phases."
     },
     {
       "kind": "section",
@@ -55,7 +55,7 @@
     },
     {
       "kind": "p",
-      "text": "Phase two of the Sixth Line widening runs from Threshing Mill Boulevard to William Halton Parkway and adds a centre median, on-road bike lanes, parking lay-bys and landscaping. The Town awarded the contract to Pacific Paving, with work set to begin Sept. 22, 2025. Phase one, Dundas Street to Threshing Mill Boulevard, was completed in 2023."
+      "text": "Phase two of the Sixth Line widening is to run from Threshing Mill Boulevard to William Halton Parkway and adds a centre median, on-road bike lanes, parking lay-bys and landscaping. The Town awarded the contract to Pacific Paving, with work set to begin Sept. 22, 2025. Phase one, Dundas Street to Threshing Mill Boulevard, was completed in 2023."
     },
     {
       "kind": "p",
@@ -84,5 +84,14 @@
       "url": "https://www.oakville.ca/transportation-roads/construction-projects/roads-bridges-storm-sewers/sixth-line-widening/",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "newsDate": "2026-12-07",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "An earlier version said the second phase of the Sixth Line widening was under way. The Town's project page says only that work was set to begin on Sept. 22, 2025, and does not confirm it started.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

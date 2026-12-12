@@ -5,11 +5,11 @@
     "by": "GuelphIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Guelph winter recreation registration opens Dec. 10 at 7:30 a.m.",
+  "headline": "Guelph winter recreation registration was set to open Dec. 10",
   "dek": "Programs run from January to March, including new offerings at the South End Community Centre.",
-  "summary": "Registration for Guelph's January-to-March recreation programs opens Thursday, Dec. 10 at 7:30 a.m. online, by phone or in person. Online registration uses a virtual waiting room.",
+  "summary": "Registration for Guelph's January-to-March recreation programs was scheduled to open Thursday, Dec. 10 at 7:30 a.m. online, by phone or in person.",
   "tldr": [
-    "Registration opens Thursday, Dec. 10 at 7:30 a.m.",
+    "Registration was scheduled to open Thursday, Dec. 10 at 7:30 a.m.",
     "Register at recenroll.ca, by phone at 519-837-5699, or in person at four community centres.",
     "Fee assistance is available through Free to Grow and FAIR."
   ],
@@ -20,8 +20,8 @@
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Guelph winter recreation registration opens Dec. 10",
-  "seoDescription": "Registration for Guelph's January to March recreation programs opens Dec. 10 at 7:30 a.m. at recenroll.ca, by phone or in person at four community centres.",
+  "seoTitle": "Guelph winter recreation registration set for Dec. 10",
+  "seoDescription": "Registration for Guelph's January to March recreation programs was set to open Dec. 10 at 7:30 a.m. at recenroll.ca, by phone or in person.",
   "keyDates": [
     {
       "date": "2026-12-10",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "p",
-      "text": "The City of Guelph says registration for recreation programs running from January to March opens Thursday, Dec. 10 at 7:30 a.m. Schedules are already available at recenroll.ca. Programs at the South End Community Centre are open for registration on Dec. 10."
+      "text": "The City of Guelph says registration for recreation programs running from January to March was scheduled to open Thursday, Dec. 10 at 7:30 a.m. Schedules are available at recenroll.ca. Programs at the South End Community Centre were to be open for registration from Dec. 10."
     },
     {
       "kind": "section",
@@ -71,7 +71,7 @@
       "caption": "At a glance",
       "rows": [
         {
-          "label": "Registration opens",
+          "label": "Registration opening date",
           "value": "Thursday, Dec. 10, 7:30 a.m."
         },
         {
@@ -97,5 +97,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-19"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated because the Dec. 10 registration opening date has passed.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

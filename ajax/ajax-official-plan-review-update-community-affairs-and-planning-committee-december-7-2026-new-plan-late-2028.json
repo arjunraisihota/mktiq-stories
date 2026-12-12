@@ -5,11 +5,11 @@
     "by": "MKTIQ growth session (correction checked against primary sources; not individually reviewed by the publisher)",
     "at": "2026-12-08"
   },
-  "headline": "Ajax Official Plan review: staff report due Dec. 7 points to a new plan in late 2028, not a revision",
-  "dek": "Town staff will tell the Community Affairs and Planning Committee on Monday, December 7 that Bill 98's standardized plan format means the Official Plan must be rewritten, with growth and housing chapters aimed for Council before the end of 2027.",
-  "summary": "Staff report on Ajax's Official Plan review goes to committee December 7.",
+  "headline": "Ajax committee receives Official Plan review report pointing to a new plan in late 2028",
+  "dek": "Town staff told the Community Affairs and Planning Committee that Bill 98's standardized plan format means the Official Plan must be rewritten, with growth and housing chapters aimed for Council before the end of 2027.",
+  "summary": "Ajax's Community Affairs and Planning Committee received the staff report on the Official Plan review for information on December 7.",
   "tldr": [
-    "Report PDS-2026-20 goes to the Community Affairs and Planning Committee on Monday, December 7, 2026, at 1 p.m. in the Regional Chambers in Whitby; staff recommend it be received for information.",
+    "The Community Affairs and Planning Committee received report PDS-2026-20 for information on Monday, December 7, 2026.",
     "Phase 1 of Our Future in Focus ended October 14, 2026, after 25 engagement events including four open houses.",
     "Staff anticipate presenting a new Official Plan to Council for adoption in late 2028, and want substantially completed growth management and housing chapters before Council by the end of 2027."
   ],
@@ -132,8 +132,8 @@
       "retrieved": "2026-12-03"
     }
   ],
-  "seoTitle": "Ajax Official Plan review update: committee Dec. 7",
-  "seoDescription": "Ajax staff report PDS-2026-20 goes to committee December 7: Phase 1 engagement results, Bill 98 and a new Official Plan expected for adoption in late 2028.",
+  "seoTitle": "Ajax Official Plan review: new plan expected in late 2028",
+  "seoDescription": "Ajax committee received staff report PDS-2026-20 on December 7: Phase 1 engagement results, Bill 98 and a new Official Plan expected in late 2028.",
   "keyDates": [
     {
       "date": "2026-12-07",
@@ -144,12 +144,18 @@
       "time": "13:00"
     }
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "The Community Affairs and Planning Committee received report PDS-2026-20 for information on December 7, 2026, with no one opposed, according to the committee's report in the Town of Ajax Council agenda for December 14, 2026.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Updated the headline and summary, which still described the December 7 committee meeting as upcoming.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-12-03"
 }

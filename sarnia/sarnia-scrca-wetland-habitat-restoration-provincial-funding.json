@@ -7,8 +7,8 @@
   },
   "headline": "Conservation authority used provincial wetland funding on projects incl. Florence",
   "homeHeadline": "Conservation authority funds wetland and habitat projects",
-  "dek": "St. Clair Region Conservation Authority received provincial Wetland Conservation Partner Program funding and used it for a 1.6-acre wetland in Florence, a 10,700-tree riparian planting and invasive species work.",
-  "summary": "St. Clair Region Conservation Authority says provincial wetland funding paid for a 1.6-acre wetland near Florence, a 13.6-acre riparian planting and invasive species work.",
+  "dek": "St. Clair Region Conservation Authority received provincial Wetland Conservation Partner Program funding that helped pay for a 1.6-acre wetland in Florence, a riparian planting of 10,700 trees and shrubs, and invasive species work.",
+  "summary": "St. Clair Region Conservation Authority says provincial wetland funding contributed to a 1.6-acre wetland in Florence, a 13.6-acre riparian planting and invasive species work.",
   "tldr": [
     "A 1.6-acre shallow wetland was excavated in a farm field in Florence.",
     "A 13.6-acre riparian buffer on a retired pasture received 10,700 native trees and shrubs.",
@@ -22,7 +22,7 @@
   "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "Conservation authority wetland projects near Florence",
-  "seoDescription": "SCRCA used provincial Wetland Conservation Partner Program funding for a 1.6-acre wetland near Florence and a 10,700-tree riparian planting.",
+  "seoDescription": "Provincial wetland funding helped SCRCA's work on a 1.6-acre wetland in Florence and a riparian planting of 10,700 trees and shrubs.",
   "body": [
     {
       "kind": "section",
@@ -53,5 +53,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-20"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Clarified that the provincial funding paid for part of the wetland and planting projects, not necessarily all of them, and that the 10,700 plantings were trees and shrubs.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

@@ -5,12 +5,12 @@
     "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Oakville growth study: 68,100 more homes and 159,600 residents by 2051",
-  "homeHeadline": "Oakville forecast: 68,100 more homes by 2051",
+  "headline": "Oakville growth study: about 59,500 more homes forecast from 2025 to 2051",
+  "homeHeadline": "Oakville forecast: about 59,500 more homes by 2051",
   "dek": "A Town-commissioned study allocates most of Oakville's expected housing growth to 14 strategic growth areas, led by Midtown and the Trafalgar Road corridor, and sets out how much land remains.",
-  "summary": "A May 2026 study for the Town forecasts 159,600 more residents and 68,100 more homes by 2051, two-thirds of them in strategic growth areas.",
+  "summary": "A May 2026 study for the Town forecasts about 59,500 more homes from 2025 to 2051, two-thirds of them in strategic growth areas.",
   "tldr": [
-    "The study forecasts about 159,600 more residents, 68,100 homes and 70,900 jobs in Oakville from 2025 to 2051.",
+    "The study forecasts about 59,500 more homes and 70,900 more jobs in Oakville from 2025 to 2051; its summary puts population growth at about 159,600.",
     "Strategic growth areas would take 39,440 homes (66%); residential areas 20,080 (34%).",
     "Midtown Oakville and the Trafalgar Urban Core areas hold about 62 per cent of the growth areas' housing potential."
   ],
@@ -21,8 +21,8 @@
   "topic": "housing",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Oakville growth study: 68,100 more homes and 159,600 residents by",
-  "seoDescription": "A May 2026 study for the Town forecasts 159,600 more residents and 68,100 more homes in Oakville by 2051, mostly in strategic growth areas.",
+  "seoTitle": "Oakville growth study: about 59,500 more homes by 2051",
+  "seoDescription": "A May 2026 study for the Town forecasts about 59,500 more homes in Oakville from 2025 to 2051, two-thirds in strategic growth areas.",
   "body": [
     {
       "kind": "section",
@@ -31,7 +31,7 @@
     },
     {
       "kind": "p",
-      "text": "A consultant's growth study posted by the Town of Oakville in May 2026 forecasts about 159,600 more residents, 68,100 more homes and 70,900 more jobs between 2025 and 2051. It says two-thirds of the new housing would go into 14 strategic growth areas such as Midtown Oakville and the Trafalgar Road corridor."
+      "text": "A consultant's growth study posted by the Town of Oakville in May 2026 forecasts about 59,500 more homes and 70,900 more jobs between 2025 and 2051. It says two-thirds of the new housing would go into 14 strategic growth areas such as Midtown Oakville and the Trafalgar Road corridor. The report's summary puts population growth at about 159,600, while a table in the companion memo shows about 140,500 for the same years."
     },
     {
       "kind": "facts",
@@ -39,11 +39,11 @@
       "rows": [
         {
           "label": "New residents, 2025 to 2051",
-          "value": "About 159,600"
+          "value": "About 159,600 (report summary); about 140,500 (companion memo)"
         },
         {
-          "label": "New homes",
-          "value": "About 68,100"
+          "label": "New homes, 2025 to 2051",
+          "value": "About 59,520 (68,100 counted from 2021)"
         },
         {
           "label": "New jobs",
@@ -114,5 +114,13 @@
       "url": "https://www.oakville.ca/business-development/planning-development/planning-studies/",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the housing forecast. The study's 68,100 new homes is the change from 2021 to 2051; for 2025 to 2051 its tables show about 59,520, although its executive summary states 68,100. Added that the two documents differ on population growth.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

@@ -21,7 +21,7 @@
   "eventDate": "2026-07-15",
   "topic": "development",
   "townWide": true,
-  "seoTitle": "Dave Barrow Civic Square: Richmond Hill construction under way",
+  "seoTitle": "Dave Barrow Civic Square construction under way",
   "seoDescription": "Richmond Hill is building Dave Barrow Civic Square at Yonge Street and Major Mackenzie Drive West. The City's project page targets early 2028.",
   "status": "under-implementation",
   "body": [
@@ -32,7 +32,7 @@
     },
     {
       "kind": "p",
-      "text": "Richmond Hill council held a groundbreaking on July 15 for Dave Barrow Civic Square, a park planned beside the Central Branch of the town's public library, on the southwest corner of Yonge Street and Major Mackenzie Drive West. Family of former Mayor Dave Barrow attended. The City's Parks Projects page now lists construction as under way."
+      "text": "Richmond Hill council held a groundbreaking on July 15 for Dave Barrow Civic Square, a park planned beside the Central Branch of the city's public library, on the southwest corner of Yonge Street and Major Mackenzie Drive West. Family of former Mayor Dave Barrow attended. The City's Parks Projects page now lists construction as under way."
     },
     {
       "kind": "p",
@@ -101,5 +101,13 @@
       "retrieved": "2026-12-07"
     }
   ],
-  "whatsNext": "Check richmondhill.ca/ParksProjects for current timing; the page expects an early 2028 finish."
+  "whatsNext": "Check richmondhill.ca/ParksProjects for current timing; the page expects an early 2028 finish.",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected a reference to Richmond Hill's library: Richmond Hill is a city, not a town.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

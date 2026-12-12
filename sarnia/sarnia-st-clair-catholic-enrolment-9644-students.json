@@ -31,7 +31,7 @@
     },
     {
       "kind": "p",
-      "text": "Opening enrolment numbers reported to trustees on Oct. 27 show 9,644 students at St. Clair Catholic schools across Chatham-Kent and Sarnia-Lambton for the 2026-27 school year; the board did not break out Sarnia schools, the fourth consecutive year of increased enrolment."
+      "text": "Opening enrolment numbers reported to trustees on Oct. 27 show 9,644 students at St. Clair Catholic schools across Chatham-Kent and Sarnia-Lambton for the 2026-27 school year, the fourth consecutive year of increased enrolment. The board did not break out Sarnia schools."
     },
     {
       "kind": "list",
@@ -54,5 +54,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-10-28"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Fixed a garbled sentence about the fourth consecutive year of enrolment growth.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

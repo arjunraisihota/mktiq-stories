@@ -5,21 +5,21 @@
     "by": "GuelphIQ Newsroom (templated from the source and fact-checked by code; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Guelph winter recreation registration opens Dec. 10 at 7:30 a.m.",
-  "dek": "The City of Guelph says registration for winter programs running January to March opens Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
-  "summary": "The City of Guelph says registration for winter programs running January to March opens Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
+  "headline": "Guelph winter recreation registration was set to open Dec. 10 at 7:30 a.m.",
+  "dek": "The City of Guelph scheduled registration for winter programs running January to March to open Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
+  "summary": "The City of Guelph scheduled registration for winter programs running January to March to open Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
   "tldr": [
     "Online at recenroll.ca or by phone at 519-837-5699."
   ],
-  "whyItMatters": "Spots can fill after Dec. 10, so families who want winter recreation programs (running between January and March) should be ready.",
+  "whyItMatters": "The listed opening date has passed; the winter programs run between January and March.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-11-19",
   "author": "GuelphIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "Guelph winter recreation registration opens Dec. 10 at 7:30 ",
-  "seoDescription": "The City of Guelph says registration for winter programs running January to March opens Thursday, Dec. 10 at 7:30 a.m., online or by phone.",
+  "seoTitle": "Guelph winter recreation registration set for Dec. 10",
+  "seoDescription": "Guelph scheduled registration for January to March winter programs to open Dec. 10 at 7:30 a.m., online or by phone.",
   "keyDates": [
     {
       "date": "2026-12-10",
@@ -36,7 +36,7 @@
     },
     {
       "kind": "p",
-      "text": "Winter recreation programs (running between January and March) is offered at West End Community Centre, Victoria Road Recreation Centre, Evergreen Seniors Community Centre and South End Community Centre (in person, cash or in-person registration)."
+      "text": "Winter recreation programs (running between January and March) are offered at West End Community Centre, Victoria Road Recreation Centre, Evergreen Seniors Community Centre and South End Community Centre (in person, cash or in-person registration)."
     },
     {
       "kind": "facts",
@@ -47,7 +47,7 @@
           "value": "Winter recreation programs (running between January and March)"
         },
         {
-          "label": "Registration opens",
+          "label": "Registration opening date",
           "value": "Thursday, Dec. 10 at 7:30 a.m."
         },
         {
@@ -69,5 +69,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-11-19"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated because the Dec. 10 registration opening date has passed.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

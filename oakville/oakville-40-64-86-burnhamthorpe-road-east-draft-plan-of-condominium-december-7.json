@@ -1,21 +1,21 @@
 {
   "slug": "oakville-40-64-86-burnhamthorpe-road-east-draft-plan-of-condominium-december-7",
-  "headline": "Oakville council to consider draft plan of condominium for 40, 64 and 86 Burnhamthorpe Road East",
-  "homeHeadline": "Burnhamthorpe Road East condominium plan on Dec. 7 agenda",
-  "dek": "A recommendation report would authorize the Director of Planning and Development to grant draft plan approval, subject to conditions.",
-  "summary": "Oakville's Dec. 7 Planning and Development Council agenda recommends draft plan of condominium approval for 40, 64 and 86 Burnhamthorpe Road East, subject to conditions.",
+  "headline": "Oakville clears way for condo draft plan approval at 40-86 Burnhamthorpe Road East",
+  "homeHeadline": "Council clears way for Burnhamthorpe Road East condo plan",
+  "dek": "On Dec. 7, Planning and Development Council carried a motion authorizing the Director of Planning and Development to grant draft plan approval, subject to conditions.",
+  "summary": "Oakville's Planning and Development Council on Dec. 7 authorized staff to grant draft plan of condominium approval for 40, 64 and 86 Burnhamthorpe Road East, subject to conditions.",
   "tldr": [
-    "The recommendation would authorize the Director of Planning and Development to grant draft plan approval to file 24CDM-26002/1315.",
+    "Council authorized the Director of Planning and Development to grant draft plan approval to file 24CDM-26002/1315.",
     "The applicants are Crosstrail Estates Inc. and TWKD Developments Inc.",
-    "The item is on the consent agenda for the Dec. 7 meeting; the report is dated Nov. 24."
+    "The motion carried on Dec. 7; the approval is subject to conditions in a Nov. 24 report."
   ],
   "whyItMatters": "Draft plan approval is a step in a condominium application; the agenda says it would be subject to conditions.",
-  "whatsNext": "Council considers the item at its Dec. 7 meeting at 6:30 p.m.",
+  "whatsNext": "The minutes record the authorization to the Director; they do not say whether draft plan approval has since been granted.",
   "eventDate": "2026-11-24",
   "topic": "development",
-  "status": "recommended",
+  "status": "approved",
   "seoTitle": "40, 64, 86 Burnhamthorpe Rd E condominium draft plan",
-  "seoDescription": "Oakville's Dec. 7 council agenda recommends draft plan of condominium approval for 40, 64 and 86 Burnhamthorpe Road East, subject to conditions.",
+  "seoDescription": "Oakville council on Dec. 7 authorized draft plan of condominium approval for 40, 64 and 86 Burnhamthorpe Road East, subject to conditions.",
   "keyDates": [
     {
       "date": "2026-12-07",
@@ -32,11 +32,11 @@
     },
     {
       "kind": "p",
-      "text": "A recommendation report on a Draft Plan of Condominium at 40, 64 and 86 Burnhamthorpe Road East, submitted by Crosstrail Estates Inc. and TWKD Developments Inc., is on the consent agenda for Oakville's Planning and Development Council on Monday, Dec. 7, at 6:30 p.m. in the Council Chamber."
+      "text": "A Draft Plan of Condominium at 40, 64 and 86 Burnhamthorpe Road East, submitted by Crosstrail Estates Inc. and TWKD Developments Inc., was on the consent agenda for Oakville's Planning and Development Council on Monday, Dec. 7."
     },
     {
       "kind": "p",
-      "text": "The recommendation printed on the agenda is that the Director of Planning and Development be authorized to grant draft plan approval to the plan (file 24CDM-26002/1315), prepared by J.D. Barnes and dated Aug. 26, 2026, subject to the conditions in Appendix A of the Nov. 24 report. The agenda page does not describe the buildings or units."
+      "text": "The meeting minutes show council carried a motion that the Director of Planning and Development be authorized to grant draft plan approval to the plan (file 24CDM-26002/1315), prepared by J.D. Barnes and dated Aug. 26, 2026, subject to the conditions in Appendix A of the Nov. 24 report. The agenda page does not describe the buildings or units."
     },
     {
       "kind": "section",
@@ -45,7 +45,7 @@
     },
     {
       "kind": "p",
-      "text": "This is a staff recommendation; the agenda records no decision."
+      "text": "The motion authorizes the Director to grant draft plan approval; the minutes do not say whether that has happened."
     }
   ],
   "review": {
@@ -63,6 +63,21 @@
       "title": "Planning and Development Council agenda, December 7, 2026",
       "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=7318ddb6-a5dc-4922-a419-070308ea7822&Agenda=Agenda&lang=English",
       "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Planning and Development Council minutes, December 7, 2026",
+      "url": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=7318ddb6-a5dc-4922-a419-070308ea7822&Agenda=PostMinutes&lang=English",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated with the outcome: Planning and Development Council carried the recommendation on Dec. 7, 2026, according to the meeting minutes.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
