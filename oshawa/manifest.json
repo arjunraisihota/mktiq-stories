@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T15:03:26.947Z",
+ "version": "2026-12-12T19:21:31.385Z",
  "stories": [
   {
    "slug": "city-of-oshawa-online-services-paused-website-maintenance",
@@ -32,6 +32,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "oshawa-durham-york-energy-centre-capacity-160000-tonnes-approved",
+   "v": "f2034f64ab",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "oshawa-harmony-trail-closed-king-street-east-to-bond-street-east",
    "v": "12d2b4a964",
    "d": "2026-12-07"
@@ -55,6 +60,11 @@
    "slug": "oshawa-mayor-responds-to-ontario-defence-industrial-strategy",
    "v": "f4649a64c7",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "oshawa-ontario-tech-named-in-provincial-defence-industrial-strategy",
+   "v": "afea974938",
+   "d": "2026-12-12"
   },
   {
    "slug": "oshawa-pre-authorized-tax-plan-no-more-mailed-interim-bills-e-billing",

@@ -1,0 +1,49 @@
+{
+  "slug": "london-upper-thames-tree-planting-orders-2027-deadline-february-26",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Upper Thames tree orders for spring planting close Feb. 26",
+  "dek": "Landowners with at least 2.5 acres in the watershed can order trees and shrubs from the conservation authority.",
+  "summary": "The Upper Thames River Conservation Authority is taking tree and shrub orders for 2027 spring planting until Feb. 26, 2027.",
+  "publishedAt": "2026-12-12",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Upper Thames River Conservation Authority has opened its online Tree Store for spring 2027 planting. Orders are due by Feb. 26, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The programs are open to private landowners with at least 2.5 acres in the Upper Thames watershed. Trees can be used for windbreaks, stream buffers, wildlife habitat or retiring erodible land."
+    },
+    {
+      "kind": "p",
+      "text": "Landowners can plant themselves or use the authority's planting service, subject to minimum orders. The authority says eligible projects may qualify for funding that covers up to 100 per cent of planting costs."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Upper Thames River Conservation Authority",
+      "title": "UTRCA Tree Planting on Private Lands Programs 2027",
+      "url": "https://thamesriver.on.ca/utrca-tree-planting-on-private-lands-programs-2027/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
+    }
+  ],
+  "newsDate": "2026-12-07",
+  "seoTitle": "Upper Thames tree orders close Feb. 26",
+  "keyDates": [
+    {
+      "date": "2027-02-26",
+      "precision": "day",
+      "label": "Tree order deadline",
+      "kind": "deadline"
+    }
+  ]
+}

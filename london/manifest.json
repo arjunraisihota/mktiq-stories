@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T15:03:26.934Z",
+ "version": "2026-12-12T19:21:31.370Z",
  "stories": [
   {
    "slug": "fanshawe-college-opens-wsib-centre-excellence-immersive-technologies-simulation-workplace-safety",
@@ -63,8 +63,8 @@
   },
   {
    "slug": "london-planning-public-meeting-january-5-2027-wonderland-wharncliffe-bradley",
-   "v": "04c594eaba",
-   "d": "2026-12-02"
+   "v": "f413ccc1d3",
+   "d": "2026-12-10"
   },
   {
    "slug": "london-police-cold-case-1968-jacqueline-dunleavy-homicide-solved-dna-genealogy",
@@ -92,6 +92,11 @@
    "d": "2026-11-26"
   },
   {
+   "slug": "london-public-library-top-rated-city-service-resident-survey-fifth-year",
+   "v": "e321681bd5",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "london-secondary-school-zoning-1925-richmond-st-2080-pelkey",
    "v": "f1a9a3fe63",
    "d": "2026-12-11"
@@ -115,6 +120,16 @@
    "slug": "london-upper-queen-street-closure-december-14-to-16-2026",
    "v": "13b27bfbb4",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "london-upper-thames-tree-planting-orders-2027-deadline-february-26",
+   "v": "fca1487029",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "london-western-university-military-medicine-research-group",
+   "v": "27e8380710",
+   "d": "2026-12-07"
   },
   {
    "slug": "porter-london-cancun-dec-17-montego-bay-dec-18-flights",

@@ -1,0 +1,48 @@
+{
+  "slug": "oshawa-durham-york-energy-centre-capacity-160000-tonnes-approved",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Province lets Durham York Energy Centre process 160,000 tonnes a year",
+  "dek": "The limit rises by 20,000 tonnes without new equipment, Durham Region says.",
+  "summary": "The province has approved an increase in the Courtice energy-from-waste facility's annual limit from 140,000 to 160,000 tonnes.",
+  "publishedAt": "2026-12-12",
+  "author": "OshawaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Province has amended the environmental compliance approval for the Durham York Energy Centre in Courtice, letting it process up to 160,000 tonnes of waste a year, 20,000 tonnes more than before, Durham Region says."
+    },
+    {
+      "kind": "p",
+      "text": "The facility was built to handle that amount with its existing equipment, so no expansion is needed. The Region says the change will reduce how much residential waste goes to other processing or disposal sites."
+    },
+    {
+      "kind": "p",
+      "text": "Durham and York co-own the centre, and about 80 per cent of the household waste processed there comes from Durham."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Province approves increased processing capacity at DYEC",
+      "url": "https://www.durham.ca/news/posts/province-approves-increased-processing-capacity-at-dyec/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ],
+  "newsDate": "2026-12-11",
+  "seoTitle": "Durham York Energy Centre limit raised",
+  "seeAlso": [
+    {
+      "lead": "For collection information, see the",
+      "label": "garbage and recycling page",
+      "href": "/garbage-recycling/"
+    }
+  ]
+}

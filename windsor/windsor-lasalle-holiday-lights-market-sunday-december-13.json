@@ -1,0 +1,56 @@
+{
+  "slug": "windsor-lasalle-holiday-lights-market-sunday-december-13",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "LaSalle's Holiday Lights Market is Sunday, Dec. 13",
+  "dek": "The Town says more than 80 local vendors will be at the Event Centre at LaSalle Landing from 4 to 8 p.m.",
+  "summary": "LaSalle holds its Holiday Lights Market on Sunday, Dec. 13, and its Civic Centre light display runs until Jan. 10.",
+  "publishedAt": "2026-12-12",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "LaSalle's Holiday Lights Market is on Sunday, Dec. 13, from 4 to 8 p.m. at the Event Centre at LaSalle Landing, with more than 80 local vendors, live music and food, the Town says."
+    },
+    {
+      "kind": "p",
+      "text": "The holiday lights display at the LaSalle Civic Centre shines nightly from 5 to 10 p.m. until Jan. 10, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The Loop Skate Trail at 1010 Front Road is open daily from 9 a.m. to 10 p.m., weather permitting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of LaSalle",
+      "title": "Your Guide to Holiday Fun in LaSalle",
+      "url": "https://www.lasalle.ca/news/posts/your-guide-to-holiday-fun-in-lasalle/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09",
+  "seoTitle": "LaSalle Holiday Lights Market, Dec. 13",
+  "seeAlso": [
+    {
+      "lead": "More seasonal listings are on the",
+      "label": "holiday events page",
+      "href": "/holiday-events/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "Holiday Lights Market",
+      "kind": "milestone"
+    }
+  ]
+}

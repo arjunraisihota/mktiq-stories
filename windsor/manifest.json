@@ -1,10 +1,15 @@
 {
- "version": "2026-12-12T15:02:22.173Z",
+ "version": "2026-12-12T19:21:31.415Z",
  "stories": [
   {
    "slug": "things-to-do-windsor-this-weekend-dec-11-13-2026",
    "v": "57ec5d56a5",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "windsor-amherstburg-fire-department-5000-enbridge-training-materials",
+   "v": "c47017cb37",
+   "d": "2026-12-07"
   },
   {
    "slug": "windsor-bright-lights-windsor-jackson-park-nightly-to-jan-7-free-parking-train-market-fridays-saturdays",
@@ -75,6 +80,31 @@
    "slug": "windsor-hotel-dieu-grace-rtms-treatment-resistant-depression-provincial-funding-prince-road",
    "v": "09e22aec41",
    "d": "2026-09-01"
+  },
+  {
+   "slug": "windsor-kingsville-2027-budget-information-sessions-december-17-21",
+   "v": "464f1a9430",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "windsor-kingsville-express-evenings-lakeside-park-to-december-20",
+   "v": "4a40a53b57",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "windsor-lakeshore-new-water-wastewater-bill-format-daily-basic-charges",
+   "v": "1a7162dbc8",
+   "d": "2026-12-05"
+  },
+  {
+   "slug": "windsor-lasalle-council-opposes-vollmer-centre-expansion-grant-application",
+   "v": "4ac3fda44d",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "windsor-lasalle-holiday-lights-market-sunday-december-13",
+   "v": "506544c1a5",
+   "d": "2026-12-09"
   },
   {
    "slug": "windsor-lasalle-new-years-eve-fireworks-vollmer-centre-december-31",
@@ -177,6 +207,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "windsor-st-clair-college-four-canadian-esports-national-titles",
+   "v": "012ca15272",
+   "d": "2026-12-03"
+  },
+  {
    "slug": "windsor-st-clair-college-projects-3-6-million-operating-surplus-2026-27",
    "v": "0b4e0fe7e9",
    "d": "2026-11-26"
@@ -190,6 +225,11 @@
    "slug": "windsor-st-josephs-catholic-high-school-eight-room-addition-opens-five-months-early",
    "v": "9c0f3d6e83",
    "d": "2026-09-04"
+  },
+  {
+   "slug": "windsor-tecumseh-parks-recreation-master-plan-update-council-december-8",
+   "v": "4f4f07a017",
+   "d": "2026-12-10"
   },
   {
    "slug": "windsor-wrh-cancer-centre-patients-kildare-road-shuttle-parking-metropolitan-campus",

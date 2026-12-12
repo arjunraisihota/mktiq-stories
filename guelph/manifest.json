@@ -1,10 +1,15 @@
 {
- "version": "2026-12-12T15:02:26.661Z",
+ "version": "2026-12-12T19:21:31.360Z",
  "stories": [
   {
    "slug": "guelph-ballet-jorgen-swan-lake-river-run",
    "v": "420f910bb4",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "guelph-centre-wellington-noah-road-bridges-reopen-carrol-creek",
+   "v": "6e681ab00b",
+   "d": "2026-12-07"
   },
   {
    "slug": "guelph-college-avenue-west-reopened-two-way-traffic",
@@ -52,9 +57,19 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "guelph-hillside-festival-2027-weekend-passes-on-sale",
+   "v": "b7ac492348",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "guelph-homecoming-working-group-university-police-city-hospital-unsanctioned-gatherings",
    "v": "6ada6a3182",
    "d": "2026-10-08"
+  },
+  {
+   "slug": "guelph-humane-society-37-cats-wellington-county-donation-appeal",
+   "v": "4d85d722d3",
+   "d": "2026-12-09"
   },
   {
    "slug": "guelph-impaired-driving-weekend-arrests-dec-4-6",
@@ -147,9 +162,19 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "guelph-university-amar-mohanty-fellow-national-academy-of-inventors",
+   "v": "d8e6dcf448",
+   "d": "2026-12-09"
+  },
+  {
    "slug": "guelph-vehicle-theft-stephanie-candlewood-drives-dec-6",
    "v": "c44626f17d",
    "d": "2026-12-06"
+  },
+  {
+   "slug": "guelph-waverley-drive-ps-gcvi-choir-cbc-music-class-challenge-finalists",
+   "v": "0b3adec6ef",
+   "d": "2026-12-11"
   },
   {
    "slug": "guelph-wilson-street-corridor-public-artwork-removed-graffiti-repair-in-flight-mural-sudden-garden",

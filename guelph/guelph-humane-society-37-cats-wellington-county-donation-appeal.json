@@ -1,0 +1,41 @@
+{
+  "slug": "guelph-humane-society-37-cats-wellington-county-donation-appeal",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Guelph Humane Society seeks donations after taking in 37 cats",
+  "dek": "The cats came from one home in Wellington County and many need veterinary care.",
+  "summary": "The Guelph Humane Society is asking for donations to cover care for 37 cats from a single home.",
+  "publishedAt": "2026-12-12",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Guelph Humane Society says it has taken 37 cats from a single home in Wellington County into its care. The youngest was six months old."
+    },
+    {
+      "kind": "p",
+      "text": "Many had untreated illness, including eye infections, respiratory infections, parasites and dental disease, and some will need surgery or ongoing medication."
+    },
+    {
+      "kind": "p",
+      "text": "The society is asking for donations toward their medication, surgery and follow-up care."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Guelph Humane Society",
+      "title": "37 cats from one home need your help",
+      "url": "https://guelphhumane.ca/news/37-cats-from-one-home-need-your-help/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-09"
+    }
+  ],
+  "newsDate": "2026-12-09",
+  "seoTitle": "Humane society needs help with 37 cats"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "windsor-kingsville-2027-budget-information-sessions-december-17-21",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Kingsville sets 2027 budget sessions for Dec. 17 and 21",
+  "dek": "Residents can ask questions in Kingsville and Cottam before council deliberates on Jan. 7.",
+  "summary": "Kingsville will hold public information sessions on its proposed 2027 budget on Dec. 17 and Dec. 21.",
+  "publishedAt": "2026-12-12",
+  "author": "WindsorIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Kingsville will hold two public information sessions on its proposed 2027 budget: Thursday, Dec. 17, at 6 p.m. at Kingsville Arena, and Monday, Dec. 21, at 6 p.m. at the Gosfield Communications Community Centre in Cottam."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the proposed budget will be posted on HaveYourSayKingsville.ca the week of Dec. 14."
+    },
+    {
+      "kind": "p",
+      "text": "Council is scheduled to deliberate on Thursday, Jan. 7, 2027, with Jan. 8 held if a second day is needed. Both meetings are at the Unico and open to the public."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Kingsville",
+      "title": "Town Announces 2027 Budget Public Information Sessions",
+      "url": "https://www.kingsville.ca/news/posts/town-announces-2027-budget-public-information-sessions/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-03"
+    }
+  ],
+  "newsDate": "2026-12-03",
+  "seoTitle": "Kingsville 2027 budget sessions",
+  "keyDates": [
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "Kingsville session, 6 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Cottam session, 6 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Budget deliberations",
+      "kind": "meeting"
+    }
+  ]
+}

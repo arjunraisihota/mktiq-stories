@@ -1,0 +1,41 @@
+{
+  "slug": "brantford-grandbridge-energy-gridshare-223263-federal-funding",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "GrandBridge Energy awarded $223,263 for its GridShare program",
+  "dek": "Participating businesses can be paid to cut electricity use when local grid demand is high.",
+  "summary": "GrandBridge Energy has been awarded $223,263 from Natural Resources Canada for its GridShare demand program.",
+  "publishedAt": "2026-12-12",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "GrandBridge Energy says it has been awarded $223,263 from Natural Resources Canada through the Smart Renewables and Electrification Pathways Program."
+    },
+    {
+      "kind": "p",
+      "text": "The money will help put GridShare in place. The program pays participating businesses for temporarily reducing electricity use, or for using resources such as battery storage, when demand on the local grid is high."
+    },
+    {
+      "kind": "p",
+      "text": "The utility says this helps it manage near-term capacity needs while longer-term infrastructure is developed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "GrandBridge Energy",
+      "title": "GrandBridge Energy Receives $223,263 in Federal Funding for GridShare",
+      "url": "https://grandbridgeenergy.com/grandbridge-energy-receives-223263-in-federal-funding-for-gridshare/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-04"
+    }
+  ],
+  "newsDate": "2026-12-04",
+  "seoTitle": "GridShare receives federal funding"
+}

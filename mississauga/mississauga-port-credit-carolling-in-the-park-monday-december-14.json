@@ -1,0 +1,54 @@
+{
+  "slug": "mississauga-port-credit-carolling-in-the-park-monday-december-14",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Carolling in the Park returns to Port Credit on Monday, Dec. 14",
+  "dek": "The 49th annual event at Port Credit Memorial Park has live music and carol singing.",
+  "summary": "Port Credit's 49th annual Carolling in the Park is set for Monday, Dec. 14, starting at 6:30 p.m. at Port Credit Memorial Park.",
+  "publishedAt": "2026-12-12",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The 49th annual Carolling in the Park is set for Monday, Dec. 14, at 6:30 p.m. at Port Credit Memorial Park, according to the Port Credit Business Improvement Area."
+    },
+    {
+      "kind": "p",
+      "text": "The evening features live music by Little Peter and the Elegants and the Mississauga Chamber Singers, with carol singing from 7:30 to 8:30 p.m. Free hot cranberry juice, cinnamon punch and shortbread will be served, and children and dogs are welcome."
+    },
+    {
+      "kind": "p",
+      "text": "The event is presented by the Cooksville Lions, the Credit Valley Lions and the Port Credit BIA."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Port Credit BIA",
+      "title": "49th Annual Carolling in the Park",
+      "url": "https://www.portcredit.com/upcoming-events/49th-annual-carolling-in-the-park/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seoTitle": "Port Credit carolling in the park, Dec. 14",
+  "seeAlso": [
+    {
+      "lead": "More seasonal listings are on the",
+      "label": "holiday events page",
+      "href": "/holiday-events/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Carolling in the Park, 6:30 p.m.",
+      "kind": "milestone"
+    }
+  ]
+}

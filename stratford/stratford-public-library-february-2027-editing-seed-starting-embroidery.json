@@ -1,0 +1,71 @@
+{
+  "slug": "stratford-public-library-february-2027-editing-seed-starting-embroidery",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Stratford library lists February sessions on editing, seeds and stitching",
+  "dek": "Three adult programs run Feb. 3, 9 and 11 at Stratford Public Library.",
+  "summary": "Stratford Public Library has listed February 2027 sessions on working with an editor, seed starting and embroidery.",
+  "publishedAt": "2026-12-12",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Stratford Public Library has listed three adult programs for February 2027. Working with an Editor, led by fiction editor Julie Kay-Wallace, is Wednesday, Feb. 3, from 7 to 8 p.m. Registration is appreciated but not required."
+    },
+    {
+      "kind": "p",
+      "text": "Seed Starting, presented with Garden Stratford, is Tuesday, Feb. 9, from 2 to 3 p.m. and requires registration."
+    },
+    {
+      "kind": "p",
+      "text": "Embroidery 101, for ages 16 and up, is Thursday, Feb. 11, from 6:30 to 8:30 p.m. in the auditorium. Questions go to the library at 519-271-0220 ext. 128."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Working with an Editor",
+      "url": "https://splibrary.ca/editor",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Seed Starting",
+      "url": "https://splibrary.ca/seed-starting",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Embroidery 101",
+      "url": "https://splibrary.ca/embroidery-101",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seoTitle": "Stratford library February programs",
+  "keyDates": [
+    {
+      "date": "2027-02-03",
+      "precision": "day",
+      "label": "Working with an Editor",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-09",
+      "precision": "day",
+      "label": "Seed Starting",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-11",
+      "precision": "day",
+      "label": "Embroidery 101",
+      "kind": "milestone"
+    }
+  ]
+}

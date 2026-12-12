@@ -1,0 +1,51 @@
+{
+  "slug": "brantford-county-of-brant-2027-budget-public-input-survey-december-18",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "County of Brant opens 2027 budget input on Dec. 18",
+  "dek": "An online survey runs to Jan. 7, and a second round follows on the proposed budget.",
+  "summary": "Residents of the County of Brant can share 2027 budget priorities by online survey from Dec. 18 to Jan. 7.",
+  "publishedAt": "2026-12-12",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The County of Brant is starting its 2027 budget process and will take public input in two rounds through EngageBrant.ca/2027Budget."
+    },
+    {
+      "kind": "p",
+      "text": "From Dec. 18, 2026, to Jan. 7, 2027, an online survey will collect priorities and concerns to help shape the draft budget. From Jan. 28 to Feb. 4, 2027, residents can review the proposed budget and comment."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Brant",
+      "title": "County of Brant invites residents to share their input as part of the 2027 Budget Process",
+      "url": "https://www.brant.ca/news-and-notices/posts/county-of-brant-invites-residents-to-share-their-input-as-part-of-the-2027-budget-process/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-07"
+    }
+  ],
+  "newsDate": "2026-12-07",
+  "seoTitle": "Brant County 2027 budget input",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Survey opens",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Survey closes",
+      "kind": "deadline"
+    }
+  ]
+}

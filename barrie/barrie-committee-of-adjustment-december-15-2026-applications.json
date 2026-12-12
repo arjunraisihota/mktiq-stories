@@ -1,0 +1,54 @@
+{
+  "slug": "barrie-committee-of-adjustment-december-15-2026-applications",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Barrie's adjustment committee hears applications on Tuesday, Dec. 15",
+  "dek": "The agenda lists variance and consent files on streets including Harvie Road, Gowan Street and Miller Drive.",
+  "summary": "Barrie's Committee of Adjustment has a statutory public meeting on Dec. 15 on a set of property applications.",
+  "publishedAt": "2026-12-12",
+  "author": "BarrieIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Barrie's Committee of Adjustment meets on Tuesday, Dec. 15, with a statutory public meeting on its agenda."
+    },
+    {
+      "kind": "p",
+      "text": "Listed files include 13 Florence Street, 52 Gray Lane, 423 Edgehill Drive, 33 Beacon Road, 104 Harvie Road, 83 Gowan Street and 152 Miller Drive."
+    },
+    {
+      "kind": "p",
+      "text": "The notices for each application are attached to the agenda. These are applications that have not been decided."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Committee of Adjustment - December 15, 2026",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=fa20ee90-a4f0-4619-9f64-0508f4f0b986&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seoTitle": "Barrie adjustment hearings, Dec. 15",
+  "seeAlso": [
+    {
+      "lead": "Track other files on the",
+      "label": "development applications page",
+      "href": "/development/applications/"
+    }
+  ],
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Committee of Adjustment meeting",
+      "kind": "meeting"
+    }
+  ]
+}

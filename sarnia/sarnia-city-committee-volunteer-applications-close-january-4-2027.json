@@ -1,0 +1,45 @@
+{
+  "slug": "sarnia-city-committee-volunteer-applications-close-january-4-2027",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Sarnia seeks committee volunteers, with applications due Jan. 4",
+  "dek": "Openings include the trails, environmental and heritage committees.",
+  "summary": "The City of Sarnia is taking applications from residents for one-year committee terms until noon on Jan. 4, 2027.",
+  "publishedAt": "2026-12-12",
+  "author": "SarniaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Sarnia is looking for residents to serve one-year terms on several committees, including the Bluewater Trails Committee, the Mitton Village Community Development Advisory Committee, the Sarnia Environmental Advisory Committee and the Sarnia Heritage Committee."
+    },
+    {
+      "kind": "p",
+      "text": "Applications must be received by noon on Monday, Jan. 4, 2027, online or at the City Clerk's Office on the second floor of City Hall. A mailed copy can be requested at 519-332-0330 ext. 3320."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Sarnia",
+      "title": "Committee Recruitment",
+      "url": "https://www.sarnia.ca/public-notices/committee-recruitment/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ],
+  "newsDate": "2026-12-08",
+  "seoTitle": "Sarnia committee applications due Jan. 4",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Applications due at noon",
+      "kind": "deadline"
+    }
+  ]
+}

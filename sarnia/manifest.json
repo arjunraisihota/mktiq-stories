@@ -1,6 +1,11 @@
 {
- "version": "2026-12-12T14:56:54.832Z",
+ "version": "2026-12-12T19:21:31.392Z",
  "stories": [
+  {
+   "slug": "sarnia-2026-accessibility-awards-imperial-theatre-rustr",
+   "v": "a58139f6ad",
+   "d": "2026-12-03"
+  },
   {
    "slug": "sarnia-adopt-a-driveway-volunteers-wanted-snow-clearing-seniors-residents-with-disabilities",
    "v": "4457558b21",
@@ -32,6 +37,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "sarnia-city-committee-volunteer-applications-close-january-4-2027",
+   "v": "210244dd58",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "sarnia-cpxp-green-hydrogen-project-2-3-million-funding",
    "v": "73c3b0df32",
    "d": "2026-12-04"
@@ -40,6 +50,11 @@
    "slug": "sarnia-gladwish-drive-extension-mcgregor-sideroad-paved",
    "v": "346ad9b7b8",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "sarnia-grand-bend-bridge-project-extends-into-2027-retaining-wall",
+   "v": "e623161c3e",
+   "d": "2026-12-11"
   },
   {
    "slug": "sarnia-lambton-college-joyce-family-foundation-endowment",
@@ -70,6 +85,11 @@
    "slug": "sarnia-lambton-county-council-sept-2-other-decisions",
    "v": "3dcb305b34",
    "d": "2026-09-02"
+  },
+  {
+   "slug": "sarnia-lambton-county-rural-inter-community-transit-study-survey",
+   "v": "3d987cf4e3",
+   "d": "2026-12-01"
   },
   {
    "slug": "sarnia-lambton-new-family-medicine-residency-site-2027",
@@ -135,6 +155,11 @@
    "slug": "sarnia-watford-library-reopens-after-renovations",
    "v": "7ff68fc5f4",
    "d": "2026-10-22"
+  },
+  {
+   "slug": "sarnia-watford-twin-creeks-greenhouse-mini-pepper-expansion-funding",
+   "v": "327db6b93d",
+   "d": "2026-12-09"
   },
   {
    "slug": "sarnia-wellington-street-extension-9-5-million-development-area-2-blackwell-sideroad",

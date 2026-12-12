@@ -5,9 +5,9 @@
     "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
     "at": "2026-12-12"
   },
-  "headline": "London planning meeting Jan. 5 to hear three development proposals",
-  "dek": "They include five 12-storey apartment buildings at Old Wonderland Road and Berkshire Place.",
-  "summary": "London's Planning and Environment Committee will hold a public participation meeting on Jan. 5, 2027, on proposals for Old Wonderland Road, Wharncliffe Road South and Bradley Avenue.",
+  "headline": "London planning meeting Jan. 5: Wharncliffe Road item cancelled",
+  "dek": "The City has cancelled the hearing on a self-storage proposal. Old Wonderland Road and Bradley Avenue items were listed for Jan. 5.",
+  "summary": "The Jan. 5, 2027 public participation meeting on 700 Wharncliffe Road South has been cancelled and will be rescheduled, the City of London says.",
   "publishedAt": "2026-12-12",
   "author": "LondonIQ Newsroom",
   "topic": "development",
@@ -16,15 +16,15 @@
   "body": [
     {
       "kind": "p",
-      "text": "The City of London's Planning and Environment Committee will consider the applications at a public participation meeting on Tuesday, Jan. 5, 2027, at City Hall. The City says these items will not be heard before 1 p.m."
+      "text": "Update: the City of London's Dec. 10 public notices say the public participation meeting on 700 Wharncliffe Road South, scheduled for Jan. 5, 2027, has been cancelled. It will be rescheduled, with notice of the new date and time to follow. That proposal is for a zoning change to permit a four-storey self-storage establishment."
     },
     {
       "kind": "p",
-      "text": "At 418 Old Wonderland Road and 202 Berkshire Place, the proposal is for five 12-storey apartment buildings with 643 residential units. At 700 Wharncliffe Road South, a zoning change would permit a four-storey self-storage establishment. At 1944 Bradley Avenue, a zoning amendment would adjust the boundary between two residential zones."
+      "text": "The City's Dec. 3 notices also listed two other items for the Planning and Environment Committee on Tuesday, Jan. 5, at City Hall, not before 1 p.m. At 418 Old Wonderland Road and 202 Berkshire Place, the proposal is for five 12-storey apartment buildings with 643 residential units. At 1944 Bradley Avenue, a zoning amendment would adjust the boundary between two residential zones."
     },
     {
       "kind": "p",
-      "text": "Written submissions for the committee's added agenda are due by 9 a.m. on Friday, Dec. 18, by mail, delivery or email to pec@london.ca. These are proposals that have not been decided."
+      "text": "The Dec. 3 notices said written submissions for the committee's added agenda are due by 9 a.m. on Friday, Dec. 18, by mail, delivery or email to pec@london.ca. These are proposals that have not been decided."
     }
   ],
   "sources": [
@@ -34,9 +34,16 @@
       "url": "https://london.ca/newsroom/public-notice/public-notices-december-3-2026",
       "retrieved": "2026-12-12",
       "published": "2026-12-02"
+    },
+    {
+      "publisher": "City of London",
+      "title": "Public Notices - December 10, 2026",
+      "url": "https://london.ca/newsroom/public-notice/public-notices-december-10-2026",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-10"
     }
   ],
-  "newsDate": "2026-12-02",
+  "newsDate": "2026-12-10",
   "keyDates": [
     {
       "date": "2026-12-18",
@@ -51,5 +58,5 @@
       "kind": "meeting"
     }
   ],
-  "seoTitle": "London planning meeting set for Jan. 5"
+  "seoTitle": "London Jan. 5 hearing: one item cancelled"
 }

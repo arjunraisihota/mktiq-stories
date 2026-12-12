@@ -1,0 +1,48 @@
+{
+  "slug": "windsor-lakeshore-new-water-wastewater-bill-format-daily-basic-charges",
+  "review": {
+    "status": "approved",
+    "by": "MKTIQ newsroom agent (facts read on the cited page; routine publish under the owner's standing instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Lakeshore water bills have a new format and daily basic charges",
+  "dek": "The municipality says the change in how charges are shown does not change their total.",
+  "summary": "Lakeshore residents are seeing a new water and wastewater bill format as the municipality brings in a new business system.",
+  "publishedAt": "2026-12-12",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "body": [
+    {
+      "kind": "p",
+      "text": "Water and wastewater bills in Lakeshore have a new look as the municipality brings in a new enterprise resource planning system. Mailed bills were expected the week of Dec. 7."
+    },
+    {
+      "kind": "p",
+      "text": "Basic charges that were listed monthly are now calculated per day. The municipality says this does not change the total cost of the basic charges, only how they are shown."
+    },
+    {
+      "kind": "p",
+      "text": "It also says some incorrect bills were emailed and that corrected ones have since been issued, so residents should refer to the most recent e-bill. Questions go to Revenue Services at 519-728-2700."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Lakeshore",
+      "title": "Changes to Water and Wastewater Bills",
+      "url": "https://www.lakeshore.ca/news/posts/changes-to-water-and-wastewater-bills/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-05"
+    }
+  ],
+  "newsDate": "2026-12-05",
+  "seoTitle": "Lakeshore's new water bill format",
+  "seeAlso": [
+    {
+      "lead": "For billing basics, see the",
+      "label": "water bills page",
+      "href": "/water-bills/"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T14:56:54.783Z",
+ "version": "2026-12-12T19:21:31.339Z",
  "stories": [
   {
    "slug": "brant-model-homes-zoning-change",
@@ -32,6 +32,21 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "brantford-county-of-brant-2027-budget-public-input-survey-december-18",
+   "v": "67475321c9",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "brantford-county-of-brant-bawcutt-centre-paris-zoning-public-meeting",
+   "v": "191257043f",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "brantford-county-of-brant-paris-east-land-use-infrastructure-study-2051",
+   "v": "7afe259e1c",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "brantford-downtown-revitalization-weekly-update-dec-14-to-18",
    "v": "4683e4fcbb",
    "d": "2026-12-11"
@@ -50,6 +65,11 @@
    "slug": "brantford-general-hospital-choosing-wisely-canada-quality-improvement-hospital-one-of-three-ontario",
    "v": "26f03ed914",
    "d": "2026-11-04"
+  },
+  {
+   "slug": "brantford-grandbridge-energy-gridshare-223263-federal-funding",
+   "v": "e090dd1f01",
+   "d": "2026-12-04"
   },
   {
    "slug": "brantford-hilton-foods-henry-street-plant-nearly-200-million-first-north-american-operations",
