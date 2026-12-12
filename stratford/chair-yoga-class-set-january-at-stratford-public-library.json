@@ -1,0 +1,94 @@
+{
+  "slug": "chair-yoga-class-set-january-at-stratford-public-library",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "headline": "Chair yoga class set for January 8 at Stratford Public Library",
+  "homeHeadline": "Chair yoga class at Stratford Public Library on January 8",
+  "dek": "Stratford Public Library will host an introductory chair yoga class led by instructor Linda Mackay.",
+  "summary": "Stratford Public Library hosts a beginner-friendly chair yoga session on Friday, January 8, 2027.",
+  "tldr": [
+    "The class runs Friday, January 8, 2027, from 10:30 to 11:30 a.m. in the Library Auditorium.",
+    "Registration is not required but is appreciated, and the event is listed for ages 18 and up.",
+    "The session is part of the library's January Self-Care series."
+  ],
+  "whyItMatters": "Adults who want gentle seated stretching and movement can take part, and the class suits beginners.",
+  "whatsNext": "The library asks people to register through its online registration link, although registration is not required.",
+  "publishedAt": "2026-12-11",
+  "publishedTime": "21:23",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Chair yoga at Stratford Public Library, January 8, 2027",
+  "seoDescription": "Join a beginner-friendly chair yoga class at Stratford Public Library on Friday, January 8, 2027, 10:30 to 11:30 a.m. Registration appreciated.",
+  "keyDates": [
+    {
+      "date": "2027-01-08",
+      "precision": "day",
+      "label": "Chair yoga session at Stratford Public Library",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Yoga instructor Linda Mackay leads the class, which teaches gentle techniques to stretch and move while seated."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Friday, January 8, 2027, 10:30 to 11:30 a.m."
+        },
+        {
+          "label": "Where",
+          "value": "Library Auditorium, Stratford Public Library"
+        },
+        {
+          "label": "Age",
+          "value": "18 and up"
+        },
+        {
+          "label": "Registration",
+          "value": "Not required, but appreciated"
+        },
+        {
+          "label": "Email",
+          "value": "mkindrachuk@splibrary.ca"
+        },
+        {
+          "label": "Phone",
+          "value": "519-271-0220 x 128"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who is affected",
+      "id": "who"
+    },
+    {
+      "kind": "p",
+      "text": "Questions about the class can go to the library by email or phone. Visitors can find other adult programs on the library's Adult Events page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Chair Yoga",
+      "url": "https://splibrary.ca/chair-yoga",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}

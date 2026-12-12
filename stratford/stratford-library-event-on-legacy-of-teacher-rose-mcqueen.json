@@ -1,0 +1,88 @@
+{
+  "slug": "stratford-library-event-on-legacy-of-teacher-rose-mcqueen",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "headline": "Library event on the legacy of teacher Rose McQueen",
+  "homeHeadline": "Library event on the legacy of teacher Rose McQueen",
+  "dek": "Stratford Public Library will host a session on teacher Rose McQueen and her legacy on Friday, March 5, 2027.",
+  "summary": "A library session on Rose McQueen and the new Rose McQueen Legacy Fund, March 5, 2027.",
+  "tldr": [
+    "The session runs from 2 to 3 p.m. at Stratford Public Library.",
+    "Registration is appreciated but not required.",
+    "The new Rose McQueen Legacy Fund supports the Festival's Education Department."
+  ],
+  "whyItMatters": "Residents can learn about a local teacher whose influence led to the creation of the Festival and the new fund set up in her name.",
+  "publishedAt": "2026-12-11",
+  "publishedTime": "20:02",
+  "author": "StratfordIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Rose McQueen legacy session at Stratford library",
+  "seoDescription": "Stratford Public Library will host a session on teacher Rose McQueen and her legacy on Friday, March 5, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-03-05",
+      "precision": "day",
+      "label": "Rose McQueen legacy session at Stratford Public Library, 2 to 3 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Stratford Public Library session looks at Rose McQueen, a local teacher. Her love of Shakespeare and the theatre led her student, Tom Patterson, to propose creating the Festival in 1953."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Friday, March 5, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "2 to 3 p.m."
+        },
+        {
+          "label": "Location",
+          "value": "Stratford Public Library"
+        },
+        {
+          "label": "Registration",
+          "value": "Appreciated but not required"
+        },
+        {
+          "label": "Contact email",
+          "value": "mkindrachuk@splibrary.ca"
+        },
+        {
+          "label": "Contact phone",
+          "value": "519-271-0220 x 128"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The session also covers the Rose McQueen Legacy Fund, a charitable initiative set up to support the Festival's Education Department."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Legacy of Rose McQueen",
+      "url": "https://splibrary.ca/rose-mcqueen",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}
