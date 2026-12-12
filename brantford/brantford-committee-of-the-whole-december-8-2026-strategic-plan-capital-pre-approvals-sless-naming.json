@@ -8,21 +8,21 @@
   "publishedAt": "2026-12-07",
   "author": "BrantfordIQ Newsroom",
   "neighbourhoods": [],
-  "headline": "Brantford committee Dec. 8: 2027-2030 strategic plan steps, $1.05 million capital pre-approvals, Sless golf course naming",
+  "headline": "Brantford committee's Dec. 8 agenda: strategic plan, capital pre-approvals",
   "homeHeadline": "Committee Dec. 8: strategic plan, capital pre-approvals",
-  "dek": "Brantford's combined Committee of the Whole meets Dec. 8 on next steps for a 2027-2030 strategic plan, $1,046,000 in 2027 capital pre-approvals and a notice of motion to name the Walter Gretzky Municipal Golf Course Proshop for John Sless.",
-  "summary": "Brantford's committee meets Dec. 8 on strategic plan next steps, $1,046,000 in capital pre-approvals and a proposed naming for former councillor John Sless.",
+  "dek": "The Dec. 8 agenda for Brantford's combined Committee of the Whole listed next steps for a 2027-2030 strategic plan, $1,046,000 in 2027 capital pre-approvals and a notice of motion to name the Walter Gretzky Municipal Golf Course Proshop for John Sless.",
+  "summary": "Brantford's committee agenda for Dec. 8 listed strategic plan next steps, $1,046,000 in capital pre-approvals and a proposed naming for former councillor John Sless.",
   "tldr": [
     "Report 2026-478 recommends directing staff to develop a 2027-2030 Strategic Plan, funded with $20,000 from the Council Priorities Reserve.",
     "Report 2026-467 recommends transferring $1,046,000 for 2027 capital pre-approvals on Jan. 1, 2027 and authorizing award of three Public Works projects.",
     "A notice of motion from the mayor proposes naming the Walter Gretzky Municipal Golf Course Proshop for former councillor John Sless, at up to $7,000."
   ],
   "whyItMatters": "The items set up multi-year planning, early capital spending and a proposed civic naming.",
-  "whatsNext": "The committee meets Tuesday, Dec. 8, at 6 p.m.",
+  "whatsNext": "The meeting was scheduled for Tuesday, Dec. 8. This story does not report what the committee decided.",
   "topic": "town-hall",
   "townWide": true,
   "seoTitle": "Brantford Dec. 8: strategic plan, capital pre-approvals",
-  "seoDescription": "Brantford's Committee of the Whole meets Dec. 8 on 2027-2030 strategic plan steps, $1,046,000 in capital pre-approvals and a John Sless naming motion.",
+  "seoDescription": "Brantford's Dec. 8 committee agenda listed 2027-2030 strategic plan steps, $1,046,000 in capital pre-approvals and a John Sless naming motion.",
   "keyDates": [
     {
       "date": "2026-12-08",
@@ -40,7 +40,7 @@
     },
     {
       "kind": "p",
-      "text": "Brantford's combined Committee of the Whole (Operations and Planning and Administration) meets Tuesday, Dec. 8, from 6 to 7 p.m. in Council Chambers at City Hall. The recommendations below are as printed on the agenda; none has been approved."
+      "text": "Brantford's combined Committee of the Whole (Operations and Planning and Administration) was scheduled to meet Tuesday, Dec. 8, from 6 to 7 p.m. in Council Chambers at City Hall. The recommendations below are as printed on the agenda, before the meeting."
     },
     {
       "kind": "list",
@@ -73,12 +73,12 @@
     },
     {
       "kind": "section",
-      "heading": "What's next",
+      "heading": "After the meeting",
       "id": "whats-next"
     },
     {
       "kind": "p",
-      "text": "The committee meets Dec. 8. Recommendations would then go to City Council."
+      "text": "Recommendations from the committee then go to City Council."
     }
   ],
   "sources": [
@@ -88,5 +88,14 @@
       "url": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=8588b582-c363-4417-83d5-b430af0568e1&Agenda=Agenda&lang=English",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "newsDate": "2026-12-07",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated the wording because the Dec. 8 committee meeting date has passed. This story does not report its outcome.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

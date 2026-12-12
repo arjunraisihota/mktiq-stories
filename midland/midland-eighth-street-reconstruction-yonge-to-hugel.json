@@ -35,7 +35,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town said in a July 27 notice that Eighth Street was closed to local traffic only between Yonge Street and Hugel Avenue for the duration of the work, with emergency access maintained, and that it expected the work to wrap up in November."
+      "text": "The Town said in a July 27 notice that Eighth Street was fully closed, allowing local traffic only, between Yonge Street and Hugel Avenue for the duration of the work, with emergency access maintained, and that it expected the work to wrap up in November."
     },
     {
       "kind": "section",
@@ -75,5 +75,13 @@
       "url": "https://www.midland.ca/roadwork",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Clarified that Eighth Street was fully closed during construction, with local traffic only allowed.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

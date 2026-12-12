@@ -1,12 +1,12 @@
 {
-  "headline": "Blair Road and Landmark Road rebuild adds sidewalks, scheduled July to November 2026",
-  "homeHeadline": "Blair and Landmark roads: new sidewalks, curbs, paving this fall",
-  "dek": "The City is replacing pavement and curbs and adding sidewalks on Blair Road and Landmark Road, with work scheduled from July to November 2026 and a request that local businesses share delivery schedules.",
-  "summary": "Blair Road from Mainway to its south cul-de-sac and Landmark Road are getting full asphalt and curb replacement and new sidewalks in a July to November 2026 project.",
+  "headline": "Blair Road and Landmark Road rebuild delayed; completion now set for spring 2027",
+  "homeHeadline": "Blair and Landmark road work now to finish in spring 2027",
+  "dek": "The City says unexpected delays will put construction on hold over the winter of 2026/2027, with the work on Blair Road and Landmark Road to be completed in spring 2027.",
+  "summary": "Full asphalt and curb replacement and new sidewalks on Blair Road and Landmark Road are delayed; the City now says the work will finish in spring 2027.",
   "tldr": [
     "Blair Road from Mainway to the south cul-de-sac and Landmark Road from Blair Road to its east end.",
     "Work: full asphalt and curb replacement, new sidewalks, localized storm sewer repairs and streetlight upgrades.",
-    "Construction is scheduled for July to November 2026; the City asks businesses to share delivery schedules."
+    "Construction is to be on hold during the winter of 2026/2027 and completed in spring 2027; the City asks businesses to share delivery schedules."
   ],
   "whyItMatters": "The streets serve a business area, so access and deliveries are affected while crews work.",
   "publishedAt": "2026-12-07",
@@ -14,8 +14,8 @@
   "topic": "transit",
   "townWide": false,
   "neighbourhoods": [],
-  "seoTitle": "Blair and Landmark roads: new sidewalks, curbs, paving this fall",
-  "seoDescription": "The City is replacing pavement and curbs and adding sidewalks on Blair Road and Landmark Road, with work scheduled from July to November 2026 and a request that",
+  "seoTitle": "Blair and Landmark road work delayed to spring 2027",
+  "seoDescription": "Burlington says unexpected delays will pause Blair Road and Landmark Road construction over the winter, with completion in spring 2027.",
   "body": [
     {
       "kind": "section",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "p",
-      "text": "The City of Burlington is rebuilding Blair Road and Landmark Road in 2026. The work replaces the roadway pavement, replaces curb and gutter, installs new sidewalks, repairs isolated storm sewers and upgrades streetlighting."
+      "text": "The City of Burlington is rebuilding Blair Road and Landmark Road. The work replaces the roadway pavement, replaces curb and gutter, installs new sidewalks, repairs isolated storm sewers and upgrades streetlighting. The City says that, due to unexpected delays, construction will be on hold during the winter of 2026/2027 and completed in spring 2027."
     },
     {
       "kind": "facts",
@@ -40,7 +40,7 @@
         },
         {
           "label": "Schedule",
-          "value": "July to November 2026; the City said more information would follow once the contract was awarded"
+          "value": "April 2026 to May 2027; on hold over the winter of 2026/2027"
         },
         {
           "label": "Public meeting",
@@ -68,7 +68,7 @@
       "title": "Blair Road and Landmark Road Minor Reconstruction",
       "url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/blair-road-and-landmark-road-minor-reconstruction/",
       "published": "2026-07-30",
-      "retrieved": "2026-12-07"
+      "retrieved": "2026-12-12"
     }
   ],
   "slug": "burlington-blair-road-landmark-road-reconstruction-new-sidewalks-july-november-2026",
@@ -77,5 +77,13 @@
     "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "author": "BurlingtonIQ Newsroom"
+  "author": "BurlingtonIQ Newsroom",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "The City's project page now says the work is delayed: construction will pause over the winter of 2026/2027 and finish in spring 2027, not November 2026 as first reported.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

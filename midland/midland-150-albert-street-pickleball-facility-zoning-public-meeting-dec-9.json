@@ -5,17 +5,17 @@
     "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Midland council to hold Dec. 9 public meeting on pickleball facility at 150 Albert St.",
+  "headline": "Midland council set Dec. 9 public meeting on pickleball facility at 150 Albert St.",
   "homeHeadline": "Dec. 9 public meeting set on pickleball facility at 150 Albert St.",
-  "dek": "A zoning amendment would allow an indoor pickleball court facility in an existing industrial building at 150 Albert Street. The Town said Council's public meeting is at 2 p.m. on Dec. 9.",
-  "summary": "Midland Council holds a public meeting Dec. 9 on a rezoning that would allow an indoor pickleball facility at 150 Albert Street; no decision has been made.",
+  "dek": "A zoning amendment would allow an indoor pickleball court facility in an existing industrial building at 150 Albert Street. The Town scheduled Council's public meeting for 2 p.m. on Dec. 9.",
+  "summary": "Midland Council scheduled a public meeting for Dec. 9 on a rezoning that would allow an indoor pickleball facility at 150 Albert Street.",
   "tldr": [
-    "Council's public meeting on rezoning 150 Albert Street is at 2 p.m. on Wednesday, Dec. 9, at 575 Dominion Avenue.",
+    "Council's public meeting on rezoning 150 Albert Street was set for 2 p.m. on Wednesday, Dec. 9, at 575 Dominion Avenue.",
     "The application (ZBA-03-26) would allow an indoor pickleball court facility in the existing industrial building.",
-    "It is an application, not an approval; the Town said written submissions are due by Dec. 9."
+    "The notice describes an application, not an approval; written submissions were due by Dec. 9."
   ],
-  "whyItMatters": "The public meeting is the formal step where Council hears comments on the rezoning before any decision is made.",
-  "whatsNext": "Council holds the public meeting Dec. 9; the Town's notice does not give a decision date.",
+  "whyItMatters": "A public meeting is the formal step where Council hears comments on a rezoning before any decision is made.",
+  "whatsNext": "The Dec. 9 meeting date has passed. This story does not report what was said or any decision.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-09",
   "author": "MidlandIQ Newsroom",
@@ -23,7 +23,7 @@
   "neighbourhoods": [],
   "townWide": true,
   "seoTitle": "Midland Dec. 9 public meeting on 150 Albert St pickleball",
-  "seoDescription": "Midland Council holds a public meeting at 2 p.m. on Dec. 9 on a rezoning to allow an indoor pickleball facility at 150 Albert Street.",
+  "seoDescription": "Midland Council set a public meeting for Dec. 9 on a rezoning to allow an indoor pickleball facility at 150 Albert Street.",
   "keyDates": [
     {
       "date": "2026-12-09",
@@ -40,7 +40,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town of Midland said in an Oct. 23 notice that it has a complete application for a Zoning By-law Amendment (ZBA-03-26) at 150 Albert Street, which is zoned Industrial (M2). Council will hold a public meeting on Wednesday, Dec. 9, 2026, at 2 p.m. in the Council Chambers at 575 Dominion Avenue. This is an application, not an approval."
+      "text": "The Town of Midland said in an Oct. 23 notice that it has a complete application for a Zoning By-law Amendment (ZBA-03-26) at 150 Albert Street, which is zoned Industrial (M2). The notice set a public meeting of Council for Wednesday, Dec. 9, 2026, at 2 p.m. in the Council Chambers at 575 Dominion Avenue. It described an application, not an approval."
     },
     {
       "kind": "section",
@@ -71,16 +71,16 @@
     },
     {
       "kind": "p",
-      "text": "The notice says written submissions can go to the Clerk's office (clerks@midland.ca) or planning@midland.ca no later than Dec. 9, 2026. Anyone who cannot submit in writing and wants to speak at the meeting should contact the Clerk's office. Materials are on the Town's development project webpage. The notice does not name the applicant."
+      "text": "The notice said written submissions could go to the Clerk's office (clerks@midland.ca) or planning@midland.ca no later than Dec. 9, 2026. Materials are on the Town's development project webpage. The notice does not name the applicant."
     },
     {
       "kind": "section",
-      "heading": "What's next",
+      "heading": "After the meeting",
       "id": "whats-next"
     },
     {
       "kind": "p",
-      "text": "Council holds the public meeting Dec. 9. The notice does not give a date for a decision."
+      "text": "The notice does not give a date for a decision."
     }
   ],
   "sources": [
@@ -92,5 +92,13 @@
       "published": "2026-10-23"
     }
   ],
-  "newsDate": "2026-10-23"
+  "newsDate": "2026-10-23",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated the wording because the Dec. 9 public meeting date has passed. This story does not report its outcome.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

@@ -11,13 +11,13 @@
   "headline": "Niagara police update: second suspect arrested in July Thorold Stone Road homicide",
   "homeHeadline": "Second suspect arrested in Thorold Stone Road homicide",
   "dek": "Niagara Regional Police say Maaroof Bangi, 23, was arrested in Toronto. Both accused are charged with second-degree murder in the July 16 death of Mitchell Snoddon, 35.",
-  "summary": "Niagara police say a second suspect in the July 16 Thorold Stone Road homicide has been arrested in Toronto. Both accused are in custody.",
+  "summary": "Niagara police say a second suspect in the July 16 Thorold Stone Road homicide has been arrested in Toronto. Both accused have now been arrested.",
   "tldr": [
     "Maaroof Bangi, 23, was arrested in Toronto with help from Toronto Police Service, Niagara Regional Police said Dec. 4.",
     "Josta MacNeal, 30, was arrested in Montreal on Aug. 27. Both are charged with second-degree murder.",
     "Mitchell Snoddon, 35, of Niagara Falls, died in hospital after a shooting at a residence on Thorold Stone Road on July 16."
   ],
-  "whyItMatters": "Police say public appeals for the suspects' whereabouts are no longer active because both are in custody.",
+  "whyItMatters": "Both people police had named as suspects in the homicide have now been arrested.",
   "eventDate": "2026-12-04",
   "topic": "neighbourhoods",
   "townWide": false,
@@ -44,7 +44,7 @@
     },
     {
       "kind": "p",
-      "text": "Josta MacNeal, 30, was arrested in Montreal on Aug. 27 by Montreal police and is to be returned to Niagara. Both accused are charged with second-degree murder."
+      "text": "Josta MacNeal, 30, was arrested in Montreal on Aug. 27 by Montreal police and police said at the time that he would be returned to Niagara. Both accused are charged with second-degree murder."
     },
     {
       "kind": "section",
@@ -64,5 +64,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-04"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Removed a statement attributed to police that public appeals were no longer active, which the cited release does not say. Clarified that the plan to return Josta MacNeal to Niagara was stated when he was arrested in August.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

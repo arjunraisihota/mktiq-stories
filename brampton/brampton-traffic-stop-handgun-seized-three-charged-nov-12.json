@@ -41,7 +41,7 @@
     },
     {
       "kind": "p",
-      "text": "All three were arrested and held in custody pending a bail hearing. Savion Comrie, 24, of Brampton, and Elijah Jobe, 19, of Vaughan, are each charged with possession of a loaded prohibited or restricted firearm and related firearm and ammunition offences. Comrie also faces charges of possession of a firearm contrary to an order and breach of a probation order. A third person, a young person, faces the same firearm charges. Under the Youth Criminal Justice Act, the young person's identity is protected. The charges have not been proven in court."
+      "text": "All three were arrested and held in custody pending a bail hearing. Savion Comrie, 24, of Brampton, and Elijah Jobe, 19, of Vaughan, are each charged with possession of a loaded prohibited or restricted firearm and related firearm and ammunition offences. Comrie and Jobe also each face a charge of possession of a firearm contrary to an order, and Comrie is also charged with breach of a probation order. A third person, a young person, faces the same firearm charges. Under the Youth Criminal Justice Act, the young person's identity is protected. The charges have not been proven in court."
     },
     {
       "kind": "section",
@@ -61,5 +61,13 @@
       "published": "2026-12-04",
       "retrieved": "2026-12-07"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected: Elijah Jobe, not only Savion Comrie, is also charged with possession of a firearm contrary to an order. The breach of probation charge is against Comrie alone.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

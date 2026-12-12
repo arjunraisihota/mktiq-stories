@@ -1,8 +1,8 @@
 {
-  "headline": "Province's Aldershot GO tower proposal: 6 buildings, 2,713 homes, under City review",
+  "headline": "Aldershot GO tower proposal: City staff say it does not align with Council's vision",
   "homeHeadline": "Aldershot GO site: 6 towers, 2,713 homes proposed by the Province",
-  "dek": "Infrastructure Ontario's concept for provincial land at 119 Masonry Court is in City review, not approved. Burlington prefers a normal rezoning over a Minister's Zoning Order.",
-  "summary": "A provincial transit-oriented community concept for 119 Masonry Court near Aldershot GO would add six 30- to 48-storey buildings and about 2,713 homes; the City is reviewing it.",
+  "dek": "Infrastructure Ontario's concept for provincial land at 119 Masonry Court is not approved. City staff told Council on Sept. 29 they do not feel it aligns with Council's vision for the area.",
+  "summary": "A provincial concept for 119 Masonry Court near Aldershot GO would add six 30- to 48-storey buildings and about 2,713 homes; City staff say it does not align with Council's vision.",
   "tldr": [
     "Concept: six buildings of 30 to 48 storeys, about 2,713 homes and 2,086 square metres of retail and commercial space at 119 Masonry Crt.",
     "Infrastructure Ontario submitted the concept to the City on June 9, 2026; the City says that starts its review and is not an approval.",
@@ -15,8 +15,8 @@
   "topic": "development",
   "townWide": false,
   "neighbourhoods": [],
-  "seoTitle": "Aldershot GO site: 6 towers, 2,713 homes proposed by the Province",
-  "seoDescription": "Infrastructure Ontario's concept for provincial land at 119 Masonry Court is in City review, not approved. Burlington prefers a normal rezoning over a Minister'",
+  "seoTitle": "Aldershot GO towers: City staff raise alignment concern",
+  "seoDescription": "City staff say Infrastructure Ontario's Aldershot GO concept at 119 Masonry Court does not align with Council's vision. It is not approved.",
   "keyDates": [
     {
       "date": "2026-06-09",
@@ -85,7 +85,7 @@
     },
     {
       "kind": "p",
-      "text": "The City stresses that the concept is not a City approval or endorsement of the height, density, design, parking or built form, and that it had not completed its technical review when the page was last updated on June 24."
+      "text": "The City stresses that the concept is not a City approval or endorsement of the height, density, design, parking or built form. Its project page, last updated June 24, said technical review was not complete. The City's highlights of the Sept. 29 Council meeting say Council received a staff report for information: staff had reviewed Infrastructure Ontario's Step 1 submission and did not feel it aligned with Council's vision for the Aldershot GO area, and they set out 10 themes of feedback."
     },
     {
       "kind": "section",
@@ -117,6 +117,13 @@
       "url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/aldershot-go-transit-oriented-community-toc/",
       "published": "2026-06-24",
       "retrieved": "2026-12-07"
+    },
+    {
+      "publisher": "City of Burlington",
+      "title": "Burlington City Council Decision Highlights and Updates from Sept. 29, 2026",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/burlington-city-council-decision-highlights-and-updates-from-sept-29-2026/",
+      "published": "2026-10-01",
+      "retrieved": "2026-12-12"
     }
   ],
   "slug": "burlington-aldershot-go-transit-oriented-community-119-masonry-court-province-proposal-under-city-review",
@@ -125,5 +132,13 @@
     "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "author": "BurlingtonIQ Newsroom"
+  "author": "BurlingtonIQ Newsroom",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Added the City staff position reported to Council on Sept. 29: they do not feel the proposal aligns with Council's vision for the area.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }

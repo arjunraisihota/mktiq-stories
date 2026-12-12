@@ -8,22 +8,22 @@
   "publishedAt": "2026-12-07",
   "author": "NiagaraFallsIQ Newsroom",
   "neighbourhoods": [],
-  "headline": "Niagara Falls winter recreation registration opens Dec. 9, with older adults first",
-  "homeHeadline": "Winter recreation registration opens Dec. 9",
-  "dek": "The City of Niagara Falls opens winter program registration in stages from Dec. 9 to Dec. 11. An ActiveNet account is required for all programs.",
-  "summary": "Niagara Falls residents can register online from 6 p.m. Dec. 9, after older adult programs open at 3 p.m. that day.",
+  "headline": "Niagara Falls winter recreation registration opened Dec. 9, with older adults first",
+  "homeHeadline": "Winter recreation registration opened Dec. 9",
+  "dek": "The City of Niagara Falls scheduled winter program registration to open in stages from Dec. 9 to Dec. 11. An ActiveNet account is required for all programs.",
+  "summary": "The City scheduled online registration for Niagara Falls residents to open at 6 p.m. Dec. 9, after older adult programs at 3 p.m. that day.",
   "tldr": [
-    "Older adult program registration opens Dec. 9 at 3 p.m., online and in person, and requires a membership.",
-    "Online registration for Niagara Falls residents opens Dec. 9 at 6 p.m.; in-person registration for residents opens Dec. 10 at 9 a.m.",
-    "Non-residents can register starting Dec. 11 at 9 a.m., and an ActiveNet account is required for all programs."
+    "Older adult program registration was scheduled to open Dec. 9 at 3 p.m., online and in person, and requires a membership.",
+    "Online registration for residents was set for Dec. 9 at 6 p.m. and in-person registration for Dec. 10 at 9 a.m.",
+    "Non-residents could register from Dec. 11 at 9 a.m., and an ActiveNet account is required for all programs."
   ],
-  "whyItMatters": "Registration opens in stages, so residents who want winter programs need an ActiveNet account ready before Dec. 9.",
-  "whatsNext": "Registration begins Dec. 9 at 3 p.m. for older adult programs and 6 p.m. for online resident registration.",
+  "whyItMatters": "Registration opened in stages, and an ActiveNet account is needed to sign up for winter programs.",
+  "whatsNext": "All the opening dates have passed. The City's release does not say whether places remain in any program.",
   "eventDate": "2026-12-02",
   "topic": "neighbourhoods",
   "townWide": true,
-  "seoTitle": "Niagara Falls winter recreation registration opens Dec. 9",
-  "seoDescription": "Niagara Falls winter recreation registration runs Dec. 9 to Dec. 11 in stages. An ActiveNet account is required for all programs.",
+  "seoTitle": "Niagara Falls winter recreation registration opened Dec. 9",
+  "seoDescription": "Niagara Falls winter recreation registration was set to open in stages from Dec. 9 to Dec. 11. An ActiveNet account is required for all programs.",
   "keyDates": [
     {
       "date": "2026-12-09",
@@ -52,11 +52,11 @@
     },
     {
       "kind": "p",
-      "text": "The City of Niagara Falls says registration for its winter recreation programs opens Wednesday, Dec. 9, and runs in stages through Friday, Dec. 11. The city posted the announcement on Dec. 2."
+      "text": "The City of Niagara Falls said registration for its winter recreation programs would open Wednesday, Dec. 9, in stages through Friday, Dec. 11. The city posted the announcement on Dec. 2."
     },
     {
       "kind": "p",
-      "text": "Anyone registering for any program needs an ActiveNet account. The city encourages people to create their account before registration opens."
+      "text": "Anyone registering for any program needs an ActiveNet account."
     },
     {
       "kind": "section",
@@ -81,7 +81,7 @@
         },
         {
           "label": "Fri., Dec. 11, 9 a.m.",
-          "value": "Registration opens for non-residents"
+          "value": "Registration for non-residents"
         }
       ]
     },
@@ -107,5 +107,13 @@
       "retrieved": "2026-12-07",
       "published": "2026-12-02"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated the wording because the Dec. 9 to 11 registration opening dates have passed.",
+      "kind": "status"
+    }
+  ],
+  "updatedAt": "2026-12-12"
 }
