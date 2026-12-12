@@ -1,0 +1,84 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "kitchener-new-years-eve-night-of-legends-city-hall-dec-31-2026",
+  "headline": "Kitchener's free New Year's Eve party returns to City Hall Dec. 31",
+  "dek": "Night of Legends runs 8 p.m. to midnight at 200 King St. W., with live music, skating and two countdowns.",
+  "summary": "The City of Kitchener's free New Year's Eve celebration includes live performances, outdoor skating in Carl Zehr Square and a family countdown at 10 p.m.",
+  "tldr": [
+    "Thursday, Dec. 31, 8 p.m. to midnight at Kitchener City Hall.",
+    "ABBA Revisited plays at 8:30 p.m.; an early family countdown is at 10 p.m.",
+    "Free hot chocolate and outdoor skating are part of the event."
+  ],
+  "whyItMatters": "Families can ring in the new year early with the 10 p.m. countdown, and ION stops at City Hall and Victoria Park are close by.",
+  "publishedAt": "2026-12-12",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener New Year's Eve 2026 at City Hall",
+  "seoDescription": "Kitchener's free New Year's Eve celebration is Dec. 31 from 8 p.m. to midnight at City Hall, with music, skating and countdowns.",
+  "eventDate": "2026-12-31",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Night of Legends at City Hall, 8 p.m. to midnight",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What's on",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kitchener is holding its free New Year's Eve celebration, Night of Legends, at City Hall. It includes live performances, outdoor skating in Carl Zehr Square, free hot chocolate and party favours."
+    },
+    {
+      "kind": "facts",
+      "caption": "Evening schedule",
+      "rows": [
+        {
+          "label": "8:30 p.m.",
+          "value": "ABBA's greatest hits performed by ABBA Revisited"
+        },
+        {
+          "label": "10 p.m.",
+          "value": "Early family countdown with a ball drop"
+        },
+        {
+          "label": "10:30 p.m.",
+          "value": "Set of Madonna, Depeche Mode, Rihanna, New Order and Dua Lipa music"
+        },
+        {
+          "label": "11:59 p.m.",
+          "value": "Midnight countdown"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Getting there",
+      "id": "transit"
+    },
+    {
+      "kind": "p",
+      "text": "The City suggests the ION stops at Kitchener City Hall or Victoria Park, or GRT routes 7, 8, 20 and iXpress 204. Parking is available in the City Hall garage and other City lots downtown, and the City advises checking road closures before coming downtown."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "New Year's Eve",
+      "url": "https://www.kitchener.ca/arts-culture-and-events/events/new-years-eve/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

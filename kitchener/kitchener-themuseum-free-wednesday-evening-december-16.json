@@ -1,0 +1,76 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "kitchener-themuseum-free-wednesday-evening-december-16",
+  "headline": "THEMUSEUM's last free Wednesday evening this fall is Dec. 16",
+  "dek": "Admission is free that evening at the downtown Kitchener museum, which also takes letters to Santa until Dec. 20.",
+  "summary": "THEMUSEUM's run of six free Wednesday evenings ends Dec. 16, and it accepts letters to Santa through Sunday, Dec. 20.",
+  "tldr": [
+    "Free admission for everyone Wednesday, Dec. 16, from 4 to 9 p.m.",
+    "It covers the KALEIDOSCOPE and Leonardo da Vinci exhibitions, including EYEPOOL.",
+    "Letters to Santa are accepted until Sunday, Dec. 20."
+  ],
+  "whyItMatters": "Families and others can see the current exhibitions without paying admission on one more evening.",
+  "publishedAt": "2026-12-12",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "THEMUSEUM Kitchener free evening Dec. 16",
+  "seoDescription": "THEMUSEUM in downtown Kitchener offers free admission Dec. 16 from 4 to 9 p.m. and accepts letters to Santa until Dec. 20.",
+  "eventDate": "2026-12-16",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-16",
+      "precision": "day",
+      "label": "Free admission, 4 to 9 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Last day for letters to Santa",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Free evening",
+      "id": "free"
+    },
+    {
+      "kind": "p",
+      "text": "THEMUSEUM announced free admission on six Wednesday evenings from Nov. 11 through Dec. 16, from 4 to 9 p.m. Admission includes the KALEIDOSCOPE and Leonardo da Vinci – 500 Years of Genius exhibitions, including the EYEPOOL immersive digital gallery. Aperitivo Wednesdays events are ticketed separately and are not part of the offer."
+    },
+    {
+      "kind": "section",
+      "heading": "Letters to Santa",
+      "id": "santa"
+    },
+    {
+      "kind": "p",
+      "text": "The museum is also accepting letters to Santa until Sunday, Dec. 20, to send to the North Pole. Children 12 and under who bring a letter in person receive free admission or a coupon for a later visit. Letters should carry a return address; stamps are not needed. The museum had suggested dropping them off before Dec. 6 to improve the chance of a reply."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "THEMUSEUM",
+      "title": "THEMUSEUM Announces Free Admission on Wednesday Evenings",
+      "url": "https://themuseum.ca/media/themuseum-announces-free-admission-on-wednesday-evenings/",
+      "retrieved": "2026-12-12",
+      "published": "2026-11-05"
+    },
+    {
+      "publisher": "THEMUSEUM",
+      "title": "THEMUSEUM Offers Free Admission for Children Bringing Letters to Santa",
+      "url": "https://themuseum.ca/media/themuseum-offers-free-admission-for-children-bringing-letters-to-santa/",
+      "retrieved": "2026-12-12",
+      "published": "2026-11-10"
+    }
+  ]
+}

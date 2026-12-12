@@ -1,0 +1,80 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "newmarket-southlake-holiday-heroes-donations-until-december-18",
+  "headline": "Holiday Heroes takes donations until Dec. 18, Southlake Health says",
+  "dek": "Southlake staff and volunteers have been gathering toys, clothing, food and gift cards for the York Region campaign.",
+  "summary": "Southlake Health says its staff, medical staff and volunteers are supporting the 30th annual Holiday Heroes campaign, which accepts public donations until Friday, Dec. 18.",
+  "tldr": [
+    "The final day to donate is Friday, Dec. 18.",
+    "Items wanted include new, unwrapped toys, children's clothing, essential items and gift cards.",
+    "Drop-offs are accepted at York Regional Police facilities, and money can be given online."
+  ],
+  "whyItMatters": "Residents who want to help local families over the holidays have until Dec. 18 to give.",
+  "publishedAt": "2026-12-12",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Holiday Heroes donations due Dec. 18",
+  "seoDescription": "Southlake Health says the York Region Holiday Heroes campaign accepts toys, clothing, gift cards and money until Friday, Dec. 18.",
+  "newsDate": "2026-12-10",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Last day to donate to Holiday Heroes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "How to give",
+      "id": "give"
+    },
+    {
+      "kind": "p",
+      "text": "The campaign, run by York Regional Police and now in its 30th year, collects holiday gifts and essential items for individuals and families across York Region. Community members can drop off new, unwrapped toys, children's clothing, essential items, gift cards or monetary donations at any York Regional Police facility, or give online."
+    },
+    {
+      "kind": "section",
+      "heading": "Southlake's part",
+      "id": "southlake"
+    },
+    {
+      "kind": "p",
+      "text": "Southlake Health says it has taken part for more than 15 years, and that in recent weeks staff, medical staff and volunteers gathered new toys, gift cards, children's clothing and non-perishable food."
+    },
+    {
+      "kind": "facts",
+      "caption": "Campaign facts",
+      "rows": [
+        {
+          "label": "Last day to donate",
+          "value": "Friday, Dec. 18"
+        },
+        {
+          "label": "Families helped in 2025",
+          "value": "10,454"
+        },
+        {
+          "label": "Helped since launch",
+          "value": "About 110,000 individuals and families"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Southlake Health",
+      "title": "Southlake Health brings holiday cheer to families in need",
+      "url": "https://southlake.ca/news/southlake-health-brings-holiday-cheer-to-families-in-need/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-10"
+    }
+  ]
+}

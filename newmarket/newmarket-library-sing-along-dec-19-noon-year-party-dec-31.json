@@ -1,0 +1,92 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "newmarket-library-sing-along-dec-19-noon-year-party-dec-31",
+  "headline": "Newmarket library hosts a free sing-along and a Noon Year party",
+  "dek": "Both children's events are free drop-ins with no registration needed.",
+  "summary": "Newmarket Public Library has a festive sing-along on Saturday, Dec. 19, and a Noon Year magic show and dance party on Thursday, Dec. 31.",
+  "tldr": [
+    "Sing-along: Saturday, Dec. 19, 10:30 to 11:15 a.m., ages 3 and older.",
+    "Noon Year party: Thursday, Dec. 31, 11:15 a.m. to 12:30 p.m., ages 3 to 12.",
+    "Both are free and need no registration."
+  ],
+  "whyItMatters": "Parents get two no-cost, no-sign-up outings for children during the holiday season.",
+  "publishedAt": "2026-12-12",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket library holiday events for kids",
+  "seoDescription": "Free drop-in events at Newmarket Public Library: a festive sing-along Dec. 19 and a Noon Year party Dec. 31.",
+  "eventDate": "2026-12-19",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Festive sing-along, 10:30 a.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Noon Year party, 11:15 a.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Festive sing-along",
+      "id": "singalong"
+    },
+    {
+      "kind": "p",
+      "text": "Children's musician Russ leads a festive sing-along concert with instruments and musical games on the library's upper level, for ages 3 and older."
+    },
+    {
+      "kind": "section",
+      "heading": "Noon Year party",
+      "id": "noon"
+    },
+    {
+      "kind": "p",
+      "text": "On New Year's Eve, a magic show by Magic Wij is followed by a Noon Year dance party for children ages 3 to 12, so families can celebrate before midnight."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "Sing-along",
+          "value": "Saturday, Dec. 19, 10:30 to 11:15 a.m."
+        },
+        {
+          "label": "Noon Year",
+          "value": "Thursday, Dec. 31, 11:15 a.m. to 12:30 p.m."
+        },
+        {
+          "label": "Cost",
+          "value": "Free drop-in, no registration"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Newmarket Public Library",
+      "title": "Festive Sing-along with Russ Concert",
+      "url": "https://www.newmarketpl.ca/programs-and-activities/library-programs/festive-sing-along-russ-concert",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "Newmarket Public Library",
+      "title": "Happy Noon Year: Magical Dance Party with Magic Wij",
+      "url": "https://www.newmarketpl.ca/programs-and-activities/library-programs/happy-noon-year-magical-dance-party-magic-wij",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

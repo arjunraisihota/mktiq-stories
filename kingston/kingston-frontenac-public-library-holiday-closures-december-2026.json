@@ -1,0 +1,88 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "kingston-frontenac-public-library-holiday-closures-december-2026",
+  "headline": "Kingston library branches close Dec. 24–27 and Dec. 31–Jan. 1",
+  "dek": "Kingston Frontenac Public Library says all branches will be closed on those dates, and it is offering winter break programs for kids.",
+  "summary": "All Kingston Frontenac Public Library branches close over Christmas and again for New Year's, with free winter break activities for children offered around the holidays.",
+  "tldr": [
+    "All branches are closed Dec. 24 to 27.",
+    "All branches are also closed Dec. 31 and Jan. 1.",
+    "Free winter break activities include stories, crafts, STEM activities and a puppet show."
+  ],
+  "whyItMatters": "Anyone who needs to pick up holds, borrow or use library space over the holidays should plan around the two closures.",
+  "publishedAt": "2026-12-12",
+  "author": "KingstonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kingston library holiday closures 2026",
+  "seoDescription": "Kingston Frontenac Public Library branches are closed Dec. 24-27 and Dec. 31-Jan. 1, with free winter break activities for kids.",
+  "eventDate": "2026-12-24",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "All branches closed through Dec. 27",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "All branches closed through Jan. 1",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Closure dates",
+      "id": "dates"
+    },
+    {
+      "kind": "p",
+      "text": "Kingston Frontenac Public Library has posted that all of its branches will be closed for the holiday season on the dates below."
+    },
+    {
+      "kind": "facts",
+      "caption": "All branches closed",
+      "rows": [
+        {
+          "label": "Christmas",
+          "value": "Thursday, Dec. 24 to Sunday, Dec. 27"
+        },
+        {
+          "label": "New Year's",
+          "value": "Thursday, Dec. 31 and Friday, Jan. 1, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Winter break",
+      "id": "break"
+    },
+    {
+      "kind": "p",
+      "text": "The library is also promoting free winter break activities for children during the holiday season, including stories, crafts, STEM activities, a puppet show and games. Program times and locations are listed on the library's events calendar."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Kingston Frontenac Public Library",
+      "title": "Central Branch: Holiday Closures",
+      "url": "https://www.kfpl.ca/locations/all-locations/central-branch",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "Kingston Frontenac Public Library",
+      "title": "Kingston Frontenac Public Library home page: Free Winter Break Activities",
+      "url": "https://www.kfpl.ca/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

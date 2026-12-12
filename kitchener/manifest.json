@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T15:03:26.927Z",
+ "version": "2026-12-12T19:11:57.347Z",
  "stories": [
   {
    "slug": "kitchener-878-frederick-street-kw-habilitation-18-supportive-affordable-homes-open",
@@ -112,6 +112,16 @@
    "d": "2026-10-01"
   },
   {
+   "slug": "kitchener-new-years-eve-night-of-legends-city-hall-dec-31-2026",
+   "v": "8ac05021fc",
+   "d": "2026-12-12"
+  },
+  {
+   "slug": "kitchener-new-years-levee-city-hall-january-3-2027",
+   "v": "f13ddf5319",
+   "d": "2026-12-12"
+  },
+  {
    "slug": "kitchener-pedestrian-collision-ottawa-street-north-river-road-east-dec-5",
    "v": "c567f0d24f",
    "d": "2026-12-05"
@@ -140,6 +150,11 @@
    "slug": "kitchener-police-seek-two-people-serious-assault-victoria-street-north-weber-street-west-november-22",
    "v": "d1f9ba521a",
    "d": "2026-12-05"
+  },
+  {
+   "slug": "kitchener-themuseum-free-wednesday-evening-december-16",
+   "v": "b113e9fe8b",
+   "d": "2026-12-12"
   },
   {
    "slug": "kitchener-tree-of-remembrance-williamsburg-cemetery-dec-12-giving-tree-winter-outerwear",

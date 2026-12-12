@@ -1,0 +1,79 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "kitchener-new-years-levee-city-hall-january-3-2027",
+  "headline": "Kitchener's New Year's Levee is Jan. 3 at City Hall",
+  "dek": "The free family event runs 1 to 4 p.m. with the mayor and councillors, crafts, inflatables and skating.",
+  "summary": "Kitchener City Hall hosts the free New Year's Levee on Sunday, Jan. 3, 2027, from 1 to 4 p.m.",
+  "tldr": [
+    "Sunday, Jan. 3, 2027, 1 to 4 p.m. at 200 King St. W.",
+    "Activities include kids' games, inflatables, crafts, light refreshments and skating.",
+    "Admission is free."
+  ],
+  "whyItMatters": "It is a free family afternoon in the first weekend of the new year, and a chance to meet members of council.",
+  "publishedAt": "2026-12-12",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener New Year's Levee: Jan. 3, 2027",
+  "seoDescription": "Kitchener's free New Year's Levee is Sunday, Jan. 3, 2027, 1 to 4 p.m. at City Hall, with family activities and skating.",
+  "eventDate": "2027-01-03",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "New Year's Levee at City Hall, 1 to 4 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The levee",
+      "id": "levee"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kitchener invites residents to celebrate the new year with the mayor, city council members and neighbours at a free, family-friendly event at City Hall."
+    },
+    {
+      "kind": "facts",
+      "caption": "Details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Sunday, Jan. 3, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "1 to 4 p.m."
+        },
+        {
+          "label": "Location",
+          "value": "Kitchener City Hall, 200 King Street West"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City lists kids' games and activities, inflatables, crafts, light refreshments and skating among the afternoon's offerings. Bingemans is the event sponsor."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "New Year's Levee",
+      "url": "https://www.kitchener.ca/arts-culture-and-events/events/new-years-levee/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "niagara-falls-arena-holiday-closing-dates-2026",
+  "headline": "Niagara Falls arenas list holiday closing dates and skating cancellations",
+  "dek": "The City lists arena closures on Dec. 24, 25 and 26 and Jan. 1, and an early close at the Gale Centre on Dec. 31.",
+  "summary": "Holiday closing dates for Niagara Falls arenas, and the public skating sessions the City has marked as cancelled in December.",
+  "tldr": [
+    "Arena closing dates: Dec. 24, 25, 26 and Jan. 1; on Dec. 31 the Gale Centre closes at 3 p.m.",
+    "Gale Arena public skating is cancelled Dec. 27; Chippawa Willoughby's is cancelled Dec. 26.",
+    "Adult and senior skating at Gale is cancelled Dec. 24, 28 and 29."
+  ],
+  "whyItMatters": "Families planning a holiday skate can avoid a locked door or a cancelled session by checking these dates first.",
+  "publishedAt": "2026-12-12",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls arena holiday closures 2026",
+  "seoDescription": "Niagara Falls arena holiday closing dates and December public skating cancellations at the Gale Centre and Chippawa Willoughby arenas.",
+  "eventDate": "2026-12-24",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Arena holiday closing",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Gale Centre closes at 3 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Arena holiday closing",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Holiday closing dates",
+      "id": "closures"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Niagara Falls lists these holiday closing dates for its arenas this season. On New Year's Eve, the City notes that the Gale Centre closes at 3 p.m."
+    },
+    {
+      "kind": "facts",
+      "caption": "Arena holiday closings",
+      "rows": [
+        {
+          "label": "Thursday, Dec. 24",
+          "value": "Christmas Eve"
+        },
+        {
+          "label": "Friday, Dec. 25",
+          "value": "Christmas Day"
+        },
+        {
+          "label": "Saturday, Dec. 26",
+          "value": "Boxing Day"
+        },
+        {
+          "label": "Thursday, Dec. 31",
+          "value": "New Year's Eve (Gale Centre closes at 3 p.m.)"
+        },
+        {
+          "label": "Friday, Jan. 1, 2027",
+          "value": "New Year's Day"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Public skating",
+      "id": "skating"
+    },
+    {
+      "kind": "p",
+      "text": "Public skating for children, students and families runs at Gale Arena on Saturdays from 6 to 8 p.m. and Sundays from 2 to 4 p.m. At Chippawa Willoughby Arena it runs Saturdays from noon to 1:30 p.m., cash only. Skaters bring their own skates."
+    },
+    {
+      "kind": "facts",
+      "caption": "December cancellations listed by the City",
+      "rows": [
+        {
+          "label": "Gale public skating",
+          "value": "Dec. 12 and 27"
+        },
+        {
+          "label": "Chippawa Willoughby public skating",
+          "value": "Dec. 26"
+        },
+        {
+          "label": "Gale adult and senior skating",
+          "value": "Dec. 24, 28 and 29"
+        },
+        {
+          "label": "Gale tiny tots skating",
+          "value": "Dec. 24, 30 and 31"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City notes that schedules may change during special events or holidays."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Arenas and Skating",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Public Skating and Ice Schedule",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/public-skating-and-ice-schedule/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

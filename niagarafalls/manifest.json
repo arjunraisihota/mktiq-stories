@@ -1,10 +1,15 @@
 {
- "version": "2026-12-12T15:02:26.681Z",
+ "version": "2026-12-12T19:11:57.360Z",
  "stories": [
   {
    "slug": "niagara-falls-airport-aspen-air-five-days-landline-five-departures-dec-14",
    "v": "ce591554e5",
    "d": "2026-11-18"
+  },
+  {
+   "slug": "niagara-falls-arena-holiday-closing-dates-2026",
+   "v": "d21821a84e",
+   "d": "2026-12-12"
   },
   {
    "slug": "niagara-falls-chippawa-willoughby-community-centre-council-approval-59-million",
@@ -120,6 +125,11 @@
    "slug": "niagara-falls-winter-recreation-registration-opens-december-9-2026",
    "v": "cccdf6ed0e",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "niagarafalls-niagara-living-wage-21-60-2026",
+   "v": "16b6c87d11",
+   "d": "2026-12-04"
   },
   {
    "slug": "niagarafalls-ride-campaign-650-vehicles-dec-4",

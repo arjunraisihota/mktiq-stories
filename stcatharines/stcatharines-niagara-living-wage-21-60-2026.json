@@ -1,0 +1,84 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StCatharinesIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "slug": "stcatharines-niagara-living-wage-21-60-2026",
+  "headline": "Niagara's living wage is $21.60 an hour in 2026, up from $21.40",
+  "dek": "Workforce Collective, Niagara's workforce board, says the minimum wage now sits $3.65 an hour below that figure.",
+  "summary": "A Workforce Collective post compares Niagara's 2026 living wage with pay for the most advertised jobs on its job board aggregator.",
+  "tldr": [
+    "Niagara's living wage is reported at $21.60 an hour in 2026, compared with $21.40 in 2025.",
+    "The minimum wage is $3.65 an hour below that rate, the organization says.",
+    "12 of the top 25 in-demand jobs on its aggregator were below the living wage."
+  ],
+  "whyItMatters": "Job seekers and employers in St. Catharines can compare advertised pay with what the region's living wage rate says basic expenses require.",
+  "publishedAt": "2026-12-12",
+  "author": "StCatharinesIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara living wage 2026: $21.60 an hour",
+  "seoDescription": "Niagara's 2026 living wage is $21.60 an hour, up from $21.40, according to Workforce Collective, with pay figures for in-demand jobs relevant to St. Catharines.",
+  "newsDate": "2026-12-04",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The rate",
+      "id": "rate"
+    },
+    {
+      "kind": "p",
+      "text": "Workforce Collective reports that Niagara's living wage rate rose to $21.60 an hour in 2026 from $21.40 in 2025. It describes a living wage as the hourly pay a worker needs to cover basic expenses and take part in the community. With the increase, the organization says, the minimum wage lags the living wage by $3.65."
+    },
+    {
+      "kind": "section",
+      "heading": "In-demand jobs",
+      "id": "jobs"
+    },
+    {
+      "kind": "p",
+      "text": "The organization measures demand by gathering online job postings on its job board aggregator, and notes this does not capture informal recruiting, referrals or word-of-mouth hiring. Of the top 25 occupations in its table, 12 had average hourly wages below the living wage, concentrated in areas such as retail and food services. The figures are for Niagara as a whole."
+    },
+    {
+      "kind": "facts",
+      "caption": "Selected occupations: job posts and average hourly wage",
+      "rows": [
+        {
+          "label": "Retail salespersons and visual merchandisers",
+          "value": "1,195 posts, $19.18"
+        },
+        {
+          "label": "Food counter attendants and kitchen helpers",
+          "value": "962 posts, $19.15"
+        },
+        {
+          "label": "Cooks",
+          "value": "961 posts, $20.85"
+        },
+        {
+          "label": "Home support workers and caregivers",
+          "value": "479 posts, $23.29"
+        },
+        {
+          "label": "Transport truck drivers",
+          "value": "304 posts, $28.51"
+        },
+        {
+          "label": "Early childhood educators and assistants",
+          "value": "190 posts, $24.64"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Workforce Collective",
+      "title": "Keeping Up With the Cost of Living: Niagara's Living Wage and Job Demand",
+      "url": "https://workforcecollective.ca/keeping-up-with-the-cost-of-living-niagaras-living-wage-and-job-demand/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-04"
+    }
+  ]
+}
