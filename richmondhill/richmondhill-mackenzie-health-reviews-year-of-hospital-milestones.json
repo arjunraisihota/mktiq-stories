@@ -1,0 +1,97 @@
+{
+  "slug": "richmondhill-mackenzie-health-reviews-year-of-hospital-milestones",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "headline": "Mackenzie Health reviews a year of hospital milestones and fundraising",
+  "homeHeadline": "Mackenzie Health reviews a year of hospital milestones and fundraising",
+  "dek": "Mackenzie Health published its 2026 year in review on Wednesday, December 9, 2026, covering the fifth anniversary of Cortellucci Vaughan Hospital and several fundraising results.",
+  "summary": "Mackenzie Health reviews its 2026 milestones, from the hospital's fifth anniversary to fundraising totals.",
+  "tldr": [
+    "Cortellucci Vaughan Hospital marked five years of care and now houses Ontario's second-busiest emergency department.",
+    "The Foundation moved to a new office at 277 Cityview Blvd., Unit 11, to free hospital space for expanded patient services.",
+    "Clinical teams named three priorities for patient care: dialysis, robotic surgery and essential equipment."
+  ],
+  "whyItMatters": "Residents who use Mackenzie Health services can see which renovations, procedures and programs are already in place or on the way.",
+  "whatsNext": "The dialysis unit renovation at Mackenzie Richmond Hill Hospital is expected to be ready in 2027.",
+  "publishedAt": "2026-12-11",
+  "publishedTime": "20:38",
+  "newsDate": "2026-12-09",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mackenzie Health 2026 year in review",
+  "seoDescription": "Mackenzie Health published its 2026 year in review on Wednesday, December 9, 2026, covering the fifth anniversary of Cortellucci Vaughan Hospital",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Dialysis unit renovation at Mackenzie Richmond Hill Hospital expected to be ready in 2027",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What happened",
+      "id": "highlights"
+    },
+    {
+      "kind": "p",
+      "text": "Mackenzie Health, which operates two hospitals, has published its review of 2026. The year included the fifth anniversary of Cortellucci Vaughan Hospital, which is home to Ontario's second-busiest emergency department."
+    },
+    {
+      "kind": "facts",
+      "caption": "Fundraising results in 2026",
+      "rows": [
+        {
+          "label": "Strides for Mackenzie Health",
+          "value": "$460,000"
+        },
+        {
+          "label": "Ride for Mackenzie Health",
+          "value": "$385,000"
+        },
+        {
+          "label": "Spring gala",
+          "value": "more than $650,000"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Services and projects",
+      "id": "services"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Renovation of the dialysis unit at Mackenzie Richmond Hill Hospital",
+        "A new ERCP procedure for problems affecting the liver, bile ducts, gallbladder and pancreas",
+        "A Division of Vascular Surgery for people with blood vessel conditions",
+        "A Foundation office at 277 Cityview Blvd., Unit 11"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Contacts",
+      "id": "contacts"
+    },
+    {
+      "kind": "p",
+      "text": "Media questions go to publicaffairs@mackenziehealth.ca. Questions about care go to patientrelations@mackenziehealth.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Mackenzie Health",
+      "title": "2026 in review",
+      "url": "https://www.mackenziehealth.ca/about-us/news/~477-2026-in-review",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-09"
+    }
+  ]
+}

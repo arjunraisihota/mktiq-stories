@@ -1,0 +1,81 @@
+{
+  "slug": "stratford-library-workshop-on-tracking-online-presence-small",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "headline": "Library workshop on tracking online presence for small businesses",
+  "homeHeadline": "Library workshop on tracking online presence for small businesses",
+  "dek": "Stratford Public Library will hold a small business analytics workshop on Wednesday, March 10, 2027, from 6:00 to 8:00 pm in the Auditorium.",
+  "summary": "Stratford Public Library announces a March 10, 2027 workshop on measuring small business online presence.",
+  "tldr": [
+    "The workshop is aimed at small business owners who want to track how well their online presence performs.",
+    "Presenter Laurie Knechtel of eMotivate Marketing + Design will review tools and platforms for evaluating what is working.",
+    "The Perth Community Futures Development Corporation sponsors the program."
+  ],
+  "whyItMatters": "Owners can learn which tools they can add to their website toolbox to judge which online efforts are paying off.",
+  "publishedAt": "2026-12-11",
+  "publishedTime": "20:37",
+  "author": "StratfordIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Small business analytics workshop Stratford",
+  "seoDescription": "Stratford Public Library will hold a small business analytics workshop on Wednesday, March 10, 2027, from 6:00 to 8:00 pm in the Auditorium.",
+  "keyDates": [
+    {
+      "date": "2027-03-10",
+      "precision": "day",
+      "label": "Small business analytics workshop, 6:00 to 8:00 pm",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Session details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Workshop facts",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Wednesday, March 10, 2027, 6:00 to 8:00 pm"
+        },
+        {
+          "label": "Where",
+          "value": "Auditorium, Stratford Public Library"
+        },
+        {
+          "label": "Presenter",
+          "value": "Laurie Knechtel, eMotivate Marketing + Design"
+        },
+        {
+          "label": "Sponsor",
+          "value": "Perth Community Futures Development Corporation"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Registration and questions",
+      "id": "register"
+    },
+    {
+      "kind": "p",
+      "text": "Registration is appreciated but not required. Questions can be sent by email to mkindrachuk@splibrary.ca or by phone at 519-271-0220 x 128."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Small Business Analytics",
+      "url": "https://splibrary.ca/small-business-analytics",
+      "retrieved": "2026-12-11",
+      "published": "2026-12-11"
+    }
+  ]
+}
