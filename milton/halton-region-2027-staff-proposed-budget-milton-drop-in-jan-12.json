@@ -1,0 +1,86 @@
+{
+  "slug": "halton-region-2027-staff-proposed-budget-milton-drop-in-jan-12",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Halton's proposed 2027 budget open to comment until Jan. 12",
+  "dek": "A Milton drop-in session is set for Jan. 12 at the Milton Leisure Centre.",
+  "summary": "Halton Region has released its staff-proposed 2027 Budget and Business Plan and is taking feedback through an online form until Jan. 12, 2027, with a Milton drop-in session that evening from 7 to 8 p.m.",
+  "tldr": [
+    "The budget feedback form closes Jan. 12, 2027.",
+    "The Milton drop-in is Jan. 12, 7 to 8 p.m., Meeting Room 1, 110 Main Street East.",
+    "Regional Council is scheduled to consider the Chair's proposed budget Feb. 10."
+  ],
+  "whyItMatters": "The Regional budget covers services Milton residents use, including water and wastewater, paramedics and waste collection.",
+  "publishedAt": "2026-12-12",
+  "author": "MiltonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton 2027 budget: Milton session set for Jan. 12",
+  "seoDescription": "Halton Region's staff-proposed 2027 budget is open for comment until Jan. 12, with a drop-in that evening in Milton.",
+  "eventDate": "2027-01-12",
+  "dateKind": "public-meeting",
+  "keyDates": [
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Feedback form deadline and Milton drop-in",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-10",
+      "precision": "day",
+      "label": "Regional Council considers the Chair's proposed budget",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Highlights listed by the Region include:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A $13.3 million increase, to $159.5 million, for state-of-good-repair work on the water and wastewater system",
+        "$2.4 million for 10 additional positions and relief hours in Paramedic Services",
+        "$12 million to implement new curbside collection contracts and invest in waste management system improvements",
+        "A $1.6 million increase for the Region-wide basement flooding mitigation program"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "how-to-comment"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can complete the budget feedback form on halton.ca by Jan. 12, 2027, email budget@halton.ca, call 311, or attend a virtual session on Saturday, Jan. 9, from 1 to 2 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The Milton drop-in runs Tuesday, Jan. 12, from 7 to 8 p.m. at the Milton Leisure Centre, Meeting Room 1, 110 Main Street East."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Halton Region at https://www.halton.ca/news/media-releases/2026/staff-proposed-2027-budget-and-business-plan."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Staff-Proposed 2027 Budget and Business Plan",
+      "url": "https://www.halton.ca/news/media-releases/2026/staff-proposed-2027-budget-and-business-plan",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
+    }
+  ]
+}

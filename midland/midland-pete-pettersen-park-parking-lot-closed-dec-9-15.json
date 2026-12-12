@@ -1,0 +1,62 @@
+{
+  "slug": "midland-pete-pettersen-park-parking-lot-closed-dec-9-15",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-12"
+  },
+  "headline": "Pete Pettersen Park parking lot closed through Dec. 15",
+  "dek": "The Town says the lot at 159 Marina Park Avenue is being regraded.",
+  "summary": "The parking lot at Midland's Pete Pettersen Park, 159 Marina Park Avenue, is scheduled to be closed from Dec. 9 to 15 for maintenance that includes regrading and adding granular material, the Town of Midland says.",
+  "tldr": [
+    "The closure is scheduled for Dec. 9 to 15.",
+    "The work includes regrading and adding granular material."
+  ],
+  "whyItMatters": "Anyone planning to drive to the waterfront park during those days will need to park elsewhere.",
+  "publishedAt": "2026-12-12",
+  "newsDate": "2026-12-08",
+  "author": "MidlandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland: Pete Pettersen Park parking lot closed to Dec. 15",
+  "seoDescription": "Pete Pettersen Park's parking lot in Midland is scheduled to be closed Dec. 9 to 15 for regrading, the Town says.",
+  "eventDate": "2026-12-15",
+  "dateKind": "announcement",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "precision": "day",
+      "label": "Last scheduled day of the parking lot closure",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Midland says the parking lot at Pete Pettersen Park is scheduled to be closed from Dec. 9 to 15 for maintenance."
+    },
+    {
+      "kind": "p",
+      "text": "The work will include regrading the lot and adding granular material."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Town of Midland at https://www.midland.ca/news-notices/posts/parking-lot-closure-at-pete-pettersen-park-december-9-15-2026/."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Parking lot closure at Pete Pettersen Park: December 9–15, 2026",
+      "url": "https://www.midland.ca/news-notices/posts/parking-lot-closure-at-pete-pettersen-park-december-9-15-2026/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-08"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-11T04:19:36.425Z",
+ "version": "2026-12-12T15:03:06.073Z",
  "stories": [
   {
    "slug": "midland-150-albert-street-pickleball-facility-zoning-public-meeting-dec-9",
@@ -62,6 +62,11 @@
    "d": "2026-07-27"
   },
   {
+   "slug": "midland-gbgh-mental-health-substance-use-addictions-resource-page",
+   "v": "7106deb542",
+   "d": "2026-12-09"
+  },
+  {
    "slug": "midland-gbgh-obstetrical-unit-closures-physician-shortage-letter",
    "v": "164580ab23",
    "d": "2026-09-28"
@@ -85,6 +90,11 @@
    "slug": "midland-penetanguishene-microtransit-paused-mid-pen-transit-continues",
    "v": "d3c0f7c6b9",
    "d": "2026-07-23"
+  },
+  {
+   "slug": "midland-pete-pettersen-park-parking-lot-closed-dec-9-15",
+   "v": "4d7bf33c32",
+   "d": "2026-12-08"
   },
   {
    "slug": "midland-security-patrol-pilot-little-lake-park-downtown",
