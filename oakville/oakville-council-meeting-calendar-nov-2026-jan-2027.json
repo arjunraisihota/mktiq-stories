@@ -27,7 +27,7 @@
     }
   ],
   "publishedAt": "2026-10-21",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "author": "OakvilleIQ Newsroom",
   "topic": "town-hall",
   "neighbourhoods": [],
@@ -114,7 +114,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town has also set the 2027 budget dates. The Budget Committee hears public delegations on January 12 and 14, 2027 and gives its recommendations to the Mayor on January 21. The Mayor presents his proposed budget at a special Council meeting on January 28, public delegations on it are on February 4, and a special Council meeting to consider it is on February 9. January 2027 therefore now has a Council meeting. The other dates below are as the Town's calendar showed on October 30; check the calendar before you go."
+      "text": "The Town has also set the 2027 budget dates. The Budget Committee hears public delegations on January 12 and 14, 2027 and gives its recommendations to the Mayor on January 21. The Mayor presents his proposed budget at a special Council meeting on January 28, public delegations on it are on February 4, and a special Council meeting to consider it is on February 9. January 2027 therefore now has a Council meeting. As of December 12, the Town's calendar also shows a Council workshop meeting on December 16 at 6:30 p.m. and a Council meeting on Monday, January 25, 2027, at 6:30 p.m., and marks the January 21 Accessibility Advisory Committee meeting as cancelled. The other dates below are as the Town's calendar showed on October 30; check the calendar before you go."
     },
     {
       "kind": "section",
@@ -123,7 +123,7 @@
     },
     {
       "kind": "p",
-      "text": "Oakville's municipal election is on Monday, October 26. The new term of Council begins on November 15, as the Municipal Elections Act sets, and the Town's 2026 calendar marks Monday, November 16 for the new Council's inaugural meeting. The Town's public meetings calendar already shows what follows. Council is scheduled to meet at 6:30 p.m. in the Council Chamber on November 16, November 30 and December 14. Planning and Development Council, where public hearings on development applications are heard, is listed for December 7 and January 18. The calendar shows no Council meeting in January 2027."
+      "text": "Oakville's municipal election is on Monday, October 26. The new term of Council begins on November 15, as the Municipal Elections Act sets, and the Town's 2026 calendar marks Monday, November 16 for the new Council's inaugural meeting. The Town's public meetings calendar already shows what follows. Council is scheduled to meet at 6:30 p.m. in the Council Chamber on November 16, November 30 and December 14. Planning and Development Council, where public hearings on development applications are heard, is listed for December 7 and January 18. At that time the calendar showed no Council meeting in January 2027."
     },
     {
       "kind": "p",
@@ -203,7 +203,7 @@
         },
         {
           "label": "Thu, Jan 21, 2027, 4 p.m.",
-          "value": "Accessibility Advisory Committee."
+          "value": "Accessibility Advisory Committee: cancelled, per the calendar on December 12."
         }
       ]
     },
@@ -285,6 +285,11 @@
     {
       "date": "2026-12-08",
       "text": "Added the November 18 special Council meeting and the 2027 budget meeting dates the Town has since announced, per Town of Oakville releases of November 19 and November 24.",
+      "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Marked the January 21 Accessibility Advisory Committee meeting as cancelled and added the December 16 workshop and January 25 Council meeting, per the Town's calendar.",
       "kind": "status"
     }
   ],
@@ -368,11 +373,18 @@
       "title": "Mayor's Town of Oakville 2026 Calendar (PDF)",
       "url": "https://www.oakville.ca/oakville/media/Documents/Town%20Hall/Calendar-2026.pdf",
       "retrieved": "2026-10-27"
+    },
+    {
+      "publisher": "Town of Oakville",
+      "title": "Meetings calendar (eSCRIBE), upcoming meetings",
+      "url": "https://pub-oakville.escribemeetings.com/?FillWidth=1&Year=2026&Month=12",
+      "retrieved": "2026-12-12"
     }
   ],
   "relatedStories": [
     "oakville-council-2027-budget-direction",
     "oakville-council-final-meeting-2022-2026-term-november-9",
     "oakville-heritage-four-houses-designation-november-2026"
-  ]
+  ],
+  "newsDate": "2026-10-21"
 }

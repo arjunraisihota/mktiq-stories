@@ -5,7 +5,7 @@
     "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-11-17"
   },
-  "headline": "Hamilton holiday events in December 2026: tree lightings in Ancaster, Gore Park and Stoney Creek, two Santa Claus parades, markets and the paramedic toy drive",
+  "headline": "Hamilton holiday events in December 2026: tree lightings, parades, markets and a toy drive",
   "dek": "The City's holiday calendar lists December events from a tree lighting in Ancaster on December 3 to Dickens of a Christmas in Dundas on December 19 and 20, with Santa Claus parades in Stoney Creek on December 5 and Binbrook on December 12.",
   "summary": "City-listed December holiday events: tree lightings, two Santa Claus parades, markets and a toy drive.",
   "tldr": [
@@ -13,15 +13,18 @@
     "The Stoney Creek Santa Claus Parade is Saturday, December 5 from 2 to 4 p.m.; the Binbrook Santa Claus Parade is Saturday, December 12 from 2 to 4 p.m.",
     "The Village Holiday Market runs at Ferguson Station from December 3 to 6 and December 10 to 13, and the Hamilton Paramedic Toy Drive is December 5."
   ],
-  "whyItMatters": "The City's listings already give the dates, times and places for the main December events, though none read gives road closure details.",
+  "whyItMatters": "The City's listings give the dates, times and places for the main December events; its road closures list includes a Binbrook Road closure for the Dec. 12 parade.",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-12-02",
-  "updatedTime": "07:29",
+  "updatedAt": "2026-12-12",
   "updates": [
     {
       "date": "2026-12-02",
       "time": "07:29",
       "text": "The City's road closures list, modified December 1, now gives December event closures: King Street from Hughson Street to James Street on Friday, December 4, from 12 noon, with 9 p.m. given as the end, for the Gore Park tree lighting; and, for the Stoney Creek Santa Claus Parade on December 5, Gray Road from Queenston Road to King Street from 9 a.m. to 3 p.m. and King Street from Centennial Parkway to Gray Road from 1:30 to 4 p.m."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The City's road closures list, modified December 11, shows Binbrook Road closed from Fletcher Road to Highway 56 on Saturday, December 12, from 11 a.m. to 4 p.m. for the Binbrook Santa Claus Parade."
     }
   ],
   "author": "HamiltonIQ Newsroom",
@@ -31,7 +34,7 @@
   ],
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Hamilton holiday events, December 2026: what's on",
+  "seoTitle": "Hamilton holiday events, December 2026",
   "seoDescription": "Hamilton holiday events in December 2026: tree lightings Dec. 3 and 4, Stoney Creek Santa Claus Parade Dec. 5, Binbrook parade Dec. 12, markets and more.",
   "keyDates": [
     {
@@ -121,7 +124,7 @@
     },
     {
       "kind": "p",
-      "text": "Neither parade listing gives road closure times, and no other December listing read for this story gives closure details."
+      "text": "Neither parade listing gives road closure times. The City's road closures list, modified December 11, shows Binbrook Road closed from Fletcher Road to Highway 56 on December 12 from 11 a.m. to 4 p.m. for the Binbrook parade."
     },
     {
       "kind": "section",
@@ -142,7 +145,7 @@
     },
     {
       "kind": "p",
-      "text": "In Dundas, Dickens of a Christmas is listed for the weekends of December 5 and 6, 12 and 13, and 19 and 20, after a first weekend on November 28 and 29. The listing gives 11 a.m. to 3 p.m. on Saturdays and noon to 4 p.m. on Sundays, with free horse and carriage rides, free hot apple cider, street entertainment, and breakfasts, photos and visits with Santa. The same listing advertises two hours of free parking in City lots, Monday to Friday, from November 24 to December 24, and free parking on evenings and weekends. The City's own pre-holiday parking page still showed December 2025 dates on November 17."
+      "text": "In Dundas, Dickens of a Christmas is listed for the weekends of December 5 and 6, 12 and 13, and 19 and 20, after a first weekend on November 28 and 29. The listing gives 11 a.m. to 3 p.m. on Saturdays and noon to 4 p.m. on Sundays, with free horse and carriage rides, free hot apple cider, street entertainment, and breakfasts, photos and visits with Santa. The same listing advertises two hours of free parking in City lots, Monday to Friday, from November 24 to December 24, and free parking on evenings and weekends. The City's own pre-holiday parking page still showed December 2025 dates on November 17; on December 12 it showed November 24 to December 24, 2026."
     },
     {
       "kind": "section",
@@ -167,8 +170,8 @@
       "publisher": "City of Hamilton",
       "title": "Lane Restrictions and Road Closures",
       "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/driving-traffic/lane-restrictions-and-road-closures",
-      "published": "2026-12-01",
-      "retrieved": "2026-12-02"
+      "published": "2026-12-11",
+      "retrieved": "2026-12-12"
     },
     {
       "publisher": "City of Hamilton",
@@ -272,5 +275,13 @@
       "label": "Hamilton Santa Claus parades",
       "href": "/santa-claus-parade/"
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Added the Dec. 12 Binbrook Road closure for the Binbrook Santa Claus Parade, per the City of Hamilton's road closures list.",
+      "kind": "status"
+    }
+  ],
+  "newsDate": "2026-11-17"
 }

@@ -22,7 +22,7 @@
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Richmond Hill overnight street parking ban runs Dec. 1 to March 3",
+  "seoTitle": "Richmond Hill overnight parking ban: Dec. 1 to March 31",
   "seoDescription": "The City says plowing begins once 5 cm of snow has accumulated, and parking is banned on streets during declared Winter Events even with a permit.",
   "keyDates": [
     {
@@ -77,6 +77,14 @@
       "url": "https://www.richmondhill.ca/news/posts/winter-is-coming-and-richmond-hill-is-ready/",
       "retrieved": "2026-12-07",
       "published": "2026-11-23"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the search-result title, which had been cut off so that it read March 3. The overnight parking ban runs to March 31.",
+      "kind": "status"
     }
   ]
 }

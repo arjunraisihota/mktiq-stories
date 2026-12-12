@@ -6,12 +6,12 @@
     "at": "2026-12-07"
   },
   "headline": "Grimsby closes Park Road South for ditch repairs from Dec. 7 to Dec. 18",
-  "dek": "The closure runs between Ridge Road East and Bell Avenue; the Town says detours are in place.",
+  "dek": "The closure runs between Ridge Road East and Bell Avenue. A Dec. 11 Town update limits access to local residents on weekdays from 7 a.m. to 5 p.m.",
   "summary": "Park Road South between Ridge Road East and Bell Avenue is closed for ditch repairs from Monday, Dec. 7 to Friday, Dec. 18, according to the Town of Grimsby.",
   "tldr": [
     "Closed between Ridge Road East and Bell Avenue from Monday, Dec. 7 to Friday, Dec. 18.",
-    "One-way northbound access is maintained for local traffic; the Town encourages Mountain Road as an alternate route.",
-    "Overnight work isn't expected, but the road may stay closed overnight if needed."
+    "A Dec. 11 update limits access to local residents Monday to Friday, 7 a.m. to 5 p.m., with one-way northbound travel outside those hours where possible; Mountain Road is the suggested alternate.",
+    "Overnight full closures may be required, with access for local residents only."
   ],
   "whyItMatters": "Drivers who use Park Road South need an alternate route for about two weeks.",
   "publishedAt": "2026-12-07",
@@ -47,7 +47,7 @@
     },
     {
       "kind": "p",
-      "text": "Detours are in place. The Town says one-way northbound access is maintained for local traffic and encourages motorists to use Mountain Road as an alternate route. Overnight work is not expected, but the road may remain closed overnight if needed. The notice does not give a specific reopening time."
+      "text": "Detours are in place. In a Dec. 11 update, the Town says access between Bell Avenue and Ridge Road East is restricted to local residents Monday to Friday, 7 a.m. to 5 p.m., with one-way northbound travel outside those hours where possible. Full closures may be required overnight, with access for local residents only. Mountain Road is the suggested alternate route. The notice does not give a specific reopening time."
     },
     {
       "kind": "facts",
@@ -79,7 +79,22 @@
       "url": "https://www.grimsby.ca/news/post/road-closure-park-road-south-for-ditch-repairs/",
       "retrieved": "2026-12-07",
       "published": "2026-12-03"
+    },
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Construction and Road Closure Update - Park Road South",
+      "url": "https://www.grimsby.ca/news/post/construction-and-road-closure-update-park-road-south/",
+      "retrieved": "2026-12-12",
+      "published": "2026-12-11"
     }
   ],
-  "eventDate": "2026-12-03"
+  "eventDate": "2026-12-03",
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Added the access restrictions in the Town of Grimsby's Dec. 11 update.",
+      "kind": "status"
+    }
+  ]
 }

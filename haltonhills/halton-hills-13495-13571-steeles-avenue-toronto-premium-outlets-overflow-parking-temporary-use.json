@@ -5,11 +5,11 @@
     "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-11-17"
   },
-  "headline": "Toronto Premium Outlets overflow parking proposed at 13496 and 14571 Steeles Avenue",
-  "dek": "A temporary use by-law would allow a parking lot at 13496 and 14571 Steeles Avenue to serve as overflow parking during construction at Toronto Premium Outlets for up to three years. Halton Hills Council hears from the public on December 14 at 6 p.m.",
+  "headline": "Toronto Premium Outlets overflow parking proposed on Steeles Avenue",
+  "dek": "A temporary use by-law would allow a parking lot on Steeles Avenue to serve as overflow parking during construction at Toronto Premium Outlets for up to three years. Halton Hills Council hears from the public on December 14 at 6 p.m.",
   "summary": "A temporary overflow parking lot for Toronto Premium Outlets is proposed on Steeles Avenue.",
   "tldr": [
-    "An application asks the Town for a temporary use by-law so a parking lot at 13496 and 14571 Steeles Avenue can be used as overflow parking during construction at Toronto Premium Outlets.",
+    "An application asks the Town for a temporary use by-law so a parking lot on Steeles Avenue can be used as overflow parking during construction at Toronto Premium Outlets.",
     "The permission would last up to three years, according to the Town's November 13, 2026 notice.",
     "Council holds the statutory public meeting on Monday, December 14, 2026, at 6 p.m., in person at Town Hall and by Zoom."
   ],
@@ -25,12 +25,12 @@
   "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "Premium Outlets overflow parking plan: Dec. 14 meeting",
-  "seoDescription": "A temporary use by-law would allow overflow parking at 13496 and 14571 Steeles Ave during construction at Toronto Premium Outlets. Public meeting Dec. 14.",
+  "seoDescription": "A temporary use by-law would allow overflow parking on Steeles Avenue during construction at Toronto Premium Outlets. Public meeting Dec. 14.",
   "keyDates": [
     {
       "date": "2026-12-14",
       "precision": "day",
-      "label": "Public meeting: 13496 and 14571 Steeles Avenue temporary parking lot",
+      "label": "Public meeting: Steeles Avenue temporary parking lot",
       "detail": "Statutory public meeting before Council, 6 p.m., Town Hall, 1 Halton Hills Drive, Georgetown, and by Zoom.",
       "kind": "meeting",
       "time": "18:00"
@@ -44,7 +44,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town of Halton Hills has received an application for a temporary use by-law, a form of zoning amendment, covering 13496 and 14571 Steeles Avenue in the Premier Gateway Employment Area. According to the Town's notice, dated November 13, 2026, the purpose is to permit a parking lot to be used as overflow parking during construction activities at Toronto Premium Outlets, for a period of up to three years."
+      "text": "The Town of Halton Hills has received an application for a temporary use by-law, a form of zoning amendment, covering land on Steeles Avenue in the Premier Gateway Employment Area. The Town's Nov. 13 notice gives the addresses as 13495 and 13571 Steeles Avenue; its Dec. 14 Council agenda prints 13496 and 14571. According to the Town's notice, dated November 13, 2026, the purpose is to permit a parking lot to be used as overflow parking during construction activities at Toronto Premium Outlets, for a period of up to three years."
     },
     {
       "kind": "p",
@@ -52,7 +52,7 @@
     },
     {
       "kind": "facts",
-      "caption": "13496 and 14571 Steeles Avenue, per the Town's Dec. 14 Council agenda",
+      "caption": "Toronto Premium Outlets overflow parking application",
       "rows": [
         {
           "label": "Application",
@@ -60,7 +60,7 @@
         },
         {
           "label": "Where",
-          "value": "13496 and 14571 Steeles Avenue, Premier Gateway Employment Area"
+          "value": "Steeles Avenue, Premier Gateway Employment Area: 13495 and 13571 in the Town's notice; 13496 and 14571 in the Council agenda"
         },
         {
           "label": "Proposed use",
@@ -100,7 +100,7 @@
     },
     {
       "kind": "p",
-      "text": "The notice does not name the applicant, give a file number, say how many vehicles the lot would hold, or describe the construction at Toronto Premium Outlets that the overflow parking is meant to support. It also does not say how shoppers would get between the lot and the outlet centre. Those details would normally be set out in the staff report for the December 14 meeting, which had not been posted when the notice was read on November 17."
+      "text": "The notice does not name the applicant, give a file number, say how many vehicles the lot would hold, or describe the construction at Toronto Premium Outlets that the overflow parking is meant to support. It also does not say how shoppers would get between the lot and the outlet centre. The Town's December 14 agenda now lists staff report PD-2026-087 on the application, with a location map, concept plan and draft by-law; those attachments were not read for this story."
     },
     {
       "kind": "note",
@@ -112,7 +112,7 @@
     "halton-hills-growth-areas-premier-gateway-and-georgetown-expansion-lands-explained",
     "halton-hills-brownridge-premier-gateway-phase-3-west-secondary-plan"
   ],
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-12",
   "sources": [
     {
       "publisher": "Town of Halton Hills",
@@ -132,6 +132,11 @@
     {
       "date": "2026-12-07",
       "text": "An earlier version gave the addresses as 13495 and 13571 Steeles Avenue, as printed in the Town's Nov. 13 public meeting notice. The Town's Dec. 14 Council agenda lists 13496 and 14571 Steeles Avenue; the story now uses the agenda's addresses."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The Town's notice and its Council agenda print different addresses; both are now shown and the numbers were taken out of the headline. Noted that the staff report is now on the agenda.",
+      "kind": "status"
     }
   ]
 }

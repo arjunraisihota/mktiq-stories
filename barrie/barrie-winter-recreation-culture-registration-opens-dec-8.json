@@ -13,7 +13,7 @@
     "Browse programs and save them to a Wish List at play.barrie.ca before registration opens.",
     "The City's release also lists holiday camps, drop-in skating, gift cards and the recACCESS fee assistance program."
   ],
-  "whyItMatters": "Registration opens tomorrow, so residents who want winter programs should be ready on Dec. 8.",
+  "whyItMatters": "Resident registration opened Tuesday, Dec. 8; non-residents can register from Tuesday, Dec. 15.",
   "publishedAt": "2026-12-07",
   "eventDate": "2026-12-04",
   "author": "BarrieIQ Newsroom",
@@ -96,6 +96,14 @@
       "url": "https://www.barrie.ca/government/news-notices/media-releases/stay-active-season-winter-recreation-and-holiday-programs-2026",
       "retrieved": "2026-12-07",
       "published": "2026-12-04"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Replaced an out-of-date \"opens tomorrow\" line. Resident registration opened Dec. 8.",
+      "kind": "status"
     }
   ]
 }

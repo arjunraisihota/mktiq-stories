@@ -21,7 +21,7 @@
   "whyItMatters": "Drivers, cyclists and pedestrians passing through Newcastle's main road should expect delays.",
   "whatsNext": "Lane restrictions are scheduled through Dec. 17.",
   "topic": "transit",
-  "seoTitle": "Lane restrictions on King Avenue West in Newcastle through Dec. 1",
+  "seoTitle": "King Avenue West lane restrictions, Newcastle, to Dec. 17",
   "seoDescription": "Durham Region says work near North Street and Baldwin Street to repair a concrete culvert will cause short delays and sidewalk interruptions until Dec. 17.",
   "eventDate": "2026-12-02",
   "keyDates": [
@@ -77,6 +77,14 @@
       "url": "https://www.durham.ca/news/posts/upcoming-lane-restrictions-on-king-avenue-west-in-newcastle/",
       "retrieved": "2026-12-07",
       "published": "2026-12-02"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the search-result title, which had been cut off so that it read Dec. 1. The restrictions are scheduled through Dec. 17.",
+      "kind": "status"
     }
   ]
 }

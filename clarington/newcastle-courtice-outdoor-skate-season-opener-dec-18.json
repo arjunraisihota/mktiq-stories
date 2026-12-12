@@ -11,7 +11,7 @@
   "townWide": false,
   "headline": "Outdoor skate season opener set for Dec. 18 at Courtice and Newcastle rinks",
   "homeHeadline": "Skate season opener Dec. 18 in Courtice and Newcastle",
-  "dek": "Clarington's refrigerated outdoor rinks at the Courtice Community Complex and Diane Hamre Recreation Complex host a free evening on Dec. 18 from 6 to 8 p.m. Wristbands are required and limited.",
+  "dek": "Clarington's refrigerated outdoor rinks at the Courtice Community Complex and Diane Hamre Recreation Complex host a season opener on Dec. 18 from 6 to 8 p.m. Wristbands are required and limited.",
   "summary": "Clarington will mark the start of outdoor skating on Dec. 18 from 6 to 8 p.m. at its Courtice and Newcastle rinks.",
   "tldr": [
     "The event is Friday, Dec. 18 from 6 to 8 p.m. at the Courtice Community Complex and Diane Hamre Recreation Complex.",
@@ -21,8 +21,8 @@
   "whyItMatters": "Space on the ice is limited, and the rinks may open before the event if the weather allows.",
   "whatsNext": "The Municipality says to check its event page before heading out on Dec. 18, because the outdoor festivities are cancelled if conditions are unsafe.",
   "topic": "neighbourhoods",
-  "seoTitle": "Outdoor skate season opener set for Dec. 18 at Courtice and Newca",
-  "seoDescription": "Clarington's refrigerated outdoor rinks at the Courtice Community Complex and Diane Hamre Recreation Complex host a free evening on Dec. 18 from 6 to 8 p.m. Wri",
+  "seoTitle": "Skate season opener Dec. 18 in Courtice and Newcastle",
+  "seoDescription": "Clarington's refrigerated outdoor rinks at the Courtice Community Complex and Diane Hamre Recreation Complex host a season opener on Dec. 18 from 6 to 8 p.m. Wri",
   "eventDate": "2026-12-18",
   "keyDates": [
     {
@@ -87,5 +87,13 @@
       "published": "2026-12-02"
     }
   ],
-  "newsDate": "2026-12-02"
+  "newsDate": "2026-12-02",
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Removed the description of the event as free. The Municipality of Clarington's announcement does not say whether there is a charge.",
+      "kind": "status"
+    }
+  ]
 }

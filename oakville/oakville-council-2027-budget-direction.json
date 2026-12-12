@@ -9,12 +9,12 @@
   "dek": "Council received the staff forecast in June and asked for options to bring it closer to inflation, currently estimated at 2.1 per cent. The budget lands with a Council elected in October.",
   "summary": "Staff forecast 4.97 per cent in June; the November staff draft proposes 4.26 per cent overall.",
   "tldr": [
-    "Staff's opening forecast for the 2027 budget is a 4.97 per cent overall tax-bill increase.",
+    "Staff's June forecast for 2027 was a 4.97 per cent overall tax-bill increase; the November 24 staff draft proposes 4.26 per cent.",
     "Council received the forecast June 22, 2026 and asked for options closer to inflation, estimated at 2.1 per cent.",
     "The budget will be decided in early 2027 by a Council elected in October."
   ],
   "whyItMatters": "The gap between 4.97 and 2.1 per cent is the starting point for how much more residents pay in 2027.",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "publishedAt": "2026-09-05",
   "author": "OakvilleIQ Newsroom",
   "topic": "town-hall",
@@ -98,11 +98,11 @@
     },
     {
       "kind": "p",
-      "text": "The gap between 4.97 and 2.1 is the whole story. Staff have set out what it costs to hold service levels steady while the town grows; the Mayoral Direction asks them to find a way to charge less than that. Whatever closes the gap is a real decision about service levels, capital deferral or reserve draws, and it has not been made yet."
+      "text": "The June forecast was well above inflation. Staff have set out what it costs to hold service levels steady while the town grows; the Mayoral Direction asks them to find a way to charge less than that. The staff draft released in November proposes 4.26 per cent, and no budget has been adopted."
     },
     {
       "kind": "p",
-      "text": "The timing is unusual and deliberate. 2027 is the first budget after the 26 October 2026 municipal election, and the Town has designed the budget timeline to align with the Council transition so a newly elected Council can weigh in before the budget is finalised. In practice that means the people who will vote on this budget are not all in office yet."
+      "text": "The timing is unusual and deliberate. 2027 is the first budget after the 26 October 2026 municipal election, and the Town has designed the budget timeline to align with the Council transition so a newly elected Council can weigh in before the budget is finalised. The election was held on October 26, and the new Council term began November 15."
     },
     {
       "kind": "p",
@@ -130,17 +130,17 @@
         {
           "label": "Budget development",
           "detail": "Staff develop operating and capital budgets and review service levels and program performance.",
-          "state": "now"
+          "state": "done"
         },
         {
           "label": "Municipal election",
           "detail": "26 October 2026, with advance voting 7 to 10 and 13 to 18 October.",
-          "state": "next"
+          "state": "done"
         },
         {
           "label": "Public input",
           "detail": "Opportunities for residents to comment before Council considers the budget.",
-          "state": "next"
+          "state": "now"
         },
         {
           "label": "Council consideration",
@@ -221,6 +221,12 @@
       "date": "2026-12-08",
       "text": "Added the staff draft 2027 budget, presented November 24, which proposes a 4.26 per cent overall property tax increase, and the remaining budget dates, per the Town of Oakville's November 24 release.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Updated statements written before the October 26 election and the November 24 staff draft, including the budget timeline.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-09-05"
 }

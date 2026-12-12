@@ -9,10 +9,10 @@
   "author": "KingstonIQ Newsroom",
   "neighbourhoods": [],
   "townWide": true,
-  "headline": "Limestone Grade 8 information nights start Dec. 9 at Kingston Secondary School",
+  "headline": "Limestone Grade 8 information nights continue Jan. 6 at Kingston-area high schools",
   "homeHeadline": "Grade 8 information nights: Kingston dates and times",
-  "dek": "Kingston Secondary School hosts the first session on Wednesday, Dec. 9 at 6 p.m. Sessions at four other Kingston high schools run Jan. 6 to Jan. 14, covering programs and registration.",
-  "summary": "Limestone District School Board is holding Grade 8 information nights at secondary schools, starting Dec. 9 at Kingston Secondary School, to explain programs and registration.",
+  "dek": "After a first session at Kingston Secondary School on Dec. 9, sessions at four other Kingston high schools run Jan. 6 to Jan. 14, covering programs and registration.",
+  "summary": "Limestone District School Board Grade 8 information nights, which explain programs and registration, continue at Kingston-area secondary schools from Jan. 6.",
   "tldr": [
     "Kingston Secondary School: Dec. 9, 2026, 6 p.m.",
     "La Salle Jan. 6; LCVI Jan. 12; Bayridge Jan. 13; Frontenac Jan. 14, all 6 p.m.",
@@ -22,7 +22,7 @@
   "whatsNext": "The board says families can find a student's home secondary school using Tri-Board Student Transportation's My Bus Planner tool.",
   "topic": "schools",
   "seoTitle": "Limestone Grade 8 information nights: Kingston dates",
-  "seoDescription": "Limestone DSB Grade 8 information nights begin Dec. 9 at Kingston Secondary School. Dates and programs for Kingston-area secondary schools.",
+  "seoDescription": "Limestone DSB Grade 8 information nights for Kingston-area secondary schools continue Jan. 6 to 14. Dates and programs.",
   "eventDate": "2026-12-09",
   "keyDates": [
     {
@@ -120,5 +120,13 @@
       "retrieved": "2026-12-07"
     }
   ],
-  "newsDate": "2026-12-03"
+  "newsDate": "2026-12-03",
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Updated the headline and summary after the Dec. 9 session date passed.",
+      "kind": "status"
+    }
+  ]
 }

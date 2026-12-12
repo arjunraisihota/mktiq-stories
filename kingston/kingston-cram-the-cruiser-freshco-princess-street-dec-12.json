@@ -20,7 +20,7 @@
   "whyItMatters": "Residents can donate while shopping; police say last year's event collected more than 200 bags of groceries.",
   "whatsNext": "The drive runs Saturday, Dec. 12, from 10 a.m. to 4 p.m.",
   "topic": "neighbourhoods",
-  "seoTitle": "Cram the Cruiser food drive at FreshCo on Princess Street, Dec. 1",
+  "seoTitle": "Cram the Cruiser food drive Dec. 12, FreshCo, Kingston",
   "seoDescription": "Kingston Police Community Volunteers invite residents to donate non-perishable food or cash for the local food bank on Saturday, Dec. 12.",
   "eventDate": "2026-12-03",
   "keyDates": [
@@ -76,6 +76,14 @@
       "url": "https://www.kingstonpolice.ca/news/posts/cram-the-cruiser-returns-december-12/",
       "retrieved": "2026-12-07",
       "published": "2026-12-03"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Corrected the search-result title, which had been cut off so that it read Dec. 1. The food drive is on Saturday, Dec. 12.",
+      "kind": "status"
     }
   ]
 }

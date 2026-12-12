@@ -1,5 +1,5 @@
 {
-  "headline": "Mississauga reviews its Urban Design Program to ease housing approvals",
+  "headline": "Mississauga reviews its Urban Design Program to make more housing easier to build",
   "homeHeadline": "Mississauga reviewing Urban Design Program for housing",
   "dek": "The City is rewriting the guidelines that shape how buildings, streets and public spaces are designed. Draft directions are due this fall and winter, with final recommendations in spring 2027.",
   "summary": "Mississauga is reviewing its Urban Design Program, aiming to deliver quality design while making it easier to build housing; draft directions are due fall 2026 to winter 2027.",
@@ -75,7 +75,7 @@
     },
     {
       "kind": "p",
-      "text": "The City says it will use online information, meetings and a public open house to gather feedback, and residents can sign up for project updates on the City page."
+      "text": "The City invited residents to a public open house on the review on Thursday, Nov. 19, at Mississauga Civic Centre. Its project page says it will use online information, meetings and a public open house to gather feedback, and residents can sign up there for project updates."
     }
   ],
   "sources": [
@@ -85,6 +85,13 @@
       "url": "https://www.mississauga.ca/projects-and-strategies/city-projects/urban-design-program-review/",
       "retrieved": "2026-12-07",
       "published": "2026-06-22"
+    },
+    {
+      "publisher": "City of Mississauga",
+      "title": "Upcoming public engagements and community opportunities",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/upcoming-public-engagements-and-community-opportunities/",
+      "retrieved": "2026-12-12",
+      "published": "2026-11-17"
     }
   ],
   "slug": "mississauga-urban-design-program-review-draft-directions-fall-2026-winter-2027-housing-supply",
@@ -96,5 +103,13 @@
   "publishedAt": "2026-12-07",
   "author": "MississaugaIQ Newsroom",
   "neighbourhoods": [],
-  "townWide": false
+  "townWide": false,
+  "updatedAt": "2026-12-12",
+  "corrections": [
+    {
+      "date": "2026-12-12",
+      "text": "Added that the public open house was set for Nov. 19, and reworded the headline, which had referred to housing approvals; the City refers to making more housing easier to build.",
+      "kind": "status"
+    }
+  ]
 }

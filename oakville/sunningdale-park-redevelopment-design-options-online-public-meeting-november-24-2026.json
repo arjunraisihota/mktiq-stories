@@ -5,15 +5,15 @@
     "at": "2026-12-08"
   },
   "slug": "sunningdale-park-redevelopment-design-options-online-public-meeting-november-24-2026",
-  "headline": "Sunningdale Park redesign: Oakville shows design options at an online public meeting on November 24",
-  "dek": "Several aging features at Sunningdale Park, 1470 Pembroke Drive, are due for replacement over the next one to two years. The Town and its landscape consultant present conceptual design options online on Tuesday, November 24, from 6:30 to 8:30 p.m.",
-  "summary": "Sunningdale Park's redesign options go to an online public meeting on Tuesday, November 24.",
+  "headline": "Sunningdale Park redesign: Oakville residents can vote on three concepts until December 18",
+  "dek": "Several aging features at Sunningdale Park, 1470 Pembroke Drive, are due for replacement over the next one to two years. The Town presented three concepts online on November 24 and is taking votes by email until December 18.",
+  "summary": "Residents can vote by email on three Sunningdale Park redesign concepts until Friday, December 18.",
   "tldr": [
-    "The Town of Oakville holds an online public meeting on conceptual design options for Sunningdale Park on Tuesday, November 24, 2026, 6:30 to 8:30 p.m.",
-    "To join, residents register by email with the Town; the address and subject line are on the project page.",
+    "Vote by email by Friday, December 18, 2026, for one of three concepts, using \"Sunningdale Park Vote\" as the subject line; the address is on the Town's project page.",
+    "The Town presented the concepts at an online public meeting on November 24 and expects construction to start in spring or summer 2027.",
     "A spring survey drew 141 responses; the playground, open lawn and unrefrigerated ice rink were the top three reasons people visit."
   ],
-  "whyItMatters": "Residents near Sunningdale Park can still shape which features the redesigned park keeps or adds before the Town settles on a design.",
+  "whyItMatters": "Residents can still say which concept and features they prefer; the Town says the majority vote will decide the conceptual plan.",
   "publishedAt": "2026-11-23",
   "author": "OakvilleIQ Newsroom",
   "topic": "neighbourhoods",
@@ -31,7 +31,7 @@
       }
     ]
   },
-  "seoTitle": "Sunningdale Park redesign: online meeting Nov 24",
+  "seoTitle": "Sunningdale Park redesign: vote by Dec. 18",
   "seoDescription": "Oakville showed three Sunningdale Park design options on Nov. 24, 2026. Residents can vote by Dec. 18; construction is expected to start in 2027.",
   "keyDates": [
     {
@@ -70,11 +70,11 @@
     },
     {
       "kind": "p",
-      "text": "The Town of Oakville is asking residents for feedback on conceptual design options for Sunningdale Park at an online public meeting on Tuesday, November 24, 2026, from 6:30 to 8:30 p.m. The Town's landscape consultant, Baker Turner Inc., and Town staff will be available to answer questions, according to the project page."
+      "text": "The Town of Oakville scheduled an online public meeting on conceptual design options for Sunningdale Park for Tuesday, November 24, 2026, from 6:30 to 8:30 p.m., with staff and its landscape consultant, Baker Turner Inc."
     },
     {
       "kind": "p",
-      "text": "The meeting is online only. To take part, residents email the Town contact listed on the project page with \"Sunningdale Park Public Meeting\" in the subject line, and then receive an invitation with a link and instructions for joining. The meeting is also listed on the Town's Public Engagement Hub."
+      "text": "The meeting was online only. The Town's project page now carries the conceptual plans shown there."
     },
     {
       "kind": "section",
@@ -83,7 +83,7 @@
     },
     {
       "kind": "p",
-      "text": "The Town says that, as part of its park infrastructure renewal program, several aging amenities at Sunningdale Park have been identified for replacement over the next one to two years. The project page does not list which amenities will be replaced, and it gives no construction dates or budget."
+      "text": "The Town says that, as part of its park infrastructure renewal program, several aging amenities at Sunningdale Park have been identified for replacement over the next one to two years. The project page lists the existing features as a playground, an informal mini soccer field, an informal ball diamond and a winter ice rink."
     },
     {
       "kind": "facts",
@@ -135,11 +135,11 @@
     },
     {
       "kind": "p",
-      "text": "The project page does not give a timeline after the November 24 meeting, and it does not say when a final design will be chosen. It says the questionnaire responses will help decide which park features are kept, improved or added."
+      "text": "The Town says it will finalize the conceptual plan from the majority vote and post it in early 2027, with construction starting in spring or summer 2027."
     },
     {
       "kind": "note",
-      "text": "Meeting details, park facts, survey results and the consultant's name are from the Town of Oakville's Sunningdale Park Redevelopment page and its Public Engagement Hub, both read November 23, 2026."
+      "text": "Meeting details, park facts, survey results and the consultant's name are from the Town of Oakville's Sunningdale Park Redevelopment page and its Public Engagement Hub, read November 23, 2026; the project page was read again December 12."
     }
   ],
   "sources": [
@@ -165,12 +165,18 @@
   "relatedStories": [
     "worthington-park-playground-consultation-2026"
   ],
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-12",
   "corrections": [
     {
       "date": "2026-12-08",
       "text": "Added the concept vote, open until December 18, 2026, and the Town's project timeline, per the Town of Oakville's Sunningdale Park Redevelopment page.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Updated wording written before the November 24 meeting, including statements that the project page gave no timeline; it now does.",
+      "kind": "status"
     }
-  ]
+  ],
+  "newsDate": "2026-11-23"
 }
