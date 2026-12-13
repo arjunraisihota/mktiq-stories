@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T22:41:05.576Z",
+ "version": "2026-12-13T03:23:31.869Z",
  "stories": [
   {
    "slug": "conservation-halton-christmas-tree-drop-off-jan-9-2027",
@@ -127,11 +127,6 @@
    "d": "2026-11-26"
   },
   {
-   "slug": "milton-transit-fares-rise-jan-1-2027-to-fund-new-routes-and-longer-hours",
-   "v": "9c0774cd8d",
-   "d": "2026-11-26"
-  },
-  {
    "slug": "milton-transit-route-31-fifth-line-derry-green-weekday-peak-school-extra-route-56-sept-8",
    "v": "f100933ad8",
    "d": "2026-09-08"
@@ -162,5 +157,10 @@
    "d": "2026-12-11"
   }
  ],
- "removed": []
+ "removed": [
+  "milton-transit-fares-rise-jan-1-2027-to-fund-new-routes-and-longer-hours"
+ ],
+ "redirects": {
+  "milton-transit-fares-rise-jan-1-2027-to-fund-new-routes-and-longer-hours": "milton-transit-fares-rise-jan-1-2027"
+ }
 }
