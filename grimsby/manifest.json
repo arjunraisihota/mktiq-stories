@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T22:09:46.822Z",
+ "version": "2026-12-13T03:23:25.999Z",
  "stories": [
   {
    "slug": "government-of-ontario-plans-more-qew-lanes-through-grimsby-beamsville",
@@ -20,11 +20,6 @@
    "slug": "grimsby-celebration-of-lights-nominations-close-dec-11-1-p-m-150-gift-cards",
    "v": "41687b0fec",
    "d": "2026-12-08"
-  },
-  {
-   "slug": "grimsby-closes-park-road-south-on-dec-7-for-ditch-repairs",
-   "v": "5f84157551",
-   "d": "2026-12-03"
   },
   {
    "slug": "grimsby-committees-and-boards-recruitment-2026-2030-term",
@@ -98,9 +93,11 @@
   }
  ],
  "removed": [
+  "grimsby-closes-park-road-south-on-dec-7-for-ditch-repairs",
   "grimsby-holds-downtown-reimagined-phase-2-information-session-dec-10"
  ],
  "redirects": {
+  "grimsby-closes-park-road-south-on-dec-7-for-ditch-repairs": "grimsby-park-road-south-closed-ditch-repairs-dec-7-18",
   "grimsby-holds-downtown-reimagined-phase-2-information-session-dec-10": "grimsby-downtown-reimagined-phase-2-information-session-dec-10"
  }
 }
