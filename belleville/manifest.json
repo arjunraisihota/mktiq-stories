@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T05:08:02.289Z",
+ "version": "2026-12-13T18:19:36.822Z",
  "stories": [
   {
    "slug": "belleville-2027-budget-guidelines-3-per-cent-target-timeline",
@@ -37,11 +37,6 @@
    "d": "2026-08-26"
   },
   {
-   "slug": "belleville-impaired-driving-charges-dec-4-5",
-   "v": "72de7c67aa",
-   "d": "2026-12-05"
-  },
-  {
    "slug": "belleville-loyalist-college-adds-four-programs-fall-2027",
    "v": "f8d97ed020",
    "d": "2026-09-25"
@@ -65,11 +60,6 @@
    "slug": "belleville-physician-recruitment-30th-family-doctor-target-reached-early",
    "v": "fbdc8e9a59",
    "d": "2026-12-07"
-  },
-  {
-   "slug": "belleville-police-board-2027-operating-budget-37-9-million",
-   "v": "8788117daa",
-   "d": "2026-12-03"
   },
   {
    "slug": "belleville-police-headquarters-tammies-jammies-pajama-drop-off-until-dec-20",
@@ -117,5 +107,8 @@
    "d": "2026-12-11"
   }
  ],
- "removed": []
+ "removed": [
+  "belleville-impaired-driving-charges-dec-4-5",
+  "belleville-police-board-2027-operating-budget-37-9-million"
+ ]
 }
