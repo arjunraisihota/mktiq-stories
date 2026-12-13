@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T22:10:14.591Z",
+ "version": "2026-12-13T18:00:30.214Z",
  "stories": [
   {
    "slug": "bolton-kin-santa-claus-parade-saturday-december-5-2026-11-am-route-highway-50-queen-street",
@@ -35,11 +35,6 @@
    "slug": "caledon-bolton-peel-paramedics-medical-drone-pilot-aed-naloxone-911-calls-september-22",
    "v": "a64aa7e5d5",
    "d": "2026-09-22"
-  },
-  {
-   "slug": "caledon-bolton-secondary-plan-appealed-ontario-land-tribunal-community-planning-permit-bolton-south-go-station-area",
-   "v": "1d3c3639ee",
-   "d": "2026-12-07"
   },
   {
    "slug": "caledon-cbm-quarry-application-2-5-million-tonnes-a-year-charleston-sideroad-mississauga-road-under-review",
@@ -92,5 +87,7 @@
    "d": "2026-12-11"
   }
  ],
- "removed": []
+ "removed": [
+  "caledon-bolton-secondary-plan-appealed-ontario-land-tribunal-community-planning-permit-bolton-south-go-station-area"
+ ]
 }
