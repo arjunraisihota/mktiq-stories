@@ -1,0 +1,70 @@
+{
+  "slug": "durham-region-three-garbage-truck-fires-battery-disposal-warning-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "ClaringtonIQ Newsroom (routine publishing on the publisher's instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-13"
+  },
+  "headline": "Three garbage truck fires in a month prompt Durham battery warning",
+  "dek": "Durham Region says no one was hurt and is asking residents to keep batteries out of garbage and the Blue Box.",
+  "summary": "Durham Region reports three fires in garbage collection trucks during the past month and is reminding residents how to recycle batteries safely.",
+  "tldr": [
+    "Three fires happened in collection trucks in the past month, with no injuries reported.",
+    "Batteries should never go in the garbage or Blue Box.",
+    "Year-round drop-off is free at Durham Region Waste Management Facilities."
+  ],
+  "whyItMatters": "A single battery can ignite during collection and put collection workers, residents and equipment at risk, the Region says.",
+  "publishedAt": "2026-12-13",
+  "newsDate": "2026-12-10",
+  "author": "ClaringtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Durham warns after three garbage truck fires",
+  "seoDescription": "Three garbage truck fires in a month: how Durham Region says batteries should be recycled.",
+  "dateKind": "announcement",
+  "sources": [
+    {
+      "publisher": "Regional Municipality of Durham",
+      "title": "Three recent garbage truck fires highlight the importance of proper battery handling and disposal",
+      "url": "https://www.durham.ca/news/posts/three-recent-garbage-truck-fires-highlight-the-importance-of-proper-battery-handling-and-disposal/",
+      "retrieved": "2026-12-13",
+      "published": "2026-12-10"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Durham Region says three separate fires broke out in garbage collection trucks during the past month. In each case, crews moved the truck away from residential neighbourhoods and unloaded the burning material in a safe place, and no injuries were reported."
+    },
+    {
+      "kind": "p",
+      "text": "The Region warns that lithium-ion batteries, found in phones, laptops, power tools and e-bikes, can spark or explode if they are damaged or crushed after being placed in garbage or recycling."
+    },
+    {
+      "kind": "section",
+      "heading": "How to get rid of batteries",
+      "id": "how-to-get-rid-of-batteries"
+    },
+    {
+      "kind": "p",
+      "text": "Household batteries can be set out only during the Region's spring and fall curbside battery collection weeks, or dropped off free year-round at any Durham Region Waste Management Facility."
+    },
+    {
+      "kind": "p",
+      "text": "Before recycling lithium, lithium-ion, button cell and nine-volt batteries, cover both ends with household tape."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Regional Municipality of Durham at https://www.durham.ca/news/posts/three-recent-garbage-truck-fires-highlight-the-importance-of-proper-battery-handling-and-disposal/."
+    }
+  ],
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}

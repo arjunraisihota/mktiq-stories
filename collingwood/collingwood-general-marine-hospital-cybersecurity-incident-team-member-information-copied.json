@@ -1,0 +1,67 @@
+{
+  "slug": "collingwood-general-marine-hospital-cybersecurity-incident-team-member-information-copied",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (routine publishing on the publisher's instruction; not individually reviewed by the publisher)",
+    "at": "2026-12-13"
+  },
+  "headline": "Collingwood hospital says staff information was copied in cybersecurity incident",
+  "dek": "CGMH says patient care was not affected and it has not identified personal health information among the copied files.",
+  "summary": "Collingwood General and Marine Hospital says an unauthorized individual accessed part of its internal document management system on Nov. 25 and copied information, including some team members' personal information.",
+  "tldr": [
+    "The incident happened Nov. 25 and involved part of an internal document management system.",
+    "Copied information includes personal information relating to some hospital team members.",
+    "The hospital says no personal health information has been identified among what was copied."
+  ],
+  "whyItMatters": "The hospital is notifying affected people directly and telling them what steps they can take to protect themselves.",
+  "publishedAt": "2026-12-13",
+  "newsDate": "2026-12-08",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "CGMH cybersecurity incident: staff data copied",
+  "seoDescription": "Collingwood hospital says some team members' information was copied in a Nov. 25 cybersecurity incident.",
+  "dateKind": "announcement",
+  "sources": [
+    {
+      "publisher": "Collingwood General and Marine Hospital",
+      "title": "Cybersecurity Incident",
+      "url": "https://www.cgmh.on.ca/news-article/cybersecurity-incident",
+      "retrieved": "2026-12-13",
+      "published": "2026-12-08"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "In a notice dated Dec. 8, Collingwood General and Marine Hospital said that on Nov. 25 an unauthorized individual gained access to a portion of its internal document management system."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital says it took immediate steps to contain the incident and brought in outside cybersecurity experts to investigate. It says there is no indication of ongoing unauthorized activity, and patient care and hospital operations were not affected."
+    },
+    {
+      "kind": "section",
+      "heading": "What was taken",
+      "id": "what-was-taken"
+    },
+    {
+      "kind": "p",
+      "text": "The investigation confirmed that information was copied, including personal information relating to some CGMH team members. Based on its findings so far, the hospital has not identified any personal health information among the copied material."
+    },
+    {
+      "kind": "p",
+      "text": "CGMH says it is still assessing the impact, is notifying affected individuals directly and has notified the relevant authorities, including the Information and Privacy Commissioner of Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original from Collingwood General and Marine Hospital at https://www.cgmh.on.ca/news-article/cybersecurity-incident."
+    }
+  ]
+}

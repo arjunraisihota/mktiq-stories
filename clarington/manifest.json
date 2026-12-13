@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T21:45:41.182Z",
+ "version": "2026-12-13T05:03:52.613Z",
  "stories": [
   {
    "slug": "bowmanville-388-north-scugog-court-118-townhouse-units-public-meeting-dec-14",
@@ -107,6 +107,16 @@
    "d": "2026-12-12"
   },
   {
+   "slug": "darlington-small-modular-reactor-10-contracts-southwestern-ontario-december-2026",
+   "v": "eada3f2f83",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "durham-region-three-garbage-truck-fires-battery-disposal-warning-december-2026",
+   "v": "c06f5dd16b",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "newcastle-courtice-outdoor-skate-season-opener-dec-18",
    "v": "cd8d2e144c",
    "d": "2026-12-02"
@@ -125,6 +135,11 @@
    "slug": "newcastle-lakeshore-road-bluff-stabilization-construction-boulton-riley",
    "v": "7e70730b89",
    "d": "2026-11-24"
+  },
+  {
+   "slug": "ontario-slow-down-move-over-work-vehicles-amber-lights-january-1-2027",
+   "v": "29be7a8545",
+   "d": "2026-12-08"
   }
  ],
  "removed": []
