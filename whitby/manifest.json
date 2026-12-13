@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T19:17:54.961Z",
+ "version": "2026-12-13T03:23:39.277Z",
  "stories": [
   {
    "slug": "whitby-brock-street-vacant-buildings-demolition-temporary-downtown-parking",
@@ -82,15 +82,15 @@
    "d": "2026-12-08"
   },
   {
-   "slug": "whitby-takes-entries-for-holiday-home-decorating-contest-until-dec-28",
-   "v": "01a35a3546",
-   "d": "2026-12-07"
-  },
-  {
    "slug": "whitby-traffic-calming-requests-new-policy-process-eligible-town-roads",
    "v": "5245d7d3f5",
    "d": "2026-09-08"
   }
  ],
- "removed": []
+ "removed": [
+  "whitby-takes-entries-for-holiday-home-decorating-contest-until-dec-28"
+ ],
+ "redirects": {
+  "whitby-takes-entries-for-holiday-home-decorating-contest-until-dec-28": "whitby-holiday-home-decorating-contest-entries-close-dec-28"
+ }
 }
