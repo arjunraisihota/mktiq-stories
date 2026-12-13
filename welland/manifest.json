@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T21:56:30.535Z",
+ "version": "2026-12-13T03:23:36.249Z",
  "stories": [
   {
    "slug": "south-niagara-hospital-well-certification-design-2028",
@@ -30,11 +30,6 @@
    "slug": "welland-adds-municipal-ai-search-tool-to-city-website-answers-may-be-incomplete",
    "v": "f162c28e1c",
    "d": "2026-12-08"
-  },
-  {
-   "slug": "welland-and-niagara-centre-ymca-host-free-new-years-eve-party-dec-31",
-   "v": "e1b95d7f76",
-   "d": "2026-12-07"
   },
   {
    "slug": "welland-asks-province-keep-ocif-funding-400-million-3-34-million-2026",
@@ -107,5 +102,10 @@
    "d": "2026-12-08"
   }
  ],
- "removed": []
+ "removed": [
+  "welland-and-niagara-centre-ymca-host-free-new-years-eve-party-dec-31"
+ ],
+ "redirects": {
+  "welland-and-niagara-centre-ymca-host-free-new-years-eve-party-dec-31": "welland-new-years-eve-afternoon-celebration-niagara-centre-ymca"
+ }
 }
