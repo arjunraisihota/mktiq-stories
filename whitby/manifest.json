@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T04:57:40.835Z",
+ "version": "2026-12-13T16:59:44.590Z",
  "stories": [
   {
    "slug": "whitby-brock-street-vacant-buildings-demolition-temporary-downtown-parking",
@@ -22,6 +22,11 @@
    "d": "2026-12-12"
   },
   {
+   "slug": "whitby-durham-battery-disposal-three-garbage-truck-fires",
+   "v": "10bb848c48",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "whitby-durham-york-energy-centre-160000-tonnes-approved",
    "v": "4a6ea94068",
    "d": "2026-12-12"
@@ -30,6 +35,11 @@
    "slug": "whitby-fieldgate-sports-complex-opened-september-12-pickleball-programs-rentals",
    "v": "87b0a2ad71",
    "d": "2026-09-19"
+  },
+  {
+   "slug": "whitby-former-councillor-joe-drumm-mayor-roy-statement",
+   "v": "f7f0cc6864",
+   "d": "2026-12-11"
   },
   {
    "slug": "whitby-go-station-transit-oriented-community-proposal-six-towers-2355-apartments",

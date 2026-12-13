@@ -1,0 +1,66 @@
+{
+  "slug": "whitby-durham-battery-disposal-three-garbage-truck-fires",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-13"
+  },
+  "headline": "Three garbage truck fires prompt Durham battery warning",
+  "dek": "The Region says batteries should never go in the garbage or Blue Box.",
+  "summary": "Durham Region is reminding residents to recycle batteries safely after three separate fires in garbage collection trucks during the past month.",
+  "tldr": [
+    "The Region reported three separate collection truck fires in the past month, with no injuries.",
+    "Household batteries can be dropped off free year-round at any Durham Region Waste Management Facility.",
+    "Curbside battery collection happens only during the spring and fall collection weeks."
+  ],
+  "whyItMatters": "A single battery placed in household garbage can start a fire that puts workers and residents at risk.",
+  "publishedAt": "2026-12-13",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Durham battery warning after garbage truck fires",
+  "seoDescription": "Durham Region reports three garbage truck fires and explains how to recycle household batteries safely.",
+  "dateKind": "announcement",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Durham Region issued the reminder on Dec. 10. It says collection crews moved their trucks away from residential neighbourhoods and unloaded the burning material in a safe location. No injuries were reported."
+    },
+    {
+      "kind": "section",
+      "heading": "Where batteries go",
+      "id": "where-batteries-go"
+    },
+    {
+      "kind": "p",
+      "text": "Household batteries can be dropped off free of charge year-round at any Durham Region Waste Management Facility. They can be set out at the curb only during the spring and fall battery collection weeks, in a sealed clear zipper-style bag on top of the Green Bin."
+    },
+    {
+      "kind": "p",
+      "text": "Never place batteries in the garbage or Blue Box, the Region says. Cover both ends of lithium, lithium-ion, button cell and nine-volt batteries with household tape before recycling them."
+    },
+    {
+      "kind": "section",
+      "heading": "Damaged batteries",
+      "id": "damaged-batteries"
+    },
+    {
+      "kind": "p",
+      "text": "Damaged, swollen, leaking or recalled lithium-ion batteries must not go in curbside bags or battery recycling boxes. The Region says to isolate the battery in a plastic bag, or in a cardboard box containing sand or kitty litter, and take it directly to a Waste Management Facility."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Three recent garbage truck fires highlight the importance of proper battery handling and disposal",
+      "url": "https://www.durham.ca/news/posts/three-recent-garbage-truck-fires-highlight-the-importance-of-proper-battery-handling-and-disposal/",
+      "retrieved": "2026-12-13",
+      "published": "2026-12-10"
+    }
+  ],
+  "newsDate": "2026-12-10",
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}
