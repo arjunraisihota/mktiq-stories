@@ -5,69 +5,66 @@
     "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Five-storey, 128-unit apartment building proposed at 126 and 130 Ardagh Road in Barrie",
-  "homeHeadline": "128-unit apartment proposed at 126-130 Ardagh Road",
-  "dek": "A rezoning application would change 126 and 130 Ardagh Road from single-detached to apartment zoning for a five-storey, 128-unit building. The City lists it as under review; the site plan has not been filed.",
-  "summary": "A rezoning application for 126 and 130 Ardagh Road in Barrie would allow a five-storey apartment building with 128 units; it is under review.",
+  "headline": "Apartment rezoning at 126 and 130 Ardagh Road went to a Barrie public meeting",
+  "dek": "The application presented April 22 sought a six-storey building with 153 units. It may have been revised since.",
+  "summary": "A rezoning application for 126 and 130 Ardagh Road in Barrie went to a public meeting April 22.",
   "tldr": [
-    "The zoning amendment would change the land from Residential Single Detached Second Density to Residential Apartment Dwelling Second Density with special provisions.",
-    "The proposed building is five storeys with 128 units.",
-    "A public meeting was held April 22, 2026; council dates are to be scheduled and the site plan application is pending."
+    "A rezoning application covers 126 and 130 Ardagh Road.",
+    "At the April 22 public meeting it sought a six-storey apartment building with 153 units."
   ],
-  "whyItMatters": "The change would replace a single-detached zone with apartment zoning on a Ward 6 site, and no decision has been made.",
-  "whatsNext": "The City lists the General Committee and Council meetings as to be scheduled.",
+  "whyItMatters": "The change would replace a single-detached zone with apartment zoning on a Ward 6 site.",
+  "whatsNext": "A rezoning needs a Council decision.",
   "publishedAt": "2026-12-07",
   "author": "BarrieIQ Newsroom",
   "topic": "development",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "128-unit apartment proposed at 126 and 130 Ardagh Road",
-  "seoDescription": "A rezoning for 126 and 130 Ardagh Road in Barrie would allow a five-storey, 128-unit apartment building. The City lists the file as under review.",
-  "eventDate": "2026-10-01",
+  "seoTitle": "126 and 130 Ardagh Road apartment rezoning in Barrie",
+  "seoDescription": "A rezoning application for 126 and 130 Ardagh Road in Barrie went to a public meeting on April 22, 2026.",
+  "eventDate": "2026-04-22",
   "body": [
     {
-      "kind": "section",
-      "heading": "What's happening",
-      "id": "what-s-happening"
+      "kind": "p",
+      "text": "Innovative Planning Solutions, on behalf of Found Development Group and 126 Ardagh Inc., has applied to rezone 126 and 130 Ardagh Road from single-detached to apartment zoning with special provisions (file D30-003-2026)."
     },
     {
       "kind": "p",
-      "text": "An application by 126 Ardagh Inc. and Found Group Developments Inc. asks the City of Barrie to rezone 126 and 130 Ardagh Road (Ward 6, file D30-003-2026) from Residential Single Detached Dwelling Second Density (R2) to Residential Apartment Dwelling Second Density with special provisions (RA2-1)(SP-XXX). The aim is a five-storey apartment building with 128 units."
+      "text": "At the public meeting on April 22, 2026, the application sought a six-storey apartment building with 153 residential units on a site of about 1.06 hectares, on the north side of Ardagh Road between Crawford Drive and Patterson Road."
     },
     {
       "kind": "p",
-      "text": "The City lists the zoning application as Proposed, Under Review, with the file with the applicant as of Oct. 1, 2026. A site plan control application is listed as Proposed, Pending Application Submission."
-    },
-    {
-      "kind": "section",
-      "heading": "Key dates",
-      "id": "key-dates"
-    },
-    {
-      "kind": "list",
-      "items": [
-        "Application received Feb. 5, 2026.",
-        "Neighbourhood meeting Dec. 15, 2025 (an earlier version of the proposal was presented Feb. 20, 2025).",
-        "Statutory public meeting April 22, 2026."
-      ]
-    },
-    {
-      "kind": "section",
-      "heading": "What's next",
-      "id": "what-s-next"
-    },
-    {
-      "kind": "p",
-      "text": "The City lists the General Committee and Council meetings as to be scheduled."
+      "text": "The figures here are those presented at that meeting. An application can be revised afterwards."
     }
   ],
   "sources": [
     {
       "publisher": "City of Barrie",
-      "title": "Proposed Development: 126 & 130 Ardagh Road",
-      "url": "https://www.barrie.ca/planning-building-infrastructure/development/proposed-developments/126-130-ardagh-road",
-      "retrieved": "2026-12-07",
-      "published": "2026-10-01"
+      "title": "Affordability Committee agenda, April 22, 2026",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=196cd3a5-4390-402d-b359-24ab475a0446&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Planning Applications (open data)",
+      "url": "https://opendata.barrie.ca/datasets/5f3a817276b643949fff4579cb5c566b",
+      "retrieved": "2026-12-13"
     }
-  ]
+  ],
+  "keyDates": [
+    {
+      "date": "2026-04-22",
+      "precision": "day",
+      "label": "Statutory public meeting",
+      "kind": "milestone"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-13",
+      "text": "The City's proposed-developments page could not be re-checked. This story was rewritten from City of Barrie council committee agendas and open data; details found only on that page were removed.",
+      "kind": "correction"
+    }
+  ],
+  "updatedAt": "2026-12-13",
+  "newsDate": "2026-10-01"
 }

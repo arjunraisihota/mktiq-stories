@@ -5,69 +5,71 @@
     "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Rezoning would allow about 800 homes in towers up to 20 storeys on Bayfield Street",
-  "homeHeadline": "About 800 homes proposed at 580 and 582 Bayfield St.",
-  "dek": "Barbay Holdings Inc. has asked Barrie to rezone 580 and 582 Bayfield Street from General Commercial to Mixed Use Corridor. The City lists the application as under review with no council date.",
-  "summary": "Barbay Holdings has applied to rezone 580 and 582 Bayfield Street in Barrie for about 800 homes in buildings of up to 20 storeys; the application is under review.",
+  "headline": "Rezoning would allow 800 homes in towers up to 20 storeys on Bayfield Street",
+  "dek": "The application for 580 and 582 Bayfield Street was the subject of a public meeting on March 11 and is listed as under review.",
+  "summary": "An application to rezone 580 and 582 Bayfield Street in Barrie proposes 800 homes in buildings of up to 20 storeys.",
   "tldr": [
-    "The rezoning would allow a 12-storey residential building, a mixed-use building with three towers of 15 to 20 storeys, and townhouses.",
-    "The City says the application would create approximately 800 homes.",
-    "A public meeting was held March 11, 2026; General Committee and Council dates are listed as to be scheduled."
+    "The rezoning would allow a mixed-use building with towers of 15, 17 and 20 storeys, a 12-storey residential building and two blocks of townhouses.",
+    "The application proposes 800 homes.",
+    "A public meeting was held March 11, 2026."
   ],
-  "whyItMatters": "The site is on Bayfield Street, a corridor the City is separately studying for mixed-use redevelopment, and the request includes added height and reduced setbacks.",
-  "whatsNext": "The City lists the General Committee and Council meetings as to be scheduled.",
+  "whyItMatters": "The application asks to change commercial zoning to a mixed-use zone on a large Bayfield Street site.",
+  "whatsNext": "A rezoning needs a Council decision.",
   "publishedAt": "2026-12-07",
   "author": "BarrieIQ Newsroom",
   "topic": "development",
   "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "800 homes proposed at 580 and 582 Bayfield Street, Barrie",
-  "seoDescription": "Barbay Holdings Inc. seeks to rezone 580 and 582 Bayfield Street in Barrie for about 800 homes in towers of up to 20 storeys. Under review.",
-  "eventDate": "2026-10-29",
+  "seoDescription": "An application to rezone 580 and 582 Bayfield Street in Barrie proposes 800 homes in towers of up to 20 storeys.",
+  "eventDate": "2026-03-11",
   "body": [
     {
-      "kind": "section",
-      "heading": "What's happening",
-      "id": "what-s-happening"
+      "kind": "p",
+      "text": "Innovative Planning Solutions, on behalf of Barbay Holdings Inc. and 683728 Ontario Ltd., has applied to rezone 580 and 582 Bayfield Street from General Commercial to Mixed Use Corridor with special provisions (file D30-012-2025)."
     },
     {
       "kind": "p",
-      "text": "Barbay Holdings Inc. has applied to rezone 580 and 582 Bayfield Street (Ward 3) from General Commercial (C4) to Mixed Use Corridor with special provisions (MU2). The City's proposed-developments page lists the file (D30-012-2025) as Proposed, Under Review, with the file with the City as of Oct. 29, 2026."
+      "text": "The proposal is a mixed-use building with three towers of 15, 17 and 20 storeys, 516 units and 1,323 square metres of ground-floor commercial space; a 12-storey residential building with 272 units; and two blocks of three-storey townhouses with 12 units."
     },
     {
       "kind": "p",
-      "text": "The amendment would allow a 12-storey residential building, a mixed-use building with three towers ranging from 15 to 20 storeys, and townhouse units. The City says it would create approximately 800 homes."
-    },
-    {
-      "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
-    },
-    {
-      "kind": "list",
-      "items": [
-        "Requested site-specific provisions include increased height, larger front and side yard setbacks and more coverage for parking areas, reduced ground floor height, and changes to the angular plane provisions.",
-        "The application was received Dec. 18, 2025. A neighbourhood meeting was held July 29, 2025 and the statutory public meeting on March 11, 2026.",
-        "The applicant has filed second submissions of its architectural and engineering drawings and a revised hydrogeological report dated July 2026."
-      ]
-    },
-    {
-      "kind": "section",
-      "heading": "What's next",
-      "id": "what-s-next"
+      "text": "The site is about 2.04 hectares, at the northwest corner of Bayfield Street and Hanmer Street West. Requested special provisions include changes to yard setbacks and building step-backs."
     },
     {
       "kind": "p",
-      "text": "General Committee and Council meetings for the application are listed as to be scheduled. The City's separate Bayfield Street Community Design Plan, which covers the same corridor, is still in progress."
+      "text": "The statutory public meeting was held March 11, 2026. The City's open data listed the file as under review."
     }
   ],
   "sources": [
     {
       "publisher": "City of Barrie",
-      "title": "Proposed Development: 580 & 582 Bayfield Street",
-      "url": "https://www.barrie.ca/planning-building-infrastructure/development/proposed-developments/580-582-bayfield-street",
-      "retrieved": "2026-12-07",
-      "published": "2026-10-29"
+      "title": "Affordability Committee agenda, March 11, 2026",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=d7874bf3-cdcc-4673-943d-8235239c48a2&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "publisher": "City of Barrie",
+      "title": "Planning Applications (open data)",
+      "url": "https://opendata.barrie.ca/datasets/5f3a817276b643949fff4579cb5c566b",
+      "retrieved": "2026-12-13"
     }
-  ]
+  ],
+  "keyDates": [
+    {
+      "date": "2026-03-11",
+      "precision": "day",
+      "label": "Statutory public meeting",
+      "kind": "milestone"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-13",
+      "text": "The City's proposed-developments page could not be re-checked. This story was rewritten from City of Barrie council committee agendas and open data; details found only on that page were removed.",
+      "kind": "correction"
+    }
+  ],
+  "updatedAt": "2026-12-13",
+  "newsDate": "2026-10-29"
 }
