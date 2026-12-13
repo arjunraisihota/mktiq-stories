@@ -1,0 +1,38 @@
+{
+  "slug": "milton-winter-road-sidewalk-clearing-priorities-significant-weather-event-2026",
+  "review": {
+    "status": "approved",
+    "by": "IQ newsroom desk (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Milton sets out winter road clearing priorities",
+  "dek": "Main roads and transit routes are plowed first.",
+  "summary": "Main roads and transit routes are plowed first.",
+  "publishedAt": "2026-12-12",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Milton says crews will maintain more than 1,800 kilometres of regional and town roads and more than 325 kilometres of sidewalks and walkways this winter."
+    },
+    {
+      "kind": "p",
+      "text": "Plows go out by priority. Emergency corridors and high-traffic roads come first, and major roads and transit routes are salted or sanded and plowed to bare pavement."
+    },
+    {
+      "kind": "p",
+      "text": "The town says it may declare a significant weather event when 20 centimetres or more of snow is expected. Response times may be longer than usual during those events."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Milton is ready for winter and reminds residents to get prepared",
+      "url": "https://www.milton.ca/news/posts/milton-is-ready-for-winter-and-reminds-residents-to-get-prepared/",
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

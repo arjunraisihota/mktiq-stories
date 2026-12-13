@@ -1,0 +1,39 @@
+{
+  "slug": "oshawa-statement-2026-election-integrity-online-voting-security-testing",
+  "review": {
+    "status": "approved",
+    "by": "IQ newsroom desk (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Oshawa stands by its 2026 online election after concerns",
+  "dek": "The city says independent testing found its voting system met national standards.",
+  "summary": "The city says independent testing found its voting system met national standards.",
+  "publishedAt": "2026-12-12",
+  "author": "OshawaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Oshawa says it remains confident in the integrity of the 2026 municipal and school board elections. In a Dec. 9 statement, it said it is aware of community concerns, particularly in light of recent cybersecurity incidents globally."
+    },
+    {
+      "kind": "p",
+      "text": "The city says independent penetration testing and cybersecurity assessments found its online voting system met or exceeded the applicable requirements of the National Standards of Canada. Its confidence also rests on information from its voting system vendor."
+    },
+    {
+      "kind": "p",
+      "text": "Council had directed in December 2024 that any agreement with an internet voting provider depend on successful penetration testing and security analysis. The city hired the cybersecurity firm Digital Boundary Group to assess the proposed system."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "City of Oshawa statement regarding 2026 election integrity",
+      "url": "https://www.oshawa.ca/news/posts/city-of-oshawa-statement-regarding-2026-election-integrity/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seoTitle": "Oshawa stands by 2026 online election after concerns"
+}
