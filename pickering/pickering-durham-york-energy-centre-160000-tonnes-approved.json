@@ -1,0 +1,39 @@
+{
+  "slug": "pickering-durham-york-energy-centre-160000-tonnes-approved",
+  "review": {
+    "status": "approved",
+    "by": "IQ newsroom desk (facts read on the cited page on 2026-12-12; published under the owner's standing instruction for routine verified local news)",
+    "at": "2026-12-12"
+  },
+  "headline": "Province approves more waste processing at Durham York Energy Centre",
+  "dek": "The Courtice facility that takes household waste can now process up to 160,000 tonnes a year.",
+  "summary": "The Courtice facility that takes household waste can now process up to 160,000 tonnes a year.",
+  "publishedAt": "2026-12-12",
+  "author": "PickeringIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Province of Ontario has approved an amendment that lets the Durham York Energy Centre in Courtice process up to 160,000 tonnes of waste a year, 20,000 tonnes more than the previous limit, Durham Region said on Friday, Dec. 11."
+    },
+    {
+      "kind": "p",
+      "text": "The region says no expansion or new processing equipment is needed, and the added capacity will reduce the residential waste it has to send elsewhere."
+    },
+    {
+      "kind": "p",
+      "text": "The centre is co-owned by Durham and York regions, and about 80 per cent of the household waste it processes comes from Durham. It generates enough electricity to power about 10,000 homes a year."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Durham Region",
+      "title": "Province approves increased processing capacity at DYEC",
+      "url": "https://www.durham.ca/news/posts/province-approves-increased-processing-capacity-at-dyec/",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "seoTitle": "Durham York Energy Centre cleared for 160,000 tonnes"
+}
