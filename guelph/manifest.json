@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T22:11:29.721Z",
+ "version": "2026-12-13T03:23:28.928Z",
  "stories": [
   {
    "slug": "guelph-ballet-jorgen-swan-lake-river-run",
@@ -187,11 +187,6 @@
    "d": "2026-11-19"
   },
   {
-   "slug": "guelph-winter-recreation-registration-opens-dec-10-at-7-30-a-m",
-   "v": "dbcb664cb7",
-   "d": "2026-11-19"
-  },
-  {
    "slug": "guelph-woodlawn-road-west-nicklin-road-signal-protected-bike-crossing-construction-january-2027",
    "v": "a34697cb4d",
    "d": "2026-11-05"
@@ -207,5 +202,10 @@
    "d": "2026-12-11"
   }
  ],
- "removed": []
+ "removed": [
+  "guelph-winter-recreation-registration-opens-dec-10-at-7-30-a-m"
+ ],
+ "redirects": {
+  "guelph-winter-recreation-registration-opens-dec-10-at-7-30-a-m": "guelph-winter-recreation-registration-opens-dec-10"
+ }
 }
