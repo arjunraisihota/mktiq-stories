@@ -5,99 +5,43 @@
     "by": "BarrieIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-07"
   },
-  "headline": "Barrie developer seeks approval for 655 homes at 49 Miller Drive in Ward 5",
-  "homeHeadline": "655 homes proposed at 49 Miller Drive in Barrie",
-  "dek": "St. Joseph Developments Inc. has applied to amend Barrie's Official Plan and zoning and to create a subdivision at 49 Miller Drive. The City lists the file as proposed and under review, with no council date set.",
-  "summary": "A 655-unit subdivision with a public park and natural heritage lands is under review at 49 Miller Drive in Barrie's Ward 5; no council date is scheduled.",
+  "headline": "Barrie developer seeks approval for subdivision with 611 homes at 49 Miller Drive",
+  "dek": "St. Joseph Developments Inc. applied to amend the Official Plan and zoning and to create a subdivision. A public meeting was held March 25.",
+  "summary": "A subdivision application at 49 Miller Drive in Barrie proposes 611 homes.",
   "tldr": [
-    "The applications propose 655 homes: 270 street townhouses, 145 back-to-back townhouses and 250 units in a medium or high density condominium block.",
-    "The plan includes a 1-hectare public park, 3.8 hectares of natural heritage lands and a 1.3-hectare stormwater block.",
-    "A public meeting was held March 25, 2026; General Committee and Council dates are listed as to be scheduled."
+    "The application presented March 25 sought 611 homes, including detached houses, townhouses and apartment units.",
+    "The meeting agenda describes 23 single detached lots, 230 street townhouse lots, 208 back-to-back townhouse lots and a block for a 150-unit condominium development."
   ],
-  "whyItMatters": "At 655 homes the proposal would be one of the larger residential plans under review in the city, and no decision has been made.",
-  "whatsNext": "The City's page lists the General Committee and Council meetings as to be scheduled.",
+  "whyItMatters": "The proposal is for a large residential subdivision on an 18-hectare vacant site.",
+  "whatsNext": "The applications need City decisions.",
   "publishedAt": "2026-12-07",
   "author": "BarrieIQ Newsroom",
   "topic": "development",
   "neighbourhoods": [],
   "townWide": false,
-  "seoTitle": "655 homes proposed at 49 Miller Drive in Barrie",
-  "seoDescription": "St. Joseph Developments Inc. applied for an Official Plan amendment, rezoning and subdivision at 49 Miller Drive, Barrie. 655 homes proposed; under review.",
-  "eventDate": "2026-09-22",
+  "seoTitle": "49 Miller Drive subdivision application in Barrie",
+  "seoDescription": "St. Joseph Developments Inc. applied for an Official Plan amendment, rezoning and subdivision at 49 Miller Drive, Barrie.",
+  "eventDate": "2026-03-25",
   "body": [
     {
-      "kind": "section",
-      "heading": "What's happening",
-      "id": "what-s-happening"
+      "kind": "p",
+      "text": "Flagship Developments, on behalf of St. Joseph Developments Inc., has applied for a draft plan of subdivision, an Official Plan amendment and a zoning change at 49 Miller Drive in Ward 5 (file D30-012-2025)."
     },
     {
       "kind": "p",
-      "text": "St. Joseph Developments Inc. has applied to the City of Barrie for an Official Plan amendment, a zoning by-law amendment and a plan of subdivision at 49 Miller Drive in Ward 5 (file D30-014-2025). The City's proposed-developments page lists the status as Proposed, Under Review, and shows the file with the City as of Sept. 22, 2026. It is a proposal: no approval has been given."
-    },
-    {
-      "kind": "section",
-      "heading": "Key details",
-      "id": "key-details"
-    },
-    {
-      "kind": "facts",
-      "caption": "The proposal",
-      "rows": [
-        {
-          "label": "Total homes",
-          "value": "655 as reported; the unit types below add to 665"
-        },
-        {
-          "label": "Street townhouses",
-          "value": "270"
-        },
-        {
-          "label": "Back-to-back townhouses",
-          "value": "145"
-        },
-        {
-          "label": "Medium/high density condominium block",
-          "value": "250 units"
-        },
-        {
-          "label": "Public park",
-          "value": "1 hectare"
-        },
-        {
-          "label": "Natural Heritage System",
-          "value": "3.8 hectares"
-        },
-        {
-          "label": "Stormwater management block",
-          "value": "1.3 hectares"
-        },
-        {
-          "label": "Applications received",
-          "value": "Dec. 23, 2025"
-        }
-      ]
+      "text": "At the public meeting on March 25, 2026, the application sought to permit a total of 611 residential units, including single detached, townhouse and apartment units, with a park, stormwater management, public roads and environmental protection lands. The vacant site is about 18.16 hectares, on the east side of Miller Drive north of Dunlop Street West."
     },
     {
       "kind": "p",
-      "text": "A neighbourhood meeting was held Dec. 8, 2025 and a statutory public meeting on March 25, 2026. The applicant has since filed second submissions of its draft plan, environmental, servicing, landscape, hydrogeological and transportation reports."
-    },
-    {
-      "kind": "section",
-      "heading": "What's next",
-      "id": "what-s-next"
-    },
-    {
-      "kind": "p",
-      "text": "The City lists the General Committee and Council meetings for the application as to be scheduled. Residents can review the filed documents on the City's page."
+      "text": "The meeting agenda describes 23 single detached lots, 230 street townhouse lots, 208 back-to-back townhouse lots and one medium-density block where a 150-unit condominium development is proposed. An application can be revised afterwards."
     }
   ],
   "sources": [
     {
       "publisher": "City of Barrie",
-      "title": "Proposed Development: 49 Miller Drive",
-      "url": "https://www.barrie.ca/planning-building-infrastructure/development/proposed-developments/49-miller-drive",
-      "retrieved": "2026-12-07",
-      "published": "2026-09-22"
+      "title": "Affordability Committee agenda, March 25, 2026",
+      "url": "https://pub-barrie.escribemeetings.com/Meeting.aspx?Id=c6301710-7b28-48ae-927d-44719fbf4ff9&Agenda=Agenda&lang=English",
+      "retrieved": "2026-12-13"
     }
   ],
   "corrections": [
@@ -105,7 +49,26 @@
       "date": "2026-12-12",
       "text": "The unit types listed in this story (270, 145 and 250) add to 665, not the 655 total it gives. We could not re-read the City's page to settle which figure is right.",
       "kind": "status"
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The City's proposed-developments page could not be re-checked. This story was rewritten from City of Barrie council committee agendas and open data; details found only on that page were removed.",
+      "kind": "correction"
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Corrected the file number to D30-012-2025, attributed the unit breakdown to the meeting agenda, made clear the units are proposed and not approved, and removed a file status that could not be checked.",
+      "kind": "correction"
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-13",
+  "keyDates": [
+    {
+      "date": "2026-03-25",
+      "precision": "day",
+      "label": "Statutory public meeting",
+      "kind": "milestone"
+    }
+  ],
+  "newsDate": "2026-09-22"
 }
