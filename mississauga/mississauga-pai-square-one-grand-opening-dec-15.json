@@ -1,0 +1,51 @@
+{
+  "slug": "mississauga-pai-square-one-grand-opening-dec-15",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-13"
+  },
+  "headline": "PAI lists Dec. 15 grand opening for its Square One restaurant",
+  "dek": "The Thai restaurant is at 100 City Centre Drive in The Food District.",
+  "summary": "PAI Northern Thai Kitchen lists a Dec. 15, 2026 grand opening for its Square One location.",
+  "tldr": [
+    "The grand opening is listed for Dec. 15.",
+    "The address is 100 City Centre Drive, in The Food District.",
+    "Service is walk-in only for now."
+  ],
+  "whyItMatters": "It adds a sit-down Thai option at Square One.",
+  "publishedAt": "2026-12-13",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "PAI Square One grand opening set for Dec. 15",
+  "seoDescription": "The Thai restaurant is at 100 City Centre Drive in The Food District.",
+  "dateKind": "upcoming-event",
+  "body": [
+    {
+      "kind": "p",
+      "text": "PAI Northern Thai Kitchen lists Dec. 15 as the grand opening of its Square One restaurant at 100 City Centre Drive, in The Food District."
+    },
+    {
+      "kind": "p",
+      "text": "Listed hours are 11 a.m. to 9:30 p.m. Monday to Saturday and 11 a.m. to 9 p.m. Sunday. The company says the location is walk-in only for now."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "PAI Northern Thai Kitchen",
+      "title": "Locations & Hours: Square One",
+      "url": "https://paitoronto.com/locations/square-one",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "eventDate": "2026-12-15",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "label": "Grand opening",
+      "kind": "event"
+    }
+  ]
+}

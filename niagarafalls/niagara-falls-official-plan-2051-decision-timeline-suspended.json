@@ -1,0 +1,49 @@
+{
+  "slug": "niagara-falls-official-plan-2051-decision-timeline-suspended",
+  "review": {
+    "status": "approved",
+    "by": "NiagaraFallsIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-13"
+  },
+  "headline": "Province suspends decision timeline for Niagara Falls Official Plan",
+  "dek": "The Ministry of Municipal Affairs and Housing paused the time period on Dec. 10.",
+  "summary": "The housing minister has suspended the time period for a decision on the new Niagara Falls Official Plan.",
+  "tldr": [
+    "The suspension took place Dec. 10 under the Planning Act.",
+    "City council adopted the plan on Aug. 18, 2026.",
+    "The comment period closed Oct. 9."
+  ],
+  "whyItMatters": "The plan would guide growth to 2051 and replace an official plan that took effect in 1993.",
+  "publishedAt": "2026-12-13",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls Official Plan decision clock paused",
+  "seoDescription": "The Ministry of Municipal Affairs and Housing paused the time period on Dec. 10.",
+  "dateKind": "announcement",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Minister of Municipal Affairs and Housing suspended the time period for making a decision on the City of Niagara Falls Official Plan on Dec. 10, according to a notice on the Environmental Registry of Ontario. This is a pause on the timeline; the notice does not report an approval or a refusal."
+    },
+    {
+      "kind": "p",
+      "text": "Council adopted the proposed plan on Aug. 18, 2026. The ministry is the approval authority and says it will review it for consistency with provincial policies."
+    },
+    {
+      "kind": "p",
+      "text": "If approved, it would replace the plan in effect since 1993, with the exception of certain secondary plans and amendments. The registry's comment period ran from Sept. 9 to Oct. 9 and is closed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Environmental Registry of Ontario",
+      "title": "Notice 026-0933: City of Niagara Falls Official Plan",
+      "url": "https://ero.ontario.ca/notice/026-0933",
+      "retrieved": "2026-12-13",
+      "published": "2026-12-10"
+    }
+  ],
+  "newsDate": "2026-12-10"
+}

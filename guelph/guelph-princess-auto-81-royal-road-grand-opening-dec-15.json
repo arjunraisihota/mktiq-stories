@@ -1,0 +1,51 @@
+{
+  "slug": "guelph-princess-auto-81-royal-road-grand-opening-dec-15",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (routine publishing on the publisher's instruction; source read and checked by a Claude model; not individually reviewed by the publisher)",
+    "at": "2026-12-13"
+  },
+  "headline": "Princess Auto sets Guelph grand opening for Dec. 15",
+  "dek": "Doors open at 7 a.m. at 81 Royal Road, the company says.",
+  "summary": "Princess Auto says its Guelph store holds its grand opening Tuesday, Dec. 15, at 81 Royal Road.",
+  "tldr": [
+    "Doors open at 7 a.m. on Tuesday, Dec. 15.",
+    "The company lists giveaways for the first 1,500 customers.",
+    "Grand opening prices take effect that day."
+  ],
+  "whyItMatters": "It is a new store for tools and equipment in Guelph.",
+  "publishedAt": "2026-12-13",
+  "author": "GuelphIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Princess Auto Guelph grand opening is Dec. 15",
+  "seoDescription": "Doors open at 7 a.m. at 81 Royal Road, the company says.",
+  "dateKind": "upcoming-event",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Princess Auto says the grand opening of its Guelph store is Tuesday, Dec. 15, at 81 Royal Road, with doors opening at 7 a.m."
+    },
+    {
+      "kind": "p",
+      "text": "The company lists giveaways for the first 1,500 customers, free coffee and donuts, and contests. An in-person contest for a Powerfist prize pack valued at more than $1,000 takes entries between 7 a.m. and 9 p.m. that day, with contest rules available at the store."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Princess Auto",
+      "title": "Guelph Store Opening Soon",
+      "url": "https://www.princessauto.com/en/guelph-go",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "eventDate": "2026-12-15",
+  "keyDates": [
+    {
+      "date": "2026-12-15",
+      "label": "Grand opening",
+      "kind": "event"
+    }
+  ]
+}
