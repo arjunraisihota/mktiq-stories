@@ -1,0 +1,85 @@
+{
+  "slug": "windsor-six-teams-advance-first-lego-league-qualifier-at-st-clair",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "headline": "Six teams advance from FIRST LEGO League qualifier at St. Clair College",
+  "homeHeadline": "Six teams advance from FIRST LEGO League qualifier",
+  "dek": "Six teams advanced from a FIRST LEGO League Challenge qualifier held at St. Clair College on Saturday, December 12, 2026.",
+  "summary": "Six teams advanced from a FIRST LEGO League qualifier at St. Clair College on Saturday, December 12, 2026.",
+  "tldr": [
+    "Hundreds of Windsor-Essex youths took part in the biodiversity-themed qualifier at the college's Student Life Centre.",
+    "Teams ran programmed autonomous robots through missions in the arena and were also judged on research projects.",
+    "The Friendly Amazing Robotics Team, a community team that meets at St. Clair twice a week, is among the teams advancing."
+  ],
+  "whyItMatters": "Local students and families can see how the college's robotics and STEM programs support youth who start in LEGO competitions.",
+  "whatsNext": "The six advancing teams will move on to the provincial tournament in January.",
+  "publishedAt": "2026-12-14",
+  "publishedTime": "15:13",
+  "author": "WindsorIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "FIRST LEGO League qualifier at St. Clair College Windsor",
+  "seoDescription": "Hundreds of Windsor-Essex youths competed in a biodiversity-themed FIRST LEGO League qualifier at St. Clair College. Six teams advanced to provincial play.",
+  "keyDates": [
+    {
+      "date": "2026-12-12",
+      "precision": "day",
+      "label": "FIRST LEGO League Challenge qualifier at St. Clair College",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "St. Clair College hosted the FIRST LEGO League Challenge qualifier at its Student Life Centre. Dozens of teams competed in a series of contests on a biodiversity theme covering ecosystems, wildlife conservation and technology."
+    },
+    {
+      "kind": "facts",
+      "caption": "Qualifier at a glance",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, December 12, 2026"
+        },
+        {
+          "label": "Location",
+          "value": "Student Life Centre, St. Clair College"
+        },
+        {
+          "label": "Competition time per team",
+          "value": "Two and a half minutes"
+        },
+        {
+          "label": "Teams advancing",
+          "value": "Six, to the provincial tournament in January"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Who is involved",
+      "id": "involved"
+    },
+    {
+      "kind": "p",
+      "text": "FIRST Robotics graduates served as emcees, and members of the FRC1229 – Tidal Shift team assisted as mentors, event volunteers and judges. Prof. Al Douglas said many St. Clair students first took part in this LEGO competition in grade school."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "St. Clair College",
+      "title": "FIRST LEGO League Challenge takes over St. Clair College",
+      "url": "https://www.stclaircollege.ca/news/2026/first-lego-league-challenge-takes-over-st-clair-college",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}
