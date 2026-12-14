@@ -1,0 +1,85 @@
+{
+  "slug": "collingwood-free-inuit-throat-singing-event-at-simcoe-street-theatre",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "headline": "Free Inuit throat singing event at Simcoe Street Theatre on December 21",
+  "homeHeadline": "Free Inuit throat singing event marks Winter Solstice",
+  "dek": "The Town of Collingwood is inviting residents and visitors to a free Winter Solstice event featuring Inuit throat singing, known as katajjaq, on Monday, December 21.",
+  "summary": "Free Winter Solstice introduction to katajjaq at Simcoe Street Theatre, Monday, December 21.",
+  "tldr": [
+    "The event runs from 2:00 p.m. to 3:30 p.m. on Monday, December 21 at Simcoe Street Theatre.",
+    "Muckpaloo Ipeelie, an Inuk artist, performer, educator and cultural ambassador, leads the session through performance and storytelling."
+  ],
+  "whyItMatters": "Families and newcomers to Indigenous vocal traditions can attend at no cost and enjoy a seasonal afternoon out.",
+  "whatsNext": "Residents who want more information or need to register can visit collingwood.ca/events.",
+  "publishedAt": "2026-12-14",
+  "publishedTime": "17:53",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free Inuit throat singing event in Collingwood, Dec. 21",
+  "seoDescription": "The Town of Collingwood is inviting residents and visitors to a free Winter Solstice event featuring Inuit throat singing, known as katajjaq, on Monday",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Voices of Tradition Winter Solstice event, 2:00 p.m. to 3:30 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Monday, December 21"
+        },
+        {
+          "label": "Time",
+          "value": "2:00 p.m. to 3:30 p.m."
+        },
+        {
+          "label": "Location",
+          "value": "Simcoe Street Theatre"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood describes the event as family-friendly and suitable for all ages. Attendees will hear and experience the rhythms and sounds of katajjaq while learning about its history and traditions."
+    },
+    {
+      "kind": "section",
+      "heading": "More information",
+      "id": "more-info"
+    },
+    {
+      "kind": "p",
+      "text": "Registration details and more information are available at collingwood.ca/events."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Voices of Tradition - Celebrate the Winter Solstice with Inuit Throat Singing",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/voices-tradition-celebrate-winter-solstice-inuit-throat-singing",
+      "retrieved": "2026-12-14",
+      "published": "2026-12-14"
+    }
+  ]
+}
