@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T17:49:37.116Z",
+ "version": "2026-12-15T18:08:02.017Z",
  "stories": [
   {
    "slug": "amherstburg-fryer-street-closure-moves-south-of-pickering-drive-dec-15",
@@ -102,6 +102,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "windsor-art-windsor-essex-erica-rutherford-exhibition-to-feb-21-planes-trains-automobiles",
+   "v": "a6d75596e7",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "windsor-banwell-gardens-care-centre-192-beds-groundbreaking",
    "v": "2d3095eabc",
    "d": "2026-11-20"
@@ -114,6 +119,16 @@
   {
    "slug": "windsor-candlelight-christmas-carols-on-strings-our-lady-of-assumption-dec-19",
    "v": "b22d307d18",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "windsor-capitol-theatre-wso-holiday-pops-dec-19-20",
+   "v": "7e20be1abf",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "windsor-capitol-theatre-wso-january-2027-family-concert-bach-cosi-fan-tutte",
+   "v": "db04a9d3fa",
    "d": "2026-12-15"
   },
   {
@@ -437,6 +452,11 @@
    "d": "2026-12-14"
   },
   {
+   "slug": "windsor-wfcu-centre-last-chance-holiday-market-dec-19",
+   "v": "1192ed666a",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "windsor-willistead-manor-holiday-tours-wednesdays-sundays-december-2026",
    "v": "411ee813e6",
    "d": "2026-12-15"
@@ -470,6 +490,11 @@
    "slug": "windsor-wrh-rapid-referral-service-urgent-medicine-clinic-howard-avenue",
    "v": "5069405809",
    "d": "2026-09-30"
+  },
+  {
+   "slug": "windsor-yqg-air-transat-cancun-saturday-flights-start-dec-19",
+   "v": "c42f18fe0c",
+   "d": "2026-12-15"
   }
  ],
  "removed": []
