@@ -1,0 +1,72 @@
+{
+  "slug": "mississauga-miway-jan-4-changes-route-126-larger-buses-route-42-every-12-minutes",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "MiWay Jan. 4 changes: larger buses on Route 126, Route 42 every 12 minutes",
+  "dek": "MiWay is adding capacity on Route 126, improving Route 42 peak service and shortening Route 101 weekday hours from Jan. 4, 2027.",
+  "summary": "MiWay is adding capacity on Route 126, improving Route 42 peak service and shortening Route 101 weekday hours from Jan. 4, 2027.",
+  "tldr": [
+    "Route 126 Burnhamthorpe Express gets larger buses and a new 7:30 p.m. eastbound trip from UTM.",
+    "Route 42 Derry weekday peak service will improve from every 15 minutes to every 12 minutes.",
+    "Route 101 Dundas Express weekday service hours are shortened; platforms change at Kipling Bus Terminal."
+  ],
+  "whyItMatters": "MiWay riders on Burnhamthorpe, Derry and Dundas should check updated schedules before the changes begin Jan. 4.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-14",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "MiWay Service Changes Starting Jan. 4, 2027",
+  "seoDescription": "MiWay is adding capacity on Route 126, improving Route 42 peak service and shortening Route 101 weekday hours from Jan. 4, 2027.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Mississauga said on Dec. 14 that MiWay will adjust select routes and some bus stop locations starting Jan. 4, 2027. Customers are encouraged to check their route schedule before travelling; updated schedules will be on miway.ca and in trip-planning apps."
+    },
+    {
+      "kind": "section",
+      "heading": "Route 126 and Route 26",
+      "id": "route-126-and-route-26"
+    },
+    {
+      "kind": "p",
+      "text": "Larger buses will run on Route 126 Burnhamthorpe Express to support travel to and from the University of Toronto Mississauga (UTM). A new eastbound evening trip will leave UTM at 7:30 p.m. Route 26 Burnhamthorpe gets two new weekday trips."
+    },
+    {
+      "kind": "section",
+      "heading": "Route 18, Route 42 and Route 101",
+      "id": "route-18-route-42-and-route-101"
+    },
+    {
+      "kind": "p",
+      "text": "Route 18 Derry will be discontinued due to reduced customer demand. Customers can use Routes 42 Derry and 66 McLaughlin, and the City said some Route 18 customers may need to transfer to complete their trip. Weekday peak service on Route 42 will improve from every 15 minutes to every 12 minutes."
+    },
+    {
+      "kind": "p",
+      "text": "Weekday service hours on Route 101 Dundas Express will be shortened. The route keeps running seven days a week, and Route 1 Dundas provides local service along the same corridor outside those hours."
+    },
+    {
+      "kind": "section",
+      "heading": "Kipling Bus Terminal and schedules",
+      "id": "kipling-bus-terminal-and-schedules"
+    },
+    {
+      "kind": "p",
+      "text": "Platform locations at Kipling Bus Terminal will change for Routes 20 Rathburn, 26 Burnhamthorpe and 126 Burnhamthorpe Express. Other bus stop changes take effect at select locations, and departure times on some routes will change to improve reliability and connections. The next planned service change is Feb. 22, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "MiWay service changes start January 4, 2027",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/miway-service-changes-start-january-4-2027/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

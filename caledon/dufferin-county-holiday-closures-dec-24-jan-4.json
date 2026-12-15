@@ -1,0 +1,66 @@
+{
+  "slug": "dufferin-county-holiday-closures-dec-24-jan-4",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Dufferin County closes offices Dec. 24 to Jan. 4; no waste pickup on Christmas Day",
+  "dek": "County offices and the Courthouse close from Dec. 24 at 4:30 p.m. to Jan. 4 at 8:30 a.m.; trees are collected the week of Jan. 10.",
+  "summary": "County offices and the Courthouse close from Dec. 24 at 4:30 p.m. to Jan. 4 at 8:30 a.m.; trees are collected the week of Jan. 10.",
+  "tldr": [
+    "Dufferin County administrative offices at 55 Zina and the Courthouse close from Thursday, Dec. 24 at 4:30 p.m. to Monday, Jan. 4 at 8:30 a.m.",
+    "There is no waste collection on Dec. 25, so bins go to the curb one day later after Christmas.",
+    "Christmas trees will be collected the week of Jan. 10."
+  ],
+  "whyItMatters": "Dufferin County residents can plan for a one-day-later pickup and know which services stay open.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-09",
+  "author": "CaledonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Dufferin County Holiday Closures and Waste Pickup",
+  "seoDescription": "County offices and the Courthouse close from Dec. 24 at 4:30 p.m. to Jan. 4 at 8:30 a.m.; trees are collected the week of Jan. 10.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Dufferin County said on Dec. 9 that its administrative offices at 55 Zina and the Courthouse will be closed from Thursday, Dec. 24 at 4:30 p.m. to Monday, Jan. 4 at 8:30 a.m. The Edelbrock Centre will be closed over the same period, with no reception staff on site, though the HART Hub will keep operating with reduced hours."
+    },
+    {
+      "kind": "section",
+      "heading": "Waste services",
+      "id": "waste-services"
+    },
+    {
+      "kind": "p",
+      "text": "There will be no waste collection on Christmas Day, Dec. 25. The County asks residents to place garbage, Blue Boxes and Green Bins at the curb one day later following Christmas. During the week of Dec. 27 residents can put out up to two un-tagged bags of garbage."
+    },
+    {
+      "kind": "p",
+      "text": "Christmas trees will be collected the week of Jan. 10. Trees should not be bagged, decorations must be removed, and trees buried in snow will not be collected. Yard waste collection may not fall on the regular collection day."
+    },
+    {
+      "kind": "section",
+      "heading": "Roads, housing and EarlyON",
+      "id": "roads-housing-and-earlyon"
+    },
+    {
+      "kind": "p",
+      "text": "Public Works will keep maintaining County roads. Tenants in Dufferin County Community Housing buildings can call 519-941-8221 for after-hours emergency maintenance. EarlyON centres in the county will not be open or running programs over the holidays; messages left on the Ask EarlyON line at 519-941-2816, ext. 2205 will be answered Monday, Jan. 4."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Dufferin County",
+      "title": "Dufferin County holiday closures and service impacts",
+      "url": "https://www.dufferincounty.ca/news/dufferin-county-holiday-closures-and-service-impacts/",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}

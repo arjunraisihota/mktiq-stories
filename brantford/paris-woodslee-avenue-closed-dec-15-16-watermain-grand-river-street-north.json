@@ -1,0 +1,66 @@
+{
+  "slug": "paris-woodslee-avenue-closed-dec-15-16-watermain-grand-river-street-north",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Paris: Woodslee Avenue at Grand River Street North closed Dec. 15 and 16",
+  "dek": "The County of Brant says the intersection closes on tentative dates for watermain replacement, with posted detours in place.",
+  "summary": "The County of Brant says the intersection closes on tentative dates for watermain replacement, with posted detours in place.",
+  "tldr": [
+    "Woodslee Avenue at Grand River Street North in Paris is scheduled to close on Dec. 15 and 16.",
+    "The closure allows watermain replacement at the intersection and the dates are tentative.",
+    "Motorists cannot enter either street from the other and should follow posted detour signs."
+  ],
+  "whyItMatters": "Anyone driving through Paris this week should plan around the closure.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-11",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Paris Woodslee Avenue Closure Dec. 15 and 16",
+  "seoDescription": "The County of Brant says the intersection closes on tentative dates for watermain replacement, with posted detours in place.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The County of Brant said on Dec. 11 that Woodslee Avenue at Grand River Street North in Paris is scheduled to close on Tuesday, Dec. 15, and Wednesday, Dec. 16. The dates are tentative."
+    },
+    {
+      "kind": "p",
+      "text": "The closure will allow crews to replace the watermain at the intersection. It is part of the Grand River Street North Reconstruction Storm Sewer and Roundabout project (North, Contract 3)."
+    },
+    {
+      "kind": "section",
+      "heading": "Detours",
+      "id": "detours"
+    },
+    {
+      "kind": "p",
+      "text": "Motorists will not be able to access Woodslee Avenue from Grand River Street North, or Grand River Street North from Woodslee Avenue. Drivers are asked to follow the posted detour signs."
+    },
+    {
+      "kind": "section",
+      "heading": "Contractor and updates",
+      "id": "contractor-and-updates"
+    },
+    {
+      "kind": "p",
+      "text": "The project contractor is Regional Sewer and Watermain Ltd., working for the County of Brant. More information and email updates are available at www.EngageBrant.ca/GrandRiverStreet. All project notices are at www.brant.ca/Construction, and the most up-to-date closure information is on Municipal511 at www.municipal511.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Brant",
+      "title": "Road Closure Notice - Woodslee Avenue in Paris",
+      "url": "https://www.brant.ca/news-and-notices/posts/road-closure-notice-woodslee-avenue-in-paris/",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/road-closures/"
+  ]
+}

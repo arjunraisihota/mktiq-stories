@@ -1,0 +1,70 @@
+{
+  "slug": "guelph-watson-road-south-closed-at-york-road-dec-15-to-18-route-4-detour",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Guelph: Watson Road South closed at York Road Dec. 15 to 18; Route 4 detour",
+  "dek": "The City says contractors will make final watermain connections, and access to York Road from Watson Road South is prohibited.",
+  "summary": "The City says contractors will make final watermain connections, and access to York Road from Watson Road South is prohibited.",
+  "tldr": [
+    "Guelph will close Watson Road South at York Road from Tuesday, Dec. 15, to Friday, Dec. 18.",
+    "Crews are making final connections to the new watermain as part of the York Road Phase 4 reconstruction.",
+    "Guelph Transit Route 4 York is on a detour, with two stops closed."
+  ],
+  "whyItMatters": "Drivers and Route 4 riders near York Road and Watson Road should expect delays and a changed bus route this week.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-10",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph Watson Road South Closure Dec. 15 to 18",
+  "seoDescription": "The City says contractors will make final watermain connections, and access to York Road from Watson Road South is prohibited.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Guelph updated its construction notice on Dec. 10: Watson Road South will be closed at the York Road intersection from Tuesday, Dec. 15, until Friday, Dec. 18."
+    },
+    {
+      "kind": "p",
+      "text": "The City's contractor will complete final connections to the newly installed watermain as part of the ongoing road reconstruction at the York Road and Watson Road intersection. The work is part of the York Road Phase 4 reconstruction project to accommodate Guelph's growing population."
+    },
+    {
+      "kind": "section",
+      "heading": "What changes for drivers",
+      "id": "what-changes-for-drivers"
+    },
+    {
+      "kind": "p",
+      "text": "Access to York Road from Watson Road South will be prohibited, and the City says to expect delays in the area. Sidewalks, waste collection and private driveway access are not changing."
+    },
+    {
+      "kind": "section",
+      "heading": "Guelph Transit Route 4",
+      "id": "guelph-transit-route-4"
+    },
+    {
+      "kind": "p",
+      "text": "A Guelph Transit detour alert for Route 4 York says the intersection is closed due to construction and is scheduled to be restricted until Dec. 17. Outbound buses leave York Road, turn right on Watson Parkway South, left on Taggart Street and right on Watson Road before returning to the regular route."
+    },
+    {
+      "kind": "p",
+      "text": "The closed stops are Stop 413 (987 York eastbound) and Stop 414 (Watson at York southbound). The alternates are Stop 412 (York at Watson eastbound) and Stop 415 (Watson at Airpark southbound). More information is at guelph.ca/transit and guelph.ca/construction."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Construction notice: Road closure at intersection of Watson Road South and York Road",
+      "url": "https://guelph.ca/2026/12/road-closure-at-york-road-and-watson-road-north-intersection/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/road-closures/"
+  ]
+}

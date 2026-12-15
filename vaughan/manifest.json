@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T16:38:23.353Z",
+ "version": "2026-12-15T17:49:37.146Z",
  "stories": [
   {
    "slug": "concord-dcl-international-hydrogen-electrolysis-1275000",
@@ -32,14 +32,29 @@
    "d": "2026-11-06"
   },
   {
+   "slug": "vaughan-committees-boards-applications-2026-2030-deadline-jan-8",
+   "v": "08c3838f81",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "vaughan-council-agenda-dec-15-2026",
    "v": "a8b5ac9671",
    "d": "2026-12-11"
   },
   {
+   "slug": "vaughan-fire-vulnerable-persons-registry-free-sign-up",
+   "v": "e8b7b9036e",
+   "d": "2026-12-12"
+  },
+  {
    "slug": "vaughan-flavours-winter-2027-19-restaurants-jan-20-feb-3",
    "v": "7e721e57b7",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "vaughan-holiday-on-street-parking-rules-overnight-fine-100",
+   "v": "ba522574a4",
+   "d": "2026-12-11"
   },
   {
    "slug": "vaughan-holiday-waste-collection-christmas-trees-double-up-days-2027",
@@ -95,6 +110,11 @@
    "slug": "vaughan-new-development-applications-cold-creek-road-valley-vista-drive-major-mackenzie-drive-west",
    "v": "0609574166",
    "d": "2026-11-27"
+  },
+  {
+   "slug": "vaughan-outdoor-ice-rinks-open-dec-15-nine-locations",
+   "v": "b91739770f",
+   "d": "2026-12-15"
   },
   {
    "slug": "vaughan-short-term-rental-180-day-annual-cap-bylaw-council-dec-15",

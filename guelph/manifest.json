@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:59.049Z",
+ "version": "2026-12-15T17:49:37.219Z",
  "stories": [
   {
    "slug": "guelph-ballet-jorgen-swan-lake-river-run",
@@ -215,6 +215,11 @@
    "slug": "guelph-vehicle-theft-stephanie-candlewood-drives-dec-6",
    "v": "c44626f17d",
    "d": "2026-12-06"
+  },
+  {
+   "slug": "guelph-watson-road-south-closed-at-york-road-dec-15-to-18-route-4-detour",
+   "v": "afc88ff5dc",
+   "d": "2026-12-10"
   },
   {
    "slug": "guelph-waverley-drive-ps-gcvi-choir-cbc-music-class-challenge-finalists",

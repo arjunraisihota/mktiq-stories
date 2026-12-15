@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:58.873Z",
+ "version": "2026-12-15T17:49:37.076Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -92,6 +92,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "oakville-community-foundation-giveoakville-raises-1-040-550",
+   "v": "5357d93852",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "oakville-costco-wyecroft-road-site-plan-application-1000-parking-spaces",
    "v": "85c5d0b674",
    "d": "2025-10-31"
@@ -150,6 +155,11 @@
    "slug": "oakville-halton-2027-budget-drop-in-sessions-january-2027",
    "v": "689b3c1648",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "oakville-halton-central-booster-pumping-station-class-ea-study",
+   "v": "c8ae34c117",
+   "d": "2026-12-15"
   },
   {
    "slug": "oakville-halton-paramedic-services-headquarters-emergency-operations-centre-1105-bronte-road-site-plan",
@@ -300,6 +310,11 @@
    "slug": "oakville-theatre-sheridan-festive-sing-along-dec-19-20-trafalgar-campus",
    "v": "c21aaeb437",
    "d": "2026-11-25"
+  },
+  {
+   "slug": "oakville-town-holiday-hours-facility-closures-dec-24-jan-4",
+   "v": "442b938901",
+   "d": "2026-12-14"
   },
   {
    "slug": "oakville-trafalgar-community-centre-parking-garage-elevator-out-of-service-to-december-7-2026",

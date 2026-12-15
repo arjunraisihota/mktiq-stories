@@ -1,0 +1,84 @@
+{
+  "slug": "cavan-monaghan-christmas-closures-curbside-transfer-station-community-centre",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Cavan Monaghan holiday closures: office Dec. 24 to Jan. 4, curbside moves to Dec. 26",
+  "dek": "The municipal office closes at noon Dec. 24 until Jan. 4; curbside pickup shifts to Saturdays Dec. 26 and Jan. 2.",
+  "summary": "The municipal office closes at noon Dec. 24 until Jan. 4; curbside pickup shifts to Saturdays Dec. 26 and Jan. 2.",
+  "tldr": [
+    "Cavan Monaghan’s municipal office closes at noon on Dec.",
+    "24 and reopens Jan.",
+    "4.",
+    "Curbside collection moves to Dec.",
+    "26 and Jan.",
+    "2.",
+    "The transfer station and community centre have holiday closures."
+  ],
+  "whyItMatters": "Residents can plan garbage, transfer station and arena visits around the holidays.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-15",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cavan Monaghan Holiday Closures and Collection",
+  "seoDescription": "The municipal office closes at noon Dec. 24 until Jan. 4; curbside pickup shifts to Saturdays Dec. 26 and Jan. 2.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Township of Cavan Monaghan posted its Christmas closure notice on its website, current as of Dec. 15."
+    },
+    {
+      "kind": "section",
+      "heading": "Municipal office",
+      "id": "municipal-office"
+    },
+    {
+      "kind": "p",
+      "text": "The municipal office will be closed from 12:00 p.m. on Thursday, Dec. 24, 2026 until Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Curbside collection",
+      "id": "curbside-collection"
+    },
+    {
+      "kind": "p",
+      "text": "Curbside services will not be collected on Christmas Day and New Year’s Day. Collection for Millbrook and Cavan residents will move to Saturday, Dec. 26 and Saturday, Jan. 2."
+    },
+    {
+      "kind": "section",
+      "heading": "Transfer station",
+      "id": "transfer-station"
+    },
+    {
+      "kind": "p",
+      "text": "The transfer station will be closed Dec. 25 and 26, reopening Dec. 28, and closed Jan. 1, reopening Jan. 2."
+    },
+    {
+      "kind": "section",
+      "heading": "Community centre",
+      "id": "community-centre"
+    },
+    {
+      "kind": "p",
+      "text": "The Cavan Monaghan Community Centre is open 7 a.m. to 5 p.m. on Dec. 24 and Dec. 31. It is closed Dec. 25, Dec. 26 and Jan. 1. The facility calendar is on the Univerus Recreation site."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of Cavan Monaghan",
+      "title": "Christmas Closure notice",
+      "url": "https://www.cavanmonaghan.net/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}

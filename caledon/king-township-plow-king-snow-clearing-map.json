@@ -1,0 +1,67 @@
+{
+  "slug": "king-township-plow-king-snow-clearing-map",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "King Township launches Plow King map showing when roads were last plowed",
+  "dek": "The interactive map colour-codes Township roads and sidewalks by whether they were serviced in the last 12 hours, 12 to 24 hours, or not in 24 hours.",
+  "summary": "The interactive map colour-codes Township roads and sidewalks by whether they were serviced in the last 12 hours, 12 to 24 hours, or not in 24 hours.",
+  "tldr": [
+    "King Township launched Plow King on Dec. 11, an online map of recent snow-clearing on Township-maintained roads and sidewalks.",
+    "Colours show serviced within 12 hours, 12 to 24 hours ago, or not serviced within 24 hours.",
+    "York Region roads, private roads and untransferred subdivisions are not on the map."
+  ],
+  "whyItMatters": "Residents of King, a neighbour of north Caledon, can check whether a street has been plowed before heading out.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-11",
+  "author": "CaledonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "King Township Launches Plow King Snow-Clearing Map",
+  "seoDescription": "The interactive map colour-codes Township roads and sidewalks by whether they were serviced in the last 12 hours, 12 to 24 hours, or not in 24 hours.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Township of King announced on Dec. 11 that it has launched Plow King, an interactive map that lets residents track recent snow-clearing on Township-maintained roads and sidewalks. It is available at king.ca/SnowRemoval."
+    },
+    {
+      "kind": "p",
+      "text": "The map uses Geotab's Citizen Insights technology and colour-codes routes by when they were serviced: within the last 12 hours, 12 to 24 hours ago, or not within the last 24 hours."
+    },
+    {
+      "kind": "section",
+      "heading": "What the map does not show",
+      "id": "what-the-map-does-not-show"
+    },
+    {
+      "kind": "p",
+      "text": "The Township says the map shows recent maintenance activity but does not necessarily mean a road or sidewalk is fully clear of snow and ice. Crews may need to return several times, and information may be delayed or unavailable because of GPS or connectivity issues. It excludes Regional roads maintained by York Region, private roads, and roads or sidewalks in developments not yet transferred to the Township."
+    },
+    {
+      "kind": "p",
+      "text": "Snow clearing follows a priority system: higher-traffic roads first to keep access for emergency services, then local streets and cul-de-sacs."
+    },
+    {
+      "kind": "section",
+      "heading": "Salt use",
+      "id": "salt-use"
+    },
+    {
+      "kind": "p",
+      "text": "The Township says improved fleet monitoring and route planning have cut salt and sand use by about 30 per cent. It uses Thawrox treated salt in urban subdivisions and lower salt concentrations on rural roads, and offers tips such as shoveling first, using a thin layer of salt, and using sand in extreme cold."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of King",
+      "title": "Plow King: new online tool lets residents track snow-clearing activity in King Township",
+      "url": "https://www.king.ca/your-local-government/news-and-notices/news-releases/plow-king-new-online-tool-lets-residents-track",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

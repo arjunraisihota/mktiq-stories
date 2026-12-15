@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:59.143Z",
+ "version": "2026-12-15T17:49:37.226Z",
  "stories": [
   {
    "slug": "brampton-17-outdoor-rinks-new-treleaven-carabram-bovaird-free-indoor-skating-dec-19-jan-3",
@@ -104,6 +104,11 @@
   {
    "slug": "brampton-transit-customer-satisfaction-survey-2026-2027",
    "v": "809b638ed9",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "brampton-transit-free-new-years-eve-after-7-pm-extended-routes",
+   "v": "ec4a73a02c",
    "d": "2026-12-10"
   },
   {

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:58.863Z",
+ "version": "2026-12-15T17:49:37.107Z",
  "stories": [
   {
    "slug": "fanshawe-college-opens-wsib-centre-excellence-immersive-technologies-simulation-workplace-safety",
@@ -177,6 +177,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "london-upper-thames-flood-outlook-dec-14-18",
+   "v": "74f28f64b0",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "london-upper-thames-tree-planting-orders-2027-deadline-february-26",
    "v": "fca1487029",
    "d": "2026-12-07"
@@ -202,9 +207,34 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "middlesex-county-council-dec-8-subdivisions-parkhill-nairn-q3-finances",
+   "v": "b3f1004dcc",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "middlesex-county-mailing-address-changes-dec-18-new-administration-centre",
+   "v": "3a02b722fb",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "middlesex-county-notice-2027-budget-bylaw-jan-12",
+   "v": "fd36a2ca20",
+   "d": "2026-12-03"
+  },
+  {
    "slug": "porter-london-cancun-dec-17-montego-bay-dec-18-flights",
    "v": "49e8389205",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "st-thomas-council-highlights-interim-levy-south-edgeware-28-million-new-years-eve-transit",
+   "v": "d1e468bebf",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "st-thomas-water-meter-replacement-8800-meters-17100-transmitters",
+   "v": "aec827e7c0",
+   "d": "2026-12-14"
   },
   {
    "slug": "western-new-engineering-building-opens-fall-2027",

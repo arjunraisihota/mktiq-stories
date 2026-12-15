@@ -1,6 +1,21 @@
 {
- "version": "2026-12-15T05:53:58.983Z",
+ "version": "2026-12-15T17:49:37.029Z",
  "stories": [
+  {
+   "slug": "greater-napanee-2027-budget-2-13-percent-levy-directive-survey-open",
+   "v": "3ccb45c2bd",
+   "d": "2026-11-19"
+  },
+  {
+   "slug": "greater-napanee-cffla-40th-anniversary-grants-apply-by-jan-18",
+   "v": "1395823ad1",
+   "d": "2026-11-16"
+  },
+  {
+   "slug": "greater-napanee-fire-department-24-hour-shift-trial-jan-1",
+   "v": "5afe1565e9",
+   "d": "2026-12-10"
+  },
   {
    "slug": "kingston-2026-municipal-election-official-results-glenn-mayor-turnout-33-35-percent",
    "v": "a7bd7cbfeb",
@@ -167,6 +182,11 @@
    "d": "2026-11-26"
   },
   {
+   "slug": "kingston-queens-2026-research-highlights",
+   "v": "faa2fc423a",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "kingston-queens-campus-master-plan-draft-updates-comments-until-dec-21",
    "v": "ec4a99faa5",
    "d": "2026-11-25"
@@ -227,6 +247,21 @@
    "d": "2026-07-10"
   },
   {
+   "slug": "kingston-ygk-airport-avis-car-rental-returns-jan-1-2027-2027",
+   "v": "259b48f4a5",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "loyalist-township-2027-dog-tags-early-bird-15-dollars",
+   "v": "6704da1e72",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "loyalist-township-2027-water-wastewater-rates-take-effect-january-february",
+   "v": "68cda3abeb",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "loyalist-township-cataraqui-conservation-water-safety-statement-until-dec-21",
    "v": "1fde0a446c",
    "d": "2026-12-13"
@@ -235,6 +270,21 @@
    "slug": "loyalist-township-heritage-community-grants-committees-apply-by-jan-3",
    "v": "d6f16d3a60",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "loyalist-township-pool-cancellations-dec-19-jan-3",
+   "v": "0ebe8da98f",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "south-frontenac-2027-budget-delegations-jan-12",
+   "v": "06b0ba772e",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "south-frontenac-holiday-hours-garbage-dec-24-jan-4",
+   "v": "dd59edd80d",
+   "d": "2026-12-15"
   }
  ],
  "removed": []

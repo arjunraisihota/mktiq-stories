@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:58.746Z",
+ "version": "2026-12-15T17:49:37.168Z",
  "stories": [
   {
    "slug": "markham-2-university-boulevard-987-units-41-45-storey-towers-council-dec-15",
@@ -37,6 +37,11 @@
    "d": "2026-12-15"
   },
   {
+   "slug": "markham-curbside-collection-holiday-schedule-recycling-depots-dec-24-jan-1",
+   "v": "b74380cd66",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "markham-fire-protection-grant-2026-27-148403",
    "v": "7b9c6d069c",
    "d": "2026-12-04"
@@ -65,6 +70,11 @@
    "slug": "markham-man-charged-criminal-harassment-assault-bodily-harm-aldergrove-denison-mallory-police-seek-victims",
    "v": "1c18de0ec1",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "markham-museum-holiday-hours-dec-21-jan-3-closed-dec-25-26-jan-1",
+   "v": "069be8f652",
+   "d": "2026-12-15"
   },
   {
    "slug": "markham-public-library-3d-print-requests-pause-dec-16-to-jan-4-unionville-children-area-closed",

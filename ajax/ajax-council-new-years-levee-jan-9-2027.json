@@ -1,0 +1,59 @@
+{
+  "slug": "ajax-council-new-years-levee-jan-9-2027",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Ajax Council invites residents to its New Year's Levee on Jan. 9",
+  "dek": "The Town of Ajax lists a Council New Year's Levee for Jan. 9, 2027, from 1 to 3 p.m. at the Ajax Community Centre.",
+  "summary": "The Town of Ajax lists a Council New Year's Levee for Jan. 9, 2027, from 1 to 3 p.m. at the Ajax Community Centre.",
+  "tldr": [
+    "The levee runs from 1 to 3 p.m. on Jan.",
+    "9, 2027.",
+    "It is in the HMS Room at the Ajax Community Centre.",
+    "Light refreshments are planned."
+  ],
+  "whyItMatters": "It is a chance to meet the new mayor and council in person at the start of the term.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-15",
+  "author": "AjaxIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Council New Year's Levee Set for Jan. 9",
+  "seoDescription": "The Town of Ajax lists a Council New Year's Levee for Jan. 9, 2027, from 1 to 3 p.m. at the Ajax Community Centre.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Ajax is listing an Ajax Council New Year's Levee for Saturday, Jan. 9, 2027, from 1 p.m. to 3 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The event takes place in the HMS Room at the Ajax Community Centre, 75 Centennial Rd."
+    },
+    {
+      "kind": "section",
+      "heading": "What to expect",
+      "id": "what-to-expect"
+    },
+    {
+      "kind": "p",
+      "text": "The Town describes the afternoon as a chance to meet your new Mayor and Council, with light refreshments. Its tagline is \"Ring in 2027 with Ajax Council.\""
+    },
+    {
+      "kind": "p",
+      "text": "The listing does not mention a registration requirement or an admission price."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Ajax Council New Year's Levee (events listing)",
+      "url": "https://ajax.ca/event/ajax-council-new-years-levee/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

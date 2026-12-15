@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:59.084Z",
+ "version": "2026-12-15T17:49:37.124Z",
  "stories": [
   {
    "slug": "chair-yoga-class-set-january-at-stratford-public-library",
@@ -7,8 +7,23 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "perth-county-administration-office-december-hours-2026",
+   "v": "f8ab73ff0a",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "st-marys-kinsmen-christmas-tree-collection-jan-2-2027",
+   "v": "7a9bfe8242",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "stratford-2027-yard-waste-collection-weeks-start-jan-4",
    "v": "742c0a2eb6",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "stratford-amdsb-real-deal-skilled-trades-pathways-innovation-centre-dec-10",
+   "v": "3a478c2264",
    "d": "2026-12-15"
   },
   {
@@ -62,6 +77,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "stratford-hpha-masking-clinical-areas-dec-15",
+   "v": "9fa0772e29",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "stratford-huron-perth-healthcare-alliance-meets-cancer-wait-time-targets-2025-26",
    "v": "354f28a49a",
    "d": "2026-12-04"
@@ -97,6 +117,11 @@
    "d": "2026-11-17"
   },
   {
+   "slug": "stratford-mayor-ritz-statement-rosecourt-motel-fire-erie-street",
+   "v": "78da5c6e34",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "stratford-perth-archives-free-virtual-research-appointments",
    "v": "e4560ee914",
    "d": "2026-10-22"
@@ -125,6 +150,11 @@
    "slug": "stratford-perth-county-warden-sue-orr-elected",
    "v": "c5f40c9c20",
    "d": "2026-11-20"
+  },
+  {
+   "slug": "stratford-public-library-brain-health-kits-session-jan-26",
+   "v": "eeb5cba029",
+   "d": "2026-12-14"
   },
   {
    "slug": "stratford-public-library-february-2027-editing-seed-starting-embroidery",
@@ -159,6 +189,31 @@
   {
    "slug": "stratford-waste-collection-day-changes-week-of-jan-4-2027",
    "v": "5bcbb3af8b",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "west-perth-2027-fees-and-charges-mattress-landfill-camps",
+   "v": "a8c8c84da1",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "west-perth-committee-of-adjustment-dec-21-181-st-george-street-setback",
+   "v": "6a2da697f9",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "west-perth-council-approves-4-percent-water-rate-increase-2027",
+   "v": "97f9761077",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "west-perth-council-dec-7-tailgate-festival-leaf-collection-committees",
+   "v": "7dae6c03b8",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "west-perth-holiday-closures-office-arena-landfill-2026",
+   "v": "bc5ce7d1bf",
    "d": "2026-12-15"
   }
  ],

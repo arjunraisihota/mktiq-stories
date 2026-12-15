@@ -1,0 +1,71 @@
+{
+  "slug": "ajax-winterfest-family-day-feb-15-2027",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Ajax lists free Winterfest at Audley Recreation Centre for Family Day, Feb. 15",
+  "dek": "The Town of Ajax lists its free Winterfest for Feb. 15, 2027, from 11 a.m. to 4 p.m. at Audley Recreation Centre and the Ajax Fairgrounds.",
+  "summary": "The Town of Ajax lists its free Winterfest for Feb. 15, 2027, from 11 a.m. to 4 p.m. at Audley Recreation Centre and the Ajax Fairgrounds.",
+  "tldr": [
+    "Winterfest is free and runs from 11 a.m. to 4 p.m. on Family Day, Feb.",
+    "15, 2027.",
+    "It is at Audley Recreation Centre and the Ajax Fairgrounds.",
+    "Parking is extremely limited."
+  ],
+  "whyItMatters": "Families can plan a free winter outing, though parking is tight and a shuttle is suggested.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-15",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Winterfest Planned for Family Day, Feb. 15",
+  "seoDescription": "The Town of Ajax lists its free Winterfest for Feb. 15, 2027, from 11 a.m. to 4 p.m. at Audley Recreation Centre and the Ajax Fairgrounds.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Ajax is listing Winterfest for Family Day, Monday, Feb. 15, 2027, from 11 a.m. to 4 p.m. at the Audley Recreation Centre, 1955 Audley Rd., and the Ajax Fairgrounds."
+    },
+    {
+      "kind": "p",
+      "text": "The Town describes the event as free."
+    },
+    {
+      "kind": "section",
+      "heading": "Activities",
+      "id": "activities"
+    },
+    {
+      "kind": "p",
+      "text": "Winter-themed activities listed include inflatables, ice and snow painting, airbrush tattoos, hair braiding, crafts, live entertainment, s'more making and ball hockey. There are also local vendors and food vendors, so visitors are told to bring money."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says parking is available but extremely limited, and asks people to consider taking the shuttle. The listing says more details about the 2027 event will be posted on the page."
+    },
+    {
+      "kind": "p",
+      "text": "For information, contact the Events Team at events@ajax.ca or see ajax.ca/winterfest. The Audley Recreation Centre phone number is 905-427-2468."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Winterfest (events listing)",
+      "url": "https://ajax.ca/event/winterfest/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/family-day/"
+  ]
+}

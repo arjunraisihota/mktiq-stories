@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:58.921Z",
+ "version": "2026-12-15T17:49:37.021Z",
  "stories": [
   {
    "slug": "city-of-hamilton-economic-development-survey-open-until-friday",
@@ -32,6 +32,11 @@
    "d": "2026-11-23"
   },
   {
+   "slug": "hamilton-2027-budget-dates-water-jan-22-tax-deliberations-feb-26",
+   "v": "676fb546ef",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "hamilton-2051-population-projection-840808-ministry-of-finance-above-official-plan-forecast",
    "v": "4b599fed7f",
    "d": "2026-07-20"
@@ -60,6 +65,11 @@
    "slug": "hamilton-chedoke-golf-course-land-use-feasibility-review-general-issues-committee-q1-2027",
    "v": "39f8e9d2e0",
    "d": "2026-07-02"
+  },
+  {
+   "slug": "hamilton-city-offices-closed-dec-25-jan-1-holiday-hsr-waste-hours",
+   "v": "15f26470b0",
+   "d": "2026-12-15"
   },
   {
    "slug": "hamilton-city-owned-sites-affordable-housing-70-hope-115-campbell-balmoral-grosvenor-207-parkside-1126-garth",
@@ -170,6 +180,11 @@
    "slug": "hamilton-health-sciences-oh-west-ct-mri-central-intake-office-juravinski-27-hospitals",
    "v": "c589de5895",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "hamilton-hhs-indigenous-healing-space-st-peters-hospital-two-row-architect",
+   "v": "c80c0e3f21",
+   "d": "2026-12-14"
   },
   {
    "slug": "hamilton-holiday-garbage-collection-christmas-2026-christmas-tree-pickup-january",

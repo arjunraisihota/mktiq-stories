@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:59.119Z",
+ "version": "2026-12-15T17:49:37.005Z",
  "stories": [
   {
    "slug": "bowmanville-388-north-scugog-court-118-townhouse-units-public-meeting-dec-14",
@@ -25,6 +25,11 @@
    "slug": "bowmanville-hetherington-drive-stormwater-outlet-upgrade-509118-provincial-funding",
    "v": "c2c5c5aaed",
    "d": "2026-07-08"
+  },
+  {
+   "slug": "bowmanville-hospital-redevelopment-breaks-ground",
+   "v": "a8f4198ec8",
+   "d": "2026-12-14"
   },
   {
    "slug": "bowmanville-hospital-redevelopment-contract-awarded-pcl-partnerships",
@@ -165,6 +170,26 @@
    "slug": "ontario-slow-down-move-over-work-vehicles-amber-lights-january-1-2027",
    "v": "29be7a8545",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "port-perry-free-sponsored-skates-scugog-blackstock-arenas-dec-21-jan-3",
+   "v": "5d25ade706",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "port-perry-scugog-student-job-fair-dec-29",
+   "v": "ba15eb5937",
+   "d": "2026-12-05"
+  },
+  {
+   "slug": "port-perry-scugog-virtual-town-hall-unavailable-dec-21-supplemental-tax-bill",
+   "v": "229b1ee1a8",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "port-perry-simcoe-street-kellett-street-lane-restrictions-dec-15-18",
+   "v": "3fc817ea32",
+   "d": "2026-12-14"
   }
  ],
  "removed": []

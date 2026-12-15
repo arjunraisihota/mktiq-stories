@@ -1,6 +1,11 @@
 {
- "version": "2026-12-15T05:53:58.798Z",
+ "version": "2026-12-15T17:49:37.197Z",
  "stories": [
+  {
+   "slug": "ajax-council-new-years-levee-jan-9-2027",
+   "v": "b2bb069895",
+   "d": "2026-12-15"
+  },
   {
    "slug": "ajax-dcdsb-boundary-changes-september-2027-st-jude-siena-bessette",
    "v": "4b7114c61b",
@@ -57,6 +62,11 @@
    "d": "2026-12-12"
   },
   {
+   "slug": "ajax-new-cao-tracey-vaughan-starts-february-2027",
+   "v": "648887a060",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "ajax-official-plan-review-update-community-affairs-and-planning-committee-december-7-2026-new-plan-late-2028",
    "v": "75d8ccfad9",
    "d": "2026-12-03"
@@ -104,6 +114,11 @@
   {
    "slug": "ajax-winter-break-pat-bayly-square-skating-youth-spaces-hours-camp-days",
    "v": "b7ace6f414",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "ajax-winterfest-family-day-feb-15-2027",
+   "v": "5c2e7353f5",
    "d": "2026-12-15"
   },
   {

@@ -1,0 +1,69 @@
+{
+  "slug": "london-upper-thames-flood-outlook-dec-14-18",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Upper Thames flood outlook in effect Dec. 14 to 18 as water levels rise",
+  "dek": "The Upper Thames River Conservation Authority expects rising rivers through the week but says significant flooding is not expected.",
+  "summary": "The Upper Thames River Conservation Authority expects rising rivers through the week but says significant flooding is not expected.",
+  "tldr": [
+    "The Upper Thames River Conservation Authority issued a flood outlook on Dec.",
+    "14, valid until noon on Dec.",
+    "18.",
+    "The basin received 7 to 18 mm of rain in 24 hours.",
+    "Significant flooding is not expected at this time."
+  ],
+  "whyItMatters": "Anyone near the Thames or its tributaries should expect higher, faster water and slippery banks this week.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-14",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Upper Thames Flood Outlook Dec. 14-18",
+  "seoDescription": "The Upper Thames River Conservation Authority expects rising rivers through the week but says significant flooding is not expected.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Upper Thames River Conservation Authority (UTRCA) issued a Watershed Conditions Statement for a flood outlook at 3 p.m. on Dec. 14, 2026. It is valid until noon on Dec. 18."
+    },
+    {
+      "kind": "p",
+      "text": "The Authority says the Upper Thames River basin received 7 to 18 mm of rain over the past 24 hours, with higher totals in the southern portion of the watershed. Forecasts call for an additional 5 to 10 mm on the evening of Dec. 14 and into the next morning."
+    },
+    {
+      "kind": "section",
+      "heading": "What the Authority expects",
+      "id": "what-the-authority-expects"
+    },
+    {
+      "kind": "p",
+      "text": "The UTRCA expects water levels in streams and rivers to rise and remain elevated through the week. It says significant flooding is not expected at this time. The Authority is operating its flood control reservoirs at Fanshawe, Wildwood and Pittock Conservation Areas to reduce downstream flooding."
+    },
+    {
+      "kind": "section",
+      "heading": "Safety reminders",
+      "id": "safety-reminders"
+    },
+    {
+      "kind": "p",
+      "text": "The public is reminded to use extreme caution near local waterways. Stream banks may be slippery and unstable, and the water is very cold and fast-moving. People should stay out of flooded areas and not drive through flooded roadways. Caregivers should keep children and pets away from watercourses."
+    },
+    {
+      "kind": "p",
+      "text": "Officials are monitoring the situation and will report on changing conditions if necessary."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Upper Thames River Conservation Authority",
+      "title": "Water Levels on the Rise in Upper Thames River Watershed (flood bulletin, December 14-18, 2026)",
+      "url": "https://thamesriver.on.ca/water-levels-on-the-rise-in-upper-thames-river-watershed-flood-bulletin-december-14-18-2026/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "brampton-transit-free-new-years-eve-after-7-pm-extended-routes",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Brampton Transit is free after 7 p.m. on New Year's Eve with late-night service",
+  "dek": "CAA sponsors free service after 7 p.m. on Dec. 31, with 10 routes running to about 1:30 a.m. and Zum and trunk routes to about 3 a.m.",
+  "summary": "CAA sponsors free service after 7 p.m. on Dec. 31, with 10 routes running to about 1:30 a.m. and Zum and trunk routes to about 3 a.m.",
+  "tldr": [
+    "Brampton Transit will be free after 7 p.m. on Dec. 31, sponsored by CAA.",
+    "A reduced weekday schedule applies, with extended service on selected routes.",
+    "Ten routes run until about 1:30 a.m. and 17 until about 3 a.m."
+  ],
+  "whyItMatters": "Anyone heading to New Year's Eve events can plan a free ride home on the routes that run late.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-10",
+  "author": "BramptonIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton Transit Free New Year's Eve Rides",
+  "seoDescription": "CAA sponsors free service after 7 p.m. on Dec. 31, with 10 routes running to about 1:30 a.m. and Zum and trunk routes to about 3 a.m.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Brampton Transit announced on Dec. 10 that it will provide free service after 7 p.m. on Dec. 31, generously sponsored by CAA. A reduced weekday service schedule will be offered, with extended service on selected routes."
+    },
+    {
+      "kind": "section",
+      "heading": "Routes running until about 1:30 a.m.",
+      "id": "routes-running-until-about-1-30-a-m"
+    },
+    {
+      "kind": "p",
+      "text": "Routes 6 James Potter, 8 Centre, 24 Van Kirk, 26 Mount Pleasant, 29 Williams, 31 McVean, 35 Clarkway, 52 McMurchy, 54 County Court and 60 Mississauga Road."
+    },
+    {
+      "kind": "section",
+      "heading": "Routes running until about 3 a.m.",
+      "id": "routes-running-until-about-3-a-m"
+    },
+    {
+      "kind": "p",
+      "text": "501 Zum Queen, 502 Zum Main, and routes 1 Queen, 2 Main, 3 McLaughlin, 4 Chinguacousy, 5 Bovaird, 7 Kennedy, 11 Steeles, 14 Torbram, 15 Bramalea, 18 Dixie, 23 Sandalwood, 30 Airport Road, 50 Gore Road, 53 Ray Lawson and 57 Charolais."
+    },
+    {
+      "kind": "p",
+      "text": "To plan a trip, call the Brampton Transit Contact Centre at 905-874-2999. Transit also posts service updates on X at @BramptonTransit."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Brampton Transit",
+      "title": "Ride FREE on New Year's Eve",
+      "url": "https://www.brampton.ca/EN/residents/transit/service-alerts/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

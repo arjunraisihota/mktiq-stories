@@ -1,0 +1,72 @@
+{
+  "slug": "sarnia-winter-sidewalk-snow-clearing-designated-routes-eight-centimetres",
+  "review": {
+    "status": "approved",
+    "by": "SarniaIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Sarnia explains winter sidewalk clearing: designated routes only, after 8 cm",
+  "dek": "The City clears snow from sidewalks on designated primary routes after eight centimetres of snow; other sidewalks are not maintained in winter.",
+  "summary": "The City clears snow from sidewalks on designated primary routes after eight centimetres of snow; other sidewalks are not maintained in winter.",
+  "tldr": [
+    "Sarnia clears only sidewalks on designated primary roads or routes.",
+    "Clearing starts after eight or more centimetres of snow and is generally done within 48 hours.",
+    "Other sidewalks are not maintained in winter."
+  ],
+  "whyItMatters": "Knowing which sidewalks the City clears helps residents plan walking routes and decide who clears the rest.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-07",
+  "author": "SarniaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Sarnia Winter Sidewalk Snow Clearing Rules",
+  "seoDescription": "The City clears snow from sidewalks on designated primary routes after eight centimetres of snow; other sidewalks are not maintained in winter.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Sarnia posted a winter sidewalk maintenance notice on Dec. 7 explaining which sidewalks it clears of snow."
+    },
+    {
+      "kind": "section",
+      "heading": "Designated routes",
+      "id": "designated-routes"
+    },
+    {
+      "kind": "p",
+      "text": "To keep major walking routes to transit and other services accessible, the City clears snow from sidewalks on designated primary roads and routes. Sidewalks on those routes are also treated to prevent ice from building up."
+    },
+    {
+      "kind": "section",
+      "heading": "Other sidewalks",
+      "id": "other-sidewalks"
+    },
+    {
+      "kind": "p",
+      "text": "Sidewalks that are not on the designated routes are not maintained during the winter months, the City said."
+    },
+    {
+      "kind": "section",
+      "heading": "When clearing happens",
+      "id": "when-clearing-happens"
+    },
+    {
+      "kind": "p",
+      "text": "Sidewalk snow removal takes place after eight or more centimetres of snow has accumulated and is generally complete within 48 hours. In significant weather events, clearing may take longer."
+    },
+    {
+      "kind": "p",
+      "text": "Maps of the designated routes and more information are at www.sarnia.ca/SnowRemoval."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Sarnia",
+      "title": "Winter Sidewalk Maintenance",
+      "url": "https://www.sarnia.ca/public-notices/winter-sidewalk-maintenance-4/",
+      "published": "2026-12-07",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

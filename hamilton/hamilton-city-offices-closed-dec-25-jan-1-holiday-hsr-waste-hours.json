@@ -1,0 +1,72 @@
+{
+  "slug": "hamilton-city-offices-closed-dec-25-jan-1-holiday-hsr-waste-hours",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Hamilton city offices close Dec. 25 to Jan. 1; HSR, waste and library hours listed",
+  "dek": "The City says offices reopen Jan. 4, 2027, and has posted holiday hours for transit, waste collection, libraries, recreation centres and more.",
+  "summary": "The City says offices reopen Jan. 4, 2027, and has posted holiday hours for transit, waste collection, libraries, recreation centres and more.",
+  "tldr": [
+    "All City of Hamilton administrative offices close Dec. 25, 2026 to Jan. 1, 2027 and reopen Jan. 4.",
+    "There is no garbage or blue box collection on Dec. 25 or Jan. 1, and affected routes move one day later.",
+    "HSR runs a special holiday service on Dec. 25, and routes 12 and 42 do not run on Dec. 25, Dec. 26 or Jan. 1."
+  ],
+  "whyItMatters": "Knowing holiday hours for waste pickup, buses and city services helps you plan around the closure.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-15",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Holiday Closures: City Hours and Services",
+  "seoDescription": "The City says offices reopen Jan. 4, 2027, and has posted holiday hours for transit, waste collection, libraries, recreation centres and more.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Hamilton said in a Dec. 15, 2026 media release that all City administrative offices will be closed from Dec. 25, 2026 to Jan. 1, 2027 and will reopen on Jan. 4, 2027. For emergencies involving roads, water mains, sewers, animals or health and safety issues, call 905-546-2489 (CITY)."
+    },
+    {
+      "kind": "section",
+      "heading": "Waste and recycling",
+      "id": "waste-and-recycling"
+    },
+    {
+      "kind": "p",
+      "text": "There is no garbage, blue box, green bin, yard waste or bulk collection on Dec. 25 or Jan. 1. Collection for affected routes happens one day later, and waste must be at the curb by 7 am. Bulk pickup will be suspended the weeks of Dec. 21 and Dec. 28, resuming the week of Jan. 4. Natural Christmas tree collection runs Jan. 4 to Jan. 15 on your regular collection day, with a limit of five trees."
+    },
+    {
+      "kind": "section",
+      "heading": "Transit",
+      "id": "transit"
+    },
+    {
+      "kind": "p",
+      "text": "On Dec. 25, HSR buses run a special holiday service, with the last trips leaving downtown at about 9 pm. Routes 12 Wentworth and 42 Mohawk East do not run on Dec. 25, Dec. 26 or Jan. 1. On Dec. 31, buses run a regular weekday schedule and are free after 6 pm."
+    },
+    {
+      "kind": "section",
+      "heading": "Libraries, recreation and other services",
+      "id": "libraries-recreation-and-other-services"
+    },
+    {
+      "kind": "p",
+      "text": "Hamilton Public Library branches are closed Dec. 20, 25, 26, 27, 28 and Jan. 1. Recreation centres, seniors centres and arenas are closed Dec. 25, 26 and Jan. 1, and close at 4 pm on Dec. 24 and 31. The Hamilton Farmers' Market is closed Dec. 25 to 29. Routine bylaw enforcement pauses from 4:30 pm Dec. 24 until 8 am Jan. 2."
+    },
+    {
+      "kind": "p",
+      "text": "A full list is on the City's What's Open, What's Closed page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Happy Holidays, Hamilton: What's open and what's closed at the City",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/happy-holidays-hamilton-whats-open-and-whats-closed-city-1",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

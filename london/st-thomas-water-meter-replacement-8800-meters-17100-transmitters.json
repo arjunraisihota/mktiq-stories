@@ -1,0 +1,67 @@
+{
+  "slug": "st-thomas-water-meter-replacement-8800-meters-17100-transmitters",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "St. Thomas begins replacing 8,800 water meters and 17,100 transmitters, City says Dec. 14",
+  "dek": "The new system will read meters automatically; only properties needing a new meter must book an appointment, and the work is free to residents.",
+  "summary": "The new system will read meters automatically; only properties needing a new meter must book an appointment, and the work is free to residents.",
+  "tldr": [
+    "St. Thomas has begun upgrading its water metering equipment, replacing about 8,800 meters and 17,100 transmitters.",
+    "Contractor Metercor Inc. will work in phases over several months, starting in late 2026.",
+    "There is no cost to residents, and only properties needing a new meter need to book an appointment."
+  ],
+  "whyItMatters": "St. Thomas homeowners may get a letter asking them to book a meter appointment.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:49",
+  "newsDate": "2026-12-14",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "St. Thomas Water Meter Upgrade What to Know",
+  "seoDescription": "The new system will read meters automatically; only properties needing a new meter must book an appointment, and the work is free to residents.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of St. Thomas said on Dec. 14 that it has begun upgrading water metering equipment across the community, replacing about 8,800 water meters and 17,100 transmitters."
+    },
+    {
+      "kind": "p",
+      "text": "The work is being done by Metercor Inc., the contractor selected by the City, alongside City water staff. Installations will take place in phases across St. Thomas, beginning in late 2026 and continuing over several months."
+    },
+    {
+      "kind": "section",
+      "heading": "What the new system does",
+      "id": "what-the-new-system-does"
+    },
+    {
+      "kind": "p",
+      "text": "The new Advanced Metering Infrastructure (AMI) system will automatically collect water meter readings, improve billing accuracy and help identify potential water leaks sooner. There is no cost to residents for the replacement or installation."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents need to do",
+      "id": "what-residents-need-to-do"
+    },
+    {
+      "kind": "p",
+      "text": "Only properties that need a new water meter will receive a letter from Metercor and need to book an appointment. Properties that need only a new exterior transmitter do not need to book an appointment, and access to the residence is not required."
+    },
+    {
+      "kind": "p",
+      "text": "Program details, appointment instructions and answers to frequently asked questions are on the City's AMI Water Meter Replacement Program webpage."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Thomas",
+      "title": "What Residents Need to Know About the City's Water Meter Upgrades",
+      "url": "https://www.stthomas.ca/news-and-media-releases/posts/what-residents-need-to-know-about-the-citys-water-meter-upgrades/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

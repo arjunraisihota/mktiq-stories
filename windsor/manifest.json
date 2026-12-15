@@ -1,6 +1,81 @@
 {
- "version": "2026-12-15T05:53:58.851Z",
+ "version": "2026-12-15T17:49:37.116Z",
  "stories": [
+  {
+   "slug": "amherstburg-fryer-street-closure-moves-south-of-pickering-drive-dec-15",
+   "v": "8799b52bb8",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "amherstburg-libro-centre-hockey-for-hospice-dec-27-29-walking-track-closed",
+   "v": "21d3f22eca",
+   "d": "2026-12-12"
+  },
+  {
+   "slug": "amherstburg-municipal-offices-closed-dec-24-to-jan-1-libro-centre-holiday-hours",
+   "v": "f1e98f5d4e",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "amherstburg-scam-alert-fake-fire-department-toy-drive-phone-calls",
+   "v": "c460d8c4e0",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "kingsville-2027-draft-budget-45-45-increase-average-household-opp-contract",
+   "v": "7c71d9b9e9",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "kingsville-on-street-parking-bans-72-hours-35-dollar-fine-winter-control",
+   "v": "fdddab6d25",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "kingsville-winter-2027-drop-in-programs-open-gym-pickleball-parents-and-tots",
+   "v": "22b9039ff3",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "lakeshore-council-asks-county-for-county-road-22-update-feb-23",
+   "v": "478b01ab54",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "lakeshore-council-dec-8-robb-dales-drain-watermain-design-2027-budget-jan-28-29",
+   "v": "2f7a31ca86",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "lakeshore-seeks-residents-for-five-committees-apply-by-jan-5",
+   "v": "d06681706e",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "lasalle-12-days-of-holiday-fire-safety-dec-12-23",
+   "v": "b408b1fc21",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "lasalle-vollmer-centre-holiday-hours-swim-skate-schedule",
+   "v": "7e79cc8efd",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "leamington-council-dec-15-2027-fee-schedule-k9-animal-control-nature-fresh-farms-centre",
+   "v": "4f99ded1da",
+   "d": "2026-12-12"
+  },
+  {
+   "slug": "leamington-council-dec-8-heritage-designation-notices-drain-reports",
+   "v": "8983256ad0",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "tecumseh-snow-season-tips-public-works-dec-14",
+   "v": "0801bedd56",
+   "d": "2026-12-14"
+  },
   {
    "slug": "things-to-do-windsor-this-weekend-dec-11-13-2026",
    "v": "57ec5d56a5",
@@ -37,9 +112,19 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "windsor-candlelight-christmas-carols-on-strings-our-lady-of-assumption-dec-19",
+   "v": "b22d307d18",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "windsor-catholic-high-school-grade-8-open-houses-december-9-10-15",
    "v": "d8bf3191a7",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "windsor-chrysler-theatre-elf-movie-night-dec-18",
+   "v": "38b73b98e8",
+   "d": "2026-12-15"
   },
   {
    "slug": "windsor-council-awards-h4-housing-hub-contract-400-wyandotte-150-beds",
@@ -72,6 +157,16 @@
    "d": "2026-11-30"
   },
   {
+   "slug": "windsor-essex-warden-and-windsor-mayor-meet-regional-collaboration",
+   "v": "9408e1d653",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "windsor-ewswa-public-drop-off-depot-scale-construction-delays-dec-7-19",
+   "v": "f1f98b451c",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "windsor-fancsy-family-hospital-design-presentation-meetings-final-proposals-mid-2027",
    "v": "a76b71c2fe",
    "d": "2026-12-14"
@@ -95,6 +190,11 @@
    "slug": "windsor-gordie-howe-bridge-multi-use-path-winter-hours-sandwich-street-entrance",
    "v": "8a42d75cff",
    "d": "2026-07-24"
+  },
+  {
+   "slug": "windsor-gordie-howe-bridge-replica-towers-bright-lights-jackson-park-photo-contest",
+   "v": "2e6d466748",
+   "d": "2026-12-15"
   },
   {
    "slug": "windsor-gordie-howe-international-bridge-opened-july-27-tolls-breakaway",
@@ -257,6 +357,11 @@
    "d": "2026-11-30"
   },
   {
+   "slug": "windsor-regional-hospital-stroke-distinction-award-dec-15",
+   "v": "e8db64d81e",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "windsor-santas-holiday-skate-and-donate-city-hall-square-dec-17",
    "v": "a64c449109",
    "d": "2026-12-14"
@@ -302,6 +407,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "windsor-st-clair-college-social-justice-legal-studies-research-showcase-dec-8",
+   "v": "4631ef6828",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "windsor-st-clair-college-vet-tech-2027-calendar-adoptable-cats-dogs-15",
    "v": "94412c4c6e",
    "d": "2026-12-08"
@@ -325,6 +435,11 @@
    "slug": "windsor-university-of-windsor-art-students-holiday-murals-ronald-mcdonald-house",
    "v": "23ce48df9b",
    "d": "2026-12-14"
+  },
+  {
+   "slug": "windsor-willistead-manor-holiday-tours-wednesdays-sundays-december-2026",
+   "v": "411ee813e6",
+   "d": "2026-12-15"
   },
   {
    "slug": "windsor-wrh-cancer-centre-patients-kildare-road-shuttle-parking-metropolitan-campus",

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:59.010Z",
+ "version": "2026-12-15T17:49:37.091Z",
  "stories": [
   {
    "slug": "kitchener-2051-official-plan-engagement-national-award",
@@ -15,6 +15,11 @@
    "slug": "kitchener-approves-home-rebate-program-natural-gas-customers",
    "v": "c8626eee07",
    "d": "2026-12-14"
+  },
+  {
+   "slug": "kitchener-athletic-awards-2027-nominations-open-feb-3",
+   "v": "ee7daba1e6",
+   "d": "2026-12-15"
   },
   {
    "slug": "kitchener-breithaupt-centre-pool-is-back-in-regular-operation",
@@ -65,6 +70,11 @@
    "slug": "kitchener-fire-12-days-of-holiday-fire-safety-tips",
    "v": "164e1fbabc",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "kitchener-fire-cabin-fire-manitou-drive-encampment-dec-13",
+   "v": "09fe932438",
+   "d": "2026-12-13"
   },
   {
    "slug": "kitchener-fire-gas-leak-queens-boulevard-fischer-hallman-house-fire-december",
@@ -192,6 +202,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "kitchener-utilities-2027-water-sewer-stormwater-gas-rates",
+   "v": "ecbf503dfd",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "kitchener-utilities-natural-gas-supply-rate-decrease-october-1-2026",
    "v": "944348227e",
    "d": "2026-09-24"
@@ -217,6 +232,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "kitchener-yellowbirch-drive-shed-fire-dec-14",
+   "v": "2debdf40a6",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "kw-titans-join-canadian-elite-basketball-league-kitchener-the-aud",
    "v": "8ea36461be",
    "d": "2026-12-01"
@@ -227,9 +247,54 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "waterloo-2027-staff-budget-4-98-per-cent-tax-increase",
+   "v": "de9961b3a0",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "waterloo-2027-water-sanitary-stormwater-rates-up-5-4-per-cent",
+   "v": "db521d040f",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "waterloo-laurier-giving-is-golden-blood-drive-jan-27",
+   "v": "93bcaa39ea",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "waterloo-region-christmas-tree-curbside-collection-jan-9-16-free-waterloo-site-drop-off",
+   "v": "4970d5ed2b",
+   "d": "2026-11-24"
+  },
+  {
    "slug": "waterloo-region-high-performance-development-standards-pilot-program-kitchener-developers",
    "v": "4b5bab9f68",
    "d": "2026-11-06"
+  },
+  {
+   "slug": "waterloo-watspeed-cibc-three-year-agreement-tech-horizons-feb-10",
+   "v": "568984323f",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "wilmot-council-dec-15-considers-neville-street-new-hamburg-surplus-land-transfer",
+   "v": "dcac28736b",
+   "d": "2026-12-01"
+  },
+  {
+   "slug": "wilmot-township-festive-season-facility-hours-dec-24-jan-1",
+   "v": "6c9d9dd9a2",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "woolwich-seeks-proposals-to-redevelop-township-lands-in-downtown-elmira",
+   "v": "4eacd4ee36",
+   "d": "2026-11-17"
+  },
+  {
+   "slug": "woolwich-winter-parking-ban-4-to-9-a-m-overnight-permits-elmira-breslau",
+   "v": "0ec3a9257d",
+   "d": "2026-11-26"
   }
  ],
  "removed": [

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:59.025Z",
+ "version": "2026-12-15T17:49:37.100Z",
  "stories": [
   {
    "slug": "forest-blue-coast-district-school-250000-donation-athletic-field",
@@ -55,6 +55,16 @@
    "slug": "sarnia-city-committee-volunteer-applications-close-january-4-2027",
    "v": "210244dd58",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "sarnia-clearwater-park-community-ice-rink-proposal-advances",
+   "v": "7287b264f8",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "sarnia-committee-of-the-whole-seven-2027-meetings-from-january-11",
+   "v": "e445b54a21",
+   "d": "2026-12-14"
   },
   {
    "slug": "sarnia-council-refers-43-6-million-2027-police-budget-back-to-board",
@@ -197,6 +207,11 @@
    "d": "2026-12-02"
   },
   {
+   "slug": "sarnia-st-clair-region-flood-outlook-dec-15-18",
+   "v": "b188be5d42",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "sarnia-st-john-fisher-forest-school-addition-funding",
    "v": "2bff1ff25b",
    "d": "2026-09-09"
@@ -230,6 +245,11 @@
    "slug": "sarnia-winter-recreation-registration-opens-dec-15-adult-programs-strangway-centre",
    "v": "82be0a56c2",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "sarnia-winter-sidewalk-snow-clearing-designated-routes-eight-centimetres",
+   "v": "e466923aee",
+   "d": "2026-12-07"
   }
  ],
  "removed": []

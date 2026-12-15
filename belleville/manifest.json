@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:58.997Z",
+ "version": "2026-12-15T17:49:37.132Z",
  "stories": [
   {
    "slug": "belleville-155-pinnacle-street-minor-variance-12-units-dec-17",
@@ -24,6 +24,16 @@
   {
    "slug": "belleville-city-hall-carillon-repaired-holiday-melody-9-noon-3-6",
    "v": "bbcefa6ce3",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "belleville-council-dec-14-thurlow-park-naming-food-truck-bylaw",
+   "v": "6482b64703",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "belleville-council-dec-14-water-wastewater-rates-3-percent",
+   "v": "265ce26c94",
    "d": "2026-12-14"
   },
   {
