@@ -1,0 +1,69 @@
+{
+  "slug": "mississauga-province-of-ontario-completes-hazel-mccallion-line-track",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-11"
+  },
+  "headline": "Province of Ontario completes Hazel McCallion Line track and guideway work",
+  "homeHeadline": "Ontario completes Hazel McCallion Line track and guideway work",
+  "dek": "The Province of Ontario says track installation and elevated guideway construction on the Hazel McCallion Line are finished, with the line serving Mississauga and Brampton.",
+  "summary": "Province of Ontario reports Hazel McCallion Line track and elevated guideway construction are complete.",
+  "tldr": [
+    "The Province of Ontario has finished track installation and elevated guideway construction on the line.",
+    "Test vehicles have travelled along Hurontario Street during testing, according to a Hitachi Rail Canada comment.",
+    "Transdev Canada says it is preparing for operations so the line can move to passenger service."
+  ],
+  "whyItMatters": "Residents of Mississauga and Brampton are expected to gain a new transit option once the line begins passenger service.",
+  "whatsNext": "Under Metrolinx's leadership, Transdev Canada and its teams are preparing for operations ahead of passenger service.",
+  "publishedAt": "2026-12-11",
+  "publishedTime": "19:30",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Hazel McCallion Line track and guideway work complete",
+  "seoDescription": "The Province of Ontario has completed track installation and elevated guideway construction on the Hazel McCallion Line serving Mississauga and Brampton.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Province of Ontario reports that track installation and elevated guideway construction for the Hazel McCallion Line are finished. The line serves Mississauga and Brampton, and testing has included trains running on Hurontario Street."
+    },
+    {
+      "kind": "facts",
+      "caption": "Vehicle figures from the Alstom statement",
+      "rows": [
+        {
+          "label": "Light rail vehicles supplied",
+          "value": "25 Citadis Spirit"
+        },
+        {
+          "label": "Place of manufacture",
+          "value": "Brampton, Ontario"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What stakeholders said",
+      "id": "reaction"
+    },
+    {
+      "kind": "quote",
+      "text": "Every milestone achieved in construction and testing brings us one step closer to delivering a new transit experience for the communities of Mississauga and Brampton.",
+      "attribution": "Arthur Nicolet, CEO, Transdev Canada"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Province of Ontario",
+      "title": "Stakeholders Respond to Ontario Completing Track Installation and Elevated Guideway Construction for Hazel McCallion Line",
+      "url": "https://news.ontario.ca/en/backgrounder/1008393/stakeholders-respond-to-ontario-completing-track-installation-and-elevated-guideway-construction-for-hazel-mccallion-line",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}
