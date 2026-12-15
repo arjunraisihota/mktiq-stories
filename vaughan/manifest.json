@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T21:56:30.514Z",
+ "version": "2026-12-15T04:17:10.128Z",
  "stories": [
   {
    "slug": "things-to-do-vaughan-this-weekend-dec-11-13-2026",
@@ -30,6 +30,16 @@
    "slug": "vaughan-council-agenda-dec-15-2026",
    "v": "a8b5ac9671",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "vaughan-flavours-winter-2027-19-restaurants-jan-20-feb-3",
+   "v": "7e721e57b7",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "vaughan-holiday-waste-collection-christmas-trees-double-up-days-2027",
+   "v": "e722d3dfe7",
+   "d": "2026-12-09"
   },
   {
    "slug": "vaughan-hotel-occupancy-q3-2026-87-per-cent-161782-room-nights",
@@ -97,6 +107,11 @@
    "d": "2026-12-09"
   },
   {
+   "slug": "vaughan-winter-maintenance-plowing-targets-main-roads-four-hours",
+   "v": "d3b92ddcdf",
+   "d": "2026-12-13"
+  },
+  {
    "slug": "vaughan-yonge-street-watermain-replacement-steeles-to-arnold-ahead-of-subway-extension",
    "v": "abb5238c1b",
    "d": "2026-12-07"
@@ -105,6 +120,11 @@
    "slug": "vaughan-york-catholic-district-school-board-early-facilitation-information-evening-jan-28",
    "v": "c90c0baf67",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "vaughan-youth-career-clinics-jan-feb-2027-community-centres",
+   "v": "18e03024a1",
+   "d": "2026-12-10"
   }
  ],
  "removed": []

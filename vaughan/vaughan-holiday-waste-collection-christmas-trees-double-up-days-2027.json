@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "vaughan-holiday-waste-collection-christmas-trees-double-up-days-2027",
+  "headline": "Vaughan moves Christmas and New Year's Day garbage pickup to Saturdays",
+  "dek": "Friday collection on December 25 and January 1 shifts to the next day, and real Christmas trees are picked up in January.",
+  "summary": "Friday collection on December 25 and January 1 shifts to the next day, and real Christmas trees are picked up in January.",
+  "tldr": [
+    "Friday, Dec. 25 collection moves to Saturday, Dec. 26, and Friday, Jan. 1 moves to Saturday, Jan. 2.",
+    "Real trees are collected on your regular day in the weeks of Jan. 5 and Jan. 12, 2027, in blue and yellow zones only.",
+    "Double-Up Days allow six garbage items with no tags, during the week of Jan. 5 or Jan. 12 depending on collection day."
+  ],
+  "whyItMatters": "Households on Friday routes need to put their waste out a day later over the holidays.",
+  "publishedAt": "2026-12-14",
+  "publishedTime": "23:55",
+  "newsDate": "2026-12-09",
+  "author": "VaughanIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Vaughan holiday garbage pickup and Christmas trees",
+  "seoDescription": "Friday collection on December 25 and January 1 shifts to the next day, and real Christmas trees are picked up in January.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "There is no waste collection in Vaughan on Friday, December 25, 2026, or Friday, January 1, 2027. Collection for December 25 moves to Saturday, December 26, and collection for January 1 moves to Saturday, January 2."
+    },
+    {
+      "kind": "section",
+      "heading": "Christmas trees",
+      "id": "christmas-trees"
+    },
+    {
+      "kind": "p",
+      "text": "Real Christmas trees are collected on your scheduled collection day in the weeks of January 5 and January 12, 2027, in blue and yellow zones only. Remove tinsel, ornaments and stands, do not bag the tree, and keep it off the road and snowbanks. Trees taller than two metres should be cut in half. Artificial trees go out as bagged garbage."
+    },
+    {
+      "kind": "section",
+      "heading": "Double-Up Days",
+      "id": "double-up-days"
+    },
+    {
+      "kind": "p",
+      "text": "Households can put out up to six garbage items instead of three, with no paid tags needed, during the week of January 5 or January 12, depending on their scheduled collection day. Items must be at the curb by 7 a.m., and crews do not return for late items."
+    },
+    {
+      "kind": "p",
+      "text": "Vaughan does not run recycling collection. Recycling questions go to Miller Waste Systems at 1-855-752-3762."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "Your Guide to Waste Collection this Holiday Season",
+      "url": "https://www.vaughan.ca/news/your-guide-waste-collection-holiday-season",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}

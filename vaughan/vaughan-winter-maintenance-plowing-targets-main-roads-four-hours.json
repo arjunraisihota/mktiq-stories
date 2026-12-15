@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "vaughan-winter-maintenance-plowing-targets-main-roads-four-hours",
+  "headline": "Vaughan aims to clear main roads within four hours of a snowfall ending",
+  "dek": "The City starts plowing at five centimetres of snow and targets residential roads within 12 hours.",
+  "summary": "The City starts plowing at five centimetres of snow and targets residential roads within 12 hours.",
+  "tldr": [
+    "Plowing starts once five centimetres of snow has built up.",
+    "Targets after snow stops: main roads in four hours, residential roads in 12, all municipal roads in 16.",
+    "Windrow crews follow up to four hours after plowing and clear only part of the driveway entrance."
+  ],
+  "whyItMatters": "Residents know when to expect their street and driveway entrance to be cleared.",
+  "publishedAt": "2026-12-14",
+  "publishedTime": "23:55",
+  "newsDate": "2026-12-13",
+  "author": "VaughanIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "How fast Vaughan plows roads after a snowfall",
+  "seoDescription": "The City starts plowing at five centimetres of snow and targets residential roads within 12 hours.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Vaughan has more than 300 pieces of winter maintenance equipment. Before a storm, crews spray brine on roads to stop black ice from forming."
+    },
+    {
+      "kind": "p",
+      "text": "Plowing begins once five centimetres of snow has built up. Main roads are plowed first for emergency and transit vehicles. After the snow stops, the City aims to finish main roads within four hours, residential roads within 12 hours and all municipal roads within 16 hours."
+    },
+    {
+      "kind": "section",
+      "heading": "Driveways and sidewalks",
+      "id": "driveways-and-sidewalks"
+    },
+    {
+      "kind": "p",
+      "text": "Windrow-clearing units go out up to four hours after roads are plowed. They clear only part of the driveway entrance, enough for a car to get through, and do not clear windrows left by sidewalk plows or hardened snow and ice. Sidewalks on main roads are cleared before residential streets."
+    },
+    {
+      "kind": "p",
+      "text": "The snow hotline is 905-879-7669, and details are at vaughan.ca/snow."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "What to Expect from Vaughan's Winter Services",
+      "url": "https://www.vaughan.ca/news/what-expect-vaughans-winter-services",
+      "published": "2026-12-13",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

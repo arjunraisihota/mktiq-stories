@@ -1,0 +1,54 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "vaughan-youth-career-clinics-jan-feb-2027-community-centres",
+  "headline": "Vaughan adds youth career clinics at four community centres in early 2027",
+  "dek": "Free sessions for youth aged 14 and older cover City jobs, resume reviews and mock interviews.",
+  "summary": "Free sessions for youth aged 14 and older cover City jobs, resume reviews and mock interviews.",
+  "tldr": [
+    "Sessions run 4 to 7 p.m. on Jan. 19, Jan. 28, Feb. 8 and Feb. 23.",
+    "Youth get free resume reviews, mock interviews and job search help.",
+    "Participants should bring a resume."
+  ],
+  "whyItMatters": "Young people looking for a first job can meet City staff and learn about seasonal and recreation positions.",
+  "publishedAt": "2026-12-14",
+  "publishedTime": "23:55",
+  "newsDate": "2026-12-10",
+  "author": "VaughanIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Vaughan youth career clinics, January and February",
+  "seoDescription": "Free sessions for youth aged 14 and older cover City jobs, resume reviews and mock interviews.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Vaughan is holding Youth Career Clinics in early 2027 for youth aged 14 and older. Participants learn about seasonal, volunteer and other jobs with the City, including in Recreation Services."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Tuesday, January 19: Chancellor Community Centre, 350 Ansley Grove Rd.",
+        "Thursday, January 28: Maple Community Centre, 10190 Keele St.",
+        "Monday, February 8: Al Palladini Community Centre, 9201 Islington Ave.",
+        "Tuesday, February 23: Carrville Community Centre, 655 Thomas Cook Ave."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Each session runs from 4 p.m. to 7 p.m. Free one-on-one help includes resume reviews, mock interviews, job search support, application guidance and entrepreneurship resources. Details are at vaughan.ca/careers."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Vaughan",
+      "title": "More Dates Added: Attend an Upcoming Youth Career Clinic to Learn About Employment Opportunities with the City",
+      "url": "https://www.vaughan.ca/news/more-dates-added-attend-upcoming-youth-career-clinic-learn-about-employment-opportunities-city",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}
