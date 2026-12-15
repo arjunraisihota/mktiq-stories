@@ -1,0 +1,89 @@
+{
+  "slug": "hamilton-mcmaster-investigates-cyber-incident-involving-personal",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "headline": "McMaster investigates cyber incident involving personal information",
+  "homeHeadline": "McMaster investigates cyber incident involving personal information",
+  "dek": "McMaster University published an update on Thursday, December 10, 2026, about an investigation into personal information posted online. Some current and former students and employees may be affected.",
+  "summary": "McMaster is investigating an online posting of personal information and will notify anyone affected directly.",
+  "tldr": [
+    "Current and former students and employees may be affected by the incident.",
+    "University operations, services and systems are running as usual.",
+    "Individuals whose sensitive personal information may have been impacted will be offered 24 months of credit monitoring through Equifax."
+  ],
+  "whyItMatters": "Students and employees who may be affected should watch for suspicious messages and check their financial accounts.",
+  "whatsNext": "The university will notify affected individuals directly about the personal information that may be involved and the support available.",
+  "publishedAt": "2026-12-14",
+  "publishedTime": "23:30",
+  "newsDate": "2026-12-10",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "seoTitle": "McMaster University cybersecurity incident: what to know",
+  "seoDescription": "McMaster University published an update on Thursday, December 10, 2026, about an investigation into personal information posted online.",
+  "keyDates": [
+    {
+      "date": "2026-11-27",
+      "precision": "day",
+      "label": "University first alerted to a potential incident",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "McMaster publishes update on the cybersecurity incident",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "McMaster opened an investigation after someone without authorization posted personal details online. The university first received an alert on Friday, November 27, 2026, and published this update on Thursday, December 10, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "It brought in outside cybersecurity specialists, informed authorities and began looking into the matter. Operations, services and systems are running as usual while the team determines what was affected."
+    },
+    {
+      "kind": "section",
+      "heading": "Who is affected",
+      "id": "affected"
+    },
+    {
+      "kind": "p",
+      "text": "Some current and former students and employees may be affected. The university will contact anyone whose personal information is involved, and questions can go to incident@mcmaster.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents should do",
+      "id": "actions"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Be alert for suspicious emails, text messages and phone calls, especially requests for personal information.",
+        "Monitor financial accounts for unusual activity.",
+        "Use strong, unique passwords and multi-factor authentication where available.",
+        "Report unusual activity through the McMaster client services portal.",
+        "Report suspected fraud and cybercrime to the Canadian Anti-Fraud Centre."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "McMaster University",
+      "title": "Cybersecurity Incident",
+      "url": "https://news.mcmaster.ca/incident-december-2026/",
+      "retrieved": "2026-12-14",
+      "published": "2026-12-10"
+    }
+  ]
+}
