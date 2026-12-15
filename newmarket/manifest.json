@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T05:53:58.767Z",
+ "version": "2026-12-15T16:35:18.411Z",
  "stories": [
   {
    "slug": "east-gwillimbury-official-plan-approved-in-part-for-hospital",
@@ -20,11 +20,6 @@
    "slug": "newmarket-835-gorham-street-blue-door-14-affordable-transitional-units-complete",
    "v": "53bac42172",
    "d": "2026-12-03"
-  },
-  {
-   "slug": "newmarket-849-gorham-street-20-townhouses-site-plan-under-review",
-   "v": "3f3f7c3a09",
-   "d": "2026-12-14"
   },
   {
    "slug": "newmarket-committee-dec-7-2027-user-fees-schedules-effective-jan-1-mulock-park-financial-summary",
@@ -132,5 +127,7 @@
    "d": "2026-12-09"
   }
  ],
- "removed": []
+ "removed": [
+  "newmarket-849-gorham-street-20-townhouses-site-plan-under-review"
+ ]
 }
