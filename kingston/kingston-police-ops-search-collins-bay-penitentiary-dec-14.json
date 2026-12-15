@@ -1,0 +1,54 @@
+{
+  "slug": "kingston-police-ops-search-collins-bay-penitentiary-dec-14",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Kingston Police, OPP search near Collins Bay Penitentiary Dec. 14; no public risk",
+  "dek": "Residents can expect more police in the area on Dec. 14 during a search tied to an ongoing investigation.",
+  "summary": "Residents can expect more police in the area on Dec. 14 during a search tied to an ongoing investigation.",
+  "tldr": [
+    "Kingston Police, assisted by the OPP, are searching near Collins Bay Penitentiary on Dec. 14.",
+    "The search relates to an ongoing investigation.",
+    "Police say there is no risk to public safety."
+  ],
+  "whyItMatters": "Residents nearby will see more police than usual.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:55",
+  "newsDate": "2026-12-14",
+  "author": "KingstonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kingston Police Search Near Collins Bay Penitentiary",
+  "seoDescription": "Residents can expect more police in the area on Dec. 14 during a search tied to an ongoing investigation.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Kingston Police said in a Dec. 14 release that residents can expect an increased police presence in the area of Collins Bay Penitentiary that day."
+    },
+    {
+      "kind": "p",
+      "text": "Members of the Kingston Police, with assistance from the Ontario Provincial Police, are conducting a search. Police said the search is in relation to an ongoing investigation."
+    },
+    {
+      "kind": "p",
+      "text": "To protect the integrity of the investigation, no further information was available at the time of the release."
+    },
+    {
+      "kind": "p",
+      "text": "Police said there is no risk to public safety."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Kingston Police",
+      "title": "Increased police presence in area of Collins Bay Penitentiary",
+      "url": "https://www.kingstonpolice.ca/news/posts/increased-police-presence-in-area-of-collins-bay-penitentiary/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "policeDesk": true
+}

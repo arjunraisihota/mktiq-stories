@@ -1,0 +1,65 @@
+{
+  "slug": "guelph-police-warn-spoofed-email-direct-deposit-fraud",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Guelph Police warn of spoofed-email fraud after $6,000 pay redirected, Dec. 14",
+  "dek": "Guelph Police urge businesses and residents to watch for spoofed emails after $6,000 in pay was redirected from a woman's account.",
+  "summary": "Guelph Police urge businesses and residents to watch for spoofed emails after $6,000 in pay was redirected from a woman's account.",
+  "tldr": [
+    "Guelph Police warned on Dec.",
+    "14 of an increase in frauds using spoofed emails.",
+    "A Guelph woman had $6,000 in pay redirected.",
+    "The matter remains under investigation."
+  ],
+  "whyItMatters": "Employers and employees can be targeted by fake direct-deposit change requests.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "12:55",
+  "newsDate": "2026-12-14",
+  "author": "GuelphIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph Police Warn of Spoofed Email Fraud",
+  "seoDescription": "Guelph Police urge businesses and residents to watch for spoofed emails after $6,000 in pay was redirected from a woman's account.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Guelph Police Service said on Dec. 14 that it is urging businesses and individuals to be aware of a recent increase in frauds that use spoofed emails."
+    },
+    {
+      "kind": "p",
+      "text": "Police say a Guelph woman had $6,000 in pay redirected from her bank account. She spoke to her supervisor, who recalled receiving an email believed to be from the employee asking to change the employee's direct deposit information to a different account. The matter remains under investigation."
+    },
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how-it-works"
+    },
+    {
+      "kind": "p",
+      "text": "Scammers disguise an email address to look like it comes from a trusted source by changing one letter or symbol. That makes recipients more likely to click links, follow instructions or share sensitive information such as passwords."
+    },
+    {
+      "kind": "section",
+      "heading": "Police advice",
+      "id": "police-advice"
+    },
+    {
+      "kind": "p",
+      "text": "Companies generally do not ask for your username or password. Do not click anything in an unsolicited email or text, check email addresses, URLs and spelling carefully, and never open attachments from someone you do not know. Police also recommend turning on two-factor authentication wherever it is offered and being careful about what you share on social media, since details such as pet names or important dates can help scammers guess passwords."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Guelph Police Service",
+      "title": "Beware of increase in spoof emails",
+      "url": "https://www.guelphpolice.ca/news/posts/beware-of-increase-in-spoof-emails/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "policeDesk": true
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T17:49:37.091Z",
+ "version": "2026-12-15T17:56:05.936Z",
  "stories": [
   {
    "slug": "kitchener-2051-official-plan-engagement-national-award",
@@ -177,6 +177,11 @@
    "d": "2026-12-01"
   },
   {
+   "slug": "kitchener-police-seek-suspect-knife-robbery-lorraine-avenue-heritage-drive-dec-13",
+   "v": "3284989baf",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "kitchener-police-seek-two-people-serious-assault-victoria-street-north-weber-street-west-november-22",
    "v": "d1f9ba521a",
    "d": "2026-12-05"
@@ -230,6 +235,16 @@
    "slug": "kitchener-winter-skating-city-hall-rink-overnight-parking-snow-rules",
    "v": "8f781c0487",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "kitchener-wrps-pedestrian-collision-fairway-road-north-river-road-east",
+   "v": "23912e7c31",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "kitchener-wrps-robbery-arrest-king-street-west-francis-street-north",
+   "v": "d0d8c1c269",
+   "d": "2026-12-15"
   },
   {
    "slug": "kitchener-yellowbirch-drive-shed-fire-dec-14",
