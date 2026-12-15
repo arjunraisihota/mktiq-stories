@@ -1,0 +1,92 @@
+{
+  "slug": "kitchener-approves-home-rebate-program-natural-gas-customers",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "headline": "Kitchener approves home rebate program for natural gas customers",
+  "homeHeadline": "Kitchener approves home rebate program for natural gas customers",
+  "dek": "In its Key Decisions summary for Monday, December 14, 2026, the City of Kitchener reported that Council approved a locally delivered home energy rebate program for eligible Kitchener Utilities natural gas customers.",
+  "summary": "Council approved a home energy rebate program for eligible Kitchener Utilities natural gas customers.",
+  "tldr": [
+    "Rebates are generally aligned with Ontario's Home Renovation Savings Program, which offers up to 30 per cent of eligible project costs.",
+    "Each customer can receive no more than $5,000 under the program.",
+    "The program takes effect Friday, January 1, 2027, with a launch targeted for early 2027."
+  ],
+  "whyItMatters": "Eligible natural gas customers may be able to offset some of the cost of energy-saving upgrades to their homes.",
+  "whatsNext": "Details on eligibility, available rebates and how to apply will be shared as program details are finalized.",
+  "publishedAt": "2026-12-14",
+  "publishedTime": "22:14",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener Utilities home rebate program 2027",
+  "seoDescription": "In its Key Decisions summary for Monday, December 14, 2026, the City of Kitchener reported that Council approved a locally delivered home energy rebate",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Kitchener Utilities Home Rebate Program takes effect",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the program covers",
+      "id": "covers"
+    },
+    {
+      "kind": "p",
+      "text": "The program is delivered in partnership with Reep Green Solutions and provides financial incentives for eligible home upgrades. Eligible upgrades include the following."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Windows",
+        "Doors",
+        "Insulation",
+        "Air sealing",
+        "Smart thermostats",
+        "Heat pumps"
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "Rebate limits",
+      "rows": [
+        {
+          "label": "Rebate rate",
+          "value": "Generally aligned with Ontario's Home Renovation Savings Program, up to 30 per cent of eligible project costs"
+        },
+        {
+          "label": "Maximum per customer",
+          "value": "$5,000"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Timing",
+      "id": "timing"
+    },
+    {
+      "kind": "p",
+      "text": "The City is targeting an early 2027 launch, with an effective date of Friday, January 1, 2027. For more information, read report INS-2026-410."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Key Decisions of Kitchener Council: December 14, 2026",
+      "url": "https://www.kitchener.ca/news/posts/key-decisions-of-kitchener-council-december-14-2026/",
+      "retrieved": "2026-12-14",
+      "published": "2026-12-14"
+    }
+  ],
+  "relatedStories": [
+    "kitchener-plan-to-support-local-and-protect-jobs-tariff-trade-task-force"
+  ]
+}
