@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T05:05:28.795Z",
+ "version": "2026-12-15T04:08:13.979Z",
  "stories": [
   {
    "slug": "city-of-oshawa-online-services-paused-website-maintenance",
@@ -34,6 +34,11 @@
   {
    "slug": "oshawa-durham-york-energy-centre-capacity-160000-tonnes-approved",
    "v": "f2034f64ab",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "oshawa-fire-services-12-days-holiday-fire-safety-dec-12-23",
+   "v": "b3b9aa40d2",
    "d": "2026-12-11"
   },
   {

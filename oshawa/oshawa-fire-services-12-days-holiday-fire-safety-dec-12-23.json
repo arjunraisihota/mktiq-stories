@@ -1,0 +1,76 @@
+{
+  "publishedAt": "2026-12-14",
+  "publishedTime": "23:45",
+  "neighbourhoods": [],
+  "townWide": true,
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "oshawa-fire-services-12-days-holiday-fire-safety-dec-12-23",
+  "headline": "Oshawa Fire Services shares a holiday fire safety tip each day to December 23",
+  "dek": "The 12 Days of Holiday Fire Safety campaign runs from December 12 to 23, 2026.",
+  "summary": "Oshawa Fire Services is sharing a daily holiday fire safety tip from December 12 to 23.",
+  "tldr": [
+    "Topics run from holiday lights on December 12 to lithium-ion batteries on December 23.",
+    "Ontario Fire Marshal data shows November to January has the most residential fire deaths.",
+    "Last holiday season, Ontario had 33 fatal fires and 38 fire deaths."
+  ],
+  "whyItMatters": "The holidays are the riskiest time of year for deadly house fires in Ontario.",
+  "newsDate": "2026-12-11",
+  "author": "OshawaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "seoTitle": "Oshawa's 12 Days of Holiday Fire Safety, Dec. 12 to 23",
+  "seoDescription": "Oshawa Fire Services shares daily holiday fire safety tips from December 12 to 23, 2026, on smoke alarms, cooking, candles and more.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Oshawa Fire Services is taking part in the 12 Days of Holiday Fire Safety campaign. From December 12 to 23, fire departments across Ontario share a daily safety tip, and Oshawa Fire Services posts videos on X."
+    },
+    {
+      "kind": "section",
+      "heading": "The daily topics",
+      "id": "topics"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "December 12: holiday lights",
+        "December 13: tree watering",
+        "December 14: candles and decorations",
+        "December 15: smoke alarms",
+        "December 16: carbon monoxide alarms",
+        "December 17: extension cords",
+        "December 18: fire blankets",
+        "December 19: home fire escape plans",
+        "December 20: cooking safety",
+        "December 21: heating sources",
+        "December 22: smoking",
+        "December 23: lithium-ion batteries"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario Fire Marshal data shows the months from November to January have the most residential fire deaths. Cooking is the top cause of home fires, and careless smoking is the top cause of fatal fires. Last holiday season, from November 2025 to January 2026, Ontario had 33 fatal fires and 38 fire deaths."
+    },
+    {
+      "kind": "p",
+      "text": "Smoke alarms should be tested monthly, with batteries replaced each year and the alarms replaced after 10 years. Carbon monoxide alarms belong outside all sleeping areas and on every storey. More is at oshawa.ca/fire."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Put fire safety first during the holidays",
+      "url": "https://www.oshawa.ca/news/posts/put-fire-safety-first-during-the-holidays/",
+      "retrieved": "2026-12-14",
+      "published": "2026-12-11"
+    }
+  ]
+}

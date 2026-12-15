@@ -1,0 +1,81 @@
+{
+  "publishedAt": "2026-12-14",
+  "publishedTime": "23:45",
+  "neighbourhoods": [],
+  "townWide": true,
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "brampton-transit-holiday-service-dec-21-to-jan-3",
+  "headline": "Brampton Transit runs holiday service from December 21 to January 3",
+  "dek": "Some routes are reduced, the 199 UTM Express and 200 series school specials are suspended, and regular service resumes January 4, 2027.",
+  "summary": "Brampton Transit is on holiday hours from December 21, 2026, to January 3, 2027.",
+  "tldr": [
+    "Christmas Day and New Year's Day run Sunday/holiday service.",
+    "The 199 UTM Express and 200 series school specials are suspended until January 4, 2027.",
+    "Lost and Found closes at noon on December 24 and reopens January 4."
+  ],
+  "whyItMatters": "Riders should check the day's schedule before travelling over the holidays.",
+  "newsDate": "2026-12-14",
+  "author": "BramptonIQ Newsroom",
+  "topic": "transit",
+  "seoTitle": "Brampton Transit holiday service, Dec. 21 to Jan. 3",
+  "seoDescription": "Brampton Transit runs holiday service from December 21, 2026, to January 3, 2027, with some routes reduced or suspended.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Regular Brampton Transit service resumes",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Brampton Transit is running holiday service hours from December 21, 2026, to January 3, 2027, with some reduced service. Regular service resumes on Monday, January 4, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Day by day",
+      "id": "schedule"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "December 21: reduced weekday service",
+        "December 24: reduced weekday service",
+        "December 25: Sunday/holiday service",
+        "December 26: Saturday service",
+        "December 27: Sunday/holiday service",
+        "December 28: reduced weekday service",
+        "December 31: reduced weekday service with extended New Year's Eve service",
+        "January 1: Sunday/holiday service",
+        "January 2: Saturday service",
+        "January 3: Sunday/holiday service"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Route changes and closures",
+      "id": "routes"
+    },
+    {
+      "kind": "p",
+      "text": "Weekday schedules on the 501 Züm Queen and 511/511C Züm Steeles are adjusted. The 199 UTM Express and the 200 series school specials are suspended until January 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The Clark and Sandalwood facilities, including Lost and Found, close at noon on December 24, 2026, and reopen on January 4, 2027. The transit service centres and contact centre are closed on December 25 and January 1. Trip planning help is at 905-874-2999."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "2026 Reduced Holiday Service",
+      "url": "https://www.brampton.ca/EN/residents/transit/service-alerts/Pages/Transit-Updates.aspx",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}
