@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "belleville Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "belleville-holiday-waste-collection-changes-christmas-new-years-corrected-dates",
+  "headline": "Belleville posts holiday waste collection changes, with corrected New Year's dates",
+  "dek": "Collection moves one day earlier on Tuesday to Friday routes in both Christmas week and New Year's week.",
+  "summary": "Collection moves one day earlier on Tuesday to Friday routes in both Christmas week and New Year's week.",
+  "tldr": [
+    "Christmas week collection shifts earlier by one day for Tuesday to Friday routes, Dec. 21 to 24.",
+    "New Year's week collection also moves one day earlier, Dec. 28 to 31.",
+    "The City says earlier printed and portal dates for New Year's week were incorrect."
+  ],
+  "whyItMatters": "Knowing the right pickup day keeps bins from missing collection over the holidays.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-08",
+  "author": "belleville Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Belleville Holiday Waste Collection Changes",
+  "seoDescription": "Collection moves one day earlier on Tuesday to Friday routes in both Christmas week and New Year's week.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Belleville posted its holiday waste collection changes on Dec. 8, 2026. In both Christmas week and New Year's week, collection for Tuesday to Friday routes moves one day earlier."
+    },
+    {
+      "kind": "section",
+      "heading": "Christmas week (Dec. 21 to 25)",
+      "id": "christmas-week-dec-21-to-25-"
+    },
+    {
+      "kind": "p",
+      "text": "Tuesday collection moves to Monday, Dec. 21, 2026. Wednesday collection moves to Tuesday, Dec. 22, Thursday collection moves to Wednesday, Dec. 23, and Friday collection moves to Thursday, Dec. 24."
+    },
+    {
+      "kind": "section",
+      "heading": "New Year's week (Dec. 28 to Jan. 1)",
+      "id": "new-year-s-week-dec-28-to-jan-1-"
+    },
+    {
+      "kind": "p",
+      "text": "The City says the curbside waste collection portal and the fall information booklet previously communicated incorrect New Year's week collection dates. The correct schedule is: Tuesday collection moved to Monday, Dec. 28, 2026, Wednesday to Tuesday, Dec. 29, Thursday to Wednesday, Dec. 30, and Friday to Thursday, Dec. 31."
+    },
+    {
+      "kind": "p",
+      "text": "The curbside waste collection portal will also list the updated collection schedule."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Belleville",
+      "title": "Holiday Waste Collection Changes",
+      "url": "https://www.belleville.ca/news/posts/holiday-waste-collection-changes/",
+      "published": "2026-12-08",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "sarnia Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "sarnia-bioindustrial-innovation-canada-915000-forest-bioeconomy",
+  "headline": "Sarnia's Bioindustrial Innovation Canada gets $915,000 for forest bioeconomy work",
+  "dek": "The federal grant will fund a national effort, run from Sarnia, to match new forest bioeconomy technologies with unused industrial sites.",
+  "summary": "The federal grant will fund a national effort, run from Sarnia, to match new forest bioeconomy technologies with unused industrial sites.",
+  "tldr": [
+    "Bioindustrial Innovation Canada in Sarnia will receive $915,000 from Natural Resources Canada.",
+    "The project is called the Bio-Industrial Commercialization Bridge.",
+    "It is one of four Ontario forest sector projects sharing up to $6.8 million."
+  ],
+  "whyItMatters": "A Sarnia organization will lead a national project aimed at bringing new forest-based industries to underused industrial sites.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-27",
+  "author": "sarnia Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Sarnia Group Gets $915,000 for Forest Bioeconomy Work",
+  "seoDescription": "The federal grant will fund a national effort, run from Sarnia, to match new forest bioeconomy technologies with unused industrial sites.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Natural Resources Canada said on Nov. 27, 2026, that Bioindustrial Innovation Canada, located in Sarnia, will receive $915,000 through the Forest Innovation Program. Pauline Rochefort, Parliamentary Secretary to the Secretary of State (Rural Development), announced up to $6.8 million for four forest sector projects in Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "The project",
+      "id": "the-project"
+    },
+    {
+      "kind": "p",
+      "text": "The project is called the Bio-Industrial Commercialization Bridge. The organization will deliver a national initiative to speed up the commercialization of emerging forest bioeconomy technologies, according to a federal backgrounder."
+    },
+    {
+      "kind": "p",
+      "text": "The work will identify underused industrial infrastructure and forest feedstock opportunities, then assess and match promising technologies with suitable sites and value chains."
+    },
+    {
+      "kind": "section",
+      "heading": "Part of a wider strategy",
+      "id": "part-of-a-wider-strategy"
+    },
+    {
+      "kind": "p",
+      "text": "The announcement highlighted the release of the country's first comprehensive strategy for the forest sector. The department said the strategy is supported by a proposed investment of $6.5 billion in Budget 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The department said some of the funding in the announcement remains subject to approval and final due diligence."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Natural Resources Canada",
+      "title": "Backgrounder: Forest Sector Strategy for Canada: Investments in Ontario",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/backgrounder-forest-sector-strategy-for-canada-investments-in-ontario.html",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oshawa Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oshawa-parking-lot-4-46-athol-street-west-no-longer-city-run",
+  "headline": "Oshawa no longer runs downtown Parking Lot 4 at 46 Athol Street West",
+  "dek": "Since Nov. 30, the City is no longer responsible for Lot 4; it points drivers to Lot 16, Lot 50 and two downtown parking garages.",
+  "summary": "Since Nov. 30, the City is no longer responsible for Lot 4; it points drivers to Lot 16, Lot 50 and two downtown parking garages.",
+  "tldr": [
+    "The City of Oshawa announced on Nov. 9, 2026, that it would stop managing Parking Lot 4 at 46 Athol Street West.",
+    "The change took effect Nov. 30, 2026; the City no longer operates or maintains the lot.",
+    "Municipal options nearby include Lot 16, Lot 50 and the Centre Street and Mary Street parking garages."
+  ],
+  "whyItMatters": "Downtown Oshawa drivers who used Lot 4 need to know which municipal lots and garages remain available.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-09",
+  "author": "oshawa Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa Parking Lot 4 on Athol St. No Longer City-Run",
+  "seoDescription": "Since Nov. 30, the City is no longer responsible for Lot 4; it points drivers to Lot 16, Lot 50 and two downtown parking garages.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Oshawa announced on Nov. 9, 2026, that effective Nov. 30, 2026, it is no longer responsible for the management, operation or maintenance of Parking Lot 4 at 46 Athol Street West."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to park instead",
+      "id": "where-to-park-instead"
+    },
+    {
+      "kind": "p",
+      "text": "The City listed these municipal parking options: Lot 16, on Athol Street between Celina Street and Albert Street; Lot 50, south of The Robert McLaughlin Art Gallery on Queen Street; the Centre Street Parking Garage, on Centre Street between King Street and Bond Street; and the Mary Street Parking Garage at 1 Mary Street North."
+    },
+    {
+      "kind": "p",
+      "text": "Other municipal lots and on-street parking are available throughout downtown Oshawa."
+    },
+    {
+      "kind": "section",
+      "heading": "More information",
+      "id": "more-information"
+    },
+    {
+      "kind": "p",
+      "text": "Details on municipal parking are at oshawa.ca/DowntownParking, or residents can call Service Oshawa at 905-436-3311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Changes to Parking Lot 4 operations effective November 30",
+      "url": "https://www.oshawa.ca/news/posts/changes-to-parking-lot-4-operations-effective-november-30/",
+      "published": "2026-11-09",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

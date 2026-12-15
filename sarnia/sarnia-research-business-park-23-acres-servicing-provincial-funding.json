@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "sarnia Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "sarnia-research-business-park-23-acres-servicing-provincial-funding",
+  "headline": "Sarnia to service 23 acres at its Research and Business Park with $1.5M in provincial help",
+  "dek": "A $3.57 million city project will add water, sewer, gas, electrical and a new access road, supported by $1.5 million from the province.",
+  "summary": "A $3.57 million city project will add water, sewer, gas, electrical and a new access road, supported by $1.5 million from the province.",
+  "tldr": [
+    "The City of Sarnia is moving forward with a $3.57 million investment at the municipally owned Sarnia Research and Business Park.",
+    "Ontario is providing $1.5 million through the Southwestern Ontario Development Fund.",
+    "The project will service about 23 acres and add a new access road."
+  ],
+  "whyItMatters": "More serviced, shovel-ready land can help Sarnia attract new businesses and jobs.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "sarnia Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Sarnia Research Park Land to Be Serviced",
+  "seoDescription": "A $3.57 million city project will add water, sewer, gas, electrical and a new access road, supported by $1.5 million from the province.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Sarnia-Lambton Economic Partnership reported on Dec. 14, 2026, that the City of Sarnia is moving forward with a $3.57 million investment to expand serviced, shovel-ready commercial land at the municipally owned Sarnia Research and Business Park."
+    },
+    {
+      "kind": "p",
+      "text": "The province is supporting the project with $1.5 million through the Regional Development Program's Southwestern Ontario Development Fund."
+    },
+    {
+      "kind": "section",
+      "heading": "What will be built",
+      "id": "what-will-be-built"
+    },
+    {
+      "kind": "p",
+      "text": "The project will service approximately 23 acres of land with essential infrastructure, including water, sewer, gas and electrical services. A new access road will also connect the lands to the existing Research Park and neighbouring roadway."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters",
+      "id": "why-it-matters"
+    },
+    {
+      "kind": "p",
+      "text": "The partnership says the investment supports the City of Sarnia's economic development priorities by increasing the availability of development-ready land. It is meant to help attract new businesses, support business expansion and create opportunities for future investment and job growth in Sarnia-Lambton."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Sarnia-Lambton Economic Partnership",
+      "title": "Ontario Supports $3.5 Million Investment to Expand Shovel-Ready Land in Sarnia",
+      "url": "https://www.sarnialambton.on.ca/news-events/ontario-supports-3-5-million-investment-to-expand-shovel-ready-land-in-sarnia",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

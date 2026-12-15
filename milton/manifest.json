@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T04:08:13.967Z",
+ "version": "2026-12-15T05:53:58.829Z",
  "stories": [
   {
    "slug": "conservation-halton-christmas-tree-drop-off-jan-9-2027",
@@ -82,6 +82,11 @@
    "d": "2026-10-12"
   },
   {
+   "slug": "milton-drop-in-skating-milton-sports-centre-sherwood-prices-registration-72-hours",
+   "v": "09e7e92c9d",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "milton-hdsb-plan-elementary-utilization-154-per-cent-2040-boundary-reviews-milton-heights-martin-street",
    "v": "89e91ef0d8",
    "d": "2025-12-01"
@@ -95,6 +100,11 @@
    "slug": "milton-hpg-precision-manufacturer-6670-fifth-line-derry-green-200-employees",
    "v": "461b64886c",
    "d": "2026-10-21"
+  },
+  {
+   "slug": "milton-james-snow-parkway-six-lanes-britannia-to-407-review-to-jan-28",
+   "v": "64191a07fb",
+   "d": "2026-12-14"
   },
   {
    "slug": "milton-lia-pereira-trennt-michaud-pairs-bronze-grand-prix-final",
@@ -130,6 +140,11 @@
    "slug": "milton-transit-fares-rise-jan-1-2027",
    "v": "7c7a1e6b7c",
    "d": "2026-11-26"
+  },
+  {
+   "slug": "milton-transit-new-route-32-tremaine-south-jan-3",
+   "v": "b11063dd75",
+   "d": "2026-12-14"
   },
   {
    "slug": "milton-transit-route-31-fifth-line-derry-green-weekday-peak-school-extra-route-56-sept-8",

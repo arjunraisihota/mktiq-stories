@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-western-strong-program-1-3-million-newcomer-youth-mental-health",
+  "headline": "Western gets $1.3 million to expand STRONG mental health program for newcomer youth",
+  "dek": "Public Health Agency of Canada funding will train clinicians at settlement agencies to run the program for immigrant and refugee youth.",
+  "summary": "Public Health Agency of Canada funding will train clinicians at settlement agencies to run the program for immigrant and refugee youth.",
+  "tldr": [
+    "The Public Health Agency of Canada is giving $1.3 million to phase three of Western's STRONG program.",
+    "STRONG is a 10-session program for immigrant and refugee youth focused on coping, problem-solving and emotional regulation.",
+    "The next phase trains clinicians in mental health organizations and newcomer settlement agencies."
+  ],
+  "whyItMatters": "The program is based at Western's child and youth clinic and aims to bring mental health support to newcomer agencies in the community.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "london Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Western gets $1.3M for newcomer youth mental health",
+  "seoDescription": "Public Health Agency of Canada funding will train clinicians at settlement agencies to run the program for immigrant and refugee youth.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Western University's STRONG program, which supports the mental health of young newcomers to Canada, will receive $1.3 million from the Public Health Agency of Canada, Western News reported. The funding was announced December 14 at an event on Western's campus."
+    },
+    {
+      "kind": "p",
+      "text": "The money is part of a new $14.8-million federal investment in mental health programs and projects."
+    },
+    {
+      "kind": "section",
+      "heading": "What STRONG does",
+      "id": "what-strong-does"
+    },
+    {
+      "kind": "p",
+      "text": "STRONG, short for Supporting Transition Resilience of Newcomer Groups, is a 10-session, school-based program for immigrant and refugee youth that focuses on emotional regulation, problem-solving and coping skills. It runs out of Western's Mary J. Wright Child and Youth Development Clinic."
+    },
+    {
+      "kind": "section",
+      "heading": "What the funding pays for",
+      "id": "what-the-funding-pays-for"
+    },
+    {
+      "kind": "p",
+      "text": "The next phase will focus on training and expanding the program in the community, so that clinicians can support newcomers through mental health organizations and newcomer settlement agencies."
+    },
+    {
+      "kind": "p",
+      "text": "The program was piloted in spring 2018 in two Ontario school boards."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Western University",
+      "title": "Western receives funding to address newcomer mental health",
+      "url": "https://news.westernu.ca/2026/12/newcomer-youth-mental-health-strong-program/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

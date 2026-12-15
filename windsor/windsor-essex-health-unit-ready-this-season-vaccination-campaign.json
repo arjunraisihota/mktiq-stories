@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "windsor-essex-health-unit-ready-this-season-vaccination-campaign",
+  "headline": "Windsor-Essex health unit urges holiday vaccines in Ready This Season campaign",
+  "dek": "WECHU and other southwestern Ontario health units are encouraging residents to consider seasonal vaccines before holiday gatherings.",
+  "summary": "WECHU and other southwestern Ontario health units are encouraging residents to consider seasonal vaccines before holiday gatherings.",
+  "tldr": [
+    "WECHU is part of the Ready This Season immunization campaign across southwestern Ontario.",
+    "Medical Officer of Health Dr. Mehdi Aloosh called seasonal vaccination one of the most effective ways to reduce serious illness.",
+    "Residents without their seasonal shots can talk to a health care provider or pharmacist."
+  ],
+  "whyItMatters": "Windsor-Essex residents heading into holiday gatherings are being reminded there is still time to get seasonal vaccines.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-30",
+  "author": "windsor Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor-Essex health unit: get Ready This Season",
+  "seoDescription": "WECHU and other southwestern Ontario health units are encouraging residents to consider seasonal vaccines before holiday gatherings.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Windsor-Essex County Health Unit and other public health units across southwestern Ontario are asking residents what being \"Ready This Season\" means to them, in a release issued in Windsor-Essex County on November 30, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "Ready This Season is a joint immunization campaign backed by medical officers of health in the region. It encourages people to think about their own reasons for staying healthy, learn about vaccine options and make an informed choice."
+    },
+    {
+      "kind": "p",
+      "text": "\"Seasonal vaccination remains one of the most effective ways to reduce the risk of serious illness and help protect those most vulnerable in our community,\" said Dr. Mehdi Aloosh, Medical Officer of Health for the Windsor-Essex County Health Unit."
+    },
+    {
+      "kind": "section",
+      "heading": "Still time to get vaccinated",
+      "id": "still-time-to-get-vaccinated"
+    },
+    {
+      "kind": "p",
+      "text": "Residents who have not yet received their recommended seasonal immunizations are encouraged to speak with a health care provider or pharmacist about what is recommended for their age, health and circumstances."
+    },
+    {
+      "kind": "p",
+      "text": "The health units also advise staying home when sick, washing hands, covering coughs and sneezes, and considering a well-fitting mask if you have symptoms or have been exposed. More information is at ReadyThisSeason.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor-Essex County Health Unit",
+      "title": "Local public health units ask: What does being Ready This Season mean to you?",
+      "url": "https://www.wechu.org/newsroom/news-releases/2026/local-public-health-units-ask-what-does-being-ready-season-mean-you",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

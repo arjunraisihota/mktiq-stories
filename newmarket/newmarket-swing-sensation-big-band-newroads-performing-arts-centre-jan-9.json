@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "newmarket-swing-sensation-big-band-newroads-performing-arts-centre-jan-9",
+  "headline": "Big band show Swing Sensation comes to NewRoads Performing Arts Centre Jan. 9",
+  "dek": "A 17-piece orchestra will play Glenn Miller, Benny Goodman and other swing-era hits; all seats are $55 plus tax.",
+  "summary": "A 17-piece orchestra will play Glenn Miller, Benny Goodman and other swing-era hits; all seats are $55 plus tax.",
+  "tldr": [
+    "The Town of Newmarket presents Swing Sensation on Jan. 9, 2027, from 7:30 to 10:30 p.m.",
+    "The show is at the NewRoads Performing Arts Centre, 505 Pickering Crescent.",
+    "All seats are $55 plus tax."
+  ],
+  "whyItMatters": "It is a ticketed Town of Newmarket event close to home in the new year.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Swing Sensation Big Band Show in Newmarket Jan. 9",
+  "seoDescription": "A 17-piece orchestra will play Glenn Miller, Benny Goodman and other swing-era hits; all seats are $55 plus tax.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket is presenting Swing Sensation on Jan. 9, 2027, from 7:30 to 10:30 p.m. at the NewRoads Performing Arts Centre, 505 Pickering Crescent, according to the town's event listing."
+    },
+    {
+      "kind": "p",
+      "text": "The show features a 17-piece orchestra led by Ross Wooldridge, described in the listing as Canada's Clarinet King. The listing says the orchestra has performed at GTA venues including the Redwood Theatre, the Toronto Jazz Festival and the Beaches Jazz Festival."
+    },
+    {
+      "kind": "section",
+      "heading": "The program",
+      "id": "the-program"
+    },
+    {
+      "kind": "p",
+      "text": "Swing Sensation is billed as a big band era retrospective of the greatest hits of bandleaders such as Glenn Miller, Benny Goodman, Artie Shaw, Les Brown and Tommy Dorsey. Songs named in the listing include In the Mood, Let's Dance, Skyliner, Begin the Beguine, Stardust and Sing, Sing, Sing."
+    },
+    {
+      "kind": "section",
+      "heading": "Tickets",
+      "id": "tickets"
+    },
+    {
+      "kind": "p",
+      "text": "All seats are $55 plus tax. Tickets are sold online through the town's ticketing site, secure1.tixhub.com/newmarket."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "The Town of Newmarket Presents: Swing Sensation",
+      "url": "https://www.newmarket.ca/community-and-culture/events-meetings/2027-01-09-town-newmarket-presents-swing-sensation",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

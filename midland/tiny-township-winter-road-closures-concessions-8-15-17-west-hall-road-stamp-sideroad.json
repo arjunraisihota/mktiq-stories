@@ -1,0 +1,53 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "midland Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "tiny-township-winter-road-closures-concessions-8-15-17-west-hall-road-stamp-sideroad",
+  "headline": "Tiny Township closes hills on Concessions 8, 15 and 17 West, Hall Road and Stamp Sideroad",
+  "dek": "The road sections get no winter maintenance and are closed for the winter until further notice.",
+  "summary": "The road sections get no winter maintenance and are closed for the winter until further notice.",
+  "tldr": [
+    "Tiny Township has closed hills on Concessions 8, 15 and 17 West and Hall Road for the winter.",
+    "Most of Stamp Sideroad is also closed.",
+    "The sections get no winter maintenance and stay closed until further notice."
+  ],
+  "whyItMatters": "Drivers in Tiny need to plan around these unplowed hills for the rest of the winter.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-02",
+  "author": "midland Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Tiny Township winter road closures: Hall Rd, Stamp Sdrd",
+  "seoDescription": "The road sections get no winter maintenance and are closed for the winter until further notice.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Township of Tiny has closed the hills on Concessions 8, 15 and 17 West, Hall Road and most of Stamp Sideroad for the winter months, the Township said in a public notice on November 2, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The Township said there is no winter maintenance on these sections of road."
+    },
+    {
+      "kind": "p",
+      "text": "The closures are in effect and will remain in place until further notice."
+    },
+    {
+      "kind": "p",
+      "text": "A PDF copy of the public notice is posted with the item on the Township's news and updates page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of Tiny",
+      "title": "Annual Winter Road Closures for sections of Concessions 8, 15, and 17 West, Hall Road, and Stamp Sideroad",
+      "url": "https://www.tiny.ca/news-updates/annual-winter-road-closures-sections-concessions-8-15-and-17-west-hall-road-and-2",
+      "published": "2026-11-02",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

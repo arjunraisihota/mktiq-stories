@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-gordon-avenue-sewer-local-access-only-construction-spring-2027",
+  "headline": "Gordon Avenue to be local access only during London sewer work starting spring 2027",
+  "dek": "The City of London will install a new sewer line and venting on Gordon Avenue, with construction expected from spring to summer 2027.",
+  "summary": "The City of London will install a new sewer line and venting on Gordon Avenue, with construction expected from spring to summer 2027.",
+  "tldr": [
+    "London is installing a new sewer line for homes on Gordon Avenue, plus venting to cut sewer gases.",
+    "Gordon Avenue will be closed to through traffic with local access only during construction.",
+    "The project is being tendered this winter; construction is expected spring to summer 2027."
+  ],
+  "whyItMatters": "Gordon Avenue residents face driveway disruptions and a local-access-only street once construction begins.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "london Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Gordon Avenue sewer work in London set for 2027",
+  "seoDescription": "The City of London will install a new sewer line and venting on Gordon Avenue, with construction expected from spring to summer 2027.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London held a project update meeting on Thursday, December 10, 2026, on its Gordon Avenue sewer project, and has posted the meeting boards online. The Get Involved London project page was last updated on December 11."
+    },
+    {
+      "kind": "p",
+      "text": "The City is installing a new sewer line for homes on Gordon Avenue. Existing private drain connections will be disconnected from the trunk sewer and reconnected to the local sanitary sewer. Extra underground venting is being added to help reduce sewer gases in the neighbourhood, and the street will be repaved at the end."
+    },
+    {
+      "kind": "section",
+      "heading": "Traffic and driveway impacts",
+      "id": "traffic-and-driveway-impacts"
+    },
+    {
+      "kind": "p",
+      "text": "Gordon Avenue will be closed to through traffic with local access only. There will be some disruptions to driveway access at different points, and a designated parking area will be available when that happens. A construction notice will be issued before work begins."
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "p",
+      "text": "The City finalized the design in fall 2026 and the project is being tendered this winter. Construction is expected to start in spring 2027, subject to tender and approvals, and end in summer 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Residents with accessibility needs, such as level entry or advance notice to arrange access, are asked to contact the project manager through the project page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London (Get Involved London)",
+      "title": "Gordon Avenue Sewer Design Update",
+      "url": "https://getinvolved.london.ca/gordon",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

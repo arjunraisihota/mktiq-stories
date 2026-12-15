@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "barrie Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "barrie-551-565-yonge-street-14-storey-475-units-neighbourhood-meeting-jan-7",
+  "headline": "14-storey, 475-unit building proposed at 551–565 Yonge Street in Barrie; meeting Jan. 7",
+  "dek": "The mixed-use proposal in Ward 4 would include 186 square metres of commercial space and 488 parking spaces; a virtual meeting is set for Jan. 7.",
+  "summary": "The mixed-use proposal in Ward 4 would include 186 square metres of commercial space and 488 parking spaces; a virtual meeting is set for Jan. 7.",
+  "tldr": [
+    "A 14-storey mixed-use building with 475 homes is proposed at 551–565 Yonge Street in Barrie's Ward 4.",
+    "The plan includes 186 square metres of commercial space and 488 parking spaces.",
+    "A virtual neighbourhood meeting is set for Thursday, Jan. 7, 2027, at 5 p.m."
+  ],
+  "whyItMatters": "At 475 homes it is a large housing proposal for Barrie's Ward 4, and residents can ask questions on Jan. 7.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-26",
+  "author": "barrie Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "551-565 Yonge Street Barrie: 14 storeys, 475 units",
+  "seoDescription": "The mixed-use proposal in Ward 4 would include 186 square metres of commercial space and 488 parking spaces; a virtual meeting is set for Jan. 7.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A 14-storey mixed-use building with 475 residential units is proposed at 551–565 Yonge Street, according to the City of Barrie's proposed developments page for the site, which shows the file with the applicant as of November 26, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The building would include 186 square metres of commercial space and 488 parking spaces. The site is in Ward 4, and the applicant is One Urban."
+    },
+    {
+      "kind": "section",
+      "heading": "Applications",
+      "id": "applications"
+    },
+    {
+      "kind": "p",
+      "text": "The proposal involves an Official Plan Amendment and a Zoning By-law Amendment. Both are listed as being in the pre-application public consultation phase."
+    },
+    {
+      "kind": "section",
+      "heading": "Neighbourhood meeting",
+      "id": "neighbourhood-meeting"
+    },
+    {
+      "kind": "p",
+      "text": "A neighbourhood meeting is set for Thursday, January 7, 2027, at 5 p.m., held virtually on Zoom. Registration is through the City's page for the proposal."
+    },
+    {
+      "kind": "p",
+      "text": "The public meeting, General Committee meeting and Council meeting are all still to be scheduled."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "551–565 Yonge Street",
+      "url": "https://www.barrie.ca/planning-building-infrastructure/development/proposed-developments/551-565-yonge-street",
+      "published": "2026-11-26",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "niagarafalls Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "niagara-falls-public-library-cloudlibrary-kobo-integration",
+  "headline": "Niagara Falls library ebooks can now be sent straight to a Kobo",
+  "dek": "Cardholders can borrow from CloudLibrary and send the ebook to a Kobo e-reader without wires or a desktop computer.",
+  "summary": "Cardholders can borrow from CloudLibrary and send the ebook to a Kobo e-reader without wires or a desktop computer.",
+  "tldr": [
+    "CloudLibrary and Kobo are now integrated, the Niagara Falls Public Library says.",
+    "Cardholders can borrow a CloudLibrary ebook and send it to a Kobo with one tap.",
+    "Staff appointments are available for anyone who needs help."
+  ],
+  "whyItMatters": "Niagara Falls Public Library cardholders with Kobo e-readers no longer need a computer to load library ebooks.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "niagarafalls Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls library ebooks now work on Kobo",
+  "seoDescription": "Cardholders can borrow from CloudLibrary and send the ebook to a Kobo e-reader without wires or a desktop computer.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Niagara Falls Public Library said on Dec. 4, 2026, that its CloudLibrary ebook service now works directly with Kobo e-readers."
+    },
+    {
+      "kind": "p",
+      "text": "Cardholders can borrow an ebook from CloudLibrary with their Niagara Falls Public Library card and send it instantly to a Kobo, with no wires or desktop computer required."
+    },
+    {
+      "kind": "p",
+      "text": "To use it, readers connect their Kobo account to their CloudLibrary account, then send a borrowed ebook to the Kobo with one tap."
+    },
+    {
+      "kind": "section",
+      "heading": "Help",
+      "id": "help"
+    },
+    {
+      "kind": "p",
+      "text": "The library says anyone who needs help can book an appointment with a staff member or follow CloudLibrary's own instructions. The main Victoria Avenue Library is at 4848 Victoria Avenue."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara Falls Public Library",
+      "title": "CloudLibrary and Kobo have finally integrated",
+      "url": "https://www.nflibrary.ca/news/posts/cloudlibrary-and-kobo-have-finally-integrated/",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

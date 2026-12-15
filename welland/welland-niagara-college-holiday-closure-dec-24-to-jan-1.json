@@ -1,0 +1,53 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "welland-niagara-college-holiday-closure-dec-24-to-jan-1",
+  "headline": "Niagara College, including its Welland campus, closes Dec. 24 to Jan. 1",
+  "dek": "The college will be closed for the holidays from Dec. 24 through Jan. 1 and reopen on Monday, Jan. 4.",
+  "summary": "The college will be closed for the holidays from Dec. 24 through Jan. 1 and reopen on Monday, Jan. 4.",
+  "tldr": [
+    "Niagara College is closed from Dec. 24, 2026, to Jan. 1, 2027, inclusive.",
+    "It reopens on Monday, Jan. 4, 2027.",
+    "The college's Welland Campus is at 100 Niagara College Boulevard."
+  ],
+  "whyItMatters": "Students, staff and visitors to the Welland campus need to know when the college is shut over the holidays.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "WellandIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara College holiday closure Dec. 24 to Jan. 1",
+  "seoDescription": "The college will be closed for the holidays from Dec. 24 through Jan. 1 and reopen on Monday, Jan. 4.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Niagara College lists a holiday closure on its events calendar running from Dec. 24, 2026, to Jan. 1, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The college says it is closed for the holidays from Dec. 24 until Jan. 1, inclusive, and will reopen on Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The closure covers the college as a whole, including its Welland Campus at 100 Niagara College Boulevard."
+    },
+    {
+      "kind": "p",
+      "text": "The college points people to its important dates schedule at niagaracollege.ca/dates for full details."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara College",
+      "title": "Holiday Closure 2026 – 2027",
+      "url": "https://www.niagaracollege.ca/event/holiday-closure-2026-2027-12242026/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

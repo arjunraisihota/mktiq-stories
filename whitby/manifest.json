@@ -1,10 +1,25 @@
 {
- "version": "2026-12-13T18:46:11.858Z",
+ "version": "2026-12-15T05:53:59.109Z",
  "stories": [
+  {
+   "slug": "whitby-2027-budget-timeline-draft-january-deliberations-february-march",
+   "v": "224cff1a79",
+   "d": "2026-12-01"
+  },
   {
    "slug": "whitby-brock-street-vacant-buildings-demolition-temporary-downtown-parking",
    "v": "2b912015da",
    "d": "2026-09-02"
+  },
+  {
+   "slug": "whitby-columbus-road-widening-brooklin-closed-country-lane-to-cedarbrook-trail",
+   "v": "1be9486b14",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "whitby-council-2026-2030-members-by-ward",
+   "v": "b05a81fd65",
+   "d": "2026-11-01"
   },
   {
    "slug": "whitby-council-dec-14-zoning-amendments-draft-plan-extension",
@@ -27,9 +42,19 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "whitby-durham-region-transit-free-rides-new-years-eve-7-pm-to-8-am",
+   "v": "92bdfdad08",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "whitby-durham-york-energy-centre-160000-tonnes-approved",
    "v": "4a6ea94068",
    "d": "2026-12-12"
+  },
+  {
+   "slug": "whitby-fallen-firefighter-memorial-civic-park-spring-2027",
+   "v": "4b3afced3b",
+   "d": "2026-11-01"
   },
   {
    "slug": "whitby-fieldgate-sports-complex-opened-september-12-pickleball-programs-rentals",
@@ -77,6 +102,16 @@
    "d": "2026-12-09"
   },
   {
+   "slug": "whitby-mayor-opposes-ontario-utility-board-changes-elexicon-32-per-cent",
+   "v": "bb20e2fa5e",
+   "d": "2026-11-13"
+  },
+  {
+   "slug": "whitby-new-business-openings-quarterly-list-rustic-board-jersey-mikes-food-basics",
+   "v": "6e78bb9860",
+   "d": "2026-12-01"
+  },
+  {
    "slug": "whitby-north-american-steel-25000-industrial-energy-challenge-grant-natural-gas",
    "v": "afe63a333e",
    "d": "2026-09-29"
@@ -92,9 +127,24 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "whitby-renews-cao-matt-gaskell-contract-2026-2030-strategic-plan",
+   "v": "0193875a45",
+   "d": "2026-11-30"
+  },
+  {
+   "slug": "whitby-salvation-army-food-bank-donations-710-mcquay-thrift-store-brock-street",
+   "v": "a857a4fce4",
+   "d": "2026-12-01"
+  },
+  {
    "slug": "whitby-special-council-dec-17-orientation-session-clerk-legal-enforcement-no-decisions",
    "v": "4aa222a680",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "whitby-thickson-woods-transfer-ontario-nature-invasive-species-strategy-early-2027",
+   "v": "703f2689d8",
+   "d": "2026-12-01"
   },
   {
    "slug": "whitby-traffic-calming-requests-new-policy-process-eligible-town-roads",
@@ -105,6 +155,11 @@
    "slug": "whitby-wild-fork-store-permanently-closed-leaving-canada",
    "v": "7e77721394",
    "d": "2026-12-13"
+  },
+  {
+   "slug": "whitby-winter-maintenance-review-seniors-windrow-registration-deadline-stays",
+   "v": "8a6cdde576",
+   "d": "2026-12-14"
   }
  ],
  "removed": [

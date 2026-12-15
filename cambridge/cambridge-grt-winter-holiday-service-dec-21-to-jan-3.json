@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "cambridge-grt-winter-holiday-service-dec-21-to-jan-3",
+  "headline": "Grand River Transit winter holiday service runs Dec. 21 to Jan. 3 for Cambridge riders",
+  "dek": "Extra school and campus trips are removed and holiday-day schedules change, while MobilityPLUS subscription trips are cancelled on statutory holidays.",
+  "summary": "Extra school and campus trips are removed and holiday-day schedules change, while MobilityPLUS subscription trips are cancelled on statutory holidays.",
+  "tldr": [
+    "Winter holiday service starts Monday, Dec. 21 and runs to Sunday, Jan. 3.",
+    "Extra trips on routes serving schools, colleges and universities are removed.",
+    "MobilityPLUS subscription trips are cancelled on statutory holidays."
+  ],
+  "whyItMatters": "Cambridge residents who ride Grand River Transit over the break need to plan around reduced extra trips and holiday-day schedules.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-08",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "GRT winter holiday service Dec. 21 to Jan. 3",
+  "seoDescription": "Extra school and campus trips are removed and holiday-day schedules change, while MobilityPLUS subscription trips are cancelled on statutory holidays.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Grand River Transit said in a service notice dated Dec. 8, 2026 that winter holiday service starts on Monday, Dec. 21 and runs to Sunday, Jan. 3."
+    },
+    {
+      "kind": "section",
+      "heading": "What changes",
+      "id": "what-changes"
+    },
+    {
+      "kind": "p",
+      "text": "Extra trips are removed on a number of routes that serve schools, colleges and universities. There are also schedule changes on Christmas Eve, Christmas Day, Boxing Day, New Year's Eve and New Year's Day."
+    },
+    {
+      "kind": "p",
+      "text": "All MobilityPLUS subscription trips will be cancelled on statutory holidays."
+    },
+    {
+      "kind": "p",
+      "text": "Riders can find full details on the Grand River Transit website. Winter service begins Monday, Jan. 4."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Grand River Transit",
+      "title": "Holiday service on Monday, Dec. 21",
+      "url": "https://www.grt.ca/alerts-and-detours/posts/holiday-service-on-monday-dec-21/",
+      "published": "2026-12-08",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

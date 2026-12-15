@@ -1,0 +1,65 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "pickering-snow-clearing-sidewalks-24-hours-13-urban-routes-parks-not-maintained",
+  "headline": "Pickering winter rules: clear your sidewalk within 24 hours of a snowfall",
+  "dek": "Pickering's winter control page reminds property owners to clear sidewalks within 24 hours and not to park over sidewalks during plowing.",
+  "summary": "Pickering's winter control page reminds property owners to clear sidewalks within 24 hours and not to park over sidewalks during plowing.",
+  "tldr": [
+    "Under By-law 6650/06, owners must clear snow and ice from sidewalks within 24 hours after a snowfall.",
+    "Pickering plows roads on 13 urban routes and 2 rural routes, with collector roads and bus routes first.",
+    "Most park paths are not maintained in winter."
+  ],
+  "whyItMatters": "Knowing who clears what helps residents avoid fines and keeps sidewalks passable.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pickering Sidewalk Snow Rules: Clear Within 24 Hours",
+  "seoDescription": "Pickering's winter control page reminds property owners to clear sidewalks within 24 hours and not to park over sidewalks during plowing.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Pickering's Snow Removal and Clearing page sets out who is responsible for roads, sidewalks and park paths."
+    },
+    {
+      "kind": "p",
+      "text": "Under the Ice and Snow Clearing By-law 6650/06, property owners must clear snow and ice from their sidewalks within 24 hours after a snowfall."
+    },
+    {
+      "kind": "p",
+      "text": "The City asks drivers not to park over the sidewalk, which blocks sidewalk clearing machines. Stopping a vehicle over a sidewalk is prohibited under the Traffic and Parking By-law, and vehicles could be fined."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the City plows",
+      "id": "where-the-city-plows"
+    },
+    {
+      "kind": "p",
+      "text": "Pickering is divided into 13 urban routes and 2 rural routes. Collector roads, which carry higher traffic to business areas and hospitals, and bus routes are treated as priority routes."
+    },
+    {
+      "kind": "p",
+      "text": "The City salts and plows sidewalks on regional roads, fronting municipal parks or property such as City Hall and Fire Halls, fronting Public or Catholic Schools, on sidewalks on rear frontages (such as Dixie Road), on street-to-street walkways, on some sidewalks adjacent to curbs with no boulevard, on crosswalks and some pathways through parks, and within the designated downtown core."
+    },
+    {
+      "kind": "p",
+      "text": "Most municipal parks are not maintained in winter, so paths are not cleared or salted. The City also notes its interactive winter operations map has a display issue and may not show real-time conditions."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Snow Removal and Clearing",
+      "url": "https://www.pickering.ca/property-roads-safety/parking-roads-and-driveways/snow-removal-and-clearing/",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

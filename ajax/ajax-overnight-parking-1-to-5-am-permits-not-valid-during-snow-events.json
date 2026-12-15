@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "ajax-overnight-parking-1-to-5-am-permits-not-valid-during-snow-events",
+  "headline": "Ajax parking: overnight ban 1 to 5 a.m.; permits void during snow events",
+  "dek": "Ajax bans street parking from 1 to 5 a.m. without a permit, and occasional parking permits are not valid during active snow events.",
+  "summary": "Ajax bans street parking from 1 to 5 a.m. without a permit, and occasional parking permits are not valid during active snow events.",
+  "tldr": [
+    "Parking overnight between 1 a.m. and 5 a.m. is not allowed in Ajax except by permit.",
+    "Each plate gets 28 occasional permits a year; the first 10 are free and the rest cost $12 plus tax.",
+    "Permits are not valid during active snow events, which could include the days before or after a storm."
+  ],
+  "whyItMatters": "Drivers who rely on street parking need to know when a permit will not protect them from a ticket.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Overnight Parking Ban and Snow Event Permit Rules",
+  "seoDescription": "Ajax bans street parking from 1 to 5 a.m. without a permit, and occasional parking permits are not valid during active snow events.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Ajax's parking page lists the common parking rules that apply across town, including a ban on overnight street parking."
+    },
+    {
+      "kind": "p",
+      "text": "Parking is not permitted between 1 a.m. and 5 a.m. except by permit. Other rules include no parking for more than three hours unless posted, no parking over a sidewalk, and no parking within 3 metres of a fire hydrant or 15 metres of an intersection."
+    },
+    {
+      "kind": "section",
+      "heading": "Occasional use permits",
+      "id": "occasional-use-permits"
+    },
+    {
+      "kind": "p",
+      "text": "The Town's Occasional Use Parking Permit exempts a vehicle from the three-hour limit and the 1 a.m. to 5 a.m. ban. Each licence plate can get 28 permits a year. The first 10 are free, and the next 18 cost $12 each plus tax. Permits are valid for 24 hours and are attached electronically to the plate."
+    },
+    {
+      "kind": "p",
+      "text": "Permits are not valid during active snow events, which could include the day before, during or after a storm when plowing or salting is under way."
+    },
+    {
+      "kind": "p",
+      "text": "Permits are also not valid for commercial vehicles longer than 7 metres or tow trucks, and other rules such as staying 1.25 metres from a driveway still apply."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Parking",
+      "url": "https://ajax.ca/town-hall/governance-accountability/by-law/parking/",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

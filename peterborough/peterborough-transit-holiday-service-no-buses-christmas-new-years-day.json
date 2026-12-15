@@ -1,0 +1,75 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "peterborough Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "peterborough-transit-holiday-service-no-buses-christmas-new-years-day",
+  "headline": "Peterborough Transit holiday hours: no buses Christmas Day or New Year's Day",
+  "dek": "Seasonal hours start Dec. 20, late-night Trent and Fleming trips pause, and buses end early on Dec. 24, 26 and 31.",
+  "summary": "Seasonal hours start Dec. 20, late-night Trent and Fleming trips pause, and buses end early on Dec. 24, 26 and 31.",
+  "tldr": [
+    "Peterborough Transit runs a seasonal schedule from Sunday, Dec. 20; regular hours resume Jan. 3, 2027.",
+    "There is no service on Dec. 25 or Jan. 1, and buses end early on Dec. 24, Dec. 26 and Dec. 31.",
+    "Late-night trips to Trent and Fleming are temporarily suspended, along with Route 11 and 11A Water from Dec. 23."
+  ],
+  "whyItMatters": "Peterborough riders, including students heading to Trent or Fleming late at night, will have fewer trips over the holidays.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "peterborough Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peterborough Transit holiday hours, Dec. 20 to Jan. 3",
+  "seoDescription": "Seasonal hours start Dec. 20, late-night Trent and Fleming trips pause, and buses end early on Dec. 24, 26 and 31.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Peterborough Transit will run seasonal and holiday service from Sunday, December 20, 2026, to Saturday, January 2, 2027, with some changes continuing through Sunday, January 3, the City of Peterborough said on December 14."
+    },
+    {
+      "kind": "section",
+      "heading": "Seasonal hours",
+      "id": "seasonal-hours"
+    },
+    {
+      "kind": "p",
+      "text": "From December 20, buses run 5:15 a.m. to 12:30 a.m. on weekdays, 5:45 a.m. to 12:30 a.m. on Saturdays and 7:15 a.m. to 8:30 p.m. on Sundays, except on the holidays below. Regular hours resume on Sunday, January 3, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday days",
+      "id": "holiday-days"
+    },
+    {
+      "kind": "p",
+      "text": "On Christmas Eve, December 24, and New Year's Eve, December 31, all buses are off the road by 7:20 p.m. On Boxing Day, December 26, all buses are off the road by 8:30 p.m. There is no transit service on Christmas Day or New Year's Day."
+    },
+    {
+      "kind": "section",
+      "heading": "Temporary suspensions",
+      "id": "temporary-suspensions"
+    },
+    {
+      "kind": "p",
+      "text": "Late-night service to Trent University and Fleming College on Routes 5 and 6 is suspended from December 20 to January 2 and resumes January 3. Route 11 and 11A Water is suspended from December 23 to January 3 and resumes Monday, January 4."
+    },
+    {
+      "kind": "p",
+      "text": "Riders can plan trips and track buses at pt.mytransitride.com or call customer service at 705-745-0525."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Temporary Seasonal and Holiday Service Changes for Peterborough Transit",
+      "url": "https://www.peterborough.ca/news/posts/temporary-seasonal-and-holiday-service-changes-for-peterborough-transit/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}

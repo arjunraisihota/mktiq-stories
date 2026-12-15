@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "niagarafalls Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "niagara-falls-transit-commission-hydrogen-bus-pilot-1-92-million",
+  "headline": "Niagara Transit Commission gets $1.92 million to test hydrogen-hybrid buses",
+  "dek": "The pilot will try converting five diesel buses to diesel-hydrogen combustion hybrids, according to the province.",
+  "summary": "The pilot will try converting five diesel buses to diesel-hydrogen combustion hybrids, according to the province.",
+  "tldr": [
+    "The Niagara Transit Commission in Niagara Falls is receiving $1.92 million from Ontario's Hydrogen Innovation Fund.",
+    "The money supports a pilot to convert five diesel buses to diesel-hydrogen combustion hybrids.",
+    "It is one of five projects sharing $11.14 million over three years."
+  ],
+  "whyItMatters": "The pilot involves buses run by the transit commission based in Niagara Falls.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "niagarafalls Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Transit gets $1.92M for hydrogen bus pilot",
+  "seoDescription": "The pilot will try converting five diesel buses to diesel-hydrogen combustion hybrids, according to the province.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 4, 2026, that the Niagara Transit Commission in Niagara Falls is receiving $1.92 million through the Hydrogen Innovation Fund."
+    },
+    {
+      "kind": "p",
+      "text": "The province said the money is for a pilot initiative that seeks to convert five diesel buses to diesel-hydrogen combustion hybrids."
+    },
+    {
+      "kind": "section",
+      "heading": "Part of a $11.14-million round",
+      "id": "part-of-a-11-14-million-round"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario is investing $11.14 million over the next three years in five hydrogen projects through the fund. The other recipients are in Waterloo, Hamilton, the Sarnia area and Malton."
+    },
+    {
+      "kind": "p",
+      "text": "The province said funding was awarded through a competitive evaluation process, and that the selection criteria prioritized projects led by Canadian companies."
+    },
+    {
+      "kind": "p",
+      "text": "The fund is part of the province's work under its Low-Carbon Hydrogen Strategy, released in 2022."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Invests More Than $11 Million to Advance Hydrogen Innovation Across the Province",
+      "url": "https://news.ontario.ca/en/release/1008360/ontario-invests-more-than-11-million-to-advance-hydrogen-innovation-across-the-province",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

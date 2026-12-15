@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "barrie Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "barrie-winter-cart-setout-rules-christmas-trees-collected-weekly-january",
+  "headline": "Barrie winter cart rules: keep 2 feet from snowbanks; trees collected weekly in January",
+  "dek": "Carts on or near snowbanks will not be picked up, and Christmas trees go out weekly in January or to the landfill for free.",
+  "summary": "Carts on or near snowbanks will not be picked up, and Christmas trees go out weekly in January or to the landfill for free.",
+  "tldr": [
+    "Barrie carts on, behind or within 2 feet of a snowbank will not be collected.",
+    "Carts should be no more than 8 feet from the road, without blocking the sidewalk.",
+    "Christmas trees are collected weekly in January and can be dropped at the landfill for free."
+  ],
+  "whyItMatters": "Barrie households can avoid missed pickups this winter and know when their tree will be taken.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "barrie Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie winter cart set-out and Christmas tree pickup",
+  "seoDescription": "Carts on or near snowbanks will not be picked up, and Christmas trees go out weekly in January or to the landfill for free.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Barrie has posted its winter rules for curbside carts and Christmas tree collection on its winter considerations page, checked December 15, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Setting out carts in winter",
+      "id": "setting-out-carts-in-winter"
+    },
+    {
+      "kind": "p",
+      "text": "When shovelling, clear a flat spot beside or at the end of the driveway and place carts out of the path of snow removal equipment. Do not place carts on, behind or within 2 feet (0.6 metres) of a snowbank, because they will not be collected if the truck's automated arms cannot reach them."
+    },
+    {
+      "kind": "p",
+      "text": "Carts need 2 feet of space all around and should be no more than 8 feet (2.4 metres) from the road, without blocking the sidewalk. Keep lids closed, and line the bottom of the organics cart with newspaper or paper egg cartons so material does not stick."
+    },
+    {
+      "kind": "p",
+      "text": "If snow equipment hits a cart and spills it, residents are responsible for the clean-up. Damaged carts can be reported to Emterra at customercare.barrie@emterra.ca or 1-833-253-8207."
+    },
+    {
+      "kind": "section",
+      "heading": "Christmas trees",
+      "id": "christmas-trees"
+    },
+    {
+      "kind": "p",
+      "text": "Christmas trees are collected weekly in January, starting the first full week of the month and ending the last full week."
+    },
+    {
+      "kind": "p",
+      "text": "Residents can also drop off trees at the landfill for free for composting. Trees must be free of ornaments, bags, stands and plastic of any kind."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Winter Considerations for Curbside Collection",
+      "url": "https://www.barrie.ca/services-payments/garbage-recycling-organics/curbside-collection/winter-considerations",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

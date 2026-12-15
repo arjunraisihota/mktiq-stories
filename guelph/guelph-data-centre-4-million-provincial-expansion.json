@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "guelph Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "guelph-data-centre-4-million-provincial-expansion",
+  "headline": "Ontario puts $4 million into expanding the province-owned Guelph Data Centre",
+  "dek": "The province says the upgrade will add capacity at the Guelph Data Centre and give public sector partners a secure, Ontario-based place to store data.",
+  "summary": "The province says the upgrade will add capacity at the Guelph Data Centre and give public sector partners a secure, Ontario-based place to store data.",
+  "tldr": [
+    "Ontario is investing $4 million to enhance the provincially owned Guelph Data Centre.",
+    "The province says the upgrade will add capacity for advanced computing that supports essential government operations.",
+    "The Tier IV facility has supported government programs and services for the last 15 years."
+  ],
+  "whyItMatters": "The Guelph Data Centre is a provincially owned facility in the city that runs around the clock to support government services.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "guelph Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ontario invests $4 million in Guelph Data Centre",
+  "seoDescription": "The province says the upgrade will add capacity at the Guelph Data Centre and give public sector partners a secure, Ontario-based place to store data.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 11, 2026, that it is investing $4 million to enhance the capabilities of the provincially owned Guelph Data Centre (GDC)."
+    },
+    {
+      "kind": "p",
+      "text": "The province said the money will enable new capabilities to run advanced computing to support essential government operations, while also enabling public sector partnerships and providing a more secure, Ontario-based option for data storage."
+    },
+    {
+      "kind": "section",
+      "heading": "What the centre does",
+      "id": "what-the-centre-does"
+    },
+    {
+      "kind": "p",
+      "text": "According to the province, the GDC has played a role in supporting the delivery of government programs and services for the last 15 years. It currently provides critical services to public sector organizations that support essential services, including public safety."
+    },
+    {
+      "kind": "p",
+      "text": "The province said the GDC is a Tier IV facility, the highest classification of data centre infrastructure reliability, with safeguards designed to keep it running during natural disasters, cyber incidents and other emergencies."
+    },
+    {
+      "kind": "section",
+      "heading": "Quick facts",
+      "id": "quick-facts"
+    },
+    {
+      "kind": "p",
+      "text": "The GDC operates 24 hours a day, 365 days a year, with staff monitoring and managing systems that support ministries across government. The province said the facility is LEED Gold certified."
+    },
+    {
+      "kind": "p",
+      "text": "Stephen Crawford, Minister of Public and Business Service Delivery and Procurement, called the centre “a cornerstone of Ontario's digital infrastructure” in the province's announcement."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Unlocking the Full Potential of Province’s Guelph Data Centre",
+      "url": "https://news.ontario.ca/en/release/1008395/ontario-unlocking-the-full-potential-of-provinces-guelph-data-centre",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

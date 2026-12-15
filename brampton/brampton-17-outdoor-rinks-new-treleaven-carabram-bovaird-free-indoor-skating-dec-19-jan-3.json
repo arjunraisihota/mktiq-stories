@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brampton Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "brampton-17-outdoor-rinks-new-treleaven-carabram-bovaird-free-indoor-skating-dec-19-jan-3",
+  "headline": "Brampton offers free indoor skating Dec. 19 to Jan. 3 at seven recreation centres",
+  "dek": "The City's amenities map helps residents find outdoor skating rinks, and seven centres offer free holiday skates.",
+  "summary": "The City's amenities map helps residents find outdoor skating rinks, and seven centres offer free holiday skates.",
+  "tldr": [
+    "Outdoor skating rinks can be found on the City's Digital Interactive Winter Amenities Map.",
+    "Free indoor public skating runs from December 19, 2026, to January 3, 2027, at seven City recreation centres.",
+    "Mount Chinguacousy will open for snow tubing later this season, weather and snow conditions permitting."
+  ],
+  "whyItMatters": "Brampton families have more free places to skate over the school break.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-23",
+  "author": "brampton Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton outdoor rinks and free holiday skating 2026",
+  "seoDescription": "The City's amenities map helps residents find outdoor skating rinks, and seven centres offer free holiday skates.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Brampton's Winter in the City guide, published November 23, 2026, highlights outdoor skating and winter recreation across the city."
+    },
+    {
+      "kind": "p",
+      "text": "Use the City's Digital Interactive Winter Amenities Map to find outdoor skating rinks and other winter recreation opportunities across Brampton."
+    },
+    {
+      "kind": "section",
+      "heading": "Free indoor skating over the holidays",
+      "id": "free-indoor-skating-over-the-holidays"
+    },
+    {
+      "kind": "p",
+      "text": "From December 19, 2026, to January 3, 2027, free indoor public skating is offered at seven City recreation centres, sponsored by Capital Power. Advance registration is recommended, and schedules are at brampton.ca/freeskate."
+    },
+    {
+      "kind": "section",
+      "heading": "Camps and tubing",
+      "id": "camps-and-tubing"
+    },
+    {
+      "kind": "p",
+      "text": "Winter break camps run December 21 to 23 and December 28 to 30, with registration at brampton.ca/registerforprograms."
+    },
+    {
+      "kind": "p",
+      "text": "Mount Chinguacousy is to open for snow tubing later in the season, weather and snow conditions permitting. Fees, hours and registration are posted at brampton.ca/MountChinguacousy."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "Winter in the City: Your guide to making the most of winter fun in Brampton",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Feature-Story.aspx/130",
+      "published": "2026-11-23",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

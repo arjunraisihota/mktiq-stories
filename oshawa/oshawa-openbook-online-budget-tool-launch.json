@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oshawa Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oshawa-openbook-online-budget-tool-launch",
+  "headline": "Oshawa launches OpenBook, an online tool for exploring the City budget",
+  "dek": "The tool shows Oshawa's operating and capital budgets as interactive charts, maps and dashboards; it will be updated after the 2027 budget is adopted.",
+  "summary": "The tool shows Oshawa's operating and capital budgets as interactive charts, maps and dashboards; it will be updated after the 2027 budget is adopted.",
+  "tldr": [
+    "The City of Oshawa announced OpenBook, an online budget tool, on Nov. 17, 2026.",
+    "It presents financial information as interactive charts, visualizations, maps and dashboards.",
+    "OpenBook reflects the 2026 budget and will be updated after the 2027 budget is adopted."
+  ],
+  "whyItMatters": "Property owners can see how Oshawa spends money ahead of 2027 budget decisions.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-17",
+  "author": "oshawa Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa Launches OpenBook Online Budget Tool",
+  "seoDescription": "The tool shows Oshawa's operating and capital budgets as interactive charts, maps and dashboards; it will be updated after the 2027 budget is adopted.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Oshawa announced on Nov. 17, 2026, the launch of OpenBook, an online tool meant to make the City's financial information easier to access and understand."
+    },
+    {
+      "kind": "section",
+      "heading": "How it works",
+      "id": "how-it-works"
+    },
+    {
+      "kind": "p",
+      "text": "OpenBook is available online at any time and presents financial information as interactive charts, visualizations, maps and dashboards, giving property owners a more visual way to explore the City's operating and capital budgets."
+    },
+    {
+      "kind": "p",
+      "text": "The City said OpenBook builds on a new budgeting system it recently implemented, with enhanced reporting, data analytics and budget-management capabilities."
+    },
+    {
+      "kind": "section",
+      "heading": "What it covers",
+      "id": "what-it-covers"
+    },
+    {
+      "kind": "p",
+      "text": "As of the announcement, OpenBook reflects the 2026 City budget. The City said the tool will be updated with the latest information after the 2027 budget is adopted."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Explore Oshawa's budget with the new interactive OpenBook tool",
+      "url": "https://www.oshawa.ca/news/posts/explore-oshawa-s-budget-with-the-new-interactive-openbook-tool/",
+      "published": "2026-11-17",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/budget/"
+  ]
+}

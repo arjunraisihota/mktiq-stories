@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "cambridge-five-outdoor-ice-rinks-closed-until-consistent-cold",
+  "headline": "Cambridge's five outdoor ice rinks stay closed until the cold holds",
+  "dek": "Angewood, Domm, Lincoln, Lions Can Amera and Victoria parks are listed as closed; rinks open only with steady cold and volunteer help.",
+  "summary": "Angewood, Domm, Lincoln, Lions Can Amera and Victoria parks are listed as closed; rinks open only with steady cold and volunteer help.",
+  "tldr": [
+    "The City of Cambridge lists all five of its outdoor ice rinks as closed.",
+    "Rinks open each winter based on weather and volunteer support, and need consistently cold temperatures.",
+    "Rinks close at 10 p.m., and body contact and checking are not allowed."
+  ],
+  "whyItMatters": "Cambridge skaters waiting on neighbourhood rinks need steady cold weather, and the City is asking for volunteers to help run them.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge outdoor ice rinks: locations and rules",
+  "seoDescription": "Angewood, Domm, Lincoln, Lions Can Amera and Victoria parks are listed as closed; rinks open only with steady cold and volunteer help.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Cambridge's outdoor ice rinks are currently closed, the City of Cambridge says on its outdoor ice rinks page, checked on December 15, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The City says outdoor rinks open each winter based on weather conditions and volunteer support, and that temperatures must be consistently cold for them to operate."
+    },
+    {
+      "kind": "section",
+      "heading": "The five rinks",
+      "id": "the-five-rinks"
+    },
+    {
+      "kind": "p",
+      "text": "The City lists Angewood Park at 120 Angela Cr., Domm Park at 55 Princess St., Lincoln Park at 65 Center St., Lions Can Amera Park at 355 Saginaw Pkwy. and Victoria Park in Hespeler at 66 Fisher Mills Rd. All five were marked closed."
+    },
+    {
+      "kind": "section",
+      "heading": "Rules on the ice",
+      "id": "rules-on-the-ice"
+    },
+    {
+      "kind": "p",
+      "text": "Signs at each rink show whether it is for recreational skating or stick and puck play. Rinks close after 10 p.m. CSA-approved helmets are strongly encouraged, and body contact, rough play and checking are not permitted. The City asks skaters to stay off rinks while they are being flooded or when the surface is soft or wet, since that can damage the ice and delay reopening."
+    },
+    {
+      "kind": "p",
+      "text": "Community volunteers keep the rinks open through the winter. Residents interested in volunteering can contact Service Cambridge at 519-623-1340 or servicecambridge@cambridge.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Outdoor Ice Rinks",
+      "url": "https://www.cambridge.ca/recreation-culture-sport/parks-trails-conservation/parks/outdoor-ice-rinks/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

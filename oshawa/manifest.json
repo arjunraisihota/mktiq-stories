@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T04:08:13.979Z",
+ "version": "2026-12-15T05:53:58.839Z",
  "stories": [
   {
    "slug": "city-of-oshawa-online-services-paused-website-maintenance",
@@ -12,6 +12,16 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "ontario-tech-wsib-75-million-healthy-work-commerce-degree",
+   "v": "27bc734e66",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "oshawa-assembly-gm-nearly-500-million-silverado-hd-investment-mayor-statement",
+   "v": "aae1c06527",
+   "d": "2026-11-19"
+  },
+  {
    "slug": "oshawa-bank-identity-fraud-charges-ritson-road-north-dec-2",
    "v": "d04bc0401c",
    "d": "2026-12-02"
@@ -20,6 +30,11 @@
    "slug": "oshawa-community-awards-2027-nominations-close-dec-30",
    "v": "ad1aa3e06c",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "oshawa-council-committee-structure-2026-2030-two-standing-two-advisory",
+   "v": "c47fdf6522",
+   "d": "2026-11-23"
   },
   {
    "slug": "oshawa-durham-lords-close-fall-season-multiple-ocaa-medals",
@@ -37,6 +52,21 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "oshawa-easton-community-park-rainbow-park-reopened-accessible-swing",
+   "v": "aa33391c70",
+   "d": "2026-10-23"
+  },
+  {
+   "slug": "oshawa-festive-family-skate-santa-dec-22-delpark-homes-centre-winter-break-schedule",
+   "v": "0a5bb8c4ed",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "oshawa-fire-protection-grant-2026-27-99060",
+   "v": "e064f6f1ec",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "oshawa-fire-services-12-days-holiday-fire-safety-dec-12-23",
    "v": "b3b9aa40d2",
    "d": "2026-12-11"
@@ -45,6 +75,11 @@
    "slug": "oshawa-harmony-trail-closed-king-street-east-to-bond-street-east",
    "v": "12d2b4a964",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "oshawa-hillsdale-estates-adult-day-program-caregivers-respite-durham",
+   "v": "d32860d2bf",
+   "d": "2026-12-14"
   },
   {
    "slug": "oshawa-hospital-emergency-department-text-message-updates-lakeridge-health",
@@ -77,9 +112,34 @@
    "d": "2026-12-12"
   },
   {
+   "slug": "oshawa-ontario-tech-university-new-provost-effective-jan-1",
+   "v": "987595cab4",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "oshawa-openbook-online-budget-tool-launch",
+   "v": "1fd37ba901",
+   "d": "2026-11-17"
+  },
+  {
+   "slug": "oshawa-parking-lot-4-46-athol-street-west-no-longer-city-run",
+   "v": "62d7cda782",
+   "d": "2026-11-09"
+  },
+  {
    "slug": "oshawa-pre-authorized-tax-plan-no-more-mailed-interim-bills-e-billing",
    "v": "0c138c9d70",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "oshawa-queens-university-health-sciences-facility-111-117-king-street-east",
+   "v": "0768508b3f",
+   "d": "2026-11-10"
+  },
+  {
+   "slug": "oshawa-renaissance-park-redeveloped-splash-pad-waterfront-trail-connection",
+   "v": "e8bb3d23eb",
+   "d": "2026-10-14"
   },
   {
    "slug": "oshawa-ritson-road-north-lane-restrictions-oral-health-clinic-closed-dec-18-drt-stop-832",
@@ -100,6 +160,11 @@
    "slug": "oshawa-toys-tickets-raises-13545-holiday-drive",
    "v": "66b4ad881c",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "oshawa-two-january-planning-act-meetings-jan-11-18-temporary-sales-office-development-charges",
+   "v": "232cbf7fee",
+   "d": "2026-11-30"
   },
   {
    "slug": "oshawa-winter-parking-and-sidewalk-clearing-rules-2026-27",

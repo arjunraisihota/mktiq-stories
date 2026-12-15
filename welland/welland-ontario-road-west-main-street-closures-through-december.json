@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "welland-ontario-road-west-main-street-closures-through-december",
+  "headline": "Welland's Ontario Road and West Main Street closures continue through December",
+  "dek": "Sections of Ontario Road between King and Albert streets and West Main Street remain closed to through traffic for sewer and reconstruction work.",
+  "summary": "Sections of Ontario Road between King and Albert streets and West Main Street remain closed to through traffic for sewer and reconstruction work.",
+  "tldr": [
+    "Ontario Road is closed to through traffic in sections between King Street and Albert Street through December 2026.",
+    "West Main Street from Prince Charles Drive North to Division Street is closed to through traffic through December 2026.",
+    "Milling and paving on Ontario Road from Southworth Street to Memorial Park Drive was expected to finish the week of Dec. 7."
+  ],
+  "whyItMatters": "Welland drivers using Ontario Road or West Main Street need to plan around detours for the rest of the month.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "WellandIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Welland road closures: Ontario Road and West Main Street",
+  "seoDescription": "Sections of Ontario Road between King and Albert streets and West Main Street remain closed to through traffic for sewer and reconstruction work.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Several construction closures remain in place on Welland roads this month, according to the City of Welland's road closures page, checked on December 15, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Ontario Road sanitary trunk sewer",
+      "id": "ontario-road-sanitary-trunk-sewer"
+    },
+    {
+      "kind": "p",
+      "text": "Ontario Road is closed to through traffic in sections between King Street and Albert Street from September 8 through December 2026 for the Ontario Road sanitary trunk sewer project. The City also listed a full closure of the Ontario Road and King Street intersection from November 18 to December 11. Detours and signs are posted on site."
+    },
+    {
+      "kind": "p",
+      "text": "Milling and paving on Ontario Road from Southworth Street to Memorial Park Drive started November 20, with completion expected the week of December 7. One lane of traffic is maintained there, and delays are expected."
+    },
+    {
+      "kind": "section",
+      "heading": "West Main Street reconstruction",
+      "id": "west-main-street-reconstruction"
+    },
+    {
+      "kind": "p",
+      "text": "West Main Street from Prince Charles Drive North to Division Street is closed to through traffic from April 6 through December 2026. Detours and signs are posted."
+    },
+    {
+      "kind": "p",
+      "text": "Project details are on engagewelland.ca. The City's Engineering Division can be reached about construction closures at 905-735-1700 ext. 2221, and Traffic and Parking Operations at ext. 2212."
+    },
+    {
+      "kind": "p",
+      "text": "The City says there are no event road closures at this time."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Welland",
+      "title": "Road closures",
+      "url": "https://www.welland.ca/for-wellanders/roads/road-closures/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/road-closures/"
+  ]
+}

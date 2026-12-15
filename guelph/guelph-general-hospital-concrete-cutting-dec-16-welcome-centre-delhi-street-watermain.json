@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "guelph Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "guelph-general-hospital-concrete-cutting-dec-16-welcome-centre-delhi-street-watermain",
+  "headline": "Guelph General Hospital plans noisy concrete cutting near main entrance Dec. 16",
+  "dek": "Concrete cutting for the Ted and Neena Kohli Welcome Centre is set for Dec. 16 from 4 to 8 p.m., while watermain work continues on Delhi Street.",
+  "summary": "Concrete cutting for the Ted and Neena Kohli Welcome Centre is set for Dec. 16 from 4 to 8 p.m., while watermain work continues on Delhi Street.",
+  "tldr": [
+    "Concrete cutting at Guelph General Hospital is scheduled for Dec. 16 from 4 to 8 p.m.",
+    "Watermain work is taking place along Delhi Street from Dec. 14 to Dec. 18, 7 a.m. to 5 p.m.",
+    "The hospital says there will be no interruptions to hospital services."
+  ],
+  "whyItMatters": "Patients, visitors and drivers heading to the hospital on Delhi Street this week should expect noise, lane shifts and fewer parking spots.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "guelph Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph General Hospital concrete cutting on Dec. 16",
+  "seoDescription": "Concrete cutting for the Ted and Neena Kohli Welcome Centre is set for Dec. 16 from 4 to 8 p.m., while watermain work continues on Delhi Street.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Guelph General Hospital said in a notice posted on December 11, 2026, that concrete cutting is scheduled on December 16 from 4 to 8 p.m. as part of the ongoing construction of the Ted and Neena Kohli Welcome Centre."
+    },
+    {
+      "kind": "section",
+      "heading": "What to expect on Dec. 16",
+      "id": "what-to-expect-on-dec-16"
+    },
+    {
+      "kind": "p",
+      "text": "A construction truck will be parked near the Main Entrance at 115 Delhi Street, and a temporary water hose will be in use near the Ambulatory Care department, the hospital said."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital said the concrete cutting will generate significant noise during the scheduled work period. Earplugs are available at switchboard for staff, patients or visitors who may require them."
+    },
+    {
+      "kind": "section",
+      "heading": "Delhi Street watermain work",
+      "id": "delhi-street-watermain-work"
+    },
+    {
+      "kind": "p",
+      "text": "Separately, watermain work is taking place along Delhi Street from December 14 to December 18, from 7 a.m. to 5 p.m., as part of the Emergency Mental Health and Addictions Services Relocation and Emergency Department Expansion project."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital said people should expect traffic disruptions and lane shifts along Delhi Street, temporary on-road parking reductions and changes to pedestrian routes and access outside the construction area."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital said there will be no interruptions to hospital services as a result of the work."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Guelph General Hospital",
+      "title": "Construction activity happening next week",
+      "url": "https://www.gghorg.ca/news/construction-activity-happening-next-week/",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

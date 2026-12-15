@@ -1,0 +1,65 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oakville Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oakville-public-library-holiday-hours-dec-24-jan-1-interlibrary-loan-pause",
+  "headline": "Oakville library holiday hours: closed Dec. 25, 26 and Jan. 1, early close Dec. 24 and 31",
+  "dek": "Branches will close at 1 p.m. on Dec. 24 and 31, and will be closed on Dec. 25, 26 and Jan. 1.",
+  "summary": "Branches will close at 1 p.m. on Dec. 24 and 31, and will be closed on Dec. 25, 26 and Jan. 1.",
+  "tldr": [
+    "All Oakville Public Library branches will be closed Dec. 25, Dec. 26 and Jan. 1.",
+    "Branches will close at 1 p.m. on Dec. 24 and Dec. 31."
+  ],
+  "whyItMatters": "Oakville residents planning library visits over the holidays will see shorter hours on Dec. 24 and 31 and closures on Dec. 25, 26 and Jan. 1.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "oakville Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Public Library holiday hours 2026",
+  "seoDescription": "Branches will close at 1 p.m. on Dec. 24 and 31, and will be closed Dec. 25, 26 and Jan. 1.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Oakville Public Library has posted its December holiday schedule in its What's Happening in December update."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday hours",
+      "id": "holiday-hours"
+    },
+    {
+      "kind": "p",
+      "text": "Branches will close at 1 p.m. on Dec. 24, with Clearview Branch open from 9:30 a.m. to 1 p.m. All branches will be closed on Dec. 25 and Dec. 26."
+    },
+    {
+      "kind": "p",
+      "text": "On Dec. 31, branches will again close at 1 p.m., with Clearview Branch open from 9:30 a.m. to 1 p.m. All branches will be closed on Jan. 1."
+    },
+    {
+      "kind": "section",
+      "heading": "Iroquois Ridge turns 25",
+      "id": "iroquois-ridge-turns-25"
+    },
+    {
+      "kind": "p",
+      "text": "The library is also marking the 25th anniversary of its Iroquois Ridge Branch, which opened in 2001, and is inviting visitors to add a favourite memory of the branch to a community memory board."
+    },
+    {
+      "kind": "p",
+      "text": "Digital services such as CloudLibrary, Hoopla, PressReader and Mango Languages remain available with a library card while branches are closed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Public Library",
+      "title": "What's Happening in December",
+      "url": "https://opl.ca/news/what-s-happening-in-december",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

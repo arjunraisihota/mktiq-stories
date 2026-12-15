@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oakville Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oakville-transit-stops-2110-2111-trafalgar-burnhamthorpe-closed-dec-15-16-18",
+  "headline": "Trafalgar and Burnhamthorpe bus stops out of service Dec. 15, 16 and 18",
+  "dek": "Two Route 1 stops at Trafalgar Road and Burnhamthorpe Road East will close from 8:30 a.m. to 4:30 p.m. on three days for utility work.",
+  "summary": "Two Route 1 stops at Trafalgar Road and Burnhamthorpe Road East will close from 8:30 a.m. to 4:30 p.m. on three days for utility work.",
+  "tldr": [
+    "Oakville Transit stops 2110 and 2111 will be out of service on Dec. 15, 16 and 18.",
+    "The closures will run from 8:30 a.m. to 4:30 p.m. each day.",
+    "Underground utility investigation work along Trafalgar Road is the reason."
+  ],
+  "whyItMatters": "Route 1 riders who board at Trafalgar and Burnhamthorpe in north Oakville will need another stop during the daytime on those three days.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "oakville Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville bus stops 2110, 2111 closed Dec. 15, 16 and 18",
+  "seoDescription": "Two Route 1 stops at Trafalgar Road and Burnhamthorpe Road East will close from 8:30 a.m. to 4:30 p.m. on three days for utility work.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Oakville Transit said on Monday, Dec. 14, 2026, that two bus stops at Trafalgar Road and Burnhamthorpe Road East will be temporarily out of service on three days this week."
+    },
+    {
+      "kind": "section",
+      "heading": "Which stops",
+      "id": "which-stops"
+    },
+    {
+      "kind": "p",
+      "text": "The affected stops are #2110, Trafalgar Rd. at Burnhamthorpe Road (southbound), and #2111, Trafalgar Rd. at Burnhamthorpe Road (northbound). Both serve Route 1 - Trafalgar."
+    },
+    {
+      "kind": "section",
+      "heading": "When",
+      "id": "when"
+    },
+    {
+      "kind": "p",
+      "text": "The stops will be out of service from 8:30 a.m. to 4:30 p.m. on Tuesday, Dec. 15, Wednesday, Dec. 16, and Friday, Dec. 18."
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit said the closures are needed because of underground utility investigation work along Trafalgar Road, so crews can safely operate construction equipment."
+    },
+    {
+      "kind": "p",
+      "text": "The agency noted that its website, apps and online materials may not reflect these changes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Bus stops 2110 and 2111 temporarily out of service effective December 15, 2026",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/bus-stops-2110-and-2111-temporarily-out-of-service-effective-december-15-2026/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

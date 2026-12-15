@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "guelph Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "guelph-university-poultry-vaccine-technology-2026-innovation-of-the-year-award",
+  "headline": "U of G poultry vaccine technology wins university’s 2026 Innovation of the Year Award",
+  "dek": "A University of Guelph technology that led to a commercial H7 avian influenza vaccine has earned the university’s 2026 Innovation of the Year Award.",
+  "summary": "A University of Guelph technology that led to a commercial H7 avian influenza vaccine has earned the university’s 2026 Innovation of the Year Award.",
+  "tldr": [
+    "A U of G vaccine technology for chickens won the university’s 2026 Innovation of the Year Award.",
+    "It was developed by Dr. Eva Nagy, professor emerita at the Ontario Veterinary College.",
+    "The work led to Vaxigen Ad-H7, a vaccine targeting H7 avian influenza, launched in Mexico in 2025."
+  ],
+  "whyItMatters": "The award highlights research done in Guelph, including at the Arkell Research Station, that has turned into a commercial product.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "guelph Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "U of G poultry vaccine wins 2026 innovation award",
+  "seoDescription": "A University of Guelph technology that led to a commercial H7 avian influenza vaccine has earned the university’s 2026 Innovation of the Year Award.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The University of Guelph announced on December 1, 2026, that a vaccine technology developed at the university to protect chickens against infectious diseases has earned its 2026 Innovation of the Year Award."
+    },
+    {
+      "kind": "p",
+      "text": "The technology was developed by Dr. Eva Nagy, professor emerita in the Department of Pathobiology at the Ontario Veterinary College, and her research team. It uses a modified fowl adenovirus strain as a delivery system to trigger an immune response against pathogens, the university said."
+    },
+    {
+      "kind": "section",
+      "heading": "From lab to market",
+      "id": "from-lab-to-market"
+    },
+    {
+      "kind": "p",
+      "text": "In partnership with Mexico-based pharmaceutical company Laboratorio Avimex, the research led to the commercial development of Vaxigen Ad-H7, a vaccine targeting H7 avian influenza. The platform was transferred to Avimex in 2010, the vaccine was registered in 2022 and it launched commercially in Mexico in 2025, according to the university."
+    },
+    {
+      "kind": "p",
+      "text": "Nagy’s research into fowl adenoviruses began in the late 1990s. The university said the platform has potential applications beyond avian influenza, including vaccines targeting other avian viruses and bacterial and fungal pathogens."
+    },
+    {
+      "kind": "p",
+      "text": "“Dr. Nagy’s work demonstrates the value of sustained research and collaboration in turning scientific discoveries into solutions with real-world impact,” said Dr. Mazyar Fallah, vice-president, research and innovation."
+    },
+    {
+      "kind": "section",
+      "heading": "Local research site",
+      "id": "local-research-site"
+    },
+    {
+      "kind": "p",
+      "text": "Portions of the research took place at the Ontario Poultry Research Centre at the Arkell Research Station, which is managed by U of G through the Ontario Agri-Food Innovation Alliance, the university said."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "University of Guelph",
+      "title": "U of G Vaccine Technology Earns 2026 Innovation of the Year Award",
+      "url": "https://www.uoguelph.ca/news/2026/12/u-g-vaccine-technology-earns-2026-innovation-year-award",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

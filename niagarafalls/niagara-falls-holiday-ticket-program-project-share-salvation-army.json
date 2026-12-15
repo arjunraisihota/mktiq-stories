@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "niagarafalls Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "niagara-falls-holiday-ticket-program-project-share-salvation-army",
+  "headline": "Niagara Falls parking tickets issued to Dec. 23 can be paid as a donation to charity",
+  "dek": "Tickets issued from Nov. 14 to Dec. 23 can be paid through the Holiday Ticket Program, with payments going to Project SHARE and The Salvation Army.",
+  "summary": "Tickets issued from Nov. 14 to Dec. 23 can be paid through the Holiday Ticket Program, with payments going to Project SHARE and The Salvation Army.",
+  "tldr": [
+    "Niagara Falls parking tickets issued from Nov. 14 to Dec. 23, 2026, can be paid through the Holiday Ticket Program.",
+    "Payments support Project SHARE and The Salvation Army.",
+    "The donation must match the full amount due, and no tax receipts are issued."
+  ],
+  "whyItMatters": "Niagara Falls drivers with a holiday-season parking ticket can have their payment go to local charities.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "niagarafalls Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls Holiday Ticket Program supports charities",
+  "seoDescription": "Tickets issued from Nov. 14 to Dec. 23 can be paid through the Holiday Ticket Program, with payments going to Project SHARE and The Salvation Army.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Drivers who got a Niagara Falls parking ticket issued between November 14 and December 23, 2026, can pay it through the City's Holiday Ticket Program, with the payment supporting Project SHARE and The Salvation Army, the City of Niagara Falls says on its parking ticket page, checked on December 15, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The donation must match the full amount due on the ticket at the time of payment."
+    },
+    {
+      "kind": "section",
+      "heading": "How to pay through the program",
+      "id": "how-to-pay-through-the-program"
+    },
+    {
+      "kind": "p",
+      "text": "Drivers can email At Your Service Niagara Falls at service@niagarafalls.ca to get a one-time online payment link, or pay in person at At Your Service at City Hall or the MacBain Community Centre."
+    },
+    {
+      "kind": "p",
+      "text": "The City does not issue charitable donation receipts for payments made through the program. The program is optional, and drivers can still use the standard payment options."
+    },
+    {
+      "kind": "section",
+      "heading": "Paying on time",
+      "id": "paying-on-time"
+    },
+    {
+      "kind": "p",
+      "text": "The City says a Notice of Outstanding Penalty, with a search fee, goes to the vehicle's registered owner about 15 days after a ticket is issued if it is not paid. Unpaid amounts can eventually be sent to the Ministry of Transportation and must be paid before a licence plate renewal."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Paying a Parking Ticket",
+      "url": "https://niagarafalls.ca/roads-parking-and-transportation/parking/paying-a-parking-ticket/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

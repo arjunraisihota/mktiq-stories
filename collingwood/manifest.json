@@ -1,6 +1,36 @@
 {
- "version": "2026-12-14T22:53:59.844Z",
+ "version": "2026-12-15T05:53:58.972Z",
  "stories": [
+  {
+   "slug": "blue-mountains-delphi-point-park-closed-until-mid-june-2027",
+   "v": "f2d847df72",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "blue-mountains-hires-directors-operations-planning",
+   "v": "1e9d3f9bf8",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "blue-mountains-holiday-closure-christmas-tree-collection",
+   "v": "ff03d8b41f",
+   "d": "2026-12-01"
+  },
+  {
+   "slug": "clearview-2027-budget-public-meeting-jan-11",
+   "v": "231b206575",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "clearview-first-disc-golf-course-new-lowell",
+   "v": "9cf369dc4a",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "clearview-water-sewer-billing-changes-january-2027",
+   "v": "a4c082b970",
+   "d": "2026-12-03"
+  },
   {
    "slug": "collingwood-2024-official-plan-in-effect-ontario-land-tribunal",
    "v": "ceddc48ba7",
@@ -15,6 +45,11 @@
    "slug": "collingwood-2027-community-grants",
    "v": "479a4bf726",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "collingwood-245-raglan-street-second-three-storey-multi-unit-building-site-plan",
+   "v": "e5f30f6ba6",
+   "d": "2026-12-01"
   },
   {
    "slug": "collingwood-304-saint-paul-street-zoning-public-meeting-two-lots",
@@ -45,6 +80,11 @@
    "slug": "collingwood-centennial-aquatic-centre-reopens-upgrades-squall-zone",
    "v": "330e61b85b",
    "d": "2026-09-17"
+  },
+  {
+   "slug": "collingwood-ci-winter-concert-dec-16-7-pm-scdsb-arts-events",
+   "v": "af836bdcc1",
+   "d": "2026-12-10"
   },
   {
    "slug": "collingwood-climate-change-adaptation-action-plan-endorsed",
@@ -117,6 +157,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "collingwood-new-zoning-by-law-draft-1-public-consultation-open-house-march-2027",
+   "v": "a98627769c",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "collingwood-outdoor-rink-roof-project-council-funding-update",
    "v": "38b0b1297b",
    "d": "2026-08-25"
@@ -135,6 +180,11 @@
    "slug": "collingwood-small-sites-for-housing-pilot-request-for-input-open-until-jan-11-2027",
    "v": "5f691546d6",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "collingwood-snow-clearing-six-road-routes-four-sidewalk-routes-snow-pushing-bylaw",
+   "v": "6589a942dd",
+   "d": "2026-12-15"
   },
   {
    "slug": "collingwood-stormwater-management-master-plan-endorsed",
@@ -170,6 +220,11 @@
    "slug": "simcoe-county-council-2026-2030-sworn-in-collingwood-hamlin",
    "v": "776968c3b6",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "wasaga-beach-drive-construction-final-2026-update",
+   "v": "10e8303070",
+   "d": "2026-12-04"
   }
  ],
  "removed": [

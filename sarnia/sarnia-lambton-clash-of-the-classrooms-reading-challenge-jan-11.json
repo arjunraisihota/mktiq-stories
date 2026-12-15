@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "sarnia Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "sarnia-lambton-clash-of-the-classrooms-reading-challenge-jan-11",
+  "headline": "Sarnia-Lambton classes can sign up for Clash of the Classrooms from Jan. 11",
+  "dek": "Lambton County and Chatham-Kent schools will compete on reading minutes from Feb. 1 to March 12, with pizza parties and library donations up for grabs.",
+  "summary": "Lambton County and Chatham-Kent schools will compete on reading minutes from Feb. 1 to March 12, with pizza parties and library donations up for grabs.",
+  "tldr": [
+    "Teachers can register Kindergarten to Grade 12 classes starting Monday, Jan. 11, 2027.",
+    "The challenge runs from Feb. 1 to March 12, 2027, against schools in Chatham-Kent.",
+    "Classes reading 50,000 minutes can win a pizza party, and schools reaching 250,000 minutes can win $200 for their library."
+  ],
+  "whyItMatters": "Sarnia and Lambton schools can earn prizes and library money by getting students reading this winter.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "sarnia Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Clash of the Classrooms reading challenge opens Jan. 11",
+  "seoDescription": "Lambton County and Chatham-Kent schools will compete on reading minutes from Feb. 1 to March 12, with pizza parties and library donations up for grabs.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Teachers and educators can register their Kindergarten to Grade 12 classes for the Clash of the Classrooms Reading Challenge starting Monday, January 11, 2027, the County of Lambton said in its December 2026 This Month in Lambton update on December 11."
+    },
+    {
+      "kind": "p",
+      "text": "Lambton County classes will compete against schools from Chatham-Kent. The challenge runs from Monday, February 1 to Friday, March 12, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Prizes",
+      "id": "prizes"
+    },
+    {
+      "kind": "p",
+      "text": "Classrooms that read 50,000 minutes are eligible to win a pizza party. Schools that reach 250,000 minutes are eligible for a $200 donation to their library or learning commons."
+    },
+    {
+      "kind": "p",
+      "text": "One elementary school and one high school with the highest total reading minutes will win the Clash Cup trophy."
+    },
+    {
+      "kind": "section",
+      "heading": "How to register",
+      "id": "how-to-register"
+    },
+    {
+      "kind": "p",
+      "text": "The challenge is run by Lambton County Library with Chatham-Kent Public Library. Registration and details are at LCLibrary.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Lambton",
+      "title": "This Month in Lambton - December 2026",
+      "url": "https://www.lambtoncounty.ca/news/posts/this-month-in-lambton-december-2026/",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

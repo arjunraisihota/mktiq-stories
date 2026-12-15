@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "welland-niagara-winter-weather-response-plan-shelter-beds",
+  "headline": "Niagara's winter plan adds 15 Welland shelter beds when an advisory is activated",
+  "dek": "The Region's plan runs Dec. 1 to March 31 and adds overnight shelter beds when a Winter Weather Advisory is activated.",
+  "summary": "The Region’s plan runs Dec. 1 to March 31 and adds overnight shelter beds whenever a Winter Weather Advisory is active.",
+  "tldr": [
+    "The Winter Weather Response Plan is in effect from Dec. 1, 2026, to March 31, 2027.",
+    "An advisory is activated when forecast temperatures reach -10 C or colder, or when significant weather is expected.",
+    "Niagara Transit offers free rides to shelters and warming centres during an advisory."
+  ],
+  "whyItMatters": "Residents in Welland who see someone in need can call 211, and shelter beds open when an advisory is active.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-07",
+  "author": "WellandIQ Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Region winter plan adds 15 beds in Welland",
+  "seoDescription": "The Region’s plan runs Dec. 1 to March 31 and adds overnight shelter beds whenever a Winter Weather Advisory is active.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Niagara Region said on Dec. 7, 2026 that it is preparing for winter with additional overnight shelter spaces and enhanced outreach services to help people experiencing homelessness stay safe as temperatures drop."
+    },
+    {
+      "kind": "p",
+      "text": "The Region’s Winter Weather Response Plan will be in effect from Dec. 1, 2026, to March 31, 2027. Developed with community organizations, the plan adjusts supports to forecast temperatures and weather. A Winter Weather Advisory will be activated when forecast temperatures reach -10 C or colder, or when significant weather events are expected."
+    },
+    {
+      "kind": "section",
+      "heading": "Shelter beds",
+      "id": "shelter-beds"
+    },
+    {
+      "kind": "p",
+      "text": "When an advisory is activated, a temporary overnight shelter will be operated by Southridge Shelter at St. George’s Church in St. Catharines, providing 50 beds each night from 8 p.m. to 7 a.m. Additional overnight beds will be available through The Hope Centre, with 25 beds at the Summer Street Shelter in Niagara Falls and 15 beds at the Ontario Road Shelter in Welland."
+    },
+    {
+      "kind": "section",
+      "heading": "Outreach and transit",
+      "id": "outreach-and-transit"
+    },
+    {
+      "kind": "p",
+      "text": "Niagara Assertive Street Outreach will expand its hours and staffing, increase outreach activities and conduct proactive wellness checks with people experiencing unsheltered homelessness. During a Winter Weather Advisory, Niagara Transit will also offer free transportation to shelters and municipal warming centres."
+    },
+    {
+      "kind": "p",
+      "text": "Members of the public who see someone in need of winter supports can call 211 to connect to outreach services."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara Region",
+      "title": "Niagara Region prepares winter supports for people experiencing homelessness",
+      "url": "https://www.niagararegion.ca/news-and-notices/posts/niagara-region-prepares-winter-supports-for-people-experiencing-homelessness/",
+      "published": "2026-12-07",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

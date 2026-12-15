@@ -1,0 +1,70 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "stratford-waste-collection-day-changes-week-of-jan-4-2027",
+  "headline": "Some Stratford homes get a new garbage day starting the week of Jan. 4",
+  "dek": "Most changes are in the Tuesday and Wednesday WEST zones; households affected get a notice, and printed 2027 calendars are available across the city.",
+  "summary": "Most changes are in the Tuesday and Wednesday WEST zones; households affected get a notice, and printed 2027 calendars are available across the city.",
+  "tldr": [
+    "Starting the week of Jan. 4, 2027, some Stratford households will have a new waste collection day.",
+    "Most changes are in the Tuesday and Wednesday WEST zones, plus isolated areas such as Albert Street.",
+    "The Recycle Coach app will be updated in January to reflect the changes."
+  ],
+  "whyItMatters": "Stratford residents who miss the change could leave garbage and recycling out on the wrong day in January.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Stratford waste collection day changes for 2027",
+  "seoDescription": "Most changes are in the Tuesday and Wednesday WEST zones; households affected get a notice, and printed 2027 calendars are available across the city.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Some Stratford households will have a new waste collection day starting the week of January 4, 2027, the City of Stratford says on its garbage collection page, checked on December 15, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The City says changes will occur in selected neighbourhoods as collection routes are updated for 2027. Most will happen in the Tuesday and Wednesday WEST collection zones, and some isolated areas, such as Albert Street, will also see a change."
+    },
+    {
+      "kind": "section",
+      "heading": "What to do",
+      "id": "what-to-do"
+    },
+    {
+      "kind": "p",
+      "text": "Residents who receive a collection notice should update their schedules and start setting out materials on their new day in January. The Recycle Coach app will be updated in January to reflect the changes."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to get a calendar",
+      "id": "where-to-get-a-calendar"
+    },
+    {
+      "kind": "p",
+      "text": "Printed 2027 Waste Collection Calendars are available at locations listed by the City, including City Hall at 1 Wellington Street and the City Hall Annex at 82 Erie Street, 3rd floor."
+    },
+    {
+      "kind": "p",
+      "text": "Stratford uses a pay-as-you-waste system that treats garbage like a utility, and all garbage set out for collection must be tagged."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Stratford",
+      "title": "Garbage Collection",
+      "url": "https://www.stratford.ca/live-here/garbage-collection/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}

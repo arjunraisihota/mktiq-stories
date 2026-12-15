@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "barrie Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "barrie-35-blake-street-four-storey-20-unit-apartment-addition",
+  "headline": "Four-storey, 20-unit addition proposed for apartment building at 35 Blake Street",
+  "dek": "A site plan application for the Ward 1 property was received Nov. 6 and is under review by the City of Barrie.",
+  "summary": "A site plan application for the Ward 1 property was received Nov. 6 and is under review by the City of Barrie.",
+  "tldr": [
+    "A four-storey, 20-unit addition is proposed for the existing apartment building at 35 Blake Street in Barrie.",
+    "The site plan application, file D11-023-2026, was received on November 6, 2026.",
+    "The City lists the application as proposed and under review."
+  ],
+  "whyItMatters": "It would add 20 homes to an existing apartment building in Barrie's Ward 1.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-06",
+  "author": "barrie Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "35 Blake Street Barrie 20-unit apartment addition",
+  "seoDescription": "A site plan application for the Ward 1 property was received Nov. 6 and is under review by the City of Barrie.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A four-storey, 20-unit addition to the existing residential apartment building at 35 Blake Street is under review by the City of Barrie, according to the City's proposed developments listing for the site."
+    },
+    {
+      "kind": "p",
+      "text": "The site plan control application, file D11-023-2026, was received on November 6, 2026, and the file has been with the City since that date. Its status is listed as proposed, under review."
+    },
+    {
+      "kind": "section",
+      "heading": "About the site",
+      "id": "about-the-site"
+    },
+    {
+      "kind": "p",
+      "text": "The property is in Ward 1. The applicant is 600342 Ontario Inc."
+    },
+    {
+      "kind": "section",
+      "heading": "What comes next",
+      "id": "what-comes-next"
+    },
+    {
+      "kind": "p",
+      "text": "The City has posted the architectural plans, civil drawings, servicing, geotechnical and hydrogeological reports, landscape and tree preservation plans and a traffic brief on its proposed developments page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "35 Blake Street",
+      "url": "https://www.barrie.ca/planning-building-infrastructure/development/proposed-developments/35-blake-street",
+      "published": "2026-11-06",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

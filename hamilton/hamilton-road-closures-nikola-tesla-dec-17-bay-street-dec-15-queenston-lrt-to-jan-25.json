@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "hamilton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "hamilton-road-closures-nikola-tesla-dec-17-bay-street-dec-15-queenston-lrt-to-jan-25",
+  "headline": "Hamilton road closures: Nikola Tesla overnight Dec. 17, Queenston LRT lane work to Jan. 25",
+  "dek": "The City's scheduled list includes crane work on Bay Street and Barton Street and lane restrictions on King Street West to Dec. 25.",
+  "summary": "The City's scheduled list includes crane work on Bay Street and Barton Street and lane restrictions on King Street West to Dec. 25.",
+  "tldr": [
+    "Bay Street will be closed from King Street to Market Street from 9 a.m. to 4 p.m. on Tuesday, December 15.",
+    "Eastbound Nikola Tesla Boulevard will close from 11 p.m. December 17 to 5 a.m. December 18 for overhead sign work.",
+    "LRT lane occupancy on Queenston Road, Rosewood Road to Centennial Parkway, will run until January 25, 2027."
+  ],
+  "whyItMatters": "Drivers heading downtown or along the east-end LRT route will meet closures over the next few weeks.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "hamilton Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton road closures and lane restrictions this week",
+  "seoDescription": "The City's scheduled list includes crane work on Bay Street and Barton Street and lane restrictions on King Street West to Dec. 25.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Hamilton's list of scheduled lane restrictions and road closures, as posted on December 14, 2026, shows several closures over the coming days and longer work into the new year. The list does not include unscheduled or emergency closures."
+    },
+    {
+      "kind": "section",
+      "heading": "This week",
+      "id": "this-week"
+    },
+    {
+      "kind": "p",
+      "text": "Bay Street will be closed from King Street to Market Street on Tuesday, December 15, from 9 a.m. to 4 p.m., for crane work. James Street North is closed from Barton Street to Murray Street from 9 a.m. to 5 p.m. daily until 5 p.m. on Wednesday, December 16, also for crane work."
+    },
+    {
+      "kind": "p",
+      "text": "Eastbound Nikola Tesla Boulevard, from Woodward Avenue to the Red Hill Valley Parkway exit, will close from 11 p.m. Thursday, December 17 to 5 a.m. Friday, December 18 for overhead sign work. On Saturday, December 19, there will be a lane occupancy on Barton Street East at 237 Barton Street East, between Wellington Street North and East Avenue North, from 7 a.m. to 7 p.m. for crane work."
+    },
+    {
+      "kind": "section",
+      "heading": "Into the holidays and January",
+      "id": "into-the-holidays-and-january"
+    },
+    {
+      "kind": "p",
+      "text": "Lane occupancy on King Street West from Pearl Street North to Locke Street North for a building demolition runs until December 25. LRT work on King Street West from Hughson Street North to New Street runs until December 18, and LRT work on Queenston Road from Rosewood Road to Centennial Parkway, including the Queenston Traffic Circle, runs until January 25, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Ridge Road between 3rd Road East and Tapleytown Road is closed for road work until late December 2026, and Cross Street from Alma Street to Victoria Street is closed until May 2027. Lane restrictions on Bridge 451, stage 2A of the Grindstone Creek bridge replacement project, began December 11 and run to fall 2027."
+    },
+    {
+      "kind": "p",
+      "text": "For questions about road closures, the City lists 905-546-2489."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Lane Restrictions and Road Closures",
+      "url": "https://www.hamilton.ca/home-neighbourhood/getting-around/driving-traffic/lane-restrictions-and-road-closures",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/road-closures/"
+  ]
+}

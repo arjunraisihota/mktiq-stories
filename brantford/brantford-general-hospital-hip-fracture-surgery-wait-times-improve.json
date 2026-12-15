@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brantford Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "brantford-general-hospital-hip-fracture-surgery-wait-times-improve",
+  "headline": "Brant Community Healthcare System cuts hip fracture surgery wait to 31.7 hours",
+  "dek": "Brant Community Healthcare System says 89.1 per cent of hip fracture patients now get surgery within provincial guidelines, up from 50.55 per cent.",
+  "summary": "Brant Community Healthcare System says 89.1 per cent of hip fracture patients now get surgery within provincial guidelines, up from 50.55 per cent.",
+  "tldr": [
+    "Brant Community Healthcare System raised the share of hip fracture patients operated on within provincial guidelines from 50.55 per cent to 89.1 per cent, as of August 2026.",
+    "The provincial benchmark is 85 per cent.",
+    "The combined wait time for surgery fell from 47.2 hours to 31.73 hours."
+  ],
+  "whyItMatters": "Faster hip fracture surgery supports recovery and mobility for older patients in Brantford and Brant.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-08",
+  "author": "brantford Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brant Hospital Speeds Up Hip Fracture Surgery",
+  "seoDescription": "Brant Community Healthcare System says 89.1 per cent of hip fracture patients now get surgery within provincial guidelines, up from 50.55 per cent.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Brant Community Healthcare System (BCHS) said on Dec. 8, 2026, that a three-year quality improvement initiative has helped more patients get hip fracture surgery sooner."
+    },
+    {
+      "kind": "p",
+      "text": "The hospital system says timely surgery matters because delays can have significant consequences for clinical outcomes, recovery, mobility and quality of life. The work involved teams across the organization and regional hospital partners."
+    },
+    {
+      "kind": "section",
+      "heading": "The results",
+      "id": "the-results"
+    },
+    {
+      "kind": "p",
+      "text": "BCHS improved the combined percentage of patients receiving surgery within provincial wait-time guidelines from 50.55 per cent to 89.1 per cent, as of August 2026. That surpasses the provincial benchmark of 85 per cent."
+    },
+    {
+      "kind": "p",
+      "text": "The combined wait time for surgical intervention also decreased from 47.2 hours to 31.73 hours."
+    },
+    {
+      "kind": "section",
+      "heading": "Barriers addressed",
+      "id": "barriers-addressed"
+    },
+    {
+      "kind": "p",
+      "text": "The team of orthopedic surgeons, anesthesiologists, nursing, administration, quality consultants, decision support and access and flow staff found that delays were influenced by patient-related and system-related barriers, including hospital capacity, operating room availability and patient transfers."
+    },
+    {
+      "kind": "p",
+      "text": "A BCHS clinical director said meaningful improvement happens when teams refuse to accept barriers as permanent."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Brant Community Healthcare System",
+      "title": "Improving Access to Hip Fracture Surgery at BCHS",
+      "url": "https://www.bchsys.org/news/posts/improving-access-to-hip-fracture-surgery-at-bchs/",
+      "published": "2026-12-08",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

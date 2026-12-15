@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "kingston Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "kingston-khsc-music-mental-health-unit-20-per-cent-fewer-code-whites",
+  "headline": "Background music cut Code White calls 20 per cent on a KHSC mental health unit",
+  "dek": "Kingston Health Sciences Centre played classical and new age music at mealtimes and saw fewer aggressive incidents and less medication use.",
+  "summary": "Kingston Health Sciences Centre played classical and new age music at mealtimes and saw fewer aggressive incidents and less medication use.",
+  "tldr": [
+    "KHSC played classical and new age music in patient dining areas at mealtimes on its acute inpatient mental health unit.",
+    "Over three months with music, Code White incidents fell 20 per cent compared with three months without.",
+    "Medication use also went down while the music was playing."
+  ],
+  "whyItMatters": "The project points to a simple change that could make Kingston's hospital mental health unit safer for patients and staff.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "kingston Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "KHSC music study: 20 per cent fewer Code Whites",
+  "seoDescription": "Kingston Health Sciences Centre played classical and new age music at mealtimes and saw fewer aggressive incidents and less medication use.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A Kingston Health Sciences Centre (KHSC) project found fewer Code White calls and less medication use on an acute inpatient mental health unit when music played in the background, the hospital said."
+    },
+    {
+      "kind": "p",
+      "text": "A Code White is called when a person may be displaying aggressive behaviour."
+    },
+    {
+      "kind": "section",
+      "heading": "How it worked",
+      "id": "how-it-worked"
+    },
+    {
+      "kind": "p",
+      "text": "The team played classical and new age music in patient dining areas during mealtimes, then compared behaviour over three months with music and three months without."
+    },
+    {
+      "kind": "p",
+      "text": "With music playing, there were 20 per cent fewer Code White incidents on the unit, and the amount of medication used also went down."
+    },
+    {
+      "kind": "p",
+      "text": "The project was voted people's choice at KHSC's 2026 Quality Improvement Showcase."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Kingston Health Sciences Centre",
+      "title": "Music offers a promising approach to safer, more supportive care in acute psychiatry",
+      "url": "https://kingstonhsc.ca/news/music-offers-promising-approach-safer-more-supportive-care-acute-psychiatry",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "mississauga Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "mississauga-city-manager-backs-fire-chief-130-million-fire-investment-statement",
+  "headline": "Mississauga city manager backs fire chief ahead of union confidence vote",
+  "dek": "The City says it added 62 firefighters since 2021 and invested over $130 million in fire services in five years.",
+  "summary": "The City says it added 62 firefighters since 2021 and invested over $130 million in fire services in five years.",
+  "tldr": [
+    "Mississauga's City Manager says the fire chief has his unequivocal support as the firefighters' union moves toward a confidence vote.",
+    "The City says staffing rose from 768 firefighters in 2021 to 830 in 2026.",
+    "The City reports more than $130 million invested in fire services over five years, with $180 million more planned."
+  ],
+  "whyItMatters": "Mississauga residents rely on the fire service, and the City and union disagree publicly over staffing and safety.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "mississauga Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga city manager backs fire chief in union dispute",
+  "seoDescription": "The City says it added 62 firefighters since 2021 and invested over $130 million in fire services in five years.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Mississauga City Manager and CAO Geoff Wright issued a statement on December 10, 2026, responding to public safety claims by the Mississauga Fire Fighters Association, IAFF Local 1212, the union representing Mississauga Fire and Emergency Services firefighters."
+    },
+    {
+      "kind": "p",
+      "text": "The statement says the union has decided to proceed with a vote of confidence in Fire Chief Stephane Malo. The City Manager said the chief has his unequivocal support and called such votes a non-binding pressure tactic."
+    },
+    {
+      "kind": "section",
+      "heading": "Arbitration",
+      "id": "arbitration"
+    },
+    {
+      "kind": "p",
+      "text": "The City says an independent arbitrator ruled earlier this year on the collective agreement, including a wage increase of more than 16 per cent for all firefighters, and that the City is implementing it. A disagreement over a new form of compensation was referred to the arbitrator, whose decision has now been delivered, and the City says it will implement that decision as prescribed."
+    },
+    {
+      "kind": "section",
+      "heading": "Investment figures",
+      "id": "investment-figures"
+    },
+    {
+      "kind": "p",
+      "text": "According to the City, staffing grew by 62 firefighters, from 768 in 2021 to 830 in 2026. It lists $59 million for new fire stations, including stations 123, 124 and 125, and for securing land for future stations, $58 million for renovations at eight stations, $25 million for new and replacement vehicles and $14 million for equipment and technology."
+    },
+    {
+      "kind": "p",
+      "text": "The City says it invested over $130 million in five years and plans another $180 million over the next five years, for a 10-year total of $314 million by 2030."
+    },
+    {
+      "kind": "section",
+      "heading": "Staffing on trucks",
+      "id": "staffing-on-trucks"
+    },
+    {
+      "kind": "p",
+      "text": "The statement says the arbitrator rejected the union's proposal for a fixed minimum number of firefighters per truck. The City says what matters is the number of firefighters on shift and on scene, not the number on each truck."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Setting the record straight on fire fighting in Mississauga",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/setting-the-record-straight-on-fire-fighting-in-mississauga/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

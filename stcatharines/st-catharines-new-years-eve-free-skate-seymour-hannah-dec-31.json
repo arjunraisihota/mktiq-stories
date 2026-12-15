@@ -1,0 +1,70 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "stcatharines Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "st-catharines-new-years-eve-free-skate-seymour-hannah-dec-31",
+  "headline": "St. Catharines hosts a free New Year's Eve skate on all four Seymour-Hannah pads",
+  "dek": "The free morning skate runs 9 a.m. to noon on Dec. 31 with a glow-in-the-dark rink; registration opens Dec. 28 at 7:30 a.m.",
+  "summary": "The free morning skate runs 9 a.m. to noon on Dec. 31 with a glow-in-the-dark rink; registration opens Dec. 28 at 7:30 a.m.",
+  "tldr": [
+    "A free public skate runs Dec. 31 from 9 a.m. to noon at the Seymour-Hannah Sports and Entertainment Centre.",
+    "All four pads will be open, including one with a glow-in-the-dark experience.",
+    "Registration is required and opens at 7:30 a.m. on Monday, Dec. 28."
+  ],
+  "whyItMatters": "St. Catharines families can ring in 2027 with a free morning skate, but need to register in advance.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "stcatharines Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "St. Catharines free New Year's Eve skate Dec. 31",
+  "seoDescription": "The free morning skate runs 9 a.m. to noon on Dec. 31 with a glow-in-the-dark rink; registration opens Dec. 28 at 7:30 a.m.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of St. Catharines will host a free New Year's Eve public skate on Thursday, December 31, 2026, from 9 a.m. to noon at the Seymour-Hannah Sports and Entertainment Centre, according to the City's event page, checked on December 15, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "All four pads will be open, and one will feature a glow-in-the-dark experience with glow sticks for skaters. Character visits, face painting and a photo booth are also planned."
+    },
+    {
+      "kind": "section",
+      "heading": "Register in advance",
+      "id": "register-in-advance"
+    },
+    {
+      "kind": "p",
+      "text": "Admission is free, but registration is required. Registration opens at 7:30 a.m. on Monday, December 28, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Bring your own skates",
+      "id": "bring-your-own-skates"
+    },
+    {
+      "kind": "p",
+      "text": "The City strongly recommends bringing your own equipment if possible. Limited free skate rentals will be available on site."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Citizens First at 905.688.5600 or CitizensFirst@stcatharines.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "New Year's Eve Skate",
+      "url": "https://www.stcatharines.ca/arts-culture-and-events/festivals-and-special-events/new-years-eve-skate/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-mlhu-respiratory-immunization-clinic-citi-plaza-dec-18",
+  "headline": "Health unit's next respiratory vaccine clinic at Citi Plaza is Dec. 18",
+  "dek": "The Middlesex-London Health Unit will hold a COVID-19, flu and RSV clinic at 355 Wellington Street on Friday, Dec. 18, from 1 to 4 p.m.",
+  "summary": "The Middlesex-London Health Unit will hold a COVID-19, flu and RSV clinic at 355 Wellington Street on Friday, Dec. 18, from 1 to 4 p.m.",
+  "tldr": [
+    "The clinic will run Friday, Dec. 18, from 1 to 4 p.m. at 355 Wellington Street, Unit 110, inside Citi Plaza.",
+    "It is aimed at infants and children and people who would benefit from a lower-stimulation setting.",
+    "Both appointments and walk-ins will be accepted."
+  ],
+  "whyItMatters": "The Dec. 18 clinic is set up for infants and children, people who would benefit from a lower-stimulation environment, and those with health concerns requiring additional discussion.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "london Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Citi Plaza respiratory vaccine clinic set for Dec. 18",
+  "seoDescription": "The Middlesex-London Health Unit will hold a COVID-19, flu and RSV clinic at 355 Wellington Street on Friday, Dec. 18, from 1 to 4 p.m.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Middlesex-London Health Unit will hold a respiratory immunization clinic at Citi Plaza on Friday, Dec. 18, 2026, according to its 2026 respiratory season clinic schedule, last updated Dec. 14, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The clinic will run from 1 to 4 p.m. at 355 Wellington Street, Unit 110, inside Citi Plaza. It is set up for infants and children, individuals who would benefit from a lower-stimulation environment, and those with health concerns requiring additional discussion. Appointments and walk-ins will both be accepted."
+    },
+    {
+      "kind": "section",
+      "heading": "Who the clinics serve",
+      "id": "who-the-clinics-serve"
+    },
+    {
+      "kind": "p",
+      "text": "The health unit's clinics offer COVID-19, flu and RSV immunizations to people living in Middlesex-London, including people without a health card, people without a health-care provider, those needing translation or interpretation, families wishing to be immunized together, and children."
+    },
+    {
+      "kind": "section",
+      "heading": "RSV eligibility",
+      "id": "rsv-eligibility"
+    },
+    {
+      "kind": "p",
+      "text": "In Ontario, free RSV immunization is available to eligible infants, high-risk children under 2, pregnant individuals and adults 75 and older. Only one lifetime dose is needed for people 75 and older."
+    },
+    {
+      "kind": "p",
+      "text": "The health unit also lists pharmacy locations for COVID-19 and flu vaccines through ontario.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Middlesex-London Health Unit",
+      "title": "2026 Respiratory Season",
+      "url": "https://www.healthunit.com/2026-respiratory-season",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

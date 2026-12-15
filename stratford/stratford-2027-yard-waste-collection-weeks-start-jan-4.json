@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "stratford-2027-yard-waste-collection-weeks-start-jan-4",
+  "headline": "Stratford's 2027 yard waste pickups start the week of Jan. 4",
+  "dek": "The city lists its 2027 citywide collection weeks, from Jan. 4-8 to Nov. 22-26, on residents' normal collection day.",
+  "summary": "The city lists its 2027 citywide collection weeks, from Jan. 4-8 to Nov. 22-26, on residents' normal collection day.",
+  "tldr": [
+    "Stratford's first 2027 leaf and yard waste collection week is Jan. 4 to 8.",
+    "The last 2027 collection week runs Nov. 22 to 26.",
+    "Trucks start at 8 a.m., plastic bags are no longer accepted, and residents can get up to one cubic metre of free compost."
+  ],
+  "whyItMatters": "Stratford residents can plan when to put out leaves, prunings and brush for 2027, starting in the first full week of January.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Stratford 2027 yard waste collection weeks",
+  "seoDescription": "The city lists its 2027 citywide collection weeks, from Jan. 4-8 to Nov. 22-26, on residents' normal collection day.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Stratford has posted its 2027 leaf and yard waste collection weeks on its website. Collection takes place city-wide on residents' normal collection day during each listed week."
+    },
+    {
+      "kind": "section",
+      "heading": "The 2027 weeks",
+      "id": "the-2027-weeks"
+    },
+    {
+      "kind": "p",
+      "text": "The first week is Jan. 4 to 8. The rest are April 26 to 30, May 24 to 28, June 21 to 25, July 19 to 23, Aug. 23 to 27, Sept. 20 to 24, Oct. 18 to 22, Oct. 25 to 29, Nov. 1 to 5, Nov. 8 to 12, Nov. 15 to 19 and Nov. 22 to 26."
+    },
+    {
+      "kind": "p",
+      "text": "Trucks begin collecting at 8 a.m. on the scheduled garbage day during those weeks, so all items need to be at the curb by then. The city says the truck makes two rounds, one for bags and cans and one for brush bundles."
+    },
+    {
+      "kind": "section",
+      "heading": "How to set it out",
+      "id": "how-to-set-it-out"
+    },
+    {
+      "kind": "p",
+      "text": "Leaves and plants go out in reusable containers with a yard waste label, or in kraft paper bags, which do not need a label. Plastic bags are no longer accepted. Containers can hold up to 128 litres and weigh up to 22 kilograms."
+    },
+    {
+      "kind": "p",
+      "text": "Bundles can be up to four feet long, with branches under four inches across, and there is a 20-unit limit. Yard waste labels are available at City Hall, the City Annex at 82 Erie Street, and the landfill site."
+    },
+    {
+      "kind": "p",
+      "text": "Residents who miss a collection, or have loads under 200 kilograms, can take yard waste to the compost depot at the landfill site at no charge. The city also offers residents up to one cubic metre of free finished compost while supply lasts."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Stratford",
+      "title": "Leaf and Yard Waste",
+      "url": "https://www.stratford.ca/live-here/garbage-collection/leaf-and-yard-waste/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/yard-waste/"
+  ]
+}

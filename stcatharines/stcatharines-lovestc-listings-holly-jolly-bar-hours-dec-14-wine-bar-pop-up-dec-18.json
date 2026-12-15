@@ -1,0 +1,72 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "stcatharines Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "stcatharines-lovestc-listings-holly-jolly-bar-hours-dec-14-wine-bar-pop-up-dec-18",
+  "headline": "St. Catharines winter events: Holly Jolly Bar, Dec. 18 wine bar pop-up, Jan. 9 social",
+  "dek": "Tourism St. Catharines lists a retro cocktail pop-up at Niagara Pen Centre through Dec. 27, a Dec. 18 wine bar evening and a Jan. 9 winter social.",
+  "summary": "Tourism St. Catharines lists a retro cocktail pop-up at Niagara Pen Centre through Dec. 27, a Dec. 18 wine bar evening and a Jan. 9 winter social.",
+  "tldr": [
+    "The Holly Jolly Bar at Niagara Pen Centre runs Nov. 14 to Dec. 27, with new weekday hours from Dec. 14.",
+    "13th Street Winery hosts a Holiday Pop-Up in the Wine Bar on Friday, Dec. 18; no tickets or reservations are required.",
+    "Henry of Pelham holds a Winter Social on Saturday, Jan. 9 from 11 a.m. to 4 p.m."
+  ],
+  "whyItMatters": "Residents looking for a night out between now and mid-January can see three listed options.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "stcatharines Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "St. Catharines Winter Event Listings",
+  "seoDescription": "Tourism St. Catharines lists a retro cocktail pop-up at Niagara Pen Centre through Dec. 27, a Dec. 18 wine bar evening and a Jan. 9 winter social.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Tourism St. Catharines (loveSTC), the City's visitor site, lists three upcoming winter events with dates and hours as of Dec. 14, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Holly Jolly Cocktail Bar",
+      "id": "holly-jolly-cocktail-bar"
+    },
+    {
+      "kind": "p",
+      "text": "The retro immersive cocktail pop-up runs Nov. 14 to Dec. 27, 2026 at Niagara Pen Centre, 221 Glendale Ave., St. Catharines. The menu features craft cocktails, local wine and beer, and treats."
+    },
+    {
+      "kind": "p",
+      "text": "From Dec. 14 to Dec. 27, hours are Monday to Friday from 1 p.m. to mall close, and Saturday and Sunday from noon to mall close. From Dec. 1 to 13 it was open Thursday and Friday from 1 p.m. and weekends from noon."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday Pop-Up in the Wine Bar",
+      "id": "holiday-pop-up-in-the-wine-bar"
+    },
+    {
+      "kind": "p",
+      "text": "13th Street Winery hosts a Holiday Pop-Up in the Wine Bar on Friday, Dec. 18, with live music, seasonal wine cocktails, 13th Street wines and shareable bites. The listing says it is an open event and no tickets or reservations are required."
+    },
+    {
+      "kind": "section",
+      "heading": "Winter Social at Henry of Pelham",
+      "id": "winter-social-at-henry-of-pelham"
+    },
+    {
+      "kind": "p",
+      "text": "Henry of Pelham holds a Winter Social on Saturday, Jan. 9, 2027 from 11 a.m. to 4 p.m. with wine, wine cocktails, snacks and live music. No tickets are required, and food and wine are available for purchase."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Tourism St. Catharines (City of St. Catharines)",
+      "title": "loveSTC event listings",
+      "url": "https://lovestc.ca/events",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

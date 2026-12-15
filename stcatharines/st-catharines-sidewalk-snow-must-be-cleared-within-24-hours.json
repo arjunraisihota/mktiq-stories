@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "stcatharines Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "st-catharines-sidewalk-snow-must-be-cleared-within-24-hours",
+  "headline": "St. Catharines property owners must clear sidewalks within 24 hours of a snowfall",
+  "dek": "The Snow Removal By-law requires owners to clear snow and ice to bare pavement, and bans pushing snow onto the street.",
+  "summary": "The Snow Removal By-law requires owners to clear snow and ice to bare pavement, and bans pushing snow onto the street.",
+  "tldr": [
+    "St. Catharines property owners must remove snow and ice from bordering sidewalks within 24 hours of a snowfall.",
+    "Sidewalks must be cleared so the pavement is showing.",
+    "Snow from driveways or sidewalks cannot be put on or across a street."
+  ],
+  "whyItMatters": "St. Catharines homeowners who leave sidewalks uncleared can be charged, and icy walks are a hazard for neighbours.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "stcatharines Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "St. Catharines sidewalk snow clearing rules",
+  "seoDescription": "The Snow Removal By-law requires owners to clear snow and ice to bare pavement, and bans pushing snow onto the street.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Property owners in St. Catharines with a sidewalk bordering their property are responsible for removing snow and ice from it, the City of St. Catharines says on its Snow Removal By-law page, checked on December 15, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "What the by-law requires",
+      "id": "what-the-by-law-requires"
+    },
+    {
+      "kind": "p",
+      "text": "Owners must remove all snow and ice within 24 hours of a snowfall and clear the sidewalk so the pavement is showing. Where a sidewalk is next to the curb with no boulevard, snow can be shovelled onto the edge of the street. Snow from a driveway or sidewalk cannot be placed on or across a street."
+    },
+    {
+      "kind": "section",
+      "heading": "Complaints and charges",
+      "id": "complaints-and-charges"
+    },
+    {
+      "kind": "p",
+      "text": "Residents concerned that a sidewalk has not been cleared can contact Citizens First at 905.688.5600 or use the City's online Service Request Portal. The City says it investigates all by-law complaints, and owners found guilty of an offence could be charged under the Provincial Offences Act."
+    },
+    {
+      "kind": "section",
+      "heading": "Help for those who can't shovel",
+      "id": "help-for-those-who-can-t-shovel"
+    },
+    {
+      "kind": "p",
+      "text": "The City says residents who are not physically able to remove snow from the sidewalks around their property may qualify for its snow removal program, which is available to seniors and people with disabilities who cannot clear the sidewalk."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Catharines",
+      "title": "Snow Removal By-law",
+      "url": "https://www.stcatharines.ca/by-laws-and-animal-services/commonly-requested-by-laws/snow-removal-by-law/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

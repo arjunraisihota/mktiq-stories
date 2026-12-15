@@ -1,0 +1,65 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "clearview-2027-budget-public-meeting-jan-11",
+  "headline": "Clearview Township holds 2027 budget public meeting Jan. 11 in Stayner",
+  "dek": "Council will present the proposed 2027 budget, and written comments are due by noon on Jan. 8.",
+  "summary": "Council will present the proposed 2027 budget, and written comments are due by noon on Jan. 8.",
+  "tldr": [
+    "Clearview Council will present its proposed 2027 budget on Monday, Jan. 11, 2027, at 5:30 p.m.",
+    "The meeting is at Council Chambers, 217 Gideon Street, Stayner.",
+    "Written comments can be sent through an online form before noon on Friday, Jan. 8."
+  ],
+  "whyItMatters": "Clearview's budget sets the township's spending and taxes for 2027 for Stayner, Creemore, New Lowell and nearby areas.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-08",
+  "author": "collingwood Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Clearview 2027 budget public meeting set for Jan. 11",
+  "seoDescription": "Council will present the proposed 2027 budget, and written comments are due by noon on Jan. 8.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Clearview Township is inviting the public to its 2027 Budget Public Meeting on Monday, January 11, 2027, according to a notice published December 8, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "Clearview Council will present the proposed 2027 budget for feedback during the public meeting portion of the regular council meeting, which begins at 5:30 p.m. in Council Chambers at 217 Gideon Street, Stayner."
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "how-to-take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can attend the council meeting for in-person public participation, or send written comments through the Budget Public Meeting Public Participation online form before noon on Friday, January 8."
+    },
+    {
+      "kind": "p",
+      "text": "The budget presentation and related documents will be posted on the township's 2027 Budget webpage ahead of the meeting."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to the township treasurer at 705-428-6230 ext. 236."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Clearview Township",
+      "title": "Notice – 2027 Budget Public Meeting January 11, 2027",
+      "url": "https://www.clearview.ca/news-events-meetings/latest-news/notice-2027-budget-public-meeting-january-11-2027",
+      "published": "2026-12-08",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/budget/"
+  ]
+}

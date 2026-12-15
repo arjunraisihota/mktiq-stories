@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "windsor-1880-assumption-street-19-storey-204-units-application",
+  "headline": "19-storey, 204-unit building proposed at 1880 Assumption Street in Windsor",
+  "dek": "An application seeks an official plan amendment and rezoning for a 67-metre mixed-use building with ground-floor commercial space and a 285-space garage.",
+  "summary": "An application seeks an official plan amendment and rezoning for a 67-metre mixed-use building with ground-floor commercial space and a 285-space garage.",
+  "tldr": [
+    "Radical Capital Management Inc. is proposing a 19-storey building plus penthouse with 204 dwelling units.",
+    "The plan includes 477.71 square metres of commercial space along Assumption Street and 285 parking spaces in a three-level garage.",
+    "The applicant seeks an Official Plan special policy area for added height and a rezoning from MD1.4 to CD2.2."
+  ],
+  "whyItMatters": "The tower would be one of the larger housing proposals on Assumption Street and would change the height allowed on the site.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-24",
+  "author": "windsor Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor: 19-storey tower proposed on Assumption Street",
+  "seoDescription": "An application seeks an official plan amendment and rezoning for a 67-metre mixed-use building with ground-floor commercial space and a 285-space garage.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Windsor's current development applications page, last updated Nov. 24, 2026, lists a proposal from Radical Capital Management Inc. for 1880 Assumption Street (files Z-027/26 and OPA 205)."
+    },
+    {
+      "kind": "p",
+      "text": "The applicant proposes one combined-use building 67 metres tall, with 19 storeys and a penthouse, containing 204 dwelling units and 477.71 square metres of commercial space over two storeys along Assumption Street."
+    },
+    {
+      "kind": "p",
+      "text": "The building would include a three-level parking garage with 285 spaces, including eight accessible and nine visitor spaces, plus 15 bicycle spaces and one loading space. The garage would be reached from Assumption Street, and the alley would serve the loading space and refuse."
+    },
+    {
+      "kind": "section",
+      "heading": "Approvals sought",
+      "id": "approvals-sought"
+    },
+    {
+      "kind": "p",
+      "text": "The applicant is asking for an Official Plan amendment adding a special policy area to allow more building height, and a zoning bylaw amendment from MD1.4 to Commercial District 2.2 (CD2.2) with exceptions for height, visitor parking and loading spaces."
+    },
+    {
+      "kind": "p",
+      "text": "The applicant also asks that the land be placed under a holding zone until a record of site condition is completed and accepted by the city. The development would be subject to site plan control. General questions can go to 311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Windsor",
+      "title": "1880 Assumption Street",
+      "url": "https://www.citywindsor.ca/residents/planning/land-development/development-applications/current-development-applications/1880-assumption-street",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

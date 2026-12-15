@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oakville Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oakville-theatre-sheridan-festive-sing-along-dec-19-20-trafalgar-campus",
+  "headline": "Theatre Sheridan holds Festive Sing-Along at Oakville's Trafalgar Campus Dec. 19 and 20",
+  "dek": "Three shows at Macdonald Heaslip Hall will feature Theatre Sheridan students leading holiday classics; adult tickets will cost $30.",
+  "summary": "Three shows at Macdonald Heaslip Hall will feature Theatre Sheridan students leading holiday classics; adult tickets will cost $30.",
+  "tldr": [
+    "Theatre Sheridan will hold a Festive Sing-Along on Dec. 19 and 20, 2026.",
+    "Shows will be at Macdonald Heaslip Hall on Sheridan's Trafalgar Campus in Oakville.",
+    "Tickets will cost $30 for adults and $15 for seniors, students and youth."
+  ],
+  "whyItMatters": "It is a family holiday outing on the weekend before Christmas at Sheridan's campus on Trafalgar Road in Oakville.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-25",
+  "author": "oakville Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Theatre Sheridan Festive Sing-Along in Oakville Dec. 19-20",
+  "seoDescription": "Three shows at Macdonald Heaslip Hall will feature Theatre Sheridan students leading holiday classics; adult tickets will cost $30.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Theatre Sheridan has listed a Festive Sing-Along for Dec. 19 and 20, 2026, at Macdonald Heaslip Hall on Sheridan College's Trafalgar Campus in Oakville."
+    },
+    {
+      "kind": "p",
+      "text": "The event will feature students from Theatre Sheridan leading the audience in holiday classics. Theatre Sheridan invites families and friends to attend."
+    },
+    {
+      "kind": "section",
+      "heading": "Show times",
+      "id": "show-times"
+    },
+    {
+      "kind": "p",
+      "text": "The first show will be Saturday, Dec. 19, at 6:30 p.m. Two shows will follow on Sunday, Dec. 20, at 11 a.m. and 2:30 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Tickets",
+      "id": "tickets"
+    },
+    {
+      "kind": "p",
+      "text": "Tickets will cost $30 for adults and $15 for seniors, students and youth, and are sold through Theatre Sheridan's online box office."
+    },
+    {
+      "kind": "p",
+      "text": "Sheridan's Trafalgar Campus is at 1430 Trafalgar Road in Oakville."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Sheridan College",
+      "title": "Festive Sing-Along",
+      "url": "https://www.sheridancollege.ca/theatre/whats-on/festive-sing-along",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

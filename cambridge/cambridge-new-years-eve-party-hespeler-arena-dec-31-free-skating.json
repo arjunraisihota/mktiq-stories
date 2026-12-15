@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "cambridge-new-years-eve-party-hespeler-arena-dec-31-free-skating",
+  "headline": "Cambridge hosts a free New Year's Eve skating party at Hespeler Arena on Dec. 31",
+  "dek": "The afternoon party runs 2 to 6 p.m. with free skating, games and live entertainment, and families get 50-minute ice times.",
+  "summary": "The afternoon party runs 2 to 6 p.m. with free skating, games and live entertainment, and families get 50-minute ice times.",
+  "tldr": [
+    "Cambridge's New Year's Eve Party runs Thursday, Dec. 31, from 2 to 6 p.m. at Hespeler Arena, 640 Ellis Road.",
+    "Each family gets 50 minutes of skating, with ice times at 2, 3, 4 and 5 p.m.",
+    "Free skate rentals are offered while quantities and sizes last."
+  ],
+  "whyItMatters": "Cambridge families looking for a free, early New Year's Eve outing can skate and play at Hespeler Arena.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge New Year's Eve party at Hespeler Arena",
+  "seoDescription": "The afternoon party runs 2 to 6 p.m. with free skating, games and live entertainment, and families get 50-minute ice times.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Cambridge will host its New Year's Eve Party on Thursday, December 31, 2026, from 2 p.m. to 6 p.m. at Hespeler Arena, 640 Ellis Road, according to the City's Winterfest event page. Doors open at 1:30 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the afternoon is packed with free activities for all ages on and off the ice, including skating, live entertainment and games. The arena concession stand will be open with snacks for purchase. The City says this year's entertainers will be announced closer to the date."
+    },
+    {
+      "kind": "section",
+      "heading": "How the ice times work",
+      "id": "how-the-ice-times-work"
+    },
+    {
+      "kind": "p",
+      "text": "Each family will be offered 50 minutes of skating at a time of its choice. Skate times are 2 to 2:50 p.m., 3 to 3:50 p.m., 4 to 4:50 p.m. and 5 to 5:50 p.m. Wristbands for the 2 p.m. and 3 p.m. times are available at opening, while wristbands for the 4 p.m. and 5 p.m. times are handed out starting at 3:30 p.m. to ease congestion at the entrance."
+    },
+    {
+      "kind": "p",
+      "text": "The DJ Rink will have dimmed disco lighting, and the Family Rink will play family-friendly music with full lighting. Skate aids are allowed on the Family Rink only and are not available to rent. Helmets are recommended."
+    },
+    {
+      "kind": "section",
+      "heading": "Rentals and parking",
+      "id": "rentals-and-parking"
+    },
+    {
+      "kind": "p",
+      "text": "Free skate rentals are available on the lower level of Rink 1 near dressing room 6, first come, first served, and quantities and sizes are limited. The City recommends bringing your own skates and helmets if you can. Skate sharpening is not available, and strollers are not permitted on the ice."
+    },
+    {
+      "kind": "p",
+      "text": "Free parking is available at the arena. For questions, the City lists Winterfest event staff at (519) 623-1340 ext. 4332."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "New Year's Eve Party",
+      "url": "https://www.cambridge.ca/recreation-culture-sport/events-festivals/winterfest/new-years-eve-party/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

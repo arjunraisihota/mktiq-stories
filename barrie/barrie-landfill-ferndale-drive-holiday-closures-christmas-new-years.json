@@ -1,0 +1,70 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "barrie Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "barrie-landfill-ferndale-drive-holiday-closures-christmas-new-years",
+  "headline": "Barrie landfill on Ferndale Drive North closes early Christmas Eve and New Year's Eve",
+  "dek": "The site at 272 Ferndale Drive North closes at noon on Christmas Eve and New Year's Eve, and is closed Christmas, Boxing Day and New Year's Day.",
+  "summary": "The site at 272 Ferndale Drive North closes at noon on Christmas Eve and New Year's Eve, and is closed Christmas, Boxing Day and New Year's Day.",
+  "tldr": [
+    "The Barrie landfill site closes at noon on Christmas Eve and New Year's Eve.",
+    "It is closed on Christmas Day, Boxing Day and New Year's Day.",
+    "The site is open to Barrie residents only, and photo ID is required to enter."
+  ],
+  "whyItMatters": "Barrie residents planning a post-holiday dump run need to know the landfill closes early or fully on several days.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "barrie Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Barrie landfill holiday hours and closures",
+  "seoDescription": "The site at 272 Ferndale Drive North closes at noon on Christmas Eve and New Year's Eve, and is closed Christmas, Boxing Day and New Year's Day.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Barrie says on its landfill site page that the site at 272 Ferndale Drive North closes at noon on Christmas Eve and New Year's Eve."
+    },
+    {
+      "kind": "p",
+      "text": "The site is closed on Christmas Day, Boxing Day and New Year's Day. It is also closed on Good Friday, Canada Day and the National Day for Truth and Reconciliation."
+    },
+    {
+      "kind": "section",
+      "heading": "Regular hours",
+      "id": "regular-hours"
+    },
+    {
+      "kind": "p",
+      "text": "The Waste and Recycling Depot, at the top of the hill past the scalehouse, is open Tuesday to Saturday from 8:30 a.m. to 3:30 p.m. The Household Hazardous Waste Facility is open Saturdays only, 8:30 a.m. to 3:30 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The site is open to Barrie residents only. The city asks visitors to show photo identification at the entrance, and says entry will be denied without it."
+    },
+    {
+      "kind": "section",
+      "heading": "Compost and mulch sold out",
+      "id": "compost-and-mulch-sold-out"
+    },
+    {
+      "kind": "p",
+      "text": "The city says compost and mulch are sold out and asks residents to check back in spring 2027. Accepted payment at the site includes MasterCard, Visa, American Express, debit and cash."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Barrie",
+      "title": "Landfill Site",
+      "url": "https://www.barrie.ca/services-payments/garbage-recycling-organics/landfill-site",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "wasaga-beach-drive-construction-final-2026-update",
+  "headline": "Wasaga Beach Drive stays closed from Spruce to 3rd Street as crews winterize the site",
+  "dek": "The town's final 2026 construction update lists beach access points while Beach Drive remains closed for the rebuild.",
+  "summary": "The town's final 2026 construction update lists beach access points while Beach Drive remains closed for the rebuild.",
+  "tldr": [
+    "Beach Drive remains closed from Spruce Street to 3rd Street in Wasaga Beach.",
+    "Beach Area 1 can be reached from five parking areas, including Spruce Street, 3rd Street and 4th Street.",
+    "The Dec. 4 update is the last construction newsletter for 2026; updates resume in early spring 2027."
+  ],
+  "whyItMatters": "Collingwood-area residents heading to Wasaga's main beach strip this winter need to know which roads and lots are open.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "collingwood Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Wasaga Beach Drive rebuild winds down for 2026",
+  "seoDescription": "The town's final 2026 construction update lists beach access points while Beach Drive remains closed for the rebuild.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Wasaga Beach issued its final 2026 construction newsletter for the Beach Area 1 project on December 4, 2026. Beach Drive remains closed from Spruce Street to 3rd Street."
+    },
+    {
+      "kind": "section",
+      "heading": "Beach access",
+      "id": "beach-access"
+    },
+    {
+      "kind": "p",
+      "text": "The public can reach Beach Area 1 from the Jenetta Street parking area, the Spruce Street lot, the 3rd Street lot (accessed from 2nd and 3rd streets), the 4th Street lot at the municipal picnic area, and the Nancy Lot next to Nancy Island on Mosley Street. The pedestrian crossing and beach access in the Playland parking lot is closed for the year."
+    },
+    {
+      "kind": "section",
+      "heading": "Recent and upcoming work",
+      "id": "recent-and-upcoming-work"
+    },
+    {
+      "kind": "p",
+      "text": "Crews continued storm sewer work and silva cell installation on the north boulevard of Beach Drive, grading, and concrete coping on the sheet pile wall. Temporary sheet piling at the 2nd Street boat launch was removed after in-water work was completed, and site winterization began. The town said this work will continue."
+    },
+    {
+      "kind": "p",
+      "text": "Construction newsletters will resume in early spring 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Why Beach Drive is being rebuilt",
+      "id": "why-beach-drive-is-being-rebuilt"
+    },
+    {
+      "kind": "p",
+      "text": "The town said Beach Drive has long been prone to flooding during high water. As part of the rebuild, the road will be raised by about five feet, or about 1.5 metres. The province is partially funding the upgrade, at about $10.9 million, under infrastructure and housing enabling programs."
+    },
+    {
+      "kind": "p",
+      "text": "The town expects the work to make the area more attractive for private investment, including mixed-use buildings, hotels, commercial space and new housing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Wasaga Beach",
+      "title": "Beach Drive Construction Update — December 4, 2026",
+      "url": "https://www.wasagabeach.com/news/posts/beach-drive-construction-update-december-4-2026/",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/road-closures/"
+  ]
+}

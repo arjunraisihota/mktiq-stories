@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "western-new-engineering-building-opens-fall-2027",
+  "headline": "Western's new 100,000-square-foot engineering building opens in fall 2027",
+  "dek": "The building south of Alumni Hall will support more engineering students and house new labs, including a miniature factory.",
+  "summary": "The building south of Alumni Hall will support more engineering students and house new labs, including a miniature factory.",
+  "tldr": [
+    "The 100,000-square-foot building sits south of Alumni Hall and east of the Thompson Engineering Building.",
+    "It will support expanded enrolment and include a Student Experience Hub and an Intelligent Manufacturing Laboratory.",
+    "Engineering students voted in 2023 to contribute $2 million through a student levy."
+  ],
+  "whyItMatters": "The building will let Western train more engineers on its London campus.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "london Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Western's new engineering building to open in fall 2027",
+  "seoDescription": "The building south of Alumni Hall will support more engineering students and house new labs, including a miniature factory.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Western University's new engineering building will open in fall 2027, Western News reported."
+    },
+    {
+      "kind": "p",
+      "text": "The 100,000-square-foot building is south of Alumni Hall and east of the Thompson Engineering Building, linking the lower South Valley area of campus with the Western Engineering core."
+    },
+    {
+      "kind": "section",
+      "heading": "What's inside",
+      "id": "what-s-inside"
+    },
+    {
+      "kind": "p",
+      "text": "The building will support expanded enrolment. A Student Experience Hub will give student teams space to work with faculty mentors on design-build projects, and new labs will support hands-on work with advanced technologies."
+    },
+    {
+      "kind": "p",
+      "text": "Signature labs opening in 2027 and 2028 will focus on sustainability, health innovation and climate resilience. They include an Intelligent Manufacturing Laboratory, a miniature factory where students, educators, working professionals and industry partners work together."
+    },
+    {
+      "kind": "section",
+      "heading": "Student support",
+      "id": "student-support"
+    },
+    {
+      "kind": "p",
+      "text": "In 2023, the Undergraduate Engineering Society held a referendum on a student levy, and more than 80 per cent of students voted to contribute $2 million toward the building, according to the Faculty of Engineering's dean."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Western University",
+      "title": "Western University's new engineering building to open in 2027",
+      "url": "https://news.westernu.ca/2026/12/western-new-engineering-building-2027/",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

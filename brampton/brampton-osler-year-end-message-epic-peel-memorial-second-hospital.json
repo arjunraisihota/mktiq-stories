@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brampton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "brampton-osler-year-end-message-epic-peel-memorial-second-hospital",
+  "headline": "Osler leaders mark 2026: Epic launch and progress on Brampton's second hospital",
+  "dek": "The CEO message from William Osler Health System cites the Epic system and Peel Memorial's transformation into Brampton's second hospital.",
+  "summary": "The CEO message from William Osler Health System cites the Epic system and Peel Memorial's transformation into Brampton's second hospital.",
+  "tldr": [
+    "Osler's CEO and its Foundation's interim CEO posted a holiday message on Dec. 10, 2026.",
+    "The message says 2026 brought the launch of Epic, Osler's new digital hospital information system.",
+    "It also cites continued progress on transforming Peel Memorial into Brampton's second hospital."
+  ],
+  "whyItMatters": "Brampton residents get an update on two changes shaping local hospital care.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "brampton Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Osler 2026 Year-End Message",
+  "seoDescription": "The CEO message from William Osler Health System cites the Epic system and Peel Memorial's transformation into Brampton's second hospital.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Dr. Frank Martino, President and CEO of William Osler Health System, and Shelagh Barry, Interim President and CEO of the Osler Foundation, posted a holiday message on Dec. 10, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "They thanked Osler's staff, physicians, learners and volunteers, along with donors, government, health care, academic and community partners, for helping deliver the vision of world-class health care inspired by its people and communities."
+    },
+    {
+      "kind": "section",
+      "heading": "Epic and Peel Memorial",
+      "id": "epic-and-peel-memorial"
+    },
+    {
+      "kind": "p",
+      "text": "The message says 2026 marked a significant transformation for Osler with the launch of Epic, its new digital hospital information system, which is changing how care is delivered."
+    },
+    {
+      "kind": "p",
+      "text": "It adds that Osler continued to make progress on transforming Peel Memorial into Brampton's second hospital, expanded access to specialized and innovative care, strengthened academic partnerships and advanced leading-edge research."
+    },
+    {
+      "kind": "p",
+      "text": "The leaders also thanked staff who spend the holiday season away from their own families to care for others, and invited readers to watch a holiday video showing the many cultures and voices of Osler."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "William Osler Health System",
+      "title": "2026 Happy Holidays from Osler and Osler Foundation",
+      "url": "https://www.williamoslerhs.ca/news/posts/2026-happy-holidays-from-osler-and-osler-foundation/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

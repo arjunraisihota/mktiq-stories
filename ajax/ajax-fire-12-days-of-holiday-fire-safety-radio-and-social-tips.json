@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "ajax-fire-12-days-of-holiday-fire-safety-radio-and-social-tips",
+  "headline": "Ajax Fire shares a holiday safety topic each day until Dec. 23",
+  "dek": "Smoke alarms, CO alarms, extension cords and cooking are among the daily topics on social media and local radio.",
+  "summary": "Smoke alarms, CO alarms, extension cords and cooking are among the daily topics on social media and local radio.",
+  "tldr": [
+    "Ajax Fire and Emergency Services runs the 12 Days of Holiday Fire Safety campaign from Dec. 12 to 23.",
+    "Coming topics: smoke alarms (Dec. 15), CO alarms (Dec. 16), cooking (Dec. 20) and lithium-ion batteries (Dec. 23).",
+    "Fire Marshal data show November to January has the most residential fire deaths."
+  ],
+  "whyItMatters": "The weeks around the holidays carry the highest risk of fatal home fires, according to the Office of the Fire Marshal.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-12",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Fire's 12 Days of Holiday Fire Safety schedule",
+  "seoDescription": "Smoke alarms, CO alarms, extension cords and cooking are among the daily topics on social media and local radio.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Ajax Fire and Emergency Services launched its annual 12 Days of Holiday Fire Safety campaign on December 12, sharing a different safety message each day until December 23 on Instagram and Facebook, the Town of Ajax said."
+    },
+    {
+      "kind": "p",
+      "text": "The ads will air on KX96 New Country FM, 94.9 The Rock, 107.7 FM and 1580 AM CKDO."
+    },
+    {
+      "kind": "section",
+      "heading": "Coming topics",
+      "id": "coming-topics"
+    },
+    {
+      "kind": "p",
+      "text": "December 15: smoke alarms. December 16: carbon monoxide alarms. December 17: extension cords. December 18: fire blankets. December 19: home fire escape planning."
+    },
+    {
+      "kind": "p",
+      "text": "December 20: cooking safety. December 21: heating sources. December 22: smoking. December 23: lithium-ion batteries."
+    },
+    {
+      "kind": "section",
+      "heading": "Quick facts from the Town",
+      "id": "quick-facts-from-the-town"
+    },
+    {
+      "kind": "p",
+      "text": "Office of the Fire Marshal data show the months from November to January have the highest number of residential fire deaths. Cooking remains the top cause of home fires, and careless smoking remains the top cause of fatal fires."
+    },
+    {
+      "kind": "p",
+      "text": "Smoke and carbon monoxide alarms are required by law on every level of a home and outside all sleeping areas. The Town also advises unplugging decorative lights, space heaters and charging devices before going to sleep."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Ajax Fire and Emergency Services participates in Ontario's 12 Days of Holiday Fire Safety campaign",
+      "url": "https://ajax.ca/news-notices/ajax-fire-and-emergency-services-participates-in-ontarios-12-days-of-holiday-fire-safety-campaign/",
+      "published": "2026-12-12",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "sarnia Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "sarnia-brights-grove-shoreline-protection-contract-2-3-million",
+  "headline": "Sarnia approves $2.3M shoreline protection work at Bright's Grove",
+  "dek": "Council approved a contract for armour stone and two steel groynes near Rainbow Cove to slow Lake Huron erosion and improve beach access.",
+  "summary": "Council approved a contract for armour stone and two steel groynes near Rainbow Cove to slow Lake Huron erosion and improve beach access.",
+  "tldr": [
+    "Sarnia council approved about $2.3 million of shoreline protection work in the Bright's Grove area.",
+    "The contract covers 100 metres of armour stone revetment and two steel groynes near Rainbow Cove.",
+    "The project will also include stairs to improve beach access."
+  ],
+  "whyItMatters": "Bright's Grove shoreline is prone to erosion from Lake Huron, and the work is meant to protect it and build a natural beach.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "sarnia Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Sarnia Approves Bright's Grove Shoreline Work",
+  "seoDescription": "Council approved a contract for armour stone and two steel groynes near Rainbow Cove to slow Lake Huron erosion and improve beach access.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Sarnia city council approved a contract for shoreline protection work in the Bright's Grove area at its meeting on Monday, Dec. 14, 2026, the city said in its council highlights."
+    },
+    {
+      "kind": "p",
+      "text": "The work is valued at approximately $2.3 million. It covers the installation of 100 metres of armour stone revetment and two steel groynes, in the area of Rainbow Cove."
+    },
+    {
+      "kind": "p",
+      "text": "The city explains that a groyne is a built feature that juts out into the lake to prevent erosion while encouraging sediment build up, creating a natural beach. The project will also include stairs to improve beach access."
+    },
+    {
+      "kind": "section",
+      "heading": "Why the shoreline needs protection",
+      "id": "why-the-shoreline-needs-protection"
+    },
+    {
+      "kind": "p",
+      "text": "Natural shorelines are prone to erosion due to the movement of water, wind and ice. The city says Sarnia is situated on the south shoreline of Lake Huron, and its banks are particularly prone to erosion because of the size of the lake and its long wind fetch to the north."
+    },
+    {
+      "kind": "p",
+      "text": "The City owns approximately 5 km of public shoreline in the Bright's Grove area and approximately 55 groynes along the Lake Huron shoreline."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Sarnia",
+      "title": "Council Highlights – December 14, 2026",
+      "url": "https://www.sarnia.ca/media-releases/council-highlights-december-14-2026/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

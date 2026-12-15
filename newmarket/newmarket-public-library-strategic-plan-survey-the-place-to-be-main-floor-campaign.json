@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "newmarket-public-library-strategic-plan-survey-the-place-to-be-main-floor-campaign",
+  "headline": "Newmarket Public Library seeks survey input and donations for main-floor makeover",
+  "dek": "Residents can take a survey for the Library’s 5-year strategic plan and donate toward a new Community Living Room on the main floor.",
+  "summary": "Residents can take a survey for the Library’s 5-year strategic plan and donate toward a new Community Living Room on the main floor.",
+  "tldr": [
+    "The Library is surveying residents to help develop its 5-year Strategic Plan.",
+    "Survey respondents are entered in a draw for dinner for two at Bar Locale and an Upper Canada Mall gift card.",
+    "The Place to Be campaign aims to turn the 30-year-old main floor into a Community Living Room."
+  ],
+  "whyItMatters": "Newmarket residents can shape the library’s priorities and help fund a new main-floor space.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket Library Survey and Main Floor Campaign",
+  "seoDescription": "Residents can take a survey for the Library’s 5-year strategic plan and donate toward a new Community Living Room on the main floor.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Newmarket Public Library is asking the community for input and donations, according to notices on its website."
+    },
+    {
+      "kind": "section",
+      "heading": "Strategic plan survey",
+      "id": "strategic-plan-survey"
+    },
+    {
+      "kind": "p",
+      "text": "The Library says it is planning for the future and that residents’ feedback will help as it develops a 5-year Strategic Plan. People who complete the survey will have their names entered in a draw for dinner for two at Bar Locale and a gift card for Upper Canada Mall."
+    },
+    {
+      "kind": "section",
+      "heading": "The Place to Be",
+      "id": "the-place-to-be"
+    },
+    {
+      "kind": "p",
+      "text": "A separate campaign asks the public to help turn the Library’s 30-year-old main floor space into The Place to Be. A donation will help create what the Library describes as a bright, welcoming Community Living Room that everyone can enjoy."
+    },
+    {
+      "kind": "section",
+      "heading": "Upcoming programs",
+      "id": "upcoming-programs"
+    },
+    {
+      "kind": "p",
+      "text": "The Library’s home page also lists a holiday sing-along on Saturday, Dec. 19, from 10:30 to 11:15 a.m., and a Noon Year celebration with a magic show and dance party on Thursday, Dec. 31, from 11:15 a.m. to 12:30 p.m."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Newmarket Public Library",
+      "title": "Town of Newmarket Library home page",
+      "url": "https://www.newmarketpl.ca/",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

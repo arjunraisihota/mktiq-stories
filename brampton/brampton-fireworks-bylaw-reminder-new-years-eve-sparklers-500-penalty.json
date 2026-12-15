@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brampton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "brampton-fireworks-bylaw-reminder-new-years-eve-sparklers-500-penalty",
+  "headline": "Brampton reminds residents: no fireworks except at City events, fines start at $500",
+  "dek": "Hand-held sparklers are allowed, and the City's free New Year's Eve celebration starts at 7:30 p.m. at Garden Square.",
+  "summary": "Hand-held sparklers are allowed, and the City's free New Year's Eve celebration starts at 7:30 p.m. at Garden Square.",
+  "tldr": [
+    "Brampton's Fireworks By-law bans using, buying, possessing, selling or setting off fireworks except at City-led events.",
+    "Hand-held sparklers are permitted.",
+    "Penalties for breaking the by-law start at $500."
+  ],
+  "whyItMatters": "Brampton households planning to celebrate New Year's Eve with fireworks at home could face a fine.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "brampton Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton fireworks rules over the holidays: fines from $500",
+  "seoDescription": "Hand-held sparklers are allowed, and the City's free New Year's Eve celebration starts at 7:30 p.m. at Garden Square.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Brampton is reminding residents that fireworks are not allowed in the city except at City-led events, in its holiday service update on December 14."
+    },
+    {
+      "kind": "section",
+      "heading": "What the by-law says",
+      "id": "what-the-by-law-says"
+    },
+    {
+      "kind": "p",
+      "text": "Under the Fireworks By-law, the use, purchase, discharge, possession, display, sale and offering of fireworks are not allowed, except for City-led events. Hand-held sparklers are permitted."
+    },
+    {
+      "kind": "p",
+      "text": "Penalties for failing to comply start at $500. More information is at brampton.ca/fireworks."
+    },
+    {
+      "kind": "section",
+      "heading": "New Year's Eve celebration",
+      "id": "new-years-eve-celebration"
+    },
+    {
+      "kind": "p",
+      "text": "The City's New Year's Eve celebration begins at 7:30 p.m. at Garden Square in downtown Brampton."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "What's open and happening in Brampton this holiday season",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Service-and-Information-Update.aspx/699",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

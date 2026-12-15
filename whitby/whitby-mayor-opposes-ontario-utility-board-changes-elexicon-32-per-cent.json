@@ -1,0 +1,72 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "whitby Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "whitby-mayor-opposes-ontario-utility-board-changes-elexicon-32-per-cent",
+  "headline": "Whitby mayor objects to Ontario plan to end councillors' voting seats on utility boards",
+  "dek": "Mayor Elizabeth Roy said on Nov. 13 that the proposed rules would weaken municipal say over Elexicon, of which Whitby owns 32 per cent.",
+  "summary": "Mayor Elizabeth Roy said on Nov. 13 that the proposed rules would weaken municipal say over Elexicon, of which Whitby owns 32 per cent.",
+  "tldr": [
+    "Whitby Mayor Elizabeth Roy raised concerns on Nov. 13, 2026, about proposed provincial changes to how municipal electricity utilities are governed.",
+    "Under the proposal, municipal elected officials and staff could no longer be voting members of utility boards.",
+    "Whitby owns 32 per cent of Elexicon Corporation, the largest share among five municipal shareholders."
+  ],
+  "whyItMatters": "The Town of Whitby holds the largest stake in Elexicon, and the change would affect how the Town oversees that asset.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-13",
+  "author": "whitby Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby Mayor Objects to Utility Board Changes",
+  "seoDescription": "Mayor Elizabeth Roy said on Nov. 13 that the proposed rules would weaken municipal say over Elexicon, of which Whitby owns 32 per cent.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Whitby Mayor Elizabeth Roy said in a statement on Nov. 13, 2026, that she is concerned about changes the Ontario government is proposing to how municipally owned electricity utilities are governed. The statement described the changes as proposed legislation as of that date."
+    },
+    {
+      "kind": "section",
+      "heading": "Whitby's stake",
+      "id": "whitby-s-stake"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Whitby holds 32 per cent of Elexicon Corporation, the largest share among its five municipal shareholders, which also include Pickering, Ajax, Clarington and Belleville."
+    },
+    {
+      "kind": "section",
+      "heading": "What would change",
+      "id": "what-would-change"
+    },
+    {
+      "kind": "p",
+      "text": "Under the proposed legislation, municipal elected officials and staff would no longer be allowed to serve as voting members of utility boards. The mayor said this would significantly weaken municipal shareholders' ability to take part in decisions about these public assets."
+    },
+    {
+      "kind": "p",
+      "text": "She noted that Elexicon's municipal shareholders had recently converted about $62 million in promissory notes into equity."
+    },
+    {
+      "kind": "section",
+      "heading": "The mayor's ask",
+      "id": "the-mayor-s-ask"
+    },
+    {
+      "kind": "p",
+      "text": "The mayor said she supports the province's goal of qualified, independent utility boards, but not at the expense of municipal representation. She urged the province to work with municipal shareholders on a better balance."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Mayor Roy Raises Concerns Over Proposed Changes to Municipal Electricity Utility Governance",
+      "url": "https://www.whitby.ca/news/posts/mayor-roy-raises-concerns-over-proposed-changes-to-municipal-electricity-utility-governance/",
+      "published": "2026-11-13",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

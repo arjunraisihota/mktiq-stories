@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "whitby Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "whitby-salvation-army-food-bank-donations-710-mcquay-thrift-store-brock-street",
+  "headline": "Whitby mayor spotlights Salvation Army food bank and thrift store",
+  "dek": "Whitby's mayor features The Salvation Army Whitby in her December newsletter, with food bank drop-off times at 710 McQuay Blvd.",
+  "summary": "Whitby's mayor features The Salvation Army Whitby in her December newsletter, with food bank drop-off times at 710 McQuay Blvd.",
+  "tldr": [
+    "Food bank donations go to the west entrance of 710 McQuay Blvd., weekdays 9 a.m. to 2 p.m.",
+    "The thrift store at 311 Brock St. N. is open Monday to Saturday, 11 a.m. to 4 p.m.",
+    "The food bank runs three partial days a week by appointment."
+  ],
+  "whyItMatters": "The holidays are the busiest time for local food banks, and donations stay in Whitby.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "whitby Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby Salvation Army Food Bank: How to Donate",
+  "seoDescription": "Whitby's mayor features The Salvation Army Whitby in her December newsletter, with food bank drop-off times at 710 McQuay Blvd.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Whitby Mayor Elizabeth Roy featured The Salvation Army Whitby in her December 2026 newsletter, published Dec. 1, as part of her monthly spotlight on local not-for-profit groups."
+    },
+    {
+      "kind": "p",
+      "text": "The Salvation Army Whitby runs a food bank three partial days a week by appointment. It provides food, fresh produce, hygiene products, cleaning supplies and infant essentials as available."
+    },
+    {
+      "kind": "section",
+      "heading": "How to help",
+      "id": "how-to-help"
+    },
+    {
+      "kind": "p",
+      "text": "Food bank donations can be dropped off at the west entrance of 710 McQuay Blvd., Monday to Friday between 9 a.m. and 2 p.m. Grocery store partners across Whitby also have donation bins."
+    },
+    {
+      "kind": "p",
+      "text": "The organization's thrift store at 311 Brock St. N. sells affordable clothing and household items. It is open Monday to Saturday from 11 a.m. to 4 p.m. and accepts donations Monday to Saturday from 9:30 a.m. to 3:30 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The newsletter says all donations stay in Whitby. Other programs include Family Fun Nights, Cafe Connection and Pathway of Hope, which helps families overcome barriers that contribute to poverty."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Mayor's Monthly Newsletter - December 2026",
+      "url": "https://www.whitby.ca/news/posts/mayors-monthly-newsletter-december-2026/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

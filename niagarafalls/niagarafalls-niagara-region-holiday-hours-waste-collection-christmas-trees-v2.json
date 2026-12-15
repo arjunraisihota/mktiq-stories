@@ -1,0 +1,70 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "niagarafalls Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "niagarafalls-niagara-region-holiday-hours-waste-collection-christmas-trees-v2",
+  "headline": "Niagara Falls holiday garbage: Friday pickup moves to Saturday; two extra bags after Christmas",
+  "dek": "Niagara Region offices close Dec. 24, 25, 28, 31 and Jan. 1; Christmas tree pickup is the week of Jan. 4.",
+  "summary": "Niagara Region offices close Dec. 24, 25, 28, 31 and Jan. 1; Christmas tree pickup is the week of Jan. 4.",
+  "tldr": [
+    "Friday collection on Dec. 25 and Jan. 1 moves to Saturday.",
+    "Residents may put out two extra bags without a tag on the first collection day after Dec. 25.",
+    "Christmas trees go to the curb on your regular collection day during the week of Jan. 4 to 8, by 7 a.m."
+  ],
+  "whyItMatters": "Niagara Falls households can plan garbage, tree and drop-off timing around the holiday closures.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "niagarafalls Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls holiday garbage and recycling schedule",
+  "seoDescription": "Niagara Region offices close Dec. 24, 25, 28, 31 and Jan. 1; Christmas tree pickup is the week of Jan. 4.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Niagara Region has posted its holiday hours: Region offices and non-emergency services are closed Dec. 24, 25, 28, 31 and Jan. 1, and reopen Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Waste collection",
+      "id": "waste-collection"
+    },
+    {
+      "kind": "p",
+      "text": "Offices are open Dec. 29 and 30. Waste collection on Fridays during the week of Christmas and New Year's Day is deferred by one day: Friday, Dec. 25 moves to Saturday, Dec. 26, and Friday, Jan. 1 moves to Saturday, Jan. 2. All materials must be at the curb by 7 a.m. on your collection day."
+    },
+    {
+      "kind": "p",
+      "text": "On the first garbage collection day following Dec. 25, residential properties may set out two additional bags or cans of garbage per unit without a garbage tag. For Niagara Falls, this holiday exemption week is Dec. 28, 2026 to Jan. 2, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Disposal sites and trees",
+      "id": "disposal-sites-and-trees"
+    },
+    {
+      "kind": "p",
+      "text": "All Regional waste disposal sites are closed on Friday, Dec. 25 and Friday, Jan. 1. They include the Niagara Road 12 Landfill in West Lincoln, the Humberstone Landfill in Welland, the Bridge Street Residential Drop-Off Depot in Fort Erie and the Household Hazardous Waste Depot in Thorold."
+    },
+    {
+      "kind": "p",
+      "text": "Christmas trees may be set out for curbside collection during the week of Jan. 4 to 8 on your regular collection day, at the curb by 7 a.m."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara Region",
+      "title": "Holiday hours",
+      "url": "https://www.niagararegion.ca/government-and-council/events/holiday-hours/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "midland Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "tiny-township-farlain-lake-cleared-for-normal-use-after-oil-spill-cleanup",
+  "headline": "Tiny Township says Farlain Lake is cleared for normal use after oil spill cleanup",
+  "dek": "Provincial lab results show no impact on water quality, and all booms, pads and other cleanup materials have been removed.",
+  "summary": "Provincial lab results show no impact on water quality, and all booms, pads and other cleanup materials have been removed.",
+  "tldr": [
+    "Tiny Township says cleanup at Farlain Lake is complete and normal use of the lake can resume.",
+    "The province identified the spill as a hydrocarbon similar to a light oil used in boats and cars.",
+    "Lab results show no impact on Farlain Lake's water quality."
+  ],
+  "whyItMatters": "Farlain Lake residents and cottagers can use the lake normally again after weeks of spill cleanup.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-26",
+  "author": "midland Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Farlain Lake in Tiny cleared after oil spill cleanup",
+  "seoDescription": "Provincial lab results show no impact on water quality, and all booms, pads and other cleanup materials have been removed.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Cleanup at Farlain Lake has been completed to the satisfaction of the Ministry of Environment, Conservation and Parks and the Township of Tiny, and normal use of the lake can resume, the Township said in a public notice on November 26, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The Township worked with the ministry, which advised installing booms and absorbent pads and bringing in vacuum trucks to manage the spill over several weeks. All cleanup materials have been removed."
+    },
+    {
+      "kind": "section",
+      "heading": "What was spilled",
+      "id": "what-was-spilled"
+    },
+    {
+      "kind": "p",
+      "text": "Using soil and water samples, the ministry identified the substance as a hydrocarbon material similar to a light oil used in boats and automobiles. Evidence suggests it was an isolated spill on the lake."
+    },
+    {
+      "kind": "p",
+      "text": "Laboratory results from the ministry show no impacts to water quality in Farlain Lake from the spill."
+    },
+    {
+      "kind": "p",
+      "text": "The Township thanked the ministry, its staff and the Farlain Lake Community Association, which helped share updates with the Farlain community."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of Tiny",
+      "title": "Farlain Lake cleared for normal use following oil spill cleanup",
+      "url": "https://www.tiny.ca/news-updates/farlain-lake-cleared-normal-use-following-oil-spill-cleanup",
+      "published": "2026-11-26",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

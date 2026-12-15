@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brantford Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "brantford-colborne-street-closed-dec-17-downtown-revitalization",
+  "headline": "Colborne Street in downtown Brantford closes for one day on Dec. 17 for concrete work",
+  "dek": "The one-day closure runs from Brant Avenue to west of King Street, with roads tentatively reopening Dec. 18, weather permitting.",
+  "summary": "The one-day closure runs from Brant Avenue to west of King Street, with roads tentatively reopening Dec. 18, weather permitting.",
+  "tldr": [
+    "Colborne Street from Brant Avenue to west of King Street closes Thursday, Dec. 17, 2026, for concrete work.",
+    "Roads are tentatively scheduled to temporarily open on Friday, Dec. 18, weather permitting.",
+    "Crews are expected to return in early 2027 for electrical and hardscaping work."
+  ],
+  "whyItMatters": "Drivers and downtown shoppers should expect detours, though businesses stay open.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "brantford Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford Colborne Street Closure on Dec. 17",
+  "seoDescription": "The one-day closure runs from Brant Avenue to west of King Street, with roads tentatively reopening Dec. 18, weather permitting.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Brantford announced on Dec. 14, 2026, a one-day closure of Colborne Street from Brant Avenue to west of King Street on Thursday, Dec. 17, 2026, as part of the Downtown Revitalization Project."
+    },
+    {
+      "kind": "p",
+      "text": "The closure will allow for the completion of concrete work. It will start early in the morning, weather permitting. On Dec. 17, all lanes of traffic on Dalhousie Street will be open before Colborne Street is closed."
+    },
+    {
+      "kind": "p",
+      "text": "Roads are tentatively scheduled to temporarily open on Friday, Dec. 18, 2026, weather permitting. Crews are expected to return in early 2027 to complete electrical and hardscaping work."
+    },
+    {
+      "kind": "section",
+      "heading": "Advice for travellers",
+      "id": "advice-for-travellers"
+    },
+    {
+      "kind": "p",
+      "text": "The city encourages motorists, cyclists and pedestrians to follow posted signage and allow extra travel time. To reduce congestion, motorists are encouraged to use both lanes, then take turns at the merge point. Veterans Memorial Parkway remains open without construction obstructions."
+    },
+    {
+      "kind": "section",
+      "heading": "Businesses",
+      "id": "businesses"
+    },
+    {
+      "kind": "p",
+      "text": "Local businesses directly affected by construction have been notified and will remain open, including those along Dalhousie Street west of King Street. Road closure information and an interactive map are at Brantford.ca/RoadClosures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Downtown Revitalization Project: Colborne Street Closure December 17, 2026",
+      "url": "https://www.brantford.ca/news/posts/downtown-revitalization-project-colborne-street-closure-december-17-2026/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

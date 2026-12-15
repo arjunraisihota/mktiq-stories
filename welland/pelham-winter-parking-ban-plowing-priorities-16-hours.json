@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "pelham-winter-parking-ban-plowing-priorities-16-hours",
+  "headline": "Pelham's winter parking ban is in effect during winter events when plows are running",
+  "dek": "The Town clears 572 lane kilometres of road and 64 kilometres of sidewalk, and aims to plow all roads within 16 hours of an 8 cm snowfall.",
+  "summary": "The Town clears 572 lane kilometres of road and 64 kilometres of sidewalk, and aims to plow all roads within 16 hours of an 8 cm snowfall.",
+  "tldr": [
+    "Pelham's winter parking ban applies during winter events when plows and sanders are working.",
+    "The Town aims to plow all roads within 16 hours once snow reaches 8 cm, and sidewalks within 24 hours.",
+    "Crews can start on roads as early as 4 a.m. after a snow event."
+  ],
+  "whyItMatters": "Pelham drivers who park on the street during a storm can be ticketed and slow down plows.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "WellandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pelham winter parking ban and plowing standards",
+  "seoDescription": "The Town clears 572 lane kilometres of road and 64 kilometres of sidewalk, and aims to plow all roads within 16 hours of an 8 cm snowfall.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Pelham's winter parking ban is in effect during winter events when plows and sanders are operating, the Town says on its winter operations page, checked on December 15, 2026. Parking on the street could result in a ticket, and the Town asks residents not to park on the street during winter events."
+    },
+    {
+      "kind": "p",
+      "text": "The Town is responsible for sanding and clearing more than 572 lane kilometres of roadway, 64 kilometres of sidewalks and 2.1 kilometres of paved trails."
+    },
+    {
+      "kind": "section",
+      "heading": "How plowing works",
+      "id": "how-plowing-works"
+    },
+    {
+      "kind": "p",
+      "text": "After a snow event, public works crews begin road operations as early as 4 a.m. Once more than 5 cm of snow has built up, the Town plows by priority, beginning with primary (arterial) roads followed by secondary (residential) streets. Cul-de-sacs are cleared later than high-traffic roads."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says it aims to have all roads plowed within 16 hours after accumulation reaches 8 cm, and all sidewalks within 24 hours. Extreme conditions can delay those times."
+    },
+    {
+      "kind": "section",
+      "heading": "What residents can do",
+      "id": "what-residents-can-do"
+    },
+    {
+      "kind": "p",
+      "text": "The Town asks residents to pile snow from driveways and walkways on their own property, not on the road, keep fire hydrants and catch basins clear, and put garbage and recycling on the driveway near the road rather than on snowbanks."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Public Works and Utilities at (905) 892-2607 ext. 332."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Pelham",
+      "title": "Winter Operations",
+      "url": "https://www.pelham.ca/living-in-pelham/roads-parking/winter-operations/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/snow-clearing/"
+  ]
+}

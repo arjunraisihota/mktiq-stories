@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T18:20:17.154Z",
+ "version": "2026-12-15T05:53:59.037Z",
  "stories": [
   {
    "slug": "brant-model-homes-zoning-change",
@@ -25,6 +25,11 @@
    "slug": "brantford-closes-investigation-carpenter-mccreary-incident-litigation-resolved",
    "v": "191f79c09a",
    "d": "2026-12-12"
+  },
+  {
+   "slug": "brantford-colborne-street-closed-dec-17-downtown-revitalization",
+   "v": "9950b634ee",
+   "d": "2026-12-14"
   },
   {
    "slug": "brantford-committee-of-the-whole-december-8-2026-strategic-plan-capital-pre-approvals-sless-naming",
@@ -72,6 +77,11 @@
    "d": "2026-11-04"
   },
   {
+   "slug": "brantford-general-hospital-hip-fracture-surgery-wait-times-improve",
+   "v": "2b467b024f",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "brantford-grandbridge-energy-gridshare-223263-federal-funding",
    "v": "c18d640652",
    "d": "2026-12-04"
@@ -100,6 +110,11 @@
    "slug": "brantford-mississaugas-of-the-credit-new-years-eve-celebration-community-centre-dec-31",
    "v": "49bc640456",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "brantford-neighbourhood-ice-rinks-dawn-to-11-pm-rules",
+   "v": "4e40a7ed59",
+   "d": "2026-12-15"
   },
   {
    "slug": "brantford-oak-street-closed-colborne-street-west-to-winniett-street-until-dec-14",

@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "guelph Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "guelph-hitachi-haul-truck-manufacturing-returns-troilus-agreement",
+  "headline": "Hitachi brings mining haul truck manufacturing back to Guelph in up to $1.9-billion deal",
+  "dek": "The province says Hitachi will build 40 ultra-class haul trucks in Guelph for a Quebec mine, with the first six due in early 2028.",
+  "summary": "The province says Hitachi will build 40 ultra-class haul trucks in Guelph for a Quebec mine, with the first six due in early 2028.",
+  "tldr": [
+    "Hitachi Construction Machinery will build 40 ultra-class 320-tonne haul trucks in Guelph, the province said.",
+    "Hitachi has added 20 workers at its Guelph facility and sustained 130 more, with plans to hire more.",
+    "The first six trucks are set to roll off the line in early 2028."
+  ],
+  "whyItMatters": "The agreement brings a manufacturing line back to a Guelph plant and adds local jobs, according to the province.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "guelph Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hitachi to build 40 mining haul trucks in Guelph",
+  "seoDescription": "The province says Hitachi will build 40 ultra-class haul trucks in Guelph for a Quebec mine, with the first six due in early 2028.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 4, 2026, that it welcomed a $455 million agreement that will bring mining truck manufacturing back to Guelph. The $455 million is planned capital investment within a deal valued at up to $1.9 billion."
+    },
+    {
+      "kind": "p",
+      "text": "Under an agreement with Canadian mining company Troilus Mining Corp., Hitachi Construction Machinery will build 40 ultra-class 320-tonne haul trucks, while Ontario-based Wajax Corporation will provide long-term parts, maintenance, technical support and workforce training. The province said the agreement is valued at up to $1.9 billion over the project's planned 26-year life."
+    },
+    {
+      "kind": "section",
+      "heading": "Work returns to Guelph",
+      "id": "work-returns-to-guelph"
+    },
+    {
+      "kind": "p",
+      "text": "Hitachi built its ultra-class haul trucks in the province until 2013, when production moved to Japan, according to the release. The province said that work is returning to Guelph, where manufacturing began earlier this year."
+    },
+    {
+      "kind": "p",
+      "text": "Hitachi has already added 20 workers to its Guelph facility and sustained 130 more, with plans to hire more and expand the plant as production increases. The first six trucks are set to roll off the line in early 2028."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the trucks will go",
+      "id": "where-the-trucks-will-go"
+    },
+    {
+      "kind": "p",
+      "text": "The fleet of 40 haul trucks and four hydraulic shovels will serve Troilus Mining Corp.'s gold-copper project in north-central Quebec. The major steel structures for the trucks will use steel from Algoma Steel in Sault Ste. Marie, the province said."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Welcomes $455 Million Investment to Reshore Mining Truck Manufacturing",
+      "url": "https://news.ontario.ca/en/release/1008366/ontario-welcomes-455-million-investment-to-reshore-mining-truck-manufacturing",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "ajax-waterfront-ev-chargers-carruthers-marsh-rotary-park-pavilions",
+  "headline": "Ajax adds eight public EV charging ports at two waterfront pavilions",
+  "dek": "Four dual Level 2 chargers at Carruthers Marsh Pavilion and Rotary Park Pavilion are open to the public 24/7, year-round, the Town reported in November.",
+  "summary": "Four dual Level 2 chargers at Carruthers Marsh Pavilion and Rotary Park Pavilion are open to the public 24/7, year-round, the Town reported in November.",
+  "tldr": [
+    "The Town of Ajax reported in November 2026 that four dual Level 2 EV charging stations were installed at the waterfront.",
+    "The eight charging ports are at Carruthers Marsh Pavilion and Rotary Park Pavilion, in barrier-free parking lots.",
+    "The chargers are open to the public 24 hours a day, year-round."
+  ],
+  "whyItMatters": "Ajax drivers with electric vehicles have new public charging at the waterfront parks.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-23",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Waterfront EV Chargers at Carruthers and Rotary",
+  "seoDescription": "Four dual Level 2 chargers at Carruthers Marsh Pavilion and Rotary Park Pavilion are open to the public 24/7, year-round, the Town reported in November.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Ajax reported in its Planning and Development Newsletter, Issue #21, dated November 2026, that new electric vehicle charging stations had been installed at the Ajax waterfront."
+    },
+    {
+      "kind": "section",
+      "heading": "Where they are",
+      "id": "where-they-are"
+    },
+    {
+      "kind": "p",
+      "text": "A total of four dual Level 2 EV charging stations, with eight charging ports in all, were installed at Carruthers Marsh Pavilion and Rotary Park Pavilion."
+    },
+    {
+      "kind": "p",
+      "text": "The stations are located in barrier-free parking lots and are accessible to the public 24/7, year-round."
+    },
+    {
+      "kind": "section",
+      "heading": "Why",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "The Town said the chargers align with its commitment to sustainability and green infrastructure and make it easier for EV owners to choose a more environmentally friendly way to travel."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Planning & Development Services Activity Summary, Q3 2026 (Issue #21, November 2026)",
+      "url": "https://ajax.ca/wp-content/uploads/2026/11/Planning-Development-Newsletter-Q3-2026_web.pdf",
+      "published": "2026-11-23",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

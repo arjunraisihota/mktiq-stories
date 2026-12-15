@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "kitchener Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "kitchener-highway-7-special-economic-zone-phase-3-2027",
+  "headline": "New Highway 7 could finish up to 3 years early under special economic zone plan",
+  "dek": "The province proposes making Phase 3 of the new Highway 7 its first Special Economic Zone, with work starting in spring 2027.",
+  "summary": "The province proposes making Phase 3 of the new Highway 7 its first Special Economic Zone, with work starting in spring 2027.",
+  "tldr": [
+    "Ontario proposes designating Phase 3 of the new Highway 7 as the province's first Special Economic Zone.",
+    "Work on Phase 3 would begin in spring 2027, with the 18-kilometre highway done as early as 2034.",
+    "Phase 2 includes two new bridges over the Grand River in Kitchener."
+  ],
+  "whyItMatters": "The new highway would connect to Highway 85 in Kitchener and Highway 6 in Guelph, giving drivers an alternative route.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-02",
+  "author": "kitchener Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener-Guelph Highway 7 could finish by 2034",
+  "seoDescription": "The province proposes making Phase 3 of the new Highway 7 its first Special Economic Zone, with work starting in spring 2027.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 2, 2026, that it is proposing to designate Phase 3 of the Highway 7 expansion between Kitchener and Guelph as the province's first Special Economic Zone (SEZ)."
+    },
+    {
+      "kind": "p",
+      "text": "The province said the designation would allow crews to begin work on Phase 3 in spring 2027 and finish the 18-kilometre, four-lane highway up to three years ahead of schedule, in 2034. It said the project will create 330 construction jobs annually."
+    },
+    {
+      "kind": "section",
+      "heading": "Three phases",
+      "id": "three-phases"
+    },
+    {
+      "kind": "p",
+      "text": "Phase 1 was finished in 2019, with the expansion of the Guelph Street Bridge and the replacement of the Victoria Street Bridge over Highway 85 in Kitchener. The design of Phase 2, which includes two new bridges over the Grand River in Kitchener, is nearing completion."
+    },
+    {
+      "kind": "p",
+      "text": "Phase 3 includes a new 18-kilometre divided freeway connecting Highway 85 (Kitchener-Waterloo Expressway) and Highway 6 (Hanlon Expressway), with interchanges, local road improvements and utility relocations. The new highway will have seven interchanges, including a multi-level connection to Highway 85."
+    },
+    {
+      "kind": "section",
+      "heading": "What the designation changes",
+      "id": "what-the-designation-changes"
+    },
+    {
+      "kind": "p",
+      "text": "Under the Special Economic Zones Act, 2025, the proposal would remove several provincial requirements for the zone, including permitting and approval requirements for protected and endangered species, soil sampling, tracking and re-use rules, registration of construction-related water taking with MECP, provincial environmental assessment processes, provincial heritage and archaeological approvals, and permits for project-related water taking, the province said. It said the Crown's duty to consult with First Nations would still be met."
+    },
+    {
+      "kind": "p",
+      "text": "The province also noted that work is underway to replace and widen the Frederick Street Bridge over Highway 7/85 in Kitchener. About 26,000 vehicles use the current two-lane Highway 7 between Kitchener and Guelph each day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Moving to Designate New Highway 7 Between Kitchener and Guelph as Province’s First Special Economic Zone",
+      "url": "https://news.ontario.ca/en/release/1008349/ontario-moving-to-designate-new-highway-7-between-kitchener-and-guelph-as-provinces-first-special-economic-zone",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

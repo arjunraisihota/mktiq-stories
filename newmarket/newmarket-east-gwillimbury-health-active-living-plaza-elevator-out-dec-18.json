@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "newmarket-east-gwillimbury-health-active-living-plaza-elevator-out-dec-18",
+  "headline": "East Gwillimbury: Health and Active Living Plaza elevator out of service Dec. 18",
+  "dek": "The elevator at 160 Jim Mortson Drive will be out from 9 a.m. to 4 p.m. for annual generator testing; programs continue as scheduled.",
+  "summary": "The elevator at 160 Jim Mortson Drive will be out from 9 a.m. to 4 p.m. for annual generator testing; programs continue as scheduled.",
+  "tldr": [
+    "The elevator at the Health and Active Living Plaza, 160 Jim Mortson Drive, is out Dec. 18 from 9 a.m. to 4 p.m.",
+    "There will be no elevator access to the second floor during that time.",
+    "All programs and services will continue as scheduled."
+  ],
+  "whyItMatters": "Newmarket-area residents who use the East Gwillimbury plaza and need elevator access can arrange options ahead of time.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-09",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "East Gwillimbury Plaza Elevator Out Dec. 18",
+  "seoDescription": "The elevator at 160 Jim Mortson Drive will be out from 9 a.m. to 4 p.m. for annual generator testing; programs continue as scheduled.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of East Gwillimbury issued a notice on Dec. 9, 2026, about a scheduled service disruption at the Health and Active Living Plaza, at 160 Jim Mortson Drive."
+    },
+    {
+      "kind": "p",
+      "text": "The elevator will be temporarily out of service on Dec. 18 from 9 a.m. to 4 p.m. while the facility undergoes annual generator testing and maintenance."
+    },
+    {
+      "kind": "section",
+      "heading": "Second-floor access",
+      "id": "second-floor-access"
+    },
+    {
+      "kind": "p",
+      "text": "During the outage there will be no elevator access to the second floor of the facility. People who need elevator access are encouraged to contact Customer Service at Customerservice@eastgwillimbury.ca before their visit to discuss available options."
+    },
+    {
+      "kind": "section",
+      "heading": "Programs",
+      "id": "programs"
+    },
+    {
+      "kind": "p",
+      "text": "The Town says all programs and services will continue as scheduled during this time."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of East Gwillimbury",
+      "title": "Notice of Scheduled Service Disruption: Health and Active Living Plaza Elevator",
+      "url": "https://www.eastgwillimbury.ca/news/posts/notice-of-scheduled-service-disruption-health-and-active-living-plaza-elevator/",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

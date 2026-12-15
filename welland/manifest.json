@@ -1,10 +1,25 @@
 {
- "version": "2026-12-13T03:23:36.249Z",
+ "version": "2026-12-15T05:53:58.934Z",
  "stories": [
+  {
+   "slug": "pelham-winter-parking-ban-plowing-priorities-16-hours",
+   "v": "561bd3152c",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "port-colborne-210-davis-street-holding-symbol-removed",
+   "v": "d821c19f66",
+   "d": "2026-11-27"
+  },
   {
    "slug": "south-niagara-hospital-well-certification-design-2028",
    "v": "3e77a78bf1",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "thorold-axe-buildings-up-to-4-million-home-factory",
+   "v": "d9553a8ae4",
+   "d": "2026-11-27"
   },
   {
    "slug": "welland-1-griffith-street-12-storey-144-unit-proposal-planning-applications",
@@ -42,6 +57,11 @@
    "d": "2026-06-18"
   },
   {
+   "slug": "welland-city-asks-province-for-zoning-order-ridge-road-employment-lands",
+   "v": "18709b4103",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "welland-city-hall-closed-from-2-p-m-dec-24-to-jan-3-property-tax-and-water-bills-due-dec-31",
    "v": "ca5a36d591",
    "d": "2026-12-08"
@@ -72,9 +92,49 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "welland-niagara-college-holiday-closure-dec-24-to-jan-1",
+   "v": "2bab2a2986",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "welland-niagara-college-winter-weather-closure-alerts-by-6-30-am",
+   "v": "dcbfc2f4c7",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "welland-niagara-ems-cupe-911-collective-agreement-2028",
+   "v": "7122c27584",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "welland-niagara-region-holiday-hours-waste-collection-christmas-trees-v2",
+   "v": "1bab8d823c",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "welland-niagara-winter-weather-response-plan-shelter-beds",
+   "v": "e8bf49116b",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "welland-nine-free-sports-equipment-lockers-city-parks-pilot",
    "v": "fc03b80fba",
    "d": "2026-08-12"
+  },
+  {
+   "slug": "welland-ontario-road-west-main-street-closures-through-december",
+   "v": "763f4b1c7e",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "welland-pelham-2027-budget-public-meeting-dec-16",
+   "v": "84567cf449",
+   "d": "2026-11-30"
+  },
+  {
+   "slug": "welland-port-colborne-new-years-eve-vale-health-wellness-centre-fireworks-6-pm",
+   "v": "ffe805e2f4",
+   "d": "2026-12-14"
   },
   {
    "slug": "welland-schisler-road-fatal-collision-dec-5",

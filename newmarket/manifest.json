@@ -1,6 +1,11 @@
 {
- "version": "2026-12-13T18:46:11.820Z",
+ "version": "2026-12-15T05:53:58.767Z",
  "stories": [
+  {
+   "slug": "east-gwillimbury-official-plan-approved-in-part-for-hospital",
+   "v": "7fceafed08",
+   "d": "2026-12-14"
+  },
   {
    "slug": "newmarket-1140-1154-ringwell-drive-site-plan-2114-square-metre-warehouse-addition",
    "v": "bc780c753a",
@@ -15,6 +20,11 @@
    "slug": "newmarket-835-gorham-street-blue-door-14-affordable-transitional-units-complete",
    "v": "53bac42172",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "newmarket-849-gorham-street-20-townhouses-site-plan-under-review",
+   "v": "3f3f7c3a09",
+   "d": "2026-12-14"
   },
   {
    "slug": "newmarket-committee-dec-7-2027-user-fees-schedules-effective-jan-1-mulock-park-financial-summary",
@@ -32,6 +42,16 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "newmarket-east-gwillimbury-health-active-living-plaza-elevator-out-dec-18",
+   "v": "2698a44c14",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "newmarket-fire-protection-grant-2026-27-82613",
+   "v": "71057b7b84",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "newmarket-free-tim-hortons-first-night-set-for-dec-31-at-magna-centre-800-mulock-dr",
    "v": "ac0a2588b8",
    "d": "2026-12-08"
@@ -47,9 +67,19 @@
    "d": "2026-12-09"
   },
   {
+   "slug": "newmarket-outdoor-rinks-riverwalk-commons-open-lions-park-mulock-closed",
+   "v": "4c95d4b255",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "newmarket-plowing-begins-once-snow-tops-six-centimetres",
    "v": "c30a764da1",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "newmarket-public-library-strategic-plan-survey-the-place-to-be-main-floor-campaign",
+   "v": "a00f7b35ab",
+   "d": "2026-12-14"
   },
   {
    "slug": "newmarket-southlake-holiday-heroes-donations-until-december-18",
@@ -57,9 +87,19 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "newmarket-swing-sensation-big-band-newroads-performing-arts-centre-jan-9",
+   "v": "ab48e5ab4f",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "newmarket-tom-taylor-trail-closed-dec-10-aok-play-park-to-concession-street",
    "v": "7f90bc5396",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "newmarket-tourism-development-corporation-board-annual-report-council-dec-14",
+   "v": "ef9dc77038",
+   "d": "2026-12-14"
   },
   {
    "slug": "newmarket-wild-fork-store-permanently-closed-leaving-canada",
@@ -75,6 +115,21 @@
    "slug": "newmarket-yonge-street-eagle-street-west-shooting-november-15-suspect-sought-york-police",
    "v": "de0d43dea9",
    "d": "2026-11-20"
+  },
+  {
+   "slug": "newmarket-york-region-five-tips-holiday-food-waste-save-125-month",
+   "v": "a79b942bad",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "newmarket-york-region-holiday-hours-free-new-years-eve-transit",
+   "v": "0b7c1a5984",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "newmarket-yrt-holiday-service-schedule-dec-20-jan-3",
+   "v": "9a75e305ef",
+   "d": "2026-12-09"
   }
  ],
  "removed": []

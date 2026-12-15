@@ -1,0 +1,65 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "welland-port-colborne-new-years-eve-vale-health-wellness-centre-fireworks-6-pm",
+  "headline": "Port Colborne's free New Year's Eve party Dec. 31 ends with 6 p.m. fireworks",
+  "dek": "Skating, swimming, science shows and mascots run from 2 to 6 p.m. at the Vale Health & Wellness Centre; donations support Port Cares.",
+  "summary": "Skating, swimming, science shows and mascots run from 2 to 6 p.m. at the Vale Health & Wellness Centre; donations support Port Cares.",
+  "tldr": [
+    "The event runs 2 to 6 p.m. on Thursday, Dec. 31 at the Vale Health & Wellness Centre.",
+    "Activities are free with a donation in support of Port Cares.",
+    "Fireworks start at 6 p.m. behind the centre, weather permitting."
+  ],
+  "whyItMatters": "Families in the Welland area have an early New Year's Eve option in nearby Port Colborne.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "WellandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Port Colborne New Year's Eve Fireworks",
+  "seoDescription": "Skating, swimming, science shows and mascots run from 2 to 6 p.m. at the Vale Health & Wellness Centre; donations support Port Cares.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Port Colborne announced on Dec. 14, 2026 a New Year's Eve celebration from 2 to 6 p.m. on Thursday, Dec. 31, at the Vale Health & Wellness Centre."
+    },
+    {
+      "kind": "p",
+      "text": "Everyone is welcome to enjoy the free activities with a donation in support of Port Cares. Families can skate, swim and take part in science demonstrations before a 6 p.m. fireworks finale."
+    },
+    {
+      "kind": "section",
+      "heading": "Schedule highlights",
+      "id": "schedule-highlights"
+    },
+    {
+      "kind": "p",
+      "text": "From 2 to 3 p.m., meet Bones from the Niagara IceDogs. Family open swim runs 2 to 3:15 p.m. and 4 to 5:15 p.m. A community family skate presented by Vale Base Metals runs 2 to 5 p.m. on Rinks 1 and 2."
+    },
+    {
+      "kind": "p",
+      "text": "From 2 to 5:30 p.m., there are YMCA gym games, activities with the Port Colborne Historical & Marine Museum, colouring and face painting; the Port Colborne Library offers a green-screen photo booth and a confetti party popper craft. The Discover Science Show is 2:30 to 3 p.m., Bumblebee from Transformers appears 3 to 4 p.m., Mad Science bubbling potions run 3:15 to 4:30 p.m., and the Mad Science Air Blast Show is 5 to 5:30 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "At 6 p.m., fireworks go off behind the Vale Health & Wellness Centre, weather permitting. The full schedule is at www.portcolborne.ca/newyearseve."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Port Colborne",
+      "title": "Port Colborne to ring in 2027 with free family fun and fireworks",
+      "url": "https://www.portcolborne.ca/government-news/news-notices/2026-12-14-port-colborne-ring-2027-free-family-fun-fireworks",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

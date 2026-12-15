@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-669-freeport-street-831-units-14-storey",
+  "headline": "831 homes in buildings up to 14 storeys proposed at 669 Freeport St. in London",
+  "dek": "Applications for 669 Freeport Street would allow four apartment buildings of 6 to 14 storeys and three townhouse blocks near Fanshawe Park Road West.",
+  "summary": "Applications for 669 Freeport Street would allow four apartment buildings of 6 to 14 storeys and three townhouse blocks near Fanshawe Park Road West.",
+  "tldr": [
+    "A zoning application for 669 Freeport Street seeks four apartment buildings of 6 to 14 storeys and three townhouse blocks.",
+    "The plan would total 831 residential units at 204 units per hectare.",
+    "A related official plan amendment would allow right-in-right-out access to Fanshawe Park Road West."
+  ],
+  "whyItMatters": "The plan would add more than 800 homes in London and a new access onto Fanshawe Park Road West.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-26",
+  "author": "london Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "669 Freeport Street Plan: 831 Homes",
+  "seoDescription": "Applications for 669 Freeport Street would allow four apartment buildings of 6 to 14 storeys and three townhouse blocks near Fanshawe Park Road West.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London has received applications for 669 Freeport Street to permit four apartment buildings ranging from six to 14 storeys and three blocks of three-storey townhouse dwellings, with a total of 831 residential units, according to a public notice dated Nov. 26, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Zoning",
+      "id": "zoning"
+    },
+    {
+      "kind": "p",
+      "text": "The zoning application (file Z-26137) would change the site from a holding Residential R5 and R6 Special Provision Zone to a Residential R10 Special Provision Zone. The notice lists a density of 204 units per hectare."
+    },
+    {
+      "kind": "section",
+      "heading": "Official plan amendment",
+      "id": "official-plan-amendment"
+    },
+    {
+      "kind": "p",
+      "text": "A related official plan amendment (file O-26138) would amend an existing Specific Policy in the Neighbourhoods Place Type to make an administrative adjustment to the height measure and to allow a right-in-right-out access to Fanshawe Park Road West. The notice says no additional storeys, units or density are sought through the height adjustment."
+    },
+    {
+      "kind": "section",
+      "heading": "Next steps",
+      "id": "next-steps"
+    },
+    {
+      "kind": "p",
+      "text": "The Planning and Environment Committee will consider the applications at a future public meeting, with the date to be posted on the City's Public Notices webpage. Comments can be made by phone, by mail to The City of London, Planning and Development, P.O. Box 5035, or by emailing the planner assigned to the file."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Public Notice - November 26, 2026",
+      "url": "https://london.ca/newsroom/public-notice/public-notice-november-26-2026",
+      "published": "2026-11-26",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

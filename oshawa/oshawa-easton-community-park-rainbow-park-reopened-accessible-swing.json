@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oshawa Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oshawa-easton-community-park-rainbow-park-reopened-accessible-swing",
+  "headline": "Oshawa's Easton Community Park reopens with the city's first wheelchair-accessible swing",
+  "dek": "The redeveloped park at 900 Adelaide Ave. E., known as Rainbow Park, will reopen Oct. 31 with new playgrounds and a multi-use sport court.",
+  "summary": "The redeveloped park at 900 Adelaide Ave. E., known as Rainbow Park, will reopen Oct. 31 with new playgrounds and a multi-use sport court.",
+  "tldr": [
+    "The City of Oshawa announced on Oct. 23, 2026, that Easton Community Park would reopen on Oct. 31.",
+    "The redeveloped park has junior and senior playgrounds, including Oshawa's first wheelchair-accessible swing.",
+    "It also has a full-size multi-use court for basketball and ball hockey."
+  ],
+  "whyItMatters": "Families in the Adelaide Avenue East area have a rebuilt, more accessible park to use.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-10-23",
+  "author": "oshawa Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa Easton Park Reopens With Accessible Swing",
+  "seoDescription": "The redeveloped park at 900 Adelaide Ave. E., known as Rainbow Park, will reopen Oct. 31 with new playgrounds and a multi-use sport court.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Oshawa announced on Oct. 23, 2026, that Easton Community Park, nicknamed Rainbow Park, would welcome residents back on Oct. 31 after a major redevelopment."
+    },
+    {
+      "kind": "p",
+      "text": "The park is at 900 Adelaide Ave. E."
+    },
+    {
+      "kind": "section",
+      "heading": "What is new",
+      "id": "what-is-new"
+    },
+    {
+      "kind": "p",
+      "text": "The redeveloped park includes junior and senior playgrounds featuring Oshawa's first wheelchair-accessible swing, a full-size multi-use sport court for basketball and ball hockey, and improved accessibility and safety features throughout."
+    },
+    {
+      "kind": "section",
+      "heading": "Shaped by residents",
+      "id": "shaped-by-residents"
+    },
+    {
+      "kind": "p",
+      "text": "The City said the design was shaped by community feedback during public engagement and focuses on inclusive recreation for people of all ages and abilities."
+    },
+    {
+      "kind": "p",
+      "text": "More on the project and other park redevelopments is at oshawa.ca/ParkDevelopment."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Easton Community Park to reopen with new amenities October 31",
+      "url": "https://www.oshawa.ca/news/posts/easton-community-park-to-reopen-with-new-amenities-october-31/",
+      "published": "2026-10-23",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "belleville Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "belleville-parrott-gallery-carpe-diem-free-christmas-concert-dec-19",
+  "headline": "Free Christmas string concert at Belleville's Parrott Gallery on Dec. 19",
+  "dek": "The Carpé Diem String Ensemble will play Sleigh Rides Together in Gallery 1 at the John M. Parrott Art Gallery on Pinnacle Street.",
+  "summary": "The Carpé Diem String Ensemble will play Sleigh Rides Together in Gallery 1 at the John M. Parrott Art Gallery on Pinnacle Street.",
+  "tldr": [
+    "The Carpé Diem String Ensemble will perform a Christmas concert on Saturday, Dec. 19, 2026.",
+    "The concert runs from 2:30 to 3:30 p.m. in Gallery 1, with doors opening at 2:15 p.m.",
+    "Admission is free and donations will be accepted."
+  ],
+  "whyItMatters": "It is a free holiday concert downtown, at the gallery inside the Belleville Public Library on Pinnacle Street.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-02",
+  "author": "belleville Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free Christmas concert at Belleville gallery, Dec. 19",
+  "seoDescription": "The Carpé Diem String Ensemble will play Sleigh Rides Together in Gallery 1 at the John M. Parrott Art Gallery on Pinnacle Street.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The John M. Parrott Art Gallery will host a free Christmas concert by the Carpé Diem String Ensemble on Saturday, December 19, 2026, according to the gallery's events page, last updated December 2."
+    },
+    {
+      "kind": "p",
+      "text": "The concert, titled Sleigh Rides Together, will run from 2:30 to 3:30 p.m. in Gallery 1. Doors will open at 2:15 p.m."
+    },
+    {
+      "kind": "section",
+      "heading": "Free, with donations welcome",
+      "id": "free-with-donations-welcome"
+    },
+    {
+      "kind": "p",
+      "text": "There is no charge to attend, and the gallery says donations will be accepted. Everyone is welcome."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to go",
+      "id": "where-to-go"
+    },
+    {
+      "kind": "p",
+      "text": "The gallery shares its building with the Belleville Public Library at 254 Pinnacle St. in Belleville. The phone number listed is 613-968-6731."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Belleville Public Library and John M. Parrott Art Gallery",
+      "title": "Gallery Events",
+      "url": "https://www.bellevillelibrary.ca/gallery/gallery-events/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

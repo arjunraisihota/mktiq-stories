@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brampton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "brampton-osler-epic-mychart-patients-check-in-results-proxy-access",
+  "headline": "Osler patients in Brampton can check in ahead, read results and share access in MyChart",
+  "dek": "William Osler Health System says Epic MyChart, live since Oct. 3, lets patients manage appointments, view results and pay bills online.",
+  "summary": "William Osler Health System says Epic MyChart, live since Oct. 3, lets patients manage appointments, view results and pay bills online.",
+  "tldr": [
+    "Osler moved to Epic on Oct. 3, 2026, giving patients access to Epic MyChart.",
+    "Patients can check in ahead of time, view test results, complete forms and join virtual appointments.",
+    "A trusted family member can be given proxy access."
+  ],
+  "whyItMatters": "Patients can check in ahead of time instead of lining up at a kiosk, and can view test results in a format that is easy to scan.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "brampton Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Osler Epic MyChart Features for Patients",
+  "seoDescription": "William Osler Health System says Epic MyChart, live since Oct. 3, lets patients manage appointments, view results and pay bills online.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "William Osler Health System published a story on Dec. 4, 2026 about Epic MyChart, the patient portal that came with its move to the Epic electronic health records system on Oct. 3, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "Osler says patients can now see their health information in one place. An 81-year-old Brampton patient and Patient and Family Advisory Council member told Osler the sign-up was smooth and the results display is easy to read."
+    },
+    {
+      "kind": "section",
+      "heading": "What MyChart does",
+      "id": "what-mychart-does"
+    },
+    {
+      "kind": "p",
+      "text": "Patients can manage appointments, view test results and after visit summaries, complete consent forms and questionnaires, join virtual appointments, and pay bills. Patients can check in ahead of time instead of lining up at a kiosk."
+    },
+    {
+      "kind": "p",
+      "text": "Osler says its MyChart connects to other hospitals that use the same platform, and that a trusted family member can be given proxy access to help a patient keep up with care."
+    },
+    {
+      "kind": "p",
+      "text": "Osler adds that usage of Epic MyChart continues to grow every day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "William Osler Health System",
+      "title": "How Epic MyChart puts patients at the centre of care",
+      "url": "https://www.williamoslerhs.ca/news/posts/how-epic-mychart-puts-patients-at-the-centre-of-care/",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

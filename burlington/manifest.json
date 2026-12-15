@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T22:41:05.526Z",
+ "version": "2026-12-15T05:53:58.904Z",
  "stories": [
   {
    "slug": "brant-hills-library-reopens-october-2026",
@@ -52,6 +52,11 @@
    "d": "2026-10-21"
   },
   {
+   "slug": "burlington-city-services-holiday-closures-dec-24-jan-4",
+   "v": "af1736d705",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "burlington-committee-december-8-cootes-to-escarpment-ecopark-agreement-extension-2027-2031",
    "v": "da31a0b75c",
    "d": "2026-12-07"
@@ -75,6 +80,11 @@
    "slug": "burlington-festival-of-lights-spencer-smith-park-nightly-through-jan-3-30th-year",
    "v": "dab11f9da6",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "burlington-fire-12-days-of-holiday-fire-safety-dec-12-23",
+   "v": "ac77bf2c9e",
+   "d": "2026-12-14"
   },
   {
    "slug": "burlington-flooding-drainage-projects-new-street-tuck-creek-bridge-lower-rambo-creek-plains-road-drainage-study",

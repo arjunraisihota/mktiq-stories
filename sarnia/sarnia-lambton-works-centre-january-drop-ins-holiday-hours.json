@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "sarnia Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "sarnia-lambton-works-centre-january-drop-ins-holiday-hours",
+  "headline": "Lambton Works Centre in Sarnia lists free January drop-ins and holiday hours",
+  "dek": "Service Canada, the Newcomer Hub, LKDSB and a job developer will hold free drop-ins at 162 Lochiel St. in January.",
+  "summary": "Service Canada, the Newcomer Hub, LKDSB and a job developer will hold free drop-ins at 162 Lochiel St. in January.",
+  "tldr": [
+    "The Lambton Works Centre at 162 Lochiel St. closes Dec. 25, Dec. 28 and Jan. 1, and closes at noon on Dec. 24 and 31.",
+    "Service Canada will be on site Jan. 7 and Jan. 20, including help with the Canadian Dental Care Plan.",
+    "A Job Developer: Ask the Experts session runs Jan. 27 from 10 a.m. to 2 p.m."
+  ],
+  "whyItMatters": "Sarnia job seekers can get free help from several agencies in one place on Lochiel Street in January.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "sarnia Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Lambton Works Centre January drop-ins and holiday hours",
+  "seoDescription": "Service Canada, the Newcomer Hub, LKDSB and a job developer will hold free drop-ins at 162 Lochiel St. in January.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Lambton Works Centre, an employment agency at 162 Lochiel St. in Sarnia, will host a series of free drop-in events in January, the County of Lambton said in its December 2026 This Month in Lambton update on December 11."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday hours",
+      "id": "holiday-hours"
+    },
+    {
+      "kind": "p",
+      "text": "The centre will be open 8:30 a.m. to noon on December 24 and December 31. It will be closed December 25, December 28 and January 1."
+    },
+    {
+      "kind": "section",
+      "heading": "January drop-ins",
+      "id": "january-drop-ins"
+    },
+    {
+      "kind": "p",
+      "text": "The Lambton Kent District School Board will be in on Wednesday, January 6, from 1 to 4 p.m. to help with schoolwork and registering for education programs. Service Canada will be on site Thursday, January 7, and Wednesday, January 20, from 9:30 a.m. to 3:30 p.m., including help with the Canadian Dental Care Plan."
+    },
+    {
+      "kind": "p",
+      "text": "The Sarnia-Lambton Newcomer Hub will be there Tuesday, January 12, from 9 a.m. to 4 p.m. Contact North will cover online learning and training on Wednesday, January 13, from 1 to 4 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "On Wednesday, January 20, from 1 to 4 p.m., representatives from ARISE and Literacy Link South Central will talk about apprenticeship readiness, skills assessments and literacy support. A Job Developer: Ask the Experts session will run Wednesday, January 27, from 10 a.m. to 2 p.m., covering the local labour market and in-demand jobs."
+    },
+    {
+      "kind": "p",
+      "text": "All events are free and held at the Lochiel Street office unless otherwise stated."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Lambton",
+      "title": "This Month in Lambton - December 2026",
+      "url": "https://www.lambtoncounty.ca/news/posts/this-month-in-lambton-december-2026/",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}

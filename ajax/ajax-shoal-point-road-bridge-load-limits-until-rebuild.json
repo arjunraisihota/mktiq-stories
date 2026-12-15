@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "ajax-shoal-point-road-bridge-load-limits-until-rebuild",
+  "headline": "Ajax caps vehicle weights on Shoal Point Road Bridge until Oct. 29, 2031 or rebuild",
+  "dek": "Load limits of 7, 13 and 20 tonnes have applied on the Shoal Point Road Bridge since Oct. 30, and the Town aims to rebuild it by the end of 2028.",
+  "summary": "Load limits of 7, 13 and 20 tonnes have applied on the Shoal Point Road Bridge since Oct. 30, and the Town aims to rebuild it by the end of 2028.",
+  "tldr": [
+    "The Town of Ajax posted load limits on the Shoal Point Road Bridge effective Oct. 30, 2026.",
+    "Maximum gross vehicle weights are 7 tonnes for CL1, 13 tonnes for CL2 and 20 tonnes for CL3 vehicles.",
+    "The limits stay until Oct. 29, 2031, or until the bridge is rebuilt; the Town aims to reconstruct it by Dec. 31, 2028."
+  ],
+  "whyItMatters": "Drivers of heavier vehicles who use Shoal Point Road must follow the posted limits or take another route.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-10-30",
+  "author": "AjaxIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Shoal Point Road Bridge Load Limits Explained",
+  "seoDescription": "Load limits of 7, 13 and 20 tonnes have applied on the Shoal Point Road Bridge since Oct. 30, and the Town aims to rebuild it by the end of 2028.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Ajax announced on Oct. 30, 2026, that the Shoal Point Road Bridge is subject to load restrictions because of its structural capacity. The notice was last updated on Nov. 4."
+    },
+    {
+      "kind": "p",
+      "text": "The restrictions took effect at 12:00:01 a.m. on Oct. 30, 2026, and apply to all traffic crossing the bridge."
+    },
+    {
+      "kind": "section",
+      "heading": "The limits",
+      "id": "the-limits"
+    },
+    {
+      "kind": "p",
+      "text": "The maximum gross vehicle weight is 7 tonnes for CL1 vehicles, 13 tonnes for CL2 vehicles and 20 tonnes for CL3 vehicles."
+    },
+    {
+      "kind": "p",
+      "text": "The Town said the limits remain in effect until 11:59:59 p.m. on Oct. 29, 2031, or until the bridge is reconstructed, whichever comes first. Its goal is to design and rebuild the bridge by Dec. 31, 2028."
+    },
+    {
+      "kind": "section",
+      "heading": "What drivers need to do",
+      "id": "what-drivers-need-to-do"
+    },
+    {
+      "kind": "p",
+      "text": "Regulatory signs showing the limits are to be installed and maintained at the bridge approaches, and vehicles over the posted limits must use an alternate route."
+    },
+    {
+      "kind": "p",
+      "text": "The Town said the restrictions are meant to protect the bridge's structural integrity, extend its service life and keep the travelling public safe."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Load Posting Notice: Shoal Point Road Bridge",
+      "url": "https://ajax.ca/news-notices/load-posting-notice-shoal-point-road-bridge/",
+      "published": "2026-10-30",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

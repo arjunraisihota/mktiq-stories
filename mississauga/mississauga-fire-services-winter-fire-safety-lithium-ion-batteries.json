@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "mississauga Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "mississauga-fire-services-winter-fire-safety-lithium-ion-batteries",
+  "headline": "Mississauga Fire flags lithium-ion batteries as fastest-growing fire risk",
+  "dek": "Mississauga Fire and Emergency Services calls lithium-ion batteries the city’s fastest-growing fire risk as gift season starts.",
+  "summary": "Mississauga Fire and Emergency Services calls lithium-ion batteries the city’s fastest-growing fire risk as gift season starts.",
+  "tldr": [
+    "Mississauga Fire and Emergency Services says lithium-ion batteries are the city’s fastest-growing fire risk.",
+    "Smoke and carbon monoxide alarms should be tested monthly, and alarms older than 10 years replaced.",
+    "The 12 Days of Holiday Fire Safety runs Dec. 12 to 23 on MFES social media."
+  ],
+  "whyItMatters": "New e-bikes, e-scooters and gadgets under the tree add fire risks, and simple habits can reduce them.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "mississauga Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga Fire winter safety and battery tips",
+  "seoDescription": "Mississauga Fire and Emergency Services calls lithium-ion batteries the city’s fastest-growing fire risk as gift season starts.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Mississauga Fire and Emergency Services (MFES) urged residents on Dec. 11, 2026 to get ahead of fires and emergencies at home as winter arrives, according to a City of Mississauga news story."
+    },
+    {
+      "kind": "section",
+      "heading": "Battery safety",
+      "id": "battery-safety"
+    },
+    {
+      "kind": "p",
+      "text": "MFES has identified lithium-ion batteries as the city’s fastest-growing fire risk. It advises choosing certified products from reputable retailers, charging devices on a hard, non-combustible surface away from beds and couches, and avoiding overnight charging. Anyone who gets an e-bike or e-scooter should avoid charging it near doorways, hallways or other exits, and e-scooters are not for children under 16. Stop using a battery immediately if it swells, overheats, leaks, smells unusual or smokes. If a battery catches fire, move away and call 911."
+    },
+    {
+      "kind": "section",
+      "heading": "Everyday winter risks",
+      "id": "everyday-winter-risks"
+    },
+    {
+      "kind": "p",
+      "text": "Never leave cooking unattended, including small appliances such as air fryers and slow cookers. Keep furniture, curtains and decorations at least one metre from fireplaces and portable heaters. Install working smoke alarms on every level and outside sleeping areas, and replace alarms more than 10 years old. Clearing snow from nearby fire hydrants helps firefighters respond more quickly."
+    },
+    {
+      "kind": "section",
+      "heading": "Alarms and ice",
+      "id": "alarms-and-ice"
+    },
+    {
+      "kind": "p",
+      "text": "MFES says smoke and carbon monoxide alarms should be tested monthly, and furnace, dryer and fireplace vents kept clear of snow and ice. Residents are also reminded to stay off unmonitored lakes, ponds, rivers and creeks. MFES is posting the 12 Days of Holiday Fire Safety tips on Instagram, Facebook and X from Dec. 12 to 23."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Winter safety starts at home: Tips to prevent fire risks this season",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/winter-safety-starts-at-home-tips-to-prevent-fire-risks-this-season/",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

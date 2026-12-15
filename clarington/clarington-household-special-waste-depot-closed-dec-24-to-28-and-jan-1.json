@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "clarington Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "clarington-household-special-waste-depot-closed-dec-24-to-28-and-jan-1",
+  "headline": "Clarington household special waste depot closed Dec. 24 to 28 and Jan. 1",
+  "dek": "Durham Region says its Household Special Waste Depot in Clarington and other regional waste facilities have modified holiday hours.",
+  "summary": "Durham Region says its Household Special Waste Depot in Clarington and other regional waste facilities have modified holiday hours.",
+  "tldr": [
+    "The Household Special Waste Depot in Clarington is closed Dec. 24 to 28 and Jan. 1, 2027.",
+    "Regional waste facilities in Brock, Scugog and Oshawa have the same closure dates.",
+    "Residents can check collection schedules at durham.ca/Waste or on the Durham Region Waste app."
+  ],
+  "whyItMatters": "Clarington residents who use the Household Special Waste Depot should note its modified holiday hours.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "clarington Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Clarington special waste depot holiday closure",
+  "seoDescription": "Durham Region says its Household Special Waste Depot in Clarington and other regional waste facilities have modified holiday hours.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Region of Durham said in a Dec. 14, 2026 release that regional programs and services will have modified hours, closures or service adjustments from Dec. 21 through Jan. 1, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Waste facilities",
+      "id": "waste-facilities"
+    },
+    {
+      "kind": "p",
+      "text": "Regional waste management facilities in Brock, Scugog and Oshawa, as well as the Household Special Waste Depot in Clarington, will have modified hours. They will be closed Dec. 24 to 28 and Jan. 1, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Curbside collection",
+      "id": "curbside-collection"
+    },
+    {
+      "kind": "p",
+      "text": "Collection schedules may be adjusted because of statutory holidays. Recycling collection is managed by Circular Materials. Residents are encouraged to check their collection schedule using the Durham Region Waste app or the online collection calendar at durham.ca/Waste."
+    },
+    {
+      "kind": "p",
+      "text": "The Waste Management Centre at 4600 Garrard Road in Whitby remains temporarily closed. Residents can buy or exchange green bins and kitchen containers, buy bag tags and order backyard composters online with free home delivery at durham.ca/NewBins, or by calling 311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Know before you go: Regional service impacts in observance of the holiday season",
+      "url": "https://www.durham.ca/news/posts/know-before-you-go-regional-service-impacts-in-observance-of-the-holiday-season/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

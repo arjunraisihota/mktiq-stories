@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T22:09:56.415Z",
+ "version": "2026-12-15T05:53:58.983Z",
  "stories": [
   {
    "slug": "kingston-2026-municipal-election-official-results-glenn-mayor-turnout-33-35-percent",
@@ -82,6 +82,26 @@
    "d": "2026-10-19"
   },
   {
+   "slug": "kingston-kfpl-reads-2026-most-popular-fiction-titles",
+   "v": "b3d88e4e27",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "kingston-kfpl-snow-much-fun-free-winter-break-programs-dec-21-jan-2",
+   "v": "992efc3ad1",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "kingston-khsc-hybrid-operating-room-brain-aneurysm-upgrade-january-2027",
+   "v": "13206658fb",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "kingston-khsc-music-mental-health-unit-20-per-cent-fewer-code-whites",
+   "v": "28e17f0b38",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "kingston-lasalle-causeway-permanent-bridge-replacement-261-8-million-procurement-2027",
    "v": "e040afb2de",
    "d": "2026-11-16"
@@ -90,6 +110,11 @@
    "slug": "kingston-lemoine-point-grassland-restoration-cataraqui-conservation-through-spring-2027",
    "v": "7927675bdb",
    "d": "2026-08-24"
+  },
+  {
+   "slug": "kingston-limestone-466-human-rights-school-safety-reports-2025-2026",
+   "v": "f0c6d4d6af",
+   "d": "2026-12-03"
   },
   {
    "slug": "kingston-limestone-board-eqao-results-2025-2026-grade-9-math-54-percent",
@@ -147,6 +172,11 @@
    "d": "2026-11-25"
   },
   {
+   "slug": "kingston-queens-to-host-iau-international-conference-oct-2027-300-leaders",
+   "v": "6601dac192",
+   "d": "2026-11-18"
+  },
+  {
    "slug": "kingston-snow-angels-canada-connects-residents-with-snow-shovelling-volunteers",
    "v": "ecef1edad6",
    "d": "2026-11-04"
@@ -157,6 +187,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "kingston-st-lawrence-college-leadership-long-term-care-certificate-september-2027",
+   "v": "3ccd09ec60",
+   "d": "2026-12-01"
+  },
+  {
    "slug": "kingston-temporary-overnight-warming-centre-january-to-april-2027",
    "v": "38ab25d692",
    "d": "2026-12-11"
@@ -165,6 +200,11 @@
    "slug": "kingston-ten-new-family-physicians-2026-43-since-2022-recruitment-program",
    "v": "67b4117a5f",
    "d": "2026-10-15"
+  },
+  {
+   "slug": "kingston-toys-for-tickets-251-toys-7420-salvation-army",
+   "v": "bd65c13780",
+   "d": "2026-12-14"
   },
   {
    "slug": "kingston-transit-changes-routes-jan-to-intended-to-improve-service",
@@ -185,6 +225,16 @@
    "slug": "kingston-westbrook-new-elementary-school-21-4-million-funding-land-exchange",
    "v": "f01a497ddc",
    "d": "2026-07-10"
+  },
+  {
+   "slug": "loyalist-township-cataraqui-conservation-water-safety-statement-until-dec-21",
+   "v": "1fde0a446c",
+   "d": "2026-12-13"
+  },
+  {
+   "slug": "loyalist-township-heritage-community-grants-committees-apply-by-jan-3",
+   "v": "d6f16d3a60",
+   "d": "2026-12-02"
   }
  ],
  "removed": []

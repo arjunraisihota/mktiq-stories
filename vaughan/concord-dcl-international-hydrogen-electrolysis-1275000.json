@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "concord-dcl-international-hydrogen-electrolysis-1275000",
+  "headline": "Concord company gets $1,275,000 to test lower-cost clean hydrogen technology",
+  "dek": "Natural Resources Canada says DCL International in Concord will build and test a 100-kW electrolysis prototype that makes clean hydrogen.",
+  "summary": "Natural Resources Canada says DCL International in Concord will build and test a 100-kW electrolysis prototype that makes clean hydrogen.",
+  "tldr": [
+    "DCL International Inc. in Concord will receive $1,275,000 from Natural Resources Canada.",
+    "The project will develop and test electrolysis parts and build a 100-kW prototype.",
+    "It is one of nine Ontario clean fuels projects sharing more than $89 million."
+  ],
+  "whyItMatters": "A Concord employer is one of nine Ontario companies chosen for new federal clean fuels funding.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "VaughanIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Concord Firm Gets $1,275,000 for Clean Hydrogen Prototype",
+  "seoDescription": "Natural Resources Canada says DCL International in Concord will build and test a 100-kW electrolysis prototype that makes clean hydrogen.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Natural Resources Canada said on Dec. 14, 2026, that DCL International Inc., located in Concord, will receive $1,275,000 for a clean hydrogen project. The Honourable Tim Hodgson, Minister of Energy and Natural Resources, announced the funding as part of more than $89 million for nine clean fuels projects across Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "What the money is for",
+      "id": "what-the-money-is-for"
+    },
+    {
+      "kind": "p",
+      "text": "The project will improve a cost-effective electrolysis technology that uses electricity to split water and produce clean hydrogen, according to a federal backgrounder."
+    },
+    {
+      "kind": "p",
+      "text": "The company will develop and test key electrolysis components and build a 100-kW prototype to demonstrate the technology at a larger scale."
+    },
+    {
+      "kind": "section",
+      "heading": "Where the funding comes from",
+      "id": "where-the-funding-comes-from"
+    },
+    {
+      "kind": "p",
+      "text": "The money comes from the clean fuels stream of the department's Energy Innovation Program, which supports research, development and demonstration across the clean fuels value chain, including production, transport and storage."
+    },
+    {
+      "kind": "p",
+      "text": "DCL International was the only project in that stream. The other eight projects were funded through the Clean Fuels Fund."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Natural Resources Canada",
+      "title": "Backgrounder: Canada invests in building to net zero by 2050 by advancing clean fuels projects in Ontario",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-building-to-net-zero-by-2050-by-advancing-clean-fuels-projects-in-ontario.html",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

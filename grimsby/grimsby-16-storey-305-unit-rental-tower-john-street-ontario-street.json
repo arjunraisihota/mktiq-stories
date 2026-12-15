@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "grimsby-16-storey-305-unit-rental-tower-john-street-ontario-street",
+  "headline": "Grimsby application seeks a 16-storey, 305-unit rental tower on John and Ontario streets",
+  "dek": "The proposal for 1-21 John Street and 46-50 Ontario Street needs Official Plan and zoning changes to rise from 4 to 16 storeys.",
+  "summary": "The proposal for 1-21 John Street and 46-50 Ontario Street needs Official Plan and zoning changes to rise from 4 to 16 storeys.",
+  "tldr": [
+    "A proposal for 1-21 John Street and 46-50 Ontario Street calls for 305 rental units in a 16-storey building.",
+    "Official Plan and zoning amendments would raise the permitted height from 4 storeys to 16.",
+    "A public meeting date has not been set."
+  ],
+  "whyItMatters": "The proposal would add 305 rental homes in downtown Grimsby, in a building of 16 storeys where 4 are now permitted.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Grimsby 16-storey rental tower proposal downtown",
+  "seoDescription": "The proposal for 1-21 John Street and 46-50 Ontario Street needs Official Plan and zoning changes to rise from 4 to 16 storeys.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby lists an application for a 16-storey mixed-use building at 1-21 John Street and 46-50 Ontario Street on its current planning applications page, checked on December 15, 2026. The applicant is a numbered Ontario company."
+    },
+    {
+      "kind": "p",
+      "text": "The proposal is for 305 rental residential units and 1,886.54 square metres of non-residential floor area. The building would be a 16-storey point tower on a 6-storey podium."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "The plan includes 428 vehicle parking spaces, 308 of them for residents, and 145 bicycle parking spaces."
+    },
+    {
+      "kind": "section",
+      "heading": "Changes requested",
+      "id": "changes-requested"
+    },
+    {
+      "kind": "p",
+      "text": "The Official Plan amendment (26OP-16-2601) would redesignate the lands from 'Downtown – Transition' to 'Downtown – Intensification' and raise the permitted height from a maximum of 4 storeys to 16 storeys."
+    },
+    {
+      "kind": "p",
+      "text": "The zoning by-law amendment (26Z-16-2602) would rezone the lands from a mix of transitional residential and neighbourhood development zones to Downtown – Intensification, with site-specific exceptions for parking, lot coverage, yards and a maximum building height of 61.70 metres."
+    },
+    {
+      "kind": "p",
+      "text": "The Town has not yet set a date for the public meeting. Residents can send comments or questions to planning@grimsby.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Current Planning Applications",
+      "url": "https://www.grimsby.ca/town-hall/official-plan-and-zoning/current-planning-applications/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

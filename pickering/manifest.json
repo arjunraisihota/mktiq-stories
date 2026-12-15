@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T18:00:37.743Z",
+ "version": "2026-12-15T05:53:58.787Z",
  "stories": [
   {
    "slug": "pickering-2027-budget-survey-open-to-dec-11-virtual-capital-budget-session-dec-10",
@@ -19,6 +19,11 @@
   {
    "slug": "pickering-brock-road-taunton-road-protected-left-turn-signals-expected-end-of-2026",
    "v": "e1ac7939e0",
+   "d": "2026-10-16"
+  },
+  {
+   "slug": "pickering-brock-road-usman-road-new-traffic-signals-end-of-2026",
+   "v": "ec16fb75c3",
    "d": "2026-10-16"
   },
   {
@@ -47,9 +52,24 @@
    "d": "2026-12-12"
   },
   {
+   "slug": "pickering-fire-12-days-of-holiday-fire-safety-dec-12-23",
+   "v": "e33a835d83",
+   "d": "2026-12-12"
+  },
+  {
+   "slug": "pickering-fire-protection-grant-2026-27-82613",
+   "v": "59456378d8",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "pickering-fire-services-haas-safety-cloud-in-vehicle-alerts-12-trucks",
    "v": "9c250f0960",
    "d": "2026-11-10"
+  },
+  {
+   "slug": "pickering-frenchmans-bay-public-ownership-acquisition-framework",
+   "v": "5fbef74694",
+   "d": "2026-10-16"
   },
   {
    "slug": "pickering-glenanna-road-closed-near-kingston-road-health-services-centre-dec-7-to-21",
@@ -60,6 +80,21 @@
    "slug": "pickering-mayor-kevin-ashe-appointed-durham-regional-chair-2026-2030",
    "v": "05a46ec0b1",
    "d": "2026-11-10"
+  },
+  {
+   "slug": "pickering-millennium-square-bridge-foot-traffic-only-dec-15-valve-work",
+   "v": "f66a1a30f2",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "pickering-replacement-ki-pills-10-km-nuclear-zone-pharmacies",
+   "v": "e7d91a4816",
+   "d": "2026-10-19"
+  },
+  {
+   "slug": "pickering-snow-clearing-sidewalks-24-hours-13-urban-routes-parks-not-maintained",
+   "v": "b386b592b2",
+   "d": "2026-12-15"
   },
   {
    "slug": "pickering-squires-beach-mckay-road-closures-duffin-creek-dec-12-13",

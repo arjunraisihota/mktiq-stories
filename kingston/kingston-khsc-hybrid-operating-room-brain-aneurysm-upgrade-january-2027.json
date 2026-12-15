@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "kingston Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "kingston-khsc-hybrid-operating-room-brain-aneurysm-upgrade-january-2027",
+  "headline": "$110,000 gift upgrades KHSC operating room for complex brain aneurysm care",
+  "dek": "Software upgrades will let Kingston doctors combine CT, MRI and live angiographic images to plan treatment, with installation expected in January.",
+  "summary": "Software upgrades will let Kingston doctors combine CT, MRI and live angiographic images to plan treatment, with installation expected in January.",
+  "tldr": [
+    "A $110,000 donation from a Kingston philanthropist will pay for software upgrades to KHSC's Hybrid Operating Room.",
+    "Doctors will be able to combine CT, MRI and live angiographic imaging to treat complex brain aneurysms more precisely.",
+    "The upgrade is expected to be installed in January 2027."
+  ],
+  "whyItMatters": "Patients across Southeastern Ontario with complex brain aneurysms could get more advanced treatment closer to home in Kingston.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "kingston Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "KHSC hybrid operating room upgrade for brain aneurysms",
+  "seoDescription": "Software upgrades will let Kingston doctors combine CT, MRI and live angiographic images to plan treatment, with installation expected in January.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Kingston Health Sciences Centre (KHSC) will upgrade its Hybrid Operating Room with a $110,000 gift from a Kingston philanthropist, the hospital said."
+    },
+    {
+      "kind": "section",
+      "heading": "What changes",
+      "id": "what-changes"
+    },
+    {
+      "kind": "p",
+      "text": "The software upgrade lets physicians combine CT, MRI and live angiographic imaging to better understand conditions affecting blood vessels in the brain and guide minimally invasive treatment more precisely."
+    },
+    {
+      "kind": "p",
+      "text": "It will strengthen KHSC's cerebral aneurysm coiling program and lay the groundwork for future middle meningeal artery embolization, a minimally invasive treatment for chronic subdural hematomas, a type of bleeding around the brain."
+    },
+    {
+      "kind": "p",
+      "text": "KHSC said the upgrade will help it expand neurovascular services for patients throughout Southeastern Ontario."
+    },
+    {
+      "kind": "p",
+      "text": "The upgrade is expected to be installed in January 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Kingston Health Sciences Centre",
+      "title": "Donation expands critical access to advanced brain aneurysm care",
+      "url": "https://kingstonhsc.ca/news/donation-expands-critical-access-advanced-brain-aneurysm-care",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

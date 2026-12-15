@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "blue-mountains-delphi-point-park-closed-until-mid-june-2027",
+  "headline": "Blue Mountains closes Delphi Point Park from Dec. 12 to mid-June for landscape restoration",
+  "dek": "The town is restoring the park's landscape and will keep it closed while newly seeded areas take root.",
+  "summary": "The town is restoring the park's landscape and will keep it closed while newly seeded areas take root.",
+  "tldr": [
+    "Delphi Point Park was expected to close to the public starting Saturday, Dec. 12, 2026.",
+    "It is expected to stay closed until mid-June 2027 while new turf establishes.",
+    "Work is limited to the off-water part of the property, not the protected shoreline."
+  ],
+  "whyItMatters": "Residents and dog walkers who use Delphi Point Park will need another spot until next summer.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "collingwood Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Blue Mountains closes Delphi Point Park until mid-June",
+  "seoDescription": "The town is restoring the park's landscape and will keep it closed while newly seeded areas take root.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of The Blue Mountains said on December 4, 2026, that Delphi Point Park is expected to be closed to the public beginning Saturday, December 12, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The town's Parks and Trails Division has started a landscape restoration project at the park, aimed at improving the health of the existing landscape, managing invasive vegetation and protecting native trees and shrubs that are beginning to grow naturally."
+    },
+    {
+      "kind": "section",
+      "heading": "Closed until mid-June",
+      "id": "closed-until-mid-june"
+    },
+    {
+      "kind": "p",
+      "text": "Newly seeded areas will need time to establish after the work is done. The park is expected to remain closed until mid-June 2027 to limit foot traffic, dog traffic and other disturbances while the turf develops a stable root system."
+    },
+    {
+      "kind": "p",
+      "text": "The town said this will help regeneration, reduce erosion and improve soil stability."
+    },
+    {
+      "kind": "p",
+      "text": "The project is limited to the off-water portion of the property. The park's naturalized character will be kept, and no work is proposed within the protected shoreline or Area of Natural and Scientific Interest lands."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to the town's Manager of Parks and Trails at 519-599-3131 ext. 353."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of The Blue Mountains",
+      "title": "Temporary Park Closure - Delphi Point Park - Beginning December 12, 2026",
+      "url": "https://www.thebluemountains.ca/town-hall/news-notices/temporary-park-closure-delphi-point-park-beginning-december-12-2026",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

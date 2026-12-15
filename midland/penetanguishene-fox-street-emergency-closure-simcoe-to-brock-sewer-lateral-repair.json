@@ -1,0 +1,53 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "midland Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "penetanguishene-fox-street-emergency-closure-simcoe-to-brock-sewer-lateral-repair",
+  "headline": "Penetanguishene closes Fox Street between Simcoe and Brock streets for sewer repair",
+  "dek": "The emergency closure stays in place until the sewer lateral repair is done; drivers should follow the posted detour.",
+  "summary": "The emergency closure stays in place until the sewer lateral repair is done; drivers should follow the posted detour.",
+  "tldr": [
+    "Penetanguishene closed Fox Street from Simcoe Street to Brock Street on December 10, 2026.",
+    "The emergency closure is for a sewer lateral repair.",
+    "It will stay closed until the repair is complete, and emergency vehicles still have access."
+  ],
+  "whyItMatters": "Drivers in Penetanguishene need to use the detour around this stretch of Fox Street until crews finish.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "midland Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Penetanguishene Fox Street closed for sewer repair",
+  "seoDescription": "The emergency closure stays in place until the sewer lateral repair is done; drivers should follow the posted detour.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Penetanguishene announced an emergency road closure on Fox Street from Simcoe Street to Brock Street on December 10, 2026, because of a sewer lateral repair."
+    },
+    {
+      "kind": "p",
+      "text": "Town roads crews set up a detour for motorists, and a detour map is posted with the notice."
+    },
+    {
+      "kind": "p",
+      "text": "The area will remain closed until the repair is complete. Emergency vehicles will still have access, but residents and visitors are asked to avoid the area and follow all detour signs."
+    },
+    {
+      "kind": "p",
+      "text": "The Town thanked the public for its patience while crews respond."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Penetanguishene",
+      "title": "Emergency Road Closure - Fox Street",
+      "url": "https://www.penetanguishene.ca/news/emergency-road-closure-fox-street/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

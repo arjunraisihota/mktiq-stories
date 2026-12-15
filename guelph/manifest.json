@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T18:46:11.801Z",
+ "version": "2026-12-15T05:53:59.049Z",
  "stories": [
   {
    "slug": "guelph-ballet-jorgen-swan-lake-river-run",
@@ -27,6 +27,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "guelph-data-centre-4-million-provincial-expansion",
+   "v": "122188707e",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "guelph-delhi-street-hospital-expansion-construction",
    "v": "79c81f2357",
    "d": "2026-12-10"
@@ -35,6 +40,11 @@
    "slug": "guelph-emergency-response-network-request-for-interest-submissions-close-jan-22-2027",
    "v": "b10820f3be",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "guelph-general-hospital-concrete-cutting-dec-16-welcome-centre-delhi-street-watermain",
+   "v": "ab7adc804b",
+   "d": "2026-12-11"
   },
   {
    "slug": "guelph-general-hospital-kohli-welcome-centre-lobby-construction-entrance-hours-january-2027",
@@ -47,9 +57,19 @@
    "d": "2026-10-05"
   },
   {
+   "slug": "guelph-general-hospital-respiratory-season-know-your-care-options",
+   "v": "767625289e",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "guelph-grade-10-students-host-third-annual-race-to-zero-climate",
    "v": "836ca40729",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "guelph-gryphons-community-volunteering-teddy-bear-toss-black-tie-bingo",
+   "v": "482ef65aa6",
+   "d": "2026-12-10"
   },
   {
    "slug": "guelph-heritage-designations-mctague-liverpool-college",
@@ -60,6 +80,11 @@
    "slug": "guelph-hillside-festival-2027-weekend-passes-on-sale",
    "v": "0d969d6385",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "guelph-hitachi-haul-truck-manufacturing-returns-troilus-agreement",
+   "v": "74749fb7d2",
+   "d": "2026-12-04"
   },
   {
    "slug": "guelph-homecoming-working-group-university-police-city-hospital-unsanctioned-gatherings",
@@ -167,9 +192,24 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "guelph-ugdsb-stephen-mccrae-superintendent-student-achievement-january-11-2027",
+   "v": "e60838ec3d",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "guelph-university-amar-mohanty-fellow-national-academy-of-inventors",
    "v": "d8e6dcf448",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "guelph-university-canada-food-price-report-2027-family-of-four-17826",
+   "v": "d885d3a023",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "guelph-university-poultry-vaccine-technology-2026-innovation-of-the-year-award",
+   "v": "eade8b8e78",
+   "d": "2026-12-01"
   },
   {
    "slug": "guelph-vehicle-theft-stephanie-candlewood-drives-dec-6",

@@ -1,0 +1,70 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "sarnia Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "sarnia-council-refers-43-6-million-2027-police-budget-back-to-board",
+  "headline": "Sarnia council sends $43.6M 2027 police budget request back to the board",
+  "dek": "The request includes about $41 million in operating costs and $2.6 million in capital, a 5.94 per cent operating increase.",
+  "summary": "The request includes about $41 million in operating costs and $2.6 million in capital, a 5.94 per cent operating increase.",
+  "tldr": [
+    "Sarnia City Council referred a 2027 police budget request of about $43.6 million back to the Sarnia Police Service Board.",
+    "The request is about $41 million in operating and $2.6 million in capital spending.",
+    "It represents a 5.94 per cent increase to the police operating budget."
+  ],
+  "whyItMatters": "Police spending is a large part of Sarnia's tax-supported budget, so the board's next figure will shape 2027 tax talks.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "sarnia Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Sarnia council refers 2027 police budget to board",
+  "seoDescription": "The request includes about $41 million in operating costs and $2.6 million in capital, a 5.94 per cent operating increase.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Sarnia City Council has referred a 2027 budget request of approximately $43.6 million back to the Sarnia Police Service Board for further review, the City of Sarnia said in its December 14, 2026, council highlights."
+    },
+    {
+      "kind": "section",
+      "heading": "What was requested",
+      "id": "what-was-requested"
+    },
+    {
+      "kind": "p",
+      "text": "The $43.6-million request is made up of about $41 million in operating expenses and $2.6 million in capital expenses. It represents a 5.94 per cent increase to the police operating budget."
+    },
+    {
+      "kind": "section",
+      "heading": "What council can and cannot do",
+      "id": "what-council-can-and-cannot-do"
+    },
+    {
+      "kind": "p",
+      "text": "Under the Community Safety and Policing Act, the board submits its operating and capital estimates for the year ahead, and council can review and approve them before they go into the municipal budget."
+    },
+    {
+      "kind": "p",
+      "text": "Council cannot approve or reject specific items in the estimate, but it can set a total amount for police that differs from the board's estimate."
+    },
+    {
+      "kind": "p",
+      "text": "Council voted to refer the budget as requested back to the board for more review."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Sarnia",
+      "title": "Council Highlights – December 14, 2026",
+      "url": "https://www.sarnia.ca/media-releases/council-highlights-december-14-2026/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/budget/"
+  ]
+}

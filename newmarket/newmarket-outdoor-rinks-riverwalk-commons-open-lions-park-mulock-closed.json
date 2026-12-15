@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "newmarket-outdoor-rinks-riverwalk-commons-open-lions-park-mulock-closed",
+  "headline": "Newmarket's Riverwalk Commons rink is open, while Lions Park and Mulock Park are closed",
+  "dek": "Newmarket's outdoor rink status shows the Riverwalk Commons skating feature open 9 a.m. to 10 p.m. and free.",
+  "summary": "Newmarket's outdoor rink status shows the Riverwalk Commons skating feature open 9 a.m. to 10 p.m. and free.",
+  "tldr": [
+    "The outdoor skating feature at Riverwalk Commons, 200 Doug Duncan Drive, is open from 9 a.m. to 10 p.m.",
+    "The Lions Park hockey rink at 424 D'Arcy Street closed Dec. 14 because of weather.",
+    "The Woodland Loop skating trail at Mulock Park, 33 Mulock Drive, is closed, and all outdoor rinks are free."
+  ],
+  "whyItMatters": "Newmarket families heading out to skate over the holidays can check which free outdoor rinks are open before they go.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket outdoor rinks: Riverwalk open, two closed",
+  "seoDescription": "Newmarket's outdoor rink status shows the Riverwalk Commons skating feature open 9 a.m. to 10 p.m. and free.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket's skating page lists the current status of its three outdoor rinks. Access to all of them is free."
+    },
+    {
+      "kind": "p",
+      "text": "The Mercedes Benz-Newmarket Outdoor Skating Feature at Riverwalk Commons, 200 Doug Duncan Drive, is listed as open, from 9 a.m. to 10 p.m. for free recreational skating."
+    },
+    {
+      "kind": "section",
+      "heading": "Two closures",
+      "id": "two-closures"
+    },
+    {
+      "kind": "p",
+      "text": "The Lions Park Hockey Rink at 424 D'Arcy Street is listed as closed Dec. 14 due to weather. When open, it runs Monday to Friday from 4 to 10 p.m. and Saturday and Sunday from 10 a.m. to 10 p.m. for shinny."
+    },
+    {
+      "kind": "p",
+      "text": "The Woodland Loop skating trail at Mulock Park, 33 Mulock Drive, is listed as closed. The trail winds through the trees and connects to a central ice rink that becomes a water play feature in warmer months."
+    },
+    {
+      "kind": "section",
+      "heading": "Indoor skating",
+      "id": "indoor-skating"
+    },
+    {
+      "kind": "p",
+      "text": "For indoor public skating, the Town points to drop-in schedules at the Magna Centre and the Ray Twinney Recreation Complex, with cancellations and closures listed on its drop-in schedules page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Skating and Outdoor Rinks",
+      "url": "https://www.newmarket.ca/skating",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

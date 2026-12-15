@@ -1,0 +1,76 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "blue-mountains-holiday-closure-christmas-tree-collection",
+  "headline": "Blue Mountains Town Hall closes Dec. 24 to Jan. 1; tree pickup runs Jan. 4 to 14",
+  "dek": "Curbside waste collection continues through the holidays, while the landfill and library close on set days.",
+  "summary": "Curbside waste collection continues through the holidays, while the landfill and library close on set days.",
+  "tldr": [
+    "Blue Mountains Town Hall closes at noon on Dec. 24 and reopens with regular hours on Monday, Jan. 4, 2027.",
+    "Christmas trees are collected Jan. 4 to 14 on the usual collection day.",
+    "The Landfill and Recycling Depot is closed on all statutory holidays, including Dec. 25, Dec. 26 and Jan. 1."
+  ],
+  "whyItMatters": "Thornbury and Blue Mountains residents need these dates to plan waste, library and arena visits over the holidays.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "collingwood Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Blue Mountains holiday closures and tree pickup dates",
+  "seoDescription": "Curbside waste collection continues through the holidays, while the landfill and library close on set days.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of The Blue Mountains said on December 1, 2026, that Town Hall will be closed from 12 p.m. on Thursday, December 24, 2026, until Friday, January 1, 2027, and will reopen with regular hours on Monday, January 4. Service requests can still be made through the town's Online Services page."
+    },
+    {
+      "kind": "section",
+      "heading": "Waste and Christmas trees",
+      "id": "waste-and-christmas-trees"
+    },
+    {
+      "kind": "p",
+      "text": "Curbside waste collection will occur as usual through the holidays. Christmas trees will be collected from January 4 to January 14 on the usual collection day; trees must be at the curb by 7 a.m., free of plastic bags, decorations and snow."
+    },
+    {
+      "kind": "p",
+      "text": "The weekly limit is three bags: the first is free, the second needs one tag and the third needs two. Each tag costs $5. The Landfill and Recycling Depot will be closed on all statutory holidays, including Friday, December 25, Saturday, December 26 and Friday, January 1."
+    },
+    {
+      "kind": "section",
+      "heading": "Library and arena",
+      "id": "library-and-arena"
+    },
+    {
+      "kind": "p",
+      "text": "The Blue Mountains Public Library at 173 Bruce Street S. will close at 2 p.m. on December 24 and stay closed through Monday, December 28, reopening Tuesday, December 29. It will also close at 5 p.m. on December 31 and stay closed January 1. The Craigleith Heritage Depot will remain closed throughout the holiday season while its HVAC system is being replaced. It is expected to reopen in the new year."
+    },
+    {
+      "kind": "p",
+      "text": "The Beaver Valley Community Centre will close at 4 p.m. on December 24 and be closed December 25, December 26 and January 1. The town is offering public skating through the holidays."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking reminder",
+      "id": "parking-reminder"
+    },
+    {
+      "kind": "p",
+      "text": "Overnight parking is prohibited on all town streets from 2 a.m. to 7 a.m. until April 15, 2027. For after-hours town emergencies, call 519-599-3131."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of The Blue Mountains",
+      "title": "2026 Town Hall Holiday Office Closure",
+      "url": "https://www.thebluemountains.ca/town-hall/news-notices/2026-town-hall-holiday-office-closure",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

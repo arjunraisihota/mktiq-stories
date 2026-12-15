@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "whitby Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "whitby-durham-region-transit-free-rides-new-years-eve-7-pm-to-8-am",
+  "headline": "DRT rides are free on New Year's Eve from 7 p.m. to 8 a.m., Region says",
+  "dek": "All DRT services are free from 7 p.m. on Dec. 31 until 8 a.m. on Jan. 1, as routes run a holiday schedule from Dec. 21 to Jan. 1.",
+  "summary": "All DRT services are free from 7 p.m. on Dec. 31 until 8 a.m. on Jan. 1, as routes run a holiday schedule from Dec. 21 to Jan. 1.",
+  "tldr": [
+    "Customers can travel free on all DRT services from 7 p.m. Dec. 31 to 8 a.m. Jan. 1, 2027.",
+    "All routes run a modified holiday schedule Dec. 21, 2026 to Jan. 1, 2027.",
+    "DRT Customer Service is closed Dec. 25, 26 and Jan. 1."
+  ],
+  "whyItMatters": "Whitby riders can plan a free trip home on New Year's Eve and should check holiday schedules before Dec. 21.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "whitby Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free Durham Region Transit rides on New Year's Eve",
+  "seoDescription": "All DRT services are free from 7 p.m. on Dec. 31 until 8 a.m. on Jan. 1, as routes run a holiday schedule from Dec. 21 to Jan. 1.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Region of Durham said in a Dec. 14, 2026 release, and on its Regional Service Impacts page, that Durham Region Transit will run a modified holiday schedule."
+    },
+    {
+      "kind": "p",
+      "text": "From Dec. 21, 2026, to Jan. 1, 2027, all DRT routes will operate on the modified holiday schedule. Full details and updated schedules are at DurhamRegionTransit.com/LookUpSchedule."
+    },
+    {
+      "kind": "section",
+      "heading": "Free New Year's Eve rides",
+      "id": "free-new-year-s-eve-rides"
+    },
+    {
+      "kind": "p",
+      "text": "On Dec. 31, from 7 p.m. until 8 a.m. on Jan. 1, 2027, customers can travel for free on all DRT services."
+    },
+    {
+      "kind": "section",
+      "heading": "Customer service and bookings",
+      "id": "customer-service-and-bookings"
+    },
+    {
+      "kind": "p",
+      "text": "DRT Customer Service will be closed on Dec. 25, 26 and Jan. 1, 2027. For customers who call to book On Demand trips, including Specialized transit, reservationists will be unavailable on Dec. 25. On Dec. 26 and Jan. 1, reservationists will be available from 7 a.m. to 10 p.m."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Know before you go: Regional service impacts in observance of the holiday season",
+      "url": "https://www.durham.ca/news/posts/know-before-you-go-regional-service-impacts-in-observance-of-the-holiday-season/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

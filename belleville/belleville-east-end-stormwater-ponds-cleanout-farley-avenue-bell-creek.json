@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "belleville Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "belleville-east-end-stormwater-ponds-cleanout-farley-avenue-bell-creek",
+  "headline": "Crews clean out two east-end Belleville stormwater ponds near Farley Avenue",
+  "dek": "A contractor is removing sediment and invasive vegetation from two ponds that drain to Bell Creek; the banks will be seeded in the spring.",
+  "summary": "A contractor is removing sediment and invasive vegetation from two ponds that drain to Bell Creek; the banks will be seeded in the spring.",
+  "tldr": [
+    "A contractor is cleaning out two stormwater management ponds on the east side of Farley Avenue.",
+    "The ponds collect runoff and let sediment settle before water discharges into Bell Creek.",
+    "No excavation will take place within Bell Creek, and pond banks will be seeded in the spring."
+  ],
+  "whyItMatters": "The routine maintenance restores storage capacity and protects downstream water quality in the city's east end.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "belleville Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Belleville Stormwater Pond Cleanouts",
+  "seoDescription": "A contractor is removing sediment and invasive vegetation from two ponds that drain to Bell Creek; the banks will be seeded in the spring.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Belleville said on Dec. 14, 2026, that it has hired a contracting firm to clean out stormwater ponds in the City's East End."
+    },
+    {
+      "kind": "p",
+      "text": "The contractors are removing sediment and invasive vegetation that has accumulated in two stormwater management ponds on the east side of Farley Avenue. The City describes the work as routine maintenance to ensure the ponds operate effectively."
+    },
+    {
+      "kind": "p",
+      "text": "The ponds collect stormwater runoff from the surrounding area. That lets sediment settle before the water discharges into Bell Creek. Over time, sediment builds up and reduces the ponds' storage capacity and effectiveness."
+    },
+    {
+      "kind": "p",
+      "text": "Removing the sediment restores storage capacity, improves the capture of sediment and ensures effective stormwater management. The City says it also protects downstream water quality."
+    },
+    {
+      "kind": "p",
+      "text": "Contractors are confining all work to the stormwater management ponds, and no excavation will take place within Bell Creek. Once sediment removal is complete, the pond banks will be restored and seeded in the spring."
+    },
+    {
+      "kind": "p",
+      "text": "For more on stormwater management, the City points residents to Quinte Conservation's Stormwater Management brochure."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Belleville",
+      "title": "City of Belleville Stormwater Pond Cleanouts",
+      "url": "https://www.belleville.ca/news/posts/city-of-belleville-stormwater-pond-cleanouts/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

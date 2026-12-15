@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T03:23:25.999Z",
+ "version": "2026-12-15T05:53:59.072Z",
  "stories": [
   {
    "slug": "government-of-ontario-plans-more-qew-lanes-through-grimsby-beamsville",
@@ -7,14 +7,34 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "grimsby-16-storey-305-unit-rental-tower-john-street-ontario-street",
+   "v": "580bcffd61",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "grimsby-2026-2030-council-election-results-turnout-40-per-cent",
    "v": "e52032c792",
    "d": "2026-10-28"
   },
   {
+   "slug": "grimsby-206-210-main-street-east-six-single-detached-lots",
+   "v": "2e0ffafc4a",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "grimsby-atco-1-9-million-darlington-smr-contract",
+   "v": "c7bd07ccf9",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "grimsby-basement-flood-protection-program-proposed-rebates-up-to-6500",
    "v": "8df340481e",
    "d": "2026-08-27"
+  },
+  {
+   "slug": "grimsby-business-ambassadors-economic-development-update-2027",
+   "v": "7d73fc5ba6",
+   "d": "2026-12-04"
   },
   {
    "slug": "grimsby-celebration-of-lights-nominations-close-dec-11-1-p-m-150-gift-cards",
@@ -47,6 +67,11 @@
    "d": "2026-07-22"
   },
   {
+   "slug": "grimsby-fire-protection-grant-2026-27-31895",
+   "v": "659974a951",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "grimsby-go-station-major-construction-contract-awarded-opening-2027",
    "v": "6b91133eaa",
    "d": "2026-10-08"
@@ -72,6 +97,11 @@
    "d": "2026-07-24"
   },
   {
+   "slug": "grimsby-npca-ball-s-falls-lime-kiln-restored-lincoln",
+   "v": "54acef65d4",
+   "d": "2026-12-07"
+  },
+  {
    "slug": "grimsby-park-road-south-closed-ditch-repairs-dec-7-18",
    "v": "dcf30b1025",
    "d": "2026-12-03"
@@ -87,9 +117,34 @@
    "d": "2026-09-09"
   },
   {
+   "slug": "grimsby-public-library-holiday-hours-closed-dec-25-to-28-and-jan-1",
+   "v": "b1c638b36c",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "grimsby-warming-spaces-library-peach-king-centre-hours-extreme-cold-free-ride-nrt-ondemand",
    "v": "0a7f5a2c70",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "grimsby-west-lincoln-memorial-hospital-one-year-anniversary-time-capsule-sculpture",
+   "v": "d6e9591675",
+   "d": "2026-11-25"
+  },
+  {
+   "slug": "grimsby-west-lincoln-sparkles-voting-closes-dec-15-winners-dec-17",
+   "v": "638bb47d8a",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "west-lincoln-new-years-levee-jan-9-community-centre-free-skating",
+   "v": "e97ef82855",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "west-lincoln-no-on-street-parking-during-snow-events",
+   "v": "b43cfe529e",
+   "d": "2026-12-07"
   }
  ],
  "removed": [

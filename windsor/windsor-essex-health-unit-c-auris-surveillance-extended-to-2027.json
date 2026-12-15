@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "windsor-essex-health-unit-c-auris-surveillance-extended-to-2027",
+  "headline": "Windsor-Essex health unit says enhanced C. auris surveillance extended to end of 2027",
+  "dek": "The Ministry of Health extended enhanced surveillance for Candida auris by a year, and the health unit asks providers to keep reporting cases.",
+  "summary": "The Ministry of Health extended enhanced surveillance for Candida auris by a year, and the health unit asks providers to keep reporting cases.",
+  "tldr": [
+    "The Windsor-Essex County Health Unit says enhanced provincial surveillance for Candida auris now runs until Dec. 31, 2027.",
+    "Health system partners are asked to keep voluntarily reporting newly identified colonization cases to the health unit.",
+    "Hospitals are asked to consider screening programs and to follow infection prevention and control practices."
+  ],
+  "whyItMatters": "The notice shapes how local hospitals and clinicians screen for and report a drug-resistant fungus in Windsor-Essex.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "windsor Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor-Essex C. auris Surveillance Extended",
+  "seoDescription": "The Ministry of Health extended enhanced surveillance for Candida auris by a year, and the health unit asks providers to keep reporting cases.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Windsor-Essex County Health Unit (WECHU) informed health care providers on Dec. 10, 2026, that the Ministry of Health has extended enhanced provincial surveillance for Candida auris (C. auris) for an additional year, until Dec. 31, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The health unit asks health system partners to continue voluntarily reporting newly identified C. auris colonization cases to WECHU."
+    },
+    {
+      "kind": "section",
+      "heading": "About C. auris",
+      "id": "about-c-auris"
+    },
+    {
+      "kind": "p",
+      "text": "The health unit describes C. auris as a fungal pathogen that is often multi-drug-resistant and highly transmissible. It can cause outbreaks in health care settings and invasive infections with high mortality rates."
+    },
+    {
+      "kind": "section",
+      "heading": "What providers are asked to do",
+      "id": "what-providers-are-asked-to-do"
+    },
+    {
+      "kind": "p",
+      "text": "Providers are asked to consider implementing a screening program in hospitals to support early identification, and to use appropriate infection prevention and control practices when caring for patients colonized or infected with C. auris."
+    },
+    {
+      "kind": "p",
+      "text": "They are also asked to encourage partner laboratories to submit isolates from all clinical specimens and environmental samples linked to patient cases to Public Health Ontario, and to report all colonization and infection to WECHU using the generic reporting form."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor-Essex County Health Unit",
+      "title": "Extension of enhanced provincial surveillance for Candida auris (C. auris)",
+      "url": "https://www.wechu.org/alerts/extension-enhanced-provincial-surveillance-candida-auris-c-auris",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

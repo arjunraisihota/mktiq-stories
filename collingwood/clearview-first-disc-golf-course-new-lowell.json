@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "clearview-first-disc-golf-course-new-lowell",
+  "headline": "Clearview opens its first disc golf course at New Lowell Recreation Park",
+  "dek": "The free six-hole course at 5212 County Road 9 is open year-round from dawn to dusk.",
+  "summary": "The free six-hole course at 5212 County Road 9 is open year-round from dawn to dusk.",
+  "tldr": [
+    "Clearview's first disc golf course is installed at New Lowell Recreation Park, 5212 County Road 9.",
+    "The six-hole, par 3 course spans about 311 metres and is free to use.",
+    "A formal opening is planned for next spring, when library members will be able to borrow discs."
+  ],
+  "whyItMatters": "Collingwood-area families have a new free outdoor activity a short drive away in New Lowell.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-02",
+  "author": "collingwood Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Clearview opens first disc golf course in New Lowell",
+  "seoDescription": "The free six-hole course at 5212 County Road 9 is open year-round from dawn to dusk.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Clearview Township announced on December 2, 2026, the opening of its first disc golf course at New Lowell Recreation Park, 5212 County Road 9 in New Lowell. Installation of the six-hole course was completed the week before."
+    },
+    {
+      "kind": "p",
+      "text": "Disc golf is similar to traditional golf, with players throwing a disc toward a series of targets in as few throws as possible."
+    },
+    {
+      "kind": "section",
+      "heading": "About the course",
+      "id": "about-the-course"
+    },
+    {
+      "kind": "p",
+      "text": "The course was designed by Canadian company ChainLink Disc Golf to use the park's natural features while respecting other users and amenities. The six-hole, par 3 course spans about 311 metres and winds through woods and open space around the baseball diamond."
+    },
+    {
+      "kind": "p",
+      "text": "It is open year-round from dawn to dusk, free to use and suitable for all ages and skill levels. Players should bring their own discs. Most rounds take about 30 minutes, and course maps and tee signs are on site."
+    },
+    {
+      "kind": "section",
+      "heading": "Spring opening",
+      "id": "spring-opening"
+    },
+    {
+      "kind": "p",
+      "text": "A formal opening event will be held next spring. At that time, discs will also be available to borrow through the Clearview Public Library for library members."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to the township's Manager of Parks and Recreation at 705-428-6230 ext. 504."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Clearview Township",
+      "title": "Notice – Clearview’s First Disc Golf Course Installed at New Lowell Recreation Park",
+      "url": "https://www.clearview.ca/news-events-meetings/latest-news/notice-clearviews-first-disc-golf-course-installed-new-lowell",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

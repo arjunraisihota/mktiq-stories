@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "collingwood-245-raglan-street-second-three-storey-multi-unit-building-site-plan",
+  "headline": "Collingwood reviews plan for second three-storey multi-unit building at 245 Raglan Street",
+  "dek": "The site plan amendment, deemed complete Dec. 1, would add a building of about 1,950 square metres and rework the parking lot.",
+  "summary": "The site plan amendment, deemed complete Dec. 1, would add a building of about 1,950 square metres and rework the parking lot.",
+  "tldr": [
+    "A second multi-unit building is proposed at 245 Raglan Street in Collingwood.",
+    "It would be three storeys with about 1,950 square metres of floor area.",
+    "The site plan amendment was deemed complete on December 1, 2026, and is under review."
+  ],
+  "whyItMatters": "It would add a new multi-unit building on an existing Raglan Street property in Collingwood.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "collingwood Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "245 Raglan Street Collingwood new multi-unit building",
+  "seoDescription": "The site plan amendment, deemed complete Dec. 1, would add a building of about 1,950 square metres and rework the parking lot.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A second multi-unit building is proposed for the northeast corner of the property at 245 Raglan Street, according to the Town of Collingwood's proposed major developments page. The application was deemed complete on December 1, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The building would be three storeys tall with a total floor area of approximately 1,950 square metres. The proposal also includes changes to the existing parking lot to fit the new building."
+    },
+    {
+      "kind": "section",
+      "heading": "About the application",
+      "id": "about-the-application"
+    },
+    {
+      "kind": "p",
+      "text": "The file, PLASMJ2026422, is an amendment to site plan control and is listed as under review."
+    },
+    {
+      "kind": "p",
+      "text": "Drawings posted with the first submission include a conceptual elevation, erosion and sediment control, landscape, photometric, site servicing and grading plans, and site statistics. Reports include a servicing brief, a traffic impact brief and an urban design brief."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can be sent to planning@collingwood.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "245 Raglan St, Amendment to Site Plan Control",
+      "url": "https://www.collingwood.ca/development-growth-economy/growth-planning-development-management-0/proposed-major-developments/245",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

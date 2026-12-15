@@ -1,0 +1,75 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "VaughanIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "vaughan-york-region-holiday-hours-free-new-years-eve-transit",
+  "headline": "York Region holiday hours, plus free transit on New Year's Eve in Vaughan",
+  "dek": "York Region offices close Dec. 25 to Jan. 1, and YRT and TTC routes north of Steeles are free after 7 p.m. on Dec. 31.",
+  "summary": "York Region offices close Dec. 25 to Jan. 1, and YRT and TTC routes north of Steeles are free after 7 p.m. on Dec. 31.",
+  "tldr": [
+    "Regional offices, service counters and Provincial Offences courts close from Dec. 25 to Jan. 1 and reopen Jan. 4.",
+    "Travel is free after 7 p.m. on Dec. 31 on all YRT and TTC routes north of Steeles Avenue in York Region.",
+    "Waste depots close Dec. 25, Dec. 26 and Jan. 1."
+  ],
+  "whyItMatters": "Vaughan residents who need a regional service, a court date or a waste depot over the break should plan around these closures.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-07",
+  "author": "VaughanIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "York Region holiday hours and free New Year's Eve transit",
+  "seoDescription": "York Region offices close Dec. 25 to Jan. 1, and YRT and TTC routes north of Steeles are free after 7 p.m. on Dec. 31.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "York Region's administrative offices, in-person service counters and Provincial Offences courts will be closed from Friday, December 25 to Friday, January 1, the Region said on December 7. Regular hours of 8:30 a.m. to 4:30 p.m. resume Monday, January 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Tickets can still be paid online at paytickets.ca while the courts are closed."
+    },
+    {
+      "kind": "section",
+      "heading": "Free rides on New Year's Eve",
+      "id": "free-rides-on-new-year-s-eve"
+    },
+    {
+      "kind": "p",
+      "text": "Travel is free after 7 p.m. on Thursday, December 31 on all YRT and TTC routes operating north of Steeles Avenue in York Region. Service will be extended on select YRT routes until about 4 a.m. on Friday, January 1, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Contact centre, Health Connection and waste depots",
+      "id": "contact-centre-health-connection-and-waste-depots"
+    },
+    {
+      "kind": "p",
+      "text": "The Region's contact centre is closed December 25 and January 1. It is open 8:30 a.m. to 4:30 p.m. on December 26, and 7 a.m. to 7 p.m. on December 29 and December 31."
+    },
+    {
+      "kind": "p",
+      "text": "Health Connection is open 8:30 a.m. to 4:30 p.m. on December 29 and 30. Residents can call 811 to speak with a registered nurse at any time."
+    },
+    {
+      "kind": "p",
+      "text": "Regional waste depots are closed December 25, December 26 and January 1. Hours for each depot vary and are listed at york.ca/WasteDepots."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "The Regional Municipality of York",
+      "title": "York Region Holiday Hours and Service Updates",
+      "url": "https://www.york.ca/newsroom/news/york-region-holiday-hours-and-service-updates",
+      "published": "2026-12-07",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/",
+    "/holidays/"
+  ]
+}

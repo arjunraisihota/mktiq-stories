@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T03:53:01.414Z",
+ "version": "2026-12-15T05:53:59.129Z",
  "stories": [
   {
    "slug": "city-of-st-catharines-hamilton-niagara-top-employer-2027",
@@ -97,6 +97,11 @@
    "d": "2026-09-22"
   },
   {
+   "slug": "st-catharines-new-years-eve-free-skate-seymour-hannah-dec-31",
+   "v": "ab4b046f78",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "st-catharines-province-will-not-activate-drao-flood-assistance",
    "v": "a5aff3558f",
    "d": "2026-12-03"
@@ -127,6 +132,11 @@
    "d": "2026-10-05"
   },
   {
+   "slug": "st-catharines-sidewalk-snow-must-be-cleared-within-24-hours",
+   "v": "5b0d5e104c",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "st-catharines-tree-of-giving-campaign-december-13-2026",
    "v": "3a976b8217",
    "d": "2026-11-12"
@@ -147,6 +157,11 @@
    "d": "2026-12-14"
   },
   {
+   "slug": "stcatharines-lovestc-listings-holly-jolly-bar-hours-dec-14-wine-bar-pop-up-dec-18",
+   "v": "293faafec4",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "stcatharines-niagara-living-wage-21-60-2026",
    "v": "fcab712f4b",
    "d": "2026-12-04"
@@ -155,6 +170,11 @@
    "slug": "stcatharines-property-standards-appeal-249-niagara-street-dec-9",
    "v": "c0e5bd8109",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "stcatharines-stc150-santa-in-the-city-photos-1937-1939-1984",
+   "v": "535222f7b4",
+   "d": "2026-12-11"
   }
  ],
  "removed": []

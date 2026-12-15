@@ -1,0 +1,76 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "belleville Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "belleville-winter-plowing-routes-free-sand-salt-wallbridge-ritz",
+  "headline": "Belleville runs 14 plow routes and 6 sidewalk routes this winter; free sand at two yards",
+  "dek": "Residents can pick up a free sand and salt mix at 75 Wallbridge Cres. and 29 Ritz Rd., while arterial roads and bus routes are plowed first.",
+  "summary": "Residents can pick up a free sand and salt mix at 75 Wallbridge Cres. and 29 Ritz Rd., while arterial roads and bus routes are plowed first.",
+  "tldr": [
+    "Belleville lists 14 plow and sander routes and six sidewalk plow routes for this winter.",
+    "Free sand and salt for home use is available at 75 Wallbridge Cres. and 29 Ritz Rd.",
+    "Arterial and collector roads and bus routes are cleared first, then residential streets, then cul-de-sacs."
+  ],
+  "whyItMatters": "Knowing the plow order and where to get free sand helps Belleville residents plan for the next storm.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "belleville Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Belleville snow plowing routes and free sand pickup",
+  "seoDescription": "Residents can pick up a free sand and salt mix at 75 Wallbridge Cres. and 29 Ritz Rd., while arterial roads and bus routes are plowed first.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Belleville has set out how it will clear streets and sidewalks this winter on its winter control and plowing page, checked December 15, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Equipment this season",
+      "id": "equipment-this-season"
+    },
+    {
+      "kind": "p",
+      "text": "For the upcoming winter season the City lists 14 plow and sander routes, two grader plow routes, three front-end loader routes, three loader-backhoes to help load material and clear snow, one pickup truck with a plow for small lanes and some City lots, and six sidewalk plow routes."
+    },
+    {
+      "kind": "section",
+      "heading": "Which roads come first",
+      "id": "which-roads-come-first"
+    },
+    {
+      "kind": "p",
+      "text": "Arterial roads, collector roads and bus routes are cleared first, such as North Front St., Bell Blvd. and Dundas St. Residential streets come next, and cul-de-sacs are typically cleared last."
+    },
+    {
+      "kind": "p",
+      "text": "Sidewalks are cleared at the same time as roads, starting on arterial and collector roads, with preference for sidewalks next to schools and hospitals. On-street bike lanes are also cleared at the same time as roads."
+    },
+    {
+      "kind": "section",
+      "heading": "Free sand and salt",
+      "id": "free-sand-and-salt"
+    },
+    {
+      "kind": "p",
+      "text": "The City provides a sand and salt mixture free of charge for use on private property. It is available at 75 Wallbridge Cres. and 29 Ritz Rd. from the end of November through the winter. Residents should bring their own shovel and pail. It is for home use only."
+    },
+    {
+      "kind": "p",
+      "text": "Residents are asked not to shovel or blow snow into the street, to remove basketball nets from roadways and not to pass an active plow on the right. Plow damage to sod, pavement, trees or mailboxes can be reported through the City's Report an Issue form."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Belleville",
+      "title": "Winter Control and Plowing",
+      "url": "https://www.belleville.ca/walk-ride-and-drive/winter-control-and-plowing/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

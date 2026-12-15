@@ -1,0 +1,76 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "collingwood-snow-clearing-six-road-routes-four-sidewalk-routes-snow-pushing-bylaw",
+  "headline": "How Collingwood clears snow: six road routes, four sidewalk routes and a snow-pushing ban",
+  "dek": "Priority roads and sidewalks near schools and the hospital come first, and pushing snow onto a road or sidewalk breaks a town by-law.",
+  "summary": "Priority roads and sidewalks near schools and the hospital come first, and pushing snow onto a road or sidewalk breaks a town by-law.",
+  "tldr": [
+    "Collingwood is divided into six road plow routes and four sidewalk routes.",
+    "Priority sidewalks are near schools, medical facilities, community safety zones and business areas.",
+    "By-law 08-156 bans putting snow from private property onto a sidewalk or road."
+  ],
+  "whyItMatters": "Collingwood residents can see which streets and sidewalks are cleared first and what they must not do with their own snow.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "collingwood Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Collingwood snow clearing routes and snow by-law",
+  "seoDescription": "Priority roads and sidewalks near schools and the hospital come first, and pushing snow onto a road or sidewalk breaks a town by-law.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Collingwood's Public Works department has set out how it clears roads and sidewalks this winter on its seasonal maintenance page, checked December 15, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Roads",
+      "id": "roads"
+    },
+    {
+      "kind": "p",
+      "text": "The town is divided into six routes, each with streets in priority order. Priority roads are arterial roads and secondary collector roads that carry the most traffic and lead to business areas, fire and police services and the hospital. Residential and secondary streets are plowed after that."
+    },
+    {
+      "kind": "p",
+      "text": "When roads get slippery, sanding goes first to highways and arterial roads such as Highway 26, Hurontario Street and Mountain Road, then bus routes, collector routes and Town parking lots, then major intersections and inclines in residential areas. Salt is spread only on main arterial roads, while a sand/salt mixture is applied to all other roads."
+    },
+    {
+      "kind": "section",
+      "heading": "Sidewalks",
+      "id": "sidewalks"
+    },
+    {
+      "kind": "p",
+      "text": "Sidewalks are divided into four routes, with arterial and collector roads done first. Priority sidewalks include those around schools, medical facilities, community safety zones and business areas."
+    },
+    {
+      "kind": "section",
+      "heading": "Rules for residents",
+      "id": "rules-for-residents"
+    },
+    {
+      "kind": "p",
+      "text": "Snow Removal By-law 08-156 says no one may put ice or snow from private property or a boulevard onto a sidewalk or road, or pile snow on a sidewalk or road in a way that blocks traffic, the view of traffic or snow clearing equipment. No vehicles may be parked or left standing on any street or in a municipal parking area from 1 a.m. to 7 a.m. between November 1 and March 31."
+    },
+    {
+      "kind": "p",
+      "text": "Garbage, recycling and compost carts should sit within eight feet of the road and never on or behind snowbanks. Sod or boulevard damage from plows can be reported to Customer Service at 705-445-1030 and is repaired in spring and summer. Residents who need help shovelling can post a request on SnowAngelsCanada.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Collingwood",
+      "title": "Seasonal Maintenance",
+      "url": "https://www.collingwood.ca/winter-roads",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

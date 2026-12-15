@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "windsor-banwell-gardens-care-centre-192-beds-groundbreaking",
+  "headline": "Construction starts on 192-bed Banwell Gardens Care Centre in Windsor",
+  "dek": "The redeveloped long-term care home is expected to welcome its first residents in summer 2028, the province says.",
+  "summary": "The redeveloped long-term care home is expected to welcome its first residents in summer 2028, the province says.",
+  "tldr": [
+    "Ontario marked the ground-breaking of Banwell Gardens Care Centre, a 192-bed long-term care home in Windsor.",
+    "The home is expected to welcome its first residents in summer 2028.",
+    "It will support about 350 jobs once open and about 300 construction jobs."
+  ],
+  "whyItMatters": "The project adds modern long-term care beds for Windsor seniors and families.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-20",
+  "author": "windsor Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Banwell Gardens Care Centre breaks ground in Windsor",
+  "seoDescription": "The redeveloped long-term care home is expected to welcome its first residents in summer 2028, the province says.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario marked the ground-breaking of Banwell Gardens Care Centre in Windsor on November 20, 2026. The long-term care home will bring 192 modern long-term care beds to the community, the province said."
+    },
+    {
+      "kind": "section",
+      "heading": "Inside the new home",
+      "id": "inside-the-new-home"
+    },
+    {
+      "kind": "p",
+      "text": "The home will have six Resident Home Areas across three floors, each with dining and activity spaces, lounges and bedrooms. A ground-floor area will be designed and staffed to support residents with cognitive impairments and will include a secure courtyard. Residents on the second and third floors will have access to an outdoor terrace."
+    },
+    {
+      "kind": "p",
+      "text": "The province said the home is expected to welcome its first residents to the new building in summer 2028."
+    },
+    {
+      "kind": "section",
+      "heading": "Jobs",
+      "id": "jobs"
+    },
+    {
+      "kind": "p",
+      "text": "Once completed, the home will support about 350 jobs, including full-time positions in nursing, personal support work, nutrition services, programming and administration, plus about 300 construction jobs during the build."
+    },
+    {
+      "kind": "p",
+      "text": "The project is supported through the province's 2025 Long-Term Care Home Capital Funding Policy, according to the release."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Breaks Ground on Banwell Gardens Care Centre in Windsor",
+      "url": "https://news.ontario.ca/en/release/1008313/ontario-breaks-ground-on-banwell-gardens-care-centre-in-windsor",
+      "published": "2026-11-20",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

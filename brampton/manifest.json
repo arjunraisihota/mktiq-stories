@@ -1,6 +1,11 @@
 {
- "version": "2026-12-15T04:08:13.988Z",
+ "version": "2026-12-15T05:53:59.143Z",
  "stories": [
+  {
+   "slug": "brampton-17-outdoor-rinks-new-treleaven-carabram-bovaird-free-indoor-skating-dec-19-jan-3",
+   "v": "6f11a0ffa4",
+   "d": "2026-11-23"
+  },
   {
    "slug": "brampton-2026-municipal-election-certified-results-turnout-28-77-per-cent",
    "v": "bc7c854261",
@@ -22,6 +27,11 @@
    "d": "2026-11-24"
   },
   {
+   "slug": "brampton-city-hall-holiday-closure-dec-24-jan-4-service-brampton-311",
+   "v": "ceda56f3e7",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "brampton-council-dec-9-creditview-road-medical-office-site-plan-roads-transition-interim-tax-by-law",
    "v": "e078290b60",
    "d": "2026-12-07"
@@ -30,6 +40,11 @@
    "slug": "brampton-feddev-ontario-funding-produce-counter-van-der-graaf-peel-businesses",
    "v": "e78fbe87d6",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "brampton-fireworks-bylaw-reminder-new-years-eve-sparklers-500-penalty",
+   "v": "d7af37aab7",
+   "d": "2026-12-14"
   },
   {
    "slug": "brampton-heart-lake-bus-terminal-reopens-routes-return",
@@ -45,6 +60,16 @@
    "slug": "brampton-new-years-eve-garden-square-josh-ross-fireworks-dec-31",
    "v": "b69eab4236",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "brampton-osler-epic-mychart-patients-check-in-results-proxy-access",
+   "v": "7c1071b7f9",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "brampton-osler-year-end-message-epic-peel-memorial-second-hospital",
+   "v": "6fb39ebda5",
+   "d": "2026-12-10"
   },
   {
    "slug": "brampton-peel-public-health-urges-families-to-update-child-vaccine-records-before-january-suspensions",

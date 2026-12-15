@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "stratford-city-offices-closed-dec-24-25-31-facilities-close-at-noon",
+  "headline": "Stratford city offices close Dec. 24, 25 and 31; facilities open until noon on the eves",
+  "dek": "City offices are closed on Christmas Eve, Christmas Day and New Year's Eve; recreation facilities are open until noon on Dec. 24 and Dec. 31.",
+  "summary": "City offices are closed on Christmas Eve, Christmas Day and New Year's Eve; recreation facilities are open until noon on Dec. 24 and Dec. 31.",
+  "tldr": [
+    "Stratford city offices are closed Dec. 24, Dec. 25 and Dec. 31.",
+    "City facilities are open until 12 p.m. on Christmas Eve and New Year's Eve.",
+    "Both offices and facilities are closed on Christmas Day."
+  ],
+  "whyItMatters": "Stratford residents planning to visit City offices or recreation facilities over the holidays need to know when doors close.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "StratfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Stratford city office and facility holiday closures",
+  "seoDescription": "City offices are closed on Christmas Eve, Christmas Day and New Year's Eve; recreation facilities are open until noon on Dec. 24 and Dec. 31.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Stratford has listed its office and facility closures for the 2026 statutory holidays, including the Christmas period, on its facilities closures page, checked on December 15, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The City operates all of its facilities and venues, including arenas, pools and playing fields."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday closures",
+      "id": "holiday-closures"
+    },
+    {
+      "kind": "p",
+      "text": "On Thursday, December 24, Christmas Eve, City offices are closed and facilities are open until 12 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "On Friday, December 25, Christmas Day, both City offices and facilities are closed."
+    },
+    {
+      "kind": "p",
+      "text": "On Thursday, December 31, New Year's Eve, City offices are closed and facilities are open until 12 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The City says most facilities require advance registration before use, and residents can subscribe on its website for news releases, public notices and road closure announcements."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Stratford",
+      "title": "Facilities Closures",
+      "url": "https://www.stratford.ca/play-here/facility-rentals/facilities-closures/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

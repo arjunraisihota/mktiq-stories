@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "ajax-winter-break-pat-bayly-square-skating-youth-spaces-hours-camp-days",
+  "headline": "Ajax winter break: free skating at Pat Bayly Square, Youth Spaces holiday hours",
+  "dek": "Ajax lists free outdoor skating at Pat Bayly Square, $54 winter camp days and reduced Youth Spaces hours over the holidays.",
+  "summary": "Ajax lists free outdoor skating at Pat Bayly Square, $54 winter camp days and reduced Youth Spaces hours over the holidays.",
+  "tldr": [
+    "Pat Bayly Square's refrigerated rink is free, 9 a.m. to 9 p.m. daily, weather permitting.",
+    "Winter Camp Days for ages 4 to 12 run at McLean Community Centre for $54 a day.",
+    "Youth Spaces open 1 to 4 p.m. on most winter break days and close Dec. 24, 25, 26 and 31 and Jan. 1."
+  ],
+  "whyItMatters": "Parents planning the school break can see what is free, what costs money and when youth drop-ins are closed.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Winter Break Skating, Camps and Youth Spaces Hours",
+  "seoDescription": "Ajax lists free outdoor skating at Pat Bayly Square, $54 winter camp days and reduced Youth Spaces hours over the holidays.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Ajax has posted its Winter Break Fun page with skating, swimming, camps and drop-in hours for the school holidays."
+    },
+    {
+      "kind": "p",
+      "text": "Free outdoor skating is open at Pat Bayly Square, 55 Bayly St. W., on a refrigerated ice surface from 9 a.m. to 9 p.m. every day, weather permitting. No registration is needed, and the Town suggests calling 365-885-3848 to check rink status."
+    },
+    {
+      "kind": "p",
+      "text": "Drop-in swimming runs from Dec. 19 to 31, 2026, and drop-in indoor skating runs over the same dates at the Ajax Community Centre, 75 Centennial Rd."
+    },
+    {
+      "kind": "section",
+      "heading": "Camps and workshops",
+      "id": "camps-and-workshops"
+    },
+    {
+      "kind": "p",
+      "text": "Winter Camp Days for children aged 4 to 12 run at McLean Community Centre from 8 a.m. to 5 p.m. on Dec. 21, 22, 23, 29 and 30, at $54 a day."
+    },
+    {
+      "kind": "section",
+      "heading": "Youth Spaces hours",
+      "id": "youth-spaces-hours"
+    },
+    {
+      "kind": "p",
+      "text": "The free Youth Spaces for ages 11 to 18 at the Ajax Community Centre, McLean Community Centre and Audley Recreation Centre keep regular hours until Dec. 20. They open from 1 to 4 p.m. on Dec. 21, 22, 23, 27, 28, 29 and 30 and Jan. 2, and are closed Dec. 24, 25, 26 and 31 and Jan. 1."
+    },
+    {
+      "kind": "p",
+      "text": "From Jan. 4, 2027, Youth Spaces are open 4 to 8 p.m. on weekdays and 1 to 4 p.m. on weekends."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Winter Break Fun",
+      "url": "https://ajax.ca/explore/parks-recreation/sports-recreation/winter-break-fun/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}

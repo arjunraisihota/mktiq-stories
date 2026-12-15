@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-1924-adelaide-street-north-449-units-commercial",
+  "headline": "Up to 449 new units and 7 commercial buildings proposed at 1924 Adelaide St. N.",
+  "dek": "An official plan and zoning application would allow four six-storey apartments, 11 townhouse blocks and seven commercial buildings.",
+  "summary": "An official plan and zoning application would allow four six-storey apartments, 11 townhouse blocks and seven commercial buildings.",
+  "tldr": [
+    "An application for 1924 Adelaide Street North proposes seven commercial buildings and four 6-storey apartment buildings.",
+    "It also includes eleven 2-storey townhouse blocks, with up to 449 new units in total.",
+    "London's planning committee will consider it at a future public meeting."
+  ],
+  "whyItMatters": "The project would bring new homes and shops to a London site now zoned as urban reserve.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-02",
+  "author": "london Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "1924 Adelaide St. N. Plan: 449 Homes, Retail",
+  "seoDescription": "An official plan and zoning application would allow four six-storey apartments, 11 townhouse blocks and seven commercial buildings.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London has received an official plan and zoning application for 1924 Adelaide Street North to permit seven commercial buildings, four six-storey apartment buildings and eleven two-storey townhouse blocks, with up to 449 new units, according to a public notice dated Dec. 2, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "What would change",
+      "id": "what-would-change"
+    },
+    {
+      "kind": "p",
+      "text": "The application would add a Specific Policy to the Neighbourhoods Place Type of The London Plan for the part of the site identified as Phase 3, allowing a maximum height of six storeys."
+    },
+    {
+      "kind": "p",
+      "text": "The zoning would change from an Urban Reserve Zone and an Environmental Review Zone to a mix of shopping area, residential and open space zones with special provisions. The City says it may also consider alternative zoning or holding provisions."
+    },
+    {
+      "kind": "p",
+      "text": "The file number is OZ-26139."
+    },
+    {
+      "kind": "section",
+      "heading": "Next steps",
+      "id": "next-steps"
+    },
+    {
+      "kind": "p",
+      "text": "The Planning and Environment Committee will consider the application at a future public meeting. The date and time will be posted on the City's Public Notices webpage."
+    },
+    {
+      "kind": "p",
+      "text": "Comments can be made by phone, by mail, or by emailing the planner assigned to the file. Mail should be sent to The City of London, Planning and Development, P.O. Box 5035, 300 Dufferin Ave., London, ON, N6A 4L9."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Public Notices - December 3, 2026",
+      "url": "https://london.ca/newsroom/public-notice/public-notices-december-3-2026",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

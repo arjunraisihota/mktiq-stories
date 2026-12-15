@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T03:38:28.317Z",
+ "version": "2026-12-15T05:53:58.873Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -42,6 +42,11 @@
    "d": "2026-11-27"
   },
   {
+   "slug": "oakville-3056-neyagawa-boulevard-2278-homes-seven-buildings-third-submission",
+   "v": "d133dfa5bf",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "oakville-40-64-86-burnhamthorpe-road-east-draft-plan-of-condominium-december-7",
    "v": "3019e2dec7",
    "d": "2026-11-24"
@@ -80,6 +85,11 @@
    "slug": "oakville-burnhamthorpe-road-east-four-lanes-2027-2028-sixth-line-widening-under-way",
    "v": "60c97cf742",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "oakville-chamber-of-commerce-letter-new-council-taxes-congestion-infrastructure",
+   "v": "a07b7d94cc",
+   "d": "2026-12-03"
   },
   {
    "slug": "oakville-costco-wyecroft-road-site-plan-application-1000-parking-spaces",
@@ -212,6 +222,11 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "oakville-maple-reinders-2590-sheridan-garden-drive-warehouse-expansion-site-plan",
+   "v": "6dd168104d",
+   "d": "2026-12-01"
+  },
+  {
    "slug": "oakville-marine-drive-traffic-calming-resurfacing-bronte-road-third-line-spring-2027",
    "v": "0bd2cf8f07",
    "d": "2026-06-03"
@@ -237,6 +252,11 @@
    "d": "2026-10-10"
   },
   {
+   "slug": "oakville-public-library-holiday-hours-dec-24-jan-1-interlibrary-loan-pause",
+   "v": "388a34286e",
+   "d": "2026-12-01"
+  },
+  {
    "slug": "oakville-qep-pool-closed-december-21-to-24-2026",
    "v": "ff54e3245c",
    "d": "2026-12-11"
@@ -257,6 +277,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "oakville-sheridan-60-years-illustration-exhibition-trafalgar-campus-gallery",
+   "v": "245f905e26",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "oakville-site-plan-filings-avid-hotel-north-service-road-cameron-brewery-blakelock-high-school-entrance",
    "v": "83e0c62d8f",
    "d": "2026-11-30"
@@ -272,9 +297,19 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "oakville-theatre-sheridan-festive-sing-along-dec-19-20-trafalgar-campus",
+   "v": "c21aaeb437",
+   "d": "2026-11-25"
+  },
+  {
    "slug": "oakville-trafalgar-community-centre-parking-garage-elevator-out-of-service-to-december-7-2026",
    "v": "d8fb52ae33",
    "d": "2026-11-26"
+  },
+  {
+   "slug": "oakville-trafalgar-road-30-million-water-wastewater-project-microtunnel-december-2027",
+   "v": "ece9384c55",
+   "d": "2026-11-27"
   },
   {
    "slug": "oakville-transit-november-1-2026-schedule-updates",
@@ -295,6 +330,16 @@
    "slug": "oakville-transit-stop-2109-trafalgar-dundas-moves-15-metres-south-dec-15",
    "v": "56602109d0",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "oakville-transit-stops-2110-2111-trafalgar-burnhamthorpe-closed-dec-15-16-18",
+   "v": "2a87e76ee0",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "oakville-transit-trip-times-change-seven-routes-jan-3",
+   "v": "a99f91fbc2",
+   "d": "2026-12-14"
   },
   {
    "slug": "oakville-ward-1-southeast-campus-of-parks-study-2026",

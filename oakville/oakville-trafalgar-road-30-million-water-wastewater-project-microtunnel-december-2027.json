@@ -1,0 +1,76 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oakville Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oakville-trafalgar-road-30-million-water-wastewater-project-microtunnel-december-2027",
+  "headline": "Halton's $30M Trafalgar Road pipe project in south Oakville to run until December 2027",
+  "dek": "Halton Region is building about 1.2 km of new wastewater main near Cornwall Road, mostly by microtunnelling from Argus Road to Lawson Street.",
+  "summary": "Halton Region is building about 1.2 km of new wastewater main near Cornwall Road, mostly by microtunnelling from Argus Road to Lawson Street.",
+  "tldr": [
+    "Halton Region is investing $30 million in water and wastewater upgrades on Trafalgar Road in south Oakville.",
+    "Most of the roughly 1.2 km of new wastewater main will be installed by microtunnelling from Argus Road to Lawson Street.",
+    "Construction started in June 2026 and is expected to finish in December 2027."
+  ],
+  "whyItMatters": "Drivers, transit riders and neighbours along Trafalgar Road near Cornwall Road can expect lane restrictions, road closures and night work through 2027.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-27",
+  "author": "oakville Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Trafalgar Road $30M water project in Oakville to end 2027",
+  "seoDescription": "Halton Region is building about 1.2 km of new wastewater main near Cornwall Road, mostly by microtunnelling from Argus Road to Lawson Street.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Halton Region said in a Nov. 27, 2026 update that construction along Trafalgar Road near Cornwall Road in south Oakville is the first phase of its Trafalgar Road Water and Wastewater Improvements project."
+    },
+    {
+      "kind": "p",
+      "text": "The Region is investing $30 million in the work, which includes about 1.2 km of new wastewater main, new water valve chambers and maintenance holes, and the removal and retirement of aging pipes."
+    },
+    {
+      "kind": "section",
+      "heading": "Microtunnelling",
+      "id": "microtunnelling"
+    },
+    {
+      "kind": "p",
+      "text": "Most of the new wastewater pipe from Argus Road to Lawson Street will be installed by microtunnelling, a trenchless method that avoids digging a continuous trench along the road."
+    },
+    {
+      "kind": "section",
+      "heading": "Where things stand",
+      "id": "where-things-stand"
+    },
+    {
+      "kind": "p",
+      "text": "The Region said the first phase of watermain construction is complete, including portions of Trafalgar Road between Inglehart Street North and Cornwall Road. The microtunnel compound is built, and shaft construction is under way ahead of the new wastewater main."
+    },
+    {
+      "kind": "p",
+      "text": "Construction started in June 2026 and is expected to be completed in December 2027. The Region said some timelines may be refined as investigative work continues."
+    },
+    {
+      "kind": "section",
+      "heading": "What to expect",
+      "id": "what-to-expect"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can expect lane restrictions, temporary sidewalk and road closures, impacts to driveway access, night or weekend work, tree work, noise and vibration, and water and wastewater service disruptions. The Region said advance notice of closures and detours will be provided. Portable message signs showing travel times have been placed on Trafalgar Road, Cornwall Road, Cross Avenue, Dorval Drive and Ford Drive."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "What's Happening on Trafalgar Road in South Oakville?",
+      "url": "https://www.halton.ca/news/halton-highlights/2026/what-s-happening-on-trafalgar-road-in-south-oakville",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

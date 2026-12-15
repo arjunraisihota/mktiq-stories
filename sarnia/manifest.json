@@ -1,6 +1,11 @@
 {
- "version": "2026-12-15T05:18:48.292Z",
+ "version": "2026-12-15T05:53:59.025Z",
  "stories": [
+  {
+   "slug": "forest-blue-coast-district-school-250000-donation-athletic-field",
+   "v": "4987c39448",
+   "d": "2026-12-14"
+  },
   {
    "slug": "sarnia-2026-accessibility-awards-imperial-theatre-rustr",
    "v": "a58139f6ad",
@@ -9,6 +14,11 @@
   {
    "slug": "sarnia-adopt-a-driveway-volunteers-wanted-snow-clearing-seniors-residents-with-disabilities",
    "v": "4457558b21",
+   "d": "2026-11-27"
+  },
+  {
+   "slug": "sarnia-bioindustrial-innovation-canada-915000-forest-bioeconomy",
+   "v": "b589fd344c",
    "d": "2026-11-27"
   },
   {
@@ -27,6 +37,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "sarnia-brights-grove-shoreline-protection-contract-2-3-million",
+   "v": "207a9de7cf",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "sarnia-ceeh-petrolia-emergency-department-redevelopment-construction",
    "v": "1cac2cbea2",
    "d": "2026-10-21"
@@ -42,6 +57,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "sarnia-council-refers-43-6-million-2027-police-budget-back-to-board",
+   "v": "61c19bccf7",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "sarnia-cpxp-green-hydrogen-project-2-3-million-funding",
    "v": "73c3b0df32",
    "d": "2026-12-04"
@@ -54,6 +74,21 @@
   {
    "slug": "sarnia-grand-bend-bridge-project-extends-into-2027-retaining-wall",
    "v": "e623161c3e",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "sarnia-jnaag-six-works-donated-permanent-collection",
+   "v": "edb7bec878",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "sarnia-lambton-advanced-technologies-global-growth-grant-manufacturers",
+   "v": "014fac4c07",
+   "d": "2026-12-02"
+  },
+  {
+   "slug": "sarnia-lambton-clash-of-the-classrooms-reading-challenge-jan-11",
+   "v": "14219fb32c",
    "d": "2026-12-11"
   },
   {
@@ -92,6 +127,11 @@
    "d": "2026-12-01"
   },
   {
+   "slug": "sarnia-lambton-ems-medical-priority-dispatch-system-911-calls",
+   "v": "73db84fa7f",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "sarnia-lambton-new-family-medicine-residency-site-2027",
    "v": "b094f83fc2",
    "d": "2026-09-22"
@@ -102,6 +142,16 @@
    "d": "2026-09-03"
   },
   {
+   "slug": "sarnia-lambton-works-centre-january-drop-ins-holiday-hours",
+   "v": "5ac1937132",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "sarnia-library-family-literacy-day-festival-jan-30-jnaag",
+   "v": "07e0888884",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "sarnia-mooretown-library-closed-sports-complex-renovation",
    "v": "9296070bac",
    "d": "2026-09-01"
@@ -110,6 +160,11 @@
    "slug": "sarnia-noelles-gift-259200-cheque-school-boards",
    "v": "943686736c",
    "d": "2026-11-13"
+  },
+  {
+   "slug": "sarnia-research-business-park-23-acres-servicing-provincial-funding",
+   "v": "78290f5080",
+   "d": "2026-12-14"
   },
   {
    "slug": "sarnia-research-park-land-to-get-357-million-servicing-project",

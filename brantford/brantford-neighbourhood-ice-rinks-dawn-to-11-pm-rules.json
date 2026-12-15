@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brantford Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "brantford-neighbourhood-ice-rinks-dawn-to-11-pm-rules",
+  "headline": "Brantford neighbourhood ice rinks open dawn to 11 p.m. when weather allows",
+  "dek": "The natural rinks are volunteer-run and unsupervised, four close during school hours, and the City warns skaters to stay off stormwater ponds.",
+  "summary": "The natural rinks are volunteer-run and unsupervised, four close during school hours, and the City warns skaters to stay off stormwater ponds.",
+  "tldr": [
+    "Brantford's neighbourhood ice rinks are open daily from dawn until 11 p.m., weather permitting.",
+    "Rink status is updated Monday to Friday through the season, and rinks may close without notice on warm or rainy days.",
+    "Brier Park, Cedarland, Greenbrier and James Hillier rinks are closed during school hours."
+  ],
+  "whyItMatters": "Brantford skaters can check hours and rules before heading to a neighbourhood rink this winter.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "brantford Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford neighbourhood ice rink hours and rules",
+  "seoDescription": "The natural rinks are volunteer-run and unsupervised, four close during school hours, and the City warns skaters to stay off stormwater ponds.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Brantford's neighbourhood ice rinks are open daily from dawn until 11 p.m., weather permitting, according to the City of Brantford's neighbourhood ice rinks page, checked December 15, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The rinks are natural ice and are run with the help of volunteers known as Flood Heroes. City staff monitor and inspect each location through the winter. On rainy or warmer days a rink may close without notice, and the open or closed status is updated daily, Monday to Friday."
+    },
+    {
+      "kind": "p",
+      "text": "The neighbourhood rinks are in addition to the ice rink at Harmony Square downtown. Brier Park, Cedarland, Greenbrier and James Hillier are closed during school hours."
+    },
+    {
+      "kind": "section",
+      "heading": "Rules of conduct",
+      "id": "rules-of-conduct"
+    },
+    {
+      "kind": "p",
+      "text": "The rinks are unsupervised and used at the skater's own risk. Helmets are strongly recommended. Vehicles are prohibited in the park, and smoking, vaping and alcohol are not permitted. Hockey is allowed only on designated rinks, nets are not provided, and sticks, pucks and balls are banned on pleasure skating rinks."
+    },
+    {
+      "kind": "section",
+      "heading": "Stay off stormwater ponds",
+      "id": "stay-off-stormwater-ponds"
+    },
+    {
+      "kind": "p",
+      "text": "The City reminds residents to stay off frozen stormwater ponds, where water levels and flows change rapidly. Concerns can be reported to 519-759-4150, and emergencies to 911."
+    },
+    {
+      "kind": "p",
+      "text": "Volunteers who want to help with flooding, set-up and snow removal can email volunteer@brantford.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "Neighbourhood Ice Rinks",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

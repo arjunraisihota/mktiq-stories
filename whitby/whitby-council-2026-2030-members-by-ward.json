@@ -1,0 +1,72 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "whitby Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "whitby-council-2026-2030-members-by-ward",
+  "headline": "Who is on Whitby Council for 2026-2030, ward by ward",
+  "dek": "Whitby's nine-member council, elected Oct. 26, has Mayor Elizabeth Roy plus four regional and four town councillors, the mayor's newsletter says.",
+  "summary": "Whitby's nine-member council, elected Oct. 26, has Mayor Elizabeth Roy plus four regional and four town councillors, the mayor's newsletter says.",
+  "tldr": [
+    "Mayor Elizabeth Roy's November 2026 newsletter, dated Nov. 1, listed the 2026-2030 Whitby Council.",
+    "Council has nine members: the mayor, four regional councillors and four town councillors.",
+    "The inaugural meeting for the new term was set for Nov. 16."
+  ],
+  "whyItMatters": "Residents can see which regional and town councillors represent their ward this term.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-01",
+  "author": "whitby Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby Council 2026-2030: Members by Ward",
+  "seoDescription": "Whitby's nine-member council, elected Oct. 26, has Mayor Elizabeth Roy plus four regional and four town councillors, the mayor's newsletter says.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Whitby Mayor Elizabeth Roy's monthly newsletter, published on Nov. 1, 2026, listed the members of the 2026-2030 Whitby Council following the Oct. 26 municipal election."
+    },
+    {
+      "kind": "p",
+      "text": "Whitby Council has nine members: the mayor, four regional councillors and four local councillors."
+    },
+    {
+      "kind": "section",
+      "heading": "North and West wards",
+      "id": "north-and-west-wards"
+    },
+    {
+      "kind": "p",
+      "text": "North Ward is represented by Regional Councillor Rhonda Mulcahy and Town Councillor Jay White. West Ward is represented by Regional Councillor Deidre Newman and Town Councillor Matt Cardwell."
+    },
+    {
+      "kind": "section",
+      "heading": "Centre and East wards",
+      "id": "centre-and-east-wards"
+    },
+    {
+      "kind": "p",
+      "text": "Centre Ward is represented by Regional Councillor Niki Lundquist and Town Councillor Bob Baker. East Ward is represented by Regional Councillor Steve Yamada and Town Councillor Victoria Bozinovski."
+    },
+    {
+      "kind": "section",
+      "heading": "Meetings",
+      "id": "meetings"
+    },
+    {
+      "kind": "p",
+      "text": "The newsletter said the inaugural meeting of the new term would take place Nov. 16. Meeting agendas and minutes are posted at whitby.ca/town-hall/council-and-committee-meetings."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Mayor's Monthly Newsletter - November 2026",
+      "url": "https://www.whitby.ca/news/posts/mayors-monthly-newsletter-november-2026/",
+      "published": "2026-11-01",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-dangerous-dog-bylaw-changes-public-meeting-feb-27",
+  "headline": "London proposes dangerous dog rules, public registry; public meeting Feb. 27",
+  "dek": "Proposed changes to London's Dog Licensing and Control By-law would add lifetime orders, warning signs and a public registry of general locations.",
+  "summary": "Proposed changes to London's Dog Licensing and Control By-law would add lifetime orders, warning signs and a public registry of general locations.",
+  "tldr": [
+    "London's Dog Licensing and Control By-law is under review, with changes based on behaviour, not breed.",
+    "Proposals include a graduated response, lifetime orders, property warning signs and a public registry of general locations.",
+    "Residents can speak at a Public Participation Meeting on Feb. 27, 2027 at 1 p.m."
+  ],
+  "whyItMatters": "Dog owners and neighbours in London would see new rules and public notice when a dog is declared dangerous.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "london Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London dangerous dog by-law changes: what is proposed",
+  "seoDescription": "Proposed changes to London's Dog Licensing and Control By-law would add lifetime orders, warning signs and a public registry of general locations.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London is reviewing its Dog Licensing and Control By-law and has posted proposed changes to how it responds when a dog bites, attacks or threatens a person or another domestic animal. The Get Involved London project page was last updated on December 11, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "Today, the City can only respond to a confirmed bite with a muzzle order or a notice of caution. There is no requirement to notify the public after a confirmed bite, and few options to step up enforcement based on how serious an incident is."
+    },
+    {
+      "kind": "section",
+      "heading": "What would change",
+      "id": "what-would-change"
+    },
+    {
+      "kind": "p",
+      "text": "The amendments would define a \"dangerous act\" and a \"dangerous dog\" and bring in a graduated response based on how severe an incident is and whether it has happened before. A dog acting in self-defence would not be considered dangerous. A first act that is not severe would generally lead to a written warning kept on record."
+    },
+    {
+      "kind": "p",
+      "text": "A Dangerous Dog Order to Comply would make requirements mandatory for the rest of a dog's life, including a City-supplied warning sign at the property entrance, muzzling and leashing in public, a dangerous dog tag, microchipping and behavioural training."
+    },
+    {
+      "kind": "p",
+      "text": "The City would also create a public registry showing the general locations of dangerous dogs, add a monetary penalty for failing to comply and set out the owner's right to appeal. The City says the changes focus on a dog's behaviour, not its breed."
+    },
+    {
+      "kind": "section",
+      "heading": "Have your say",
+      "id": "have-your-say"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can ask questions and share their views at a Public Participation Meeting during the Community and Protective Services Committee meeting on February 27, 2027 at 1 p.m."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London (Get Involved London)",
+      "title": "Dog Licensing and Control By-law",
+      "url": "https://getinvolved.london.ca/dog-licensing-and-control-law",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

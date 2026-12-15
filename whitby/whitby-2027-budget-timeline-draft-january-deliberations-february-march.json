@@ -1,0 +1,65 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "whitby Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "whitby-2027-budget-timeline-draft-january-deliberations-february-march",
+  "headline": "Whitby 2027 budget: draft due in January, final approval expected February or March",
+  "dek": "Mayor Elizabeth Roy says staff are reviewing resident priorities, with a draft budget in January and more engagement before approval.",
+  "summary": "Mayor Elizabeth Roy says staff are reviewing resident priorities, with a draft budget in January and more engagement before approval.",
+  "tldr": [
+    "Residents picked their top two priorities from Nov. 5 to 20.",
+    "A draft 2027 Budget will be released in January, followed by a virtual budget forum.",
+    "Deliberations and final approval are expected in February or March."
+  ],
+  "whyItMatters": "Whitby taxpayers will have more chances to comment before the 2027 budget is set.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "whitby Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby 2027 budget timeline and public input",
+  "seoDescription": "Mayor Elizabeth Roy says staff are reviewing resident priorities, with a draft budget in January and more engagement before approval.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Whitby Mayor Elizabeth Roy said in her December 2026 newsletter, dated Dec. 1, that work is underway on the Town of Whitby's 2027 Budget."
+    },
+    {
+      "kind": "p",
+      "text": "During the first phase of public engagement, from Nov. 5 to 20, residents could choose their top two priorities from a list of community improvement categories."
+    },
+    {
+      "kind": "section",
+      "heading": "What comes next",
+      "id": "what-comes-next"
+    },
+    {
+      "kind": "p",
+      "text": "Town staff will review and analyze the results, and a draft 2027 Budget will be released in January. That will be followed by more public engagement, including a virtual budget forum."
+    },
+    {
+      "kind": "p",
+      "text": "Budget deliberations and final approval are expected in February or March. The mayor held two Talk Budget with Mayor Roy events in early December, at the Whitby Public Library Central Branch, 405 Dundas St. W., and the Brooklin Branch, 8 Vipond Rd."
+    },
+    {
+      "kind": "p",
+      "text": "More information is at whitby.ca/budget."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Mayor's Monthly Newsletter - December 2026",
+      "url": "https://www.whitby.ca/news/posts/mayors-monthly-newsletter-december-2026/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/budget/"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "midland Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "midland-point-road-525-sewage-works-approval",
+  "headline": "Province approves new sewage works for 525 Midland Point Road",
+  "dek": "An Environmental Compliance Approval issued Dec. 14 covers replacement sewage works rated at 89,000 litres a day at 525 Midland Point Road.",
+  "summary": "An Environmental Compliance Approval issued Dec. 14 covers replacement sewage works rated at 89,000 litres a day at 525 Midland Point Road.",
+  "tldr": [
+    "Ontario granted a new Environmental Compliance Approval for sewage works at 525 Midland Point Road in Midland.",
+    "The approval replaces existing sewage works with an overall rated capacity of 89,000 litres per day serving units 5, 19, 29 and 34.",
+    "It also permits individual sewage works for the remaining 59 units at the site."
+  ],
+  "whyItMatters": "The approval sets the sewage servicing for units at 525 Midland Point Road in Midland.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "midland Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "525 Midland Point Road sewage works approved",
+  "seoDescription": "An Environmental Compliance Approval issued Dec. 14 covers replacement sewage works rated at 89,000 litres a day at 525 Midland Point Road.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Ontario Ministry of the Environment, Conservation and Parks posted a decision on Dec. 14, 2026, granting a new Environmental Compliance Approval for sewage works at 525 Midland Point Road in Midland, according to the Environmental Registry of Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "What was approved",
+      "id": "what-was-approved"
+    },
+    {
+      "kind": "p",
+      "text": "The approval covers the replacement of the existing sewage works for the collection, transmission, treatment and disposal of domestic sewage, with an overall rated capacity of 89,000 litres per day, serving units 5, 19, 29 and 34. It also permits the individual sewage works servicing the remaining 59 units at the address."
+    },
+    {
+      "kind": "p",
+      "text": "The approved systems include septic tanks, pump chambers and partially raised filter beds, with the controls and piping needed for operation."
+    },
+    {
+      "kind": "section",
+      "heading": "Who applied",
+      "id": "who-applied"
+    },
+    {
+      "kind": "p",
+      "text": "The proponent is Yukon PropCo GP Corporation, as general partner for and on behalf of Yukon PropCo, LP."
+    },
+    {
+      "kind": "section",
+      "heading": "Consultation",
+      "id": "consultation"
+    },
+    {
+      "kind": "p",
+      "text": "The proposal was open for comment from Oct. 13 to Nov. 27, 2026. The ministry said no comments were received during the 45-day period. The file is ERO number 026-1041."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Environmental Registry of Ontario (Ministry of the Environment, Conservation and Parks)",
+      "title": "Yukon PropCo GP Corporation - Environmental Compliance Approval (sewage), 525 Midland Point Road",
+      "url": "https://ero.ontario.ca/notice/026-1041",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

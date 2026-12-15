@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T18:27:48.087Z",
+ "version": "2026-12-15T05:53:58.960Z",
  "stories": [
   {
    "slug": "barrie-126-130-ardagh-road-128-unit-five-storey-apartment-rezoning-ward-6",
@@ -7,9 +7,24 @@
    "d": "2026-10-01"
   },
   {
+   "slug": "barrie-2027-waste-collection-calendar-mailed-pickup-locations",
+   "v": "084a812a37",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "barrie-35-blake-street-four-storey-20-unit-apartment-addition",
+   "v": "d0d2549efa",
+   "d": "2026-11-06"
+  },
+  {
    "slug": "barrie-49-miller-drive-655-homes-subdivision-official-plan-zoning-applications-ward-5",
    "v": "ba65c25c1d",
    "d": "2026-09-22"
+  },
+  {
+   "slug": "barrie-551-565-yonge-street-14-storey-475-units-neighbourhood-meeting-jan-7",
+   "v": "70ef35d316",
+   "d": "2026-11-26"
   },
   {
    "slug": "barrie-580-582-bayfield-street-800-homes-towers-rezoning-application-ward-3",
@@ -57,6 +72,16 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "barrie-landfill-ferndale-drive-holiday-closures-christmas-new-years",
+   "v": "5bba70caaa",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "barrie-maclaren-art-centre-holiday-open-house-dec-17-crafts-tours",
+   "v": "ac83dc55b1",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "barrie-new-years-eve-city-hall-glorious-sons-fireworks",
    "v": "9154a076f4",
    "d": "2026-12-04"
@@ -87,6 +112,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "barrie-simcoe-county-museum-winter-break-dec-19-jan-3-noon-years-celebration",
+   "v": "0df76a4503",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "barrie-veterans-unity-flag-city-hall",
    "v": "856da9e50a",
    "d": "2026-12-10"
@@ -97,6 +127,11 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "barrie-winter-cart-setout-rules-christmas-trees-collected-weekly-january",
+   "v": "20ca280e0d",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "barrie-winter-operations-overnight-parking-fines",
    "v": "a957f0d032",
    "d": "2026-12-10"
@@ -105,6 +140,11 @@
    "slug": "barrie-winter-recreation-culture-registration-opens-dec-8",
    "v": "b01c196104",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "essa-township-2027-budget-special-meetings-dec-22-jan-20-feb-3",
+   "v": "c8d81cd335",
+   "d": "2026-12-08"
   },
   {
    "slug": "things-to-do-barrie-this-weekend-dec-11-13-2026",

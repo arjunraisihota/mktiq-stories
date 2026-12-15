@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "milton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "milton-transit-new-route-32-tremaine-south-jan-3",
+  "headline": "Milton Transit adds Route 32 Tremaine South starting Jan. 3",
+  "dek": "The new weekday peak-period route links Milton GO Station with the Derry Road and Kovachik Boulevard area.",
+  "summary": "The new weekday peak-period route links Milton GO Station with the Derry Road and Kovachik Boulevard area.",
+  "tldr": [
+    "New Route 32 Tremaine South starts Sunday, Jan. 3, 2027, with weekday peak-period service.",
+    "It runs between Milton GO Station and the Derry Road and Kovachik Boulevard area via Thompson, Derry and Tremaine roads.",
+    "Route 3 gains an 8:01 a.m. trip, and School Extra Route 51 gets a second afternoon trip."
+  ],
+  "whyItMatters": "The new route brings transit to the Mattamy National Cycling Centre, Ridgeview Court and nearby employment areas.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "milton Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton Transit adds Route 32 Tremaine South on Jan. 3",
+  "seoDescription": "The new weekday peak-period route links Milton GO Station with the Derry Road and Kovachik Boulevard area.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Milton Transit will introduce a new route and several schedule changes starting Sunday, January 3, 2027, the Town of Milton said on December 14."
+    },
+    {
+      "kind": "section",
+      "heading": "New Route 32",
+      "id": "new-route-32"
+    },
+    {
+      "kind": "p",
+      "text": "Route 32 Tremaine South will provide weekday, peak-period service between Milton GO Station and the Derry Road and Kovachik Boulevard area. It will travel via Thompson Road, Derry Road and Tremaine Road, serving Ridgeview Court (Schlegel Villages), the Mattamy National Cycling Centre and nearby employment areas."
+    },
+    {
+      "kind": "section",
+      "heading": "Schedule changes",
+      "id": "schedule-changes"
+    },
+    {
+      "kind": "p",
+      "text": "Route 3 gets a new morning trip leaving Louis St. Laurent Boulevard and Fourth Line at 8:01 a.m. and arriving at Milton GO Station at 8:18 a.m., along with other morning adjustments to improve on-time performance."
+    },
+    {
+      "kind": "p",
+      "text": "School Extra Route 51 adds a second afternoon trip, with buses leaving St. Francis Xavier Catholic Secondary School at 2:31 p.m. and 2:32 p.m. School Extra Route 54 has minor morning schedule changes."
+    },
+    {
+      "kind": "p",
+      "text": "Full details are at milton.ca/transit, and Milton Transit can be reached at 905-864-4141."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Winter transit service changes start Jan. 3",
+      "url": "https://www.milton.ca/news/posts/winter-transit-service-changes-start-jan-3/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

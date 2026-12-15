@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "markham-stouffville-yrt-routes-9-and-417-detour-main-street-from-jan-3",
+  "headline": "Stouffville: YRT Routes 9 and 417 to detour via Edward Street from Jan. 3",
+  "dek": "Main Street construction in Whitchurch-Stouffville leads YRT to reroute Route 9 and the Bill Hogarth school special starting Jan. 3, 2027.",
+  "summary": "Main Street construction in Whitchurch-Stouffville leads YRT to reroute Route 9 and the Bill Hogarth school special starting Jan. 3, 2027.",
+  "tldr": [
+    "Route 9 Ninth Line will use a temporary routing via Edward Street and Millard Street from Jan. 3, 2027.",
+    "Route 417 Bill Hogarth School Special will use a temporary routing via Edward Street.",
+    "The detours last until construction on Main Street is complete, and Route 9 may see delays."
+  ],
+  "whyItMatters": "Riders in Stouffville, on the Markham edition’s northern edge, should expect new stops and timing on two routes after the holidays.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "YRT Routes 9 and 417 Detour in Stouffville Jan. 3",
+  "seoDescription": "Main Street construction in Whitchurch-Stouffville leads YRT to reroute Route 9 and the Bill Hogarth school special starting Jan. 3, 2027.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "York Region Transit has announced that two routes will detour around the Town of Whitchurch-Stouffville’s Downtown Revitalization project beginning Sunday, Jan. 3, 2027. The change is listed on YRT’s Service Changes and Updates page."
+    },
+    {
+      "kind": "section",
+      "heading": "Route 9 – Ninth Line",
+      "id": "route-9-ninth-line"
+    },
+    {
+      "kind": "p",
+      "text": "Route 9 will operate on a temporary routing via Edward Street and Millard Street until construction on Main Street is complete. Schedules will be adjusted to maintain connections with GO Transit at Stouffville GO Station, and there are no changes to service frequency."
+    },
+    {
+      "kind": "p",
+      "text": "YRT warns that ongoing Main Street construction and the temporary routing may cause delays. It says schedules will be adjusted in a future service change to better reflect current travel times."
+    },
+    {
+      "kind": "section",
+      "heading": "Route 417 – Bill Hogarth School Special",
+      "id": "route-417-bill-hogarth-school-special"
+    },
+    {
+      "kind": "p",
+      "text": "Route 417 will also operate on a temporary routing via Edward Street until Main Street construction is complete."
+    },
+    {
+      "kind": "section",
+      "heading": "Downtown project",
+      "id": "downtown-project"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Stouffville’s website says Main Street construction is underway and points residents to its downtown revitalization page for closures, parking, access updates and maps."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "York Region Transit",
+      "title": "Service Changes and Updates",
+      "url": "https://www.yrt.ca/news/service-changes-and-updates/",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

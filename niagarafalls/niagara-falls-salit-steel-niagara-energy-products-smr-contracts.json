@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "niagarafalls Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "niagara-falls-salit-steel-niagara-energy-products-smr-contracts",
+  "headline": "Two Niagara Falls companies win work on Ontario's first small modular reactor",
+  "dek": "Salit Steel will supply rebar cages in contracts totaling $10 million, and Niagara Energy Products will deliver an auxiliary platform, the province says.",
+  "summary": "Salit Steel will supply rebar cages in contracts totaling $10 million, and Niagara Energy Products will deliver an auxiliary platform, the province says.",
+  "tldr": [
+    "Salit Steel, headquartered in Niagara Falls, has been awarded contracts totalling $10 million.",
+    "Salit will provide fabricated rebar cages for the turbine, control and service buildings.",
+    "Niagara Energy Products Inc., based in Niagara Falls, will deliver an auxiliary platform for the project."
+  ],
+  "whyItMatters": "Contracts for the Darlington nuclear build are flowing to manufacturers based in Niagara Falls.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "niagarafalls Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls firms win Darlington reactor contracts",
+  "seoDescription": "Salit Steel will supply rebar cages in contracts totaling $10 million, and Niagara Energy Products will deliver an auxiliary platform, the province says.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 11, 2026, that two Niagara Falls companies are among nine southwestern Ontario firms awarded contracts to supply Ontario Power Generation's Darlington New Nuclear Project, where the first small modular reactor in the G7 is being built."
+    },
+    {
+      "kind": "section",
+      "heading": "Salit Steel",
+      "id": "salit-steel"
+    },
+    {
+      "kind": "p",
+      "text": "Salit Steel, headquartered in Niagara Falls, has been awarded contracts totalling $10 million, the province said. Salit Steel will provide fabricated rebar cages, including for the turbine building, control building and service building."
+    },
+    {
+      "kind": "section",
+      "heading": "Niagara Energy Products",
+      "id": "niagara-energy-products"
+    },
+    {
+      "kind": "p",
+      "text": "Niagara Energy Products Inc., based in Niagara Falls, has been awarded a contract to deliver an auxiliary platform for the project, according to the province. The value of that contract was not listed."
+    },
+    {
+      "kind": "section",
+      "heading": "The wider package",
+      "id": "the-wider-package"
+    },
+    {
+      "kind": "p",
+      "text": "In all, Ontario awarded 10 contracts to nine companies in southwestern Ontario. The province said the contracts will add more than $185.5 million to Ontario's GDP and that it has worked with OPG to ensure 80 per cent of project spending goes to Ontario companies."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Awards 10 Contracts to Southwestern Manufacturers to Build G7’s First Small Modular Reactor",
+      "url": "https://news.ontario.ca/en/backgrounder/1008396/ontario-awards-10-contracts-to-southwestern-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

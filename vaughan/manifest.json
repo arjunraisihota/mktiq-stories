@@ -1,6 +1,11 @@
 {
- "version": "2026-12-15T04:17:10.128Z",
+ "version": "2026-12-15T05:53:58.736Z",
  "stories": [
+  {
+   "slug": "concord-dcl-international-hydrogen-electrolysis-1275000",
+   "v": "bbd034b895",
+   "d": "2026-12-14"
+  },
   {
    "slug": "things-to-do-vaughan-this-weekend-dec-11-13-2026",
    "v": "689c937114",
@@ -92,6 +97,11 @@
    "d": "2026-11-27"
   },
   {
+   "slug": "vaughan-short-term-rental-180-day-annual-cap-bylaw-council-dec-15",
+   "v": "3e8cccf177",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "vaughan-st-joan-of-arc-chs-chaplaincy-council-michael-carty-award",
    "v": "9bce33b73c",
    "d": "2026-12-01"
@@ -122,9 +132,24 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "vaughan-york-region-holiday-hours-free-new-years-eve-transit",
+   "v": "1c47cc20e7",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "vaughan-york-region-winter-road-crews-1200-km-regional-roads-132-vehicles",
+   "v": "f89b3ef49c",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "vaughan-youth-career-clinics-jan-feb-2027-community-centres",
    "v": "18e03024a1",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "vaughan-yrt-holiday-service-schedule-dec-20-jan-3",
+   "v": "3a87f44685",
+   "d": "2026-12-09"
   }
  ],
  "removed": []

@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "windsor-regional-erie-shores-emergency-department-gridlock-dec-14",
+  "headline": "Windsor Regional and Erie Shores warn of emergency department gridlock",
+  "dek": "Nearly all emergency treatment spaces are taken by patients waiting for a bed, after an early surge in flu and other respiratory illness.",
+  "summary": "Nearly all emergency treatment spaces are taken by patients waiting for a bed, after an early surge in flu and other respiratory illness.",
+  "tldr": [
+    "Windsor Regional Hospital and Erie Shores HealthCare report periods of gridlock and longer waits in their emergency departments.",
+    "Virtually all emergency treatment spaces are occupied by admitted patients waiting for an inpatient bed.",
+    "Anyone with a medical emergency should still go to the ED; other options include a family doctor, walk-in clinic, pharmacist or Health811."
+  ],
+  "whyItMatters": "Windsor-area residents may face long emergency waits, and the hospitals are pointing non-urgent cases to other care.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "windsor Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor hospitals warn of emergency department gridlock",
+  "seoDescription": "Nearly all emergency treatment spaces are taken by patients waiting for a bed, after an early surge in flu and other respiratory illness.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Erie Shores HealthCare and Windsor Regional Hospital are reporting significant capacity pressures, with periods of gridlock in their emergency departments and longer-than-normal waits, the hospitals said on December 14."
+    },
+    {
+      "kind": "p",
+      "text": "Many patients who have been assessed and need admission must stay in the emergency department because no inpatient bed is available. The hospitals said an earlier-than-expected surge in respiratory illness, including influenza, has added to the pressure."
+    },
+    {
+      "kind": "p",
+      "text": "Virtually all emergency department treatment spaces are occupied by patients waiting for an inpatient bed, which limits how quickly new arrivals can be seen. The hospitals are working with Hôtel-Dieu Grace Healthcare to improve patient flow and open more capacity."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to go",
+      "id": "where-to-go"
+    },
+    {
+      "kind": "p",
+      "text": "Anyone with a medical emergency should still seek emergency care without delay. Emergency departments remain open 24 hours a day, and patients are seen by how serious their condition is."
+    },
+    {
+      "kind": "p",
+      "text": "For non-emergency concerns, the hospitals suggest a family doctor or nurse practitioner, a walk-in or urgent care clinic, a pharmacist for eligible minor ailments, or Health811, which connects callers with a registered nurse at no charge, 24 hours a day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor Regional Hospital",
+      "title": "Local Hospitals Experiencing ED Gridlock",
+      "url": "https://www.wrh.on.ca/newsroom?newsid=15496",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

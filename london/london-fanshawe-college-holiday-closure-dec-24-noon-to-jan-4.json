@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-fanshawe-college-holiday-closure-dec-24-noon-to-jan-4",
+  "headline": "Fanshawe College to close at noon Dec. 24 and reopen Jan. 4",
+  "dek": "All Fanshawe campuses will close for the holiday break, with free parking during the closure and winter classes starting Jan. 6, 2027.",
+  "summary": "All Fanshawe campuses will close for the holiday break, with free parking during the closure and winter classes starting Jan. 6, 2027.",
+  "tldr": [
+    "Fanshawe College will close at noon on Thursday, Dec. 24, 2026.",
+    "Campuses will reopen at 6 a.m. on Monday, Jan. 4, 2027.",
+    "Orientation Day is Jan. 5 and winter classes begin Jan. 6."
+  ],
+  "whyItMatters": "Students and visitors to Fanshawe's London campus need to plan around the holiday shutdown and the January restart.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "london Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Fanshawe College holiday closure Dec. 24 to Jan. 4",
+  "seoDescription": "All Fanshawe campuses will close for the holiday break, with free parking during the closure and winter classes starting Jan. 6, 2027.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Fanshawe College will close at noon on Thursday, Dec. 24, 2026, for the holiday break, the college said in a notice posted Dec. 1, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "All campuses and sites will be closed and secured and will reopen for normal operations at 6 a.m. on Monday, Jan. 4, 2027. Access during the break will be limited to employees, students and contractors with advance approval, and names must be sent to the Security Control Centre by Thursday, Dec. 17."
+    },
+    {
+      "kind": "section",
+      "heading": "Parking and building systems",
+      "id": "parking-and-building-systems"
+    },
+    {
+      "kind": "p",
+      "text": "Complimentary parking will be available throughout the closure, with regular parking rules resuming Jan. 4 at 6 a.m. Heating and cooling systems will run at reduced temperature settings as a routine cost-saving measure."
+    },
+    {
+      "kind": "section",
+      "heading": "Winter term dates",
+      "id": "winter-term-dates"
+    },
+    {
+      "kind": "p",
+      "text": "Grades and academic standing will be available on WebAdvisor after 6 p.m. on Wednesday, Dec. 23, 2026. Orientation Day for new students will be held Tuesday, Jan. 5, 2027, and classes will begin Wednesday, Jan. 6, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "International students looking for arrival support during the closure are encouraged to email info@fanshawec.ca, which will be monitored periodically."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Fanshawe College",
+      "title": "Holiday closure 2026/27",
+      "url": "https://www.fanshawec.ca/current-students/news/holiday-closure-202627",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T16:59:44.576Z",
+ "version": "2026-12-15T05:53:58.798Z",
  "stories": [
   {
    "slug": "ajax-dcdsb-boundary-changes-september-2027-st-jude-siena-bessette",
@@ -17,9 +17,29 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "ajax-durham-region-holiday-service-impacts-dec-21-jan-1",
+   "v": "2807d29187",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "ajax-durham-york-energy-centre-160000-tonnes-approved",
    "v": "8688354b49",
    "d": "2026-12-12"
+  },
+  {
+   "slug": "ajax-fire-12-days-of-holiday-fire-safety-radio-and-social-tips",
+   "v": "8b703c6a02",
+   "d": "2026-12-12"
+  },
+  {
+   "slug": "ajax-fire-protection-grant-2026-27-49718",
+   "v": "99cbe047fc",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "ajax-keeps-silver-bicycle-friendly-community-status-180-km-network",
+   "v": "9b2b1acfa4",
+   "d": "2026-10-05"
   },
   {
    "slug": "ajax-kingston-road-bus-rapid-transit-lane-restrictions-signal-changes-until-spring-2027",
@@ -42,6 +62,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "ajax-overnight-parking-1-to-5-am-permits-not-valid-during-snow-events",
+   "v": "ad9236eefa",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "ajax-police-seek-suspects-suv-break-in-trading-card-store-100-westney-road-south",
    "v": "2ec3903bf2",
    "d": "2026-12-07"
@@ -57,9 +82,29 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "ajax-shoal-point-road-bridge-load-limits-until-rebuild",
+   "v": "eae5b64a4e",
+   "d": "2026-10-30"
+  },
+  {
    "slug": "ajax-slow-down-move-over-law-extends-to-work-vehicles-jan-1-2027",
    "v": "25d2f2609a",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "ajax-ward-1-regional-councillor-named-deputy-mayor-four-year-term",
+   "v": "cd24bb8f1c",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "ajax-waterfront-ev-chargers-carruthers-marsh-rotary-park-pavilions",
+   "v": "503b9cb187",
+   "d": "2026-11-23"
+  },
+  {
+   "slug": "ajax-winter-break-pat-bayly-square-skating-youth-spaces-hours-camp-days",
+   "v": "b7ace6f414",
+   "d": "2026-12-15"
   },
   {
    "slug": "things-to-do-ajax-this-weekend-dec-11-13-2026",

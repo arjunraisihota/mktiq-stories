@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "west-lincoln-no-on-street-parking-during-snow-events",
+  "headline": "West Lincoln bans on-street parking whenever snow sticks to the road",
+  "dek": "The Township says parking on the street during any snow that sticks, or in a way that blocks plows, is not permitted.",
+  "summary": "The Township says parking on the street during any snow that sticks, or in a way that blocks plows, is not permitted.",
+  "tldr": [
+    "On-street parking is not allowed in West Lincoln during snow events.",
+    "A snow event means any accumulation of snow that sticks to the roadway.",
+    "Bins and basketball nets should be kept far enough from the curb to stay out of plows' way."
+  ],
+  "whyItMatters": "West Lincoln drivers who leave cars on the street when snow sticks can block plows and break the parking by-law.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-07",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "West Lincoln winter parking rules during snow",
+  "seoDescription": "The Township says parking on the street during any snow that sticks, or in a way that blocks plows, is not permitted.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Township of West Lincoln reminded residents of its winter parking rules on December 7, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "On-street parking during snow events, which the Township defines as any accumulation of snow that sticks to the roadway, is not permitted. Parking that interferes with snow removal is also not permitted."
+    },
+    {
+      "kind": "section",
+      "heading": "Keep the curb clear",
+      "id": "keep-the-curb-clear"
+    },
+    {
+      "kind": "p",
+      "text": "The Township asks residents to keep vehicles, garbage, recycling and compost bins, basketball nets and other items far enough from the curb that they do not interfere with plows."
+    },
+    {
+      "kind": "section",
+      "heading": "Questions and concerns",
+      "id": "questions-and-concerns"
+    },
+    {
+      "kind": "p",
+      "text": "Questions about Parking By-law 89-2000 can go to the Municipal Office at 905-957-3346 or the enforcement officer at bylaw@westlincoln.ca."
+    },
+    {
+      "kind": "p",
+      "text": "Parking or winter maintenance concerns can be reported through the Township's Report a Concern form."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of West Lincoln",
+      "title": "West Lincoln reminds residents of parking rules in snow",
+      "url": "https://www.westlincoln.ca/news/posts/west-lincoln-reminds-residents-of-parking-rules-in-snow/",
+      "published": "2026-12-07",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

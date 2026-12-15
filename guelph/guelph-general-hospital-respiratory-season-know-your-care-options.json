@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "guelph Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "guelph-general-hospital-respiratory-season-know-your-care-options",
+  "headline": "Guelph General Hospital asks residents to check care options as respiratory season hits",
+  "dek": "Hospitals including Guelph General say emergency departments are for emergencies and that non-urgent cases may face longer waits.",
+  "summary": "Hospitals including Guelph General say emergency departments are for emergencies and that non-urgent cases may face longer waits.",
+  "tldr": [
+    "Guelph General and other Waterloo-Wellington hospitals point residents to the Know Your Care Options online resource.",
+    "Emergency departments should be used for life-threatening injuries or severe illness.",
+    "Non-urgent cases may wait longer as hospitals treat the sickest patients first."
+  ],
+  "whyItMatters": "Guelph residents can avoid long emergency waits by choosing the right care for non-urgent illness this winter.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "guelph Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph General Hospital: know your care options this winter",
+  "seoDescription": "Hospitals including Guelph General say emergency departments are for emergencies and that non-urgent cases may face longer waits.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Guelph General Hospital and other hospitals across the Waterloo-Wellington regions are asking residents to find the right care at the right time this respiratory illness season, in a release issued in Guelph on December 10, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The hospitals point to the Know Your Care Options online resource, created with health care providers across both regions, to help people choose the most suitable care."
+    },
+    {
+      "kind": "section",
+      "heading": "When to go to emergency",
+      "id": "when-to-go-to-emergency"
+    },
+    {
+      "kind": "p",
+      "text": "Emergency departments should be visited for a medical emergency, such as a life-threatening injury or severe illness. For ongoing, non-emergency care, a family doctor or nurse practitioner is best."
+    },
+    {
+      "kind": "p",
+      "text": "Because hospitals treat the sickest patients first, non-urgent cases may face longer waits. Patients, families and caregivers are asked to stay patient and respectful."
+    },
+    {
+      "kind": "section",
+      "heading": "Prevention",
+      "id": "prevention"
+    },
+    {
+      "kind": "p",
+      "text": "The hospitals urge residents to get vaccinated, wash hands often, cover coughs and sneezes, and stay home when unwell. Guelph General provides acute care to residents of Guelph and Wellington County, including 24-hour emergency coverage."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Guelph General Hospital",
+      "title": "Respiratory Illness Season is Here: Know Your Care Options",
+      "url": "https://www.gghorg.ca/news/respiratory-illness-season-is-here-know-your-care-options/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

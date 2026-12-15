@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "ajax-durham-region-holiday-service-impacts-dec-21-jan-1",
+  "headline": "Durham Region services may change hours from Dec. 21 to Jan. 1",
+  "dek": "Regional facilities, DRT, public health, court services, social services and waste may have modified hours or closures over the holidays.",
+  "summary": "Regional facilities, DRT, public health, court services, social services and waste may have modified hours or closures over the holidays.",
+  "tldr": [
+    "Durham Region services may have modified hours, closures or adjustments from Dec. 21 to Jan. 1.",
+    "Affected areas include regional facilities, Durham Region Transit, the Health Department, court services, social services and waste.",
+    "Details for each service are at durham.ca/ServiceImpacts."
+  ],
+  "whyItMatters": "Ajax residents who rely on regional services, transit or waste pickup should check the schedule before the holidays.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "AjaxIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Durham Region holiday service changes in Ajax",
+  "seoDescription": "Regional facilities, DRT, public health, court services, social services and waste may have modified hours or closures over the holidays.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Region of Durham is warning residents that several regional programs and services may have modified hours, closures or service adjustments from December 21 through January 1, 2027, the Region said on December 14."
+    },
+    {
+      "kind": "section",
+      "heading": "Services affected",
+      "id": "services-affected"
+    },
+    {
+      "kind": "p",
+      "text": "The changes may affect regional facilities, Durham Region Transit (DRT), the Health Department, Provincial Offences court and prosecution services, social services and waste services."
+    },
+    {
+      "kind": "p",
+      "text": "The Region is asking residents to check durham.ca/ServiceImpacts for the holiday hours and service changes for each area."
+    },
+    {
+      "kind": "section",
+      "heading": "Urgent problems",
+      "id": "urgent-problems"
+    },
+    {
+      "kind": "p",
+      "text": "Urgent issues with water, sewers or regional roads can be reported to the Region's after-hours emergency line at 905-576-9961."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "The Regional Municipality of Durham",
+      "title": "Know before you go: Regional service impacts in observance of the holiday season",
+      "url": "https://www.durham.ca/news/posts/know-before-you-go-regional-service-impacts-in-observance-of-the-holiday-season/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

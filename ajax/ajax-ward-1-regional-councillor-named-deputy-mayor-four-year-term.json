@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "ajax-ward-1-regional-councillor-named-deputy-mayor-four-year-term",
+  "headline": "Ajax mayor names Ward 1 Regional Councillor Rob Tyler-Morin deputy mayor",
+  "dek": "Mayor Marilyn Crawford said on Nov. 23 that Ward 1 Regional Councillor Rob Tyler-Morin will serve as deputy mayor for the full four-year term.",
+  "summary": "Mayor Marilyn Crawford said on Nov. 23 that Ward 1 Regional Councillor Rob Tyler-Morin will serve as deputy mayor for the full four-year term.",
+  "tldr": [
+    "Mayor Marilyn Crawford announced on Nov. 23, 2026, that Rob Tyler-Morin accepted her invitation to be deputy mayor.",
+    "He is the Ward 1 Regional Councillor and will serve for the full four-year term of Council.",
+    "The deputy mayor represents Council when the mayor is unable to attend."
+  ],
+  "whyItMatters": "The deputy mayor stands in for the mayor at events and meetings for the 2026-2030 Council term.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-23",
+  "author": "AjaxIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Names Rob Tyler-Morin Deputy Mayor for Term",
+  "seoDescription": "Mayor Marilyn Crawford said on Nov. 23 that Ward 1 Regional Councillor Rob Tyler-Morin will serve as deputy mayor for the full four-year term.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Ajax Mayor Marilyn Crawford announced in a statement on Nov. 23, 2026, that Ward 1 Regional Councillor Rob Tyler-Morin had accepted her invitation to serve as deputy mayor for the full four-year term of Council."
+    },
+    {
+      "kind": "p",
+      "text": "The mayor said she and Tyler-Morin had represented Ward 1 together for eight years."
+    },
+    {
+      "kind": "section",
+      "heading": "The role",
+      "id": "the-role"
+    },
+    {
+      "kind": "p",
+      "text": "The statement said the deputy mayor will represent Council when the mayor is unable to attend."
+    },
+    {
+      "kind": "p",
+      "text": "The mayor said she respects his work ethic, collaborative approach and commitment to the community, and thanked him for accepting the role."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Statement from Mayor Marilyn Crawford regarding the appointment of Deputy Mayor",
+      "url": "https://ajax.ca/news-notices/statement-from-mayor-marilyn-crawford-regarding-the-appointment-of-deputy-mayor/",
+      "published": "2026-11-23",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

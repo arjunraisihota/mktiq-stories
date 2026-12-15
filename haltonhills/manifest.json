@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12T22:10:14.613Z",
+ "version": "2026-12-15T05:53:58.819Z",
  "stories": [
   {
    "slug": "acton-downtown-go-station-area-secondary-plan",
@@ -57,6 +57,16 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "halton-hills-family-fireworks-ban-800-fine-new-years-eve-sparklers-allowed",
+   "v": "d6942edd20",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "halton-hills-fire-protection-grant-2026-27-49718",
+   "v": "a165dbb1a8",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "halton-hills-halton-region-2027-budget-input-jan-6-session",
    "v": "52e532b740",
    "d": "2026-12-11"
@@ -65,6 +75,11 @@
    "slug": "halton-hills-halton-vacant-homes-tax-no-program-halton-hills-opted-out-oakville-declined-august-2026",
    "v": "0eaabf1570",
    "d": "2026-08-10"
+  },
+  {
+   "slug": "halton-hills-library-snow-days-dec-21-31-georgetown-acton",
+   "v": "1e5f123011",
+   "d": "2026-12-14"
   },
   {
    "slug": "halton-hills-ligny-schoolhouse-7593-5-side-road-heritage-designation-objection-december-14",

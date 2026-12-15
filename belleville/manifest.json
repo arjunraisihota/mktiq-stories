@@ -1,10 +1,30 @@
 {
- "version": "2026-12-13T18:19:36.822Z",
+ "version": "2026-12-15T05:53:58.997Z",
  "stories": [
+  {
+   "slug": "belleville-155-pinnacle-street-minor-variance-12-units-dec-17",
+   "v": "df2f3d12ac",
+   "d": "2026-12-15"
+  },
   {
    "slug": "belleville-2027-budget-guidelines-3-per-cent-target-timeline",
    "v": "83ba44b021",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "belleville-alerts-test-notification-dec-16-1-to-2-pm",
+   "v": "781f79974e",
+   "d": "2026-12-09"
+  },
+  {
+   "slug": "belleville-bell-boulevard-hannafin-road-severance-4-hectares-dec-17",
+   "v": "6e8fb0457b",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "belleville-city-hall-carillon-repaired-holiday-melody-9-noon-3-6",
+   "v": "bbcefa6ce3",
+   "d": "2026-12-14"
   },
   {
    "slug": "belleville-detached-accessory-dwelling-units-design-feedback-report-2026",
@@ -17,9 +37,24 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "belleville-east-end-stormwater-ponds-cleanout-farley-avenue-bell-creek",
+   "v": "faeab4e432",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "belleville-fire-protection-grant-2026-27-82613",
+   "v": "7dc7a609c0",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "belleville-glanmore-aglow-night-tour-dec-16-flicker-and-glow-exhibit",
    "v": "cf91093fc4",
    "d": "2026-12-12"
+  },
+  {
+   "slug": "belleville-holiday-waste-collection-changes-christmas-new-years-corrected-dates",
+   "v": "0c7ada4a08",
+   "d": "2026-12-08"
   },
   {
    "slug": "belleville-hpedsb-declares-queen-victoria-quinte-secondary-sir-winston-churchill-schools-surplus",
@@ -57,6 +92,21 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "belleville-northeast-industrial-park-road-sidewalk-work-complete-college-street-east",
+   "v": "3ea2d36383",
+   "d": "2026-12-08"
+  },
+  {
+   "slug": "belleville-outdoor-skating-victoria-park-west-zwicks-tobogganing-hills",
+   "v": "647ebe6167",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "belleville-parrott-gallery-carpe-diem-free-christmas-concert-dec-19",
+   "v": "00b603a3b2",
+   "d": "2026-12-02"
+  },
+  {
    "slug": "belleville-physician-recruitment-30th-family-doctor-target-reached-early",
    "v": "fbdc8e9a59",
    "d": "2026-12-07"
@@ -90,6 +140,11 @@
    "slug": "belleville-rural-transit-federal-2-8-million-two-hybrid-buses-three-minibuses",
    "v": "f8c29bc515",
    "d": "2026-10-16"
+  },
+  {
+   "slug": "belleville-winter-plowing-routes-free-sand-salt-wallbridge-ritz",
+   "v": "f6fccfe0c3",
+   "d": "2026-12-15"
   },
   {
    "slug": "hpedsb-winter-break-dec-21-jan-1-board-closure-dec-24-2026",

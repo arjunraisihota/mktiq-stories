@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "midland Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "tay-township-municipal-office-closed-dec-18-noon-to-2-pm-staff-event",
+  "headline": "Tay Township municipal office closes noon to 2 p.m. on Dec. 18 for staff event",
+  "dek": "The Victoria Harbour office reopens at 2 p.m. and stays open until 4:30 p.m.; emergency water, wastewater, roads and parks calls go to 705-526-5762.",
+  "summary": "The Victoria Harbour office reopens at 2 p.m. and stays open until 4:30 p.m.; emergency water, wastewater, roads and parks calls go to 705-526-5762.",
+  "tldr": [
+    "The municipal office at 450 Park Street, Victoria Harbour, is closed Friday, Dec. 18, from 12 to 2 p.m.",
+    "It reopens at 2 p.m. and closes at the regular 4:30 p.m.",
+    "For emergency water, wastewater, roads and parks service, call 705-526-5762."
+  ],
+  "whyItMatters": "Tay Township residents with business at the office can avoid a wasted trip.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "midland Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Tay Township office closed Dec. 18, noon to 2 p.m.",
+  "seoDescription": "The Victoria Harbour office reopens at 2 p.m. and stays open until 4:30 p.m.; emergency water, wastewater, roads and parks calls go to 705-526-5762.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Tay Township said on Dec. 10, 2026 that its Municipal Office at 450 Park Street in Victoria Harbour will be closed on Friday, Dec. 18, from 12 to 2 p.m. for a staff holiday appreciation event."
+    },
+    {
+      "kind": "p",
+      "text": "The office will reopen at 2 p.m. and remain open until its regular closing time of 4:30 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The closure applies only to the two-hour window, so residents can still visit the office before noon or after 2 p.m. that day."
+    },
+    {
+      "kind": "section",
+      "heading": "Emergencies",
+      "id": "emergencies"
+    },
+    {
+      "kind": "p",
+      "text": "For emergency service for water, wastewater, roads and parks during the closure, residents should call 705-526-5762. Non-emergency inquiries can be directed to the township website at www.tay.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Tay Township",
+      "title": "Municipal Office Closed December 18, 12:00 p.m. - 2:00 p.m. for Staff Appreciation Event",
+      "url": "https://www.tay.ca/news/municipal-office-closed-december-18-12-00-p-m-2-00-p-m-for-staff-appreciation-event/",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

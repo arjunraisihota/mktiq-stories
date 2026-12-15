@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "brampton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "brampton-city-hall-holiday-closure-dec-24-jan-4-service-brampton-311",
+  "headline": "Brampton City Hall closes Dec. 24 at noon and reopens Jan. 4",
+  "dek": "Essential services keep running, and Service Brampton at 311 stays open every day, including holidays.",
+  "summary": "Essential services keep running, and Service Brampton at 311 stays open every day, including holidays.",
+  "tldr": [
+    "City Hall closes to the public at 12 p.m. on Dec. 24 and reopens at 8:30 a.m. on Monday, Jan. 4, 2027.",
+    "Fire, traffic, by-law, road operations and security services continue as usual.",
+    "Service Brampton answers 311 calls from 7 a.m. to midnight every day, in more than 150 languages."
+  ],
+  "whyItMatters": "Brampton residents who need City services over the break will need to use 311 or go online instead of City Hall.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "brampton Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton City Hall holiday closure, Dec. 24 to Jan. 4",
+  "seoDescription": "Essential services keep running, and Service Brampton at 311 stays open every day, including holidays.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Brampton City Hall will be closed to the public from 12 p.m. on Thursday, December 24, 2026, until 8:30 a.m. on Monday, January 4, 2027, the City of Brampton said on December 14."
+    },
+    {
+      "kind": "p",
+      "text": "Essential and critical services, including fire and emergency services, traffic services, by-law enforcement, road operations and security, will continue as usual."
+    },
+    {
+      "kind": "section",
+      "heading": "Getting help over the holidays",
+      "id": "getting-help-over-the-holidays"
+    },
+    {
+      "kind": "p",
+      "text": "Service Brampton handles City and Peel Region questions every day, including holidays. Residents can call 311 between 7 a.m. and midnight, with support in more than 150 languages, or 905-874-2000 from outside the city."
+    },
+    {
+      "kind": "p",
+      "text": "Between midnight and 7 a.m., phone lines are for urgent safety requests only, such as vehicles blocking emergency access, injured or aggressive animals and traffic signal outages. Non-urgent requests can be sent at any time through the Brampton 311 app or at 311brampton.ca."
+    },
+    {
+      "kind": "section",
+      "heading": "Transit offices and court counter",
+      "id": "transit-offices-and-court-counter"
+    },
+    {
+      "kind": "p",
+      "text": "Brampton Transit's Clark and Sandalwood facilities, including Lost and Found, close at noon on December 24 and reopen January 4. Transit service centres and the contact centre are closed December 25 and January 1."
+    },
+    {
+      "kind": "p",
+      "text": "The Provincial Offences Office is open 8:30 a.m. to noon on December 24 and 31, and 8:30 a.m. to 4:30 p.m. on December 29 and 30. It is closed December 25, December 28 and January 1. Eligible payments can be made online at brampton.ca or in the office drop boxes."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "What's open and happening in Brampton this holiday season",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/Service-and-Information-Update.aspx/699",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

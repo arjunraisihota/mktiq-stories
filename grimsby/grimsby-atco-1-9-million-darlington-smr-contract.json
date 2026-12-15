@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "grimsby-atco-1-9-million-darlington-smr-contract",
+  "headline": "ATCO's Grimsby plant wins $1.9-million contract for Darlington reactor site",
+  "dek": "ATCO, which recently expanded its Grimsby manufacturing facility, will supply stackable trailers and portable wash carts and washrooms, the province says.",
+  "summary": "ATCO, which recently expanded its Grimsby manufacturing facility, will supply stackable trailers and portable wash carts and washrooms, the province says.",
+  "tldr": [
+    "ATCO, located in Grimsby, has been awarded a $1.9 million contract, the province said.",
+    "It will provide stackable trailers, portable wash carts and washrooms for workers at the Darlington site.",
+    "The province said ATCO recently expanded its manufacturing facility in Grimsby."
+  ],
+  "whyItMatters": "A Grimsby manufacturer has a role in building Ontario's first small modular reactor.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "ATCO in Grimsby wins $1.9M Darlington reactor contract",
+  "seoDescription": "ATCO, which recently expanded its Grimsby manufacturing facility, will supply stackable trailers and portable wash carts and washrooms, the province says.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 11, 2026, that ATCO, located in Grimsby, has been awarded a $1.9 million contract for Ontario Power Generation's Darlington New Nuclear Project, where the first small modular reactor in the G7 is being built."
+    },
+    {
+      "kind": "section",
+      "heading": "What ATCO will supply",
+      "id": "what-atco-will-supply"
+    },
+    {
+      "kind": "p",
+      "text": "According to the province, ATCO will provide stackable trailers and portable wash carts and washrooms to support workers and construction activities at the site."
+    },
+    {
+      "kind": "p",
+      "text": "The province described ATCO as Canada's largest modular structures provider, with a recently expanded manufacturing facility in Grimsby and branches across Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "Part of a larger package",
+      "id": "part-of-a-larger-package"
+    },
+    {
+      "kind": "p",
+      "text": "The Grimsby contract is one of 10 contracts awarded to nine companies in southwestern Ontario. The province said the contracts will add more than $185.5 million to Ontario's GDP and that it has worked with OPG to ensure 80 per cent of project spending goes to Ontario companies."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Awards 10 Contracts to Southwestern Manufacturers to Build G7’s First Small Modular Reactor",
+      "url": "https://news.ontario.ca/en/backgrounder/1008396/ontario-awards-10-contracts-to-southwestern-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

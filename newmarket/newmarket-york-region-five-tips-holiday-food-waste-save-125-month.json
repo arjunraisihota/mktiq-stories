@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "newmarket-york-region-five-tips-holiday-food-waste-save-125-month",
+  "headline": "York Region offers five tips to cut holiday food waste in Newmarket",
+  "dek": "The average household throws away about $1,500 worth of food a year, or roughly $125 a month, the Region says.",
+  "summary": "The average household throws away about $1,500 worth of food a year, or roughly $125 a month, the Region says.",
+  "tldr": [
+    "York Region says the average household wastes about $1,500 of food each year.",
+    "It offers five tips for holiday hosts, from planning menus to freezing leftovers.",
+    "More information is at york.ca/GoodFood."
+  ],
+  "whyItMatters": "Newmarket households hosting holiday meals can cut their grocery costs and green bin waste with a few planning steps.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-07",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "York Region Tips to Cut Holiday Food Waste",
+  "seoDescription": "The average household throws away about $1,500 worth of food a year, or roughly $125 a month, the Region says.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "York Region issued a news release on Dec. 7, 2026, with tips to reduce food waste while hosting over the holidays. It applies to households across the region, including those in Newmarket."
+    },
+    {
+      "kind": "p",
+      "text": "The Region says the average household throws away about $1,500 worth of food each year, which is roughly $125 every month."
+    },
+    {
+      "kind": "section",
+      "heading": "Plan and shop smart",
+      "id": "plan-and-shop-smart"
+    },
+    {
+      "kind": "p",
+      "text": "The first tip is to plan the menu before shopping and build the list around what will actually be served. The second is to shop your kitchen first and base part of the menu on foods already on hand, using older items first. The third is to favour quality over quantity and avoid bulk perishables unless they will definitely be used."
+    },
+    {
+      "kind": "section",
+      "heading": "At the table",
+      "id": "at-the-table"
+    },
+    {
+      "kind": "p",
+      "text": "The fourth tip is to let guests serve themselves family-style so portions match appetites and less ends up in the green bin. The fifth is to plan for leftovers: soups, stews, rice dishes, roasted meats, breads, curries, pasta dishes and many baked goods freeze well, and can be portioned for meals in January."
+    },
+    {
+      "kind": "p",
+      "text": "Learn more at york.ca/GoodFood."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "York Region",
+      "title": "Be festive without the food waste this holiday season",
+      "url": "https://www.york.ca/newsroom/news/be-festive-without-food-waste-holiday-season",
+      "published": "2026-12-07",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

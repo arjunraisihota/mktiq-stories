@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-wilton-grove-park-three-playground-options-feedback",
+  "headline": "London asks for feedback on three options to replace Wilton Grove Park playground",
+  "dek": "The City of London is collecting feedback through January on whether Wilton Grove Park gets new play equipment, exercise equipment or an obstacle course.",
+  "summary": "The City of London is collecting feedback through January on whether Wilton Grove Park gets new play equipment, exercise equipment or an obstacle course.",
+  "tldr": [
+    "London is seeking feedback on upgrades to Wilton Grove Park under its lifecycle renewal program.",
+    "Options are new play equipment for ages 2 to 12, exercise equipment for 13+, or an obstacle course for 13+.",
+    "Feedback runs December 2026 to January 2027; construction is planned for June to fall 2027."
+  ],
+  "whyItMatters": "Families near Wilton Grove Park can help decide whether the park keeps a children's playground or shifts to equipment for older users.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-10",
+  "author": "london Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Wilton Grove Park upgrade: London weighs three options",
+  "seoDescription": "The City of London is collecting feedback through January on whether Wilton Grove Park gets new play equipment, exercise equipment or an obstacle course.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London is asking residents for feedback on upgrades to Wilton Grove Park, according to the Get Involved London project page, last updated December 10, 2026. The work stems from the City's lifecycle renewal program."
+    },
+    {
+      "kind": "section",
+      "heading": "The three options",
+      "id": "the-three-options"
+    },
+    {
+      "kind": "p",
+      "text": "Option one would replace the existing playground equipment with new play equipment and swings for children aged 2 to 12."
+    },
+    {
+      "kind": "p",
+      "text": "Option two would replace the playground with non-moving exercise equipment for people aged 13 and up. Option three would remove the playground and add an obstacle course combining fitness and play for ages 13 and up."
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "p",
+      "text": "Public feedback is being collected from December 2026 to January 2027. The City will review it from January to March 2027 and decide on a final design in April or May 2027. Construction is planned to begin between June and fall 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Residents can view the options and comment on the project page at getinvolved.london.ca/WiltonGrovePark."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London (Get Involved London)",
+      "title": "Wilton Grove Park improvement project",
+      "url": "https://getinvolved.london.ca/WiltonGrovePark",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

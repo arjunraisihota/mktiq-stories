@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "stratford-huron-perth-healthcare-alliance-meets-cancer-wait-time-targets-2025-26",
+  "headline": "Huron Perth Healthcare Alliance meets provincial cancer wait-time targets",
+  "dek": "Ontario Health recognized the alliance, which includes Stratford General Hospital, for meeting 2025/26 improvement targets.",
+  "summary": "Ontario Health recognized the alliance, which includes Stratford General Hospital, for meeting 2025/26 improvement targets.",
+  "tldr": [
+    "Ontario Health recognized the Huron Perth Healthcare Alliance for meeting provincial annual improvement targets for 2025/26.",
+    "The targets covered colon cancer follow-up colonoscopies and two cancer surgery wait-time measures.",
+    "The alliance was named the most improved hospital in the province for the wait from decision to treat to treatment."
+  ],
+  "whyItMatters": "Stratford General Hospital is one of the alliance's sites, so the results reflect waits for cancer care close to home.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HPHA meets Ontario cancer wait-time targets",
+  "seoDescription": "Ontario Health recognized the alliance, which includes Stratford General Hospital, for meeting 2025/26 improvement targets.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Ontario Health has recognized the Huron Perth Healthcare Alliance (HPHA) for meeting the provincial annual improvement targets for the 2025/26 fiscal year, the alliance said on December 4, 2026. HPHA's sites include Stratford General Hospital, St Marys Memorial Hospital, Seaforth Community Hospital and Clinton Public Hospital."
+    },
+    {
+      "kind": "section",
+      "heading": "What was recognized",
+      "id": "what-was-recognized"
+    },
+    {
+      "kind": "p",
+      "text": "HPHA was recognized for the Colon Cancer Check wait time from an abnormal fecal test to a hospital colonoscopy, and for two cancer surgery measures: the wait from referral to consult, known as Wait 1, and the wait from the decision to treat to treatment, known as Wait 2."
+    },
+    {
+      "kind": "p",
+      "text": "On Wait 2, 100 per cent of Priority 2 to 4 surgical oncology patients were treated within the target. HPHA was also recognized as the most improved hospital in the province on that measure, exceeding the provincial annual improvement target."
+    },
+    {
+      "kind": "section",
+      "heading": "What the measures mean",
+      "id": "what-the-measures-mean"
+    },
+    {
+      "kind": "p",
+      "text": "Wait 1 runs from the time a referral is received to the first consultation with a clinician. Wait 2 is the time a patient waits for a surgical or diagnostic imaging procedure; for surgery it is measured from the decision to treat to the date of the procedure. Priority 2 is the most urgent of the priority cases, with the shortest time period."
+    },
+    {
+      "kind": "p",
+      "text": "Lynanne Mason, HPHA's vice-president of clinical excellence and chief nursing executive, said the results reflect measurable improvement in access and the work of teams supporting cancer diagnosis and surgical treatment."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Huron Perth Healthcare Alliance",
+      "title": "HPHA meets annual improvement targets in patient care",
+      "url": "https://www.hpha.ca/newsroom?newsid=19639",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

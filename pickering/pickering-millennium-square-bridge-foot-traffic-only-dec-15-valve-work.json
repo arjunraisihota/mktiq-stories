@@ -1,0 +1,53 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "pickering-millennium-square-bridge-foot-traffic-only-dec-15-valve-work",
+  "headline": "Millennium Square bridge limited to foot traffic on Dec. 15",
+  "dek": "Durham Region is replacing a water service valve at 501 Liverpool Rd. from 8 a.m. to 4 p.m. on Tuesday.",
+  "summary": "Durham Region is replacing a water service valve at 501 Liverpool Rd. from 8 a.m. to 4 p.m. on Tuesday.",
+  "tldr": [
+    "The walkway and bridge to Millennium Square are limited to foot traffic from 8 a.m. to 4 p.m. on Dec. 15.",
+    "Durham Region is replacing a 100 mm service valve at 501 Liverpool Rd.",
+    "No homes or businesses in the area will lose water."
+  ],
+  "whyItMatters": "People heading to the Liverpool Road waterfront between 8 a.m. and 4 p.m. on Tuesday will only be able to cross to Millennium Square on foot.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Millennium Square bridge foot traffic only on Dec. 15",
+  "seoDescription": "Durham Region is replacing a water service valve at 501 Liverpool Rd. from 8 a.m. to 4 p.m. on Tuesday.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The walkway and bridge to the Millennium Square water park and parkette, south of the Liverpool Waterfront parking lot, will be limited to foot traffic on Tuesday, December 15, from 8 a.m. to 4 p.m., the City of Pickering said."
+    },
+    {
+      "kind": "p",
+      "text": "The Regional Municipality of Durham is replacing a 100 mm water service valve at 501 Liverpool Rd., about 289 metres south of Wharf Street."
+    },
+    {
+      "kind": "p",
+      "text": "The City said there will be no water interruptions for homes or businesses in the area."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Durham Region's service disruption line at 1-866-278-9993."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Pickering",
+      "title": "Notice of Temporary Closure Millenium Square bridge south of the Liverpool Waterfront parking lot",
+      "url": "https://www.pickering.ca/news/posts/notice-of-temporary-closure-millenium-square-bridge-south-of-the-liverpool-waterfront-parking-lot/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "aurora-basement-fire-hartwell-way-dec-13-electrical-cause",
+  "headline": "Electrical issue caused Dec. 13 basement fire on Hartwell Way in Aurora",
+  "dek": "Central York Fire Services says no one was hurt in the early-morning fire, and the occupants were already out when crews arrived.",
+  "summary": "Central York Fire Services says no one was hurt in the early-morning fire, and the occupants were already out when crews arrived.",
+  "tldr": [
+    "Central York Fire Services was called to a basement fire on Hartwell Way at 1:30 a.m. on Dec. 13.",
+    "The occupants got out on their own before crews arrived, and no injuries were reported.",
+    "The cause was an electrical issue, and Hartwell Drive was closed during the response."
+  ],
+  "whyItMatters": "The Ward 5 fire is a reminder for Aurora households to check smoke alarms and electrical safety heading into winter.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-13",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora basement fire on Hartwell Way, Dec. 13",
+  "seoDescription": "Central York Fire Services says no one was hurt in the early-morning fire, and the occupants were already out when crews arrived.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Central York Fire Services (CYFS) put out a basement fire in a home on Hartwell Way in Aurora early on Sunday, December 13, 2026, according to an incident report the Town of Aurora published the same day."
+    },
+    {
+      "kind": "p",
+      "text": "Crews were called at 1:30 a.m. to a report of smoke in a residence with alarms sounding. The first CYFS unit to arrive found smoke in the basement."
+    },
+    {
+      "kind": "section",
+      "heading": "Quick knockdown",
+      "id": "quick-knockdown"
+    },
+    {
+      "kind": "p",
+      "text": "Firefighters set up a water supply from a hydrant, advanced hose lines and quickly put out the fire. The occupants had left the home on their own before CYFS arrived. No casualties or injuries were reported."
+    },
+    {
+      "kind": "p",
+      "text": "CYFS said the cause was an electrical issue."
+    },
+    {
+      "kind": "section",
+      "heading": "Response",
+      "id": "response"
+    },
+    {
+      "kind": "p",
+      "text": "The fire was in Ward 5. CYFS sent four trucks, a platoon chief and 16 firefighters, and York Emergency Medical Services and utility companies also responded. Hartwell Drive was closed during the response and has since reopened."
+    },
+    {
+      "kind": "p",
+      "text": "Fire prevention and safety information is available at cyfs.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Central York Fire Services Incident Report - Hartwell Way, Aurora - December 13, 2026",
+      "url": "https://www.aurora.ca/news/posts/central-york-fire-services-incident-report-hartwell-way-aurora-december-13-2026/",
+      "published": "2026-12-13",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

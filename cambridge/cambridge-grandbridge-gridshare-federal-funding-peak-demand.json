@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "cambridge-grandbridge-gridshare-federal-funding-peak-demand",
+  "headline": "Federal funding backs GrandBridge Energy plan to ease peak power demand in Cambridge",
+  "dek": "GrandBridge Energy will get $223,263 for GridShare, which partners with Cambridge and North Dumfries businesses to cut power use at peak times.",
+  "summary": "GrandBridge Energy will get $223,263 for GridShare, which partners with Cambridge and North Dumfries businesses to cut power use at peak times.",
+  "tldr": [
+    "GrandBridge Energy will receive $223,263 from Natural Resources Canada.",
+    "Its GridShare program works with commercial and industrial customers in Cambridge and North Dumfries.",
+    "GridShare aims to secure 20 megawatts of flexible local capacity by 2028."
+  ],
+  "whyItMatters": "The program is meant to help manage peak electricity demand in Cambridge and shape future local grid spending.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge GridShare Program Gets Federal Grid Funding",
+  "seoDescription": "GrandBridge Energy will get $223,263 for GridShare, which partners with Cambridge and North Dumfries businesses to cut power use at peak times.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Natural Resources Canada said on Dec. 4, 2026, that GrandBridge Energy will receive $223,263 for its GridShare program in Cambridge and North Dumfries. The Honourable John Zerucelli, Secretary of State for Labour, announced the funding in Etobicoke."
+    },
+    {
+      "kind": "p",
+      "text": "The money is part of nearly $9 million from the Smart Renewables and Electrification Pathways Program to modernize Ontario's electricity system. Hydro One will receive $8,692,005 of that total for a virtual power plant."
+    },
+    {
+      "kind": "section",
+      "heading": "How GridShare works",
+      "id": "how-gridshare-works"
+    },
+    {
+      "kind": "p",
+      "text": "GridShare partners with commercial and industrial customers in Cambridge and North Dumfries to reduce electricity use during peak periods through what the department calls non-wires solutions."
+    },
+    {
+      "kind": "p",
+      "text": "The program aims to procure 20 megawatts of flexible local capacity by 2028, helping to manage periods of high demand and optimize future infrastructure investments, the department said."
+    },
+    {
+      "kind": "section",
+      "heading": "What the utility said",
+      "id": "what-the-utility-said"
+    },
+    {
+      "kind": "p",
+      "text": "A GrandBridge Energy vice-president said in the release that GridShare strengthens the utility's ability to manage local electricity capacity by partnering with businesses that can reduce their use when demand is high."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Natural Resources Canada",
+      "title": "Canada invests in Ontario’s electricity grid to enhance reliability and efficiency",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-ontarios-electricity-grid-to-enhance-reliability-and-efficiency.html",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

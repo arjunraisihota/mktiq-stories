@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "cambridge-bwxt-80-million-expansion-ats-smr-contract",
+  "headline": "BWXT finishes $80-million Cambridge expansion as ATS wins $28.7-million reactor contract",
+  "dek": "The province says BWXT's expanded Cambridge plant has created 200 jobs, with 200 more planned, while ATS will build a robotic welding cell.",
+  "summary": "The province says BWXT's expanded Cambridge plant has created 200 jobs, with 200 more planned, while ATS will build a robotic welding cell.",
+  "tldr": [
+    "BWXT Canada has completed an $80 million expansion of its Cambridge facility, adding 55,000 square feet.",
+    "The company has created 200 jobs and plans to hire 200 more workers in Cambridge over the next year.",
+    "Cambridge-based ATS Industrial Automation won a $28.7 million contract for the Darlington small modular reactor."
+  ],
+  "whyItMatters": "Two Cambridge manufacturers are adding work and jobs tied to Ontario's first small modular reactor, according to the province.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "BWXT Cambridge expansion done, ATS wins SMR contract",
+  "seoDescription": "The province says BWXT's expanded Cambridge plant has created 200 jobs, with 200 more planned, while ATS will build a robotic welding cell.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario announced on December 11, 2026, at ATS Industrial Automation in Cambridge, that BWXT Canada has completed an $80 million expansion of its Cambridge facility and that ATS has won a $28.7 million contract for the Darlington New Nuclear Project."
+    },
+    {
+      "kind": "section",
+      "heading": "BWXT expansion",
+      "id": "bwxt-expansion"
+    },
+    {
+      "kind": "p",
+      "text": "The province said the expansion adds 55,000 square feet to BWXT's Cambridge facility and makes it home to the world's largest commercial nuclear clean room. The plant will manufacture the reactor pressure vessel for the first small modular reactor (SMR) at Darlington and 48 steam generators for the Pickering refurbishment."
+    },
+    {
+      "kind": "p",
+      "text": "The expansion has already created 200 high-skill jobs, from engineering and advanced welding to robotics and precision machining, and BWXT plans to hire 200 more workers in Cambridge over the next year, the province said."
+    },
+    {
+      "kind": "section",
+      "heading": "ATS contract",
+      "id": "ats-contract"
+    },
+    {
+      "kind": "p",
+      "text": "Through its $28.7 million contract, ATS Industrial Automation will design, fabricate, supply and install a robotic welding cell that automates welding of the steel plates assembled into the reactor building, according to the release."
+    },
+    {
+      "kind": "p",
+      "text": "The ATS contract is one of 10 contracts worth $185.5 million awarded to nine companies in southwestern Ontario for the project. Stephen Lecce, Minister of Energy and Mines, made the announcement in Cambridge."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Awards Contracts to Southwestern Ontario Manufacturers to Build G7's First Small Modular Reactor",
+      "url": "https://news.ontario.ca/en/release/1008397/ontario-awards-contracts-to-southwestern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "stratford-st-marys-library-holiday-break-mario-kart-dec-22-gingerbread-craft-dec-23",
+  "headline": "St. Marys library plans free holiday break activities, from Mario Kart on Dec. 22",
+  "dek": "The St. Marys Public Library lists a Mario Kart tournament, a gingerbread craft and a drop-in activity week from Dec. 28 to 30.",
+  "summary": "The St. Marys Public Library lists a Mario Kart tournament, a gingerbread craft and a drop-in activity week from Dec. 28 to 30.",
+  "tldr": [
+    "A Mario Kart Tournament is Dec. 22 and a BeaverBot Gingerbread Man Craft is Dec. 23.",
+    "Drop-In Holiday Activity Week runs Dec. 28 to 30 with colouring, crafts and a scavenger hunt.",
+    "The library is at 15 Church Street North, and holiday hours are on its website."
+  ],
+  "whyItMatters": "St. Marys families get free things to do during the school break.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "St. Marys library holiday break activities",
+  "seoDescription": "The St. Marys Public Library lists a Mario Kart tournament, a gingerbread craft and a drop-in activity week from Dec. 28 to 30.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of St. Marys said on Dec. 4, 2026 that the St. Marys Public Library is encouraging residents to visit before the holidays and explore the free resources available with a library card."
+    },
+    {
+      "kind": "p",
+      "text": "The library is offering several free drop-in activities for children and youth during the break. Young gamers can test their skills in a Mario Kart Tournament on Dec. 22, or create a festive BeaverBot Gingerbread Man Craft on Dec. 23."
+    },
+    {
+      "kind": "p",
+      "text": "Drop-In Holiday Activity Week runs from Dec. 28 to 30, with colouring, crafts and a library scavenger hunt."
+    },
+    {
+      "kind": "section",
+      "heading": "Beyond the collection",
+      "id": "beyond-the-collection"
+    },
+    {
+      "kind": "p",
+      "text": "The library says its collection includes books, movies, video games, eBooks, audiobooks and creative technology. It also provides digital resources, Makerspace technology and Library Plus items, and many digital resources remain available at any time."
+    },
+    {
+      "kind": "p",
+      "text": "Residents are encouraged to check the library website for holiday hours and closure information at townofstmarys.com/library. The library is at 15 Church Street North and can be reached at 519-284-2340 or library@town.stmarys.on.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of St. Marys",
+      "title": "Discover More at Your Library This Holiday Season",
+      "url": "https://www.townofstmarys.com/news/posts/discover-more-at-your-library-this-holiday-season/",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

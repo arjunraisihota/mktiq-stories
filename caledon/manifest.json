@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T18:00:30.214Z",
+ "version": "2026-12-15T05:53:59.060Z",
  "stories": [
   {
    "slug": "bolton-kin-santa-claus-parade-saturday-december-5-2026-11-am-route-highway-50-queen-street",
@@ -20,6 +20,11 @@
    "slug": "caledon-16673-mount-pleasant-road-nine-estate-lots",
    "v": "59f21f4f9e",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "caledon-albion-hills-cross-country-ski-season-jan-2-to-march-22-2027",
+   "v": "0b3bdb6f93",
+   "d": "2026-12-15"
   },
   {
    "slug": "caledon-amrize-pit-3-extension-17923-shaws-creek-road-sand-gravel-application-public-meeting-june-2",
@@ -52,6 +57,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "caledon-fire-protection-grant-2026-27-164850",
+   "v": "ef1fc8a025",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "caledon-future-development-zone-town-initiated-rezoning-new-urban-area-2051-fd-suffix-public-meeting-april-7",
    "v": "3a6c36020a",
    "d": "2026-03-25"
@@ -67,6 +77,16 @@
    "d": "2026-06-23"
   },
   {
+   "slug": "caledon-overnight-parking-2-to-6-am-winter-permit-pilot-southfields-mayfield-west",
+   "v": "efb14b714a",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "caledon-peel-invests-280000-children-youth-volunteer-mississauga-brampton-caledon",
+   "v": "9fd03878d6",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "caledon-sandhill-pumping-station-reservoir-feedermains-environmental-assessment",
    "v": "502555dfcc",
    "d": "2026-11-26"
@@ -75,6 +95,16 @@
    "slug": "caledon-village-library-branch-closes-jan-4-2027-renovation",
    "v": "9c3f9f8067",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "caledon-winterfest-jan-3-2027-mayfield-recreation-complex-free-skating-swimming",
+   "v": "fe5c58833a",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "orangeville-launches-three-redesigned-websites-town-tourism-library",
+   "v": "3b5ee220db",
+   "d": "2026-12-09"
   },
   {
    "slug": "peel-airport-road-sanitary-trunk-sewer-class-ea-notice-of-commencement",

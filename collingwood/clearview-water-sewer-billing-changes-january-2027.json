@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "collingwood Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "clearview-water-sewer-billing-changes-january-2027",
+  "headline": "Clearview water and sewer bills move to one cycle; some customers get no bill in March",
+  "dek": "Some Clearview water and sewer customers will get a one-month bill in February and no bill in March as billing is aligned.",
+  "summary": "Some Clearview water and sewer customers will get a one-month bill in February and no bill in March as billing is aligned.",
+  "tldr": [
+    "Clearview Township will move all water and sewer customers to one bi-monthly billing cycle from January to April 2027, and the bill changes apply only to customers in four service areas with listed account prefixes.",
+    "Affected customers get a one-month bill in February and no bill in March.",
+    "Rates do not change, and the amount paid for services does not increase."
+  ],
+  "whyItMatters": "Customers in Stayner East, Creemore West, New Lowell and Collingwoodlands with listed account prefixes may see a different bill pattern early in 2027.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-03",
+  "author": "collingwood Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Clearview water and sewer billing changes from January",
+  "seoDescription": "Some Clearview water and sewer customers will get a one-month bill in February and no bill in March as billing is aligned.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Clearview Township will move all water and sewer customers to a single bi-monthly billing cycle, according to a notice published December 3, 2026. The transition begins in January 2027 and will be complete by April 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Who is affected",
+      "id": "who-is-affected"
+    },
+    {
+      "kind": "p",
+      "text": "The change affects customers in Stayner East (account prefixes 010 to 019), Creemore West (023 and 024), New Lowell (030 to 034) and Collingwoodlands (050)."
+    },
+    {
+      "kind": "p",
+      "text": "The township said the change only affects when bills arrive during the transition. It does not change water and sewer rates or increase the amount customers pay."
+    },
+    {
+      "kind": "section",
+      "heading": "Transition schedule",
+      "id": "transition-schedule"
+    },
+    {
+      "kind": "p",
+      "text": "Affected customers will receive their regular bi-monthly bill in January 2027, a bill for one month of service in February, and no bill in March. Regular bi-monthly billing resumes for all customers in April."
+    },
+    {
+      "kind": "p",
+      "text": "Affected pre-authorized payment customers will see withdrawals in February, March and May 2027, then bi-monthly after that."
+    },
+    {
+      "kind": "p",
+      "text": "From April 2027, all customers will be billed in February, April, June, August, October and December. Questions can go to utilities@clearview.ca or 705-428-6230 ext. 239."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Clearview Township",
+      "title": "Notice – Water & Sewer Billing Changes Beginning January 2027",
+      "url": "https://www.clearview.ca/news-events-meetings/latest-news/notice-water-sewer-billing-changes-beginning-january-2027",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

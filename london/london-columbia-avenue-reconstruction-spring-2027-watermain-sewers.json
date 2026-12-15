@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-columbia-avenue-reconstruction-spring-2027-watermain-sewers",
+  "headline": "London plans full rebuild of Columbia Avenue, with construction from spring 2027",
+  "dek": "The City of London will replace the watermain, sewers, sidewalks and road surface on Columbia Avenue, with Council review planned for winter 2027.",
+  "summary": "The City of London will replace the watermain, sewers, sidewalks and road surface on Columbia Avenue, with Council review planned for winter 2027.",
+  "tldr": [
+    "London plans to reconstruct Columbia Avenue to replace aging underground pipes.",
+    "Work includes a new watermain, sanitary and storm sewers, sidewalks and a new asphalt road.",
+    "Construction is expected to start in spring 2027 and finish in fall 2027, with some cleanup in spring 2028."
+  ],
+  "whyItMatters": "Columbia Avenue residents will live with a full road reconstruction next year and can review the design drawings now.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "london Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Columbia Avenue rebuild in London starts spring 2027",
+  "seoDescription": "The City of London will replace the watermain, sewers, sidewalks and road surface on Columbia Avenue, with Council review planned for winter 2027.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London has posted the design drawings shared at its December 10, 2026 public update meeting on the Columbia Avenue Infrastructure Renewal Project. The Get Involved London project page was last updated on December 11."
+    },
+    {
+      "kind": "p",
+      "text": "The City plans to reconstruct Columbia Avenue to replace aging underground infrastructure that has passed its expected life."
+    },
+    {
+      "kind": "section",
+      "heading": "Proposed work",
+      "id": "proposed-work"
+    },
+    {
+      "kind": "p",
+      "text": "Work includes removing the road surface, curbs and gutters; replacing the watermain, sanitary sewer and storm sewer; replacing water services to the property line; partly replacing active private drain connections; replacing existing sidewalks and installing new sidewalk; new concrete curbs and gutters; a new asphalt road; and tree removals where necessary."
+    },
+    {
+      "kind": "section",
+      "heading": "Timeline",
+      "id": "timeline"
+    },
+    {
+      "kind": "p",
+      "text": "The City expects to finalize the design in winter 2026-2027, followed by Council review and approvals in winter 2027. Construction is expected to start in spring 2027, subject to tender and approvals, and be complete in fall 2027, with some cleanup expected in spring 2028."
+    },
+    {
+      "kind": "p",
+      "text": "The December 10 meeting was held at the Kinsmen Recreation Centre, 20 Granville Street. Residents with questions can contact the project team through the project page."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London (Get Involved London)",
+      "title": "Columbia Avenue Infrastructure Renewal Project",
+      "url": "https://getinvolved.london.ca/Columbia",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

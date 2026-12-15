@@ -1,10 +1,15 @@
 {
- "version": "2026-12-13T05:03:52.629Z",
+ "version": "2026-12-15T05:53:59.096Z",
  "stories": [
   {
    "slug": "county-of-simcoe-paramedic-food-toy-drive-ends-december-20-2026",
    "v": "ad1d44e476",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "georgian-bay-township-mayor-deputy-district-chair-muskoka",
+   "v": "e9b1351651",
+   "d": "2026-12-10"
   },
   {
    "slug": "georgian-college-midland-holiday-closure-december-23-january-4",
@@ -107,9 +112,24 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "midland-point-road-525-sewage-works-approval",
+   "v": "49feba25ee",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "midland-security-patrol-pilot-little-lake-park-downtown",
    "v": "0b9191dab1",
    "d": "2026-07-21"
+  },
+  {
+   "slug": "midland-tay-fire-departments-get-210-smoke-co-alarms-enbridge-project-zero",
+   "v": "4f49d6e219",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "midland-tay-township-fire-12-days-of-holiday-fire-safety-dec-12-23",
+   "v": "1e3e534a47",
+   "d": "2026-12-10"
   },
   {
    "slug": "midland-winter-overnight-parking-restrictions-nov-15-april-1",
@@ -127,9 +147,44 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "penetanguishene-community-safety-public-information-centre-jan-18-survey-by-jan-5",
+   "v": "9baf4b4fc3",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "penetanguishene-fox-street-emergency-closure-simcoe-to-brock-sewer-lateral-repair",
+   "v": "51006ae115",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "simcoe-county-council-2026-2030-sworn-in-midland-gordon",
    "v": "00ea0c17e2",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "tay-township-municipal-office-closed-dec-18-noon-to-2-pm-staff-event",
+   "v": "166db16572",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "tay-township-winter-active-living-classes-start-week-of-jan-4-yoga-pilates-zumba",
+   "v": "f5e21a359f",
+   "d": "2026-12-03"
+  },
+  {
+   "slug": "tiny-township-farlain-lake-cleared-for-normal-use-after-oil-spill-cleanup",
+   "v": "ce3ac7976d",
+   "d": "2026-11-26"
+  },
+  {
+   "slug": "tiny-township-short-term-rental-licence-renewal-1750-before-dec-31",
+   "v": "5576a47767",
+   "d": "2026-11-02"
+  },
+  {
+   "slug": "tiny-township-winter-road-closures-concessions-8-15-17-west-hall-road-stamp-sideroad",
+   "v": "ea26c093b8",
+   "d": "2026-11-02"
   },
   {
    "slug": "township-of-tiny-acting-cao-haley-leblond-robert-lamb-departure",

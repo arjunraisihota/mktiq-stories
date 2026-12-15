@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "sarnia Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "sarnia-lambton-ems-medical-priority-dispatch-system-911-calls",
+  "headline": "Lambton County 911 medical calls now sorted by urgency under new dispatch system",
+  "dek": "Callers may be asked more questions so dispatchers can send the right response. Less urgent calls may wait longer when demand is high.",
+  "summary": "Callers may be asked more questions so dispatchers can send the right response. Less urgent calls may wait longer when demand is high.",
+  "tldr": [
+    "Lambton County EMS dispatchers began using the Medical Priority Dispatch System on Nov. 18.",
+    "Cardiac arrest, trouble breathing, stroke symptoms, severe allergic reactions and unconsciousness still get top priority.",
+    "The system applies to medical emergencies only, not police or fire calls."
+  ],
+  "whyItMatters": "Sarnia residents calling 911 for a medical emergency may now be asked extra questions, and minor calls may wait longer at busy times.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "sarnia Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Lambton EMS adds Medical Priority Dispatch System",
+  "seoDescription": "Callers may be asked more questions so dispatchers can send the right response. Less urgent calls may wait longer when demand is high.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Ambulance Communication Officers who support Lambton County EMS began using the Medical Priority Dispatch System (MPDS) on November 18 to rank medical 911 calls by how urgent a patient's condition is, the County of Lambton said in its December 2026 This Month in Lambton update, published December 11."
+    },
+    {
+      "kind": "section",
+      "heading": "What changes for callers",
+      "id": "what-changes-for-callers"
+    },
+    {
+      "kind": "p",
+      "text": "People calling 911 for a medical emergency may be asked additional questions to help Ambulance Communications Officers choose the most appropriate response."
+    },
+    {
+      "kind": "p",
+      "text": "Life-threatening emergencies, including cardiac arrest, difficulty breathing, stroke symptoms, severe allergic reactions and unconsciousness, will continue to get the highest-priority response."
+    },
+    {
+      "kind": "section",
+      "heading": "Less urgent calls",
+      "id": "less-urgent-calls"
+    },
+    {
+      "kind": "p",
+      "text": "Lambton County EMS will keep responding to non-life-threatening calls. During periods of high demand, less urgent calls may see longer waits while paramedics respond to more critical emergencies. Dispatchers will keep monitoring calls and may give instructions or follow up if a patient's condition changes."
+    },
+    {
+      "kind": "p",
+      "text": "The system applies to medical emergencies only and does not affect police or fire calls. More information is at LambtonCounty.ca/EmergencyDispatchUpdates."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Lambton",
+      "title": "This Month in Lambton - December 2026",
+      "url": "https://www.lambtoncounty.ca/news/posts/this-month-in-lambton-december-2026/",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

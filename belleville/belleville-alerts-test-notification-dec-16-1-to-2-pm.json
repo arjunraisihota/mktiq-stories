@@ -1,0 +1,61 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "belleville Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "belleville-alerts-test-notification-dec-16-1-to-2-pm",
+  "headline": "Belleville Alerts test set for Dec. 16 between 1 and 2 p.m.",
+  "dek": "Belleville Fire and Emergency Services will test its emergency mass notification system; registered users will get a call or text marked as a test.",
+  "summary": "Belleville Fire and Emergency Services will test its emergency mass notification system; registered users will get a call or text marked as a test.",
+  "tldr": [
+    "Belleville Fire and Emergency Services will test Belleville Alerts on Wednesday, Dec. 16, between 1 and 2 p.m.",
+    "Only registered users will get an automated call or text, marked as a test.",
+    "Registration is free at Belleville.ca/Alerts, City Hall or Fire Station 1."
+  ],
+  "whyItMatters": "Residents who have not signed up can register before the test and be ready for a real emergency.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-09",
+  "author": "belleville Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Belleville Alerts Test Notification Dec. 16",
+  "seoDescription": "Belleville Fire and Emergency Services will test its emergency mass notification system; registered users will get a call or text marked as a test.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Belleville Fire and Emergency Services announced on Dec. 9, 2026, that it will test the City's emergency mass notification system, Belleville Alerts, on Wednesday, Dec. 16, between 1 and 2 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The test notification will be sent only to people who have registered for Belleville Alerts. Users will receive an automated phone call and/or text message marked as a test, indicating that no action is required."
+    },
+    {
+      "kind": "p",
+      "text": "If a real emergency happens during the scheduled test, the notification will say it is not a test, and emergency messaging will be posted to the City's website and social media channels. People unsure about a notification are encouraged to check those channels."
+    },
+    {
+      "kind": "p",
+      "text": "Belleville Alerts provides information on events such as major fires, significant weather events, shelter-in-place orders and boil water advisories. The City notes the information is specific to Belleville and should not be used as reliable information for surrounding communities."
+    },
+    {
+      "kind": "p",
+      "text": "People who have not registered can sign up online at Belleville.ca/Alerts, or in person at City Hall (169 Front St.) or Fire Station 1 (60 Bettes St.) during regular business hours. Registration is free."
+    },
+    {
+      "kind": "p",
+      "text": "For more information, contact alertsbelleville@belleville.ca or 613-967-3200 ext. 3029."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Belleville",
+      "title": "Upcoming Belleville Alerts Test Notification",
+      "url": "https://www.belleville.ca/news/posts/upcoming-belleville-alerts-test-notification/",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "kingston Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "loyalist-township-cataraqui-conservation-water-safety-statement-until-dec-21",
+  "headline": "Loyalist Township shares Cataraqui water safety statement, in effect to Dec. 21",
+  "dek": "Cataraqui Conservation urges caution near dams and fast-moving creeks. Widespread flooding is not expected, but low-lying areas may see pooling.",
+  "summary": "Cataraqui Conservation urges caution near dams and fast-moving creeks. Widespread flooding is not expected, but low-lying areas may see pooling.",
+  "tldr": [
+    "Cataraqui Conservation issued a water safety statement on Dec. 13 because 30 to 55 mm of rain was possible from Dec. 13 to 15.",
+    "Water levels could keep rising for several days on some creeks and lakes, and high flows are expected.",
+    "The statement is in effect until 11:59 p.m. on Monday, Dec. 21, 2026, unless updated sooner."
+  ],
+  "whyItMatters": "Residents of Loyalist Township, next to Kingston, should stay back from dams and fast water while creeks and lakes run high.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-13",
+  "author": "kingston Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Loyalist Township water safety statement through Dec. 21",
+  "seoDescription": "Cataraqui Conservation urges caution near dams and fast-moving creeks. Widespread flooding is not expected, but low-lying areas may see pooling.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Loyalist Township shared a Water Safety Statement from Cataraqui Conservation on December 13, 2026, advising residents and visitors to be careful around waterways as heavy rain moved through the area."
+    },
+    {
+      "kind": "section",
+      "heading": "The forecast",
+      "id": "the-forecast"
+    },
+    {
+      "kind": "p",
+      "text": "The statement said a major low-pressure system would bring rain, heavy at times, with 30 to 55 mm possible from December 13 through December 15. Most of the rain was expected on Monday, December 14."
+    },
+    {
+      "kind": "p",
+      "text": "Streamflows had recently fallen back to normal, but the ground remains saturated in some areas, which speeds up runoff. Water levels could keep rising for several days on some watercourses and lakes, and high flows are expected."
+    },
+    {
+      "kind": "section",
+      "heading": "Stay back from dams",
+      "id": "stay-back-from-dams"
+    },
+    {
+      "kind": "p",
+      "text": "Cataraqui Conservation is urging caution around all dams and fast-flowing watercourses. People should obey warning signs, keep away from booms, buoys and barriers, and stay well back from the water's edge above and below dams and hydroelectric stations. Creek banks and shorelines may be slippery."
+    },
+    {
+      "kind": "p",
+      "text": "Widespread flooding is not expected, but localized flooding of low-lying areas and pooling on roads are possible. Anyone who sees flooding or needs help should contact their local municipality first."
+    },
+    {
+      "kind": "p",
+      "text": "The statement remains in effect until 11:59 p.m. on Monday, December 21, 2026, unless it is updated sooner."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Loyalist Township",
+      "title": "Water Safety Statement Issued",
+      "url": "https://www.loyalist.ca/news/posts/water-safety-statement-issued/",
+      "published": "2026-12-13",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

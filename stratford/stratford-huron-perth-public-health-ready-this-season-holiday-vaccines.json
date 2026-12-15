@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "stratford-huron-perth-public-health-ready-this-season-holiday-vaccines",
+  "headline": "Huron Perth Public Health urges vaccines before holiday gatherings",
+  "dek": "The Stratford-based health unit joined southwestern Ontario units in the Ready This Season immunization campaign.",
+  "summary": "The Stratford-based health unit joined southwestern Ontario units in the Ready This Season immunization campaign.",
+  "tldr": [
+    "Huron Perth Public Health joined other southwestern Ontario health units in the Ready This Season campaign.",
+    "The campaign asks people to consider respiratory season vaccines as one way to protect themselves and others.",
+    "Health care providers, pharmacists and the local health unit can answer questions about what is recommended."
+  ],
+  "whyItMatters": "Stratford families gathering over the holidays can check which respiratory vaccines are recommended for them.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-30",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Huron Perth health unit urges holiday-season vaccines",
+  "seoDescription": "The Stratford-based health unit joined southwestern Ontario units in the Ready This Season immunization campaign.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Huron Perth Public Health and other public health units across southwestern Ontario are encouraging residents to consider immunization this respiratory illness season, the health unit said on November 30, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The Ready This Season campaign, supported by medical officers of health across the region, asks people to think about their own reasons for staying healthy, learn about their immunization options and make an informed choice."
+    },
+    {
+      "kind": "section",
+      "heading": "Local message",
+      "id": "local-message"
+    },
+    {
+      "kind": "p",
+      "text": "Dr. Miriam Klassen, medical officer of health for Huron Perth Public Health, said her holiday season includes family across several generations, and she encourages relatives of all ages to take the immunizations recommended for their age and circumstances."
+    },
+    {
+      "kind": "p",
+      "text": "Other medical officers of health in the campaign said vaccination lowers the chance of getting sick and helps reduce the spread of illness as people spend more time indoors and gather for holiday celebrations."
+    },
+    {
+      "kind": "section",
+      "heading": "Where to get answers",
+      "id": "where-to-get-answers"
+    },
+    {
+      "kind": "p",
+      "text": "A health care provider, pharmacist or the local health unit can explain the benefits and possible risks of immunization and what is recommended. More information is at readythisseason.ca. The health unit's Perth office is at 653 West Gore St. in Stratford."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Huron Perth Public Health",
+      "title": "Local public health units ask: What does being ready this season mean to you?",
+      "url": "https://www.hpph.ca/news/posts/local-public-health-units-ask-what-does-being-ready-this-season-mean-to-you/",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

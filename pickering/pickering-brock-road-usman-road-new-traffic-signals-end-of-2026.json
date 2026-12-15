@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "pickering-brock-road-usman-road-new-traffic-signals-end-of-2026",
+  "headline": "New traffic signals coming to Brock Road and Usman Road in Pickering",
+  "dek": "Durham Region said in October that signals at the intersection were expected to be working by the end of 2026, with construction running until December.",
+  "summary": "Durham Region said in October that signals at the intersection were expected to be working by the end of 2026, with construction running until December.",
+  "tldr": [
+    "Durham Region announced on Oct. 16, 2026, that it is adding traffic signals at Brock Road and Usman Road in Pickering.",
+    "The signals were anticipated to be in operation by the end of the year, with construction ongoing until December 2026.",
+    "The work is part of the Region's Vision Zero road safety plan."
+  ],
+  "whyItMatters": "The signals will give drivers and pedestrians a controlled crossing on a busy stretch of Brock Road.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-10-16",
+  "author": "PickeringIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pickering Brock Road at Usman Road Gets Traffic Signals",
+  "seoDescription": "Durham Region said in October that signals at the intersection were expected to be working by the end of 2026, with construction running until December.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Region of Durham announced on Oct. 16, 2026, that it is adding new traffic control signals at the intersection of Brock Road (Regional Road 1) and Usman Road in Pickering."
+    },
+    {
+      "kind": "p",
+      "text": "As of the notice, construction was ongoing until December 2026, and the signals were anticipated to be in operation by the end of the year."
+    },
+    {
+      "kind": "section",
+      "heading": "Why",
+      "id": "why"
+    },
+    {
+      "kind": "p",
+      "text": "The Region said the signals are meant to improve safety for pedestrians and motorists by providing a controlled intersection, as part of its Vision Zero plan to eliminate deaths and serious injuries on Durham roads."
+    },
+    {
+      "kind": "section",
+      "heading": "While work continues",
+      "id": "while-work-continues"
+    },
+    {
+      "kind": "p",
+      "text": "Drivers are asked to use caution for the safety of pedestrians, cyclists and work crews. A live map of construction and traffic information is at durham.ca/TrafficWatch."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "New traffic control signals being installed at the intersection of Brock Road (Regional Road 1) at Usman Road in Pickering",
+      "url": "https://www.durham.ca/news/posts/new-traffic-control-signals-being-installed-at-the-intersection-of-brock-road-regional-road-1-at-usman-road-in-pickering/",
+      "published": "2026-10-16",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14T20:14:27.645Z",
+ "version": "2026-12-15T05:53:58.851Z",
  "stories": [
   {
    "slug": "things-to-do-windsor-this-weekend-dec-11-13-2026",
@@ -7,9 +7,29 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "windsor-1880-assumption-street-19-storey-204-units-application",
+   "v": "9e9e83d014",
+   "d": "2026-11-24"
+  },
+  {
+   "slug": "windsor-670-690-north-talbot-road-63-townhomes-subdivision-application",
+   "v": "5e3edfd1ef",
+   "d": "2026-11-17"
+  },
+  {
+   "slug": "windsor-achf-2027-funding-rounds-jurors-deadline-jan-4",
+   "v": "0d3ec70863",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "windsor-amherstburg-fire-department-5000-enbridge-training-materials",
    "v": "c47017cb37",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "windsor-banwell-gardens-care-centre-192-beds-groundbreaking",
+   "v": "2d3095eabc",
+   "d": "2026-11-20"
   },
   {
    "slug": "windsor-bright-lights-windsor-jackson-park-nightly-to-jan-7-free-parking-train-market-fridays-saturdays",
@@ -19,6 +39,11 @@
   {
    "slug": "windsor-catholic-high-school-grade-8-open-houses-december-9-10-15",
    "v": "d8bf3191a7",
+   "d": "2026-11-30"
+  },
+  {
+   "slug": "windsor-council-awards-h4-housing-hub-contract-400-wyandotte-150-beds",
+   "v": "c29fda2e33",
    "d": "2026-11-30"
   },
   {
@@ -35,6 +60,21 @@
    "slug": "windsor-essex-county-council-2027-budget-2-79-percent-tax-rate-increase-150-9-million-ewems-ambulances",
    "v": "90fd771e73",
    "d": "2026-12-02"
+  },
+  {
+   "slug": "windsor-essex-health-unit-c-auris-surveillance-extended-to-2027",
+   "v": "ec94603c27",
+   "d": "2026-12-10"
+  },
+  {
+   "slug": "windsor-essex-health-unit-ready-this-season-vaccination-campaign",
+   "v": "37434add6b",
+   "d": "2026-11-30"
+  },
+  {
+   "slug": "windsor-fancsy-family-hospital-design-presentation-meetings-final-proposals-mid-2027",
+   "v": "a76b71c2fe",
+   "d": "2026-12-14"
   },
   {
    "slug": "windsor-fancsy-family-hospital-phase-1-construction-first-concrete-pour-parking-garage",
@@ -77,9 +117,19 @@
    "d": "2026-11-24"
   },
   {
+   "slug": "windsor-highway-3-essex-leamington-four-lanes-open",
+   "v": "2c85a4e252",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "windsor-hotel-dieu-grace-rtms-treatment-resistant-depression-provincial-funding-prince-road",
    "v": "09e22aec41",
    "d": "2026-09-01"
+  },
+  {
+   "slug": "windsor-intends-to-designate-all-saints-church-central-united-je-benson-school",
+   "v": "28ffe4049d",
+   "d": "2026-12-11"
   },
   {
    "slug": "windsor-kingsville-2027-budget-information-sessions-december-17-21",
@@ -187,9 +237,29 @@
    "d": "2026-11-30"
   },
   {
+   "slug": "windsor-public-works-winter-tips-plows-5-cm-sidewalks-12-hours",
+   "v": "d531d10a4c",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "windsor-regional-erie-shores-emergency-department-gridlock-dec-14",
+   "v": "2a63dbff57",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "windsor-regional-hospital-flu-outbreak-visitor-limits",
    "v": "b6a132dd8f",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "windsor-regional-hospital-organ-tissue-donation-awards-14-donors-41-organs",
+   "v": "a60675b128",
+   "d": "2026-11-30"
+  },
+  {
+   "slug": "windsor-santas-holiday-skate-and-donate-city-hall-square-dec-17",
+   "v": "a64c449109",
+   "d": "2026-12-14"
   },
   {
    "slug": "windsor-siu-investigating-pedestrian-struck-university-avenue-west-california-avenue-december-2-2026",
@@ -217,6 +287,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "windsor-st-clair-college-libro-19720-grant-cice-financial-futures-through-food",
+   "v": "b8b540b5a9",
+   "d": "2026-12-01"
+  },
+  {
    "slug": "windsor-st-clair-college-projects-3-6-million-operating-surplus-2026-27",
    "v": "0b4e0fe7e9",
    "d": "2026-11-26"
@@ -227,6 +302,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "windsor-st-clair-college-vet-tech-2027-calendar-adoptable-cats-dogs-15",
+   "v": "94412c4c6e",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "windsor-st-josephs-catholic-high-school-eight-room-addition-opens-five-months-early",
    "v": "9c0f3d6e83",
    "d": "2026-09-04"
@@ -235,6 +315,16 @@
    "slug": "windsor-tecumseh-parks-recreation-master-plan-update-council-december-8",
    "v": "4f4f07a017",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "windsor-university-of-windsor-9930-donations-childrens-aid-foundation-holiday-program",
+   "v": "beb521c5ae",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "windsor-university-of-windsor-art-students-holiday-murals-ronald-mcdonald-house",
+   "v": "23ce48df9b",
+   "d": "2026-12-14"
   },
   {
    "slug": "windsor-wrh-cancer-centre-patients-kildare-road-shuttle-parking-metropolitan-campus",

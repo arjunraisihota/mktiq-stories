@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "hamilton Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "hamilton-gh-power-4-million-hydrogen-innovation-fund",
+  "headline": "Hamilton's GH Power gets $4 million to develop aluminum-water hydrogen reactor",
+  "dek": "The Hydrogen Innovation Fund money will help GH Power develop a reactor that turns recycled aluminum into hydrogen at its Hamilton facility.",
+  "summary": "The Hydrogen Innovation Fund money will help GH Power develop a reactor that turns recycled aluminum into hydrogen at its Hamilton facility.",
+  "tldr": [
+    "GH Power in Hamilton is receiving $4 million from Ontario's Hydrogen Innovation Fund.",
+    "The company is developing an aluminum-water reactor to produce low-carbon hydrogen.",
+    "It is the largest of five grants totalling $11.14 million over three years."
+  ],
+  "whyItMatters": "The grant supports a Hamilton company developing a new energy technology at a local facility.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "hamilton Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton's GH Power gets $4M for hydrogen reactor",
+  "seoDescription": "The Hydrogen Innovation Fund money will help GH Power develop a reactor that turns recycled aluminum into hydrogen at its Hamilton facility.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario announced in Hamilton on December 4, 2026, that GH Power in Hamilton is receiving $4 million through the Hydrogen Innovation Fund to develop an aluminum-water reactor to produce low-carbon hydrogen."
+    },
+    {
+      "kind": "p",
+      "text": "The province is investing $11.14 million over the next three years in five projects through the fund. GH Power's $4 million is the largest of the five awards."
+    },
+    {
+      "kind": "section",
+      "heading": "What the money will do",
+      "id": "what-the-money-will-do"
+    },
+    {
+      "kind": "p",
+      "text": "In a statement included in the release, GH Power's chief executive said the investment will accelerate the development of the company's Hamilton facility, where it is transforming recycled aluminum into hydrogen, thermal energy and alumina products."
+    },
+    {
+      "kind": "section",
+      "heading": "How projects were picked",
+      "id": "how-projects-were-picked"
+    },
+    {
+      "kind": "p",
+      "text": "The province said funding was awarded through a competitive evaluation process focused on high-impact proposals, and that the selection criteria also prioritized projects led by Canadian companies."
+    },
+    {
+      "kind": "p",
+      "text": "Other recipients include projects in Waterloo, the Sarnia area, Niagara Falls and Malton."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Invests More Than $11 Million to Advance Hydrogen Innovation Across the Province",
+      "url": "https://news.ontario.ca/en/release/1008360/ontario-invests-more-than-11-million-to-advance-hydrogen-innovation-across-the-province",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "windsor-highway-3-essex-leamington-four-lanes-open",
+  "headline": "Highway 3 now four lanes from Leamington to Windsor after Essex widening",
+  "dek": "All four lanes between Essex and Leamington opened Dec. 10, giving a continuous four-lane route into Windsor, the province says.",
+  "summary": "All four lanes between Essex and Leamington opened Dec. 10, giving a continuous four-lane route into Windsor, the province says.",
+  "tldr": [
+    "All four lanes of Highway 3 between Essex and Leamington opened to traffic on Dec. 10, 2026.",
+    "The project widened 15.6 kilometres of highway from two to four lanes.",
+    "The province says Highway 3 is now four lanes from Leamington through Kingsville and Essex into Windsor."
+  ],
+  "whyItMatters": "Highway 3 is a main route linking Windsor with Essex County communities and the U.S. border.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "windsor Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Highway 3 widening done between Essex and Leamington",
+  "seoDescription": "All four lanes between Essex and Leamington opened Dec. 10, giving a continuous four-lane route into Windsor, the province says.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 11, 2026, that it has completed the expansion of Highway 3 between Essex and Leamington, with all four lanes open to traffic as of December 10, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The project widened 15.6 kilometres of highway from two to four lanes. The province said the highway now provides a continuous four-lane route from Leamington, through Kingsville and Essex, into Windsor and the U.S. border."
+    },
+    {
+      "kind": "section",
+      "heading": "What was built",
+      "id": "what-was-built"
+    },
+    {
+      "kind": "p",
+      "text": "The work included a wide median separating eastbound and westbound traffic, the realignment of several side roads, five expanded intersections and new traffic signals at three intersections, according to the release."
+    },
+    {
+      "kind": "section",
+      "heading": "Traffic and jobs",
+      "id": "traffic-and-jobs"
+    },
+    {
+      "kind": "p",
+      "text": "Up to 17,300 vehicles travel along Highway 3 every day, the province said. It said construction supported about 200 jobs annually over the past three and a half years."
+    },
+    {
+      "kind": "p",
+      "text": "Prabmeet Sarkaria, Minister of Transportation, said in the release that families and businesses across Essex County had waited nearly two decades for a wider Highway 3."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Completes Expansion of Highway 3 Between Essex and Leamington",
+      "url": "https://news.ontario.ca/en/release/1008400/ontario-completes-expansion-of-highway-3-between-essex-and-leamington",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

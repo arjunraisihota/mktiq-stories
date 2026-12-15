@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "hamilton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "hamilton-conservation-authority-flood-watch-dec-14-rain-until-dec-16",
+  "headline": "Hamilton Conservation Authority issues flood watch through Dec. 16",
+  "dek": "The Hamilton Conservation Authority expects 21 to 40 mm of rain on Monday, Dec. 14, and warns of significant watercourse flooding potential.",
+  "summary": "The Hamilton Conservation Authority expects 21 to 40 mm of rain on Monday, Dec. 14, and warns of significant watercourse flooding potential.",
+  "tldr": [
+    "A flood watch for inland lakes and rivers is in effect until Wednesday, Dec. 16, 2026, at 4:30 p.m.",
+    "The Hamilton area could get 21 to 40 mm of rain on Monday, Dec. 14, after 5 to 15 mm on Sunday.",
+    "Residents should stay away from bridges, culverts and dams and keep children and pets away from water."
+  ],
+  "whyItMatters": "Heavy rain could raise streams across the Hamilton watershed, so low-lying properties and creek banks need extra caution.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-12",
+  "author": "hamilton Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton flood watch in effect until Dec. 16",
+  "seoDescription": "The Hamilton Conservation Authority expects 21 to 40 mm of rain on Monday, Dec. 14, and warns of significant watercourse flooding potential.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Hamilton Conservation Authority (HCA) issued a flood watch for inland lake and river flooding on Dec. 12, 2026, advising that water levels and flows in all watercourses in its watershed are expected to increase significantly because of rain forecast for Monday, Dec. 14."
+    },
+    {
+      "kind": "p",
+      "text": "HCA said the Hamilton area is expected to receive between 21 and 40 mm of total rain on Monday, Dec. 14. Ahead of that, between 5 and 15 mm is expected on Sunday, Dec. 13. Significant watercourse flooding has potential to occur, along with significant water safety concerns and localized flooding of low-lying areas that typically flood during higher water levels."
+    },
+    {
+      "kind": "p",
+      "text": "HCA said there is considerable uncertainty about the amount of rain and the resulting watercourse conditions, and that staff continue to monitor conditions closely. At the time of the message, water levels and flows were slightly elevated, with no significant flooding or water safety concerns in any watercourse."
+    },
+    {
+      "kind": "section",
+      "heading": "Safety advice",
+      "id": "safety-advice"
+    },
+    {
+      "kind": "p",
+      "text": "HCA reminded residents to exercise caution near all water bodies and structures such as bridges, culverts and dams. Above-normal water levels, faster-moving water, rapidly changing levels and slippery banks may pose significant hazards. Adults are advised to keep children and pets away from water bodies."
+    },
+    {
+      "kind": "p",
+      "text": "The message is in effect until Wednesday, Dec. 16, 2026, at 4:30 p.m., by which time it will either be updated or cancelled. HCA said it will issue updates before then as needed."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton Conservation Authority",
+      "title": "FLOOD WATCH – Inland Lake and River Flooding – December 12, 2026",
+      "url": "https://conservationhamilton.ca/flood-watch-inland-lake-and-river-dec-12/",
+      "published": "2026-12-12",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

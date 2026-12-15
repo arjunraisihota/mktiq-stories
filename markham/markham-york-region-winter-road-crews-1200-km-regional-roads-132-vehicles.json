@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "markham-york-region-winter-road-crews-1200-km-regional-roads-132-vehicles",
+  "headline": "York Region crews ready to keep 1,200 km of regional roads clear, including in Markham",
+  "dek": "The Region's fleet of 132 vehicles includes 125 plow trucks and seven brine trucks.",
+  "summary": "The Region's fleet of 132 vehicles includes 125 plow trucks and seven brine trucks.",
+  "tldr": [
+    "York Region crews maintain about 1,200 kilometres of regional roads.",
+    "The fleet has 132 vehicles, including 125 plow trucks and seven brine trucks.",
+    "Regional roads carry more than 2.6 million vehicle trips a day."
+  ],
+  "whyItMatters": "Drivers in Markham who use regional roads can see how crews prepare and what they can do to travel safely.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-04",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "York Region Winter Maintenance Plan Explained",
+  "seoDescription": "The Region's fleet of 132 vehicles includes 125 plow trucks and seven brine trucks.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "York Region said on Dec. 4, 2026, that its crews are preparing to keep approximately 1,200 kilometres of regional roads safe through snow, ice and freezing temperatures across the region, including in Markham."
+    },
+    {
+      "kind": "p",
+      "text": "Regional roads carry more than 2.6 million vehicle trips daily across York Region's nine municipalities, and crews work around the clock during the winter season."
+    },
+    {
+      "kind": "section",
+      "heading": "How crews prepare",
+      "id": "how-crews-prepare"
+    },
+    {
+      "kind": "p",
+      "text": "When conditions allow, crews apply liquid salt brine before a storm to help prevent snow and ice from bonding to the road. The winter maintenance fleet includes 132 vehicles, including 125 plow trucks and seven brine trucks. After a storm, crews begin cleanup, including snow removal where space is limited."
+    },
+    {
+      "kind": "section",
+      "heading": "Travel tips",
+      "id": "travel-tips"
+    },
+    {
+      "kind": "p",
+      "text": "The Region advises drivers to stay off the roads during extreme weather if possible, take York Region Transit, allow extra time, use winter tires and clear snow, ice and frost from windows, lights and the roof. Drivers should stay back from snowplows, avoid blind spots and never try to pass a plow."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "York Region",
+      "title": "Keeping York Region moving through winter weather",
+      "url": "https://www.york.ca/newsroom/news/keeping-york-region-moving-through-winter-weather",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

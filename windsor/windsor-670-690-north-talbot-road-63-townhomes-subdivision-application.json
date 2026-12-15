@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "windsor-670-690-north-talbot-road-63-townhomes-subdivision-application",
+  "headline": "Three houses and 63 townhomes proposed at 670 and 690 North Talbot Road in Windsor",
+  "dek": "A draft plan of subdivision would create three single-detached lots and 63 two-storey condominium townhomes off an extended Silverdale Drive.",
+  "summary": "A draft plan of subdivision would create three single-detached lots and 63 two-storey condominium townhomes off an extended Silverdale Drive.",
+  "tldr": [
+    "The plan includes three single-detached lots on North Talbot Road and 63 townhome units in two blocks.",
+    "Silverdale Drive would be extended and end in a cul-de-sac.",
+    "A rezoning to Residential District 2.3 is requested to permit the townhomes."
+  ],
+  "whyItMatters": "The proposal would add dozens of homes and a new road link in this part of Windsor.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-17",
+  "author": "windsor Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor: 63 townhomes proposed on North Talbot Road",
+  "seoDescription": "A draft plan of subdivision would create three single-detached lots and 63 two-storey condominium townhomes off an extended Silverdale Drive.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Windsor's current development applications page, last updated Nov. 17, 2026, lists a draft plan of subdivision and zoning bylaw amendment for 670 and 690 North Talbot Road (files Z 030-26 and SDN 003-26)."
+    },
+    {
+      "kind": "p",
+      "text": "The plan calls for three lots fronting North Talbot Road for three single-detached homes, and two blocks with a total of 63 two-storey condominium townhome units, each with an attached garage and a parking space. A new extension of Silverdale Drive would end in a cul-de-sac, with one block held as a land reserve."
+    },
+    {
+      "kind": "p",
+      "text": "Block 4, south of the extension, would have six four-unit buildings with 28 units. Block 5, north of the extension, would have five six-unit buildings and one five-unit building, for 35 units. Both blocks would front private roads connecting to Silverdale Drive."
+    },
+    {
+      "kind": "p",
+      "text": "A total of 141 on-site parking spaces are proposed, including eight visitor spaces in Block 4 and seven in Block 5. No bicycle parking is proposed. The two existing single-detached homes and accessory structures would be demolished."
+    },
+    {
+      "kind": "section",
+      "heading": "Zoning",
+      "id": "zoning"
+    },
+    {
+      "kind": "p",
+      "text": "The existing RD1.4 zoning along North Talbot Road already permits the single-detached homes. The applicant is asking to rezone the rest of the land from RD1.4 and HRD1.2 to Residential District 2.3 (RD2.3) to permit townhomes. The townhome blocks would be subject to site plan control. General questions can go to 311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Windsor",
+      "title": "670 and 690 North Talbot Road",
+      "url": "https://www.citywindsor.ca/residents/planning/land-development/development-applications/current-development-applications/670-and-690-north-talbot-road",
+      "published": "2026-11-17",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

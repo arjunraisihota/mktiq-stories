@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "london-bos-innovations-9-million-smr-welding-contract",
+  "headline": "London's BOS Innovations wins $9.2-million contract for Darlington reactor work",
+  "dek": "The London company will build a robotic stud-welding cell for steel modules used in Ontario's first small modular reactor, the province says.",
+  "summary": "The London company will build a robotic stud-welding cell for steel modules used in Ontario's first small modular reactor, the province says.",
+  "tldr": [
+    "BOS Innovations, located in London, has been awarded a $9.2 million contract, the province said.",
+    "It will design, build and install a robotic stud-welding cell for diaphragm plate steel composite modules.",
+    "The modules will be shipped to the Darlington site for assembly into the reactor building."
+  ],
+  "whyItMatters": "A London manufacturer is part of the supply chain for Ontario's first small modular reactor.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "london Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London firm BOS Innovations wins $9.2M reactor contract",
+  "seoDescription": "The London company will build a robotic stud-welding cell for steel modules used in Ontario's first small modular reactor, the province says.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Government of Ontario said on December 11, 2026, that London-based BOS Innovations has been awarded a $9.2 million contract for Ontario Power Generation's Darlington New Nuclear Project, where the first small modular reactor in the G7 is being built."
+    },
+    {
+      "kind": "section",
+      "heading": "The work",
+      "id": "the-work"
+    },
+    {
+      "kind": "p",
+      "text": "According to the province, BOS Innovations will design, fabricate, supply and install a robotic stud-welding cell for diaphragm plate steel composite modules. The fully automated system will weld steel studs onto the modules, helping speed up their fabrication before they are shipped to the Darlington site for assembly into the reactor building."
+    },
+    {
+      "kind": "section",
+      "heading": "Part of a larger package",
+      "id": "part-of-a-larger-package"
+    },
+    {
+      "kind": "p",
+      "text": "The London contract is one of 10 contracts awarded to nine companies in southwestern Ontario. The province said the contracts will add more than $185.5 million to Ontario's GDP."
+    },
+    {
+      "kind": "p",
+      "text": "Construction continues at the Darlington site, where the province said the 2.1-million-pound reactor basement has been placed and work is progressing on the reactor and turbine buildings."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Ontario",
+      "title": "Ontario Awards 10 Contracts to Southwestern Manufacturers to Build G7’s First Small Modular Reactor",
+      "url": "https://news.ontario.ca/en/backgrounder/1008396/ontario-awards-10-contracts-to-southwestern-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

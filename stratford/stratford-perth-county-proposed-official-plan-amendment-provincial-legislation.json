@@ -1,0 +1,49 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "stratford-perth-county-proposed-official-plan-amendment-provincial-legislation",
+  "headline": "Perth County proposes Official Plan amendment to match new provincial legislation",
+  "dek": "The County says the amendment would improve clarity and consistency of wording and mapping in the plan; details are on its planning applications page.",
+  "summary": "The County says the amendment would improve clarity and consistency of wording and mapping in the plan; details are on its planning applications page.",
+  "tldr": [
+    "Perth County has proposed an Official Plan amendment.",
+    "It aims for clearer, more consistent wording and mapping.",
+    "The changes align the plan with new provincial legislation."
+  ],
+  "whyItMatters": "Stratford-area residents can review how the County plan is being updated.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-02",
+  "author": "StratfordIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Perth County proposed Official Plan amendment",
+  "seoDescription": "The County says the amendment would improve clarity and consistency of wording and mapping in the plan; details are on its planning applications page.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Perth County said in a public notice dated Dec. 2, 2026 that an Official Plan Amendment has been proposed by the County of Perth."
+    },
+    {
+      "kind": "p",
+      "text": "The County says the amendment is intended to provide improved clarity and consistency of wording and mapping within the plan, and to align the plan with new provincial legislation."
+    },
+    {
+      "kind": "p",
+      "text": "Residents who want more detail can visit www.perthcounty.ca/currentplanningapplications. The County Administration Office is at 1 Huron Street, Stratford, and its phone number is 519-271-0531."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Perth",
+      "title": "Public Notice: Proposed Official Plan Amendment",
+      "url": "https://www.perthcounty.ca/news-public-notices/posts/public-notice-proposed-official-plan-amendment/",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

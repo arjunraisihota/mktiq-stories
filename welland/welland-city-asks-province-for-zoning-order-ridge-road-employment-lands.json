@@ -1,0 +1,72 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "welland-city-asks-province-for-zoning-order-ridge-road-employment-lands",
+  "headline": "Welland asks province for zoning order on 25 hectares of Ridge Road land",
+  "dek": "Ontario is taking comments until Jan. 23 on Welland's request for a zoning order covering 432 and 476 Ridge Road east of Highway 140.",
+  "summary": "Ontario is taking comments until Jan. 23 on Welland's request for a zoning order covering 432 and 476 Ridge Road east of Highway 140.",
+  "tldr": [
+    "The City of Welland has asked the province for a Minister's Zoning Order on about 25.4 hectares at 432 and 476 Ridge Road.",
+    "The order would apply the city's General Economic Centre zone to most of the land to allow an employment and manufacturing development.",
+    "The province posted the request on Dec. 14, 2026, and is taking comments until Jan. 23, 2027."
+  ],
+  "whyItMatters": "The request would change how a large, mostly agricultural block east of Highway 140 can be used, and residents can comment before Jan. 23.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "WellandIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Welland seeks MZO for Ridge Road employment lands",
+  "seoDescription": "Ontario is taking comments until Jan. 23 on Welland's request for a zoning order covering 432 and 476 Ridge Road east of Highway 140.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Ontario Ministry of Municipal Affairs and Housing said on Dec. 14, 2026, that it has received a request from the City of Welland for a Minister's Zoning Order to facilitate an employment and manufacturing development, according to a notice posted on the Environmental Registry of Ontario."
+    },
+    {
+      "kind": "section",
+      "heading": "The lands",
+      "id": "the-lands"
+    },
+    {
+      "kind": "p",
+      "text": "The request covers 432 Ridge Road and 476 Ridge Road, including the adjacent unopened road allowance known as Strawn Road between Ridge Road and Buchner Road. The lands total approximately 25.4 hectares and are generally located east of Highway 140, between Ridge Road and Buchner Road."
+    },
+    {
+      "kind": "p",
+      "text": "The ministry describes the lands as predominantly agricultural, with a residential dwelling and remnant farm buildings on 432 Ridge Road and a wetland and woodland bisecting the northern portion of 476 Ridge Road. They are designated Agricultural and Environmental Protection in the City of Welland Official Plan. About 10 hectares are designated as a settlement area and Future Employment Area in the Region of Niagara Official Plan."
+    },
+    {
+      "kind": "section",
+      "heading": "What the order would allow",
+      "id": "what-the-order-would-allow"
+    },
+    {
+      "kind": "p",
+      "text": "The requested order would apply the city's General Economic Centre (GEC) zone to the majority of the lands. That zone permits a range of employment uses such as industrial, research and development and warehousing, as well as commercial uses such as office, hotel and service commercial. An Environmental Protection overlay would apply to a small portion of 476 Ridge Road to protect existing woodlands and wetlands."
+    },
+    {
+      "kind": "section",
+      "heading": "How to comment",
+      "id": "how-to-comment"
+    },
+    {
+      "kind": "p",
+      "text": "The ministry is seeking feedback on whether the request should be considered, including any potential environmental risks, financial impacts on the municipality or implications for other approved developments. Comments can be submitted through ERO number 026-1144 until 11:59 p.m. on Jan. 23, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Environmental Registry of Ontario (Ministry of Municipal Affairs and Housing)",
+      "title": "Request for a Minister's Zoning Order for an Employment and Manufacturing Development in the City of Welland",
+      "url": "https://ero.ontario.ca/notice/026-1144",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

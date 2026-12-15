@@ -1,0 +1,58 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "grimsby-206-210-main-street-east-six-single-detached-lots",
+  "headline": "Grimsby proposal would split two Main Street East blocks into six house lots",
+  "dek": "A zoning change and part lot control exemption would allow six single-detached homes on two subdivision blocks.",
+  "summary": "A zoning change and part lot control exemption would allow six single-detached homes on two subdivision blocks.",
+  "tldr": [
+    "A proposal would divide 206 and 210 Main Street East into six residential parcels.",
+    "Each parcel would hold one single-detached home.",
+    "A public meeting date has not been set."
+  ],
+  "whyItMatters": "The proposal would add six new homes on Main Street East in Grimsby.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Six house lots proposed at 206-210 Main Street East",
+  "seoDescription": "A zoning change and part lot control exemption would allow six single-detached homes on two subdivision blocks.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby lists an application for a zoning by-law amendment (26Z-16-2603) and part lot control exemption for 206 and 210 Main Street East on its current planning applications page, checked on December 15, 2026. The applicant is a numbered Ontario company."
+    },
+    {
+      "kind": "p",
+      "text": "The proposal would divide two subdivision blocks, Block 82 and Block 83 of plan 30M-236, into six conveyable residential parcels, three on each block. Each parcel would contain one single-detached home."
+    },
+    {
+      "kind": "section",
+      "heading": "Zoning change",
+      "id": "zoning-change"
+    },
+    {
+      "kind": "p",
+      "text": "The zoning amendment would rezone the lands from Neighbourhood Development (ND) to Residential Detached 4 (RD4), with site-specific exemptions covering lot coverage, front yard, yard encroachments, garage projections, garage width and driveway width."
+    },
+    {
+      "kind": "p",
+      "text": "The public meeting date is to be determined. Questions can go to planning@grimsby.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Current Planning Applications",
+      "url": "https://www.grimsby.ca/town-hall/official-plan-and-zoning/current-planning-applications/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

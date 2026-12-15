@@ -1,0 +1,72 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "peterborough Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "peterborough-prhc-long-term-care-respiratory-outbreaks-dec-14",
+  "headline": "Respiratory outbreaks declared on two PRHC units and at Peterborough care homes",
+  "dek": "Lakelands Public Health lists influenza A and COVID-19 outbreaks on PRHC units and several respiratory outbreaks at long-term care and retirement homes.",
+  "summary": "Lakelands Public Health lists influenza A and COVID-19 outbreaks on PRHC units and several respiratory outbreaks at long-term care and retirement homes.",
+  "tldr": [
+    "Outbreaks were declared Dec. 11 on PRHC's GABU unit (influenza A) and Unit B6 (COVID-19).",
+    "St. Joseph's at Fleming, Fairhaven and Peterborough Retirement Residence also have active outbreaks.",
+    "An influenza A outbreak at St. Joseph's at Fleming Hilltop C was declared over Dec. 14."
+  ],
+  "whyItMatters": "Peterborough residents planning holiday visits to the hospital or local care homes may face outbreak precautions.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "peterborough Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peterborough hospital and care home outbreaks, Dec. 14",
+  "seoDescription": "Lakelands Public Health lists influenza A and COVID-19 outbreaks on PRHC units and several respiratory outbreaks at long-term care and retirement homes.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Lakelands Public Health's community outbreak list, updated Dec. 14, 2026, shows respiratory outbreaks on two units at Peterborough Regional Health Centre and at several long-term care and retirement homes in Peterborough."
+    },
+    {
+      "kind": "section",
+      "heading": "At the hospital",
+      "id": "at-the-hospital"
+    },
+    {
+      "kind": "p",
+      "text": "An influenza A outbreak was declared on PRHC's GABU unit on Dec. 11, 2026. A COVID-19 outbreak was declared on PRHC's Unit B6 the same day."
+    },
+    {
+      "kind": "section",
+      "heading": "Long-term care and retirement homes in the city",
+      "id": "long-term-care-and-retirement-homes-in-the-city"
+    },
+    {
+      "kind": "p",
+      "text": "At St. Joseph's at Fleming, a respiratory outbreak with an unknown pathogen was declared on Creekside B on Dec. 14, 2026, and an outbreak involving parainfluenza and rhinovirus was declared on Hilltop D on Dec. 7. An influenza A outbreak on Hilltop C, declared Dec. 1, was declared over on Dec. 14."
+    },
+    {
+      "kind": "p",
+      "text": "A respiratory outbreak with an unknown pathogen was declared at Fairhaven LTC's Riverside 4 on Dec. 10. A facility-wide COVID-19 outbreak at Peterborough Retirement Residence was declared Nov. 30."
+    },
+    {
+      "kind": "section",
+      "heading": "In Peterborough County",
+      "id": "in-peterborough-county"
+    },
+    {
+      "kind": "p",
+      "text": "In the county, the list shows a facility-wide respiratory outbreak at Regency of Lakefield declared Dec. 8, plus a norovirus outbreak declared Dec. 4 and an influenza A outbreak declared Dec. 7 at Pleasant Meadow Manor. A COVID-19 outbreak at Maple View Retirement Residence was declared over on Dec. 11."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Lakelands Public Health",
+      "title": "Community Outbreaks",
+      "url": "https://www.lakelandsph.ca/news-and-alerts/posts/community-outbreaks/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

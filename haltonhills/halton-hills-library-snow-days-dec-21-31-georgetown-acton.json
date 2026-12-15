@@ -1,0 +1,66 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "halton-hills-library-snow-days-dec-21-31-georgetown-acton",
+  "headline": "Snow Days at the library: winter break activities in Georgetown and Acton",
+  "dek": "Halton Hills Public Library runs crafts, games, a Frozen sing-along and VR for teens at both branches from Dec. 21 to 31.",
+  "summary": "Halton Hills Public Library runs crafts, games, a Frozen sing-along and VR for teens at both branches from Dec. 21 to 31.",
+  "tldr": [
+    "Snow Days runs Dec. 21 to 31 at the Georgetown and Acton branches during regular hours.",
+    "Activities include LEGO challenges, Winter Bingo, a Frozen sing-along and a winter nature walk in Acton.",
+    "Some programs need registration, so check the library's program calendar."
+  ],
+  "whyItMatters": "Families looking for things to do over the school break can find Snow Days activities at both library branches from December 21 to 31.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Hills library Snow Days, Dec. 21 to 31",
+  "seoDescription": "Halton Hills Public Library runs crafts, games, a Frozen sing-along and VR for teens at both branches from Dec. 21 to 31.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Halton Hills Public Library is running Snow Days, a series of winter break activities, at its Georgetown and Acton branches from December 21 to 31 during regular library hours."
+    },
+    {
+      "kind": "section",
+      "heading": "For kids and families",
+      "id": "for-kids-and-families"
+    },
+    {
+      "kind": "p",
+      "text": "Younger visitors can build with Big Blue Blocks, take on a LEGO Challenge, try Book Bedazzling, play Winter Bingo or take part in Bird Snack Hack. The Acton branch is hosting a guided winter nature walk."
+    },
+    {
+      "kind": "p",
+      "text": "Families can join a Family Movie Sing-Along featuring Frozen, along with New Year's crafts and activities."
+    },
+    {
+      "kind": "section",
+      "heading": "For teens",
+      "id": "for-teens"
+    },
+    {
+      "kind": "p",
+      "text": "Teens can try virtual reality on the library's Meta Quest Pro headset, or take part in Hack That Painting and Cozy Crafts Night."
+    },
+    {
+      "kind": "p",
+      "text": "Scheduled programs run at set dates and times, and some need registration, so the library suggests checking its program calendar before visiting."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Hills Public Library",
+      "title": "Make the Most of Winter Break with Snow Days at the Library",
+      "url": "https://www.hhpl.ca/post/make-the-most-of-winter-break-with-snow-days-at-the-library",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

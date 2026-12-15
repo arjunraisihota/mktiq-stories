@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "cambridge-grt-winter-service-jan-4-route-203-fisher-mills-hespeler-stops",
+  "headline": "GRT winter service starts Jan. 4 with new Route 203 stops in Cambridge",
+  "dek": "Route 203 gains stops at Fisher Mills and Hespeler, and several routes get weekday schedule changes.",
+  "summary": "Route 203 gains stops at Fisher Mills and Hespeler, and several routes get weekday schedule changes.",
+  "tldr": [
+    "Grand River Transit's winter service begins Monday, Jan. 4.",
+    "Route 203 adds stops 4258 and 4259 at Fisher Mills and Hespeler.",
+    "Routes 1, 7, 8, 12 and 20 get weekday schedule adjustments."
+  ],
+  "whyItMatters": "Riders near Fisher Mills Road and Hespeler Road get new Route 203 stops toward Conestoga College and Cambridge Centre Station.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "GRT winter service Jan. 4: new Route 203 stops in Cambridge",
+  "seoDescription": "Route 203 gains stops at Fisher Mills and Hespeler, and several routes get weekday schedule changes.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Grand River Transit's winter service starts on Monday, January 4, and updated schedules are on GRT's schedules page and trip planner."
+    },
+    {
+      "kind": "section",
+      "heading": "New stops in Cambridge",
+      "id": "new-stops-in-cambridge"
+    },
+    {
+      "kind": "p",
+      "text": "Route 203 adds two stops at Fisher Mills and Hespeler: stop 4258 for trips to Conestoga College and stop 4259 for trips to Cambridge Centre Station."
+    },
+    {
+      "kind": "section",
+      "heading": "Other changes",
+      "id": "other-changes"
+    },
+    {
+      "kind": "p",
+      "text": "Routes 1, 7, 8, 12 and 20 get weekday schedule adjustments. On Route 19, the early morning trip will now leave Albert and Hazel at 7:49 a.m."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Grand River Transit at 519-585-7555."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Grand River Transit",
+      "title": "Winter service starts Monday, Jan. 4",
+      "url": "https://www.grt.ca/alerts-and-detours/posts/winter-service-starts-monday-jan-4/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

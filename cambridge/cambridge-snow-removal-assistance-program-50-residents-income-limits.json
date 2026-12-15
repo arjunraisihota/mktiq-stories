@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "cambridge-snow-removal-assistance-program-50-residents-income-limits",
+  "headline": "Cambridge offers free sidewalk and driveway snow clearing to 50 eligible residents",
+  "dek": "The program, run with Community Support Connections, serves residents with disabilities and low household incomes from Nov. 1 to April 30.",
+  "summary": "The program, run with Community Support Connections, serves residents with disabilities and low household incomes from Nov. 1 to April 30.",
+  "tldr": [
+    "Cambridge and Community Support Connections offer free snow removal to 50 eligible residents from Nov. 1 to April 30.",
+    "Applicants must have a disability that prevents snow removal and a household income below $35,000 single or $50,000 for a couple.",
+    "Snow is generally cleared once 5 cm has fallen, within 36 hours after a weather event ends."
+  ],
+  "whyItMatters": "Cambridge residents who cannot shovel because of a disability may qualify for free help clearing their sidewalk and driveway apron.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge free snow removal program: who qualifies",
+  "seoDescription": "The program, run with Community Support Connections, serves residents with disabilities and low household incomes from Nov. 1 to April 30.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Cambridge is reminding residents of its Snow Removal Assistance Program, which provides free snow clearing for people who are both physically and financially unable to clear their sidewalk and driveway apron, according to the City's program page checked on December 15, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "The City has partnered with Community Support Connections (CSC) to provide the free service to 50 eligible residents between November 1 and April 30."
+    },
+    {
+      "kind": "section",
+      "heading": "Who qualifies",
+      "id": "who-qualifies"
+    },
+    {
+      "kind": "p",
+      "text": "Applicants must live in Cambridge, have a disability that prevents them from removing snow, and have no one in the household who is physically able to do it. Household income must be below $35,000 for a single person or $50,000 for a couple."
+    },
+    {
+      "kind": "p",
+      "text": "Applications are accepted first come, first served through CSC at (519) 772-8787 or info@cscmow.org. CSC evaluates eligibility with an at-home visit and gives the City an approved list. Once all 50 spots are filled, eligible applicants go on a waiting list. CSC also offers a pay-for-service option for those who do not qualify."
+    },
+    {
+      "kind": "section",
+      "heading": "How the service works",
+      "id": "how-the-service-works"
+    },
+    {
+      "kind": "p",
+      "text": "The City says snow is generally cleared when at least 5 centimetres has accumulated, within 36 hours after a weather event ends, though this may be delayed during a snow event. Staff also remove extra snow from the driveway apron, address drifting snow and ice on the sidewalk, and may apply sand or salt. The City cannot schedule clearing times."
+    },
+    {
+      "kind": "p",
+      "text": "Questions about the program can go to Service Cambridge at (519) 623-1340."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Snow Removal Assistance Program",
+      "url": "https://www.cambridge.ca/resident-services/roads-sidewalks/snow-removal-assistance-program/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/snow-clearing/"
+  ]
+}

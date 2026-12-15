@@ -1,6 +1,11 @@
 {
- "version": "2026-12-15T03:15:10.919Z",
+ "version": "2026-12-15T05:53:59.010Z",
  "stories": [
+  {
+   "slug": "kitchener-2051-official-plan-engagement-national-award",
+   "v": "770f2bb9a0",
+   "d": "2026-12-14"
+  },
   {
    "slug": "kitchener-878-frederick-street-kw-habilitation-18-supportive-affordable-homes-open",
    "v": "3d7b33440f",
@@ -92,14 +97,29 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "kitchener-highway-7-special-economic-zone-phase-3-2027",
+   "v": "8dba8a1672",
+   "d": "2026-12-02"
+  },
+  {
    "slug": "kitchener-kitchener-opens-registration-for-winter-programs-on-dec-8-at-8-30-a-m",
    "v": "d75af1e3b8",
    "d": "2026-12-08"
   },
   {
+   "slug": "kitchener-market-620000-improvements-enclosed-parking-vendors-winter",
+   "v": "88a0e7d543",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "kitchener-market-fire-recovery-remediation-interim-market-vendor-rent-reduction",
    "v": "8f8a6c7778",
    "d": "2026-10-08"
+  },
+  {
+   "slug": "kitchener-mayor-big-city-mayors-first-meeting-housing-priorities",
+   "v": "cffe3300c8",
+   "d": "2026-12-04"
   },
   {
    "slug": "kitchener-meadowlane-park-stormwater-pond-reopens-forest-heights-dmaf-building-faster-fund",
@@ -155,6 +175,11 @@
    "slug": "kitchener-seeks-residents-views-2027-2030-strategic-plan",
    "v": "7eaa8b5fd4",
    "d": "2026-12-14"
+  },
+  {
+   "slug": "kitchener-square-peg-holiday-shop-rotating-vendors-to-dec-31",
+   "v": "d4b561a214",
+   "d": "2026-11-17"
   },
   {
    "slug": "kitchener-themuseum-free-wednesday-evening-december-16",

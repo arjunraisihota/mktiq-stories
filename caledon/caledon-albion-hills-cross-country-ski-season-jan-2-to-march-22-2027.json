@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "caledon-albion-hills-cross-country-ski-season-jan-2-to-march-22-2027",
+  "headline": "Albion Hills in Caledon plans to open its ski trails Jan. 2",
+  "dek": "TRCA lists a 2027 cross-country ski season of Jan. 2 to March 22, weather permitting, on more than 27 km of groomed trails.",
+  "summary": "TRCA lists a 2027 cross-country ski season of Jan. 2 to March 22, weather permitting, on more than 27 km of groomed trails.",
+  "tldr": [
+    "TRCA's 2027 cross-country ski season at Albion Hills Conservation Park is set for Jan. 2 to March 22, weather permitting.",
+    "The park has more than 27 km of groomed trails, and a day pass includes park admission.",
+    "Trails will be open daily 9 a.m. to 4 p.m. in January."
+  ],
+  "whyItMatters": "Albion Hills, on Peel Regional Road 50 in Caledon, is a local option for groomed cross-country ski trails starting in the new year.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "CaledonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Albion Hills ski season opens Jan. 2 in Caledon",
+  "seoDescription": "TRCA lists a 2027 cross-country ski season of Jan. 2 to March 22, weather permitting, on more than 27 km of groomed trails.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Toronto and Region Conservation Authority lists a 2027 cross-country ski season of Jan. 2 to March 22 at Albion Hills Conservation Park, weather permitting. The trails are currently marked as closed."
+    },
+    {
+      "kind": "p",
+      "text": "The park is at 16500 Peel Regional Road 50 in Caledon. TRCA says it has more than 27 km of groomed cross-country ski trails."
+    },
+    {
+      "kind": "section",
+      "heading": "Passes and fees",
+      "id": "passes-and-fees"
+    },
+    {
+      "kind": "p",
+      "text": "A trail pass is valid for the whole day and includes park admission. Listed fees, plus HST, are $20.40 for adults aged 14 to 64, $12.10 for children aged 4 to 13, $16.55 for seniors and students, and $53.05 for a family. Toddlers aged three and under are free."
+    },
+    {
+      "kind": "section",
+      "heading": "Hours",
+      "id": "hours"
+    },
+    {
+      "kind": "p",
+      "text": "In January, the trails will be open daily from 9 a.m. to 4 p.m. In February and March, hours will be 9 a.m. to 4 p.m. on weekdays and 9 a.m. to 5 p.m. on weekends and holidays."
+    },
+    {
+      "kind": "p",
+      "text": "Last admission is one hour before closing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Toronto and Region Conservation Authority",
+      "title": "Cross-Country Skiing",
+      "url": "https://trca.ca/activities/cross-country-skiing/",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

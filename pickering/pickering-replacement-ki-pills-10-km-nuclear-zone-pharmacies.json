@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "pickering-replacement-ki-pills-10-km-nuclear-zone-pharmacies",
+  "headline": "Pickering households near the nuclear station should have new KI pills",
+  "dek": "Durham Region said on Oct. 19 that new potassium iodide pills went to homes within 10 km of the Pickering station; a limited supply is also available at select local pharmacies.",
+  "summary": "Durham Region said on Oct. 19 that new potassium iodide pills went to homes within 10 km of the Pickering station; a limited supply is also available at select local pharmacies.",
+  "tldr": [
+    "Durham Region said on Oct. 19, 2026, that replacement KI pills had been redistributed to households within 10 km of the Pickering and Darlington stations.",
+    "The new packages replace supplies from 2015 that expire in 2027; households missing a package can order at preparetobesafe.ca.",
+    "Pickering pharmacies listed with supplies are on Liverpool Road, Glenanna Road and Krosno Boulevard."
+  ],
+  "whyItMatters": "Pickering residents living near the nuclear station need an unexpired KI supply for emergencies.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-10-19",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pickering KI Pill Replacement: How to Get a Supply",
+  "seoDescription": "Durham Region said on Oct. 19 that new potassium iodide pills went to homes within 10 km of the Pickering station; a limited supply is also available at select local pharmacies.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Region of Durham announced on Oct. 19, 2026, that Ontario Power Generation, the Durham Region Health Department and Toronto Emergency Management had completed redistributing potassium iodide (KI) pills to residents within 10 kilometres of the Pickering and Darlington nuclear generating stations."
+    },
+    {
+      "kind": "p",
+      "text": "The replacement packages, mailed earlier in the year, replace supplies distributed in 2015 that expire in 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "If you did not get one",
+      "id": "if-you-did-not-get-one"
+    },
+    {
+      "kind": "p",
+      "text": "Households in the 10-km zone that did not receive a package, have recently moved or need more pills can order a supply at preparetobesafe.ca. Residents in the 50-km zone should check expiry dates and order replacements if their pills expire in 2027."
+    },
+    {
+      "kind": "p",
+      "text": "A limited supply is also available at select pharmacies, including Bay Ridges Pharmacy at 1794 Liverpool Rd., Pickering Medical Pharmacy at 1885 Glenanna Rd. and Liverpool Pharmacy at 725 Krosno Blvd."
+    },
+    {
+      "kind": "section",
+      "heading": "Using and disposing of KI",
+      "id": "using-and-disposing-of-ki"
+    },
+    {
+      "kind": "p",
+      "text": "All approved KI pills contain 65 mg of potassium iodide and help protect the thyroid gland in the unlikely event of a nuclear emergency. They should only be taken when directed by Ontario's Chief Medical Officer of Health."
+    },
+    {
+      "kind": "p",
+      "text": "The Region said to dispose of old pills only after receiving new ones, return expired blister packs to a pharmacy, and never flush them. More information is available from the Durham Health Connection Line at 905-668-2020 or 1-800-841-2729."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Region of Durham",
+      "title": "Replacement KI pills distributed to residents near nuclear generating stations in Durham Region",
+      "url": "https://www.durham.ca/news/posts/replacement-ki-pills-distributed-to-residents-near-nuclear-generating-stations-in-durham-region/",
+      "published": "2026-10-19",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

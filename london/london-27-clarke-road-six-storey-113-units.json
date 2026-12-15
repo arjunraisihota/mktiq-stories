@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-27-clarke-road-six-storey-113-units",
+  "headline": "Six-storey building with 113 homes proposed at 27 Clarke Rd. in London",
+  "dek": "A zoning application would rezone 27 Clarke Road from light industrial to residential for a six-storey apartment with townhouse-style units.",
+  "summary": "A zoning application would rezone 27 Clarke Road from light industrial to residential for a six-storey apartment with townhouse-style units.",
+  "tldr": [
+    "A zoning application seeks a 6-storey apartment building at 27 Clarke Road.",
+    "It would contain 113 residential units, including 2 townhouse-style and 10 stacked townhouse-style units.",
+    "The site would change from light industrial to residential zoning."
+  ],
+  "whyItMatters": "The plan would turn a London site zoned for light industry into more than 100 homes.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-02",
+  "author": "london Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "27 Clarke Road Plan: 6 Storeys, 113 Homes",
+  "seoDescription": "A zoning application would rezone 27 Clarke Road from light industrial to residential for a six-storey apartment with townhouse-style units.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of London has received a zoning application for 27 Clarke Road to permit a six-storey apartment building with two townhouse-style units and 10 stacked townhouse-style units, containing 113 residential units in total, according to a public notice dated Dec. 2, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The notice lists a density of 170 units per hectare, 130 vehicle parking spaces, 10 short-term bicycle parking spaces and 40 long-term bicycle parking spaces."
+    },
+    {
+      "kind": "p",
+      "text": "The zoning would change from a Light Industrial Zone to a Residential R9 Special Provision Zone with special provisions. The City says it may also consider alternative zoning or holding provisions."
+    },
+    {
+      "kind": "p",
+      "text": "The file number is Z-26142."
+    },
+    {
+      "kind": "section",
+      "heading": "Next steps",
+      "id": "next-steps"
+    },
+    {
+      "kind": "p",
+      "text": "The Planning and Environment Committee will consider the application at a future public meeting, with the date to be posted on the City's Public Notices webpage. Comments can be made by phone, by mail, or by emailing the planner assigned to the file."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of London",
+      "title": "Public Notices - December 3, 2026",
+      "url": "https://london.ca/newsroom/public-notice/public-notices-december-3-2026",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "burlington Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "burlington-city-services-holiday-closures-dec-24-jan-4",
+  "headline": "Burlington city services close Dec. 24 and reopen Jan. 4",
+  "dek": "City administrative services close Dec. 24 to Jan. 1 and reopen Monday, Jan. 4, 2027; transit runs holiday service Dec. 25, 26 and Jan. 1.",
+  "summary": "City administrative services close Dec. 24 to Jan. 1 and reopen Monday, Jan. 4, 2027; transit runs holiday service Dec. 25, 26 and Jan. 1.",
+  "tldr": [
+    "Burlington administrative services close Thursday, Dec. 24, 2026, and reopen Monday, Jan. 4, 2027.",
+    "Burlington Transit runs holiday service on Dec. 25, Dec. 26 and Jan. 1.",
+    "Tim Hortons free holiday skating runs Dec. 21 to Jan. 2."
+  ],
+  "whyItMatters": "The release lists what is open or closed in Burlington over the holidays, from the animal shelter to downtown parking.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "burlington Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington holiday closures and service hours",
+  "seoDescription": "City administrative services close Dec. 24 to Jan. 1 and reopen Monday, Jan. 4, 2027; transit runs holiday service Dec. 25, 26 and Jan. 1.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Burlington announced on Dec. 14, 2026 that its administrative services will be closed from Thursday, Dec. 24, 2026, to Friday, Jan. 1, 2027, and will reopen on Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "City Hall and transit",
+      "id": "city-hall-and-transit"
+    },
+    {
+      "kind": "p",
+      "text": "Service Burlington and the Building, Renovating and Licensing counter at 426 Brant St. close at 4:30 p.m. on Wednesday, Dec. 23 and reopen Jan. 4 at 8:30 a.m. For urgent requests, call 905-335-7777. Burlington Transit has regular service on Dec. 24, holiday service on Dec. 25 and 26, regular Sunday service on Dec. 27 and regular service from Dec. 28 to 31, with holiday service on Jan. 1."
+    },
+    {
+      "kind": "section",
+      "heading": "Animal shelter, courts and parking",
+      "id": "animal-shelter-courts-and-parking"
+    },
+    {
+      "kind": "p",
+      "text": "The Animal Shelter at 2424 Industrial St. is closed to appointments Dec. 24, 25, 27 and Jan. 1, and open to appointments Dec. 26 and Dec. 28 to 31. Court administration at 4085 Palladium Way is closed Dec. 24, 25, 28 and Jan. 1, and open Dec. 29 to 31 from 8:30 a.m. to 4:30 p.m. Free downtown parking is available after 6 p.m. and on statutory holidays, though the waterfront lots at 1286 Lakeshore Rd. do not offer free holiday parking."
+    },
+    {
+      "kind": "section",
+      "heading": "Recreation",
+      "id": "recreation"
+    },
+    {
+      "kind": "p",
+      "text": "The Burlington Seniors’ Centre at 2285 New St. is closed Dec. 24 to 27 and Jan. 1. Burlington Rotary Centennial Pond at Spencer Smith Park is open daily from 10 a.m. to 10 p.m., weather permitting, closing at 5 p.m. on Christmas Eve and closed on Christmas Day. Tim Hortons free holiday skating runs from Monday, Dec. 21 to Saturday, Jan. 2, drop-in only, first come, first served."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Burlington",
+      "title": "City services and closure information for the holiday season",
+      "url": "https://www.burlington.ca/news-and-notices/posts/media-releases/city-services-and-closure-information-for-the-holiday-season/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

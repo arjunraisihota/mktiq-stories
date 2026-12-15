@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oshawa Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oshawa-renaissance-park-redeveloped-splash-pad-waterfront-trail-connection",
+  "headline": "Oshawa's redeveloped Renaissance Park adds splash pad and waterfront trail links",
+  "dek": "The neighbourhood park at 1529 Connery Cres. opens Oct. 22 with an accessible playground, splash pad and nature outlook.",
+  "summary": "The neighbourhood park at 1529 Connery Cres. opens Oct. 22 with an accessible playground, splash pad and nature outlook.",
+  "tldr": [
+    "The City of Oshawa announced on Oct. 14, 2026, that redeveloped Renaissance Park would open on Oct. 22.",
+    "The park at 1529 Connery Cres. has accessible pathways that connect to the waterfront trail.",
+    "New features include an accessible playground, a splash pad and a nature outlook with native plantings."
+  ],
+  "whyItMatters": "Residents near Connery Crescent have a rebuilt park with direct trail links to Oshawa's waterfront.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-10-14",
+  "author": "oshawa Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa Renaissance Park Opens With Splash Pad",
+  "seoDescription": "The neighbourhood park at 1529 Connery Cres. opens Oct. 22 with an accessible playground, splash pad and nature outlook.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Oshawa announced on Oct. 14, 2026, that the Renaissance Park redevelopment was near completion and that residents could return to the neighbourhood park at 1529 Connery Cres. beginning Oct. 22."
+    },
+    {
+      "kind": "section",
+      "heading": "What is in the park",
+      "id": "what-is-in-the-park"
+    },
+    {
+      "kind": "p",
+      "text": "The completed park features accessible pathways that connect to the waterfront trail, an accessible playground with slides, climbers and sensory play, and a splash pad with overhead and ground spray features."
+    },
+    {
+      "kind": "p",
+      "text": "It also has a nature outlook area with native plantings that support local wildlife, plus native trees and shrubs throughout."
+    },
+    {
+      "kind": "section",
+      "heading": "Community input",
+      "id": "community-input"
+    },
+    {
+      "kind": "p",
+      "text": "The City thanked residents who took part in the consultation process and helped shape the final design. Details are at oshawa.ca/RenaissancePark."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Get ready: redeveloped Renaissance Park opens October 22",
+      "url": "https://www.oshawa.ca/news/posts/get-ready-redeveloped-renaissance-park-opens-october-22/",
+      "published": "2026-10-14",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oakville Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "oakville-transit-trip-times-change-seven-routes-jan-3",
+  "headline": "Oakville Transit changes trip times on seven routes Jan. 3",
+  "dek": "Riders on Trafalgar, Upper Middle, Linbrook, Westoak Trails, Bridge, Northridge and Glenorchy routes should check new schedules.",
+  "summary": "Riders on Trafalgar, Upper Middle, Linbrook, Westoak Trails, Bridge, Northridge and Glenorchy routes should check new schedules.",
+  "tldr": [
+    "Oakville Transit updates trip times on seven routes starting Sunday, Jan. 3, 2027.",
+    "The routes are 1 Trafalgar, 6 Upper Middle, 11 Linbrook, 13 Westoak Trails, 15 Bridge, 20 Northridge and 37/37A Glenorchy.",
+    "Oakville Transit is asking riders to check their schedules."
+  ],
+  "whyItMatters": "Regular riders on these routes may find their usual bus leaves at a different time in January.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-14",
+  "author": "oakville Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Transit trip times change on seven routes Jan. 3",
+  "seoDescription": "Riders on Trafalgar, Upper Middle, Linbrook, Westoak Trails, Bridge, Northridge and Glenorchy routes should check new schedules.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Oakville Transit will update trip times on seven routes starting Sunday, January 3, 2027, according to a service update posted on December 14."
+    },
+    {
+      "kind": "section",
+      "heading": "Routes affected",
+      "id": "routes-affected"
+    },
+    {
+      "kind": "p",
+      "text": "The changes apply to Route 1 Trafalgar, Route 6 Upper Middle, Route 11 Linbrook, Route 13 Westoak Trails, Route 15 Bridge, Route 20 Northridge and Route 37/37A Glenorchy."
+    },
+    {
+      "kind": "p",
+      "text": "Oakville Transit is advising riders to check their schedules for the updated trip times before travelling."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Oakville Transit",
+      "title": "Schedule updates to multiple routes effective January 3, 2027",
+      "url": "https://www.oakvilletransit.ca/riding-with-us/service-updates/2026-service-updates-archive/schedule-updates-to-multiple-routes-effective-january-3-2027/",
+      "published": "2026-12-14",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

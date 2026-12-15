@@ -1,0 +1,67 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "welland-niagara-college-winter-weather-closure-alerts-by-6-30-am",
+  "headline": "Niagara College will post snow-day closures by 6:30 a.m., Welland students told",
+  "dek": "If a campus closes for weather, on-campus classes are cancelled but online courses and remote services carry on.",
+  "summary": "If a campus closes for weather, on-campus classes are cancelled but online courses and remote services carry on.",
+  "tldr": [
+    "Niagara College aims to announce early closures by 6:30 a.m. on its website and social media.",
+    "On-campus classes and labs are cancelled during a weather closure.",
+    "Online courses and remote services continue as scheduled."
+  ],
+  "whyItMatters": "Students and staff commuting to the Welland campus in winter need to know where and when closure decisions are posted.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-08",
+  "author": "WellandIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara College winter closure alerts by 6:30 a.m.",
+  "seoDescription": "If a campus closes for weather, on-campus classes are cancelled but online courses and remote services carry on.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Niagara College reminded students, employees and visitors on Dec. 8, 2026, how it will handle severe winter weather at its campuses, which include the Welland Campus at 100 Niagara College Boulevard."
+    },
+    {
+      "kind": "p",
+      "text": "The college says decisions to close before the start of the day will be made as early as possible, with the aim of alerting the college community by 6:30 a.m. on its website and social media. Local media will also be told."
+    },
+    {
+      "kind": "section",
+      "heading": "What a closure means",
+      "id": "what-a-closure-means"
+    },
+    {
+      "kind": "p",
+      "text": "During a weather closure, all scheduled on-campus classes and labs are cancelled, while online courses and remote services and appointments continue as scheduled. Employees working remotely or teaching online are expected to carry on as usual."
+    },
+    {
+      "kind": "p",
+      "text": "Students on placements, co-ops or other work-integrated learning are asked to follow their program and host protocols and to tell their host and college contact if they cannot attend."
+    },
+    {
+      "kind": "section",
+      "heading": "Winter safety",
+      "id": "winter-safety"
+    },
+    {
+      "kind": "p",
+      "text": "The college asks people to allow extra travel time, check road conditions, wear slip-resistant footwear, walk slowly on icy paths and avoid texting while walking. Drivers are reminded to follow posted speed limits on campus roads."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara College",
+      "title": "Winter safety and severe weather closures",
+      "url": "https://www.niagaracollege.ca/blog/2026/12/08/winter-safety-and-severe-weather-closures-4/",
+      "published": "2026-12-08",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "windsor Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "windsor-public-works-winter-tips-plows-5-cm-sidewalks-12-hours",
+  "headline": "Windsor plows start at 5 cm; residential sidewalks must be cleared within 12 hours",
+  "dek": "Windsor Public Works explains when plows roll, how long routes take, and how fast residents and businesses must clear sidewalks after snow stops.",
+  "summary": "Windsor Public Works explains when plows roll, how long routes take, and how fast residents and businesses must clear sidewalks after snow stops.",
+  "tldr": [
+    "Plows begin clearing major roads at about five centimetres of snow.",
+    "Residential streets are cleared once snowfall tops 10 centimetres, which can take one to two days.",
+    "Commercial sidewalks must be cleared within four hours and residential sidewalks within 12 hours after snow stops."
+  ],
+  "whyItMatters": "The timelines tell Windsor residents when to expect a plow and how quickly they must clear their own sidewalk.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "windsor Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor winter rules: plows, sidewalks and Snow Angels",
+  "seoDescription": "Windsor Public Works explains when plows roll, how long routes take, and how fast residents and businesses must clear sidewalks after snow stops.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Windsor's Public Works Department shared its winter reminders on Dec. 11, 2026, saying crews will be ready when snow arrives and asking residents to be ready too."
+    },
+    {
+      "kind": "section",
+      "heading": "Plowing",
+      "id": "plowing"
+    },
+    {
+      "kind": "p",
+      "text": "When snowfall reaches about five centimetres (two inches), plows are deployed to clear major roads. Depending on traffic and time of day, an average route can take three to six hours to complete after the snow has stopped."
+    },
+    {
+      "kind": "p",
+      "text": "Once main roads are clear, and if snowfall exceeds 10 centimetres (four inches), crews also begin clearing residential streets. That can take one to two days. Plows typically travel at about 40 kilometres per hour, and drivers are asked to give operators plenty of room."
+    },
+    {
+      "kind": "section",
+      "heading": "Sidewalks",
+      "id": "sidewalks"
+    },
+    {
+      "kind": "p",
+      "text": "Residents are responsible for clearing sidewalks next to their property. After a snowfall ends, commercial sidewalks must be cleared within four hours and residential sidewalks within 12 hours. Under the Highway Traffic Act and city bylaws, snow from sidewalks and driveways must not be pushed onto the road."
+    },
+    {
+      "kind": "p",
+      "text": "The city's Snow Angels volunteer snow removal program is still looking for volunteers, who can register through 311 Online. Drivers are also reminded that bridges, overpasses and the roads beneath them can freeze faster and are more prone to black ice."
+    },
+    {
+      "kind": "p",
+      "text": "Plowing or salting issues can be reported through the city's Snow Removal webpage or by contacting 311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Windsor",
+      "title": "Winter Weather Tips and Reminders from Public Works",
+      "url": "https://www.citywindsor.ca/newsroom/winter-weather-tips-and-reminders-from-public-works",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

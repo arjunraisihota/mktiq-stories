@@ -1,6 +1,11 @@
 {
- "version": "2026-12-12T19:15:00.211Z",
+ "version": "2026-12-15T05:53:58.746Z",
  "stories": [
+  {
+   "slug": "markham-2-university-boulevard-987-units-41-45-storey-towers-council-dec-15",
+   "v": "f20d64f150",
+   "d": "2026-12-15"
+  },
   {
    "slug": "markham-2026-election-successful-candidates-mayor-scarpitti-regional-councillors-ward-councillors-trustees",
    "v": "3b66e363a4",
@@ -17,9 +22,24 @@
    "d": "2026-12-02"
   },
   {
+   "slug": "markham-council-city-hall-2026-in-review",
+   "v": "69923f73b2",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "markham-council-dec-15-how-to-watch-send-written-comments-or-ask-to-speak",
    "v": "5f4b6cfa37",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "markham-council-to-dissolve-cycling-pedestrian-and-environmental-advisory-committees",
+   "v": "1c768a41d6",
+   "d": "2026-12-15"
+  },
+  {
+   "slug": "markham-fire-protection-grant-2026-27-148403",
+   "v": "7b9c6d069c",
+   "d": "2026-12-04"
   },
   {
    "slug": "markham-heritage-markham-committee-dec-9-3-franklin-street-sunroom-14-dublin-street-26-station-street",
@@ -52,14 +72,39 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "markham-rouge-river-community-centre-roof-replacement-contract-council-dec-15",
+   "v": "98c9f351ae",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "markham-stouffville-hospital-paediatric-emergency-department-space-opens",
    "v": "32bec9531d",
    "d": "2026-12-03"
   },
   {
+   "slug": "markham-stouffville-yrt-routes-9-and-417-detour-main-street-from-jan-3",
+   "v": "cd9eca9afb",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "markham-varley-art-gallery-olde-tyme-christmas-free-family-art-activity-dec-12",
    "v": "c6524a46e3",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "markham-york-region-holiday-hours-free-new-years-eve-transit",
+   "v": "165de357b8",
+   "d": "2026-12-07"
+  },
+  {
+   "slug": "markham-york-region-winter-road-crews-1200-km-regional-roads-132-vehicles",
+   "v": "278df2520c",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "markham-yrt-holiday-service-schedule-dec-20-jan-3",
+   "v": "2250fc0f91",
+   "d": "2026-12-09"
   },
   {
    "slug": "milliken-mills-high-school-students-place-provincial-business-contests-obea",

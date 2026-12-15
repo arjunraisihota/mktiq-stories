@@ -1,0 +1,68 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "kingston Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "kingston-kfpl-reads-2026-most-popular-fiction-titles",
+  "headline": "Kingston library names the fiction titles that caught readers' attention in 2026",
+  "dek": "Kingston Frontenac Public Library has released its KFPL Reads 2026 list of top adult, teen and junior fiction.",
+  "summary": "Kingston Frontenac Public Library has released its KFPL Reads 2026 list of top adult, teen and junior fiction.",
+  "tldr": [
+    "The Correspondent by Virginia Evans is on the adult fiction list.",
+    "Two Suzanne Collins titles made the top teen fiction list.",
+    "Three Diary of a Wimpy Kid books by Jeff Kinney are on the junior fiction list."
+  ],
+  "whyItMatters": "The list shows which fiction titles caught KFPL readers' attention this year and offers holiday reading ideas.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-09",
+  "author": "kingston Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "KFPL Reads 2026: Most Popular Fiction Titles",
+  "seoDescription": "Kingston Frontenac Public Library has released its KFPL Reads 2026 list of top adult, teen and junior fiction.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Kingston Frontenac Public Library (KFPL) published its KFPL Reads 2026 list on Dec. 9, 2026, highlighting the fiction titles that caught KFPL readers' attention this year."
+    },
+    {
+      "kind": "section",
+      "heading": "Top adult fiction",
+      "id": "top-adult-fiction"
+    },
+    {
+      "kind": "p",
+      "text": "The adult list includes The Correspondent by Virginia Evans, Wild Dark Shore by Charlotte McConaghy and Theo of Golden by Allen Levi."
+    },
+    {
+      "kind": "section",
+      "heading": "Top teen fiction",
+      "id": "top-teen-fiction"
+    },
+    {
+      "kind": "p",
+      "text": "The teen list includes Sunrise on the Reaping by Suzanne Collins, Throne of Glass by Sarah J. Maas and The Ballad of Songbirds and Snakes by Suzanne Collins."
+    },
+    {
+      "kind": "section",
+      "heading": "Top junior fiction",
+      "id": "top-junior-fiction"
+    },
+    {
+      "kind": "p",
+      "text": "Jeff Kinney's Diary of a Wimpy Kid series filled the junior list, with Big Shot, PartyPooper and Hard Luck."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Kingston Frontenac Public Library",
+      "title": "KFPL Reads 2026",
+      "url": "https://www.kfpl.ca/your-library/library-news/library-news/~130-kfpl-reads-2026",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

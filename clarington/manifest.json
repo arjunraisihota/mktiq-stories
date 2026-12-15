@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T18:46:11.792Z",
+ "version": "2026-12-15T05:53:59.119Z",
  "stories": [
   {
    "slug": "bowmanville-388-north-scugog-court-118-townhouse-units-public-meeting-dec-14",
@@ -77,6 +77,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "clarington-household-special-waste-depot-closed-dec-24-to-28-and-jan-1",
+   "v": "d9b4ac6390",
+   "d": "2026-12-14"
+  },
+  {
    "slug": "clarington-last-curbside-leaf-and-yard-waste-pickup-dec-7-to-11-returns-spring-2027",
    "v": "efecc2bcb7",
    "d": "2026-12-08"
@@ -97,14 +102,29 @@
    "d": "2026-12-10"
   },
   {
+   "slug": "clarington-micro-modular-transitional-housing-maple-grove-road-site-plan-approved-nov-13",
+   "v": "45b32b6d7f",
+   "d": "2026-11-25"
+  },
+  {
    "slug": "clarington-planning-and-development-committee-dec-14-landfill-support-rules-bill-140-report-delegation",
    "v": "ef1607c9f0",
    "d": "2026-12-08"
   },
   {
+   "slug": "clarington-replacement-ki-pills-darlington-10-km-zone-pharmacies",
+   "v": "b6e5777132",
+   "d": "2026-10-19"
+  },
+  {
    "slug": "clarington-winter-program-registration-opens-wednesday-december-16-7-am",
    "v": "f42e00550a",
    "d": "2026-11-25"
+  },
+  {
+   "slug": "courtice-darlington-boulevard-reconstruction-bike-lanes-sidewalk-sewer-2027",
+   "v": "dddcac2b0a",
+   "d": "2026-12-15"
   },
   {
    "slug": "courtice-durham-york-energy-centre-capacity-160000-tonnes-approved",

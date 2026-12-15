@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "london Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "london-art-hives-pilot-housed-unhoused-indwell-embassy-commons",
+  "headline": "London Art Hives pilot brought housed and unhoused Londoners together to make art",
+  "dek": "A seven-week Western-backed pilot at Indwell's Embassy Commons drew about 40 people a week to free art sessions aimed at reducing stigma.",
+  "summary": "A seven-week Western-backed pilot at Indwell's Embassy Commons drew about 40 people a week to free art sessions aimed at reducing stigma.",
+  "tldr": [
+    "The seven-week London Art Hives pilot ran out of the Indwell Embassy Commons supportive housing building.",
+    "On average, 40 people attended the free weekly sessions.",
+    "A showcase, The Art of Belonging, was set to start Dec. 10 at Edgar and Joe's Café on Horton Street."
+  ],
+  "whyItMatters": "The project tested whether free shared art spaces can ease tensions around supportive housing and homelessness in London neighbourhoods.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-09",
+  "author": "london Newsroom",
+  "topic": "housing",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London Art Hives pilot connects housed and unhoused",
+  "seoDescription": "A seven-week Western-backed pilot at Indwell's Embassy Commons drew about 40 people a week to free art sessions aimed at reducing stigma.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "A pilot project that used art to bring housed and unhoused Londoners together drew an average of 40 people a week, Western News reported on Dec. 9, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "London Art Hives was co-created by Western Health Sciences postdoctoral fellow Moh Zadeh, under the supervision of professor Abe Oudshoorn. The seven-week pilot ran out of the Indwell Embassy Commons supportive housing building, offering free weekly drop-in sessions with activities from creative writing to abstract painting to making dream catchers."
+    },
+    {
+      "kind": "p",
+      "text": "\"By creating spaces that are free, accessible and focus on creativity, we can bring people together,\" Zadeh said."
+    },
+    {
+      "kind": "section",
+      "heading": "Community partners",
+      "id": "community-partners"
+    },
+    {
+      "kind": "p",
+      "text": "The program was co-developed by community artists, people with lived experience of homelessness, frontline workers and researchers. Supporters included London Community Foundation, London Chamber of Commerce, Indwell, Western's Faculty of Health Sciences, London InterCommunity Health Centre and Goodwill Industries, among others."
+    },
+    {
+      "kind": "p",
+      "text": "Zadeh said spaces like Art Hives can help bridge divides in neighbourhoods between people who are housed, unhoused or living in supportive housing."
+    },
+    {
+      "kind": "section",
+      "heading": "Showcase and next steps",
+      "id": "showcase-and-next-steps"
+    },
+    {
+      "kind": "p",
+      "text": "Participants' work was shown in a showcase called The Art of Belonging at Edgar and Joe's Café at Goodwill Industries on Horton Street, starting Thursday, Dec. 10. The five-day display was set to close with a panel discussion on Dec. 14 about how London Art Hives could become a permanent creative third space for Londoners."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Western News, Western University",
+      "title": "Connection through art: Western postdoc helps create pilot project to bridge social divides",
+      "url": "https://news.westernu.ca/2026/12/connection-through-art-western-pilot-builds-community/",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

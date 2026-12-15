@@ -1,0 +1,62 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "whitby Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "whitby-thickson-woods-transfer-ontario-nature-invasive-species-strategy-early-2027",
+  "headline": "Thickson's Woods in Whitby moves to Ontario Nature; invasive species plan due early 2027",
+  "dek": "Mayor Elizabeth Roy welcomed the transfer of Thickson's Woods to Ontario Nature; an invasive species strategy is due early 2027.",
+  "summary": "Mayor Elizabeth Roy welcomed the transfer of Thickson's Woods to Ontario Nature; an invasive species strategy is due early 2027.",
+  "tldr": [
+    "Thickson's Woods has the last remaining old-growth white pine forest on the north shore of Lake Ontario.",
+    "Its transfer to Ontario Nature was recently announced.",
+    "Whitby's first Invasive Species Management Strategy is expected to go to Council in early 2027."
+  ],
+  "whyItMatters": "Whitby residents get a protected natural area and a coming plan against invasive species such as buckthorn and phragmites.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-01",
+  "author": "whitby Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby: Thickson's Woods and invasive species plan",
+  "seoDescription": "Mayor Elizabeth Roy welcomed the transfer of Thickson's Woods to Ontario Nature; an invasive species strategy is due early 2027.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Whitby Mayor Elizabeth Roy said in her December 2026 newsletter, dated Dec. 1, that she was very pleased by the recent announcement of the transfer of Thickson's Woods to Ontario Nature."
+    },
+    {
+      "kind": "p",
+      "text": "She said the move ensures the natural area will be protected for generations to come. Thickson's Woods is home to the last remaining old-growth white pine forest on the north shore of Lake Ontario, an important refuge for rare and at-risk species and a world-class stopover for migratory birds."
+    },
+    {
+      "kind": "p",
+      "text": "The mayor noted that more than 40 years ago a group of local naturalists came together to save the woods from logging, and thanked Thickson's Woods Land Trust volunteers and supporters."
+    },
+    {
+      "kind": "section",
+      "heading": "Invasive species strategy",
+      "id": "invasive-species-strategy"
+    },
+    {
+      "kind": "p",
+      "text": "Whitby's first Invasive Species Management Strategy is expected to be presented to Council in early 2027. The plan will focus on protecting biodiversity, reducing long-term costs and maintaining healthy natural areas."
+    },
+    {
+      "kind": "p",
+      "text": "During the summer the Town gathered input from residents, and Central Lake Ontario Conservation Authority completed fieldwork. Common invasive species found in Whitby include Garlic Mustard, Phragmites and European Buckthorn."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Mayor's Monthly Newsletter - December 2026",
+      "url": "https://www.whitby.ca/news/posts/mayors-monthly-newsletter-december-2026/",
+      "published": "2026-12-01",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

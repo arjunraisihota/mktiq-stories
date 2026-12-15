@@ -1,0 +1,63 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "oshawa Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "oshawa-two-january-planning-act-meetings-jan-11-18-temporary-sales-office-development-charges",
+  "headline": "Oshawa splits January planning meetings into two evenings, Jan. 11 and Jan. 18",
+  "dek": "Oshawa's planning committee will hold two Planning Act meetings in January and backed a development charge change for temporary sales offices.",
+  "summary": "Oshawa's planning committee will hold two Planning Act meetings in January and backed a development charge change for temporary sales offices.",
+  "tldr": [
+    "The committee voted to hold Planning Act meetings on Monday, Jan. 11, and Monday, Jan. 18.",
+    "It recommended temporary sales offices stay exempt from City development charges while zoning allows them.",
+    "It recommended denying two grant exemption requests on William Street East."
+  ],
+  "whyItMatters": "Residents who want to speak on development applications have two January dates to watch.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-11-30",
+  "author": "oshawa Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa Planning Act Meetings Set for Jan. 11 and 18",
+  "seoDescription": "Oshawa's planning committee will hold two Planning Act meetings in January and backed a development charge change for temporary sales offices.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Oshawa's Planning and Development Services Committee decided on Nov. 30, 2026, to hold two Planning Act meetings in January, on Monday, Jan. 11 and Monday, Jan. 18, with items assigned to each at staff's discretion, according to the meeting minutes."
+    },
+    {
+      "kind": "section",
+      "heading": "Sales office charges",
+      "id": "sales-office-charges"
+    },
+    {
+      "kind": "p",
+      "text": "The committee also recommended amending Development Charges By-law 91-2024. The by-law exempts temporary buildings from City development charges for up to three years."
+    },
+    {
+      "kind": "p",
+      "text": "Zoning By-law 60-94 lets a temporary sales office for an approved subdivision or condominium stay until all lots or units have been sold. Under the change, such an office would count as temporary for as long as zoning permits it to remain."
+    },
+    {
+      "kind": "section",
+      "heading": "Grant requests",
+      "id": "grant-requests"
+    },
+    {
+      "kind": "p",
+      "text": "The committee recommended denying special exemption requests under the Urban Growth Centre Community Improvement Plan for properties at 154 and 158 William Street East. The 154 William Street East request sought a $10,000 facade and accessibility grant and a $10,000 building and fire code upgrade grant."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Planning and Development Services Committee Meeting - November 30, 2026 (minutes)",
+      "url": "https://pub-oshawa.escribemeetings.com/Meeting.aspx?Id=b622ca9a-610a-4fa4-bc5c-f6951f4343db&Agenda=PostMinutes&lang=English",
+      "published": "2026-11-30",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

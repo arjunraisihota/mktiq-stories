@@ -1,0 +1,73 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "whitby Newsroom (facts checked against the cited page on 2026-12-15; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "slug": "whitby-columbus-road-widening-brooklin-closed-country-lane-to-cedarbrook-trail",
+  "headline": "Columbus Road stays closed from Country Lane to Cedarbrook Trail for Brooklin widening",
+  "dek": "Whitby is widening 2.2 km of Columbus Road from two lanes to five, with the road closed between Country Lane and Cedarbrook Trail.",
+  "summary": "Whitby is widening 2.2 km of Columbus Road from two lanes to five, with the road closed between Country Lane and Cedarbrook Trail.",
+  "tldr": [
+    "Columbus Road is closed from Country Lane to Cedarbrook Trail for widening.",
+    "The 2.2-km stretch will be widened from 2 lanes to 5, with three new signalized intersections, after the water and sewer work is finished.",
+    "The White Bridge replacement is complete and fully open to traffic."
+  ],
+  "whyItMatters": "Brooklin drivers need detours now, and the project is meant to serve new homes as Whitby grows.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-15",
+  "author": "whitby Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby Columbus Road Closure for Brooklin Widening",
+  "seoDescription": "Whitby is widening 2.2 km of Columbus Road from two lanes to five, with the road closed between Country Lane and Cedarbrook Trail.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Whitby's construction projects page says Columbus Road is closed from Country Lane to Cedarbrook Trail for a widening project to support growth in Brooklin."
+    },
+    {
+      "kind": "p",
+      "text": "The work is expected to take about three years. Detour routes are posted, and all north-south roads crossing Columbus Road stay open during the closure."
+    },
+    {
+      "kind": "section",
+      "heading": "What is being built",
+      "id": "what-is-being-built"
+    },
+    {
+      "kind": "p",
+      "text": "The 2.2-kilometre stretch will be widened from 2 lanes to 5, and wider at intersections, once the earlier phases are finished. Construction in 2026 includes three new water crossings or culverts and major water and sewer lines. The road expansion phase will then add three new signalized intersections and a new Enbridge gas line."
+    },
+    {
+      "kind": "p",
+      "text": "New cycling lanes, multi-use paths and sidewalks are also planned. The most recent update, dated Oct. 23, 2026, set lane restrictions on Cedarbrook Trail, 100 metres north of Columbus Road, for underground services."
+    },
+    {
+      "kind": "p",
+      "text": "The Town says Whitby's population is expected to grow from about 140,000 to 190,000 by 2031."
+    },
+    {
+      "kind": "section",
+      "heading": "White Bridge open",
+      "id": "white-bridge-open"
+    },
+    {
+      "kind": "p",
+      "text": "The same page reports that the White Bridge reconstruction project has been completed and the bridge is fully open to traffic."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Construction Projects, Road Closures and Lane Restrictions",
+      "url": "https://www.whitby.ca/services-and-payments/parking-roads-and-transportation/construction-projects-road-closures-and-lane-restrictions/",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "guides": [
+    "/road-closures/"
+  ]
+}

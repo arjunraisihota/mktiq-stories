@@ -1,0 +1,74 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "richmond-hill-yrt-holiday-service-schedule-dec-20-jan-3",
+  "headline": "YRT holiday schedule in Richmond Hill: what runs from Dec. 20 to Jan. 3",
+  "dek": "York Region Transit runs holiday schedules from Dec. 20, 2026 to Jan. 3, 2027, and school special routes are suspended over the break.",
+  "summary": "York Region Transit runs holiday schedules from Dec. 20, 2026 to Jan. 3, 2027, and school special routes are suspended over the break.",
+  "tldr": [
+    "Christmas Day runs on a Sunday/holiday schedule; Boxing Day and Dec. 28 run on a Saturday schedule.",
+    "Christmas Eve and New Year's Eve run on a weekday schedule, and New Year's Day runs on a Saturday schedule.",
+    "School special routes are suspended from Dec. 21 to Jan. 1."
+  ],
+  "whyItMatters": "Anyone riding YRT in Richmond Hill over the holidays will find fewer trips on several days.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-09",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "YRT holiday schedule for Richmond Hill, Dec. 20 to Jan. 3",
+  "seoDescription": "York Region Transit runs holiday schedules from Dec. 20, 2026 to Jan. 3, 2027, and school special routes are suspended over the break.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "York Region Transit (YRT) will run holiday service hours from Sunday, December 20, 2026, to Sunday, January 3, 2027, according to a notice posted on December 9."
+    },
+    {
+      "kind": "section",
+      "heading": "Day-by-day schedule",
+      "id": "day-by-day-schedule"
+    },
+    {
+      "kind": "p",
+      "text": "Thursday, December 24 (Christmas Eve) runs on weekday service. Friday, December 25 (Christmas Day) runs on Sunday/holiday service."
+    },
+    {
+      "kind": "p",
+      "text": "Saturday, December 26 (Boxing Day), Sunday, December 27 and Monday, December 28 (Boxing Day observed) all run on Saturday service."
+    },
+    {
+      "kind": "p",
+      "text": "Thursday, December 31 (New Year's Eve) runs on weekday service, and Friday, January 1, 2027 (New Year's Day) runs on Saturday service."
+    },
+    {
+      "kind": "section",
+      "heading": "School routes and contact centre",
+      "id": "school-routes-and-contact-centre"
+    },
+    {
+      "kind": "p",
+      "text": "School special routes are suspended from Monday, December 21, 2026, to Friday, January 1, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The YRT contact centre, at 1-866-668-3978, is closed on December 25 and January 1."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "York Region Transit",
+      "title": "Holiday Service Schedule and Contact Centre Hours",
+      "url": "https://www.yrt.ca/news-and-updates/posts/holiday-service-schedule-and-contact-centre-hours/",
+      "published": "2026-12-09",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}

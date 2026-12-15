@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13T18:46:11.833Z",
+ "version": "2026-12-15T05:53:58.947Z",
  "stories": [
   {
    "slug": "niagara-falls-airport-aspen-air-five-days-landline-five-departures-dec-14",
@@ -37,6 +37,11 @@
    "d": "2026-09-10"
   },
   {
+   "slug": "niagara-falls-holiday-ticket-program-project-share-salvation-army",
+   "v": "d80b34a52b",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "niagara-falls-illegal-vacation-rental-enforcement-121-penalties",
    "v": "a839e7c9a9",
    "d": "2026-08-06"
@@ -67,6 +72,11 @@
    "d": "2026-12-02"
   },
   {
+   "slug": "niagara-falls-niagara-health-top-employer-ninth-year-ct-scanners",
+   "v": "3258bdb087",
+   "d": "2026-12-08"
+  },
+  {
    "slug": "niagara-falls-official-plan-2051-decision-timeline-suspended",
    "v": "76724fe428",
    "d": "2026-12-10"
@@ -75,6 +85,16 @@
    "slug": "niagara-falls-overnight-street-parking-ban-2-to-6-a-m-guest-requests-seven-days-permits",
    "v": "09525a7d9d",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "niagara-falls-public-library-cloudlibrary-kobo-integration",
+   "v": "a32c32cd6f",
+   "d": "2026-12-04"
+  },
+  {
+   "slug": "niagara-falls-public-library-holiday-hours-dec-24-to-jan-1",
+   "v": "fb1ce1ea30",
+   "d": "2026-12-15"
   },
   {
    "slug": "niagara-falls-qew-widening-stops-at-st-catharines",
@@ -90,6 +110,11 @@
    "slug": "niagara-falls-region-mcleod-road-reconstruction-oakwood-wilson-crescent",
    "v": "808f747362",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "niagara-falls-salit-steel-niagara-energy-products-smr-contracts",
+   "v": "34a1bb1ab1",
+   "d": "2026-12-11"
   },
   {
    "slug": "niagara-falls-seven-free-outdoor-rinks-open-when-ice-holds-volunteers-needed",
@@ -112,6 +137,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "niagara-falls-transit-commission-hydrogen-bus-pilot-1-92-million",
+   "v": "58c7f5ba41",
+   "d": "2026-12-04"
+  },
+  {
    "slug": "niagara-falls-tree-planting-54-trees-schools-parks-fcm-grant",
    "v": "837cc31a70",
    "d": "2026-10-22"
@@ -130,6 +160,16 @@
    "slug": "niagarafalls-niagara-living-wage-21-60-2026",
    "v": "16b6c87d11",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "niagarafalls-niagara-region-holiday-hours-waste-collection-christmas-trees-v2",
+   "v": "392a99290d",
+   "d": "2026-12-14"
+  },
+  {
+   "slug": "niagarafalls-niagara-winter-weather-response-plan-shelter-beds",
+   "v": "4a84eaa68e",
+   "d": "2026-12-07"
   },
   {
    "slug": "niagarafalls-ride-campaign-650-vehicles-dec-4",

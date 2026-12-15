@@ -1,0 +1,71 @@
+{
+  "review": {
+    "status": "approved",
+    "by": "hamilton Newsroom (facts checked against the cited page on 2026-12-14; not individually reviewed by the publisher)",
+    "at": "2026-12-14"
+  },
+  "slug": "hamilton-main-street-east-ottawa-street-intersection-reopens-dec-18-lrt-utility-work",
+  "headline": "Main Street East and Ottawa Street to reopen to traffic Dec. 18 after LRT utility work",
+  "dek": "The intersection has been fully closed since Aug. 17 for watermain, sewer and Bell work ahead of LRT construction. Some work may continue nearby.",
+  "summary": "The intersection has been fully closed since Aug. 17 for watermain, sewer and Bell work ahead of LRT construction. Some work may continue nearby.",
+  "tldr": [
+    "The Main Street East and Ottawa Street North intersection is scheduled to reopen to two-way traffic on December 18, 2026.",
+    "It has been fully closed since August 17, 2026 for early utility work tied to the Hamilton LRT.",
+    "Some construction may continue in the area after the reopening."
+  ],
+  "whyItMatters": "The closure has detoured drivers and HSR routes 1, 10 and 41 around a busy east-end intersection since August.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "00:53",
+  "newsDate": "2026-12-11",
+  "author": "hamilton Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hamilton Main and Ottawa intersection reopens Dec. 18",
+  "seoDescription": "The intersection has been fully closed since Aug. 17 for watermain, sewer and Bell work ahead of LRT construction. Some work may continue nearby.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Hamilton says the intersection of Main Street East and Ottawa Street North is scheduled to reopen to two-way traffic on December 18, 2026, according to its Main and Ottawa closure update page."
+    },
+    {
+      "kind": "p",
+      "text": "The intersection has been fully closed for early utility construction related to the future Hamilton LRT. Work began July 7, 2026, and the full closure began Monday, August 17, 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it closed",
+      "id": "why-it-closed"
+    },
+    {
+      "kind": "p",
+      "text": "The work was needed to safely replace City watermains, sewers and Bell Canada infrastructure, setting the stage for the first phase of major LRT construction."
+    },
+    {
+      "kind": "section",
+      "heading": "After Dec. 18",
+      "id": "after-dec-18"
+    },
+    {
+      "kind": "p",
+      "text": "The City says some construction may continue in the area after December 18, but the intersection will be open to two-way traffic. Motorists, cyclists and pedestrians are asked to use caution and follow posted signs."
+    },
+    {
+      "kind": "p",
+      "text": "During the closure, westbound Main Street traffic was detoured via Kenilworth Avenue and Cannon Street, and HSR Routes 1/1A King, 10 B-Line and 41 Mohawk ran on detours with some stops out of service."
+    },
+    {
+      "kind": "p",
+      "text": "Questions about the LRT project can go to the Metrolinx Hamilton Community Engagement team at 905-521-1003."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Hamilton",
+      "title": "Main & Ottawa Closure Updates",
+      "url": "https://www.hamilton.ca/city-council/plans-strategies/light-rail-transit-lrt/main-ottawa-closure-updates",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}
