@@ -1,0 +1,80 @@
+{
+  "slug": "guelph-public-library-shares-most-borrowed-picks-of-2026",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-16"
+  },
+  "headline": "Guelph Public Library shares its most loved collections and services of 2026",
+  "homeHeadline": "Guelph Public Library shares its most borrowed picks of 2026",
+  "dek": "Guelph Public Library has published the collections, programs and services its patrons used most in 2026.",
+  "summary": "Guelph Public Library lists its most popular books, DVDs, programs and services of 2026.",
+  "tldr": [
+    "The top adult fiction title was The Correspondent by Virginia Evans.",
+    "Naxos Music ranked first among the digital resources residents accessed.",
+    "Super Smash Bros. Ultimate led the list of video games borrowed."
+  ],
+  "whyItMatters": "Residents can use these lists to find titles, programs and services that other patrons found useful this year.",
+  "whatsNext": "A final year-end overview will be published in the 2026 Annual Report, released in March.",
+  "publishedAt": "2026-12-16",
+  "publishedTime": "11:19",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph Public Library top picks of 2026",
+  "seoDescription": "See the most borrowed books, DVDs, games, programs and services at Guelph Public Library in 2026, based on patron use across the year.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What was popular",
+      "id": "popular"
+    },
+    {
+      "kind": "p",
+      "text": "The Library shared top 10 lists for adult and junior fiction and non-fiction, DVDs, video games, Library of Things items, and programs and program series. It also shared top 5 lists for services, digital resources, and Makerspace tools. Patrons also relied on several core services."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Collections, both physical and digital",
+        "Online resources",
+        "Ask a Librarian",
+        "Public Printing",
+        "Digital access to computers and Wi-Fi"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Contact",
+      "id": "contact"
+    },
+    {
+      "kind": "facts",
+      "caption": "Media and public contact",
+      "rows": [
+        {
+          "label": "Contact",
+          "value": "Michelle Campbell, Deputy CEO"
+        },
+        {
+          "label": "Phone",
+          "value": "548-855-0408"
+        },
+        {
+          "label": "Email",
+          "value": "mcampbell@guelphpl.ca"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Guelph Public Library",
+      "title": "Guelph Public Library’s top patron picks of 2026",
+      "url": "https://www.guelphpl.ca/news/guelph-public-librarys-top-patron-picks-of-2026/",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16"
+}
