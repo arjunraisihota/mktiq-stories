@@ -1,0 +1,97 @@
+{
+  "slug": "kitchener-route-outbound-buses-detour-off-glasgow-street-on-tuesday",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Route 4 outbound buses detour off Glasgow Street on Tuesday, December 22",
+  "homeHeadline": "Route 4 buses detour off Glasgow Street on Tuesday, December 22",
+  "dek": "Grand River Transit (Region of Waterloo) says Glasgow Street between Belmont and Avondale avenues in Kitchener will be closed for about one day on Tuesday, December 22, 2026, affecting Route 4 outbound service.",
+  "summary": "Grand River Transit reroutes Route 4 outbound buses around a Glasgow Street closure in Kitchener on December 22.",
+  "tldr": [
+    "Glasgow Street between Belmont Avenue and Avondale Avenue is closed on Tuesday, December 22, 2026.",
+    "Route 4 outbound buses toward The Boardwalk Station are detoured, and three stops are closed.",
+    "Riders can use the alternate stop at Belmont and Glasgow."
+  ],
+  "whyItMatters": "Kitchener riders who take Route 4 outbound toward The Boardwalk Station should expect a detour and closed stops on the day of the closure.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "22:06",
+  "newsDate": "2026-12-14",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Route 4 Glasgow St detour in Kitchener, Dec 22",
+  "seoDescription": "Glasgow Street closure on Tuesday, December 22, 2026 detours Route 4 outbound buses in Kitchener. See closed stops and the alternate stop.",
+  "keyDates": [
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Glasgow Street closure between Belmont and Avondale avenues; Route 4 outbound detour",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Closure details",
+      "rows": [
+        {
+          "label": "Closure area",
+          "value": "Glasgow Street, Belmont Avenue to Avondale Avenue"
+        },
+        {
+          "label": "Date",
+          "value": "Tuesday, December 22, 2026"
+        },
+        {
+          "label": "Duration",
+          "value": "Approximately one day"
+        },
+        {
+          "label": "Affected service",
+          "value": "Route 4 outbound to The Boardwalk Station"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Closed stops",
+      "id": "closed-stops"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "3246 Glasgow at Belmont",
+        "3245 Glasgow at Eden",
+        "3248 Glasgow at Dunbar"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The alternate stop for riders is 2766 Belmont at Glasgow."
+    },
+    {
+      "kind": "section",
+      "heading": "Contact",
+      "id": "contact"
+    },
+    {
+      "kind": "p",
+      "text": "Grand River Transit is at 250 Strasburg Rd, Kitchener, ON N2E 3M6. The phone number is 519-585-7555."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Grand River Transit (Region of Waterloo)",
+      "title": "Detour: Glasgow St – Belmont Ave to Avondale Ave – Closed",
+      "url": "https://www.grt.ca/alerts-and-detours/posts/detour-glasgow-st-belmont-ave-to-avondale-ave-closed/",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

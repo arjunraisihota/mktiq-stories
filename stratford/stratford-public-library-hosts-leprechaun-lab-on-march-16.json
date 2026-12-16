@@ -1,0 +1,84 @@
+{
+  "slug": "stratford-public-library-hosts-leprechaun-lab-on-march-16",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-15"
+  },
+  "headline": "Stratford Public Library hosts Leprechaun Lab on March 16",
+  "homeHeadline": "Stratford Public Library Leprechaun Lab on March 16",
+  "dek": "Stratford Public Library will run a drop-in Leprechaun Lab on Tuesday, March 16, 2027, where children build a trap to take home.",
+  "summary": "Drop-in Leprechaun Lab at Stratford Public Library on Tuesday, March 16, 2027, 10:00 to 11:30 a.m.",
+  "tldr": [
+    "The session runs from 10:00 to 11:30 a.m. on Tuesday, March 16, 2027, at Stratford Public Library.",
+    "It is aimed at children from preschool to Grade 3, and younger siblings are welcome.",
+    "Attendance is drop-in, and questions can go to Rebecca by email or phone."
+  ],
+  "whyItMatters": "Families with young children can drop in to build a leprechaun trap at Stratford Public Library on Tuesday, March 16, 2027.",
+  "publishedAt": "2026-12-15",
+  "publishedTime": "22:04",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Stratford Public Library Leprechaun Lab, March 16, 2027",
+  "seoDescription": "Drop-in Leprechaun Lab at Stratford Public Library on Tuesday, March 16, 2027, 10:00 to 11:30 a.m. For preschool to Grade 3, younger siblings welcome.",
+  "keyDates": [
+    {
+      "date": "2027-03-16",
+      "precision": "day",
+      "label": "Leprechaun Lab drop-in session, 10:00 to 11:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Stratford Public Library is hosting a Leprechaun Lab where participants use everyday materials to build a leprechaun trap they can take home."
+    },
+    {
+      "kind": "facts",
+      "caption": "Session details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Tuesday, March 16, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "10:00 to 11:30 a.m."
+        },
+        {
+          "label": "Location",
+          "value": "Stratford Public Library"
+        },
+        {
+          "label": "Audience",
+          "value": "Preschool to Grade 3; younger siblings welcome"
+        },
+        {
+          "label": "Format",
+          "value": "Drop-in"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Rebecca at rbomasuit@splibrary.ca or 519-271-0220 extension 140."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Leprechaun Lab",
+      "url": "https://splibrary.ca/leprechaun-lab",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-15"
+}
