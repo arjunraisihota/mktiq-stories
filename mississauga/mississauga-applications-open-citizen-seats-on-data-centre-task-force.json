@@ -1,0 +1,75 @@
+{
+  "slug": "mississauga-applications-open-citizen-seats-on-data-centre-task-force",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-16"
+  },
+  "headline": "Applications open for citizen seats on Data Centre Task Force",
+  "homeHeadline": "Applications open for citizen seats on Data Centre Task Force",
+  "dek": "The City of Mississauga is accepting applications for citizen appointments to its Data Centre Task Force, starting Monday, December 14, 2026.",
+  "summary": "Mississauga is taking applications for citizen appointments to the Data Centre Task Force until January 15, 2027.",
+  "tldr": [
+    "Applications opened on Monday, December 14, 2026.",
+    "The application window closes on Friday, January 15, 2027, at 4:30 pm.",
+    "The notice was published by the City of Mississauga on December 14, 2026."
+  ],
+  "whyItMatters": "Residents interested in serving on the task force can apply during this window.",
+  "publishedAt": "2026-12-16",
+  "publishedTime": "06:44",
+  "newsDate": "2026-12-14",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga Data Centre Task Force citizen applications",
+  "seoDescription": "The City of Mississauga is accepting applications for citizen appointments to its Data Centre Task Force, starting Monday, December 14, 2026.",
+  "keyDates": [
+    {
+      "date": "2026-12-14",
+      "precision": "day",
+      "label": "Applications open for citizen appointments to the Data Centre Task Force",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-15",
+      "precision": "day",
+      "label": "Applications close at 4:30 pm",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Application window",
+      "rows": [
+        {
+          "label": "Opens",
+          "value": "Monday, December 14, 2026"
+        },
+        {
+          "label": "Closes",
+          "value": "Friday, January 15, 2027, at 4:30 pm"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga published a public notice on December 14, 2026, inviting residents to apply for citizen appointments to the task force. The full notice is available as a PDF on the City website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Citizen Appointments to the Data Centre Task Force",
+      "url": "https://www.mississauga.ca/publication/citizen-appointments-to-the-data-centre-task-force/",
+      "retrieved": "2026-12-16",
+      "published": "2026-12-14"
+    }
+  ]
+}
