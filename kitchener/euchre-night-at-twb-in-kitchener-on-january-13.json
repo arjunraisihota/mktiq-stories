@@ -1,0 +1,91 @@
+{
+  "slug": "euchre-night-at-twb-in-kitchener-on-january-13",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Euchre night at TWB in Kitchener on January 13",
+  "homeHeadline": "Kitchener euchre night at TWB on January 13",
+  "dek": "Explore Waterloo Region lists a euchre night at TWB Co-operative Brewing in Kitchener on Wednesday, January 13, 2027, from 7:00 pm to 9:30 pm.",
+  "summary": "Explore Waterloo Region lists a Wednesday euchre night at TWB in Kitchener that is open to solo players.",
+  "tldr": [
+    "Games begin at 7:00 pm, with check-in by 6:45 pm and a beginner lesson at 6:30 pm.",
+    "Advance tickets cost $10 and day-of tickets cost $12, and advance sales start one week before the event.",
+    "Each ticket includes a 12 oz beer or non-alcoholic beverage, and the winner takes home a TWB gift card."
+  ],
+  "whyItMatters": "Kitchener residents can attend alone, since partners are randomly assigned and rotate each round.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "17:28",
+  "newsDate": "2026-12-13",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "seoTitle": "Euchre night at TWB Kitchener, January 13, 2027",
+  "seoDescription": "Euchre night at TWB Co-operative Brewing in Kitchener on Wednesday, January 13, 2027. Games start at 7:00 pm; tickets $10 advance, $12 day-of.",
+  "keyDates": [
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Euchre night at TWB Co-operative Brewing",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Newcomers can attend a basics lesson before games begin. Partners are randomly assigned, so players can come alone."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event figures",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Wednesday, January 13, 2027"
+        },
+        {
+          "label": "Games begin",
+          "value": "7:00 pm"
+        },
+        {
+          "label": "Check-in",
+          "value": "By 6:45 pm"
+        },
+        {
+          "label": "Beginner lesson",
+          "value": "6:30 pm"
+        },
+        {
+          "label": "Advance ticket",
+          "value": "$10"
+        },
+        {
+          "label": "Day-of ticket",
+          "value": "$12"
+        },
+        {
+          "label": "Venue",
+          "value": "TWB Co-operative Brewing, 300 Mill St, Unit 1, Kitchener, ON"
+        },
+        {
+          "label": "Tickets",
+          "value": "https://shop.twbbrewing.com/shop/event-tickets/6ODTOFGIWIYRLUEV2P6VZBO5"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Euchre Night @ TWB",
+      "url": "https://explorewaterloo.ca/event/euchre-night-twb/",
+      "retrieved": "2026-12-17"
+    }
+  ]
+}
