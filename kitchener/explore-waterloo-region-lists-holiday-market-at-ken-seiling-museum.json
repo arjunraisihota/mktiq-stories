@@ -1,0 +1,98 @@
+{
+  "slug": "explore-waterloo-region-lists-holiday-market-at-ken-seiling-museum",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Explore Waterloo Region lists holiday market at Ken Seiling museum, Kitchener",
+  "homeHeadline": "Holiday market at Ken Seiling museum in Kitchener on December 19",
+  "dek": "Explore Waterloo Region lists A Very Merry Christmas Fest at the Ken Seiling Waterloo Region Museum in Kitchener on Saturday, December 19, from 10:00 am to 4:00 pm.",
+  "summary": "A holiday market with shopping and family activities is listed for Kitchener's Ken Seiling museum on December 19.",
+  "tldr": [
+    "Early bird tickets cost $10 each until Friday, December 18, 2026.",
+    "A ticket gives full access to the Waterloo Regional Museum during the event.",
+    "Tickets are sold through an Eventbrite page linked from the listing."
+  ],
+  "whyItMatters": "Kitchener shoppers and families have a local option for holiday gifts and seasonal activities on that Saturday.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "18:04",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener holiday market at Ken Seiling museum, Dec 19",
+  "seoDescription": "Christmas market at the Ken Seiling Waterloo Region Museum in Kitchener on Saturday, December 19, 10 am to 4 pm. Early bird tickets from $10.",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Early bird ticket price of $10 ends",
+      "kind": "deadline"
+    },
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Holiday market at Ken Seiling museum, 10:00 am to 4:00 pm",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Explore Waterloo Region lists the event at the Ken Seiling Waterloo Region Museum, at 10 Huron Road in Kitchener. Tickets are sold online through Eventbrite."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, December 19, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "10:00 am to 4:00 pm"
+        },
+        {
+          "label": "Early bird price",
+          "value": "$10 per ticket until Friday, December 18, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is included",
+      "id": "included"
+    },
+    {
+      "kind": "p",
+      "text": "A ticket gives full access to the Waterloo Regional Museum. Visitors can also take part in the following."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A holiday market for last-minute shopping",
+        "A silent auction supporting small businesses",
+        "A meet and greet with storybook characters",
+        "Baking competitions and tree decorating contests",
+        "Photo-op areas for family portraits"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "A Very Merry Christmas Fest",
+      "url": "https://explorewaterloo.ca/event/a-very-merry-christmas-fest/",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}
