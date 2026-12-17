@@ -1,0 +1,80 @@
+{
+  "slug": "free-christmas-music-drama-event-at-kitchener-public-library",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Free Christmas music and drama event at Kitchener Public Library",
+  "homeHeadline": "Free Christmas music and drama event at Kitchener Public Library",
+  "dek": "Explore Waterloo Region lists a free Christmas music and drama event at Kitchener Public Library on Friday, December 18, from 6:30 to 8:30 pm.",
+  "summary": "Explore Waterloo Region lists a free Christmas event with music and drama in Kitchener on December 18.",
+  "tldr": [
+    "Doors open at 6:30 pm and close at 7 pm sharp, so arriving on time matters.",
+    "The program combines music, drama and fellowship, with suspense and laughter throughout.",
+    "Tickets are available through an Eventbrite listing linked from the event page."
+  ],
+  "whyItMatters": "For Kitchener residents, the evening costs nothing to attend at Kitchener Public Library, 85 Queen Street North.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "15:09",
+  "newsDate": "2026-12-13",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free Christmas event Kitchener Public Library Dec 18",
+  "seoDescription": "Free Christmas music and drama event at Kitchener Public Library, 85 Queen Street North, Friday, December 18, 6:30 to 8:30 pm. Tickets online.",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "A Very Potters Christmas event at Kitchener Public Library, 6:30 to 8:30 pm",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Explore Waterloo Region describes the event as a Christmas celebration with music, drama and fellowship, presented in the African style with suspense and laughter."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Friday, December 18, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "6:30 to 8:30 pm"
+        },
+        {
+          "label": "Cost",
+          "value": "Free"
+        },
+        {
+          "label": "Venue",
+          "value": "Kitchener Public Library, 85 Queen Street North, Kitchener, ON"
+        },
+        {
+          "label": "Tickets",
+          "value": "Eventbrite listing"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "A Very Potters Christmas 2026",
+      "url": "https://explorewaterloo.ca/event/a-very-potters-christmas-2026/",
+      "retrieved": "2026-12-17"
+    }
+  ]
+}
