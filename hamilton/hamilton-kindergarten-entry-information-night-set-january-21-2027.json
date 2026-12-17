@@ -1,0 +1,86 @@
+{
+  "slug": "hamilton-kindergarten-entry-information-night-set-january-21-2027",
+  "review": {
+    "status": "approved",
+    "by": "HamiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Kindergarten entry information night set for January 21, 2027",
+  "homeHeadline": "Kindergarten entry information night set for January 21, 2027",
+  "dek": "HWDSB will hold an information night on Thursday, January 21, 2027, for families of incoming kindergarten students who may need special education services.",
+  "summary": "Kindergarten entry information night set for January 21, 2027.",
+  "tldr": [
+    "The event is for families and caregivers of children entering Kindergarten who may require Special Education services.",
+    "Attendees can join in person at the Education Centre or virtually through Microsoft Teams.",
+    "Families can register for the event and for child minding, and child minding registration closes Tuesday, January 19, 2027."
+  ],
+  "whyItMatters": "Families with children starting kindergarten in September 2027 can learn about the special education supports available to their child.",
+  "whatsNext": "Families can register for the event and, if needed, for child minding.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "11:16",
+  "newsDate": "2026-12-03",
+  "eventDate": "2027-01-21",
+  "author": "HamiltonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kindergarten entry night Hamilton HWDSB, January 2027",
+  "seoDescription": "HWDSB will hold an information night on Thursday, January 21, 2027, for families of incoming kindergarten students who may need special education services.",
+  "keyDates": [
+    {
+      "date": "2027-01-19",
+      "precision": "day",
+      "label": "Child minding registration closes",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-21",
+      "precision": "day",
+      "label": "Parent/Guardian Information Night on special education supports",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Hamilton-Wentworth District School Board (HWDSB) is holding a Parent/Guardian Information Night for families entering Kindergarten who may require special education services. The night will cover the Special Education team and the support services available for children."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Thursday, January 21, 2027, 6:30 to 8 p.m."
+        },
+        {
+          "label": "Where",
+          "value": "Education Centre, 20 Education Court, Hamilton, Lower Level, Room 180, or virtually on Microsoft Teams"
+        },
+        {
+          "label": "Child minding registration closes",
+          "value": "Tuesday, January 19, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Participants can attend in person or virtually, and both options feature the same meeting. Questions can be sent by email or through the Special Education webpage."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Hamilton-Wentworth District School Board",
+      "title": "Entry to School Information Night",
+      "url": "https://www.hwdsb.on.ca/news/entry-school-information-night",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-03"
+    }
+  ],
+  "dateKind": "public-meeting"
+}

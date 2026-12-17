@@ -1,0 +1,93 @@
+{
+  "slug": "city-of-mississauga-lists-holiday-shopping-areas-malls-events",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "City of Mississauga lists holiday shopping areas, malls and events",
+  "homeHeadline": "Mississauga holiday shopping guide covers villages, malls and events",
+  "dek": "The City of Mississauga published this holiday shopping guide on December 11, 2026, covering village shops, large malls and seasonal events.",
+  "summary": "The City of Mississauga lists village shopping areas, malls and holiday events for residents.",
+  "tldr": [
+    "Port Credit offers free parking until Friday, January 15, 2027, and its Memorial Park light display runs until Thursday, January 7, 2027.",
+    "The Square One gift card contest, which requires following @visitmississauga on Instagram, offers prizes of $1,500, $500 and $250 and runs until Monday, February 15, 2027.",
+    "The Mississauga Festival of Trees Holiday Market, with more than 80 local vendors, ran until Sunday, December 13, 2026."
+  ],
+  "whyItMatters": "Residents can find gifts in village boutiques, large malls and local events, and many malls extend their hours during the holiday season.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "11:20",
+  "newsDate": "2026-12-11",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga holiday shopping: villages, malls and events",
+  "seoDescription": "Where to shop in Mississauga this holiday season, including village shops, malls, Port Credit free parking, the Square One contest and key dates.",
+  "keyDates": [
+    {
+      "date": "2026-12-13",
+      "precision": "day",
+      "label": "Mississauga Festival of Trees Holiday Market run ends",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Port Credit Memorial Park holiday lights display ends",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-15",
+      "precision": "day",
+      "label": "Free parking in Port Credit ends",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-15",
+      "precision": "day",
+      "label": "Square One gift card contest ends",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Village shopping areas",
+      "id": "villages"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Clarkson Village, along Lakeshore Road W., has more than 140 businesses.",
+        "Cooksville is known for its cultural diversity and specialty grocery stores.",
+        "Malton Village has more than 400 businesses, including jewellers along Airport Road.",
+        "Meadowvale Village offers a historic setting with local shops and heritage character.",
+        "Port Credit has more than 500 shops, services and venues in a lakeside setting.",
+        "Streetsville has more than 300 restaurants, cafés, pubs and shops."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Malls and markets",
+      "id": "malls"
+    },
+    {
+      "kind": "p",
+      "text": "Square One Shopping Centre in downtown Mississauga has more than 330 stores and is Ontario's largest shopping centre. Heartland Town Centre has more than 190 stores, restaurants and services."
+    },
+    {
+      "kind": "p",
+      "text": "Dixie Outlet Mall has 100 retailers and brand name outlet stores, and its Fantastic Flea Market runs on weekends."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Bring home the joy. Wrap up your holiday shopping in Mississauga.",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/bring-home-the-joy-wrap-up-your-holiday-shopping-in-mississauga/",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-11"
+    }
+  ]
+}
