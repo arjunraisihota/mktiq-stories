@@ -1,0 +1,84 @@
+{
+  "slug": "kitchener-speed-dating-event-ages-27-to-42-set-january-10",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Speed dating event for ages 27 to 42 set for January 10",
+  "homeHeadline": "Speed dating for ages 27 to 42 set for January 10",
+  "dek": "An in-person speed dating event for adults aged 27 to 42 is scheduled for Sunday, January 10, 2027, in Waterloo, according to a listing on Explore Waterloo Region.",
+  "summary": "A speed dating event for adults aged 27 to 42 is planned for Sunday, January 10, 2027.",
+  "tldr": [
+    "The event runs from 1:00 pm to 3:00 pm at McCabe's Irish Pub & Grill in Waterloo.",
+    "Guests are asked to arrive by 1:00 pm, since late arrivals may miss the event.",
+    "Ticket prices may vary by event, and the organizer may use different formats and pricing options."
+  ],
+  "whyItMatters": "Residents aged 27 to 42 who want to meet other singles in the region have a scheduled afternoon option.",
+  "whatsNext": "After the event, attendees complete a short Google Forms survey listing the people they would like to connect with, and contact details are exchanged for mutual matches.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "14:30",
+  "newsDate": "2026-12-12",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "seoTitle": "Speed dating for ages 27-42 in Kitchener-Waterloo",
+  "seoDescription": "Speed dating for ages 27 to 42 runs Sunday, January 10, 2027, 1 to 3 pm, at McCabe's Irish Pub in Waterloo. Check the listing for tickets and details.",
+  "keyDates": [
+    {
+      "date": "2027-01-10",
+      "precision": "day",
+      "label": "Speed dating event, 1:00 to 3:00 pm, ages 27 to 42",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Event listing details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Sunday, January 10, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "1:00 pm to 3:00 pm"
+        },
+        {
+          "label": "Venue",
+          "value": "McCabe's Irish Pub & Grill, 44 King Street South, Waterloo"
+        },
+        {
+          "label": "Arrive by",
+          "value": "1:00 pm"
+        },
+        {
+          "label": "Dress code",
+          "value": "Smart casual"
+        },
+        {
+          "label": "Pricing",
+          "value": "Ticket prices may vary by event"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Each round lasts about five minutes, and the event opens with an icebreaker game. Organizers ask guests to stay for the full event and to be respectful and open minded."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Speed Dating &#124; Ages 27-42 &#124; Kitchener-Waterloo",
+      "url": "https://explorewaterloo.ca/event/speed-dating-ages-27-42-kitchener-waterloo/",
+      "retrieved": "2026-12-17"
+    }
+  ]
+}

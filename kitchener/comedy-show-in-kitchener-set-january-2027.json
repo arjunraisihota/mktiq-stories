@@ -1,0 +1,85 @@
+{
+  "slug": "comedy-show-in-kitchener-set-january-2027",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Comedy show in Kitchener set for January 9, 2027",
+  "homeHeadline": "Comedy show in Kitchener set for January 9, 2027",
+  "dek": "An evening of improv, stand-up and burlesque comedy is scheduled for Saturday, January 9, 2027, at TWB Co-operative Brewing in Kitchener.",
+  "summary": "A comedy night with improv, stand-up and burlesque is set for January 9, 2027 in Kitchener.",
+  "tldr": [
+    "Tickets are priced at $15, $25 or $35, and the listing says buyers can pick the option that suits them.",
+    "The show is open to people aged 19 and older, with doors at 6:30 pm.",
+    "The performance runs from 7:00 pm to 9:00 pm at 300 Mill St, Unit 1 in Kitchener."
+  ],
+  "whyItMatters": "For Kitchener residents, this is a local evening out with three ticket prices, and the listing asks people to reserve a spot in advance.",
+  "whatsNext": "The listing directs people to a ticket page to reserve a spot.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "14:30",
+  "newsDate": "2026-12-12",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Comedy show in Kitchener on January 9, 2027",
+  "seoDescription": "Together We're Boisterous comedy show in Kitchener on January 9, 2027 at TWB Co-operative Brewing. Tickets $15, $25 or $35. Ages 19+.",
+  "keyDates": [
+    {
+      "date": "2027-01-09",
+      "precision": "day",
+      "label": "Together We're Boisterous Comedy Show at TWB Co-operative Brewing",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "An Explore Waterloo Region event listing announces an evening of improv, stand-up and burlesque comedy at TWB Co-operative Brewing in Kitchener."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event information",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, January 9, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "7:00 pm to 9:00 pm"
+        },
+        {
+          "label": "Doors",
+          "value": "6:30 pm"
+        },
+        {
+          "label": "Tickets",
+          "value": "$15, $25 or $35"
+        },
+        {
+          "label": "Age requirement",
+          "value": "19+"
+        },
+        {
+          "label": "Venue",
+          "value": "TWB Co-operative Brewing, 300 Mill St, Unit 1, Kitchener, ON"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Together We’re Boisterous Comedy Show",
+      "url": "https://explorewaterloo.ca/event/together-were-boisterous-comedy-show/",
+      "retrieved": "2026-12-17"
+    }
+  ]
+}

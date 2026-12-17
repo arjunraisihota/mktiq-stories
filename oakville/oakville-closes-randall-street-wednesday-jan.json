@@ -1,0 +1,87 @@
+{
+  "slug": "oakville-closes-randall-street-wednesday-jan",
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Oakville closes Randall Street Wednesday, Jan. 6",
+  "dek": "Randall Street in Oakville will be closed between Reynolds Street and Allan Street on Wednesday, Jan. 6 from 6 a.m. to 7 p.m.",
+  "summary": "Oakville closes Randall Street Wednesday, Jan. 6.",
+  "tldr": [
+    "Closes Wednesday, Jan. 6 between Reynolds Street and Allan Street.",
+    "The following roads will be designated as the primary detour routes during the closure period: Reynolds Street and Church Street and Allan Street.",
+    "Questions: All inquiries should be directed to the Town's Film Liaison at 905-845-6601, ext. 3188."
+  ],
+  "whyItMatters": "Drivers who use Randall Street in Oakville need another way around on Jan. 6.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "14:31",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Oakville closes Randall Street Wednesday, Jan. 6",
+  "seoDescription": "Randall Street in Oakville will be closed between Reynolds Street and Allan Street on Wednesday, Jan. 6 from 6 a.m. to 7 p.m.",
+  "keyDates": [
+    {
+      "date": "2027-01-06",
+      "precision": "day",
+      "label": "Randall Street closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Oakville will close Randall Street in Oakville."
+    },
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "the-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The following roads will be designated as the primary detour routes during the closure period: Reynolds Street and Church Street and Allan Street.",
+        "Access will be maintained for local traffic only."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Wednesday, Jan. 6 from 6 a.m. to 7 p.m."
+        },
+        {
+          "label": "Limits",
+          "value": "Reynolds Street to Allan Street"
+        },
+        {
+          "label": "Contact",
+          "value": "All inquiries should be directed to the Town's Film Liaison at 905-845-6601, ext. 3188."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the Town of Oakville, linked under Sources."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Randall Street on January 6, 2027",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-randall-street-on-january-6-2027/",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}

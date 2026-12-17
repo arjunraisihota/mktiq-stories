@@ -1,0 +1,91 @@
+{
+  "slug": "peterborough-mayors-new-years-levee-set-january-at-sport-wellness",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Mayor's New Year's Levée set for January 2 at Sport and Wellness Centre",
+  "homeHeadline": "Mayor's New Year's Levée set for January 2",
+  "dek": "The City of Peterborough is inviting residents to the Mayor's New Year's Levée on Saturday, January 2, 2027, from noon to 2:30 p.m.",
+  "summary": "The City of Peterborough is hosting a New Year's Levée with Mayor Michael Eamon on Saturday, January 2, 2027.",
+  "tldr": [
+    "The event takes place at the Peterborough Sport and Wellness Centre at 775 Brealey Dr.",
+    "A free family swim runs from 12:30 to 2:30 p.m., with the gym open for pickup games.",
+    "Peterborough Transit riders can have their fare waived by telling the driver they are attending the Levée."
+  ],
+  "whyItMatters": "Residents of all ages can attend for an afternoon of activities, conversation and light refreshments with the mayor and City Councillors.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "14:28",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peterborough Mayor's New Year's Levée, January 2, 2027",
+  "seoDescription": "The Mayor's New Year's Levée runs Saturday, January 2, 2027, noon to 2:30 p.m. at the Peterborough Sport and Wellness Centre, with a free family swim.",
+  "keyDates": [
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Mayor's New Year's Levée at the Peterborough Sport and Wellness Centre",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Saturday, January 2, 2027"
+        },
+        {
+          "label": "Time",
+          "value": "Noon to 2:30 p.m."
+        },
+        {
+          "label": "Location",
+          "value": "Peterborough Sport and Wellness Centre, 775 Brealey Dr."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What is offered",
+      "id": "offerings"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Free family swim from 12:30 to 2:30 p.m.",
+        "Gym open for pickup games, including basketball and floor hockey",
+        "Crafts and colouring for the youngest residents",
+        "Light refreshments"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Residents can also ride free transit to the centre. Peterborough Transit users can have their fare waived by telling the driver they are going to the Levée."
+    },
+    {
+      "kind": "p",
+      "text": "City Hall can be reached at 705-742-7777."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Join Mayor Michael Eamon for the Mayor’s New Year’s Lev&#xE9;e",
+      "url": "https://www.peterborough.ca/news/posts/join-mayor-michael-eamon-for-the-mayors-new-years-levee/",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}
