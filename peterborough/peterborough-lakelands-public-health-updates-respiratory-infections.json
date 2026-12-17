@@ -1,0 +1,73 @@
+{
+  "slug": "peterborough-lakelands-public-health-updates-respiratory-infections",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Lakelands Public Health updates respiratory infections dashboard",
+  "homeHeadline": "Lakelands Public Health updates respiratory infections dashboard",
+  "dek": "The dashboard now includes the latest local data on COVID-19, influenza and RSV across the Lakelands Public Health region.",
+  "summary": "Lakelands Public Health has posted new data to its Respiratory Infections Dashboard.",
+  "tldr": [
+    "Lakelands Public Health published the latest update to its Respiratory Infections Dashboard on Thursday, December 10, 2026.",
+    "The dashboard tracks emergency department visits, hospitalizations, outbreaks and positivity rates for COVID-19, influenza and RSV.",
+    "Subscribers receive an email notification whenever new dashboard data is posted."
+  ],
+  "whyItMatters": "Residents can check current levels of respiratory illness activity in their area before making health decisions.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "16:59",
+  "newsDate": "2026-12-10",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Lakelands Public Health updates respiratory infections",
+  "seoDescription": "The dashboard now includes the latest local data on COVID-19, influenza and RSV across the Lakelands Public Health region.",
+  "keyDates": [
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "label": "Latest Respiratory Infections Dashboard data posted",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What the dashboard shows",
+      "id": "what-it-shows"
+    },
+    {
+      "kind": "p",
+      "text": "Lakelands Public Health says the dashboard gives current local information on respiratory illness activity across its region. Users can review the following indicators."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Emergency department visits",
+        "Hospitalizations",
+        "Outbreaks",
+        "Positivity rates for COVID-19, influenza and RSV"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Staying informed",
+      "id": "staying-informed"
+    },
+    {
+      "kind": "p",
+      "text": "People who subscribe to dashboard updates receive an email each time new data is posted. Subscriptions can be managed by emailing Lakelands Public Health."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Lakelands Public Health",
+      "title": "Respiratory Infections Dashboard Update",
+      "url": "https://www.lakelandsph.ca/news-and-alerts/posts/respiratory-infections-dashboard-update/",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-10"
+    }
+  ]
+}
