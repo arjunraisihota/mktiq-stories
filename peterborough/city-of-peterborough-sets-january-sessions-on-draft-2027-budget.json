@@ -1,0 +1,95 @@
+{
+  "slug": "city-of-peterborough-sets-january-sessions-on-draft-2027-budget",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-16"
+  },
+  "headline": "City of Peterborough sets January sessions on Draft 2027 Budget",
+  "homeHeadline": "Peterborough hosts January sessions on the Draft 2027 Budget",
+  "dek": "The City of Peterborough will hold a virtual public information session on its Draft 2027 Budget from 6 p.m. to 7:30 p.m. on Tuesday, January 5, 2027.",
+  "summary": "Virtual and in-person budget sessions and a survey run through mid-January 2027.",
+  "tldr": [
+    "A virtual session on Tuesday, January 5, 2027 requires registration by 10 a.m. that day.",
+    "An in-person session takes place Thursday, January 7, 2027 at Healthy Planet Arena.",
+    "The budget survey closes at 11:59 p.m. on Wednesday, January 13, 2027."
+  ],
+  "whyItMatters": "Residents can learn about the draft budget, ask questions, and share input before Council considers it.",
+  "whatsNext": "Council is expected to consider adopting the 2027 Budget at its meeting on Monday, February 1, 2027.",
+  "publishedAt": "2026-12-16",
+  "publishedTime": "22:05",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peterborough Draft 2027 Budget information sessions",
+  "seoDescription": "The City of Peterborough will hold a virtual public information session on its Draft 2027 Budget from 6 p.m. to 7:30 p.m. on Tuesday, January 5, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "Virtual budget information session, registration by 10 a.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "In-person budget information session at Healthy Planet Arena",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Drop-in session at City Hall and General Committee delegations",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Budget survey closes at 11:59 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-01",
+      "precision": "day",
+      "label": "Council anticipated to consider adopting the 2027 Budget",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Peterborough is holding a virtual session with a presentation followed by questions. Registration is required through an online form, and questions can be submitted in advance on that form. Unanswered questions can be posted at connectptbo.ca/2027budget."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Virtual session: 6 p.m. to 7:30 p.m., Tuesday, January 5, 2027",
+        "In-person session: 6 p.m. to 7:30 p.m., Thursday, January 7, 2027, Healthy Planet Arena, 911 Monaghan Rd.",
+        "Drop-in session: 4:30 p.m. to 5:30 p.m., Tuesday, January 12, 2027, Main Foyer, City Hall, 500 George St. N."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Residents can make a formal delegation to City Council at the General Committee meeting starting at 6 p.m. on Tuesday, January 12, 2027, by registering at peterborough.ca/delegations. The budget survey closes at 11:59 p.m. on Wednesday, January 13, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Draft 2027 Budget Virtual Information Session",
+      "url": "https://www.peterborough.ca/news/posts/draft-2027-budget-virtual-information-session/",
+      "retrieved": "2026-12-16",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16",
+  "guides": [
+    "/budget/"
+  ]
+}

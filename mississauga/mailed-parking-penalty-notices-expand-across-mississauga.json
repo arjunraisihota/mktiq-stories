@@ -1,0 +1,87 @@
+{
+  "slug": "mailed-parking-penalty-notices-expand-across-mississauga",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-16"
+  },
+  "headline": "Mailed parking penalty notices expand across Mississauga",
+  "homeHeadline": "Mailed parking penalty notices expand across Mississauga",
+  "dek": "The City of Mississauga is expanding mailed parking penalty notices beyond school zones to other areas of the city, where appropriate, starting this month.",
+  "summary": "Parking penalty notices may now be mailed to registered vehicle owners in more areas of the city.",
+  "tldr": [
+    "City Council approved the by-law changes that allow mailed notices on June 24, 2026.",
+    "A $10 mail-out fee applies to notices sent by mail.",
+    "Recipients have 30 days to pay or request a review."
+  ],
+  "whyItMatters": "Drivers may receive a parking ticket by mail even when no notice appears on their windshield, so keeping their registration address current with MTO matters.",
+  "whatsNext": "If you receive a mailed penalty notice, follow the instructions to pay or request a review within 30 days.",
+  "publishedAt": "2026-12-16",
+  "publishedTime": "22:07",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga parking tickets mailed to vehicle owners",
+  "seoDescription": "The City of Mississauga is expanding mailed parking penalty notices beyond school zones to other areas of the city, where appropriate, starting this month.",
+  "keyDates": [
+    {
+      "date": "2026-06-24",
+      "precision": "day",
+      "label": "City Council approved changes to the Administrative Penalty By-law",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "What changes for drivers",
+      "id": "changes"
+    },
+    {
+      "kind": "p",
+      "text": "Officers will keep placing notices on vehicles whenever it is safe and practical to do so. When that is not possible, the notice will be mailed to the registered owner."
+    },
+    {
+      "kind": "p",
+      "text": "Officers may use licence plate recognition technology to capture plate information and photo evidence. Mailed notices were first used in school zones in October 2026."
+    },
+    {
+      "kind": "section",
+      "heading": "Costs and deadlines",
+      "id": "costs"
+    },
+    {
+      "kind": "facts",
+      "caption": "Key figures",
+      "rows": [
+        {
+          "label": "Mail-out fee",
+          "value": "$10"
+        },
+        {
+          "label": "Time to pay or request a review",
+          "value": "30 days"
+        },
+        {
+          "label": "Council approval of by-law changes",
+          "value": "June 24, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Mailed notices go to the address on file with the Ministry of Transportation (MTO). Keeping that address current helps avoid missed notices, disputes and additional fees."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Mailed penalty notices to expand across Mississauga this winter",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/mailed-penalty-notices-to-expand-across-mississauga-this-winter/",
+      "retrieved": "2026-12-16",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16"
+}
