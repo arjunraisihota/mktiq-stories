@@ -1,0 +1,91 @@
+{
+  "slug": "oakville-closed-macdonald-road-halton-region-sanitary-main-repair-on",
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Oakville closed Macdonald Road for Halton Region sanitary main repair on Dec. 17",
+  "dek": "Macdonald Road in Oakville is closed between Trafalgar Road and Reynolds Street on Thursday, Dec. 17 from effective immediately to 7 p.m.",
+  "summary": "Oakville closed Macdonald Road for Halton Region sanitary main repair on Dec. 17.",
+  "tldr": [
+    "Closed on Dec. 17 between Trafalgar Road and Reynolds Street.",
+    "The detour route is Trafalgar Road, Spruce Street and Reynolds Street.",
+    "Questions: Access Halton at 905-825-6000."
+  ],
+  "whyItMatters": "Drivers who use Macdonald Road in Oakville need another way around on Dec. 17.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "12:01",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "seoTitle": "Oakville closed Macdonald Road",
+  "seoDescription": "Macdonald Road in Oakville is closed between Trafalgar Road and Reynolds Street on Thursday, Dec. 17 from effective immediately to 7 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "label": "Macdonald Road closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Oakville has closed Macdonald Road in Oakville for Halton Region sanitary main repair."
+    },
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "the-details"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "The detour route is Trafalgar Road, Spruce Street and Reynolds Street.",
+        "Access will be maintained for local traffic only."
+      ]
+    },
+    {
+      "kind": "facts",
+      "caption": "At a glance",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Thursday, Dec. 17 from effective immediately to 7 p.m."
+        },
+        {
+          "label": "Limits",
+          "value": "Trafalgar Road to Reynolds Street"
+        },
+        {
+          "label": "Reason",
+          "value": "Halton Region sanitary main repair"
+        },
+        {
+          "label": "Contact",
+          "value": "Access Halton at 905-825-6000"
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Go deeper",
+      "id": "go-deeper"
+    },
+    {
+      "kind": "p",
+      "text": "Read the original notice from the Town of Oakville, linked under Sources."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Emergency road closure on Macdonald Road between Trafalgar Road and Reynolds Street on December 17, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/emergency-road-closure-on-macdonald-road-between-trafalgar-road-and-reynolds-street-on%C2%A0december-17/",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}

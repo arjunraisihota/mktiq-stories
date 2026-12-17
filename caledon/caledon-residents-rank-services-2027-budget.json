@@ -1,0 +1,113 @@
+{
+  "slug": "caledon-residents-rank-services-2027-budget",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Caledon residents rank services for the 2027 Budget",
+  "homeHeadline": "Caledon residents rank services for the 2027 Budget",
+  "dek": "The Town of Caledon says residents gave feedback on their priorities as work begins on the 2027 Budget, with close to 600 people taking part in the survey.",
+  "summary": "Residents told the Town of Caledon which services should be prioritized in the 2027 Budget.",
+  "tldr": [
+    "Close to 600 residents took part in the Town's 2027 Budget Survey.",
+    "Roads and operations, fire and emergency services, by-law enforcement, and parks and recreation were the four services that stood out.",
+    "The 2027 Draft Budget will be posted on the Town's website on Thursday, January 7, 2027."
+  ],
+  "whyItMatters": "Residents' views on roads, fire response, by-law enforcement and parks will help shape how the Town spends its money in 2027.",
+  "whatsNext": "The 2027 Draft Budget goes online on Thursday, January 7, 2027, followed by budget meetings on January 13, January 20 and February 3, 2027.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "12:01",
+  "author": "CaledonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Caledon 2027 Budget survey results and meeting dates",
+  "seoDescription": "Caledon residents named roads, fire services, by-law enforcement and parks as priorities. See the 2027 Draft Budget date and budget meeting schedule.",
+  "keyDates": [
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "2027 Draft Budget available on the Town's website",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Budget Presentation at 2:30 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-20",
+      "precision": "day",
+      "label": "Proposed Amendments and Fees & Charges at 2:30 p.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-02-03",
+      "precision": "day",
+      "label": "Budget Approval at 2:30 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Roads, bridges, culverts, stormwater and fleet services were identified as a top priority. Nearly half of respondents said fire and emergency services funding should increase."
+    },
+    {
+      "kind": "p",
+      "text": "More than half of respondents said by-law enforcement funding should increase. Parks, recreation and community events also drew support for maintaining or growing investment."
+    },
+    {
+      "kind": "section",
+      "heading": "Budget schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "facts",
+      "caption": "2027 Budget schedule, from the Town of Caledon release of Thursday, December 17, 2026",
+      "rows": [
+        {
+          "label": "Draft Budget available online",
+          "value": "Thursday, January 7, 2027"
+        },
+        {
+          "label": "Budget Presentation",
+          "value": "Wednesday, January 13, 2027 at 2:30 p.m."
+        },
+        {
+          "label": "Proposed Amendments and Fees & Charges",
+          "value": "Wednesday, January 20, 2027 at 2:30 p.m."
+        },
+        {
+          "label": "Budget Approval",
+          "value": "Wednesday, February 3, 2027 at 2:30 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "quote",
+      "text": "There is a clear desire to see investment in these services, while also making sure we are demonstrating value for the money residents contribute.",
+      "attribution": "Robert Cummings, Commissioner of Finance and Chief Financial Officer"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Caledon",
+      "title": "Media Release - Community priorities to help guide a balanced 2027 Budget",
+      "url": "https://www.caledon.ca/en/news/media-release-community-priorities-help-guide-balanced-2027-budget",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/budget/"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "kingston-concrete-work-at-10-cataraqui-st-prompts-noise-exemption",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Concrete work at 10 Cataraqui St prompts noise exemption request",
+  "homeHeadline": "Cataraqui St concrete work prompts noise exemption request",
+  "dek": "The City of Kingston says City Flats Construction asked for a temporary noise exemption from 7 to 11 p.m. on Wednesday, Dec. 23, 2026, for concrete finishing.",
+  "summary": "The City of Kingston has received a request for concrete work noise at 10 Cataraqui St on Dec. 23.",
+  "tldr": [
+    "The work site is at 10 Cataraqui St, and the noise would come from power trowels used to finish concrete.",
+    "All non-concrete activity is set to stop at 7 p.m. that evening.",
+    "Concrete finishing is expected to be done by 8 p.m., depending on weather."
+  ],
+  "whyItMatters": "Residents near 10 Cataraqui St may hear power trowel work during the evening of Wednesday, Dec. 23, 2026.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "11:55",
+  "author": "KingstonIQ Newsroom",
+  "topic": "development",
+  "neighbourhoods": [],
+  "seoTitle": "Kingston noise exemption 10 Cataraqui St Dec. 23",
+  "seoDescription": "City of Kingston notice: City Flats Construction seeks a temporary noise exemption for concrete work at 10 Cataraqui St on Dec. 23, 2026, 7-11 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Requested temporary noise exemption for concrete work at 10 Cataraqui St, 7 to 11 p.m. (not yet approved)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "facts",
+      "caption": "Requested exemption",
+      "rows": [
+        {
+          "label": "Location",
+          "value": "10 Cataraqui St"
+        },
+        {
+          "label": "Date and time",
+          "value": "Wednesday, Dec. 23, 2026, 7 to 11 p.m."
+        },
+        {
+          "label": "Noise source",
+          "value": "Power trowels used to finish concrete slabs"
+        },
+        {
+          "label": "Non-concrete activity",
+          "value": "Stops at 7 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "City Flats Construction says concrete finishing should be done by 8 p.m., depending on weather. It asked for the extra time to 11 p.m. in case weather is a factor."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kingston",
+      "title": "Temporary noise exemption: Dec. 23, 2026",
+      "url": "https://www.cityofkingston.ca/news/posts/temporary-noise-exemption-dec-23-2026/",
+      "retrieved": "2026-12-17",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}

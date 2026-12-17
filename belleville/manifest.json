@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T17:49:37.132Z",
+ "version": "2026-12-17T17:04:47.530Z",
  "stories": [
   {
    "slug": "belleville-155-pinnacle-street-minor-variance-12-units-dec-17",
@@ -10,6 +10,11 @@
    "slug": "belleville-2027-budget-guidelines-3-per-cent-target-timeline",
    "v": "83ba44b021",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "belleville-2027-rates-fees-take-effect-jan",
+   "v": "5b19bff49b",
+   "d": "2026-12-17"
   },
   {
    "slug": "belleville-alerts-test-notification-dec-16-1-to-2-pm",

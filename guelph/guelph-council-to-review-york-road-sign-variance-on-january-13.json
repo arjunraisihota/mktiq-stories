@@ -1,0 +1,101 @@
+{
+  "slug": "guelph-council-to-review-york-road-sign-variance-on-january-13",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Council to review York Road sign variance on January 13",
+  "homeHeadline": "Council to review York Road sign variance on January 13",
+  "dek": "The City of Guelph will consider a sign variance for 561 York Road, Unit 17, at a Council Planning meeting on Wednesday, January 13, 2027.",
+  "summary": "The City of Guelph is reviewing a sign variance request for a unit at 561 York Road.",
+  "tldr": [
+    "The application proposes a non-illuminated fascia sign of 6.12 square metres on the second storey facing York Road.",
+    "Reports on the application will be posted online on Monday, January 4, 2027, at guelph.ca.",
+    "Residents who want to speak or send a written submission must register by Friday, January 8, 2027, at 10 a.m."
+  ],
+  "whyItMatters": "Residents who want to comment on the proposed sign can speak at the meeting or send a written submission before the deadline.",
+  "whatsNext": "Council will address the variance at its Council Planning meeting at 6 p.m. on Wednesday, January 13, 2027, which can be watched online at guelph.ca/live.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "11:57",
+  "author": "GuelphIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "seoTitle": "Guelph council sign variance for 561 York Road",
+  "seoDescription": "Guelph council reviews a sign variance for 561 York Road, Unit 17 on January 13, 2027. Register to speak by January 8 at 10 a.m.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Reports on the application posted online",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-08",
+      "precision": "day",
+      "label": "Deadline to register to speak or submit in writing, 10 a.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-13",
+      "precision": "day",
+      "label": "Council Planning meeting on the variance, 6 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph received a variance application under its Sign By-law for a unit at 561 York Road. The application proposes to permit a non-illuminated fascia sign of 6.12 square metres on the second storey facing York Road."
+    },
+    {
+      "kind": "facts",
+      "caption": "Key information",
+      "rows": [
+        {
+          "label": "Property",
+          "value": "561 York Road, Unit 17"
+        },
+        {
+          "label": "Proposed sign",
+          "value": "Non-illuminated fascia sign, 6.12 square metres"
+        },
+        {
+          "label": "Reports available online",
+          "value": "Monday, January 4, 2027"
+        },
+        {
+          "label": "Council Planning meeting",
+          "value": "6 p.m., Wednesday, January 13, 2027"
+        },
+        {
+          "label": "Deadline to register to speak",
+          "value": "Friday, January 8, 2027, 10 a.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "How to take part",
+      "id": "take-part"
+    },
+    {
+      "kind": "p",
+      "text": "Residents can register online at guelph.ca, email the City, or call the City Clerk's office at 519-837-5603 (TTY 519-826-9771). The meeting is remote and can be watched online at guelph.ca/live."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "Council Report – 561 York Road unit 17",
+      "url": "https://guelph.ca/2026/12/council-report-561-york-road-unit-17/",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}
