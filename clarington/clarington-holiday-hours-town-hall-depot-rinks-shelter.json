@@ -1,0 +1,87 @@
+{
+  "slug": "clarington-holiday-hours-town-hall-depot-rinks-shelter",
+  "review": {
+    "status": "approved",
+    "by": "ClaringtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Clarington holiday hours for Town Hall, depot, rinks and shelter",
+  "homeHeadline": "Clarington holiday hours for Town Hall, depot, rinks and shelter",
+  "dek": "The Municipality of Clarington has published its holiday hours for Town Hall, the Operations Depot, recreation facilities, outdoor rinks and the Animal Shelter.",
+  "summary": "Clarington has published adjusted holiday hours for its municipal facilities over the season.",
+  "tldr": [
+    "Town Hall closes at noon on Thursday, December 24, 2026 and reopens on Monday, January 4, 2027 at 8:30 a.m.",
+    "Outdoor refrigerated rinks at Courtice Community Complex and Diane Hamre Recreation Complex run daily from 10 a.m. to 8 p.m., weather permitting, with adjusted hours on several dates.",
+    "For after-hours emergencies, residents are asked to call 905-433-1234."
+  ],
+  "whyItMatters": "Residents planning holiday visits to municipal buildings, recreation facilities or the shelter need to check the adjusted dates and times.",
+  "whatsNext": "Regular recreation program schedules resume on Saturday, January 2, 2027, and regular Operations Depot hours resume on Monday, January 4, 2027 at 7:30 a.m.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "15:39",
+  "author": "ClaringtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Clarington holiday hours 2026 Town Hall, depot, rinks",
+  "seoDescription": "Clarington holiday hours for Town Hall, Operations Depot, recreation facilities, outdoor rinks and Animal Shelter, December 2026 to January 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Town Hall closes at noon; depot and shelter reduced hours",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Town Hall and recreation facilities closed all day",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Town Hall reopens at 8:30 a.m.; depot regular hours resume at 7:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Municipal Administrative Centre (Town Hall) closes at noon on Thursday, December 24, 2026 and stays closed until Monday, January 4, 2027, when it reopens at 8:30 a.m. The Operations Depot keeps a modified schedule, and staff from Municipal Law Enforcement and Public Works respond to urgent requests during the break."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Operations Depot: open 7:30 to 11 a.m. on December 24 and December 31, 2026, open 7:30 a.m. to 3 p.m. on December 29 and 30, 2026, closed on the other holiday dates",
+        "Recreation facilities: close at noon on December 24 and December 31, 2026, and are closed on December 25, 26 and January 1, 2027",
+        "Animal Shelter: open 9 a.m. to noon on December 24 and December 31, 2026, and 9 a.m. to 5 p.m. on December 29 and 30, 2026"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Outdoor refrigerated rinks at Courtice Community Complex and Diane Hamre Recreation Complex run daily from 10 a.m. to 8 p.m., weather permitting, with adjusted hours of 11 a.m. to 5 p.m. on the listed holiday dates. Residents should check rink conditions before going."
+    },
+    {
+      "kind": "p",
+      "text": "For after-hours emergencies, call 905-433-1234."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Clarington",
+      "title": "What’s open and closed this holiday season",
+      "url": "https://www.clarington.net/news/posts/what-s-open-and-closed-this-holiday-season/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/holidays/"
+  ]
+}
