@@ -1,0 +1,77 @@
+{
+  "slug": "cambridge-family-gingerbread-contest-on-saturday-december-19",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Cambridge family gingerbread contest on Saturday, December 19",
+  "homeHeadline": "Cambridge family gingerbread contest on Saturday, December 19",
+  "dek": "Explore Waterloo Region lists a family gingerbread house decorating contest at JTM Cake Studio & Cafe in Cambridge on Saturday, December 19.",
+  "summary": "Cambridge's JTM Cake Studio & Cafe is hosting a family gingerbread house contest on Saturday, December 19.",
+  "tldr": [
+    "Each family receives a gingerbread house along with the icing and candy needed to decorate it.",
+    "Organizers plan to give a prize for the best house entered in the contest.",
+    "Tickets are limited, and each ticket covers one family and one gingerbread house, for $40 plus HST."
+  ],
+  "whyItMatters": "Families in Cambridge can take part in an evening of decorating together, with a prize for the best house.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "04:11",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Family gingerbread house contest Cambridge, Dec 19",
+  "seoDescription": "A family gingerbread house decorating contest runs Saturday, December 19, 6:30 to 8:30 pm at JTM Cake Studio & Cafe in Cambridge. Tickets are limited.",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Family gingerbread house contest at JTM Cake Studio & Cafe, 6:30 to 8:30 pm",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Families decorate a gingerbread house at the cake studio, with all icing and candy supplied. Tickets are limited and sold online through Eventbrite."
+    },
+    {
+      "kind": "facts",
+      "caption": "Event details",
+      "rows": [
+        {
+          "label": "When",
+          "value": "Saturday, December 19, 6:30 to 8:30 pm"
+        },
+        {
+          "label": "Cost",
+          "value": "$40 per family plus HST, supplies included"
+        },
+        {
+          "label": "Where",
+          "value": "JTM Cake Studio & Cafe, Unit 103, 20 Park Hill Rd. E., Cambridge, ON N1R 1P2"
+        },
+        {
+          "label": "Admission",
+          "value": "One ticket covers one family and one gingerbread house"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Family Gingerbread House Contest",
+      "url": "https://explorewaterloo.ca/event/family-gingerbread-house-contest/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}
