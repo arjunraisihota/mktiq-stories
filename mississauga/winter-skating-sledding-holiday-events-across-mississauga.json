@@ -1,0 +1,109 @@
+{
+  "slug": "winter-skating-sledding-holiday-events-across-mississauga",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Winter skating, sledding and holiday events across Mississauga",
+  "homeHeadline": "Winter skating, sledding and holiday events across Mississauga",
+  "dek": "The City of Mississauga has listed outdoor rinks, toboggan hills, recreation programs and holiday events for residents to enjoy this winter.",
+  "summary": "The City of Mississauga lists outdoor skating, sledding, programs and holiday events for winter residents.",
+  "tldr": [
+    "Free Fun Skates take place at various rinks across the city this season.",
+    "Port Credit Memorial Park's holiday lighting display runs until Thursday, January 7, 2027.",
+    "Mississauga Recreation gift cards can be redeemed at community centres, arenas and museums."
+  ],
+  "whyItMatters": "Residents can plan winter activities close to home, and the City advises checking rink conditions by phone before visiting.",
+  "whatsNext": "Community-run natural ice rinks will open across the city later in the season, weather permitting.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "16:37",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga winter activities and holiday events",
+  "seoDescription": "Find outdoor rinks, toboggan hills, free Fun Skates, recreation programs and holiday events in Mississauga this winter, from the City of Mississauga.",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Holiday Soul performance at Living Arts Centre",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Port Credit Memorial Park holiday lighting display ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "Skating outdoors",
+      "id": "skating"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga lists several outdoor rinks for residents this season. Options include the rink at Celebration Square, a scenic skating trail at Port Credit Memorial Park, and rinks at Woodhurst Heights and Ternopil Park."
+    },
+    {
+      "kind": "p",
+      "text": "Residents can call 905-615-3200 and dial extension RINK to confirm whether outdoor rinks are open, since weather and ice conditions may affect availability."
+    },
+    {
+      "kind": "section",
+      "heading": "Sledding",
+      "id": "sledding"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Union Park",
+        "Erindale Park",
+        "Birchwood Park",
+        "Jack Darling Memorial Park",
+        "Castlegreen Meadows",
+        "Max Ward Memorial Park"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Riders should keep arms and legs tucked in and sit facing forward. Snow jumps and obstacles should not be built on the hills."
+    },
+    {
+      "kind": "section",
+      "heading": "Events and dates",
+      "id": "events"
+    },
+    {
+      "kind": "facts",
+      "caption": "Selected dates",
+      "rows": [
+        {
+          "label": "Holiday Soul at Living Arts Centre",
+          "value": "Friday, December 18, 2026"
+        },
+        {
+          "label": "Port Credit holiday lighting display",
+          "value": "Until Thursday, January 7, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Celebration Square will host a New Year's celebration with live entertainment, a community countdown and midnight fireworks."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Winter activities and holiday fun in Mississauga",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/winter-activities-and-holiday-fun-in-mississauga/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}
