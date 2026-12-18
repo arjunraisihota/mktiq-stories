@@ -1,0 +1,84 @@
+{
+  "slug": "niagara-falls-offers-winter-break-recreation-library-programs",
+  "review": {
+    "status": "approved",
+    "by": "NiagaraFallsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Niagara Falls offers winter break recreation and library programs",
+  "homeHeadline": "Winter break recreation and library programs run across Niagara Falls",
+  "dek": "Recreation programs for children and families run from December 20, 2026, to January 2, 2027, with public skating and library events on set dates.",
+  "summary": "The City of Niagara Falls has announced recreation and library programming for the 2026 winter break.",
+  "tldr": [
+    "The MacBain Community Centre at 7150 Montrose Road has a series of holiday programs and drop-in activities scheduled.",
+    "Public skating sessions are scheduled at the Gale Centre Arena at 5152 Thorold Stone Road on several dates over the holidays.",
+    "The Niagara Falls Public Library's Victoria Avenue location offers a holiday concert and a New Year's Eve celebration for children, with registration required for the celebration."
+  ],
+  "whyItMatters": "Families have a range of free-time and recreation options across the city during the holiday break, though fees and registration rules vary by program.",
+  "whatsNext": "Residents can view program details and register online, and the City directs them to its School Holiday Programs webpage for schedules, fees and registration.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "13:27",
+  "author": "NiagaraFallsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Niagara Falls winter break programs and public skating 2026",
+  "seoDescription": "Niagara Falls winter break recreation, public skating and library programs for children and families, December 20, 2026 to January 2, 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Winter break programming begins; holiday concert at Victoria Avenue Library",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Countdown to New Year's Eve at Victoria Avenue Library; registration required",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Winter break programming ends",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Niagara Falls is offering recreation programs and activities for children and families throughout the winter break. Programs run from Sunday, December 20, 2026, to Saturday, January 2, 2027."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "MacBain Community Centre, 7150 Montrose Road: Santa's Workshop on Monday, December 21; Sportball Sampler on Tuesday, December 22; Reindeer Games on Wednesday, December 23; Cocoa and Crafts on Monday, December 28; Almost New Year's Party on Wednesday, December 30.",
+        "Gale Centre Arena, 5152 Thorold Stone Road: public skating on Monday, December 21 from 2 to 4 p.m.; Tuesday, December 22 from 11 a.m. to 1 p.m.; Sunday, December 27 from 2 to 4 p.m.; Tuesday, December 29 from 1 to 3 p.m.; Wednesday, December 30 from 11:45 a.m. to 1:45 p.m.; Thursday, December 31 from 11 a.m. to 12:45 p.m.",
+        "Victoria Avenue Library: Holiday Concert with Tia McGraff and Tommy Parham on Sunday, December 20 from 11:30 a.m. to 12:30 p.m.; Countdown to New Year's Eve at Noon on Thursday, December 31 from 11:30 a.m. to noon."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Regular admission fees apply for Gale Centre public skating. Registration requirements, fees and age restrictions vary by program at MacBain, and registration is required for the library's New Year's Eve countdown."
+    },
+    {
+      "kind": "p",
+      "text": "For more information, contact Beth Angle, Senior Manager of Recreation and Museums, at bangle@niagarafalls.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Niagara Falls",
+      "title": "Winter Break Programming in Niagara Falls",
+      "url": "https://niagarafalls.ca/news/posts/winter-break-programming-in-niagara-falls/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}
