@@ -1,0 +1,219 @@
+{
+  "slug": "things-to-do-ajax-this-weekend-dec-18-20-2026",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated weekly roundup from official event calendars, passed by automated checks; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "provenance": "code",
+  "headline": "Library programs in Ajax this weekend, Dec. 18–20",
+  "dek": "8 library programs in Ajax from Friday evening, Dec. 18, to Sunday, Dec. 20, as the library's own calendar lists them, including Family Storytime + Ajax Reading Circle. The other calendars this site reads list no other events for the weekend.",
+  "summary": "8 listings for Dec. 18–20, among them Family Storytime + Ajax Reading Circle and Holiday LEGO.",
+  "publishedAt": "2026-12-18",
+  "dateKind": "upcoming-event",
+  "articleType": "event",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Family Storytime + Ajax Reading Circle, Audley Branch",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "time": "10:00",
+      "label": "Holiday LEGO, McLean Branch & Makerspace",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "time": "17:00",
+      "label": "Beyond Barriers Art Show Viewings, Main Branch",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "These are events listed for Friday evening, Dec. 18, through Sunday, Dec. 20, on the official calendar of Ajax Public Library. Times and places are as each organizer lists them. Details can change, so check the organizer's page, linked under Sources, before going."
+    },
+    {
+      "kind": "section",
+      "heading": "Friday, Dec. 18",
+      "id": "friday-dec-18"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Beyond Barriers Art Show Viewings",
+          "value": "5 to 9 p.m.; Sunday 9 a.m. to noon, Main Branch. Listed by Ajax Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 19",
+      "id": "saturday-dec-19"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Hands On Learning: Vinyl Cutting",
+          "value": "9:30 a.m. to 12:30 p.m., McLean Branch & Makerspace. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Family Storytime + Ajax Reading Circle",
+          "value": "10 a.m. to noon, Audley Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Holiday LEGO",
+          "value": "McLean Branch & Makerspace, 10 a.m. to noon; Audley Branch, Sunday noon to 2 p.m. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Stay Connected",
+          "value": "10 a.m. to noon, Main Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "DCCC Seniors and Durham Happy Seniors Alliance",
+          "value": "12:30 to 4 p.m., Main Branch. Listed by Ajax Public Library."
+        },
+        {
+          "label": "Gamers' Club Version 2.0",
+          "value": "2 to 4 p.m., Audley Branch. Listed by Ajax Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 20",
+      "id": "sunday-dec-20"
+    },
+    {
+      "kind": "facts",
+      "rows": [
+        {
+          "label": "Sundays Are for Makers",
+          "value": "9 a.m. to 5 p.m., McLean Branch & Makerspace. Listed by Ajax Public Library."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "More this weekend",
+      "id": "more-this-weekend"
+    },
+    {
+      "kind": "p",
+      "text": "The AjaxIQ events page has the full calendar for the weeks ahead."
+    },
+    {
+      "kind": "p",
+      "text": "More events are listed on the calendars that Town of Ajax and Durham Tourism (Region of Durham) keep."
+    },
+    {
+      "kind": "section",
+      "heading": "About these listings",
+      "id": "about-these-listings"
+    },
+    {
+      "kind": "p",
+      "text": "AjaxIQ builds this list every Friday from the organizers' own calendars, using the title, date, time and place each one gives. Cancelled, private, members-only and adult-only events are left out, and each listing credits its organizer."
+    }
+  ],
+  "seeAlso": [
+    {
+      "lead": "Everything on the calendar this weekend:",
+      "label": "AjaxIQ events, this weekend",
+      "href": "/events/this-weekend/"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Ajax Public Library: events calendar",
+      "url": "https://ajaxlibrary.libnet.info/events",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Beyond Barriers Art Show Viewings",
+      "url": "https://ajaxlibrary.libnet.info/event/4470773",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Beyond Barriers Art Show Viewings",
+      "url": "https://ajaxlibrary.libnet.info/event/4470774",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Hands On Learning: Vinyl Cutting",
+      "url": "https://ajaxlibrary.libnet.info/event/4418509",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Family Storytime + Ajax Reading Circle",
+      "url": "https://ajaxlibrary.libnet.info/event/4417961",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Holiday LEGO",
+      "url": "https://ajaxlibrary.libnet.info/event/4463938",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Holiday LEGO",
+      "url": "https://ajaxlibrary.libnet.info/event/4465527",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Stay Connected",
+      "url": "https://ajaxlibrary.libnet.info/event/4464160",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "DCCC Seniors and Durham Happy Seniors Alliance",
+      "url": "https://ajaxlibrary.libnet.info/event/4418900",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Gamers' Club Version 2.0",
+      "url": "https://ajaxlibrary.libnet.info/event/4418364",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Sundays Are for Makers",
+      "url": "https://ajaxlibrary.libnet.info/event/4418484",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "publisher": "Town of Ajax",
+      "title": "Town of Ajax: events calendar",
+      "url": "https://ajax.ca/explore/things-to-do/arts-culture-heritage/ajax-centre-for-the-arts/",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "publisher": "Durham Tourism (Region of Durham)",
+      "title": "Durham Tourism (Region of Durham): events calendar",
+      "url": "https://calendar.durham.ca/tourismevents",
+      "retrieved": "2026-12-03"
+    }
+  ]
+}

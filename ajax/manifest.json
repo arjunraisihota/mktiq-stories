@@ -1,5 +1,5 @@
 {
- "version": "2026-12-15T18:01:39.037Z",
+ "version": "2026-12-18T12:13:22.809Z",
  "stories": [
   {
    "slug": "ajax-council-new-years-levee-jan-9-2027",
@@ -130,6 +130,11 @@
    "slug": "things-to-do-ajax-this-weekend-dec-11-13-2026",
    "v": "cd265e7dc3",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "things-to-do-ajax-this-weekend-dec-18-20-2026",
+   "v": "d728537bb6",
+   "d": "2026-12-18"
   }
  ],
  "removed": [
