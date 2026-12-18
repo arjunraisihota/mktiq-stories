@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17T23:04:50.426Z",
+ "version": "2026-12-18T03:15:29.140Z",
  "stories": [
   {
    "slug": "comedy-show-in-kitchener-set-january-2027",
@@ -207,9 +207,19 @@
    "d": "2026-12-05"
   },
   {
+   "slug": "kitchener-rangers-play-sudbury-wolves-at-aud-on-december-18",
+   "v": "10cfc6a858",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "kitchener-route-outbound-buses-detour-off-glasgow-street-on-tuesday",
    "v": "745e2abfd6",
    "d": "2026-12-14"
+  },
+  {
+   "slug": "kitchener-salsa-night-conexion-latina-at-aura-nightclub-on-december-18",
+   "v": "f198e06f17",
+   "d": "2026-12-15"
   },
   {
    "slug": "kitchener-seeks-residents-views-2027-2030-strategic-plan",

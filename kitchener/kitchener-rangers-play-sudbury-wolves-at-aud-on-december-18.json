@@ -1,0 +1,75 @@
+{
+  "slug": "kitchener-rangers-play-sudbury-wolves-at-aud-on-december-18",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-17"
+  },
+  "headline": "Kitchener Rangers play Sudbury Wolves at The Aud on December 18",
+  "homeHeadline": "Kitchener Rangers play Sudbury Wolves at The Aud on December 18",
+  "dek": "The Kitchener Rangers face the Sudbury Wolves in OHL hockey at 7:00 pm on Friday, December 18, at The Aud.",
+  "summary": "The Kitchener Rangers play the Sudbury Wolves at The Aud on Friday, December 18.",
+  "tldr": [
+    "The game starts at 7:00 pm on Friday, December 18, at The Aud in Kitchener.",
+    "Tickets can be bought online or at The Aud Box Office."
+  ],
+  "whyItMatters": "Residents who want to see the game can buy tickets online or at The Aud Box Office.",
+  "publishedAt": "2026-12-17",
+  "publishedTime": "18:03",
+  "newsDate": "2026-12-15",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Kitchener Rangers vs Sudbury Wolves at The Aud, Dec 18",
+  "seoDescription": "Find the date, time, venue and ticket details for the Kitchener Rangers vs Sudbury Wolves OHL game at The Aud in Kitchener.",
+  "keyDates": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "label": "Kitchener Rangers vs Sudbury Wolves game at The Aud, 7:00 pm",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "An Explore Waterloo Region event listing shows the Kitchener Rangers hosting an OHL hockey game against the Sudbury Wolves. Tickets are sold through the Rangers' online ticket page or at The Aud Box Office."
+    },
+    {
+      "kind": "facts",
+      "caption": "Game information",
+      "rows": [
+        {
+          "label": "Date",
+          "value": "Friday, December 18, 2026"
+        },
+        {
+          "label": "Time",
+          "value": "7:00 pm"
+        },
+        {
+          "label": "Venue",
+          "value": "The Aud, 400 East Ave, Kitchener, ON N2H 1Z6"
+        },
+        {
+          "label": "Tickets",
+          "value": "https://kitchenerlive.evenue.net/events/RANGERS"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Kitchener Rangers vs Sudbury Wolves",
+      "url": "https://explorewaterloo.ca/event/kitchener-rangers-vs-sudbury-wolves/",
+      "retrieved": "2026-12-17"
+    }
+  ]
+}
