@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17T19:32:35.378Z",
+ "version": "2026-12-18T15:27:43.944Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -325,6 +325,11 @@
    "slug": "oakville-theatre-sheridan-festive-sing-along-dec-19-20-trafalgar-campus",
    "v": "c21aaeb437",
    "d": "2026-11-25"
+  },
+  {
+   "slug": "oakville-three-wyecroft-bronte-bus-stops-return-to-original-spots",
+   "v": "566e5ec877",
+   "d": "2026-12-18"
   },
   {
    "slug": "oakville-town-holiday-hours-facility-closures-dec-24-jan-4",

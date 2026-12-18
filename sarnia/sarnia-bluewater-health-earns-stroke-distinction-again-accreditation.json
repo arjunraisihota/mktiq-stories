@@ -1,0 +1,86 @@
+{
+  "slug": "sarnia-bluewater-health-earns-stroke-distinction-again-accreditation",
+  "review": {
+    "status": "approved",
+    "by": "SarniaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Bluewater Health earns Stroke Distinction again from Accreditation Canada",
+  "homeHeadline": "Bluewater Health earns Stroke Distinction again from Accreditation Canada",
+  "dek": "The hospital holds the designation for a second consecutive four-year term after onsite surveys in early November.",
+  "summary": "Bluewater Health keeps its Stroke Distinction from Accreditation Canada for another four years.",
+  "tldr": [
+    "Bluewater Health was one of 10 hospitals that worked with the Southwestern Ontario Stroke Network on the designation.",
+    "The regional network met all five Stroke Distinction program requirements during onsite surveys from November 2 to 6, 2026.",
+    "The hospital recorded 398 visits to its Secondary Stroke Prevention Clinic in 2025-26."
+  ],
+  "whyItMatters": "Residents across Sarnia-Lambton can expect continued national-standard stroke care from Bluewater Health's teams.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "10:25",
+  "author": "SarniaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Bluewater Health stroke care earns Stroke Distinction",
+  "seoDescription": "Bluewater Health earns Accreditation Canada's Stroke Distinction for a second consecutive term. Read the 2025-26 stroke care figures for Sarnia-Lambton.",
+  "keyDates": [
+    {
+      "date": "2026-11-02",
+      "precision": "day",
+      "label": "Onsite Stroke Distinction surveys begin, running through November 6",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Bluewater Health has earned Accreditation Canada's Stroke Distinction for a second consecutive four-year term. The hospital is one of 10 that worked with the Southwestern Ontario Stroke Network to achieve the designation."
+    },
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Onsite surveys took place from Monday, November 2 to Friday, November 6, 2026. The regional network met all five program requirements."
+    },
+    {
+      "kind": "p",
+      "text": "Bluewater Health has been a District Stroke Centre since 2003 and first earned Stroke Distinction in 2022."
+    },
+    {
+      "kind": "section",
+      "heading": "Recent activity",
+      "id": "activity"
+    },
+    {
+      "kind": "facts",
+      "caption": "Stroke services in 2025-26",
+      "rows": [
+        {
+          "label": "Secondary Stroke Prevention Clinic visits",
+          "value": "398"
+        },
+        {
+          "label": "Patients admitted to the acute stroke unit with stroke or TIA",
+          "value": "193"
+        },
+        {
+          "label": "Patients supported through inpatient stroke rehabilitation",
+          "value": "91"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Bluewater Health",
+      "title": "Bluewater Health recognized nationally for excellence in stroke care",
+      "url": "https://bluewaterhealth.ca/bluewater-health-recognized-nationally-for-excellence-in-stroke-care/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}
