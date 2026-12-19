@@ -1,0 +1,80 @@
+{
+  "slug": "caledon-town-holiday-closures-2026-27-offices-library-recreation-animal-services",
+  "review": {
+    "status": "approved",
+    "by": "CaledonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Caledon holiday closures: Town offices shut Dec. 24 at noon to Jan. 1",
+  "homeHeadline": "Caledon holiday closures: Town offices shut Dec. 24 at noon to Jan. 1",
+  "dek": "The Town of Caledon has posted holiday hours for Town offices, 3-1-1, the library, recreation facilities and Animal Services, with after-hours numbers for emergencies.",
+  "summary": "Town offices and 3-1-1 close from noon on December 24 and reopen January 4, 2027.",
+  "tldr": [
+    "Town offices, 3-1-1 and Provincial Offences Courts close after noon on December 24 and reopen Monday, January 4, 2027.",
+    "Caledon Public Library is closed December 24, 25, 26 and 31 and January 1, with regular hours December 27 to 30.",
+    "For after-hours emergencies such as downed trees or flooding, call Peel Region at 1-888-919-7800."
+  ],
+  "whyItMatters": "With 3-1-1 off for more than a week, residents should keep the after-hours numbers handy for road, animal and power problems.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:03",
+  "author": "CaledonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Caledon holiday closures 2026-27: offices, library, rec",
+  "seoDescription": "The Town of Caledon has posted holiday hours for Town offices, 3-1-1, the library, recreation facilities and Animal Services, with after-hours numbers for ",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Town offices close at noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Town offices reopen",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Caledon says Town offices, 3-1-1 customer service and non-emergency services, including the Provincial Offences Courts in Orangeville and Caledon East, close after noon on Thursday, December 24, 2026 and stay closed through Friday, January 1, 2027. They reopen Monday, January 4, 2027."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Caledon Public Library: closed December 24, 25, 26 and 31 and January 1; regular hours December 27 to 30; open January 2",
+        "Recreation facilities: closed December 24 after noon, December 25 and 26, December 31 after noon and January 1",
+        "Animal Services: closed December 24 to 27, December 31 and January 1; regular hours December 28 to 30"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For after-hours emergencies such as downed trees on roads or flooding, call Peel Region at 1-888-919-7800. Urgent stray, sick or injured domestic animal calls go to 1-800-563-7881. Power outages and downed wires go to Hydro One at 1-800-434-1235. The Caledon OPP non-emergency line is 1-888-310-1122; call 911 in a life-threatening emergency."
+    },
+    {
+      "kind": "p",
+      "text": "Municipal Law Enforcement staff will work through the holidays and can be reached by email at enforcement@caledon.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Caledon",
+      "title": "Town of Caledon Holiday Closures 2026-27",
+      "url": "https://www.caledon.ca/en/news/town-caledon-holiday-closures-2026-27",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/holidays/"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "mississauga-peel-region-holiday-hours-2026-recycling-centres-transhelp-baby-feeding-clinic",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Peel Region holiday hours for Mississauga: recycling centres, TransHelp and clinics",
+  "homeHeadline": "Peel Region holiday hours for Mississauga: recycling centres, TransHelp and clinics",
+  "dek": "Peel Region offices close Dec. 25 to Jan. 1, curbside garbage and organics pickup is unchanged, and recycling centres and TransHelp run on holiday schedules.",
+  "summary": "Peel Region has published holiday hours for its services in Mississauga, Brampton and Caledon.",
+  "tldr": [
+    "Peel Region offices and non-emergency services close December 25 to January 1 and reopen January 4, 2027.",
+    "Curbside garbage and organics pickup does not change over the holidays.",
+    "The Meadowvale Baby Feeding Support Clinic is open December 21 to 23 and December 28 to 30."
+  ],
+  "whyItMatters": "Residents who rely on regional services, from recycling drop-offs to TransHelp rides, need to plan around closures and booking deadlines.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:03",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peel Region holiday hours 2026 for Mississauga residents",
+  "seoDescription": "Peel Region offices close Dec. 25 to Jan. 1, curbside garbage and organics pickup is unchanged, and recycling centres and TransHelp run on holiday schedule",
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Peel Region offices close",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Peel Region offices reopen",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Peel Region offices and non-emergency services are closed from Friday, December 25, 2026 to Friday, January 1, 2027, and reopen Monday, January 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Early Years and Child Care Services, Ontario Works and Housing Services close at noon on December 24 and reopen at 8:30 a.m. on January 4. Housing Services applications cannot be started between December 23 and January 4; people needing urgent help can call the Street Helpline at 1-877-848-8481."
+    },
+    {
+      "kind": "p",
+      "text": "There are no changes to curbside garbage and organics pickup over the holidays. Community Recycling Centres are closed December 25 and 26 and January 1, and open only from 8:30 a.m. to noon on December 24 and 31."
+    },
+    {
+      "kind": "p",
+      "text": "TransHelp trips for December 25, 26 and 27 must be booked by 7 p.m. on December 24, and trips for January 1 and 2 by 7 p.m. on December 31. TransHelp runs from 6 a.m. to 1 a.m. on December 25, 26 and January 1."
+    },
+    {
+      "kind": "p",
+      "text": "Emergency shelters and the Street Helpline stay open. The shelter intake line is 905-450-1996, and emergency Peel Living maintenance requests go to 905-790-7335."
+    },
+    {
+      "kind": "p",
+      "text": "In Mississauga, the Meadowvale Baby Feeding Support Clinic is open from 8:30 a.m. to 4:30 p.m. on December 21 to 23 and December 28 to 30, and closed December 24, 25 and 31. Healthy Sexuality Clinics close December 25, December 28 and January 1, and are open December 31."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Peel Region",
+      "title": "2026 holiday season service hours at Peel Region",
+      "url": "https://www.peelregion.ca/press-releases/2026-holiday-season-service-hours-peel-region",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "guides": [
+    "/holidays/",
+    "/garbage-recycling/"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "brampton-311-modernization-web-chat-online-accounts-january-9-app-discontinued",
+  "review": {
+    "status": "approved",
+    "by": "BramptonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Brampton 311 adds web chat and online tracking Jan. 9; 311 app to be discontinued",
+  "homeHeadline": "Brampton 311 adds web chat and online tracking Jan. 9; 311 app to be discontinued",
+  "dek": "The City of Brampton says its modernized Service Brampton system will let residents track requests online and chat with staff starting January 9, 2027, and counters go cashless March 1.",
+  "summary": "Brampton is finishing its 311 modernization with online accounts, email updates, live web chat and transit requests in one place.",
+  "tldr": [
+    "From January 9, 2027, residents can track service requests and get email updates through an online account at 311brampton.ca.",
+    "Live agent web chat will run daily from 9 a.m. to 5 p.m.; the Brampton 311 mobile app will be discontinued after January 9.",
+    "Service Brampton counters go cashless on March 1, 2027, but debit and credit will still be accepted."
+  ],
+  "whyItMatters": "Residents who use the 311 app or pay cash at City counters will need to switch to the website or a card in the new year.",
+  "whatsNext": "New online features launch January 9, 2027; counters become cashless March 1, 2027.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:03",
+  "author": "BramptonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brampton 311 web chat, online tracking from Jan. 9, 2027",
+  "seoDescription": "The City of Brampton says its modernized Service Brampton system will let residents track requests online and chat with staff starting January 9, 2027, and",
+  "keyDates": [
+    {
+      "date": "2027-01-09",
+      "precision": "day",
+      "label": "New 311 online accounts and web chat launch; 311 app discontinued after this date",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-03-01",
+      "precision": "day",
+      "label": "Service Brampton counters become cashless",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brampton says the final phase of its Service Brampton (311) and Brampton Transit Contact Centre modernization is complete, and new features start on January 9, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Residents will be able to create an online account at 311brampton.ca to view and manage their service requests, save frequently used services and get email notifications when a request's status changes. Transit-related requests can be submitted and tracked in the same account. A live agent web chat will be available daily from 9 a.m. to 5 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The Brampton 311 mobile app will be discontinued after January 9, 2027, and all digital 311 services will move to the mobile-friendly website. Phone and in-person service continue. Residents can use the same email and password as their existing City of Brampton online account."
+    },
+    {
+      "kind": "p",
+      "text": "Service Brampton will also move to cashless payments starting March 1, 2027. Debit and credit cards will still be accepted at all counters."
+    },
+    {
+      "kind": "p",
+      "text": "The city says Service Brampton handles more than 600,000 interactions a year and offers support in more than 150 languages, seven days a week, from 7 a.m. to midnight. Residents can call 311, or 905-874-2000 from outside Brampton."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brampton",
+      "title": "City of Brampton introducing additional Service Brampton enhancements, making it easier for residents to connect with the City",
+      "url": "https://www.brampton.ca/EN/City-Hall/News/Pages/News-Release.aspx/1762",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T12:13:22.894Z",
+ "version": "2026-12-19T05:05:47.390Z",
  "stories": [
   {
    "slug": "brampton-17-outdoor-rinks-new-treleaven-carabram-bovaird-free-indoor-skating-dec-19-jan-3",
@@ -10,6 +10,11 @@
    "slug": "brampton-2026-municipal-election-certified-results-turnout-28-77-per-cent",
    "v": "bc7c854261",
    "d": "2026-10-30"
+  },
+  {
+   "slug": "brampton-311-modernization-web-chat-online-accounts-january-9-app-discontinued",
+   "v": "30837504eb",
+   "d": "2026-12-17"
   },
   {
    "slug": "brampton-belladonna-circle-homicide-police-seek-dark-honda-cr-v-dec-13",
@@ -80,6 +85,11 @@
    "slug": "brampton-peel-public-health-urges-families-to-update-child-vaccine-records-before-january-suspensions",
    "v": "bb4ed1930f",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "brampton-peel-region-holiday-hours-2026-recycling-centres-transhelp-baby-feeding-clinic",
+   "v": "c526de2cd1",
+   "d": "2026-12-19"
   },
   {
    "slug": "brampton-peel-regional-council-dec-10-interim-levy-by-law-immunization-report-child-care-update",

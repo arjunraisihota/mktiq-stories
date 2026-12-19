@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T04:58:20.715Z",
+ "version": "2026-12-19T05:05:47.407Z",
  "stories": [
   {
    "slug": "city-of-mississauga-lists-holiday-shopping-areas-malls-events",
@@ -117,6 +117,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "mississauga-credit-heights-drive-sanitary-sewer-replacement-environmental-assessment",
+   "v": "eb1134cb01",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "mississauga-credit-river-erosion-control-dundas-street-west-highway-403-culham-trail-construction-2027",
    "v": "07da57b4f5",
    "d": "2026-10-01"
@@ -205,6 +210,21 @@
    "slug": "mississauga-pai-square-one-grand-opening-dec-15",
    "v": "91d80db5e9",
    "d": "2026-12-13"
+  },
+  {
+   "slug": "mississauga-peel-police-festive-ride-101-impaired-collisions-2026",
+   "v": "d2decafb11",
+   "d": "2026-12-11"
+  },
+  {
+   "slug": "mississauga-peel-region-holiday-hours-2026-recycling-centres-transhelp-baby-feeding-clinic",
+   "v": "5540db72a2",
+   "d": "2026-12-19"
+  },
+  {
+   "slug": "mississauga-peel-water-wastewater-master-plan-2026-public-review-until-january-18",
+   "v": "9b0da4d7e1",
+   "d": "2026-12-09"
   },
   {
    "slug": "mississauga-pet-licence-fees-requirements-animal-services",
