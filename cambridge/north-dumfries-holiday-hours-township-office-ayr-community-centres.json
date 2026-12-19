@@ -1,0 +1,81 @@
+{
+  "slug": "north-dumfries-holiday-hours-township-office-ayr-community-centres",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "North Dumfries holiday hours for the township office and Ayr community centres",
+  "homeHeadline": "North Dumfries holiday hours for the township office and Ayr community centres",
+  "dek": "The township office in Ayr closes at noon on Dec. 24 and reopens Jan. 4, 2027, while the two Ayr community centres have reduced holiday hours.",
+  "summary": "The township office in Ayr closes at noon on Dec. 24 and reopens Jan. 4, 2027, while the two Ayr community centres have reduced holiday hours.",
+  "tldr": [
+    "The Administration Office closes at noon on Thursday, Dec. 24, and reopens at 8:30 a.m. on Monday, Jan. 4, 2027.",
+    "Ayr Farmers Mutual Community Centre is open until noon on Dec. 24 and Dec. 31, and closed Dec. 25, Dec. 26 and Jan. 1.",
+    "Ayr Community Centre is closed Dec. 24, 25, 26 and 31 and Jan. 1."
+  ],
+  "whyItMatters": "Residents in Ayr and North Dumfries planning township business or recreation over the holidays should note the closures.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:10",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "Ayr"
+  ],
+  "townWide": false,
+  "seoTitle": "North Dumfries holiday hours: township office, Ayr centres",
+  "seoDescription": "The township office in Ayr closes at noon on Dec. 24 and reopens Jan. 4, 2027, while the two Ayr community centres have reduced holiday hours.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Township office closes at noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Township office reopens",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Township of North Dumfries says its Administration Office and community centres will have adjusted hours during the holiday season."
+    },
+    {
+      "kind": "p",
+      "text": "The Administration Office will close at 12 p.m. on Thursday, Dec. 24, and remain closed for the holidays. Regular hours resume on Monday, Jan. 4, 2027, at 8:30 a.m."
+    },
+    {
+      "kind": "p",
+      "text": "Holiday hours at the township's community centres:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Ayr Farmers Mutual Community Centre: open until noon on Dec. 24 and Dec. 31; closed Dec. 25, Dec. 26 and Jan. 1",
+        "Ayr Community Centre: closed Dec. 24, 25, 26 and 31, and Jan. 1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of North Dumfries",
+      "title": "Holiday Hours for Township Offices and Community Centres",
+      "url": "https://www.northdumfries.ca/news/posts/holiday-hours-for-township-offices-and-community-centres/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16",
+  "guides": [
+    "/holidays/"
+  ]
+}

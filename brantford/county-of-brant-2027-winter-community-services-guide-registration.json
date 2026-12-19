@@ -1,0 +1,85 @@
+{
+  "slug": "county-of-brant-2027-winter-community-services-guide-registration",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "County of Brant winter program guide is out; registration opens Jan. 4",
+  "homeHeadline": "County of Brant winter program guide is out; registration opens Jan. 4",
+  "dek": "The 2027 Winter Community Services Guide lists programs for all ages and 2027 summer camps, with registration dates in January and February.",
+  "summary": "The 2027 Winter Community Services Guide lists programs for all ages and 2027 summer camps, with registration dates in January and February.",
+  "tldr": [
+    "Winter program registration opens Jan. 4, 2027, at 6 p.m.",
+    "Summer camp registration opens Jan. 11, 2027, at 6 p.m.",
+    "Youth 4-on-4 hockey registration opens Feb. 1, 2027, at 6 p.m."
+  ],
+  "whyItMatters": "Families in Paris, Burford, St. George and across the county can plan winter programs and summer camps now.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:10",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "County of Brant winter guide out; registration Jan. 4",
+  "seoDescription": "The 2027 Winter Community Services Guide lists programs for all ages and 2027 summer camps, with registration dates in January and February.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Winter program registration opens",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Summer camp registration opens",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-02-01",
+      "precision": "day",
+      "label": "Youth 4-on-4 hockey registration opens",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The County of Brant has released its 2027 Winter Community Services Guide, with drop-in and registered programs for children, youth, adults and seniors, along with special events and community contacts."
+    },
+    {
+      "kind": "p",
+      "text": "The guide also includes 2027 summer camps so parents can plan early. It is online at brant.ca/Guide, and printed copies are available at County of Brant customer service offices, community centres and libraries."
+    },
+    {
+      "kind": "p",
+      "text": "Registration dates listed by the county:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Winter programs: Jan. 4, 2027, at 6 p.m.",
+        "Summer camps: Jan. 11, 2027, at 6 p.m.",
+        "Youth 4-on-4 hockey: Feb. 1, 2027, at 6 p.m."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Brant",
+      "title": "The 2027 Winter Community Services Guide is here",
+      "url": "https://www.brant.ca/news-and-notices/posts/the-2027-winter-community-services-guide-is-here/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "dateKind": "registration",
+  "eventDate": "2027-01-04",
+  "newsDate": "2026-12-17"
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:08:36.469Z",
+ "version": "2026-12-19T05:10:35.624Z",
  "stories": [
   {
    "slug": "ayr-north-dumfries-overnight-parking-ban-2-30-to-6-am-until-march-31",
@@ -162,6 +162,11 @@
    "d": "2026-12-15"
   },
   {
+   "slug": "cambridge-waterloo-wellington-hospitals-respiratory-season-care-options",
+   "v": "8fd38da9f4",
+   "d": "2026-12-11"
+  },
+  {
    "slug": "cambridge-west-galt-boundary-review-school-community-meetings-dec-14-st-gregory-st-augustine",
    "v": "9b72da112f",
    "d": "2026-12-08"
@@ -195,6 +200,11 @@
    "slug": "north-dumfries-footbridge-road-bridge-closed-until-january-2027",
    "v": "fc04607c7b",
    "d": "2026-12-18"
+  },
+  {
+   "slug": "north-dumfries-holiday-hours-township-office-ayr-community-centres",
+   "v": "2873b637cc",
+   "d": "2026-12-16"
   },
   {
    "slug": "north-dumfries-wrps-charges-driver-old-beverly-road-collision",
