@@ -1,0 +1,86 @@
+{
+  "slug": "amherstburg-2027-budget-schedule-tabled-jan-18-open-house-jan-30",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Amherstburg sets 2027 budget dates: tabled Jan. 18, open house Jan. 30, debate Feb. 8-10",
+  "homeHeadline": "Amherstburg sets 2027 budget dates: tabled Jan. 18, open house Jan. 30, debate Feb. 8-10",
+  "dek": "Residents can fill in a budget survey on Talk the Burg from Jan. 19 to Feb. 7 and register as delegations by Feb. 4.",
+  "summary": "The Town of Amherstburg has published the schedule for its 2027 budget process.",
+  "tldr": [
+    "The proposed 2027 budget goes to council on January 18, 2027.",
+    "A budget survey runs on Talk the Burg from January 19 to February 7, and a budget open house is at the Libro Centre on January 30.",
+    "Budget deliberations are February 8 to 10; delegations must register by 4:30 p.m. on February 4 and present on February 8."
+  ],
+  "whyItMatters": "These are the main chances for Amherstburg residents to weigh in before council sets next year's spending and tax rate.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:01",
+  "author": "WindsorIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "Amherstburg"
+  ],
+  "townWide": false,
+  "seoTitle": "Amherstburg 2027 budget schedule and open house",
+  "seoDescription": "Residents can fill in a budget survey on Talk the Burg from Jan. 19 to Feb. 7 and register as delegations by Feb. 4.",
+  "keyDates": [
+    {
+      "date": "2027-01-18",
+      "precision": "day",
+      "label": "Proposed budget tabled",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-30",
+      "precision": "day",
+      "label": "Budget open house, Libro Centre",
+      "kind": "event"
+    },
+    {
+      "date": "2027-02-08",
+      "precision": "day",
+      "label": "Budget deliberations begin",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Amherstburg announced on December 18, 2026 the key dates for its 2027 budget, along with ways for residents to learn about it and give feedback."
+    },
+    {
+      "kind": "p",
+      "text": "The town said more information about each step will be shared in the new year. Updates are posted at talktheburg.ca/budget."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "January 18: proposed 2027 budget tabled at council",
+        "January 19 to February 7: budget survey on Talk the Burg",
+        "January 30: budget open house at the Libro Centre",
+        "February 4: delegation registration deadline, 4:30 p.m.",
+        "February 8 to 10: budget deliberations, with delegates presenting February 8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Amherstburg",
+      "title": "Save the Dates: 2027 Budget Schedule",
+      "url": "https://www.amherstburg.ca/news/posts/save-the-dates-2027-budget-schedule/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/budget/"
+  ]
+}

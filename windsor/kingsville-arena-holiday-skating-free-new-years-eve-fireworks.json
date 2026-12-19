@@ -1,0 +1,81 @@
+{
+  "slug": "kingsville-arena-holiday-skating-free-new-years-eve-fireworks",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Kingsville Arena lists free holiday skates and a New Year's Eve party with fireworks",
+  "homeHeadline": "Kingsville Arena lists free holiday skates and a New Year's Eve party with fireworks",
+  "dek": "Free Rec for All public skates run most weekdays over the break, and Dec. 31 brings three free sessions, crafts and 7 p.m. fireworks.",
+  "summary": "Kingsville has posted its holiday ice schedule and New Year's Eve plans at the Kingsville Arena.",
+  "tldr": [
+    "Free public skates sponsored by Rec for All run on most days from December 21 to January 2; the arena is closed December 24 to 26 and January 1.",
+    "On December 31, there are three free skating sessions capped at 150 skaters each, with skate tags required, plus family activities from 3 to 6:35 p.m.",
+    "Fireworks are at 7 p.m. on New Year's Eve, weather permitting, with January 1 as the rain date."
+  ],
+  "whyItMatters": "Families looking for free things to do over the school break have a set schedule to plan around.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:01",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "Kingsville"
+  ],
+  "townWide": false,
+  "seoTitle": "Kingsville holiday skating and New Year's Eve fireworks",
+  "seoDescription": "Free Rec for All public skates run most weekdays over the break, and Dec. 31 brings three free sessions, crafts and 7 p.m. fireworks.",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Free holiday public skates begin",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve skates, activities and 7 p.m. fireworks",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Kingsville said free public skating sponsored by Rec for All is offered from 3 to 4:20 p.m. on December 21, 22, 23 and 30, from 4:30 to 6:10 p.m. on December 28, and from noon to 1:50 p.m. on December 29. A free skate on January 2 runs 4:30 to 6:10 p.m. There is no public skating on December 27 because of ice rentals."
+    },
+    {
+      "kind": "p",
+      "text": "On New Year's Eve, free skate sessions run 2:45 to 3:45 p.m., 4:15 to 5:15 p.m. and 5:45 to 6:45 p.m. Skate tags are handed out at 2:30, 3:15 and 4:45 p.m., skaters must be present to get one, and the ice is resurfaced between sessions. Skate rentals are not available, helmets are strongly encouraged, and sticks, pucks and strollers are not allowed on the ice."
+    },
+    {
+      "kind": "p",
+      "text": "Hot chocolate, cookies, crafts and games run from 3 to 6:35 p.m. in Auditorium A, followed by fireworks sponsored by SK Cornerstone at 7 p.m. If the fireworks are cancelled for weather, the indoor activities still go ahead. Details are at FantasyOfLights.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Kingsville",
+      "title": "Ring in the New Year with Free Family Fun at the Kingsville Arena",
+      "url": "https://www.kingsville.ca/news/posts/ring-in-the-new-year-with-free-family-fun-at-the-kingsville-arena/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    },
+    {
+      "publisher": "Town of Kingsville",
+      "title": "Holiday Skating Returns to the Kingsville Arena",
+      "url": "https://www.kingsville.ca/news/posts/holiday-skating-returns-to-the-kingsville-arena/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

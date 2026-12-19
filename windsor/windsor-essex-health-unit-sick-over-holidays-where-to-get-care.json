@@ -1,0 +1,72 @@
+{
+  "slug": "windsor-essex-health-unit-sick-over-holidays-where-to-get-care",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Windsor-Essex health unit says respiratory peak is weeks away; know where to get care",
+  "homeHeadline": "Windsor-Essex health unit says respiratory peak is weeks away; know where to get care",
+  "dek": "Wastewater data point to flu, COVID-19 and RSV peaking in the coming weeks, and hospital emergency waits are longer than normal, health officials say.",
+  "summary": "The Windsor-Essex County Health Unit and the Windsor-Essex Ontario Health Team are urging residents to plan where to get care over the holidays.",
+  "tldr": [
+    "Influenza, COVID-19 and RSV are circulating, and wastewater data suggest the seasonal peak is coming in the next few weeks.",
+    "Emergency departments at Windsor Regional Hospital and Erie Shores HealthCare are open 24/7, but waits are longer than normal.",
+    "For non-emergencies, options include Health811 (call 811), pharmacists, walk-in clinics and Virtual Urgent Care."
+  ],
+  "whyItMatters": "With some clinics on reduced holiday hours and hospitals busy, knowing the alternatives can get people care sooner.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:01",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Windsor-Essex: where to get care if sick over holidays",
+  "seoDescription": "Wastewater data point to flu, COVID-19 and RSV peaking in the coming weeks, and hospital emergency waits are longer than normal, health officials say.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "In a December 18, 2026 release, the Windsor-Essex County Health Unit (WECHU) and the Windsor-Essex Ontario Health Team said hospitals are seeing increased demand while some services run reduced holiday hours."
+    },
+    {
+      "kind": "p",
+      "text": "People with mild symptoms such as a cough, sore throat, congestion or mild fever are asked to stay home and away from gatherings, rest, drink fluids, ask a pharmacist about relief and seek advice if symptoms get worse or last longer than usual."
+    },
+    {
+      "kind": "p",
+      "text": "Call 911 or go to an emergency department for severe trouble breathing, chest pain, signs of stroke, loss of consciousness or difficulty waking. Patients are seen by medical urgency, and officials said people should not delay care because of wait times."
+    },
+    {
+      "kind": "p",
+      "text": "Other options listed by the health unit:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Family doctor or nurse practitioner: check after-hours instructions",
+        "Walk-in or urgent care clinic: call ahead to confirm holiday hours",
+        "Pharmacist: symptom relief and prescriptions for common ailments",
+        "Health811: call 811 or visit health811.ontario.ca for free nurse advice 24/7, no health card needed (not an emergency service)",
+        "Virtual Urgent Care: video appointments with a nurse practitioner at urgentcareontario.ca; an Ontario health card is needed"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Windsor-Essex County Health Unit",
+      "title": "Sick Over the Holidays? Know Where to Go",
+      "url": "https://www.wechu.org/newsroom/news-releases/2026/sick-over-holidays-know-where-go",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/holidays/"
+  ]
+}

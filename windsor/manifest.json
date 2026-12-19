@@ -1,6 +1,11 @@
 {
- "version": "2026-12-17T22:29:08.880Z",
+ "version": "2026-12-19T05:02:02.930Z",
  "stories": [
+  {
+   "slug": "amherstburg-2027-budget-schedule-tabled-jan-18-open-house-jan-30",
+   "v": "6492d6d357",
+   "d": "2026-12-18"
+  },
   {
    "slug": "amherstburg-fryer-street-closure-moves-south-of-pickering-drive-dec-15",
    "v": "8799b52bb8",
@@ -25,6 +30,16 @@
    "slug": "kingsville-2027-draft-budget-45-45-increase-average-household-opp-contract",
    "v": "7c71d9b9e9",
    "d": "2026-12-14"
+  },
+  {
+   "slug": "kingsville-arena-holiday-skating-free-new-years-eve-fireworks",
+   "v": "2473edeba2",
+   "d": "2026-12-17"
+  },
+  {
+   "slug": "kingsville-extends-board-committee-application-deadline-jan-3",
+   "v": "b8b061bc00",
+   "d": "2026-12-15"
   },
   {
    "slug": "kingsville-on-street-parking-bans-72-hours-35-dollar-fine-winter-control",
@@ -170,6 +185,11 @@
    "slug": "windsor-essex-health-unit-ready-this-season-vaccination-campaign",
    "v": "37434add6b",
    "d": "2026-11-30"
+  },
+  {
+   "slug": "windsor-essex-health-unit-sick-over-holidays-where-to-get-care",
+   "v": "eb98d3ff61",
+   "d": "2026-12-18"
   },
   {
    "slug": "windsor-essex-warden-and-windsor-mayor-meet-regional-collaboration",
