@@ -1,0 +1,77 @@
+{
+  "slug": "richmond-hill-first-night-dec-31-bayview-hill-community-centre-free-skate-swim",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Richmond Hill's First Night runs 3 to 6 p.m. Dec. 31 at Bayview Hill Community Centre",
+  "homeHeadline": "Richmond Hill's First Night runs 3 to 6 p.m. Dec. 31 at Bayview Hill Community Centre",
+  "dek": "The city's family New Year's Eve event offers free skating and swims, shows and an early countdown to 2027 at 6 p.m.",
+  "summary": "The city's family New Year's Eve event offers free skating and swims, shows and an early countdown to 2027 at 6 p.m.",
+  "tldr": [
+    "First Night is on Thursday, Dec. 31, from 3 to 6 p.m. at Bayview Hill Community Centre and Pool.",
+    "Free swims run 3 to 4 p.m. and 5 to 6 p.m., first come, first served up to a pool capacity of 230.",
+    "The outdoor rink offers leisure skating all afternoon; bring your own skates."
+  ],
+  "whyItMatters": "It gives families a free, early New Year's Eve outing that wraps up well before midnight.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:19",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Richmond Hill First Night 2026 at Bayview Hill, Dec. 31",
+  "seoDescription": "The city's family New Year's Eve event offers free skating and swims, shows and an early countdown to 2027 at 6 p.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "time": "15:00",
+      "label": "First Night at Bayview Hill Community Centre",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill will hold First Night, its family New Year's Eve celebration, on Thursday, Dec. 31, from 3 to 6 p.m. at Bayview Hill Community Centre and Pool. The city pitches it as an early countdown so families can be home before midnight."
+    },
+    {
+      "kind": "section",
+      "heading": "Schedule",
+      "id": "schedule"
+    },
+    {
+      "kind": "p",
+      "text": "The city's posted schedule, which it says may change, includes:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "3 to 6 p.m.: leisure skate on the outdoor rink, and a Winter Wonder Fun Zone with hula hoop and juggling workshops around the centre",
+        "3 to 4 p.m. and 5 to 6 p.m.: free leisure swims at Bayview Hill Pool",
+        "Gymnasium shows through the afternoon, including Bex in Motion's hula hoop show, Scott Jackson's Beatbox Bash and Funny Waiter's interactive comedy",
+        "On the rink: juggling on ice at 3:30 p.m. and a Fire on Ice show at 4:15 p.m.",
+        "6 p.m.: countdown to 2027 in the gymnasium"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Skating and swimming rules",
+      "id": "rules"
+    },
+    {
+      "kind": "p",
+      "text": "Skate rentals and sharpening are not available, so bring your own skates. Helmets that meet CSA standards are required for children 5 and under and recommended for everyone else, and children 9 and under need a guardian aged 14 or older. Shinny is not allowed. The swims take people in line order until the pool reaches 230, and swimmers must meet the city's swim admission policy for children."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "First Night",
+      "url": "https://www.richmondhill.ca/parks-recreation-culture/festivals-and-events/first-night/",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

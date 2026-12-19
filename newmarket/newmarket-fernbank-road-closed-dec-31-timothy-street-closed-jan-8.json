@@ -1,0 +1,85 @@
+{
+  "slug": "newmarket-fernbank-road-closed-dec-31-timothy-street-closed-jan-8",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Newmarket road closures: Fernbank Road on Dec. 31 and Timothy Street on Jan. 8",
+  "homeHeadline": "Newmarket road closures: Fernbank Road on Dec. 31 and Timothy Street on Jan. 8",
+  "dek": "The Town of Newmarket will close a stretch of Fernbank Road for First Night and part of Timothy Street for the mayor's New Year's levee.",
+  "summary": "The Town of Newmarket will close a stretch of Fernbank Road for First Night and part of Timothy Street for the mayor's New Year's levee.",
+  "tldr": [
+    "Fernbank Road, from Mulock Drive to the Magna Centre roundabout, closes from 4 to 7 p.m. on Thursday, Dec. 31.",
+    "Timothy Street, from Cedar Street to Doug Duncan Drive, closes from 4:30 to 9:30 p.m. on Friday, Jan. 8."
+  ],
+  "whyItMatters": "Drivers heading to the Magna Centre area on New Year's Eve or downtown on Jan. 8 will need another route.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:19",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket Closures: Fernbank Rd. Dec. 31, Timothy St. Jan. 8",
+  "seoDescription": "The Town of Newmarket will close a stretch of Fernbank Road for First Night and part of Timothy Street for the mayor's New Year's levee.",
+  "keyDates": [
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "time": "16:00",
+      "label": "Fernbank Road closed, 4 to 7 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-08",
+      "precision": "day",
+      "time": "16:30",
+      "label": "Timothy Street closed, 4:30 to 9:30 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket has posted two road closure notices tied to its holiday and New Year's events."
+    },
+    {
+      "kind": "section",
+      "heading": "Fernbank Road, Dec. 31",
+      "id": "fernbank-road"
+    },
+    {
+      "kind": "p",
+      "text": "On Thursday, Dec. 31, Fernbank Road will be closed between Mulock Drive and the roundabout at the Magna Centre from 4 to 7 p.m. The town says the closure is for the Tim Hortons First Night event, and its notice includes a map of alternate routes."
+    },
+    {
+      "kind": "section",
+      "heading": "Timothy Street, Jan. 8",
+      "id": "timothy-street"
+    },
+    {
+      "kind": "p",
+      "text": "On Friday, Jan. 8, Timothy Street will be closed between Cedar Street and Doug Duncan Drive from 4:30 to 9:30 p.m. for Mayor Taylor's New Year's Levee. The town says alternate routes are available."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "December 31: Fernbank Road",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-12-17-december-31-fernbank-road",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Town of Newmarket",
+      "title": "January 8: Timothy Street",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-12-17-january-8-timothy-street",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/road-closures/"
+  ]
+}
