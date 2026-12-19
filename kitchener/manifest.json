@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:06:24.807Z",
+ "version": "2026-12-19T05:08:36.500Z",
  "stories": [
   {
    "slug": "comedy-show-in-kitchener-set-january-2027",
@@ -377,6 +377,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "waterloo-park-street-closed-norman-allen-dec-22",
+   "v": "edaeed887b",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "waterloo-public-library-teens-hygiene-drive-waterloo-wayside-centre-dec-30",
    "v": "cf710c377f",
    "d": "2026-12-01"
@@ -390,6 +395,11 @@
    "slug": "waterloo-region-high-performance-development-standards-pilot-program-kitchener-developers",
    "v": "4b5bab9f68",
    "d": "2026-11-06"
+  },
+  {
+   "slug": "waterloo-strategic-plan-2027-2030-service-satisfaction-survey",
+   "v": "097993e717",
+   "d": "2026-12-14"
   },
   {
    "slug": "waterloo-watspeed-cibc-three-year-agreement-tech-horizons-feb-10",

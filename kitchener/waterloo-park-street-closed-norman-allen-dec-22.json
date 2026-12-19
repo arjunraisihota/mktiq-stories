@@ -1,0 +1,58 @@
+{
+  "slug": "waterloo-park-street-closed-norman-allen-dec-22",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Waterloo: Park Street closed between Norman and Allen on Dec. 22",
+  "homeHeadline": "Waterloo: Park Street closed between Norman and Allen on Dec. 22",
+  "dek": "The City of Waterloo says Park Street will be closed between Allen Street West and Norman Street from 7 a.m. to 5 p.m. on Tuesday, Dec. 22.",
+  "summary": "The City of Waterloo says Park Street will be closed between Allen Street West and Norman Street from 7 a.m. to 5 p.m. on Tuesday, Dec. 22.",
+  "tldr": [
+    "Park Street is closed between Allen Street West and Norman Street on Tuesday, Dec. 22.",
+    "The closure runs from 7 a.m. to 5 p.m., with no through traffic."
+  ],
+  "whyItMatters": "Drivers using Park Street in uptown Waterloo will need another route for the day.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:07",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Waterloo: Park Street closed Norman to Allen on Dec. 22",
+  "seoDescription": "The City of Waterloo says Park Street will be closed between Allen Street West and Norman Street from 7 a.m. to 5 p.m. on Tuesday, Dec. 22.",
+  "keyDates": [
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Park Street closed 7 a.m. to 5 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Waterloo says Park Street will be closed between Norman Street and Allen Street West on Tuesday, Dec. 22, from 7 a.m. to 5 p.m. There will be no through traffic."
+    },
+    {
+      "kind": "p",
+      "text": "The city lists all road, sidewalk and trail closures on waterloo.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Waterloo",
+      "title": "Road closure – Park St on December 22, 2026 7:00 AM",
+      "url": "https://www.waterloo.ca/news/posts/road-closure-park-st-on-december-22-2026-700-am/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-19"
+}
