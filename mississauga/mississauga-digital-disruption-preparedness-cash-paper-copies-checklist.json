@@ -1,0 +1,63 @@
+{
+  "slug": "mississauga-digital-disruption-preparedness-cash-paper-copies-checklist",
+  "review": {
+    "status": "approved",
+    "by": "MississaugaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Mississauga urges residents to prepare for outages of banking, debit and internet",
+  "homeHeadline": "Mississauga urges residents to prepare for outages of banking, debit and internet",
+  "dek": "The City of Mississauga is pointing residents to new federal guidance on getting ready for digital disruptions, from keeping some cash at home to printing key phone numbers.",
+  "summary": "The city shared seven steps based on a Canadian Centre for Cyber Security checklist.",
+  "tldr": [
+    "The city suggests keeping a small amount of cash at home in case debit cards and banking apps stop working.",
+    "Residents are encouraged to print key documents and phone numbers and keep phones and backup batteries charged.",
+    "The Canadian Centre for Cyber Security has a printable digital disruption checklist."
+  ],
+  "whyItMatters": "Payment, phone and internet outages can make it hard to buy food or medicine, and planning ahead reduces the risk.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:05",
+  "author": "MississaugaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Mississauga: prepare for banking and internet outages",
+  "seoDescription": "The City of Mississauga is pointing residents to new federal guidance on getting ready for digital disruptions, from keeping some cash at home to printing ",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Mississauga says a digital disruption, when technology or online services stop working, can affect internet access, banking, transit and health care. It is sharing new guidance from the Canadian Centre for Cyber Security to help households prepare."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Make a family contact plan with written phone numbers and a meeting place",
+        "Keep some cash at home and have more than one way to pay",
+        "Keep paper copies of important documents and medical information",
+        "Keep phones and backup batteries charged; a battery-powered radio can help",
+        "Use strong passwords and multi-factor authentication, and back up files",
+        "Watch for scams and false information during an outage",
+        "Keep a 72-hour emergency kit and plan for medical devices or medicine that need power or cold storage"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The city also encourages residents to get to know neighbours who could help each other if communications fail."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Mississauga",
+      "title": "Could you manage without online banking, debit cards or the internet? Here’s how to prepare",
+      "url": "https://www.mississauga.ca/city-of-mississauga-news/news/could-you-manage-without-online-banking-debit-cards-or-the-internet-heres-how-to-prepare/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16"
+}
