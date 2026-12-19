@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T06:17:05.719Z",
+ "version": "2026-12-19T06:27:58.051Z",
  "stories": [
   {
    "slug": "brampton-15-bramalea-road-simmons-factory-office-wing-heritage-designation-notice",
@@ -19,6 +19,11 @@
   {
    "slug": "brampton-311-modernization-web-chat-online-accounts-january-9-app-discontinued",
    "v": "30837504eb",
+   "d": "2026-12-17"
+  },
+  {
+   "slug": "brampton-arscott-house-266-main-street-north-george-sproule-heritage-designation-notice",
+   "v": "6edef4a66a",
    "d": "2026-12-17"
   },
   {
@@ -90,6 +95,11 @@
    "slug": "brampton-new-years-eve-garden-square-josh-ross-fireworks-dec-31",
    "v": "b69eab4236",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "brampton-octagonal-house-227-main-street-north-heritage-designation-notice",
+   "v": "b433e6dbdc",
+   "d": "2026-12-17"
   },
   {
    "slug": "brampton-osler-epic-mychart-patients-check-in-results-proxy-access",
