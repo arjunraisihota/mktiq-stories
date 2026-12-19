@@ -1,0 +1,77 @@
+{
+  "slug": "whitby-snow-windrow-clearing-program-what-it-covers-snowfall-thresholds",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "What Whitby's snow and windrow clearing program covers, and what it does not",
+  "homeHeadline": "What Whitby's windrow clearing program covers",
+  "dek": "The Town clears the plow ridge and the public sidewalk for registered residents, but driveways and ice remain the homeowner's job.",
+  "summary": "The Town of Whitby has explained what its Snow and Windrow Clearing Program does for registered residents this winter, and what homeowners still have to handle themselves.",
+  "tldr": [
+    "The program clears the windrow left by the Town's plow at the end of the driveway, plus the public sidewalk beside the property.",
+    "It does not clear driveways, remove ice or supply salt or sand.",
+    "Service starts at 5 cm of snow for sidewalks and 10 cm for windrows, typically about 36 hours after snowfall ends."
+  ],
+  "whyItMatters": "Registered residents may see a plow pass without their windrow being cleared right away; the Town says that does not mean they were missed.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:35",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "What Whitby's windrow clearing program covers",
+  "seoDescription": "Whitby's Snow and Windrow Clearing Program clears plow windrows and sidewalks for registered residents after 10 cm and 5 cm of snow; driveways not included.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "In a November 27, 2026 explainer, the Town says the program provides snow clearing at no fee for eligible residents, but is not a full driveway snow-removal service. A windrow is the ridge of snow a snowplow leaves at the end of a driveway after clearing the road."
+    },
+    {
+      "kind": "p",
+      "text": "Eligible residents are 65 or older, or have written certification from a medical doctor that they are physically unable to clear snow, and do not have anyone under 65 living in the home who can help."
+    },
+    {
+      "kind": "p",
+      "text": "For registered participants, the Town clears the windrow left by its plow and the public sidewalk next to the property. Driveways stay the homeowner's responsibility, and ice removal and salt or sand are not part of the service. The Town recommends making other arrangements for anyone who needs more extensive clearing."
+    },
+    {
+      "kind": "p",
+      "text": "Service is not provided after every snowfall. The minimums are:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Sidewalks: at least 5 cm (2 inches) of snow",
+        "Windrows: at least 10 cm (4 inches) of snow"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Roads and sidewalks are cleared first. Windrow and sidewalk clearing for participants typically begins about 36 hours after snowfall has ended, provided there is no further drifting, because windrow crews follow the Town's main road and sidewalk operations."
+    },
+    {
+      "kind": "p",
+      "text": "Registration for the 2026-27 season closed on November 1, 2026, and the Town is not accepting new applications this season."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Facts. Not Fiction: What Does Whitby's Windrow Clearing Program Actually Cover?",
+      "url": "https://www.whitby.ca/news/posts/facts-not-fiction-what-does-whitbys-windrow-clearing-program-actually-cover/",
+      "published": "2026-11-27",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-11-27",
+  "guides": [
+    "/snow-clearing/"
+  ]
+}
