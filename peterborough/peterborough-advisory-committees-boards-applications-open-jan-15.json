@@ -1,0 +1,87 @@
+{
+  "slug": "peterborough-advisory-committees-boards-applications-open-jan-15",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Peterborough opens applications for 14 advisory committees and boards",
+  "homeHeadline": "Peterborough opens applications for 15 advisory committees and boards",
+  "dek": "Residents can apply from Saturday, December 19, until Friday, January 15, 2027, for seats with terms running as late as December 2030.",
+  "summary": "The City of Peterborough is recruiting residents for advisory committees and boards, including the police services board and library board.",
+  "tldr": [
+    "Applications open December 19 and close January 15, 2027.",
+    "Some positions may involve an interview, and applicants must meet each committee's eligibility rules."
+  ],
+  "whyItMatters": "These committees give residents a direct voice in advice to council on city programs and services for the new term.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:19",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Peterborough committee and board applications open",
+  "seoDescription": "Residents can apply from Saturday, Dec. 19, until Friday, Jan. 15, 2027, for seats with terms running as late as December 2030.",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Applications open",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-15",
+      "precision": "day",
+      "label": "Application deadline",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City announced on December 17 that it will accept applications starting Saturday, December 19. It says advisory committees offer knowledge and feedback that help inform council decisions on municipal programs and services."
+    },
+    {
+      "kind": "p",
+      "text": "Vacancies are open on these bodies:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Accessibility Advisory Committee",
+        "Age-Friendly Peterborough Advisory Committee",
+        "Airport Strategic Initiatives Committee",
+        "Arenas, Parks and Recreation Advisory Committee",
+        "Arts and Culture Advisory Committee",
+        "Museum and Archives Advisory Committee",
+        "Peterborough Architectural Conservation Advisory Committee",
+        "Peterborough Environmental Advisory Committee",
+        "Peterborough Police Services Board",
+        "Peterborough Public Library Board",
+        "Peterborough Riverview Park and Zoo Advisory Committee",
+        "Planning Advisory Committee",
+        "Property Standards Committee (daytime meetings)",
+        "Transit Liaison Committee, two seats: one for a conventional transit user and one for a specialized van or mobility service user"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Members are chosen through a formal selection process. Applications can be filed online at peterborough.ca/committees, or paper forms can be picked up at the Clerk's office in City Hall, 500 George St. N., during business hours outside the holiday closures. The deadline is Friday, January 15, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Peterborough",
+      "title": "Applications for City Advisory Committees and Boards",
+      "url": "https://www.peterborough.ca/news/posts/applications-for-city-advisory-committees-and-boards/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}

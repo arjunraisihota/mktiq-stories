@@ -1,0 +1,87 @@
+{
+  "slug": "peterborough-lakelands-public-health-student-immunization-records-due-feb-16",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Lakelands Public Health: update student vaccine records by Feb. 16 to avoid suspension",
+  "homeHeadline": "Lakelands Public Health: update student vaccine records by Feb. 16 to avoid suspension",
+  "dek": "Letters go home through schools starting the week of January 11 for JK to Grade 11 students whose immunization records are incomplete.",
+  "summary": "Lakelands Public Health is asking families of JK to Grade 11 students to make sure immunization records are current, with suspensions possible from March 31, 2027.",
+  "tldr": [
+    "Notices go out through schools the week of January 11, 2027.",
+    "Families who get a notice have until February 16 to update the record or file a valid exemption.",
+    "Doctors do not automatically send vaccine records to public health; parents must report them."
+  ],
+  "whyItMatters": "Students whose records are not up to date under Ontario's school immunization law could be suspended from class this spring.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:20",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Lakelands: student vaccine records due Feb. 16",
+  "seoDescription": "Letters go home through schools starting the week of Jan. 11 for JK to Grade 11 students whose immunization records are incomplete.",
+  "keyDates": [
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Notices distributed through schools (week of)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-16",
+      "precision": "day",
+      "label": "Deadline to update records or file exemption",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-03-31",
+      "precision": "day",
+      "label": "Suspensions may begin",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "In a December 17 release, Lakelands Public Health said Ontario's Immunization of School Pupils Act requires health units to keep current vaccination records for students. Unless they have a valid exemption, students must be protected against diseases including measles, mumps, rubella, polio, tetanus, diphtheria, whooping cough, meningococcal disease and chickenpox."
+    },
+    {
+      "kind": "p",
+      "text": "Dr. Maxwell Tran, the health unit's associate medical officer of health, urged parents to check records before the deadline \"to avoid a possible school suspension.\""
+    },
+    {
+      "kind": "p",
+      "text": "The health unit suggests three steps:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Check the child's record online through Immunization Connect Ontario (ICON)",
+        "Book any missing shots with a health care provider, or with Lakelands Public Health for families without one",
+        "Report vaccinations missing from the public health record, or submit an exemption"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Key dates: letters go out the week of January 11, 2027; the deadline to update records or file an exemption is February 16; and suspensions may start March 31 for students who still do not meet the law's requirements."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Lakelands Public Health",
+      "title": "Lakelands Public Health Reminds Families to Update Student Immunization Records",
+      "url": "https://www.lakelandsph.ca/news-and-alerts/posts/lakelands-public-health-reminds-families-to-update-student-immunization-records/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}
