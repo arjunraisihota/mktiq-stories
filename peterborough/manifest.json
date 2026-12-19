@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T06:24:00.014Z",
+ "version": "2026-12-19T06:26:13.814Z",
  "stories": [
   {
    "slug": "asphodel-norwood-garbage-collection-2027-friday-service-fee-miller-waste",
@@ -330,6 +330,11 @@
    "slug": "selwyn-holiday-office-landfill-waste-link-bus-schedule-2026",
    "v": "7cc5116c18",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "trent-lakes-holiday-hours-office-closes-dec-24-transfer-stations",
+   "v": "c0b5ce3bd7",
+   "d": "2026-12-16"
   }
  ],
  "removed": []
