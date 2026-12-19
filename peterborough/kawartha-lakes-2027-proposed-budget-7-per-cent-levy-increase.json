@@ -1,0 +1,89 @@
+{
+  "slug": "kawartha-lakes-2027-proposed-budget-7-per-cent-levy-increase",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Kawartha Lakes staff propose 7% tax levy increase in 2027 budget; public meeting Jan. 14",
+  "homeHeadline": "Kawartha Lakes staff propose 7% tax levy increase in 2027 budget; public meeting Jan. 14",
+  "dek": "Kawartha Lakes council has received a 2027 staff proposed budget with a 7% municipal levy increase, a $138.4-million capital plan and a 4% water and wastewater rate increase. None of it is approved yet.",
+  "summary": "The proposed Kawartha Lakes budget would add an estimated $216 a year for a rural home and $370 for an urban home assessed at $268,000.",
+  "tldr": [
+    "The proposed 7% levy increase is 4% for operations, 2% for capital and 1% for fire services training costs.",
+    "The capital budget of about $138.4 million includes a new Colborne Street Bridge in Lindsay and the paramedic headquarters.",
+    "A public meeting on the budget is set for Jan. 14, with council deliberations Feb. 16 to 19."
+  ],
+  "whyItMatters": "The budget sets property taxes for every Kawartha Lakes household, and residents can comment before it is finalized in March.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:09",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Kawartha Lakes 2027 budget proposes 7% levy increase",
+  "seoDescription": "Kawartha Lakes council has received a 2027 staff proposed budget with a 7% municipal levy increase, a $138.4-million capital plan and a 4% water and wastew",
+  "keyDates": [
+    {
+      "date": "2027-01-14",
+      "precision": "day",
+      "label": "Public meeting on the proposed budget",
+      "kind": "event"
+    },
+    {
+      "date": "2027-02-16",
+      "precision": "day",
+      "label": "Council budget deliberations begin",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Kawartha Lakes says council received the 2027 Staff Proposed Budget at its Dec. 15 meeting. The proposal includes a 7% increase to the municipal tax levy: 4% for operating costs, 2% for capital repair and replacement, and 1% to cover fire services training costs, including new provincial training requirements for volunteer firefighters. The City stresses the increase has not been approved."
+    },
+    {
+      "kind": "p",
+      "text": "For a home assessed at $268,000, the City estimates the proposal would add about $216 a year for rural properties and $370 for urban properties."
+    },
+    {
+      "kind": "p",
+      "text": "The proposed capital budget of about $138.4 million includes construction of the new Colborne Street Bridge in Lindsay, continued work on the paramedic headquarters and fleet centre, new paramedic vehicles, a replacement fire tanker, and road work. The water and wastewater budget proposes a 4% rate increase."
+    },
+    {
+      "kind": "p",
+      "text": "Staff also reported the projected 2026 operating deficit has grown from $11 million in August to an estimated $12.6 million, citing winter road maintenance, firefighter training, lower revenues and borrowing costs."
+    },
+    {
+      "kind": "p",
+      "text": "Budget schedule:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Jan. 14: public meeting for community feedback",
+        "Feb. 1: deadline for the mayor to present his proposed budget",
+        "Feb. 16 to 19: council budget deliberations",
+        "March: final budget expected"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kawartha Lakes",
+      "title": "Council Highlights: December 15, 2026",
+      "url": "https://www.kawarthalakes.ca/news-and-notices/posts/council-highlights-december-15-2026/",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/budget/"
+  ]
+}
