@@ -5,8 +5,8 @@
     "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
     "at": "2026-12-18"
   },
-  "headline": "London's Business Cares Food Drive collects 803,000 pounds of food and cash for food bank",
-  "homeHeadline": "London's Business Cares Food Drive collects 803,000 pounds of food and cash for food bank",
+  "headline": "London's Business Cares Food Drive collects 803,000 pounds' worth of donations",
+  "homeHeadline": "London's Business Cares Food Drive collects 803,000 pounds' worth of donations",
   "dek": "The 27th annual campaign wrapped up Dec. 18 with a total 15 per cent higher than last year, organizers say.",
   "summary": "The 2026 Business Cares Food Drive raised the equivalent of 803,000 pounds of food and cash donations for the London Food Bank.",
   "tldr": [
@@ -14,14 +14,14 @@
     "The total is up 15 per cent from last year, according to the London Chamber of Commerce.",
     "Donations go to the London Food Bank, which supplies 43 social agencies running more than 100 food programs."
   ],
-  "whyItMatters": "Organizers say demand at the food bank has grown this year with job losses and higher food costs.",
+  "whyItMatters": "Organizers say demand at the food bank has grown this year amid employment challenges and higher food costs.",
   "publishedAt": "2026-12-18",
   "publishedTime": "23:59",
   "author": "LondonIQ Newsroom",
   "topic": "neighbourhoods",
   "neighbourhoods": [],
   "townWide": true,
-  "seoTitle": "Business Cares Food Drive 2026 raises 803,000 lb in London",
+  "seoTitle": "London Business Cares drive: 803,000 lb worth of donations",
   "seoDescription": "The 27th annual campaign wrapped up Dec. 18 with a total 15 per cent higher than last year, organizers say.",
   "body": [
     {
@@ -54,5 +54,12 @@
       "retrieved": "2026-12-18"
     }
   ],
-  "newsDate": "2026-12-18"
+  "newsDate": "2026-12-18",
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "time": "01:08",
+      "text": "Corrected: The headline now says the total is 803,000 pounds' worth of food and cash donations, and the organizers' reference to employment challenges is no longer described as job losses."
+    }
+  ]
 }
