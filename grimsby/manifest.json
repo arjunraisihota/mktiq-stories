@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T00:45:14.864Z",
+ "version": "2026-12-19T05:02:10.896Z",
  "stories": [
   {
    "slug": "government-of-ontario-plans-more-qew-lanes-through-grimsby-beamsville",
@@ -112,9 +112,19 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "grimsby-outdoor-rink-tentative-opening-dec-28-private-ice-rentals",
+   "v": "07768edd37",
+   "d": "2026-12-17"
+  },
+  {
    "slug": "grimsby-park-road-south-closed-ditch-repairs-dec-7-18",
    "v": "dcf30b1025",
    "d": "2026-12-03"
+  },
+  {
+   "slug": "grimsby-park-road-south-closure-extended-to-dec-22-bell-avenue-ridge-road",
+   "v": "f7949f4ce5",
+   "d": "2026-12-18"
   },
   {
    "slug": "grimsby-park-road-south-more-closures-until-dec-18-woolverton-reopened",
@@ -130,6 +140,11 @@
    "slug": "grimsby-public-library-holiday-hours-closed-dec-25-to-28-and-jan-1",
    "v": "b1c638b36c",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "grimsby-summer-2027-jobs-lifeguards-camp-staff-apply-by-jan-31",
+   "v": "bfa70bece3",
+   "d": "2026-12-18"
   },
   {
    "slug": "grimsby-warming-spaces-library-peach-king-centre-hours-extreme-cold-free-ride-nrt-ondemand",

@@ -1,0 +1,78 @@
+{
+  "slug": "grimsby-outdoor-rink-tentative-opening-dec-28-private-ice-rentals",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Grimsby's outdoor rink aims to open Dec. 28; private ice rentals now bookable",
+  "homeHeadline": "Grimsby's outdoor rink aims to open Dec. 28; private ice rentals now bookable",
+  "dek": "The Town of Grimsby's outdoor rink is tentatively set to open on Monday, Dec. 28, weather permitting, and private rentals are open for Thursday evenings and weekend slots.",
+  "summary": "Grimsby's outdoor rink is tentatively opening Dec. 28, and families can book private ice time.",
+  "tldr": [
+    "The rink is tentatively scheduled to open Monday, Dec. 28, 2026, weather permitting.",
+    "Private rentals run Thursdays 7 to 9 p.m., Saturdays noon to 2 p.m. and Sundays 9 to 11 a.m.",
+    "Bookings are limited to 60 minutes and one reservation per family per season."
+  ],
+  "whyItMatters": "Outdoor skating depends on the weather, so residents should check the rink status before heading out.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:01",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Grimsby's outdoor rink aims to open Dec. 28; private ice",
+  "seoDescription": "The Town of Grimsby's outdoor rink is tentatively set to open on Monday, Dec. 28, weather permitting, and private rentals are open for Thursday evenings and w",
+  "keyDates": [
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "Outdoor rink tentative opening, weather permitting",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby said on Dec. 17 that its outdoor rink is tentatively scheduled to open on Monday, Dec. 28, 2026, weather permitting. The rink schedule is posted, and private ice rental reservations are open for the season."
+    },
+    {
+      "kind": "p",
+      "text": "Private rentals are available:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Thursdays, 7 to 9 p.m.",
+        "Saturdays, noon to 2 p.m.",
+        "Sundays, 9 to 11 a.m."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Reservations are open to residents and non-residents, are limited to 60 minutes, and can be made one to 28 days ahead, with online booking opening at 9 a.m. on the first eligible day. There is a limit of one reservation per family per season. Bookings can be made online, by calling 905-945-1288 or at the Major Refrigeration Peach King Centre, and all are subject to approval."
+    },
+    {
+      "kind": "p",
+      "text": "Because the rink depends on the weather, the Town asks skaters to check the rink status at grimsby.ca/outdoor-rink before going."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Outdoor Rink Update: Tentative Opening Date and Private Rentals Now Open",
+      "url": "https://www.grimsby.ca/news/post/outdoor-rink-update-tentative-opening-date-and-private-rentals-now-open/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/skating/"
+  ]
+}

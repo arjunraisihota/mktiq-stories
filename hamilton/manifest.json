@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:00:11.030Z",
+ "version": "2026-12-19T05:02:10.905Z",
  "stories": [
   {
    "slug": "city-of-hamilton-economic-development-survey-open-until-friday",
@@ -272,6 +272,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "hamilton-mount-hope-library-community-centre-renewal-federal-2-08-million-net-zero",
+   "v": "2164a87592",
+   "d": "2026-12-17"
+  },
+  {
    "slug": "hamilton-mountain-dental-clinic-upper-james-closed-until-november-20",
    "v": "a801560886",
    "d": "2026-10-20"
@@ -305,6 +310,11 @@
    "slug": "hamilton-pro-hockey-ahl-islanders-affiliate-harry-howell-pwhl-morgan-firestone-arena",
    "v": "69c5a5774c",
    "d": "2026-05-14"
+  },
+  {
+   "slug": "hamilton-public-library-ceo-paul-takala-retiring-august-2027",
+   "v": "b4900e328e",
+   "d": "2026-12-15"
   },
   {
    "slug": "hamilton-public-library-winter-holiday-hours-2026",
@@ -375,6 +385,11 @@
    "slug": "hamilton-stormwater-pond-upper-james-dickenson-english-church-diesel-spill-cleanup-491675",
    "v": "d468031ad2",
    "d": "2026-11-23"
+  },
+  {
+   "slug": "hamilton-supercrawl-2027-calls-for-entry-open-music-art-deadline-jan-29",
+   "v": "ffd88c2538",
+   "d": "2026-12-19"
   },
   {
    "slug": "hamilton-work-advances-on-three-hwdsb-elementary-school-projects",
