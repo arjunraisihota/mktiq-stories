@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T06:17:16.985Z",
+ "version": "2026-12-19T06:40:02.143Z",
  "stories": [
   {
    "slug": "aurora-2026-election-certified-results-mrakas-mayor-31-per-cent-turnout-council-sworn-in-nov-17",
@@ -9,6 +9,11 @@
   {
    "slug": "aurora-2027-resident-satisfaction-survey-jan-25-to-feb-22",
    "v": "33b5135246",
+   "d": "2026-12-19"
+  },
+  {
+   "slug": "aurora-2027-waste-collection-guide-mailed-to-households-by-end-of-december",
+   "v": "233a07d926",
    "d": "2026-12-19"
   },
   {
@@ -119,6 +124,11 @@
   {
    "slug": "aurora-public-art-survey-2027-2028-projects-oddside-arts",
    "v": "3953c23b8e",
+   "d": "2026-12-19"
+  },
+  {
+   "slug": "aurora-recreation-complex-therapy-pool-closed-dec-19-20-swims-cancelled",
+   "v": "cc37735c5e",
    "d": "2026-12-19"
   },
   {

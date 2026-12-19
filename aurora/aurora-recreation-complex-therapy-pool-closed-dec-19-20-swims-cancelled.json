@@ -1,0 +1,74 @@
+{
+  "slug": "aurora-recreation-complex-therapy-pool-closed-dec-19-20-swims-cancelled",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Aurora Recreation Complex therapy pool closed Dec. 19 and 20 for repairs",
+  "homeHeadline": "ARC therapy pool closed this weekend",
+  "dek": "The Town of Aurora has cancelled the weekend lane swim and leisure swim in the therapy pool while mechanical repairs are done.",
+  "summary": "The therapy pool at the Aurora Recreation Complex is closed Saturday, Dec. 19 and Sunday, Dec. 20 for a mechanical repair, the Town of Aurora says, and two drop-in swims scheduled there are cancelled.",
+  "tldr": [
+    "The ARC therapy pool is closed Saturday, Dec. 19 and Sunday, Dec. 20.",
+    "The Town lists a mechanical repair as the reason.",
+    "Cancelled: lane swim (12:30 p.m. to 2 p.m.) and leisure swim (2:15 p.m. to 3:45 p.m.)."
+  ],
+  "whyItMatters": "Swimmers who planned to use the therapy pool's drop-in times this weekend will need to make other plans.",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora Recreation Complex therapy pool closed Dec. 19-20",
+  "seoDescription": "The ARC therapy pool in Aurora is closed Dec. 19 and 20 for a mechanical repair; the lane swim and leisure swim drop-ins are cancelled.",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Therapy pool closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Therapy pool closed",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora has closed the therapy pool at the Aurora Recreation Complex (ARC) for Saturday, Dec. 19 and Sunday, Dec. 20. Its notice says a mechanical repair is the reason."
+    },
+    {
+      "kind": "p",
+      "text": "These drop-in activities in the therapy pool are cancelled because of the closure:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Lane swim, 12:30 p.m. to 2 p.m.",
+        "Leisure swim, 2:15 p.m. to 3:45 p.m."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The notice appears on the Town's recreation service disruption page, which also lists other short-term facility closures."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora",
+      "title": "Service Disruption Notices",
+      "url": "https://www.aurora.ca/town-services/service-disruption-notices/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:39"
+}
