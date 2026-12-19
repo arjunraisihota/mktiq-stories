@@ -1,0 +1,85 @@
+{
+  "slug": "cambridge-holiday-facility-hours-city-hall-pools-arenas-library-2026",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Cambridge holiday hours for City Hall, pools, arenas, market and library",
+  "homeHeadline": "Cambridge holiday hours for City Hall, pools, arenas, market and library",
+  "dek": "City Hall closes at noon Dec. 24 and reopens Jan. 4, while pools and arenas run adjusted schedules through the holidays.",
+  "summary": "City Hall closes at noon Dec. 24 and reopens Jan. 4, while pools and arenas run adjusted schedules through the holidays.",
+  "tldr": [
+    "Cambridge City Hall, the cemetery office and fire administration close at noon on Dec. 24 and reopen Jan. 4 at 8:30 a.m.",
+    "City arenas are closed Dec. 24, 25, 26, 31 and Jan. 1 unless otherwise noted, with some open until 11 a.m. on Dec. 24 and 31, and open regular hours Dec. 27 to 30.",
+    "The Cambridge Farmers' Market is open Saturday, Dec. 19, 7 a.m. to 1 p.m., then closed Dec. 26 and Jan. 2."
+  ],
+  "whyItMatters": "Families planning holiday swims, skates or market trips need the adjusted dates before heading out.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "23:57",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Cambridge holiday hours for City Hall, pools and arenas",
+  "seoDescription": "City Hall closes at noon Dec. 24 and reopens Jan. 4, while pools and arenas run adjusted schedules through the holidays.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "City Hall closes at noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "City Hall reopens at 8:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Cambridge has posted adjusted hours for its facilities over the holiday season. City Hall at 50 Dickson St., the cemetery administration building on Fountain Street North and the fire administration building on Bishop Street North close at noon on Thursday, Dec. 24 and reopen Monday, Jan. 4 at 8:30 a.m."
+    },
+    {
+      "kind": "p",
+      "text": "The David Durward Centre, William E. Pautler Centre, Cambridge Centre for the Arts and Allan Reuter Centre close at noon on Dec. 24 and stay closed from Dec. 25 to Jan. 1, with regular hours back on Jan. 2."
+    },
+    {
+      "kind": "p",
+      "text": "Pools and arenas keep partial schedules. City arenas are closed Dec. 24, 25, 26, 31 and Jan. 1 unless the city lists otherwise, and Hespeler Memorial Arena reopens its doors at 1:30 p.m. on Dec. 31 for the New Year's Eve party."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "W.G. Johnson Centre and Ted Wake Centre pools: Dec. 24, 6 a.m. to noon; closed Dec. 25 and 26; Dec. 27, 8 a.m. to 6 p.m.; Dec. 28 to 30, 6 a.m. to 10 p.m.; closed Dec. 31 and Jan. 1",
+        "John Dolson Centre: Dec. 24, 7 a.m. to noon; closed Dec. 25 and 26; Dec. 27, 10 a.m. to 7:30 p.m.; Dec. 28, 8:30 a.m. to 9 p.m.; Dec. 29 and 30, 7 a.m. to 9 p.m.; closed Dec. 31 and Jan. 1",
+        "Galt Arena: Dec. 24, open until 11 a.m.; Dec. 27 to 30, open regular hours",
+        "Hespeler Memorial Arena: Dec. 24, open until 11 a.m.; Dec. 27 to 30, open regular hours; Dec. 31, open until 11 a.m., with doors reopening at 1:30 p.m. for the New Year's Eve party",
+        "Preston Auditorium: Dec. 24, open until 11 a.m.; Dec. 27 to 30, open regular hours; Dec. 31, open until 11 a.m.",
+        "Duncan McIntosh Arena and Dickson Centre: Dec. 27 to 30, open regular hours",
+        "Cambridge Farmers' Market: Dec. 19, 7 a.m. to 1 p.m.; closed Dec. 26 and Jan. 2; back Jan. 9, 7 a.m. to 1 p.m.",
+        "Cambridge Public Library: all branches closed Dec. 24 to 27, closing at 4:30 p.m. on Dec. 31 and closed Jan. 1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Cambridge",
+      "title": "Holiday Facility Hours",
+      "url": "https://www.cambridge.ca/news/posts/holiday-facility-hours/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ],
+  "newsDate": "2026-12-18"
+}

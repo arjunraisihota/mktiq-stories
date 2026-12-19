@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T09:12:05.686Z",
+ "version": "2026-12-19T04:57:59.626Z",
  "stories": [
   {
    "slug": "ayr-north-dumfries-overnight-parking-ban-2-30-to-6-am-until-march-31",
@@ -72,6 +72,11 @@
    "d": "2026-12-14"
   },
   {
+   "slug": "cambridge-holiday-facility-hours-city-hall-pools-arenas-library-2026",
+   "v": "3c59827af2",
+   "d": "2026-12-18"
+  },
+  {
    "slug": "cambridge-library-community-desk-crow-shield-lodge-hart-hub-preston-dec-17",
    "v": "19c7a125a0",
    "d": "2026-12-14"
@@ -85,6 +90,11 @@
    "slug": "cambridge-man-charged-two-incidents-langs-drive-assault-threats",
    "v": "8e2e80c028",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "cambridge-memorial-hospital-meets-cancer-surgery-wait-time-targets",
+   "v": "40d01d04fc",
+   "d": "2026-12-11"
   },
   {
    "slug": "cambridge-memorial-hospital-new-electronic-patient-record-launched-november-8-wait-time-clock-offline",
@@ -120,6 +130,11 @@
    "slug": "cambridge-police-seize-firearm-drugs-two-search-warrants-walter-street-avenue-road",
    "v": "c8f8e7e06f",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "cambridge-preston-high-school-house-food-drive",
+   "v": "a8a0622ef8",
+   "d": "2026-12-18"
   },
   {
    "slug": "cambridge-senior-leadership-realignment-cao-departs-david-calder-interim",
@@ -160,6 +175,11 @@
    "slug": "hespeler-library-elevator-out-of-service-until-end-of-2026",
    "v": "bcededd32c",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "north-dumfries-footbridge-road-bridge-closed-until-january-2027",
+   "v": "fc04607c7b",
+   "d": "2026-12-18"
   },
   {
    "slug": "north-dumfries-wrps-charges-driver-old-beverly-road-collision",
