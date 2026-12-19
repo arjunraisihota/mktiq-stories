@@ -1,0 +1,102 @@
+{
+  "slug": "oshawa-rmg-holiday-closures-free-art-hive-saturdays-family-sunday-january-2027",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Robert McLaughlin Gallery in Oshawa sets holiday closures and free January drop-ins",
+  "homeHeadline": "RMG holiday closures and free January art sessions",
+  "dek": "The RMG is closed Dec. 24 to 26 and Dec. 28 to Jan. 1, then offers free Art Hive Saturdays and a Family Sunday in January.",
+  "summary": "The Robert McLaughlin Gallery (RMG) in Oshawa will close for most of the holiday period, opening on a few dates in between, and lists free drop-in art sessions for January 2027.",
+  "tldr": [
+    "The RMG is closed December 24 to 26 and December 28 to January 1, and open 10 a.m. to 4 p.m. on December 23, December 27 and January 2.",
+    "Free Art Hive Skill-Share Saturday sessions run 11 a.m. to 2 p.m. on January 9, 16 and 23, 2027.",
+    "Family Sunday: Chilly Winters, for ages 3 and up, runs January 10, 2027 from 10:30 a.m. to 12:30 p.m."
+  ],
+  "whyItMatters": "Families planning a gallery visit over the break need the closure dates, and the January sessions are free with no art experience required.",
+  "whatsNext": "The gallery reopens for its regular schedule after January 2, and the first Art Hive Saturday is January 9, 2027.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:22",
+  "author": "OshawaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "RMG Oshawa holiday hours and free January art sessions",
+  "seoDescription": "Robert McLaughlin Gallery holiday closures December 24 to January 1, plus free Art Hive Saturdays January 9, 16, 23 and Family Sunday January 10, 2027.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "RMG closed December 24 to 26",
+      "kind": "closure"
+    },
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "RMG closed December 28 to January 1",
+      "kind": "closure"
+    },
+    {
+      "date": "2027-01-09",
+      "precision": "day",
+      "label": "First free Art Hive Saturday, 11 a.m. to 2 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2027-01-10",
+      "precision": "day",
+      "label": "Family Sunday: Chilly Winters, 10:30 a.m. to 12:30 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "According to a notice on the gallery's website, the RMG will be closed from December 24 to 26 and from December 28 to January 1. It will be open from 10 a.m. to 4 p.m. on December 23, December 27 and January 2. The gallery's regular hours are 10 a.m. to 8 p.m. on Wednesdays and 10 a.m. to 4 p.m. Thursday to Sunday, and it is closed Mondays and Tuesdays."
+    },
+    {
+      "kind": "p",
+      "text": "In January, the gallery's Neighbour's Art Hive hosts three free drop-in Saturday sessions led by local artists, each from 11 a.m. to 2 p.m. People of all ages and abilities can come and go, and no art experience is needed."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "January 9: abstract still-life drawing and painting with Whitby-based artist Anoosh Mubashar",
+        "January 16: beading with artist Leequette Santiago",
+        "January 23: postcard making with stamps and stickers, led by Ruckus Art Collective"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Family Sunday: Chilly Winters takes place on January 10, 2027 from 10:30 a.m. to 12:30 p.m. Inspired by the Everyday Matters exhibition, children can make snowy scenes out of plasticine and design a snowflake with foam printmaking. It is aimed at ages 3 and up, an adult must supervise, and admission is free with no registration."
+    },
+    {
+      "kind": "p",
+      "text": "The RMG is at 72 Queen Street, Civic Centre, across from the McLaughlin Branch of the Oshawa Public Libraries."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "The Robert McLaughlin Gallery",
+      "title": "Art Hive: Skill-Share Saturday Edition",
+      "url": "https://rmg.on.ca/events/art-hive-skill-share-saturday-edition/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "The Robert McLaughlin Gallery",
+      "title": "Family Sunday: Chilly Winters",
+      "url": "https://rmg.on.ca/events/family-sunday-chilly-winters/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-09",
+  "guides": [
+    "/holidays/"
+  ]
+}

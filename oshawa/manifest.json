@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:15:38.306Z",
+ "version": "2026-12-19T06:24:05.546Z",
  "stories": [
   {
    "slug": "bloor-street-trulls-road-signal-changes-at-oshawa-border-intersection",
@@ -147,6 +147,11 @@
    "d": "2026-12-09"
   },
   {
+   "slug": "oshawa-museum-craft-circle-guy-house-sunday-dec-20-camp-30-talk-jan-19",
+   "v": "06a510a24e",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "oshawa-ontario-tech-named-in-provincial-defence-industrial-strategy",
    "v": "afea974938",
    "d": "2026-12-12"
@@ -195,6 +200,11 @@
    "slug": "oshawa-ritson-road-north-nancy-diamond-boulevard-menkes-commercial-buildings-public-meeting-jan-11",
    "v": "cd2ba1a80c",
    "d": "2026-12-17"
+  },
+  {
+   "slug": "oshawa-rmg-holiday-closures-free-art-hive-saturdays-family-sunday-january-2027",
+   "v": "be79e40e05",
+   "d": "2026-12-09"
   },
   {
    "slug": "oshawa-rmg-winter-exhibitions-cahen-first-responders-close-jan-3",
