@@ -39,7 +39,7 @@
     },
     {
       "kind": "p",
-      "text": "The board said the team has raised more than $30,000 for charity over the last three years. St. Joseph's Hospice executive director Janet Groen called the students' compassion and leadership inspiring."
+      "text": "Bill Smolders, the London Central Secondary School teacher who organized the team, said it has brought in more than $30,000 for charity in the past three years. St. Joseph's Hospice executive director Janet Groen called the students' compassion and leadership inspiring."
     }
   ],
   "sources": [
@@ -47,7 +47,16 @@
       "publisher": "Thames Valley District School Board",
       "title": "TVDSB students go above and beyond to support local hospice",
       "url": "https://www.tvdsb.ca/news/posts/tvdsb-students-go-above-and-beyond-to-support-local-hospice/",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
     }
-  ]
+  ],
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "time": "01:08",
+      "text": "Corrected: The statement that the team has raised more than $30,000 for charity over three years is attributed to the team's organizing teacher, not the school board."
+    }
+  ],
+  "newsDate": "2026-12-17"
 }

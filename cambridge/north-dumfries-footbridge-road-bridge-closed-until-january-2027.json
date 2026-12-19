@@ -7,24 +7,22 @@
   },
   "headline": "North Dumfries: Footbridge Road bridge stays closed, reopening targeted for January",
   "homeHeadline": "North Dumfries: Footbridge Road bridge stays closed, reopening targeted for January",
-  "dek": "The Township of North Dumfries says contractor delays mean the Footbridge Road bridge near Ayr remains closed to vehicles, with reopening targeted for January 2027.",
-  "summary": "The Township of North Dumfries says contractor delays mean the Footbridge Road bridge near Ayr remains closed to vehicles into the new year.",
+  "dek": "The Township of North Dumfries says contractor delays mean the Footbridge Road bridge remains closed to vehicles, with reopening targeted for January 2027.",
+  "summary": "The Township of North Dumfries says contractor delays mean the Footbridge Road bridge remains closed to vehicles into the new year.",
   "tldr": [
     "The Footbridge Road bridge remains closed to vehicles while rehabilitation continues.",
     "The township is targeting January 2027 to reopen, depending on weather and the remaining work."
   ],
-  "whyItMatters": "The Footbridge Road bridge near Ayr remains closed to vehicle traffic while rehabilitation work continues.",
+  "whyItMatters": "The Footbridge Road bridge remains closed to vehicle traffic while rehabilitation work continues.",
   "whatsNext": "Work resumes in January 2027, with reopening targeted for that month if weather allows.",
   "publishedAt": "2026-12-18",
   "publishedTime": "23:57",
   "author": "CambridgeIQ Newsroom",
   "topic": "transit",
-  "neighbourhoods": [
-    "Ayr"
-  ],
+  "neighbourhoods": [],
   "townWide": false,
   "seoTitle": "North Dumfries Footbridge Road bridge closed into January",
-  "seoDescription": "The Township of North Dumfries says contractor delays mean the Footbridge Road bridge near Ayr remains closed to vehicles into the new year.",
+  "seoDescription": "The Township of North Dumfries says contractor delays mean the Footbridge Road bridge remains closed to vehicles into the new year.",
   "body": [
     {
       "kind": "section",
@@ -56,5 +54,12 @@
   "newsDate": "2026-12-18",
   "guides": [
     "/road-closures/"
+  ],
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "time": "01:08",
+      "text": "Corrected: Removed a reference placing the Footbridge Road bridge near Ayr, which the township's notice does not state."
+    }
   ]
 }

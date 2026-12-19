@@ -7,7 +7,7 @@
   },
   "headline": "Amherstburg closes Lowes Sideroad between Fryer Street and Meloche Road Dec. 21 and 22",
   "homeHeadline": "Amherstburg closes Lowes Sideroad between Fryer Street and Meloche Road Dec. 21 and 22",
-  "dek": "The two-day closure for sanitary sewer work was rescheduled from earlier in the month.",
+  "dek": "The two-day closure for sanitary sewer work was rescheduled.",
   "summary": "Lowes Sideroad in Amherstburg will be closed for two days for sanitary sewer work.",
   "tldr": [
     "The road will be closed between Fryer Street and Meloche Road on Monday, December 21 and Tuesday, December 22, 2026.",
@@ -24,7 +24,7 @@
   ],
   "townWide": false,
   "seoTitle": "Amherstburg Lowes Sideroad closed Dec. 21 and 22",
-  "seoDescription": "The two-day closure for sanitary sewer work was rescheduled from earlier in the month.",
+  "seoDescription": "The two-day closure for sanitary sewer work was rescheduled.",
   "keyDates": [
     {
       "date": "2026-12-21",
@@ -47,11 +47,11 @@
     },
     {
       "kind": "p",
-      "text": "The Town of Amherstburg said on December 17, 2026 that the Lowes Sideroad closure has been rescheduled to Monday, December 21 and Tuesday, December 22. The road will be closed between Fryer Street and Meloche Road for sanitary sewer work."
+      "text": "Lowes Sideroad will now close on Monday, December 21 and Tuesday, December 22 after the work was rescheduled, the Town of Amherstburg said on December 17, 2026. Sanitary sewer work will shut the stretch from Fryer Street to Meloche Road."
     },
     {
       "kind": "p",
-      "text": "Emergency services are aware of the closure and will be able to reach the area from Meloche Road. The town will post an update when the work is complete and the road reopens."
+      "text": "According to the town, emergency services know about the closure and can get to the area by way of Meloche Road. The town will post an update when the work is complete and the road reopens."
     }
   ],
   "sources": [
@@ -66,5 +66,12 @@
   "newsDate": "2026-12-17",
   "guides": [
     "/road-closures/"
+  ],
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "time": "01:08",
+      "text": "Corrected: Removed a statement that the closure had been moved from earlier in the month; the town's notice says only that it was rescheduled."
+    }
   ]
 }
