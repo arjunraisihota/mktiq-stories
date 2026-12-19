@@ -1,10 +1,15 @@
 {
- "version": "2026-12-19T05:12:47.052Z",
+ "version": "2026-12-19T05:13:15.523Z",
  "stories": [
   {
    "slug": "city-of-mississauga-lists-holiday-shopping-areas-malls-events",
    "v": "008802fffb",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "cooksville-hurontario-dundas-intersection-fully-reopened-two-lanes-each-direction",
+   "v": "7134d269c9",
+   "d": "2026-12-18"
   },
   {
    "slug": "mailed-parking-penalty-notices-expand-across-mississauga",
@@ -50,6 +55,11 @@
    "slug": "mississauga-applications-open-citizen-seats-on-data-centre-task-force",
    "v": "a8d0390352",
    "d": "2026-12-14"
+  },
+  {
+   "slug": "mississauga-arts-awards-martys-2027-nominations-open-deadline-march-8",
+   "v": "1bdfa01f7f",
+   "d": "2026-12-15"
   },
   {
    "slug": "mississauga-arts-council-fall-2026-microgrants-45000-18-recipients",
