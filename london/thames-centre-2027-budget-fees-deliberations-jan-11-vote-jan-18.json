@@ -1,0 +1,87 @@
+{
+  "slug": "thames-centre-2027-budget-fees-deliberations-jan-11-vote-jan-18",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Thames Centre sets 2027 budget and fees debate for Jan. 11, vote Jan. 18",
+  "homeHeadline": "Thames Centre sets 2027 budget and fees debate for Jan. 11, vote Jan. 18",
+  "dek": "Written comments on proposed 2027 fees and charges are due by noon on Jan. 7.",
+  "summary": "The Municipality of Thames Centre has set dates for council to debate and adopt its 2027 budget and fees.",
+  "tldr": [
+    "Council's Committee of the Whole will deliberate the proposed 2027 budget and fees on Monday, January 11, 2027 at 9 a.m. in Dorchester.",
+    "Council will consider the by-laws adopting the budget and fees at its regular meeting on Monday, January 18 at 5 p.m.",
+    "Written comments on the fees go to the clerk by noon on Thursday, January 7."
+  ],
+  "whyItMatters": "Residents who want a say on Thames Centre's 2027 fees have until early January to send comments.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:11",
+  "author": "LondonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "Thames Centre"
+  ],
+  "townWide": false,
+  "seoTitle": "Thames Centre 2027 budget and fees: Jan. 11 and Jan. 18",
+  "seoDescription": "Written comments on proposed 2027 fees and charges are due by noon on Jan. 7.",
+  "keyDates": [
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Written comments on fees due by noon",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Budget and fees deliberations, 9 a.m.",
+      "kind": "meeting"
+    },
+    {
+      "date": "2027-01-18",
+      "precision": "day",
+      "label": "Council considers budget and fees by-laws, 5 p.m.",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Municipality of Thames Centre posted two notices dated December 16, 2026. Council will deliberate staff's proposed 2027 budget and proposed 2027 fees and charges at a Committee of the Whole meeting on January 11, 2027 at 9 a.m. in council chambers at 4305 Hamilton Road in Dorchester."
+    },
+    {
+      "kind": "p",
+      "text": "After those deliberations, council will consider by-laws to adopt the 2027 budget and amend the 2027 fees and charges at its regular meeting on January 18 at 5 p.m. The draft budget and proposed fee schedules are posted on the municipal website."
+    },
+    {
+      "kind": "p",
+      "text": "Anyone may submit written comments on the proposed fees to the clerk's office by noon on January 7. Budget questions can go to budget@thamescentre.on.ca. The municipal office is closed from December 24 to January 3 and reopens January 4 at 8:30 a.m."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Thames Centre",
+      "title": "Notice of Intention to Pass a By-law to Adopt the 2027 Budget for the Municipality of Thames Centre",
+      "url": "https://www.thamescentre.on.ca/news/posts/notice-of-intention-to-pass-a-by-law-to-adopt-the-2027-budget-for-the-municipality-of-thames-centre/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    },
+    {
+      "publisher": "Municipality of Thames Centre",
+      "title": "Notice of Proposed By-Law to Provide for Various Fees and Charges for the Municipality of Thames Centre",
+      "url": "https://www.thamescentre.on.ca/news/posts/notice-of-proposed-by-law-to-provide-for-various-fees-and-charges-for-the-municipality-of-thames-centre/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16",
+  "guides": [
+    "/budget/"
+  ]
+}
