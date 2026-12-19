@@ -1,0 +1,76 @@
+{
+  "slug": "halton-hills-free-sponsored-public-skates-december-21-22-23-georgetown-acton",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Free public skates in Georgetown and Acton on Dec. 21, 22 and 23",
+  "homeHeadline": "Free public skates in Georgetown and Acton on Dec. 21, 22 and 23",
+  "dek": "Three sponsored public skates at Mold-Masters SportsPlex and Acton Arena are free. The Town also adds paid holiday skates on listed dates, including Dec. 21 to 23 and 28 to 30.",
+  "summary": "The Town of Halton Hills lists three free sponsored public skates at its arenas.",
+  "tldr": [
+    "Free public skates run at 2 p.m. on Dec. 21 and 22 at Mold-Masters SportsPlex in Georgetown and Dec. 23 at Acton Arena.",
+    "Extra holiday skates at regular fees run 2 to 3:20 p.m. on Dec. 21, 22, 23, 28, 29 and 30 at Mold-Masters SportsPlex and Acton Arena."
+  ],
+  "whyItMatters": "With school out from Dec. 21, families have a few free skating options close to home.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:08",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Hills free holiday skates Dec. 21-23",
+  "seoDescription": "Three sponsored public skates at Mold-Masters SportsPlex and Acton Arena are free. The Town also adds paid holiday skates on school-break weekdays.",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Free skate, Mold-Masters SportsPlex, 2 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Free skate, Mold-Masters SportsPlex, 2 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Free skate, Acton Arena, 2 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Halton Hills skating page lists three free sponsored public skates during the holiday break:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Monday, Dec. 21 at 2 p.m., Mold-Masters SportsPlex, Georgetown, sponsored by Kat Brazier Mortgage Agent L2",
+        "Tuesday, Dec. 22 at 2 p.m., Mold-Masters SportsPlex, sponsored by the Optimist Club of Halton Hills",
+        "Wednesday, Dec. 23 at 2 p.m., Acton Arena, sponsored by the Optimist Club of Halton Hills"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town also adds paid holiday family and public skates, at regular fees and rules, from 2 to 3:20 p.m. on Dec. 21, 22, 23, 28, 29 and 30 at Mold-Masters SportsPlex and Acton Arena. Skate and helmet rentals are available, and arenas are closed on statutory holidays."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Halton Hills",
+      "title": "Skating & Shinny",
+      "url": "https://www.haltonhills.ca/play/recreation/programs/skating-and-arena-programs",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

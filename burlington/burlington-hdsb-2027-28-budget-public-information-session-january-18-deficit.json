@@ -1,0 +1,82 @@
+{
+  "slug": "burlington-hdsb-2027-28-budget-public-information-session-january-18-deficit",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "HDSB budget session Jan. 18 for Burlington families as board must erase $4.2M deficit",
+  "homeHeadline": "HDSB budget session Jan. 18 for Burlington families as board must erase $4.2M deficit",
+  "dek": "The Halton District School Board will explain how it builds its 2027-28 budget in an online session on Jan. 18. Questions are due Jan. 8.",
+  "summary": "The Halton District School Board, which runs public schools in Burlington, will hold a virtual public information session on its 2027-28 budget on Jan. 18, 2027.",
+  "tldr": [
+    "The virtual session is Monday, Jan. 18, 2027 at 7 p.m. on the HDSB Budget Input webpage; no registration is needed.",
+    "Questions can be submitted through the board's form until Friday, Jan. 8 at 4 p.m.",
+    "The board budgeted a $4.2 million deficit this year and must eliminate it in 2027-28 while enrolment keeps declining."
+  ],
+  "whyItMatters": "Parents in Burlington will see the effects of next year's budget in schools, and the board says reductions will be needed to balance it.",
+  "whatsNext": "Questions are due Jan. 8 at 4 p.m.; the session is Jan. 18, 2027 at 7 p.m.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:06",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "HDSB 2027-28 budget session Jan. 18 for Burlington",
+  "seoDescription": "The Halton District School Board will explain how it builds its 2027-28 budget in an online session on Jan. 18. Questions are due Jan. 8.",
+  "keyDates": [
+    {
+      "date": "2027-01-08",
+      "precision": "day",
+      "label": "Deadline to submit questions, 4 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-18",
+      "precision": "day",
+      "label": "Virtual budget information session, 7 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Halton District School Board is inviting parents and guardians, students, staff and community members to a public information session on Monday, Jan. 18, 2027 at 7 p.m. about how its 2027-28 budget is developed. The session will cover how the board is funded, how resources are allocated and how the community can give feedback."
+    },
+    {
+      "kind": "p",
+      "text": "The session is virtual and will stream on the Budget Input page of hdsb.ca. Registration is not required, and a recording will stay online."
+    },
+    {
+      "kind": "section",
+      "heading": "Why it matters this year",
+      "id": "context"
+    },
+    {
+      "kind": "p",
+      "text": "The board says elementary and secondary enrolment is expected to decline for another year because of aging neighbourhoods and slower growth in new development areas, which means less provincial funding. It has budgeted for a $4.2 million deficit in the current year and is required by regulation to eliminate it in 2027-28. The board says balancing the budget will mean eliminating that deficit and finding additional reductions to address further enrolment decline."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can be sent through the Public Information Session Question Form by Friday, Jan. 8 at 4 p.m. They will be answered during the session and in FAQs on the board's website. The board says further opportunities to give feedback will follow the session."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton District School Board",
+      "title": "HDSB to host Public Information Session on 2027-2028 school year budget development process on Jan. 18, 2027",
+      "url": "https://www.hdsb.ca/news-spotlight-on-schools/posts/news-release-with-sample-content/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/budget/"
+  ]
+}

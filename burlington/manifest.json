@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:05:56.079Z",
+ "version": "2026-12-19T05:11:08.545Z",
  "stories": [
   {
    "slug": "brant-hills-library-reopens-october-2026",
@@ -112,6 +112,11 @@
    "d": "2026-08-10"
   },
   {
+   "slug": "burlington-hdsb-2027-28-budget-public-information-session-january-18-deficit",
+   "v": "8479c4b8c4",
+   "d": "2026-12-17"
+  },
+  {
    "slug": "burlington-holiday-garbage-collection-2026-friday-moves-to-saturday-christmas-tree-pickup-january",
    "v": "0ae45e33f9",
    "d": "2026-12-18"
@@ -182,6 +187,11 @@
    "d": "2026-09-13"
   },
   {
+   "slug": "burlington-public-library-automatic-renewals-start-january-2-2027-limit-five",
+   "v": "372bfc9ddd",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "burlington-rbg-christmas-tree-donations-dec-29-to-jan-10",
    "v": "8842bb756b",
    "d": "2026-12-08"
@@ -205,6 +215,11 @@
    "slug": "burlington-snake-road-reconstruction-completion-end-of-december-2026",
    "v": "505c717647",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "burlington-three-businesses-win-5000-starter-company-plus-grants-halton-region",
+   "v": "bc2edc42bc",
+   "d": "2026-12-17"
   },
   {
    "slug": "burlington-transit-fare-change-january-1-2026",

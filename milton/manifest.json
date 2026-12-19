@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:05:56.087Z",
+ "version": "2026-12-19T05:11:08.562Z",
  "stories": [
   {
    "slug": "conservation-halton-christmas-tree-drop-off-jan-9-2027",
@@ -47,6 +47,11 @@
    "d": "2026-11-01"
   },
   {
+   "slug": "milton-bishop-reding-manufacturing-students-weld-advent-pillars-st-dominic-parish",
+   "v": "212a53509c",
+   "d": "2026-12-18"
+  },
+  {
    "slug": "milton-campbellville-christmas-parade-guelph-line-closure-december-20",
    "v": "2e5131df96",
    "d": "2026-10-30"
@@ -92,9 +97,19 @@
    "d": "2026-12-15"
   },
   {
+   "slug": "milton-four-businesses-win-5000-starter-company-plus-grants-halton-region",
+   "v": "bb9a5620d5",
+   "d": "2026-12-17"
+  },
+  {
    "slug": "milton-halton-central-booster-pumping-station-class-ea-study",
    "v": "52ab25c820",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "milton-hdsb-2027-28-budget-public-information-session-january-18-deficit",
+   "v": "96577e9f40",
+   "d": "2026-12-17"
   },
   {
    "slug": "milton-hdsb-plan-elementary-utilization-154-per-cent-2040-boundary-reviews-milton-heights-martin-street",

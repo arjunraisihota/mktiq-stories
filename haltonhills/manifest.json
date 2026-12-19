@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:00:29.907Z",
+ "version": "2026-12-19T05:11:08.554Z",
  "stories": [
   {
    "slug": "acton-downtown-go-station-area-secondary-plan",
@@ -77,6 +77,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "halton-hills-free-sponsored-public-skates-december-21-22-23-georgetown-acton",
+   "v": "80bd6dc0c3",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "halton-hills-halton-region-2027-budget-input-jan-6-session",
    "v": "52e532b740",
    "d": "2026-12-11"
@@ -85,6 +90,11 @@
    "slug": "halton-hills-halton-vacant-homes-tax-no-program-halton-hills-opted-out-oakville-declined-august-2026",
    "v": "0eaabf1570",
    "d": "2026-08-10"
+  },
+  {
+   "slug": "halton-hills-hdsb-2027-28-budget-public-information-session-january-18-deficit",
+   "v": "fbf86d8b08",
+   "d": "2026-12-17"
   },
   {
    "slug": "halton-hills-launches-online-applications-portal-building-permits-inspections-enforcement",

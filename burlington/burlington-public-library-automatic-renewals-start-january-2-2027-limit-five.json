@@ -1,0 +1,61 @@
+{
+  "slug": "burlington-public-library-automatic-renewals-start-january-2-2027-limit-five",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Burlington Public Library will renew items automatically starting Jan. 2",
+  "homeHeadline": "Burlington Public Library will renew items automatically starting Jan. 2",
+  "dek": "Eligible items will be renewed without any action from borrowers. The renewal limit drops from 10 to five, which still allows up to 18 weeks on a 21-day loan.",
+  "summary": "Burlington Public Library will start automatically renewing eligible borrowed items on Jan. 2, 2027, and is lowering its renewal limit from 10 to five.",
+  "tldr": [
+    "Starting Jan. 2, 2027, eligible items will be renewed automatically, with an email listing what was renewed; items with holds and items already overdue before January 2 are not eligible.",
+    "The renewal limit drops from 10 to five; items others are waiting for cannot be renewed.",
+    "BPL still charges no daily overdue fines."
+  ],
+  "whyItMatters": "Borrowers will have less to remember, but heavy renewers will hit a lower cap.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:06",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington Public Library automatic renewals Jan. 2",
+  "seoDescription": "Eligible items will be renewed without any action from borrowers. The renewal limit drops from 10 to five, which still allows up to 18 weeks on a 21-day loan.",
+  "keyDates": [
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Automatic renewals begin",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Burlington Public Library says that starting Jan. 2, 2027, it will automatically renew eligible library items. Borrowers will get an email listing what was renewed, and courtesy due-date reminders will continue."
+    },
+    {
+      "kind": "p",
+      "text": "With the change, the library is lowering its renewal limit from 10 to five. It says its borrowing statistics show very few customers renew more than five times, and the lower cap keeps the collection circulating. For an item with a 21-day loan, five renewals add up to as much as 18 weeks."
+    },
+    {
+      "kind": "p",
+      "text": "Borrowers can still renew eligible items manually before the due date, up to a total of five renewals, as long as no one is waiting for them. Some items are not eligible for automatic renewal, including items with holds, items that have reached the five-renewal limit, Lucky Express items, interlibrary loan items, digital items, and items already overdue before January 2. BPL does not charge daily overdue fines, and its billing process for long overdue and lost items is unchanged."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Burlington Public Library",
+      "title": "Automatic Renewal Coming Soon",
+      "url": "https://www.bpl.on.ca/news/autorenew",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
