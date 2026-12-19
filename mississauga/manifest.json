@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T21:38:34.549Z",
+ "version": "2026-12-19T04:58:20.715Z",
  "stories": [
   {
    "slug": "city-of-mississauga-lists-holiday-shopping-areas-malls-events",
@@ -182,9 +182,24 @@
    "d": "2026-12-14"
   },
   {
+   "slug": "mississauga-miway-ridership-down-20-per-cent-29-million-shortfall-service-hours-cut-january",
+   "v": "ab0d242ff0",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "mississauga-miway-transit-garage-open-house-dec-8-bert-fleming-park-survey-dec-14",
    "v": "8da97718a1",
    "d": "2026-11-17"
+  },
+  {
+   "slug": "mississauga-new-years-eve-celebration-square-sofia-camara-gaelle-fireworks-dec-31",
+   "v": "f892b43b4a",
+   "d": "2026-12-18"
+  },
+  {
+   "slug": "mississauga-new-years-eve-fireworks-rules-11-pm-to-1-am-private-property",
+   "v": "0acbf1ed2d",
+   "d": "2026-12-17"
   },
   {
    "slug": "mississauga-pai-square-one-grand-opening-dec-15",
@@ -235,6 +250,11 @@
    "slug": "mississauga-urban-design-program-review-draft-directions-fall-2026-winter-2027-housing-supply",
    "v": "058838f408",
    "d": "2026-06-22"
+  },
+  {
+   "slug": "mississauga-winter-commute-safety-tips-67-heated-miway-shelters",
+   "v": "af53c1f5d2",
+   "d": "2026-12-15"
   },
   {
    "slug": "mississaugas-miway-ends-one-route-jan",
