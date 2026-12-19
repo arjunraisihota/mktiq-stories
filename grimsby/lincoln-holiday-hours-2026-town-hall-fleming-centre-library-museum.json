@@ -1,0 +1,101 @@
+{
+  "slug": "lincoln-holiday-hours-2026-town-hall-fleming-centre-library-museum",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Town of Lincoln holiday schedule for Beamsville and Jordan arenas, museum and library",
+  "homeHeadline": "Town of Lincoln holiday schedule for Beamsville and Jordan arenas, museum and library",
+  "dek": "The Town of Lincoln has posted holiday schedules for Town Hall, its arenas, community centres, museum and the Lincoln Pelham Public Library, plus a free Jan. 2 levee and skate.",
+  "summary": "Lincoln's Town Hall, arenas, museum and library branches will run on holiday schedules from Dec. 24 to Jan. 1.",
+  "tldr": [
+    "Town Hall is closed Dec. 24 and 25 and from Dec. 28 to Jan. 1; water samples are not accepted after 4:30 p.m. Dec. 22 until Jan. 4.",
+    "The Fleming Centre and Jordan Lions Arena close Dec. 24 to 26, open 6 a.m. to 10 p.m. Dec. 27 to 30, and close at 4:30 p.m. Dec. 31.",
+    "Mayor Russell and council host a free New Year's Levee with skating at the Fleming Centre on Saturday, Jan. 2, from 2 to 4 p.m."
+  ],
+  "whyItMatters": "Residents of Lincoln heading to Town Hall, a rink, the museum or a library branch over the holidays will find several days of closures.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:32",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Lincoln holiday hours 2026: Town Hall, arenas, library",
+  "seoDescription": "Town of Lincoln holiday hours for Town Hall, Fleming Centre, Jordan Lions Arena, museum and library branches, plus the Jan. 2 New Year's Levee.",
+  "keyDates": [
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Last day for water sample drop-off at Lincoln Town Hall, 4:30 p.m.",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Lincoln New Year's Levee and free skate, Fleming Centre, 2 to 4 p.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Lincoln released its 2026 holiday schedule on Dec. 15."
+    },
+    {
+      "kind": "section",
+      "heading": "Facility hours",
+      "id": "hours"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Town Hall: closed Dec. 24 and 25, and Dec. 28 to Jan. 1. Water samples will not be accepted after 4:30 p.m. on Tuesday, Dec. 22; drop-offs resume Monday, Jan. 4.",
+        "Fleming Centre and Jordan Lions Arena: closed Dec. 24 to 26; 6 a.m. to 10 p.m. Dec. 27 to 30; 6 a.m. to 4:30 p.m. Dec. 31; closed Jan. 1.",
+        "Lincoln Community Centre: closed Dec. 24 to 26; programs and private rentals only Dec. 27 and Jan. 2 to 3; 8:30 a.m. to 9 p.m. Dec. 28 and 30; 8 a.m. to 5 p.m. Dec. 29; 8:30 a.m. to 5:15 p.m. Dec. 31; closed Jan. 1.",
+        "Lincoln Community Hub (former BDSS): closed Dec. 24 to 26 and Jan. 1.",
+        "Lincoln Museum & Cultural Centre: closed Dec. 24 to 26 and Jan. 1; open 10 a.m. to 5 p.m. Dec. 27 and Dec. 29 to 31; closed Dec. 28 except for its winter break camp.",
+        "Lincoln Pelham Public Library, Fleming and Rittenhouse branches: closed Dec. 24 to 27, Dec. 31 and Jan. 1; open 10 a.m. to 8 p.m. Dec. 28 to 30."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday activities",
+      "id": "activities"
+    },
+    {
+      "kind": "p",
+      "text": "The Town recommends registering ahead for public skating; the holiday skate schedule is at lincoln.ca/DropInActivities. Private ice can be booked at 905-563-2799 ext. 319 or bookings@lincoln.ca."
+    },
+    {
+      "kind": "p",
+      "text": "Mayor Russell and council will welcome residents to a New Year's Levee on Saturday, Jan. 2, 2027, with free family activities and skating at the Fleming Centre from 2 to 4 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The library's Fleming branch at 5020 Serena Drive in Beamsville will hold a free drop-in Noon Year Dance Party for children on Wednesday, Dec. 30, from 11:30 a.m. to 1 p.m. The museum at 3800 Main Street in Jordan is also running a STEAM winter break camp for children aged 6 to 10 on selected days over the break, from 9 a.m. to 4 p.m."
+    },
+    {
+      "kind": "p",
+      "text": "The Town also reminds residents that fireworks are banned in Lincoln except around Victoria Day and Canada Day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Lincoln",
+      "title": "Public Service Announcement: 2026 Holiday Hours and Activities",
+      "url": "https://www.lincoln.ca/council-and-administration/news-updates/public-service-announcement-2026-holiday-hours-and",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-15",
+  "guides": [
+    "/holidays/"
+  ]
+}
