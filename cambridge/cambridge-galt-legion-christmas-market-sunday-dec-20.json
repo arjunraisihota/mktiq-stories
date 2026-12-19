@@ -1,0 +1,60 @@
+{
+  "slug": "cambridge-galt-legion-christmas-market-sunday-dec-20",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Free Christmas market at Galt Legion in Cambridge on Sunday, Dec. 20",
+  "homeHeadline": "Free Christmas market at Galt Legion in Cambridge on Sunday, Dec. 20",
+  "dek": "Galt Legion Branch 121 hosts a Christmas market with local vendors from 9 a.m. to 4 p.m. on Sunday, Dec. 20. Admission is free.",
+  "summary": "Galt Legion Branch 121 hosts a Christmas market with local vendors from 9 a.m. to 4 p.m. on Sunday, Dec. 20. Admission is free.",
+  "tldr": [
+    "The market runs 9 a.m. to 4 p.m. on Sunday, Dec. 20, at Galt Legion Branch 121, 4 Veterans Way.",
+    "Admission is free, with local vendors, hourly draws, and food and drink available."
+  ],
+  "whyItMatters": "It is a free last-minute holiday shopping stop the weekend before Christmas.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:00",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "Galt"
+  ],
+  "townWide": false,
+  "seoTitle": "Free Christmas market at Galt Legion, Cambridge, Dec. 20",
+  "seoDescription": "Galt Legion Branch 121 hosts a Christmas market with local vendors from 9 a.m. to 4 p.m. on Sunday, Dec. 20. Admission is free.",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Christmas market, 9 a.m. to 4 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Galt Legion Branch 121, at 4 Veterans Way in Cambridge, will hold a Christmas market on Sunday, Dec. 20, from 9 a.m. to 4 p.m., according to the listing on Explore Waterloo Region."
+    },
+    {
+      "kind": "p",
+      "text": "The listing says local vendors will sell unique items, with hourly draws and food and drink available. Admission is free."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Christmas Market",
+      "url": "https://explorewaterloo.ca/event/christmas-market/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "dateKind": "upcoming-event",
+  "eventDate": "2026-12-20"
+}

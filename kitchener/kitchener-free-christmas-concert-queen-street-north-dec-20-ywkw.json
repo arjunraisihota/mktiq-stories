@@ -1,0 +1,59 @@
+{
+  "slug": "kitchener-free-christmas-concert-queen-street-north-dec-20-ywkw",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Free Christmas concert on Queen Street North in Kitchener on Sunday, Dec. 20",
+  "homeHeadline": "Free Christmas concert on Queen Street North in Kitchener on Sunday, Dec. 20",
+  "dek": "A free holiday concert by the Ceremonial Band of the Waterloo Regional Police Service is set for 3 p.m. Sunday at 116 Queen St. N., with donations going to YWKW.",
+  "summary": "A free holiday concert by the Ceremonial Band of the Waterloo Regional Police Service is set for 3 p.m. Sunday at 116 Queen St. N., with donations going to YWKW.",
+  "tldr": [
+    "The concert runs 3 to 4:30 p.m. on Sunday, Dec. 20, at 116 Queen St. N., next to Centre in the Square.",
+    "Admission is free; donations to YWKW are accepted."
+  ],
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:00",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "Downtown"
+  ],
+  "townWide": false,
+  "seoTitle": "Free Christmas concert in downtown Kitchener on Dec. 20",
+  "seoDescription": "A free holiday concert by the Ceremonial Band of the Waterloo Regional Police Service is set for 3 p.m. Sunday at 116 Queen St. N., with donations going to YWKW",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Free Christmas concert, 3 p.m., 116 Queen St. N.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Ceremonial Band of the Waterloo Regional Police Service will play festive music at a free concert on Sunday, Dec. 20, from 3 to 4:30 p.m., according to the event listing on Explore Waterloo Region."
+    },
+    {
+      "kind": "p",
+      "text": "The concert is at 116 Queen St. N. in Kitchener, beside Centre in the Square. Admission is free and everyone is welcome. Organizers are accepting donations for YWKW, and the listing says parking is free."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Christmas Concert",
+      "url": "https://explorewaterloo.ca/event/christmas-concert/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "dateKind": "upcoming-event",
+  "eventDate": "2026-12-20"
+}
