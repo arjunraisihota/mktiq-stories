@@ -1,0 +1,99 @@
+{
+  "slug": "grimsby-facilities-adjust-hours-over-year-end-holiday",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Grimsby facilities adjust hours over the year-end holiday",
+  "homeHeadline": "Grimsby facilities adjust hours over the year-end holiday",
+  "dek": "The Town of Grimsby says several facilities will run adjusted schedules and hours around the end of 2026, with some closed on December 24, 25, 31 and January 1.",
+  "summary": "The Town of Grimsby has published holiday hours for its facilities, with several closed over the year-end period.",
+  "tldr": [
+    "Town Hall is closed on Thursday, December 24, Friday, December 25, Monday, December 28, Thursday, December 31 and Friday, January 1.",
+    "The Grimsby Public Library is open reduced hours on Thursday, December 24 and Thursday, December 31, and closed on several other days.",
+    "Free public skating is offered at the Major Refrigeration Peach King Centre on Wednesday, December 30 and Thursday, December 31."
+  ],
+  "whyItMatters": "Residents planning visits to Town facilities over the holidays should check the adjusted hours for each location before going.",
+  "whatsNext": "For regular facility hours, residents can visit www.grimsby.ca.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "19:43",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Grimsby holiday facility hours and closures 2026",
+  "seoDescription": "Town of Grimsby holiday hours for Town Hall, museum, library, art gallery, Peach King Centre and Operations Centre, plus free skating dates.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Several Town facilities closed or on reduced hours",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "New Year's Eve free public skate at the Peach King Centre, 2 to 5 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Most Town facilities closed for New Year's Day",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Grimsby says several facilities will have adjusted schedules and hours as the year ends. Town Hall is closed on Thursday, December 24, Friday, December 25, Monday, December 28, Thursday, December 31 and Friday, January 1."
+    },
+    {
+      "kind": "facts",
+      "caption": "Selected adjusted hours",
+      "rows": [
+        {
+          "label": "Grimsby Museum, Thursday, December 31",
+          "value": "10 a.m. to 4 p.m."
+        },
+        {
+          "label": "Grimsby Public Library, Thursday, December 24",
+          "value": "9 a.m. to 12:30 p.m."
+        },
+        {
+          "label": "Grimsby Public Library, Thursday, December 31",
+          "value": "9 a.m. to 12:30 p.m."
+        },
+        {
+          "label": "Peach King Centre, Thursday, December 31",
+          "value": "6 a.m. to 6 p.m."
+        }
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "What to do",
+      "id": "what-to-do"
+    },
+    {
+      "kind": "p",
+      "text": "Free public skating is offered at the Major Refrigeration Peach King Centre on Wednesday, December 30, from 2:30 to 4 p.m., and on Thursday, December 31, from 2 to 5 p.m. Capacity restrictions apply to the New Year's Eve skate. Urgent Operations Centre matters outside operating hours can be directed to (905) 945-9201."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Grimsby",
+      "title": "Winter Holiday 2026: Facility Hours and Activities - December 18, 2026",
+      "url": "https://www.grimsby.ca/news/post/winter-holiday-2026-facility-hours-and-activities/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}

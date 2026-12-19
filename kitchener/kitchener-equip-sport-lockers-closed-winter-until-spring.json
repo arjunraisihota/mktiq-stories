@@ -1,0 +1,66 @@
+{
+  "slug": "kitchener-equip-sport-lockers-closed-winter-until-spring",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "EQUIP sport lockers closed for winter until spring",
+  "homeHeadline": "EQUIP sport lockers closed for winter until spring",
+  "dek": "The City of Kitchener says its 30 free EQUIP sport lockers are now closed for the winter and will return next spring, after a busy season.",
+  "summary": "The City of Kitchener says EQUIP sport lockers are closed until next spring after a busy season.",
+  "tldr": [
+    "Since July, 2,741 people booked 5,351 sessions through the program's network of 30 free sports equipment lockers.",
+    "The lockers lend out items such as basketballs, soccer balls and frisbees for outdoor play and recreation.",
+    "Residents can find locker locations and learn how the program works on the EQUIP Sport Lockers webpage."
+  ],
+  "whyItMatters": "Residents who want to borrow sports equipment from a locker near home will need to wait until spring.",
+  "whatsNext": "Residents can subscribe on the EQUIP Sport Lockers webpage to receive the spring return announcement.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "19:44",
+  "newsDate": "2026-12-11",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "EQUIP sport lockers Kitchener: closed for winter",
+  "seoDescription": "The City of Kitchener says its 30 free EQUIP sport lockers are now closed for the winter and will return next spring, after a busy season.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The season in numbers",
+      "id": "season"
+    },
+    {
+      "kind": "facts",
+      "caption": "EQUIP activity since July",
+      "rows": [
+        {
+          "label": "People who booked",
+          "value": "2,741"
+        },
+        {
+          "label": "Sessions booked",
+          "value": "5,351"
+        },
+        {
+          "label": "Free sport lockers",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The City thanked EQUIP, its partners and the residents who took part this season. Making sport and recreation easier to reach in neighbourhood parks was the goal."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Thousands got active with EQUIP this season",
+      "url": "https://www.kitchener.ca/news/posts/thousands-got-active-with-equip-this-season/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-11"
+    }
+  ]
+}
