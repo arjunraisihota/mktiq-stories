@@ -1,6 +1,11 @@
 {
- "version": "2026-12-19T05:21:10.440Z",
+ "version": "2026-12-19T06:17:05.719Z",
  "stories": [
+  {
+   "slug": "brampton-15-bramalea-road-simmons-factory-office-wing-heritage-designation-notice",
+   "v": "285df2f5dd",
+   "d": "2026-12-16"
+  },
   {
    "slug": "brampton-17-outdoor-rinks-new-treleaven-carabram-bovaird-free-indoor-skating-dec-19-jan-3",
    "v": "6f11a0ffa4",
@@ -37,6 +42,11 @@
    "d": "2026-11-24"
   },
   {
+   "slug": "brampton-central-public-school-24-alexander-street-heritage-designation-notice",
+   "v": "60d70907ae",
+   "d": "2026-12-17"
+  },
+  {
    "slug": "brampton-city-hall-holiday-closure-dec-24-jan-4-service-brampton-311",
    "v": "ceda56f3e7",
    "d": "2026-12-14"
@@ -45,6 +55,11 @@
    "slug": "brampton-council-dec-9-creditview-road-medical-office-site-plan-roads-transition-interim-tax-by-law",
    "v": "e078290b60",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "brampton-edwin-trimble-house-8946-creditview-road-heritage-designation-notice",
+   "v": "77c9238e5e",
+   "d": "2026-12-18"
   },
   {
    "slug": "brampton-feddev-ontario-funding-produce-counter-van-der-graaf-peel-businesses",
@@ -65,6 +80,11 @@
    "slug": "brampton-library-all-branches-closed-dec-24-25-26-31-and-jan-1",
    "v": "212c71eba9",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "brampton-lindners-limited-building-1-royce-avenue-heritage-designation-notice",
+   "v": "fe40e5d92d",
+   "d": "2026-12-16"
   },
   {
    "slug": "brampton-new-years-eve-garden-square-josh-ross-fireworks-dec-31",
@@ -107,6 +127,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "brampton-queen-street-schoolhouse-147-queen-street-west-heritage-designation-notice",
+   "v": "80342d4fe6",
+   "d": "2026-12-16"
+  },
+  {
    "slug": "brampton-s-and-p-reaffirms-aaa-credit-rating-11th-consecutive-year-october-2026",
    "v": "ffe1739e6d",
    "d": "2026-10-29"
@@ -114,6 +139,11 @@
   {
    "slug": "brampton-seeks-residents-committees-boards-tribunals",
    "v": "437d486ae3",
+   "d": "2026-12-16"
+  },
+  {
+   "slug": "brampton-st-marys-anglican-cemetery-airport-road-tullamore-heritage-designation-notice",
+   "v": "545f2e09ae",
    "d": "2026-12-16"
   },
   {
@@ -140,6 +170,11 @@
    "slug": "brampton-transit-service-changes-january-4-new-route-219-school-special",
    "v": "93cd5d90e5",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "brampton-walsh-block-12-14-queen-street-east-heritage-designation-notice",
+   "v": "e17e9accac",
+   "d": "2026-12-16"
   },
   {
    "slug": "pama-brampton-winter-break-programs-musical-workshops-holiday-hours",
