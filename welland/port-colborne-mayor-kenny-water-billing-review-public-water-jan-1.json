@@ -1,0 +1,91 @@
+{
+  "slug": "port-colborne-mayor-kenny-water-billing-review-public-water-jan-1",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Port Colborne mayor asks staff to study usage-based water billing as new utility launches",
+  "homeHeadline": "Port Colborne mayor asks staff to study usage-based water billing as new utility launches",
+  "dek": "Mayor Bea Kenny says high water rates will continue in the short term, but she wants staff to look at shifting bills away from fixed charges once Port Colborne Public Water takes over on Jan. 1.",
+  "summary": "Port Colborne's mayor has asked City staff to explore changing how water and wastewater customers are billed.",
+  "tldr": [
+    "Port Colborne Public Water Ltd., a City-owned municipal services corporation, takes over water, wastewater and stormwater services on Jan. 1, 2027.",
+    "Mayor Bea Kenny says a large share of current bills is fixed charges, and she wants to explore a model tied more closely to how much water people use.",
+    "The City says the change will not immediately lower bills; customers on pre-authorized payments must re-enrol with the new corporation."
+  ],
+  "whyItMatters": "Water and wastewater costs are a long-running concern in Port Colborne, and a billing change could shift what small households and heavy users pay.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:19",
+  "author": "WellandIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Port Colborne mayor seeks water billing review",
+  "seoDescription": "Port Colborne Mayor Bea Kenny wants staff to explore consumption-based water billing as Port Colborne Public Water takes over services on Jan. 1, 2027.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Port Colborne Public Water takes over water, wastewater and stormwater services",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "In a statement released Dec. 15, Port Colborne Mayor Bea Kenny said she has asked City staff to look at changing the way customers are billed for water and wastewater."
+    },
+    {
+      "kind": "p",
+      "text": "Kenny said a significant part of each bill under the current system is made up of fixed charges that do not depend on how much water a household uses. She said she wants to explore a model where what customers pay reflects their consumption more directly, which she said could help seniors, people who live alone, smaller households and other low-volume users."
+    },
+    {
+      "kind": "p",
+      "text": "She cautioned that any change would have to be weighed carefully so that the system still brings in enough money to run and maintain its infrastructure, and said residents will continue to face high rates in the short term."
+    },
+    {
+      "kind": "section",
+      "heading": "The new utility",
+      "id": "utility"
+    },
+    {
+      "kind": "p",
+      "text": "The statement came the same day the City outlined the launch of Port Colborne Public Water Ltd. Starting Jan. 1, 2027, the corporation, which is wholly owned by the City, will deliver water, wastewater and stormwater services."
+    },
+    {
+      "kind": "p",
+      "text": "The City says the model gives it more financial and operational flexibility, including access to better financing terms. It lists ageing infrastructure, a relatively small customer base paying for a large network, and rising operating and regional costs among the challenges it faces."
+    },
+    {
+      "kind": "p",
+      "text": "No service interruptions are expected. Customers who pay their water bills by pre-authorized withdrawal must sign up again with Port Colborne Public Water because it is a separate legal entity, and the City is urging them to apply before Jan. 1. Existing online and telephone banking arrangements do not need to change. Bills and letters will carry the new name and logo from Jan. 1."
+    },
+    {
+      "kind": "p",
+      "text": "More information is available at portcolbornewater.ca or from Customer Service at 905-835-2900."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Port Colborne",
+      "title": "Statement from Mayor Kenny regarding water and wastewater in Port Colborne",
+      "url": "https://www.portcolborne.ca/government-news/news-notices/2026-12-15-statement-mayor-kenny-regarding-water-wastewater-port",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    },
+    {
+      "publisher": "City of Port Colborne",
+      "title": "Introducing Port Colborne Public Water: A new approach to water, wastewater and stormwater services",
+      "url": "https://www.portcolborne.ca/government-news/news-notices/2026-12-15-introducing-port-colborne-public-water-new-approach-water",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-15"
+}
