@@ -1,0 +1,83 @@
+{
+  "slug": "cambridge-gaslight-district-free-outdoor-screenings-weekend",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Free outdoor holiday movies and NHL game at Cambridge's Gaslight District",
+  "homeHeadline": "Free outdoor holiday movies and NHL game at Cambridge's Gaslight District",
+  "dek": "The Gaslight District in Galt plans free outdoor screenings of two holiday films and a Canadiens game on its big screen this weekend.",
+  "summary": "The Gaslight District in Galt plans free outdoor screenings of two holiday films and a Canadiens game on its big screen this weekend.",
+  "tldr": [
+    "A Muppet Christmas Carol screens free on Saturday afternoon, with carollers in the district beforehand.",
+    "The Canadiens vs. Wild game is shown free on Saturday evening.",
+    "National Lampoon's Christmas Vacation screens free on Sunday afternoon."
+  ],
+  "whyItMatters": "Families can catch free holiday movies outdoors with no tickets needed.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:05",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "Galt"
+  ],
+  "townWide": false,
+  "seoTitle": "Free outdoor holiday movies at Gaslight District, Cambridge",
+  "seoDescription": "The Gaslight District in Galt plans free outdoor screenings of two holiday films and a Canadiens game on its big screen this weekend.",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "A Muppet Christmas Carol and Canadiens vs. Wild screenings",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "National Lampoon's Christmas Vacation screening",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Gaslight District at 64 Grand Ave. S. in Cambridge will host three free outdoor screenings on its big screen in District Square this weekend, according to listings on Explore Waterloo Region. Bring your own chairs; parking is free on site and nearby."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Saturday: A Muppet Christmas Carol from 3 to 5 p.m., with the Waterloo County Carollers roaming the district from 1 to 3 p.m.",
+        "Saturday: the Canadiens vs. Wild NHL game from 7 to 10 p.m.",
+        "Sunday: National Lampoon's Christmas Vacation from 2 to 4 p.m."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "A Muppet Christmas Carol FREE outdoor screening",
+      "url": "https://explorewaterloo.ca/event/a-muppet-christmas-carol-%f0%9f%8e%84-free-outdoor-screening/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "Canadiens vs. Wild FREE Outdoor Screening",
+      "url": "https://explorewaterloo.ca/event/canadiens-vs-wild-free-outdoor-screening/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "National Lampoon's Christmas Vacation FREE Outdoor Screening",
+      "url": "https://explorewaterloo.ca/event/national-lampoons-christmas-vacation-free-outdoor-screening/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "dateKind": "upcoming-event",
+  "eventDate": "2026-12-19"
+}

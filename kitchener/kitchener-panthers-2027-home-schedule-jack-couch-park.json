@@ -1,0 +1,65 @@
+{
+  "slug": "kitchener-panthers-2027-home-schedule-jack-couch-park",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Kitchener Panthers release 2027 home schedule: 24 games at Jack Couch Park",
+  "homeHeadline": "Kitchener Panthers release 2027 home schedule: 24 games at Jack Couch Park",
+  "dek": "The Panthers open their home season on Friday, May 21, 2027, against the Welland Jackfish, with the season running to Aug. 27.",
+  "summary": "The Panthers open their home season on Friday, May 21, 2027, against the Welland Jackfish, with the season running to Aug. 27.",
+  "tldr": [
+    "The Panthers play 24 home games at Jack Couch Park in 2027.",
+    "The home opener is Friday, May 21, at 7:05 p.m. against the Welland Jackfish.",
+    "Games are on Thursday and Friday evenings and Sunday afternoons through Aug. 27."
+  ],
+  "whyItMatters": "Baseball fans can plan summer nights at Jack Couch Park well ahead.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:05",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Kitchener Panthers 2027 home schedule at Jack Couch Park",
+  "seoDescription": "The Panthers open their home season on Friday, May 21, 2027, against the Welland Jackfish, with the season running to Aug. 27.",
+  "keyDates": [
+    {
+      "date": "2027-05-21",
+      "precision": "day",
+      "label": "Panthers home opener, 7:05 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Kitchener Panthers have released their 2027 home schedule, with 24 games at Jack Couch Park, the City of Kitchener says."
+    },
+    {
+      "kind": "p",
+      "text": "The home season opens on Friday, May 21, at 7:05 p.m. against the Welland Jackfish and runs through Aug. 27, with Thursday and Friday evening games and Sunday afternoon games."
+    },
+    {
+      "kind": "p",
+      "text": "The city says attendance rose for a second straight year in 2026, five Panthers were named all-stars and first baseman Malik Williams was named Canadian of the Year. The full schedule is posted on the city's website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Kitchener Panthers announce 2027 home game schedule",
+      "url": "https://www.kitchener.ca/news/posts/kitchener-panthers-announce-2027-home-game-schedule/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "dateKind": "upcoming-event",
+  "eventDate": "2027-05-21",
+  "newsDate": "2026-12-17"
+}

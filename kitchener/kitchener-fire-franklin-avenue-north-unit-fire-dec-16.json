@@ -1,0 +1,55 @@
+{
+  "slug": "kitchener-fire-franklin-avenue-north-unit-fire-dec-16",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Kitchener Fire: unit fire on Franklin Avenue North causes about $200,000 damage",
+  "homeHeadline": "Kitchener Fire: unit fire on Franklin Avenue North causes about $200,000 damage",
+  "dek": "One resident was taken to hospital after a fire in a multi-residential building on Franklin Avenue North on the afternoon of Dec. 16. The cause is not considered suspicious.",
+  "summary": "One resident was taken to hospital after a fire in a multi-residential building on Franklin Avenue North on the afternoon of Dec. 16. The cause is not considered suspicious.",
+  "tldr": [
+    "The fire started on the second floor of one unit and was contained to that unit.",
+    "One resident of the unit was taken to hospital; no firefighters were hurt.",
+    "Damage is estimated at about $200,000, and the Ontario Fire Marshal is involved."
+  ],
+  "whyItMatters": "Other residents were allowed back into their homes after crews kept the fire to one unit.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:05",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Kitchener Fire: Franklin Avenue North unit fire, Dec. 16",
+  "seoDescription": "One resident was taken to hospital after a fire in a multi-residential building on Franklin Avenue North on the afternoon of Dec. 16. The cause is not considere",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Kitchener Fire crews from three stations responded to a structure fire at a multi-residential property on Franklin Avenue North on the afternoon of Wednesday, Dec. 16, the City of Kitchener says."
+    },
+    {
+      "kind": "p",
+      "text": "The fire appears to have started on the second floor of one unit. Its cause is under investigation but is not currently considered suspicious. One resident of the unit was taken to hospital for treatment, and no firefighters were injured."
+    },
+    {
+      "kind": "p",
+      "text": "Crews kept the fire to the unit where it started, with no fire or smoke damage in the common corridor or other units, and other occupants were allowed to return. Damage is estimated at about $200,000. The Ontario Fire Marshal has been contacted."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Kitchener",
+      "title": "Kitchener Fire Department: Major incident report – December 16, 2026",
+      "url": "https://www.kitchener.ca/news/posts/kitchener-fire-department-major-incident-report-december-16-2026/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16"
+}
