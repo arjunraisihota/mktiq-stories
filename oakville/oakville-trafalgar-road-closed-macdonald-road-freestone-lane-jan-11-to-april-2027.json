@@ -1,0 +1,87 @@
+{
+  "slug": "oakville-trafalgar-road-closed-macdonald-road-freestone-lane-jan-11-to-april-2027",
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Trafalgar Road in Oakville closes between Macdonald Road and Freestone Lane from Jan. 11",
+  "homeHeadline": "Trafalgar Road closes Jan. 11 between Macdonald and Freestone",
+  "dek": "Through traffic will be detoured on Cornwall Road, Reynolds Street and Randall Street while Halton Region replaces water and wastewater pipes. The road is expected to reopen by April 30, 2027.",
+  "summary": "Trafalgar Road in south Oakville will close to through traffic from Jan. 11, 2027 for Halton Region pipe work, with a detour via Cornwall, Reynolds and Randall.",
+  "tldr": [
+    "Trafalgar Road closes to through traffic between Macdonald Road and Freestone Lane starting Monday, Jan. 11, 2027.",
+    "The Trafalgar Road and Lawson Street intersection will be closed to all vehicles in every direction.",
+    "The road is expected to reopen by April 30, 2027, weather and construction permitting."
+  ],
+  "whatsNext": "The closure starts Jan. 11, 2027 and the road is expected to reopen by April 30, 2027.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "23:59",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Trafalgar Road Oakville closure Jan. 11 to April 2027",
+  "seoDescription": "Through traffic will be detoured on Cornwall Road, Reynolds Street and Randall Street while Halton Region replaces water and wastewater pipes. The road is expec",
+  "keyDates": [
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Trafalgar Road closes to through traffic",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-04-30",
+      "precision": "day",
+      "label": "Expected reopening",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says Trafalgar Road will be closed to through traffic between Macdonald Road and Freestone Lane starting Jan. 11, 2027. The closure is for Halton Region's Trafalgar Road Water and Wastewater Improvements project in south Oakville."
+    },
+    {
+      "kind": "p",
+      "text": "Through traffic will be detoured along Cornwall Road, Reynolds Street and Randall Street, with signs for drivers and cyclists. The intersection of Trafalgar Road and Lawson Street will be closed to all vehicles in every direction."
+    },
+    {
+      "kind": "section",
+      "heading": "Access during the closure",
+      "id": "access"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Properties at or north of Trafalgar Road and Lawson Street: access via Macdonald Road",
+        "Properties south of the intersection: access via Randall Street",
+        "Lawson Street: access via Reynolds Street",
+        "Sidewalks are expected to stay open, with signed detours if a temporary closure is needed"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says waste collection will continue on regular days, but the contractor will arrange an alternate pickup spot, so residents should clearly mark house numbers on bins. Temporary driveway restrictions and short water or wastewater interruptions are possible, with advance notice. Work is permitted Monday to Saturday, 7 a.m. to 7 p.m., and residents will be told in advance if work outside those hours is needed."
+    },
+    {
+      "kind": "p",
+      "text": "Questions can go to Access Halton at accesshalton@halton.ca or 311."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Road closure on Trafalgar Road starting January 11, 2027 for Halton Region water and wastewater improvements",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/road-closure-on-trafalgar-road-starting-january-11-2027-for-halton-region-construction/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16"
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T00:45:15.014Z",
+ "version": "2026-12-19T05:00:29.918Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -35,6 +35,11 @@
    "slug": "oakville-2026-traffic-calming-six-streets-three-school-zones-resident-support",
    "v": "77fc898fc2",
    "d": "2026-12-07"
+  },
+  {
+   "slug": "oakville-2027-budget-public-open-house-january-7-town-hall-tax-increase-4-10-per-cent",
+   "v": "2103228513",
+   "d": "2026-12-17"
   },
   {
    "slug": "oakville-304-318-spruce-street-holding-symbol-removal-december-10",
@@ -165,6 +170,11 @@
    "slug": "oakville-fireworks-by-law-bronte-youth-gatherings-higher-fines-2026",
    "v": "f72579fa2e",
    "d": "2026-04-27"
+  },
+  {
+   "slug": "oakville-glen-oak-park-coyote-to-be-humanely-captured-wildlife-rehabilitation-centre",
+   "v": "1adb0642c0",
+   "d": "2026-12-16"
   },
   {
    "slug": "oakville-growth-study-2051-159600-residents-68100-homes-strategic-growth-areas",
@@ -342,6 +352,11 @@
    "d": "2026-12-14"
   },
   {
+   "slug": "oakville-town-phone-lines-voicemail-down-sunday-dec-20-evening-maintenance",
+   "v": "89b54e9a8b",
+   "d": "2026-12-18"
+  },
+  {
    "slug": "oakville-trafalgar-community-centre-parking-garage-elevator-out-of-service-to-december-7-2026",
    "v": "d8fb52ae33",
    "d": "2026-11-26"
@@ -350,6 +365,11 @@
    "slug": "oakville-trafalgar-road-30-million-water-wastewater-project-microtunnel-december-2027",
    "v": "ece9384c55",
    "d": "2026-11-27"
+  },
+  {
+   "slug": "oakville-trafalgar-road-closed-macdonald-road-freestone-lane-jan-11-to-april-2027",
+   "v": "2ef85cd803",
+   "d": "2026-12-16"
   },
   {
    "slug": "oakville-transit-november-1-2026-schedule-updates",

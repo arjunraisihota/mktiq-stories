@@ -1,0 +1,58 @@
+{
+  "slug": "oakville-town-phone-lines-voicemail-down-sunday-dec-20-evening-maintenance",
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Oakville Town phone lines may be down Sunday evening, Dec. 20, for maintenance",
+  "homeHeadline": "Oakville Town phone lines may be down Sunday evening, Dec. 20, for maintenance",
+  "dek": "Calls to and from the Town's public phone numbers, and voicemail, may not work from 8:30 p.m. to 12:30 a.m.",
+  "summary": "The Town of Oakville will do scheduled phone system maintenance on Sunday, Dec. 20, 2026, which may interrupt public phone lines and voicemail for four hours.",
+  "tldr": [
+    "Scheduled maintenance is on Sunday, Dec. 20, 2026, from 8:30 p.m. to 12:30 a.m.",
+    "Inbound and outbound calls on the Town's public-facing numbers, and voicemail, may be unavailable."
+  ],
+  "whyItMatters": "Anyone planning to call the Town on Sunday evening may not get through during the window.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "23:59",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oakville Town phone lines down Dec. 20 for maintenance",
+  "seoDescription": "Calls to and from the Town's public phone numbers, and voicemail, may not work from 8:30 p.m. to 12:30 a.m.",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Phone maintenance, 8:30 p.m. to 12:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Oakville says it will perform scheduled maintenance on its phone systems on Sunday, Dec. 20, 2026."
+    },
+    {
+      "kind": "p",
+      "text": "Between 8:30 p.m. and 12:30 a.m., inbound and outbound calling on the Town's public-facing phone numbers, and voicemail, may be unavailable."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Oakville",
+      "title": "Phone system maintenance on December 20, 2026",
+      "url": "https://www.oakville.ca/town-hall/news-notices/2026-service-disruptions-archive/phone-system-maintenance-on-december-20-2026/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}
