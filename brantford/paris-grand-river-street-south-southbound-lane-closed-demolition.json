@@ -1,0 +1,67 @@
+{
+  "slug": "paris-grand-river-street-south-southbound-lane-closed-demolition",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Paris: Grand River Street South southbound lane closed from Dec. 19 for demolition",
+  "homeHeadline": "Paris: Grand River Street South southbound lane closed from Dec. 19 for demolition",
+  "dek": "The County of Brant says a southbound lane and sidewalk on Grand River Street South between Dumfries and Burwell streets close around the clock starting early Saturday, Dec. 19.",
+  "summary": "The County of Brant says a southbound lane and sidewalk on Grand River Street South between Dumfries and Burwell streets close around the clock starting early Saturday, Dec. 19.",
+  "tldr": [
+    "The southbound lane and sidewalk between Dumfries Street and Burwell Street close 24 hours a day starting early Dec. 19, until further notice.",
+    "Southbound traffic detours via King Edward Street; pedestrians use Dumfries, Church and Burwell streets.",
+    "Parking is restricted from 34 to 44 Grand River Street South."
+  ],
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:07",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "Paris"
+  ],
+  "townWide": false,
+  "seoTitle": "Paris: Grand River St. S. lane closed from Dec. 19",
+  "seoDescription": "The County of Brant says a southbound lane and sidewalk on Grand River Street South between Dumfries and Burwell streets close around the clock starting early S",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Lane and sidewalk closure begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The County of Brant says a temporary southbound lane closure and sidewalk closure on Grand River Street South in Paris, between Dumfries Street and Burwell Street, will be in place from early Saturday morning, Dec. 19, until further notice. The closure is needed for the demolition of a property in the area."
+    },
+    {
+      "kind": "p",
+      "text": "The lane and sidewalk closures will be in place 24 hours a day, seven days a week. Southbound traffic will be detoured via King Edward Street, and pedestrians via Dumfries Street, Church Street and Burwell Street back to Grand River Street South. Parking restrictions apply from 34 to 44 Grand River Street South."
+    },
+    {
+      "kind": "p",
+      "text": "Project notices are posted at brant.ca/Construction, and closures are listed on municipal511.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Brant",
+      "title": "Grand River Street South Update - Lane and Sidewalk Closure",
+      "url": "https://www.brant.ca/news-and-notices/posts/grand-river-street-south-update-lane-and-sidewalk-closure/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-19",
+  "guides": [
+    "/road-closures/"
+  ]
+}

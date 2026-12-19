@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16T05:02:21.926Z",
+ "version": "2026-12-19T05:08:18.063Z",
  "stories": [
   {
    "slug": "brant-model-homes-zoning-change",
@@ -132,6 +132,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "brantford-ojhl-zach-hyman-prospects-series-championship-jan-11",
+   "v": "4bbd7cd7d9",
+   "d": "2026-12-17"
+  },
+  {
    "slug": "brantford-paramedic-services-draft-2027-budget-estimates-committee-december-9-2026",
    "v": "43822318a8",
    "d": "2026-12-07"
@@ -157,9 +162,19 @@
    "d": "2026-12-14"
   },
   {
+   "slug": "county-of-brant-new-years-eve-fireworks-need-permit",
+   "v": "61497b8115",
+   "d": "2026-12-18"
+  },
+  {
    "slug": "paris-dundas-street-east-paris-road-year-end-construction-update",
    "v": "21150205cc",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "paris-grand-river-street-south-southbound-lane-closed-demolition",
+   "v": "dae097b769",
+   "d": "2026-12-19"
   },
   {
    "slug": "paris-willett-hospital-ultrasound-services-return",

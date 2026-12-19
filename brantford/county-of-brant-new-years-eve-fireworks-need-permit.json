@@ -1,0 +1,63 @@
+{
+  "slug": "county-of-brant-new-years-eve-fireworks-need-permit",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "County of Brant reminds residents fireworks need a permit on New Year's Eve",
+  "homeHeadline": "County of Brant reminds residents fireworks need a permit on New Year's Eve",
+  "dek": "Under the county's fireworks bylaw, family fireworks without a permit are allowed only around Victoria Day and Canada Day and on Diwali and Lunar New Year.",
+  "summary": "Under the county's fireworks bylaw, family fireworks without a permit are allowed only around Victoria Day and Canada Day and on Diwali and Lunar New Year.",
+  "tldr": [
+    "Fireworks are not permitted on New Year's Eve in the County of Brant without an approved permit.",
+    "Family fireworks without a permit are allowed only during set holiday periods.",
+    "The bylaw is posted at brant.ca/Fireworks."
+  ],
+  "whyItMatters": "Residents in Paris, Burford, St. George and rural Brant planning to set off fireworks to ring in 2027 need a permit first.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:07",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "County of Brant: fireworks need a permit on New Year's Eve",
+  "seoDescription": "Under the county's fireworks bylaw, family fireworks without a permit are allowed only around Victoria Day and Canada Day and on Diwali and Lunar New Year.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The County of Brant is reminding residents that fireworks are not allowed on New Year's Eve without an approved permit."
+    },
+    {
+      "kind": "p",
+      "text": "Under the county's Fireworks By-law, family fireworks can be set off without a permit only during these periods:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Victoria Day, plus three days before and three days after",
+        "Canada Day, plus three days before and three days after",
+        "Diwali, on the day only",
+        "Lunar New Year, on the day only"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Brant",
+      "title": "New Year's Eve Reminder - Fireworks",
+      "url": "https://www.brant.ca/news-and-notices/posts/new-year-s-eve-reminder-fireworks/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/new-years-eve/"
+  ]
+}
