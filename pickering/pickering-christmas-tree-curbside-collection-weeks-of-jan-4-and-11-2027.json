@@ -1,0 +1,78 @@
+{
+  "slug": "pickering-christmas-tree-curbside-collection-weeks-of-jan-4-and-11-2027",
+  "review": {
+    "status": "approved",
+    "by": "PickeringIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Pickering Christmas tree pickup runs on collection day the weeks of Jan. 4 and 11",
+  "homeHeadline": "Pickering Christmas tree pickup runs on collection day the weeks of Jan. 4 and 11",
+  "dek": "Durham Region will collect natural Christmas trees at the curb in Pickering on your regular collection day during the weeks of Jan. 4 and Jan. 11, 2027 only.",
+  "summary": "Trees must be bare, out of plastic bags, under three metres or cut in half, and not frozen into snowbanks.",
+  "tldr": [
+    "In Pickering, natural trees are picked up on your regular collection day in the weeks of Jan. 4 and Jan. 11, 2027 only.",
+    "Remove all decorations, lights, nails and stands; trees in plastic bags will not be taken.",
+    "Set trees out by 7 a.m. on collection day, but not before 7 p.m. the night before."
+  ],
+  "whyItMatters": "Trees missed in those two weeks will not be collected at the curb, and trees buried in or frozen to snowbanks are left behind.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "PickeringIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Pickering Christmas tree collection January 2027",
+  "seoDescription": "Durham Region will collect natural Christmas trees at the curb in Pickering on your regular collection day during the weeks of Jan. 4 and Jan. 11, 2027 only.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Christmas tree collection week 1 begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Christmas tree collection week 2 begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Region of Durham says it will again collect natural Christmas trees at the curb after the holidays. In Pickering, trees are picked up on your regular collection day during the weeks of Jan. 4 and Jan. 11, 2027 only. The trees are composted with leaf and yard waste."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Remove all tinsel, decorations, wire, plastic bags, bulbs, lights, tree skirts, nails and stands.",
+        "Set the tree out by 7 a.m. on collection day, but no earlier than 7 p.m. the evening before.",
+        "Trees in plastic bags will not be collected.",
+        "Cut trees taller than three metres (10 feet) in half.",
+        "Do not put trees on top of or behind snowbanks; trees frozen to the ground or buried in snow will not be collected."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Region says bad weather may delay collection and asks residents to leave trees out on their scheduled date. Reminders are available through the Durham Region Waste App or durham.ca/Waste, and questions can go to 311 or 1-800-372-1102."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Regional Municipality of Durham",
+      "title": "Don’t fir-get curbside Christmas tree collection in January",
+      "url": "https://www.durham.ca/news/posts/don-t-fir-get-curbside-christmas-tree-collection-in-january/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ],
+  "newsDate": "2026-12-16"
+}

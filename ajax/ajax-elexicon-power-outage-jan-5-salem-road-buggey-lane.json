@@ -1,0 +1,71 @@
+{
+  "slug": "ajax-elexicon-power-outage-jan-5-salem-road-buggey-lane",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Planned power outage Jan. 5 on Salem Road and Buggey Lane in north Ajax",
+  "homeHeadline": "Planned power outage Jan. 5 on Salem Road and Buggey Lane in north Ajax",
+  "dek": "Elexicon Energy will cut power from 6:30 a.m. to 6:30 p.m. on Jan. 5, 2027 on Salem Road north of Taunton and on Buggey Lane, with Jan. 7 as a rain date.",
+  "summary": "The interruption was rescheduled from Dec. 14 because of the weather.",
+  "tldr": [
+    "The outage runs from 6:30 a.m. to 6:30 p.m. on Tuesday, Jan. 5, 2027; the rain date is Jan. 7.",
+    "Affected: Salem Road north of Taunton to Buggey Lane, and Buggey Lane from Salem Road to the 5th Concession.",
+    "Customers who rely on electrically powered medical devices should make arrangements ahead of time."
+  ],
+  "whyItMatters": "Homes and businesses on the two roads will be without power for 12 hours, which affects sump pumps, garage doors, alarms and medical equipment.",
+  "whatsNext": "Questions go to Elexicon Energy at 905-427-9870 or 1-888-420-0070, weekdays 8:30 a.m. to 4:30 p.m.; the 24-hour outage line is 1-866-579-6819.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Ajax power outage Jan. 5: Salem Road and Buggey Lane",
+  "seoDescription": "Elexicon Energy will cut power from 6:30 a.m. to 6:30 p.m. on Jan. 5, 2027 on Salem Road north of Taunton and on Buggey Lane, with Jan. 7 as a rain date.",
+  "keyDates": [
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "Scheduled power interruption, 6:30 a.m. to 6:30 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Rain date",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Ajax says Elexicon Energy has scheduled a power interruption on Tuesday, Jan. 5, 2027 from 6:30 a.m. to 6:30 p.m. The work was rescheduled from Dec. 14, 2026 because of weather, and Jan. 7 has been set as a rain date."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Salem Road north of Taunton to Buggey Lane",
+        "Buggey Lane, from Salem Road to the 5th Concession"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Elexicon says planned interruptions let crews replace or repair equipment. Customers are asked to plan ahead if they use life-support or other electrically powered medical devices, have computer equipment, an electric sump pump or garage door opener, monitored security, or hard-wired smoke and carbon monoxide alarms without battery backup. Outage updates are at elexiconenergy.com/outages."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Notice of Scheduled Power Interruption – January 5",
+      "url": "https://ajax.ca/news-notices/notice-of-scheduled-power-interruption-january-5/",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

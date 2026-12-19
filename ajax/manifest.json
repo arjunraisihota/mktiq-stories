@@ -1,6 +1,11 @@
 {
- "version": "2026-12-18T12:13:22.809Z",
+ "version": "2026-12-19T05:03:49.529Z",
  "stories": [
+  {
+   "slug": "ajax-christmas-tree-curbside-collection-weeks-of-jan-4-and-11-2027",
+   "v": "3e7a45d82b",
+   "d": "2026-12-16"
+  },
   {
    "slug": "ajax-council-new-years-levee-jan-9-2027",
    "v": "b2bb069895",
@@ -30,6 +35,11 @@
    "slug": "ajax-durham-york-energy-centre-160000-tonnes-approved",
    "v": "8688354b49",
    "d": "2026-12-12"
+  },
+  {
+   "slug": "ajax-elexicon-power-outage-jan-5-salem-road-buggey-lane",
+   "v": "cda755f025",
+   "d": "2026-12-19"
   },
   {
    "slug": "ajax-fire-12-days-of-holiday-fire-safety-radio-and-social-tips",
@@ -105,6 +115,11 @@
    "slug": "ajax-slow-down-move-over-law-extends-to-work-vehicles-jan-1-2027",
    "v": "25d2f2609a",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "ajax-town-hall-holiday-closures-dec-24-25-28-jan-1",
+   "v": "71824344df",
+   "d": "2026-12-19"
   },
   {
    "slug": "ajax-ward-1-regional-councillor-named-deputy-mayor-four-year-term",

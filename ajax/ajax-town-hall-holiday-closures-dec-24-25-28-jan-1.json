@@ -1,0 +1,61 @@
+{
+  "slug": "ajax-town-hall-holiday-closures-dec-24-25-28-jan-1",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Ajax Town Hall closed Dec. 24, 25 and 28 and Jan. 1",
+  "homeHeadline": "Ajax Town Hall closed Dec. 24, 25 and 28 and Jan. 1",
+  "dek": "Ajax Town Hall at 65 Harwood Avenue South will close on four days over the holidays and return to regular hours on Jan. 4, 2027.",
+  "summary": "The Town lists its Town Hall closure dates for the 2026 holiday season.",
+  "tldr": [
+    "Town Hall is closed Thursday, Dec. 24, Friday, Dec. 25, Monday, Dec. 28 and Friday, Jan. 1.",
+    "Regular hours resume Monday, Jan. 4, 2027.",
+    "Questions: 905-683-4550."
+  ],
+  "whyItMatters": "Residents who need in-person Town services should plan visits around the closure days.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "AjaxIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Town Hall holiday closures 2026",
+  "seoDescription": "Ajax Town Hall at 65 Harwood Avenue South will close on four days over the holidays and return to regular hours on Jan. 4, 2027.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Ajax says Town Hall at 65 Harwood Avenue South will be closed on the following days over the holiday season:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Thursday, Dec. 24, 2026",
+        "Friday, Dec. 25, 2026",
+        "Monday, Dec. 28, 2026",
+        "Friday, Jan. 1, 2027"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Town Hall returns to regular business hours on Monday, Jan. 4, 2027. Information on other Town services and holiday hours is at ajax.ca or 905-683-4550."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Ajax",
+      "title": "Town Hall Holiday Closing Hours",
+      "url": "https://ajax.ca/news-notices/town-hall-holiday-closing-hours/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}

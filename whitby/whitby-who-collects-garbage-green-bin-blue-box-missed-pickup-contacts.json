@@ -1,0 +1,68 @@
+{
+  "slug": "whitby-who-collects-garbage-green-bin-blue-box-missed-pickup-contacts",
+  "review": {
+    "status": "approved",
+    "by": "WhitbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Missed pickup in Whitby? Town handles garbage and green bin, Miller Waste the blue box",
+  "homeHeadline": "Missed pickup in Whitby? Town handles garbage and green bin, Miller Waste the blue box",
+  "dek": "The Town of Whitby says it collects garbage, green bins and yard waste, while blue box recycling is now run by Circular Materials with Miller Waste doing local pickup.",
+  "summary": "The Town has published which number to call for a missed collection after Ontario moved blue box recycling to producers.",
+  "tldr": [
+    "Missed garbage, green bin or yard waste: call the Town of Whitby at 905-668-3437.",
+    "Missed blue box or a new box: call Miller Waste Systems at 1-888-852-4723 or email area8@MillerWaste.ca.",
+    "Garbage is collected every other week with a four-bag limit; green bins and recycling go weekly."
+  ],
+  "whyItMatters": "Since Ontario's producer-responsibility rules took effect, the Town no longer runs recycling collection, so residents need a different contact for missed blue boxes.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "WhitbyIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Whitby missed garbage or blue box pickup: who to call",
+  "seoDescription": "The Town of Whitby says it collects garbage, green bins and yard waste, while blue box recycling is now run by Circular Materials with Miller Waste doing local ",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Whitby says that while all bins go to the curb on the same day, they are not all part of one program. The Town collects garbage every other week, green bin organics weekly, and yard waste seasonally from April to November."
+    },
+    {
+      "kind": "p",
+      "text": "Blue box recycling is different. Under Ontario's Resource Recovery and Circular Economy Act and Blue Box Regulation, companies that make and import packaging and paper now fund and run recycling. In Durham Region the program is managed by Circular Materials, a not-for-profit representing producers, which has contracted Miller Waste Systems to collect recycling in Whitby."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Missed garbage, green bin or yard waste: Town of Whitby, 905-668-3437, or report it on the Town website",
+        "Missed blue box, or new and replacement boxes: Miller Waste Systems, 1-888-852-4723, area8@MillerWaste.ca",
+        "Garbage limit: four bags per collection; extra bags need a tag sold at Town facilities or online",
+        "Green bins now also accept diapers, pet waste and sanitary products",
+        "Use two blue boxes to separate containers from paper"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town suggests checking that materials were set out correctly before reporting a missed pickup. Schedules are in the Whitby Waste Buddy app."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Whitby",
+      "title": "Facts. Not Fiction: Who Actually Collects Your Garbage and Recycling in Whitby?",
+      "url": "https://www.whitby.ca/news/posts/facts-not-fiction-who-actually-collects-your-garbage-and-recycling-in-whitby/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}
