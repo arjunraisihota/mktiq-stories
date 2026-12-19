@@ -1,0 +1,59 @@
+{
+  "slug": "oshawa-city-asks-residents-report-vandalism-sign-theft-graffiti-service-oshawa",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Oshawa asks residents to report vandalism, road sign theft and graffiti",
+  "homeHeadline": "Oshawa asks residents to report vandalism and sign theft",
+  "dek": "The City says sign thefts, plants taken from City gardens and graffiti are costing the community, and lists where to report each problem.",
+  "summary": "The City of Oshawa is asking residents to report vandalism, pointing to road sign theft in several locations, plants removed from City gardens, and graffiti and property damage.",
+  "tldr": [
+    "Graffiti and other non-emergency issues on City property go to Service Oshawa at 905-436-3311 or online.",
+    "Vandalism, including road sign theft, can be reported to Durham Regional Police at 905-579-1520, or 911 for emergencies.",
+    "Anonymous tips can go to Durham Regional Crime Stoppers at 1-800-222-8477."
+  ],
+  "whyItMatters": "The City says vandalism takes time and money to repair, can create road safety problems and affects how safe people feel.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:31",
+  "author": "OshawaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa asks residents to report vandalism and sign theft",
+  "seoDescription": "City of Oshawa asks residents to report road sign theft, graffiti and damage to City gardens to Service Oshawa, Durham police or Crime Stoppers.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "In a December 4, 2026 notice, the City described the recent vandalism it is seeing: road signs stolen in multiple locations, plantings taken from City gardens, and graffiti and other damage around Oshawa. The City notes that damaging or defacing someone else's property, or public space, is a criminal offence, and that tagging without the owner's consent counts as vandalism."
+    },
+    {
+      "kind": "p",
+      "text": "According to the City, vandalism can tie up staff time and resources for clean-up and repairs, create road safety concerns, and make the city less appealing to visitors and businesses. It is asking residents who see it to report it."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Service Oshawa: graffiti and other non-emergency issues on City property, such as overflowing garbage cans, loitering or camping; call 905-436-3311 or file a report online",
+        "Durham Regional Police Service: vandalism, including road sign theft; call 911 for emergencies and crimes in progress, or 905-579-1520 for non-emergency matters, which can also be reported online",
+        "Durham Regional Crime Stoppers: anonymous information at 1-800-222-TIPS (8477)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Report crime for a safer Oshawa",
+      "url": "https://www.oshawa.ca/news/posts/report-crime-for-a-safer-oshawa/",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-04"
+}
