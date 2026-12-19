@@ -1,0 +1,82 @@
+{
+  "slug": "richmond-hill-christmas-tree-collection-weeks-of-jan-5-and-12-2027",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Richmond Hill picks up Christmas trees the weeks of Jan. 5 and Jan. 12",
+  "homeHeadline": "Richmond Hill picks up Christmas trees the weeks of Jan. 5 and Jan. 12",
+  "dek": "Trees go out unbagged on the regular collection day by 7 a.m.; holiday collection days shift by a day in weeks with a statutory holiday, the City of Richmond Hill says.",
+  "summary": "Trees go out unbagged on the regular collection day by 7 a.m.; holiday collection days shift by a day in weeks with a statutory holiday, the City of Richmond Hill says.",
+  "tldr": [
+    "Christmas trees will be picked up on residents' regular waste day in the weeks of Jan. 5 and Jan. 12, 2027.",
+    "Trees must be no taller than 2 metres (7 feet), free of decorations and nails, unbagged and at the curb by 7 a.m.",
+    "When a collection day falls on a statutory holiday other than Boxing Day, that day and the rest of the week's pickups move one day later."
+  ],
+  "whyItMatters": "Residents can plan when to put their tree out and check how the holidays shift garbage and green bin days.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:21",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Richmond Hill Christmas Tree Collection, Jan. 5 and 12",
+  "seoDescription": "Trees go out unbagged on the regular collection day by 7 a.m.; holiday collection days shift by a day in weeks with a statutory holiday, the City of Richmond Hi",
+  "keyDates": [
+    {
+      "date": "2027-01-05",
+      "precision": "day",
+      "label": "Christmas tree collection begins",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Second week of tree collection",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The City of Richmond Hill will collect Christmas trees on each household's regular waste collection day during the weeks of Jan. 5 and Jan. 12, 2027, according to its garbage and recycling page."
+    },
+    {
+      "kind": "section",
+      "heading": "How to put out your tree",
+      "id": "how-to"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Trees can be up to 2 metres (7 feet) tall.",
+        "Take off all decorations and nails.",
+        "Do not put the tree in a bag.",
+        "Have it at the curb by 7 a.m.",
+        "Make sure it is not frozen to the ground or sitting on a high snowbank."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Residents can also take trees to the Compost Facility at 1351 Bloomington Road, where fees apply."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday collection days",
+      "id": "holiday-collection"
+    },
+    {
+      "kind": "p",
+      "text": "When a regular collection day lands on a statutory holiday, except Boxing Day, pickup moves one day later, and any later collection days that week move forward a day as well; a Thursday pickup becomes Friday, for example. The city's waste management calendar, its address lookup tool and the Recycle Coach app show each household's dates."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Richmond Hill",
+      "title": "Garbage and Recycling at Your Home",
+      "url": "https://www.richmondhill.ca/home-property/garbage-and-recycling/garbage-and-recycling-at-your-home/",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
