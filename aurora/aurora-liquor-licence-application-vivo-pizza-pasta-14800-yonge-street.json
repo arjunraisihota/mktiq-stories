@@ -1,0 +1,55 @@
+{
+  "slug": "aurora-liquor-licence-application-vivo-pizza-pasta-14800-yonge-street",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Aurora liquor licence application open for comment: Vivo Pizza + Pasta on Yonge Street",
+  "homeHeadline": "Aurora liquor licence application open for comment: Vivo Pizza + Pasta on Yonge Street",
+  "dek": "The Alcohol and Gaming Commission of Ontario is accepting public submissions on new liquor sales licence applications for Vivo Pizza + Pasta (Aurora). These are applications, not approvals.",
+  "summary": "New liquor sales licence applications in Aurora are listed for public comment with the AGCO.",
+  "tldr": [
+    "Vivo Pizza + Pasta (Aurora), 14800 Yonge Street, Units 102 and 103: new application, indoor area.",
+    "Submissions are due in January 2027, according to the AGCO listing.",
+    "An application is not an approval, and the AGCO notice does not say when or whether a business will open."
+  ],
+  "whyItMatters": "Residents and businesses nearby can file objections or comments with the provincial regulator before the deadline.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "AuroraIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora liquor licence application: Vivo Pizza + Pasta",
+  "seoDescription": "The Alcohol and Gaming Commission of Ontario is accepting public submissions on new liquor sales licence applications for Vivo Pizza + Pasta (Aurora). Thes",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists the following new liquor sales licence applications in Aurora as undergoing public notice:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Vivo Pizza + Pasta (Aurora), 14800 Yonge Street, Units 102 and 103: indoor area, file 3985047."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "An application is not an approval. Objections and submissions go to the AGCO by the deadline shown for each application in the commission's public notice listing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv#record-3985047",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

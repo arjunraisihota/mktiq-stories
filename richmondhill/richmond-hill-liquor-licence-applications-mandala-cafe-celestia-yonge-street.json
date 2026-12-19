@@ -1,0 +1,63 @@
+{
+  "slug": "richmond-hill-liquor-licence-applications-mandala-cafe-celestia-yonge-street",
+  "review": {
+    "status": "approved",
+    "by": "RichmondHillIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Two Richmond Hill liquor licence applications open for comment on Yonge Street",
+  "homeHeadline": "Two Richmond Hill liquor licence applications open for comment on Yonge Street",
+  "dek": "The Alcohol and Gaming Commission of Ontario is accepting public submissions on new liquor sales licence applications for Celestia Restaurant Lounge and Mandala Cafe and Lounge. These are applications, not approvals.",
+  "summary": "New liquor sales licence applications in Richmond Hill are listed for public comment with the AGCO.",
+  "tldr": [
+    "Celestia Restaurant Lounge, 10178 Yonge Street, second floor: new application, indoor and outdoor area.",
+    "Mandala Cafe and Lounge, 10670 Yonge Street: new application, indoor area.",
+    "Submissions are due in late December 2026 for Celestia and in January 2027 for Mandala, according to the AGCO listing.",
+    "An application is not an approval, and the AGCO notice does not say when or whether a business will open."
+  ],
+  "whyItMatters": "Residents and businesses nearby can file objections or comments with the provincial regulator before the deadline.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "RichmondHillIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Richmond Hill liquor licences: Mandala, Celestia on Yonge",
+  "seoDescription": "The Alcohol and Gaming Commission of Ontario is accepting public submissions on new liquor sales licence applications for Celestia Restaurant Lounge and Ma",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists the following new liquor sales licence applications in Richmond Hill as undergoing public notice:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Celestia Restaurant Lounge, 10178 Yonge Street, second floor: indoor and outdoor area, file 3980958.",
+        "Mandala Cafe and Lounge, 10670 Yonge Street: indoor area, file 4016802."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "An application is not an approval. Objections and submissions go to the AGCO by the deadline shown for each application in the commission's public notice listing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv#record-3980958",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv#record-4016802",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "markham-liquor-licence-application-chop-steakhouse-575-cochrane-drive",
+  "review": {
+    "status": "approved",
+    "by": "MarkhamIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Markham liquor licence application open for comment: Chop Steakhouse on Cochrane Drive",
+  "homeHeadline": "Markham liquor licence application open for comment: Chop Steakhouse on Cochrane Drive",
+  "dek": "The Alcohol and Gaming Commission of Ontario is accepting public submissions on new liquor sales licence applications for Chop Steakhouse & Bar. These are applications, not approvals.",
+  "summary": "New liquor sales licence applications in Markham are listed for public comment with the AGCO.",
+  "tldr": [
+    "Chop Steakhouse & Bar, 575 Cochrane Drive: new application, indoor and outdoor area.",
+    "Submissions are due in late December 2026, according to the AGCO listing.",
+    "An application is not an approval, and the AGCO notice does not say when or whether a business will open."
+  ],
+  "whyItMatters": "Residents and businesses nearby can file objections or comments with the provincial regulator before the deadline.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "MarkhamIQ Newsroom",
+  "topic": "business",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Markham liquor licence application: Chop Steakhouse",
+  "seoDescription": "The Alcohol and Gaming Commission of Ontario is accepting public submissions on new liquor sales licence applications for Chop Steakhouse & Bar. These are ",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Alcohol and Gaming Commission of Ontario (AGCO) lists the following new liquor sales licence applications in Markham as undergoing public notice:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Chop Steakhouse & Bar, 575 Cochrane Drive: indoor and outdoor area, file 3936400."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "An application is not an approval. Objections and submissions go to the AGCO by the deadline shown for each application in the commission's public notice listing."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Alcohol and Gaming Commission of Ontario",
+      "title": "Liquor Applications Undergoing Public Notice",
+      "url": "https://www.agco.ca/sites/default/files/opendata/LiquorApplicationsUndergoingPublicNotice.csv#record-3936400",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
