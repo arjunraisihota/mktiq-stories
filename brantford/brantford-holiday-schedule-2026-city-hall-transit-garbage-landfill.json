@@ -1,0 +1,95 @@
+{
+  "slug": "brantford-holiday-schedule-2026-city-hall-transit-garbage-landfill",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Brantford holiday schedule: City Hall, Brantford Transit, garbage pickup and landfill",
+  "homeHeadline": "Brantford holiday schedule: City Hall, Brantford Transit, garbage pickup and landfill",
+  "dek": "Brantford Transit stops at 6:30 p.m. on Christmas Eve, does not run Dec. 25 or Jan. 1, and offers free service from 9 p.m. to 1 a.m. on New Year's Eve.",
+  "summary": "Brantford Transit stops at 6:30 p.m. on Christmas Eve, does not run Dec. 25 or Jan. 1, and offers free service from 9 p.m. to 1 a.m. on New Year's Eve.",
+  "tldr": [
+    "City Hall is closed Dec. 25, Dec. 28 and Jan. 1, and open 8:30 a.m. to 4:30 p.m. on other weekdays.",
+    "Brantford Transit and Brantford Lift run until 6:30 p.m. on Dec. 24, do not run on Dec. 25 or Jan. 1, and are free from 9 p.m. on Dec. 31 until 1 a.m.",
+    "Garbage, recycling and green bin pickups set for Dec. 25 and Jan. 1 happen the next day, and curbside Christmas tree pickup starts Jan. 4 and ends Jan. 15."
+  ],
+  "whyItMatters": "Holiday changes affect bus trips, garbage day and payments at City Hall over the next two weeks.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:26",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Brantford holiday schedule: transit, garbage, City Hall",
+  "seoDescription": "Brantford Transit stops at 6:30 p.m. on Christmas Eve, does not run Dec. 25 or Jan. 1, and offers free service from 9 p.m. to 1 a.m. on New Year's Eve.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Brantford Transit regular service ends at 6:30 p.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Free Brantford Transit and Lift service, 9 p.m. to 1 a.m.",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Curbside Christmas tree collection begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Brantford has posted its schedule changes for Dec. 24, 2026, to Jan. 1, 2027. Here are the main ones."
+    },
+    {
+      "kind": "p",
+      "text": "City Hall at 58 Dalhousie St. is closed for the statutory holidays on Friday, Dec. 25, Monday, Dec. 28 (Boxing Day observed) and Friday, Jan. 1. On other weekdays it is open from 8:30 a.m. to 4:30 p.m. Calls to 519-759-4150 go to the city's after-hours provider when City Hall is closed. Customer service will not take payments after 2 p.m. on Dec. 31, and payments resume at 8:30 a.m. on Jan. 4."
+    },
+    {
+      "kind": "p",
+      "text": "Brantford Transit and Brantford Lift run regular service until 6:30 p.m. on Dec. 24 and do not run on Dec. 25. On Dec. 26 they run from 8 a.m. to 8 p.m., and Dec. 27 to 30 are regular service days. On New Year's Eve, both run until 1 a.m., and rides from 9 p.m. to 1 a.m. are free, with transit running hourly during that window. Neither runs on Jan. 1."
+    },
+    {
+      "kind": "p",
+      "text": "There is no garbage, recycling or green bin collection on Dec. 25 or Jan. 1. Those pickups happen one day later, on Saturday, Dec. 26, and Saturday, Jan. 2."
+    },
+    {
+      "kind": "p",
+      "text": "The Mohawk Street Landfill is open Monday to Saturday from 8 a.m. to 5 p.m. and is closed Dec. 25 and Jan. 1."
+    },
+    {
+      "kind": "p",
+      "text": "Curbside Christmas tree pickup starts Monday, Jan. 4, and ends Friday, Jan. 15. Only trees put out during that window will be collected, and the city says residents must get rid of trees themselves after Jan. 15. Trees should be visible at the curb before 7 a.m., free of ornaments, tinsel, stands and plastic bags, and trees longer than eight feet must be cut in half."
+    },
+    {
+      "kind": "p",
+      "text": "The notice also lists holiday hours for community centres, the Brantford Farmers' Market, the public library branches, the Wayne Gretzky Sports Centre and other city facilities."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Brantford",
+      "title": "City of Brantford holiday season schedule changes 2026-27",
+      "url": "https://www.brantford.ca/news/posts/city-of-brantford-holiday-season-schedule-changes-2026-27/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-14"
+    }
+  ],
+  "newsDate": "2026-12-14",
+  "guides": [
+    "/holidays/",
+    "/garbage-recycling/"
+  ]
+}
