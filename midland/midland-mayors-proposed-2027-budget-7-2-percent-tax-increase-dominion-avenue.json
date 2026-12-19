@@ -1,0 +1,86 @@
+{
+  "slug": "midland-mayors-proposed-2027-budget-7-2-percent-tax-increase-dominion-avenue",
+  "review": {
+    "status": "approved",
+    "by": "MidlandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Midland mayor's proposed 2027 budget carries 7.2 per cent blended tax increase",
+  "homeHeadline": "Midland mayor's proposed 2027 budget carries 7.2 per cent blended tax increase",
+  "dek": "The plan includes a $6.75 million rebuild of Dominion Avenue and early work on a joint fire and paramedic station on Yonge Street.",
+  "summary": "Midland's proposed 2027 budget, released by the Town on Dec. 16, would bring a blended property tax increase of 7.20 per cent.",
+  "tldr": [
+    "The Town estimates the increase at $127.36 a year, about $10.61 a month, per $100,000 of residential assessment.",
+    "Proposed spending includes a $6.75 million Dominion Avenue reconstruction, Bourgeois Community Centre accessibility upgrades and harbour improvements.",
+    "Residents can send questions to budget@midland.ca and comment formally at a public meeting on Jan. 7."
+  ],
+  "whyItMatters": "The proposal sets the starting point for what Midland property owners will pay in 2027, and council can still amend it.",
+  "whatsNext": "A public meeting on the proposed budget is set for Jan. 7, 2027.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:22",
+  "author": "MidlandIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Midland proposed 2027 budget: 7.2% blended tax increase",
+  "seoDescription": "Midland's proposed 2027 budget has a 7.20% blended tax increase, a $6.75M Dominion Avenue rebuild and a Jan. 7 public meeting.",
+  "keyDates": [
+    {
+      "date": "2027-01-07",
+      "precision": "day",
+      "label": "Public meeting on proposed 2027 budget",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Midland's proposed 2027 budget was presented to council at a special meeting on Dec. 16 and posted for public review the same day. The Town says it is built around four priorities: affordability, responsible growth, community safety and finding more revenue that does not come from property taxes."
+    },
+    {
+      "kind": "p",
+      "text": "The plan proposes a blended property tax increase of 7.20 per cent. The Town works that out to about $127.36 more a year, or roughly $10.61 a month, for each $100,000 of residential assessment."
+    },
+    {
+      "kind": "p",
+      "text": "Major items in the proposal:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "planning and site preparation for a future shared fire and paramedic station on Yonge Street",
+        "a $6.75 million reconstruction of Dominion Avenue, covering the road, sidewalks and underground services, plus resurfacing, sidewalk replacement and signal upgrades elsewhere in town",
+        "accessibility work at the Bourgeois Community Centre, including a modernized elevator and automatic door openers",
+        "harbour upgrades, including better pedestrian access and dock repairs",
+        "parks, trails and tourism spending, and planning for Midland's 150th anniversary in 2028",
+        "transit fleet replacements and a joint transit study with Penetanguishene"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town's budget engagement survey drew 335 responses. Respondents most often named roads, sidewalks and snow clearing (58 per cent), parks, trails and the waterfront (48 per cent), and fire and emergency services (44 per cent) as the services they value most."
+    },
+    {
+      "kind": "p",
+      "text": "Council will review the proposal and can make amendments under the budget process set by provincial law. Questions can be emailed to budget@midland.ca during the Q&A period, and a public meeting on Jan. 7 gives residents a formal chance to comment. The full document and the council presentation are at midland.ca/2027Budget."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Midland",
+      "title": "Town of Midland releases Mayor’s Proposed 2027 Budget",
+      "url": "https://www.midland.ca/news-notices/posts/town-of-midland-releases-mayor-s-proposed-2027-budget/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16",
+  "guides": [
+    "/budget/"
+  ]
+}
