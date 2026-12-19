@@ -1,0 +1,112 @@
+{
+  "slug": "burlington-holiday-garbage-collection-2026-friday-moves-to-saturday-christmas-tree-pickup-january",
+  "review": {
+    "status": "approved",
+    "by": "BurlingtonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Burlington holiday garbage: Friday pickup moves to Saturday, trees collected in January",
+  "homeHeadline": "Burlington holiday garbage: Friday pickup moves to Saturday",
+  "dek": "Halton Region says Burlington curbside collection is unchanged for Monday to Thursday routes over the holidays. Friday routes are picked up a day late, on Saturday.",
+  "summary": "Halton Region has posted holiday waste collection, Halton Waste Management Site hours and office closures for Burlington residents.",
+  "tldr": [
+    "Collection in the weeks of Dec. 20 and Dec. 27 is unchanged for Monday to Thursday routes; Friday routes are collected Saturday.",
+    "Christmas trees are collected curbside in the weeks of Jan. 11 and Jan. 18, 2027.",
+    "Regional offices close Thursday, Dec. 24 and reopen Monday, Jan. 4, 2027; the Halton Waste Management Site is closed Dec. 25 and Jan. 1."
+  ],
+  "whyItMatters": "Households in Burlington with Friday collection need to put their carts out a day later on the two holiday weeks.",
+  "whatsNext": "Christmas tree collection runs in the weeks of Jan. 11 and Jan. 18, 2027.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:05",
+  "author": "BurlingtonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Burlington holiday garbage collection 2026 and tree pickup",
+  "seoDescription": "Halton Region says Burlington curbside collection is unchanged for Monday to Thursday routes over the holidays. Friday routes are picked up a day late, on",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Regional offices close",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Waste Management Site closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Waste Management Site closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Regional offices reopen",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Christmas tree curbside collection begins",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Region, which handles garbage, recycling and green cart collection in Burlington, says curbside collection during the weeks of Dec. 20 and Dec. 27 stays the same for residents whose regular day is Monday, Tuesday, Wednesday or Thursday."
+    },
+    {
+      "kind": "p",
+      "text": "If your regular collection day is Friday, your waste will be collected one day later than usual, on Saturday. Christmas trees will be picked up curbside during the weeks of Jan. 11 and Jan. 18, 2027. Collection calendars and reminders are at halton.ca/waste."
+    },
+    {
+      "kind": "section",
+      "heading": "Halton Waste Management Site hours",
+      "id": "landfill"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Open 8 a.m. to 4:30 p.m. on Dec. 24, 26, 28, 29, 30 and 31, and Jan. 2",
+        "Closed Dec. 25 and Jan. 1"
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Office closures and other services",
+      "id": "offices"
+    },
+    {
+      "kind": "p",
+      "text": "Regional administrative offices close Thursday, Dec. 24 and reopen Monday, Jan. 4, 2027. Emails to accesshalton@halton.ca during the closure will be answered starting Jan. 4. Water treatment, paramedic services, long-term care, public health and homelessness outreach continue through the holidays."
+    },
+    {
+      "kind": "p",
+      "text": "To help someone who is homeless or sleeping outside, email outreach@halton.ca or call 311. For a mental health crisis, the Crisis Outreach and Support Team is available 24/7 at 1-877-825-9011. In a life-threatening situation, call 911."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Region",
+      "title": "Essential Regional services continue throughout the 2026/2027 holidays",
+      "url": "https://www.halton.ca/news/media-releases/2026/essential-regional-services-continue-throughout-the-2026-2027-holidays",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}
