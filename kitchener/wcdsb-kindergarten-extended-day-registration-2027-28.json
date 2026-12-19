@@ -1,0 +1,75 @@
+{
+  "slug": "wcdsb-kindergarten-extended-day-registration-2027-28",
+  "review": {
+    "status": "approved",
+    "by": "KitchenerIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Waterloo Catholic board: kindergarten registration opens early January",
+  "homeHeadline": "Waterloo Catholic board: kindergarten registration opens early January",
+  "dek": "WCDSB kindergarten registration for 2027-28 opens in early January, and registration for its Extended Day before- and after-school program opens Jan. 4 at 8:30 a.m.",
+  "summary": "WCDSB kindergarten registration for 2027-28 opens in early January, and registration for its Extended Day before- and after-school program opens Jan. 4 at 8:30 a.m.",
+  "tldr": [
+    "Children born in 2023 are eligible for JK/Year 1 and children born in 2022 for SK/Year 2 in 2027-28.",
+    "WCDSB Extended Day registration opens Monday, Jan. 4, at 8:30 a.m.; spaces are limited and waitlists may apply.",
+    "Extended Day placement confirmations will be sent in early March."
+  ],
+  "whyItMatters": "Families planning Catholic kindergarten or before- and after-school care for next September can prepare documents now.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:15",
+  "author": "KitchenerIQ Newsroom",
+  "topic": "schools",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Waterloo Catholic kindergarten registration opens January",
+  "seoDescription": "WCDSB kindergarten registration for 2027-28 opens in early January, and registration for its Extended Day before- and after-school program opens Jan. 4 at 8:30 ",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "WCDSB Extended Day registration opens, 8:30 a.m.",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Waterloo Catholic District School Board says kindergarten registration for the 2027-28 school year opens in early January. Children born in 2023 are eligible for JK/Year 1 and children born in 2022 for SK/Year 2. The board says more details and timelines will be shared soon, and its Entering Kindergarten page lists registration steps and documents needed."
+    },
+    {
+      "kind": "p",
+      "text": "Registration for the board's Extended Day before- and after-school program for 2027-28 opens Monday, Jan. 4, at 8:30 a.m. Spaces are limited and demand for some programs is high, so waitlists may apply. Priority goes to families currently enrolled, and families who may be affected by ongoing boundary reviews are asked to register where they are currently enrolled."
+    },
+    {
+      "kind": "p",
+      "text": "Extended Day has its own registration process, so families of children starting kindergarten do not need to register for kindergarten first. Placement confirmations will be sent in early March, followed by waitlist information in mid- to late March."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Waterloo Catholic District School Board",
+      "title": "Kindergarten Registration Opens in Early January",
+      "url": "https://www.wcdsb.ca/kindergarten-registration-opens-in-early-january/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    },
+    {
+      "publisher": "Waterloo Catholic District School Board",
+      "title": "Extended Day Registration Opens January 4",
+      "url": "https://www.wcdsb.ca/extended-day-registration-opens-january-4/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "dateKind": "registration",
+  "eventDate": "2027-01-04",
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/kindergarten-registration/"
+  ]
+}
