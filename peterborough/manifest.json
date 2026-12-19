@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:07:05.741Z",
+ "version": "2026-12-19T05:09:10.280Z",
  "stories": [
   {
    "slug": "asphodel-norwood-garbage-collection-2027-friday-service-fee-miller-waste",
@@ -15,6 +15,16 @@
    "slug": "cavan-monaghan-christmas-closures-curbside-transfer-station-community-centre",
    "v": "6adc1cd05a",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "cavan-monaghan-new-official-plan-special-council-meeting-feb-1",
+   "v": "b390321be3",
+   "d": "2026-12-18"
+  },
+  {
+   "slug": "cavan-monaghan-zoning-bylaw-housekeeping-amendment-meeting-dec-21",
+   "v": "7313955661",
+   "d": "2026-11-30"
   },
   {
    "slug": "city-of-peterborough-sets-january-sessions-on-draft-2027-budget",
@@ -217,6 +227,11 @@
    "d": "2026-12-14"
   },
   {
+   "slug": "peterborough-prhc-rtms-depression-treatment-250000-donor-gift",
+   "v": "26e180c075",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "peterborough-regional-airport-nav-canada-proposes-air-traffic-control-comments-jan-19",
    "v": "c8e3251f50",
    "d": "2026-11-12"
@@ -250,6 +265,11 @@
    "slug": "peterborough-trent-prhc-natalie-beavis-research-grant-older-adult-patient-flow",
    "v": "dc476be985",
    "d": "2026-11-10"
+  },
+  {
+   "slug": "peterborough-trent-professor-wins-concepcion-prize-philosophy-teaching",
+   "v": "f53ed25ce0",
+   "d": "2026-12-19"
   },
   {
    "slug": "peterborough-trent-university-embark-525000-student-mental-health-accelerator-fund",
