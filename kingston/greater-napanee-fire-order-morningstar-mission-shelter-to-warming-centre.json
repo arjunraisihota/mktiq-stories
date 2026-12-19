@@ -1,0 +1,73 @@
+{
+  "slug": "greater-napanee-fire-order-morningstar-mission-shelter-to-warming-centre",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Napanee fire order requires Morningstar Mission to revert shelter to a warming centre",
+  "homeHeadline": "Napanee fire order requires Morningstar Mission to revert shelter to a warming centre",
+  "dek": "The Greater Napanee Fire Department has issued Morningstar Mission an order under the Ontario Fire Code, requiring its overnight shelter at 58 Water Street West to return to warming-centre use by Jan. 4.",
+  "summary": "A Fire Code order means Morningstar Mission must stop overnight sleeping accommodation at 58 Water Street West and operate only as a warming centre.",
+  "tldr": [
+    "The fire department found the building was housing more than 30 people on some nights without adequate fire alarms, smoke detectors or carbon monoxide detectors.",
+    "Morningstar Mission has until Jan. 4 to revert the site to a warming centre, which may operate temporarily until April 30, 2027.",
+    "Lennox and Addington County council voted Dec. 16 to explore a warming centre at 95 Advance Avenue."
+  ],
+  "whyItMatters": "The order changes where people experiencing homelessness in Napanee can spend the night this winter.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:03",
+  "author": "KingstonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Greater Napanee fire order: Morningstar Mission shelter",
+  "seoDescription": "The Greater Napanee Fire Department has issued Morningstar Mission an order under the Ontario Fire Code, requiring its overnight shelter at 58 Water Street",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Deadline to revert 58 Water Street West to a warming centre",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-04-30",
+      "precision": "day",
+      "label": "Operations at 58 Water Street West to end",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Greater Napanee says its fire department ordered Morningstar Mission to address Fire Code violations tied to operating overnight accommodation without sufficient fire protection. The mission moved over several years from a warming centre to an emergency shelter."
+    },
+    {
+      "kind": "p",
+      "text": "According to the town, the building at 58 Water Street West was accommodating more than 30 people on some nights without adequate fire alarms, carbon monoxide detectors or smoke detectors. Up to 25 people slept in 19 sleeping pods made of combustible materials, and up to 14 more stayed at tables next to the sleeping area."
+    },
+    {
+      "kind": "p",
+      "text": "Under the order, the mission must return the building to a warming centre with a designated seating area by Jan. 4. The warming centre and the mission's commercial-scale food production and distribution operations may continue there temporarily until April 30, 2027, when operations at 58 Water Street West permanently cease. Fire Code rules for non-sleeping areas are less strict than those for overnight accommodation."
+    },
+    {
+      "kind": "p",
+      "text": "The town says it will keep working with the mission on its planned move to 25 Dairy Avenue, which is zoned for its operations except a warming centre and shelter. At a special meeting on Dec. 16, Lennox and Addington County council voted to explore a warming centre at 95 Advance Avenue, home of Prince Edward-Lennox and Addington Social Services, which would need a zoning change."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Greater Napanee",
+      "title": "News Release - Morningstar Mission Issued Fire Marshal's Order",
+      "url": "https://www.greaternapanee.com/news/posts/news-release-morningstar-mission-issued-fire-marshal-s-order/",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}

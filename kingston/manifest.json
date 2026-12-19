@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T04:59:14.072Z",
+ "version": "2026-12-19T05:04:48.728Z",
  "stories": [
   {
    "slug": "gananoque-committee-board-applications-due-dec-23",
@@ -27,9 +27,24 @@
    "d": "2026-11-16"
   },
   {
+   "slug": "greater-napanee-council-to-consider-2027-fee-changes-jan-26",
+   "v": "1d0fea642a",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "greater-napanee-fire-department-24-hour-shift-trial-jan-1",
    "v": "5afe1565e9",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "greater-napanee-fire-order-morningstar-mission-shelter-to-warming-centre",
+   "v": "eb2e5d1d09",
+   "d": "2026-12-17"
+  },
+  {
+   "slug": "greater-napanee-proposed-2027-water-sewer-rates-3-5-percent",
+   "v": "f8db037920",
+   "d": "2026-12-18"
   },
   {
    "slug": "kingston-2026-municipal-election-official-results-glenn-mayor-turnout-33-35-percent",
@@ -40,6 +55,11 @@
    "slug": "kingston-315-queen-mary-road-shared-care-model-opens-transitional-housing-clinic",
    "v": "da0d0b2366",
    "d": "2026-09-10"
+  },
+  {
+   "slug": "kingston-anti-racism-task-force-launches-racism-reporting-portal",
+   "v": "1073cf5203",
+   "d": "2026-12-16"
   },
   {
    "slug": "kingston-bayridge-drive-transportation-improvements-completed-6-9-million-federal",
@@ -190,6 +210,11 @@
    "slug": "kingston-mayor-glenn-keeps-existing-strong-mayor-powers-delegations",
    "v": "4ff634e604",
    "d": "2026-12-01"
+  },
+  {
+   "slug": "kingston-mayors-arts-awards-wfcu-sponsor-ceremony-jan-25-grand-theatre",
+   "v": "f75a1fcc3d",
+   "d": "2026-12-16"
   },
   {
    "slug": "kingston-new-years-eve-fireworks-9-p-m-confederation-park-point-frederick-dec-31",
