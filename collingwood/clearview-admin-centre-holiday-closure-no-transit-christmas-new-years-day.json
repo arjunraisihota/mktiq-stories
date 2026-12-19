@@ -1,0 +1,77 @@
+{
+  "slug": "clearview-admin-centre-holiday-closure-no-transit-christmas-new-years-day",
+  "review": {
+    "status": "approved",
+    "by": "CollingwoodIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Clearview admin centre closed Dec. 24 to Jan. 1; no transit Christmas or New Year's Day",
+  "homeHeadline": "Clearview admin centre closed Dec. 24 to Jan. 1; no transit Christmas or New Year's Day",
+  "dek": "The Clearview Township Administration Centre in Stayner reopens Monday, Jan. 4, 2027.",
+  "summary": "Clearview Township has posted its holiday closure dates for the Administration Centre and Clearview Transit.",
+  "tldr": [
+    "The Administration Centre at 217 Gideon Street, Stayner, is closed from Thursday, Dec. 24 through Friday, Jan. 1.",
+    "It reopens Monday, Jan. 4, 2027.",
+    "Clearview Transit does not run on Friday, Dec. 25 or Friday, Jan. 1."
+  ],
+  "whyItMatters": "Residents who need to visit the township office or ride Clearview Transit over the holidays should plan around the closures.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:19",
+  "author": "CollingwoodIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Clearview holiday closures 2026: admin centre and transit",
+  "seoDescription": "Clearview Township Administration Centre in Stayner closes Dec. 24 to Jan. 1; Clearview Transit off Dec. 25 and Jan. 1.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Administration Centre closes for holidays",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "No Clearview Transit",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "No Clearview Transit",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Administration Centre reopens",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Clearview Township said on Dec. 15 that its Administration Centre at 217 Gideon Street in Stayner will close for the holidays starting Thursday, Dec. 24, 2026, and stay closed through Friday, Jan. 1, 2027. The office reopens on Monday, Jan. 4."
+    },
+    {
+      "kind": "p",
+      "text": "Clearview Transit will not operate on two days: Christmas Day, Friday, Dec. 25, and New Year's Day, Friday, Jan. 1."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of Clearview",
+      "title": "Notice – 2026 Holiday Admin Centre & Transit Closures",
+      "url": "https://www.clearview.ca/news-events-meetings/latest-news/notice-2026-holiday-admin-centre-transit-closures",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-15"
+}

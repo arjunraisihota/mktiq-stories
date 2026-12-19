@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17T19:32:35.049Z",
+ "version": "2026-12-19T06:20:07.647Z",
  "stories": [
   {
    "slug": "blue-mountains-delphi-point-park-closed-until-mid-june-2027",
@@ -17,9 +17,19 @@
    "d": "2026-12-01"
   },
   {
+   "slug": "blue-mountains-thornbury-wastewater-outfall-pipe-work-paused-for-winter",
+   "v": "bb19bf172b",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "clearview-2027-budget-public-meeting-jan-11",
    "v": "231b206575",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "clearview-admin-centre-holiday-closure-no-transit-christmas-new-years-day",
+   "v": "43b856b785",
+   "d": "2026-12-15"
   },
   {
    "slug": "clearview-first-disc-golf-course-new-lowell",
@@ -60,6 +70,11 @@
    "slug": "collingwood-44-hurontario-street-federal-building-offer-accepted",
    "v": "efb3707917",
    "d": "2026-08-21"
+  },
+  {
+   "slug": "collingwood-55-59-beech-street-rezoning-public-meeting-jan-18",
+   "v": "ff28abceec",
+   "d": "2026-12-16"
   },
   {
    "slug": "collingwood-55-59-beech-street-zoning-amendment-complete-application",
@@ -127,6 +142,11 @@
    "d": "2026-05-27"
   },
   {
+   "slug": "collingwood-general-marine-hospital-covid-19-outbreak-medical-unit-visiting-limits",
+   "v": "6bcfa55c09",
+   "d": "2026-12-16"
+  },
+  {
    "slug": "collingwood-general-marine-hospital-cybersecurity-incident-team-member-information-copied",
    "v": "1233b277fd",
    "d": "2026-12-08"
@@ -135,6 +155,11 @@
    "slug": "collingwood-general-marine-hospital-future-hospital-video-mockup-sessions",
    "v": "679b59e2f5",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "collingwood-general-marine-hospital-trillium-gift-of-life-award-third-year",
+   "v": "526b9e3d37",
+   "d": "2026-12-14"
   },
   {
    "slug": "collingwood-highway-26-drainage-cranberry-trail-west-public-information-centre-dec-8",
