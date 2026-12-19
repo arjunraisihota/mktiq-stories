@@ -1,0 +1,55 @@
+{
+  "slug": "stratford-perth-snow-squall-warning-10-to-15-cm-dec-18",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Snow squall warning for Stratford, Mitchell and southern Perth County",
+  "homeHeadline": "Snow squall warning for Stratford, Mitchell and southern Perth County",
+  "dek": "Environment Canada says lake-effect squalls could bring 10 to 15 cm of snow and near-zero visibility, easing Saturday morning.",
+  "summary": "Environment Canada says lake-effect squalls could bring 10 to 15 cm of snow and near-zero visibility, easing Saturday morning.",
+  "tldr": [
+    "Environment Canada issued a yellow snow squall warning at 10:02 p.m. Friday, Dec. 18, for Stratford, Mitchell and southern Perth County.",
+    "Local amounts of 10 to 15 cm are possible, with snowfall rates up to 3 cm an hour and near-zero visibility in heavy snow.",
+    "The lake-effect snow is expected to weaken Saturday morning as winds ease."
+  ],
+  "whyItMatters": "Travel will likely be hazardous overnight, with visibility suddenly dropping to near zero at times.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:09",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Snow squall warning for Stratford and southern Perth County",
+  "seoDescription": "Environment Canada says lake-effect squalls could bring 10 to 15 cm of snow and near-zero visibility, easing Saturday morning.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Environment Canada has a yellow snow squall warning in effect for Stratford, Mitchell and southern Perth County, issued at 10:02 p.m. on Friday, Dec. 18. The agency rates the impact as moderate, with high forecast confidence."
+    },
+    {
+      "kind": "p",
+      "text": "Lake-effect squalls could bring local snowfall of 10 to 15 cm, with peak rates of up to 3 cm an hour and near-zero visibility in heavy snow. The squalls were expected to continue overnight and weaken on Saturday morning as winds become lighter."
+    },
+    {
+      "kind": "p",
+      "text": "Environment Canada advises considering postponing non-essential travel and outdoor activities until conditions improve, and to keep checking its alerts and forecasts."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Environment and Climate Change Canada",
+      "title": "Weather Alerts for: Stratford - Mitchell - Southern Perth County",
+      "url": "https://weather.gc.ca/warnings/report_e.html?onrm73",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}
