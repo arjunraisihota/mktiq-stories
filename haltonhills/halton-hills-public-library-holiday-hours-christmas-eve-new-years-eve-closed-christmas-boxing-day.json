@@ -1,0 +1,94 @@
+{
+  "slug": "halton-hills-public-library-holiday-hours-christmas-eve-new-years-eve-closed-christmas-boxing-day",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Halton Hills libraries close at noon on Christmas Eve and New Year's Eve",
+  "homeHeadline": "Library holiday hours in Georgetown and Acton",
+  "dek": "Halton Hills Public Library is open 9:30 a.m. to noon on Dec. 24 and Dec. 31 and closed on Christmas Day and Boxing Day.",
+  "summary": "Halton Hills Public Library is open 9:30 a.m. to noon on Dec. 24 and Dec. 31 and closed on Christmas Day and Boxing Day.",
+  "tldr": [
+    "Halton Hills Public Library opens 9:30 a.m. to noon on Christmas Eve, Thursday, Dec. 24.",
+    "It is closed on Christmas Day, Friday, Dec. 25, and Boxing Day, Saturday, Dec. 26.",
+    "New Year's Eve, Thursday, Dec. 31, has the same short hours, 9:30 a.m. to noon."
+  ],
+  "whyItMatters": "Anyone planning a library visit around Christmas and New Year's Eve will find shortened hours on two days and two full closures.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:57",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Halton Hills library holiday hours 2026",
+  "seoDescription": "Halton Hills Public Library is open 9:30 a.m. to noon on Dec. 24 and Dec. 31 and closed on Christmas Day and Boxing Day.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Library open 9:30 a.m. to noon (Christmas Eve)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Library closed (Christmas Day)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "Library closed (Boxing Day)",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Library open 9:30 a.m. to noon (New Year's Eve)",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Halton Hills Public Library has posted its holiday hours and closures. On Christmas Eve, Thursday, Dec. 24, the library is open from 9:30 a.m. until noon."
+    },
+    {
+      "kind": "p",
+      "text": "It is closed on Christmas Day, Friday, Dec. 25, and on Boxing Day, Saturday, Dec. 26. On New Year's Eve, Thursday, Dec. 31, the library again opens from 9:30 a.m. until noon."
+    },
+    {
+      "kind": "section",
+      "heading": "Regular hours",
+      "id": "regular-hours"
+    },
+    {
+      "kind": "p",
+      "text": "The library lists these regular weekly hours for its two branches:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Georgetown Branch, 9 Church Street: Monday 1 to 8:30 p.m.; Tuesday to Thursday 9:30 a.m. to 8:30 p.m.; Friday and Saturday 9:30 a.m. to 5 p.m.; Sunday 1 to 5 p.m.",
+        "Acton Branch, 17 River Street: closed Monday; Tuesday to Thursday 9:30 a.m. to 8:30 p.m.; Friday and Saturday 9:30 a.m. to 5 p.m.; Sunday 1 to 5 p.m."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Halton Hills Public Library",
+      "title": "Hours and Locations",
+      "url": "https://www.hhpl.ca/hours-and-locations",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "guides": [
+    "/new-years-eve/"
+  ]
+}

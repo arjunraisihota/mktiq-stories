@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:14:58.689Z",
+ "version": "2026-12-19T06:58:24.068Z",
  "stories": [
   {
    "slug": "acton-downtown-go-station-area-secondary-plan",
@@ -127,6 +127,11 @@
    "d": "2026-12-15"
   },
   {
+   "slug": "halton-hills-public-library-holiday-hours-christmas-eve-new-years-eve-closed-christmas-boxing-day",
+   "v": "ca76a96806",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "halton-hills-representatives-join-new-2026-2030-halton-regional",
    "v": "8d1aa29b2d",
    "d": "2026-12-09"
@@ -155,6 +160,11 @@
    "slug": "hdsb-2026-27-revised-budget-deficit-plan",
    "v": "65dedffd73",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "norval-willow-park-ecology-centre-solstice-soundwalk-dec-20-holiday-camps-dec-21-24",
+   "v": "70f4bdf61b",
+   "d": "2026-12-19"
   }
  ],
  "removed": []

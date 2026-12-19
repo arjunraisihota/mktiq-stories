@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:11:08.570Z",
+ "version": "2026-12-19T06:58:24.102Z",
  "stories": [
   {
    "slug": "bronte-road-regional-road-25-six-lane-widening-study",
@@ -107,6 +107,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "oakville-christmas-eve-carols-in-the-square-towne-square-dec-24-chartwell-church",
+   "v": "62fe8294d7",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "oakville-closed-macdonald-road-halton-region-sanitary-main-repair-on",
    "v": "ea776448be",
    "d": "2026-12-17"
@@ -172,6 +177,11 @@
    "d": "2026-04-27"
   },
   {
+   "slug": "oakville-galleries-holiday-hours-open-dec-22-23-29-30-reopens-january-5",
+   "v": "0de48832a7",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "oakville-glen-oak-park-coyote-to-be-humanely-captured-wildlife-rehabilitation-centre",
    "v": "1adb0642c0",
    "d": "2026-12-16"
@@ -230,6 +240,11 @@
    "slug": "oakville-holiday-lights-by-the-lake-coronation-park-december-1-2026-to-february-15-2027",
    "v": "ea5d194e7c",
    "d": "2026-11-26"
+  },
+  {
+   "slug": "oakville-hometown-holiday-final-weekend-dec-19-20-santa-wagon-rides-downtown",
+   "v": "cd10a4bc04",
+   "d": "2026-12-19"
   },
   {
    "slug": "oakville-how-to-vote-2026-election",

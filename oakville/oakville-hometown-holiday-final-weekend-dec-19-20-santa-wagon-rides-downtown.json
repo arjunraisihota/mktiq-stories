@@ -1,0 +1,109 @@
+{
+  "slug": "oakville-hometown-holiday-final-weekend-dec-19-20-santa-wagon-rides-downtown",
+  "review": {
+    "status": "approved",
+    "by": "OakvilleIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Hometown Holiday ends in downtown Oakville with Santa on Dec. 19 and wagon rides Dec. 20",
+  "homeHeadline": "Hometown Holiday's last weekend downtown",
+  "dek": "Santa visits on Saturday and horse-drawn wagon rides run on Sunday, from 2 to 6 p.m. both days, with two hours of free parking on Saturday through the HONK app.",
+  "summary": "Santa visits on Saturday and horse-drawn wagon rides run on Sunday, from 2 to 6 p.m. both days, with two hours of free parking on Saturday through the HONK app.",
+  "tldr": [
+    "Hometown Holiday runs from 2 to 6 p.m. on Saturday, Dec. 19, and Sunday, Dec. 20, its final weekend.",
+    "Santa makes stops around downtown on Saturday; horse-drawn wagon rides leave from George and Robinson streets on Sunday.",
+    "Promo code DTOFREE in the HONK app gives two hours of free downtown parking on Dec. 19."
+  ],
+  "whyItMatters": "It is the last weekend of the downtown's holiday program before Christmas, with family activities and free parking on Saturday.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:57",
+  "author": "OakvilleIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Hometown Holiday in downtown Oakville, Dec. 19-20",
+  "seoDescription": "Santa visits on Saturday and horse-drawn wagon rides run on Sunday, from 2 to 6 p.m. both days, with two hours of free parking on Saturday through the HONK app.",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "time": "14:00",
+      "label": "Hometown Holiday, Saturday: Santa visits, photo booth, carolling",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "time": "14:00",
+      "label": "Hometown Holiday, Sunday: horse-drawn wagon rides, choir carolling",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Hometown Holiday, the downtown Oakville holiday program held on weekends since Dec. 5, has its last two days on Saturday, Dec. 19, and Sunday, Dec. 20. The downtown's event listing gives the hours as 2 p.m. to 6 p.m. each day."
+    },
+    {
+      "kind": "section",
+      "heading": "Saturday, Dec. 19",
+      "id": "saturday"
+    },
+    {
+      "kind": "p",
+      "text": "Santa is scheduled to move around downtown during the afternoon. The listing puts him in Towne Square from 2 to 3 p.m., walking through downtown from 3 to 4 p.m., in Centennial Square from 4 to 5 p.m. and at the photo booth at 334 Lakeshore Road East from 5 to 6 p.m."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "A holiday photo booth in a vintage Volkswagen van outside 334 Lakeshore Road East, with a printed photo to take home.",
+        "Hot chocolate outside Towne Square.",
+        "Holiday carolling.",
+        "A gift-wrapping pop-up at the CIBC branch at 197 Lakeshore Road East, open noon to 6 p.m."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Sunday, Dec. 20",
+      "id": "sunday"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Horse-drawn wagon rides from George Street and Robinson Street; no tickets are needed and riders are taken in the order they arrive.",
+        "Carolling with the Oakville Choir for Children & Youth in Towne Square.",
+        "Music from DJ Jan outside 315 Lakeshore Road East.",
+        "Hot chocolate outside Towne Square and the gift-wrapping pop-up at 197 Lakeshore Road East, noon to 6 p.m."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Free parking",
+      "id": "parking"
+    },
+    {
+      "kind": "p",
+      "text": "Drivers can get two hours of free parking downtown on Saturday, Dec. 19, by entering promo code DTOFREE in the HONK mobile parking app. The listing allows one use per licence plate per day."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Downtown Oakville BIA",
+      "title": "Hometown Holiday",
+      "url": "https://www.oakvilledowntown.com/event-details/hometown-holiday-5",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Downtown Oakville BIA",
+      "title": "2 Hours Free Parking",
+      "url": "https://www.oakvilledowntown.com/event-details/2-hours-free-parking",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

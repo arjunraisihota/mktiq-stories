@@ -1,0 +1,106 @@
+{
+  "slug": "norval-willow-park-ecology-centre-solstice-soundwalk-dec-20-holiday-camps-dec-21-24",
+  "review": {
+    "status": "approved",
+    "by": "HaltonHillsIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Norval's Willow Park Ecology Centre holds solstice event Dec. 20, holiday camps Dec. 21-24",
+  "homeHeadline": "Solstice event and holiday camps in Norval",
+  "dek": "The Sunday afternoon Solstice Soundwalk is set around a fire from 2 to 3 p.m., and the centre's outdoor day camps for ages 5 to 13 follow Dec. 21 to 24.",
+  "summary": "The Sunday afternoon Solstice Soundwalk is set around a fire from 2 to 3 p.m., and the centre's outdoor day camps for ages 5 to 13 follow Dec. 21 to 24.",
+  "tldr": [
+    "Willow Park Ecology Centre's Solstice Soundwalk is Sunday, Dec. 20, from 2 to 3 p.m., with registration through its event page.",
+    "Make it Count Outdoors holiday camps run Dec. 21 to 24 for two age groups, 5 to 10 and 11 to 13.",
+    "Extended care runs 8:30 a.m. to 5:30 p.m., ending at 3 p.m. on Dec. 24."
+  ],
+  "whyItMatters": "The Norval nature centre has an outdoor family event and four days of children's camps on its calendar for Dec. 20 to 24.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:57",
+  "author": "HaltonHillsIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "Norval"
+  ],
+  "townWide": false,
+  "seoTitle": "Willow Park solstice event and holiday camps, Norval",
+  "seoDescription": "The Sunday afternoon Solstice Soundwalk is set around a fire from 2 to 3 p.m., and the centre's outdoor day camps for ages 5 to 13 follow Dec. 21 to 24.",
+  "dateKind": "upcoming-event",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "time": "14:00",
+      "label": "Solstice Soundwalk, Willow Park Ecology Centre",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Make it Count Outdoors holiday camps begin (to Dec. 24)",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Willow Park Ecology Centre, the nature education centre in Norval, has two programs scheduled between Dec. 20 and Dec. 24."
+    },
+    {
+      "kind": "section",
+      "heading": "Solstice Soundwalk, Dec. 20",
+      "id": "solstice"
+    },
+    {
+      "kind": "p",
+      "text": "The centre's Solstice Soundwalk takes place on Sunday, Dec. 20, from 2 p.m. to 3 p.m. The centre describes an hour of interactive activities gathered around a fire to mark the change of season. Its event page includes a registration link."
+    },
+    {
+      "kind": "section",
+      "heading": "Holiday camps, Dec. 21 to 24",
+      "id": "camps"
+    },
+    {
+      "kind": "p",
+      "text": "The centre's Make it Count Outdoors camp series runs Dec. 21 to 24. The camps are offered for two age groups, children 5 to 10 and those 11 to 13, and mix outdoor learning and play in the ravine setting with daily themes."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Early drop-off and late pickup are available from 8:30 a.m. to 5:30 p.m.; on Dec. 24 the day ends at 3 p.m.",
+        "Days begin and end indoors at the hall of the neighbouring St George Syriac Orthodox Church.",
+        "Each child gets a free T-shirt, thanks to the Kiwanis Club of Georgetown, while supplies last.",
+        "Camp days depend on the weather and on a minimum number of registrations."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Registration for the camps is through the centre's website."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Willow Park Ecology Centre",
+      "title": "Solstice Soundwalk",
+      "url": "https://www.willowparkecology.org/events/winter-solstice-celebration",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Willow Park Ecology Centre",
+      "title": "PD Day and Holiday Camps - Make It Count Outdoors",
+      "url": "https://www.willowparkecology.org/events/make-it-count-pd-day-camps",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Willow Park Ecology Centre",
+      "title": "Willow Park Ecology Centre",
+      "url": "https://www.willowparkecology.org/",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
