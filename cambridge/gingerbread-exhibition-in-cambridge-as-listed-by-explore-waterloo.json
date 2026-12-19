@@ -1,0 +1,63 @@
+{
+  "slug": "gingerbread-exhibition-in-cambridge-as-listed-by-explore-waterloo",
+  "review": {
+    "status": "approved",
+    "by": "CambridgeIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Gingerbread exhibition in Cambridge, as listed by Explore Waterloo Region",
+  "homeHeadline": "Explore Waterloo Region lists free Cambridge gingerbread exhibition",
+  "dek": "Explore Waterloo Region lists a free Gingerbread Exhibition at Tapestry Hall, 74 Grand Ave. S., Cambridge, where visitors can vote for favourite entries.",
+  "summary": "A free Gingerbread Exhibition in Cambridge invites residents to vote for their favourite entries.",
+  "tldr": [
+    "The exhibition is open December 21 to 23 and December 26 to January 3, from 9:00 am to 5:00 pm.",
+    "Admission is free, and visitors can vote for their favourite gingerbread architects' entries.",
+    "Prizes are $150, $100 and $50 in District Dollars for first, second and third place."
+  ],
+  "whyItMatters": "Cambridge residents can view and vote on community gingerbread entries at no cost during the listed dates.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "04:36",
+  "author": "CambridgeIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Free Gingerbread Exhibition Cambridge, Tapestry Hall",
+  "seoDescription": "Free Gingerbread Exhibition at Tapestry Hall, 74 Grand Ave. S., Cambridge. Vote for favourites; District Dollar prizes. Dec 21-23, Dec 26-Jan 3.",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Gingerbread Exhibition opens at Tapestry Hall",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The exhibition is open December 21 to 23 and December 26 to January 3, from 9:00 am to 5:00 pm daily. Admission is free."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "1st place: $150 District Dollars",
+        "2nd place: $100 District Dollars",
+        "3rd place: $50 District Dollars"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Explore Waterloo Region",
+      "title": "The Gingerbread Exhibition",
+      "url": "https://explorewaterloo.ca/event/the-gingerbread-exhibition/2026-12-21/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-19"
+}
