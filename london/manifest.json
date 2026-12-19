@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:09:39.952Z",
+ "version": "2026-12-19T05:12:07.179Z",
  "stories": [
   {
    "slug": "fanshawe-college-opens-wsib-centre-excellence-immersive-technologies-simulation-workplace-safety",
@@ -122,6 +122,11 @@
    "d": "2026-12-17"
   },
   {
+   "slug": "london-middlesex-paramedics-ontario-first-type-ii-ambulances",
+   "v": "c08ef49426",
+   "d": "2026-12-02"
+  },
+  {
    "slug": "london-mlhu-respiratory-immunization-clinic-citi-plaza-dec-18",
    "v": "3cc3cd0250",
    "d": "2026-12-14"
@@ -202,6 +207,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "london-tvdsb-students-raise-8322-st-josephs-hospice-oslc-charity-cup",
+   "v": "22286d9662",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "london-upper-queen-street-closure-december-14-to-16-2026",
    "v": "13b27bfbb4",
    "d": "2026-12-11"
@@ -265,6 +275,16 @@
    "slug": "st-thomas-council-highlights-interim-levy-south-edgeware-28-million-new-years-eve-transit",
    "v": "d1e468bebf",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "st-thomas-imt-precision-defence-plant-groundbreaking-yarmouth-yards-400-jobs",
+   "v": "84d707e072",
+   "d": "2026-11-27"
+  },
+  {
+   "slug": "st-thomas-urban-forest-management-plan-survey-jan-6-meeting-jan-12",
+   "v": "2498eb2097",
+   "d": "2026-12-19"
   },
   {
    "slug": "st-thomas-water-meter-replacement-8800-meters-17100-transmitters",

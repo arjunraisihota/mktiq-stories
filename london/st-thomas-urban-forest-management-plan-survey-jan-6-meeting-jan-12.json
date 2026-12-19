@@ -1,0 +1,69 @@
+{
+  "slug": "st-thomas-urban-forest-management-plan-survey-jan-6-meeting-jan-12",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "St. Thomas starts first urban forest plan; survey open to Jan. 6, public meeting Jan. 12",
+  "homeHeadline": "St. Thomas starts first urban forest plan; survey open to Jan. 6, public meeting Jan. 12",
+  "dek": "The 20-year plan will guide how the city protects and grows trees on streets, in parks and on private land.",
+  "summary": "The City of St. Thomas is developing its first Urban Forest Management Plan and wants public input.",
+  "tldr": [
+    "An online survey is open until January 6, 2027.",
+    "A public information centre is set for Tuesday, January 12, 2027 at 6 p.m. in the Carnegie Room of the St. Thomas Public Library.",
+    "Details and a community map tool are at speakupstthomas.ca/treeplan."
+  ],
+  "whyItMatters": "The plan will set targets for St. Thomas trees for the next 20 years, and the city is gathering input now.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:07",
+  "author": "LondonIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "St. Thomas"
+  ],
+  "townWide": false,
+  "seoTitle": "St. Thomas urban forest plan: survey and Jan. 12 meeting",
+  "seoDescription": "The 20-year plan will guide how the city protects and grows trees on streets, in parks and on private land.",
+  "keyDates": [
+    {
+      "date": "2027-01-06",
+      "precision": "day",
+      "label": "Online survey closes",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-12",
+      "precision": "day",
+      "label": "Public information centre, 6 p.m., St. Thomas Public Library",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of St. Thomas says its first Urban Forest Management Plan will set a long-term vision, goals and targets for managing, protecting and expanding the city's trees over the next 20 years."
+    },
+    {
+      "kind": "p",
+      "text": "The urban forest includes street trees, trees in parks and natural areas, and trees on residential, institutional, commercial and industrial properties. The city says those trees face pressure from invasive pests and diseases, development, poor growing conditions and climate change."
+    },
+    {
+      "kind": "p",
+      "text": "Residents can fill out an online survey until January 6, 2027, mark issues or favourite spots on a community map, email treeplan@stthomas.ca, or attend the public information centre on January 12 at 6 p.m. at the St. Thomas Public Library."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of St. Thomas",
+      "title": "City of St. Thomas Launches Urban Forest Management Plan and Community Engagement",
+      "url": "https://www.stthomas.ca/news-and-media-releases/posts/city-of-st-thomas-launches-urban-forest-management-plan-and-community-engagement/",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
