@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T07:09:02.120Z",
+ "version": "2026-12-19T07:14:38.722Z",
  "stories": [
   {
    "slug": "amherstburg-2027-budget-schedule-tabled-jan-18-open-house-jan-30",
@@ -35,11 +35,6 @@
    "slug": "amherstburg-scam-alert-fake-fire-department-toy-drive-phone-calls",
    "v": "c460d8c4e0",
    "d": "2026-12-09"
-  },
-  {
-   "slug": "essex-colchester-beach-new-mobi-mat-14450-honey-family-foundation",
-   "v": "ce81248fbb",
-   "d": "2026-11-20"
   },
   {
    "slug": "essex-council-dec-14-water-rates-up-6-percent-harrow-pickleball-courts",
@@ -622,5 +617,7 @@
    "d": "2026-12-15"
   }
  ],
- "removed": []
+ "removed": [
+  "essex-colchester-beach-new-mobi-mat-14450-honey-family-foundation"
+ ]
 }
