@@ -1,0 +1,84 @@
+{
+  "slug": "greater-napanee-holiday-hours-office-arena-garbage-dec-28-jan-4",
+  "review": {
+    "status": "approved",
+    "by": "KingstonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Greater Napanee holiday hours: office closed Dec. 25 to Jan. 1, Friday pickup moves",
+  "homeHeadline": "Greater Napanee holiday hours: office closed Dec. 25 to Jan. 1, Friday pickup moves",
+  "dek": "Greater Napanee's municipal office closes to the public from Dec. 25 to Jan. 1, the Best & Bash Arena closes early on Christmas Eve and New Year's Eve, and Friday curbside collection shifts to the following Monday.",
+  "summary": "Greater Napanee has posted holiday changes for its municipal office, arena, curbside collection and waste sites.",
+  "tldr": [
+    "The municipal office is open 9 a.m. to noon on Dec. 24 and closed to the public Dec. 25 to Jan. 1, reopening Jan. 4.",
+    "Friday, Dec. 25 curbside collection moves to Monday, Dec. 28, and Friday, Jan. 1 collection moves to Monday, Jan. 4.",
+    "The Roblin and South Fredericksburgh waste disposal sites are closed Saturday, Dec. 26."
+  ],
+  "whyItMatters": "Residents on the Friday collection route will need to hold their garbage and recycling until the following Monday twice over the holidays.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:07",
+  "author": "KingstonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Greater Napanee holiday hours and garbage changes 2026",
+  "seoDescription": "Greater Napanee's municipal office closes to the public from Dec. 25 to Jan. 1, the Best & Bash Arena closes early on Christmas Eve and New Year's Eve, and",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Municipal office open 9 a.m. to noon; arena closes at noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-28",
+      "precision": "day",
+      "label": "Dec. 25 curbside collection",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Office reopens; Jan. 1 curbside collection",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Greater Napanee says its municipal office will be open from 9 a.m. to noon on Thursday, Dec. 24 and closed to the public from Dec. 25 to Jan. 1, with regular hours resuming Monday, Jan. 4. Core services continue to run, and concerns can be reported any time through the Report an Issue form on the town's website."
+    },
+    {
+      "kind": "p",
+      "text": "Holiday changes listed by the town:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Best & Bash Arena: closes at noon on Dec. 24 and Dec. 31, closed Christmas Day and New Year's Day; regular hours resume Jan. 2",
+        "Curbside collection: Friday, Dec. 25 pickup moves to Monday, Dec. 28; Friday, Jan. 1 pickup moves to Monday, Jan. 4",
+        "Roblin and South Fredericksburgh waste disposal sites: closed Saturday, Dec. 26"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "Municipal Law Enforcement will have reduced hours over the holidays, with limited uniform patrol and complaint monitoring. The town is also running an online survey on its 2027 budget."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Greater Napanee",
+      "title": "Holiday Hours & Service Changes",
+      "url": "https://www.greaternapanee.com/news/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}
