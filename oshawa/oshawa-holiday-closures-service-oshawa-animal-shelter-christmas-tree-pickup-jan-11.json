@@ -1,0 +1,90 @@
+{
+  "slug": "oshawa-holiday-closures-service-oshawa-animal-shelter-christmas-tree-pickup-jan-11",
+  "review": {
+    "status": "approved",
+    "by": "OshawaIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Oshawa holiday closures for Service Oshawa and the animal shelter; tree pickup Jan. 11-15",
+  "homeHeadline": "Oshawa holiday closures for Service Oshawa and the animal shelter; tree pickup Jan. 11-15",
+  "dek": "Service Oshawa closes on five days over the holidays, the animal shelter on six, and Christmas trees go to the curb by 7 a.m. on Jan. 11.",
+  "summary": "The City of Oshawa has posted holiday closure dates, waste changes and the winter break recreation schedule.",
+  "tldr": [
+    "Service Oshawa and City Hall are closed Dec. 24, 25 and 28, Dec. 31 and Jan. 1.",
+    "The animal shelter is closed to the public Dec. 24 to 27, Dec. 31 and Jan. 1, and open regular hours Dec. 28 to 30.",
+    "Christmas trees should be at the curb by 7 a.m. on Jan. 11; collection runs Jan. 11 to 15."
+  ],
+  "whyItMatters": "Residents planning to visit City Hall, adopt a pet or put out a tree need the adjusted dates.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "23:58",
+  "author": "OshawaIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Oshawa holiday hours 2026: Service Oshawa, shelter, trees",
+  "seoDescription": "Service Oshawa closes on five days over the holidays, the animal shelter on six, and Christmas trees go to the curb by 7 a.m. on Jan. 11.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Service Oshawa and animal shelter closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "No waste collection; City offices closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Christmas trees at curb by 7 a.m.; collection runs to Jan. 15",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Oshawa says Service Oshawa keeps its regular hours of 8 a.m. to 6 p.m. on weekdays and 9 a.m. to 1 p.m. on Saturdays over the holidays, except on the closure dates below. It can be reached at 905-436-3311 or service@oshawa.ca."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Service Oshawa and City Hall closed: Thursday, Dec. 24; Friday, Dec. 25; Monday, Dec. 28; Thursday, Dec. 31; Friday, Jan. 1",
+        "Oshawa Animal Shelter closed to the public: Dec. 24, 25, 26, 27 (regular closure), Dec. 31 and Jan. 1; open regular hours Dec. 28 to 30",
+        "To report an injured or stray animal, call 905-436-3311"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "There is no waste collection on Dec. 25 or Jan. 1, and collection is delayed by a day for the rest of those weeks. Waste should be at the curb by 7 a.m., and the four-bag limit still applies, with extra bags needing $2.50 tags."
+    },
+    {
+      "kind": "p",
+      "text": "For Christmas trees, the City asks residents to put trees at the curb by 7 a.m. on Monday, Jan. 11. Trees are collected from Jan. 11 to 15, which may not match the regular collection day."
+    },
+    {
+      "kind": "p",
+      "text": "Recreation facilities have modified hours from Dec. 24 to Jan. 1, and a Winter Break Activity Schedule for leisure skating, swimming and drop-in sports runs Dec. 19 to Jan. 3. Schedules are at register.oshawa.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Oshawa",
+      "title": "Holiday hours update",
+      "url": "https://www.oshawa.ca/news/posts/holiday-hours-update/",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-16"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ],
+  "newsDate": "2026-12-16"
+}
