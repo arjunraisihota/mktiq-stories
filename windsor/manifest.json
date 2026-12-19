@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T06:23:10.013Z",
+ "version": "2026-12-19T06:33:36.629Z",
  "stories": [
   {
    "slug": "amherstburg-2027-budget-schedule-tabled-jan-18-open-house-jan-30",
@@ -132,6 +132,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "leamington-holiday-closures-municipal-building-rec-centre-lt-go-christmas-trees",
+   "v": "df286bc079",
+   "d": "2026-12-16"
+  },
+  {
    "slug": "leamington-new-traffic-signal-talbot-street-west-armstrong-drive",
    "v": "8363ec4380",
    "d": "2026-12-17"
@@ -145,6 +150,16 @@
    "slug": "tecumseh-14194-tecumseh-road-48-apartments-public-meeting-feb-9",
    "v": "741d76bf4f",
    "d": "2026-12-17"
+  },
+  {
+   "slug": "tecumseh-4515-joachim-drive-trades-training-facility-rezoning-meeting-jan-12",
+   "v": "0c23cc8d93",
+   "d": "2026-12-17"
+  },
+  {
+   "slug": "tecumseh-council-electronic-recorded-votes-2027-fees-opp-auction-funds-letter",
+   "v": "d4714e8f3e",
+   "d": "2026-12-16"
   },
   {
    "slug": "tecumseh-snow-season-tips-public-works-dec-14",
@@ -435,6 +450,11 @@
    "slug": "windsor-public-works-winter-tips-plows-5-cm-sidewalks-12-hours",
    "v": "d531d10a4c",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "windsor-regional-erie-shores-12-shared-leadership-roles-jacobs-chief-of-medicine",
+   "v": "7ffd8d46d6",
+   "d": "2026-12-16"
   },
   {
    "slug": "windsor-regional-erie-shores-emergency-department-gridlock-dec-14",
