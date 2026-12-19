@@ -1,0 +1,89 @@
+{
+  "slug": "guelph-transit-2027-fares-route-98-dawson-road",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Guelph Transit fares rise Jan. 1 and Route 98 moves to Dawson Road Jan. 3",
+  "homeHeadline": "Guelph Transit fares rise Jan. 1 and Route 98 moves to Dawson Road Jan. 3",
+  "dek": "An adult ride on a Guelph Transit fare card goes to $2.95 on Jan. 1, cash fares stay at $3.50, and Route 98 shifts to Dawson Road on Jan. 3.",
+  "summary": "An adult ride on a Guelph Transit fare card goes to $2.95 on Jan. 1, cash fares stay at $3.50, and Route 98 shifts to Dawson Road on Jan. 3.",
+  "tldr": [
+    "Adult card fares rise five cents to $2.95, the one-day pass goes to $8.85 and the adult monthly cap to $100.30; the $3.50 cash fare does not change.",
+    "Reduced fares for seniors, youth and eligible post-secondary students rise to $2.40 a ride, with a monthly cap of $81.60.",
+    "From Jan. 3, Route 98 uses Dawson Road instead of Edinburgh Road North between Speedvale Avenue West and Willow Road."
+  ],
+  "whyItMatters": "Most Guelph Transit riders will pay slightly more from Jan. 1, and Route 98 riders near Dawson Road will see new stops.",
+  "whatsNext": "The fare changes start Jan. 1, 2027, and the Route 98 change starts Jan. 3.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:17",
+  "author": "GuelphIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Guelph Transit 2027 fares and Route 98 Dawson Road change",
+  "seoDescription": "An adult ride on a Guelph Transit fare card goes to $2.95 on Jan. 1, cash fares stay at $3.50, and Route 98 shifts to Dawson Road on Jan. 3.",
+  "keyDates": [
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "New Guelph Transit fares take effect",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-03",
+      "precision": "day",
+      "label": "Route 98 moves to Dawson Road",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The City of Guelph announced on Dec. 16 that Guelph Transit fare changes take effect on Jan. 1, 2027, under the fare strategy council approved in April 2023. The city says regular increases help pay for running and improving the service, including projects such as new shelters and digital stop displays."
+    },
+    {
+      "kind": "p",
+      "text": "Adults aged 18 to 64 paying with an OnYourWay fare card will pay $2.95 a ride, up five cents. The one-day pass on a disposable tap card rises 15 cents to $8.85, and the adult monthly fare cap rises $1.70 to $100.30. The cash fare stays at $3.50."
+    },
+    {
+      "kind": "p",
+      "text": "Reduced fares, formerly called concession fares, cover seniors 65 and older, youth aged 13 to 17 (or 18 and in high school full time) and post-secondary students with proof of enrolment, except University of Guelph and Conestoga College Guelph campus students. The reduced card fare goes to $2.40 a ride, up five cents, and the reduced monthly cap goes to $81.60, up $1.70."
+    },
+    {
+      "kind": "p",
+      "text": "Under the monthly cap, the city says riders pay for their first 34 rides in a calendar month and then tap to ride free until the month ends."
+    },
+    {
+      "kind": "p",
+      "text": "Affordable Bus Pass tiers A and B stay free. Tier C stays capped at 34 paid rides a month, at $1.10 a ride for adults (up to $37.40), $0.95 for youth (up to $32.30) and $0.90 for seniors (up to $30.60)."
+    },
+    {
+      "kind": "p",
+      "text": "The free-ride programs are now permanent: seniors 65 and older ride free on Thursdays, and youth 13 to 17 ride free on weekday evenings after 5 p.m., on weekends and holidays, and through July and August. Both need a registered fare card."
+    },
+    {
+      "kind": "p",
+      "text": "Starting Jan. 3, Route 98 will run on Dawson Road rather than Edinburgh Road North between Speedvale Avenue West and Willow Road. The change removes one stop, Speedvale at Dawson eastbound, and adds seven, three of them brand new stops on Dawson Road."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "City of Guelph",
+      "title": "2027 changes for Guelph Transit",
+      "url": "https://guelph.ca/2026/12/2027-changes-for-guelph-transit/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16",
+  "guides": [
+    "/transit/fares/"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "guelph-wdg-public-health-holiday-closure-dec-25-jan-3",
+  "review": {
+    "status": "approved",
+    "by": "GuelphIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "WDG Public Health offices in Guelph close Dec. 25 to Jan. 3",
+  "homeHeadline": "WDG Public Health offices in Guelph close Dec. 25 to Jan. 3",
+  "dek": "Wellington-Dufferin-Guelph Public Health offices close for the winter holidays from Dec. 25 and reopen Jan. 4, with no vaccination clinics over the break.",
+  "summary": "Wellington-Dufferin-Guelph Public Health offices close for the winter holidays from Dec. 25 and reopen Jan. 4, with no vaccination clinics over the break.",
+  "tldr": [
+    "Offices are closed Dec. 25 to Jan. 3 and reopen Monday, Jan. 4.",
+    "Reception and the client call centre close at 4:30 p.m. on Dec. 24.",
+    "The last day to drop off well water samples is Wednesday, Dec. 23."
+  ],
+  "whyItMatters": "Anyone needing a vaccine, well water test or public health service before the new year has only a few days left.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:17",
+  "author": "GuelphIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "WDG Public Health offices in Guelph close Dec. 25 to Jan. 3",
+  "seoDescription": "Wellington-Dufferin-Guelph Public Health offices close for the winter holidays from Dec. 25 and reopen Jan. 4, with no vaccination clinics over the break.",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Last day for well water sample drop-off",
+      "kind": "deadline"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "WDG Public Health offices reopen",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Wellington-Dufferin-Guelph Public Health says its offices will be closed from Friday, Dec. 25, 2026, through Jan. 3, 2027, and will reopen on Monday, Jan. 4."
+    },
+    {
+      "kind": "p",
+      "text": "Reception at its offices and the Client and Community Support Call Centre close at 4:30 p.m. on Thursday, Dec. 24, and go back to regular hours of 8:30 a.m. to 4:30 p.m. on Jan. 4."
+    },
+    {
+      "kind": "p",
+      "text": "The health unit says no vaccination clinics will run over the holiday period."
+    },
+    {
+      "kind": "p",
+      "text": "Wednesday, Dec. 23, is the last day to drop off well water samples. Drop-off locations and cut-off times are on the health unit's well water testing page, and drop-offs start again on Jan. 4."
+    },
+    {
+      "kind": "p",
+      "text": "During the closure, public health emergencies and communicable disease reports go to 1-877-884-8653."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Wellington-Dufferin-Guelph Public Health",
+      "title": "Public Health Hours for the 2026 Winter Holiday Season",
+      "url": "https://wdgpublichealth.ca/news/public-health-hours-2026-winter-holiday-season",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18"
+}

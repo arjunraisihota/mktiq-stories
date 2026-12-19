@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:11:57.404Z",
+ "version": "2026-12-19T06:19:15.418Z",
  "stories": [
   {
    "slug": "centre-wellington-concerns-west-montrose-reservoir-option",
@@ -10,6 +10,11 @@
    "slug": "centre-wellington-council-wednesday-meetings-elora-parking-recreation",
    "v": "14966811ce",
    "d": "2026-12-16"
+  },
+  {
+   "slug": "guelph-2027-user-fees-rise-1-94-percent-waste-disposal-188-tonne",
+   "v": "68e75b5f21",
+   "d": "2026-12-18"
   },
   {
    "slug": "guelph-ballet-jorgen-swan-lake-river-run",
@@ -202,6 +207,11 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "guelph-transit-2027-fares-route-98-dawson-road",
+   "v": "ea5c8e46f6",
+   "d": "2026-12-16"
+  },
+  {
    "slug": "guelph-transit-digital-signage-central-station-stone-road-mall",
    "v": "928b04a8a0",
    "d": "2026-12-07"
@@ -260,6 +270,11 @@
    "slug": "guelph-waverley-drive-ps-gcvi-choir-cbc-music-class-challenge-finalists",
    "v": "0b3adec6ef",
    "d": "2026-12-11"
+  },
+  {
+   "slug": "guelph-wdg-public-health-holiday-closure-dec-25-jan-3",
+   "v": "efac4a2ed2",
+   "d": "2026-12-18"
   },
   {
    "slug": "guelph-wilson-street-corridor-public-artwork-removed-graffiti-repair-in-flight-mural-sudden-garden",
