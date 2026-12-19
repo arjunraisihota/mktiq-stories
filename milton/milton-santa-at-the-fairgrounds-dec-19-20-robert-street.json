@@ -1,0 +1,73 @@
+{
+  "slug": "milton-santa-at-the-fairgrounds-dec-19-20-robert-street",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Santa at the Fairgrounds in Milton on Dec. 19 and 20",
+  "homeHeadline": "Santa at the Milton Fairgrounds this weekend",
+  "dek": "The Halton Agricultural Society lists Santa at the Fairgrounds from 10 a.m. to 4 p.m. on Saturday and Sunday at 136 Robert Street.",
+  "summary": "The Milton Agricultural Society's calendar lists Santa at the Fairgrounds on Saturday, Dec. 19 and Sunday, Dec. 20, from 10 a.m. to 4 p.m. both days, at the Milton Fair Grounds, 136 Robert St.",
+  "tldr": [
+    "Saturday, Dec. 19 and Sunday, Dec. 20, 10 a.m. to 4 p.m.",
+    "Milton Fair Grounds, 136 Robert St.",
+    "Listed by the Halton Agricultural Society, which runs the Milton Fall Fair."
+  ],
+  "whyItMatters": "It is a weekend holiday stop for families in town before the Christmas break.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:19",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Santa at the Fairgrounds Milton, Dec. 19 and 20",
+  "seoDescription": "The Milton Agricultural Society lists Santa at the Fairgrounds from 10 a.m. to 4 p.m. on Saturday and Sunday at 136 Robert Street.",
+  "keyDates": [
+    {
+      "date": "2026-12-19",
+      "precision": "day",
+      "label": "Santa at the Fairgrounds, 10 a.m. to 4 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "Santa at the Fairgrounds, 10 a.m. to 4 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Santa at the Fairgrounds runs this weekend at the Milton Fair Grounds, 136 Robert St., according to the Milton Agricultural Society's events calendar."
+    },
+    {
+      "kind": "p",
+      "text": "The calendar lists the event from 10 a.m. to 4 p.m. on Saturday, Dec. 19 and again from 10 a.m. to 4 p.m. on Sunday, Dec. 20."
+    },
+    {
+      "kind": "p",
+      "text": "The society's listings do not give an admission price or booking details, so check the event pages linked below before heading out."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Milton Agricultural Society",
+      "title": "Santa at the Fairgrounds (Dec. 19)",
+      "url": "https://www.miltonfair.com/event/santa-at-the-fairgrounds-14/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Milton Agricultural Society",
+      "title": "Santa at the Fairgrounds (Dec. 20)",
+      "url": "https://www.miltonfair.com/event/santa-at-the-fairgrounds-17/",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

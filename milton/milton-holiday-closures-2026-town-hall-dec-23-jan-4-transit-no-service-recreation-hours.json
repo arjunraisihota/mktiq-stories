@@ -1,0 +1,114 @@
+{
+  "slug": "milton-holiday-closures-2026-town-hall-dec-23-jan-4-transit-no-service-recreation-hours",
+  "review": {
+    "status": "approved",
+    "by": "MiltonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Milton holiday closures: Town Hall shuts Dec. 23 to Jan. 4, no transit on three days",
+  "homeHeadline": "Milton holiday hours: Town Hall, transit and rec centres",
+  "dek": "The Town of Milton has posted its holiday schedule for Town Hall, Milton Transit, the Building Division and recreation facilities.",
+  "summary": "Milton's Town Hall and administrative services close at 4:30 p.m. on Wednesday, Dec. 23 and reopen at 8:30 a.m. on Monday, Jan. 4, 2027. Milton Transit will not run on Dec. 25, Dec. 26 or Jan. 1, and recreation facilities have reduced holiday hours.",
+  "tldr": [
+    "Town Hall closes 4:30 p.m. Dec. 23 and reopens 8:30 a.m. Jan. 4, 2027.",
+    "No Milton Transit service on Friday, Dec. 25, Saturday, Dec. 26 or Friday, Jan. 1.",
+    "Most recreation centres close early on Dec. 24 and Dec. 31 and are closed Dec. 25, Dec. 26 and Jan. 1."
+  ],
+  "whyItMatters": "Building permit submissions and inspection requests made after noon on Dec. 23 will not be handled until Town Hall reopens on Jan. 4.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:19",
+  "author": "MiltonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Milton holiday closures 2026: Town Hall, transit, rec hours",
+  "seoDescription": "The Town of Milton has posted its holiday schedule for Town Hall, Milton Transit, the Building Division and recreation facilities.",
+  "keyDates": [
+    {
+      "date": "2026-12-23",
+      "precision": "day",
+      "label": "Town Hall closes at 4:30 p.m.",
+      "kind": "closure"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "No Milton Transit service",
+      "kind": "closure"
+    },
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "No Milton Transit service",
+      "kind": "closure"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "No Milton Transit service",
+      "kind": "closure"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Town Hall reopens at 8:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Milton says Town Hall and its administrative offices shut for the holiday break at 4:30 p.m. on Wednesday, Dec. 23, 2026. They are back open at 8:30 a.m. on Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "section",
+      "heading": "Transit, parking and building permits",
+      "id": "services"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Milton Transit will not operate on Friday, Dec. 25, Saturday, Dec. 26 or Friday, Jan. 1.",
+        "Parking exceptions may be suspended during the closure if weather requires; the Town says affected holders will be contacted directly.",
+        "The Building Division follows the Town Hall closure. Permit submissions and inspection requests received after noon on Dec. 23 will be uploaded or booked once the office reopens on Jan. 4."
+      ]
+    },
+    {
+      "kind": "section",
+      "heading": "Recreation facility hours",
+      "id": "recreation"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Milton Sports Centre and Sherwood Community Centre: 6 a.m. to 12:30 p.m. on Dec. 24 and Dec. 31; closed Dec. 25, Dec. 26 and Jan. 1; regular hours on the other days from Dec. 27 to Jan. 2.",
+        "Mattamy National Cycling Centre: 6 a.m. to noon on Dec. 24 and Dec. 31; closed Dec. 25, Dec. 26 and Jan. 1; regular hours otherwise.",
+        "Milton Leisure Centre and the Milton Seniors' Activity Centre: 6 a.m. to noon on Dec. 24; open regular hours on Dec. 27 and Jan. 2; closed on all other days from Dec. 25 to Jan. 1.",
+        "FirstOntario Arts Centre Milton: open for performances only on Dec. 27 (noon to 8 p.m.) and Dec. 28 (noon to 4 p.m.); closed Dec. 24 to 26 and Dec. 29 to Jan. 2.",
+        "Facility booking: closed Dec. 24 to 27, Dec. 31 and Jan. 1; regular hours Dec. 28 to 30 and Jan. 2."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town's drop-in program schedules list which activities run over the break."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Milton",
+      "title": "Holiday Closures",
+      "url": "https://www.milton.ca/news/posts/holiday-closures/",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "newsDate": "2026-12-16",
+  "guides": [
+    "/holidays/"
+  ]
+}

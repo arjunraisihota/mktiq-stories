@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T06:30:27.595Z",
+ "version": "2026-12-19T06:30:39.363Z",
  "stories": [
   {
    "slug": "conservation-halton-christmas-tree-drop-off-jan-9-2027",
@@ -117,6 +117,11 @@
    "d": "2025-12-01"
   },
   {
+   "slug": "milton-holiday-closures-2026-town-hall-dec-23-jan-4-transit-no-service-recreation-hours",
+   "v": "9a489d8e8d",
+   "d": "2026-12-16"
+  },
+  {
    "slug": "milton-holiday-events-2026-santa-claus-parade-holiday-train-miracle-on-main",
    "v": "2e278d2cf0",
    "d": "2026-11-05"
@@ -170,6 +175,11 @@
    "slug": "milton-remembrance-day-2026-evergreen-cemetery-victoria-park-cenotaph",
    "v": "fd5a07094d",
    "d": "2026-11-01"
+  },
+  {
+   "slug": "milton-santa-at-the-fairgrounds-dec-19-20-robert-street",
+   "v": "0e2173ec50",
+   "d": "2026-12-19"
   },
   {
    "slug": "milton-transit-fares-rise-jan-1-2027",
