@@ -1,0 +1,71 @@
+{
+  "slug": "aurora-2027-resident-satisfaction-survey-jan-25-to-feb-22",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Aurora's 2027 resident satisfaction survey will run Jan. 25 to Feb. 22",
+  "homeHeadline": "Aurora's 2027 resident satisfaction survey will run Jan. 25 to Feb. 22",
+  "dek": "The Town of Aurora will open an online resident satisfaction survey on January 25, 2027, asking about quality of life, Town services, value for tax dollars and priorities.",
+  "summary": "Aurora residents will be able to rate Town services and set out priorities in a survey running January 25 to February 22, 2027.",
+  "tldr": [
+    "The online survey runs January 25 to February 22, 2027.",
+    "Questions cover quality of life, Town programs and services, value for municipal tax dollars and community priorities.",
+    "The Town says results will help guide future programs, services and decisions."
+  ],
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:04",
+  "author": "AuroraIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Aurora 2027 resident satisfaction survey, Jan. 25 to Feb. 22",
+  "seoDescription": "The Town of Aurora will open an online resident satisfaction survey on January 25, 2027, asking about quality of life, Town services, value for tax dollars",
+  "keyDates": [
+    {
+      "date": "2027-01-25",
+      "precision": "day",
+      "label": "Survey opens",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-02-22",
+      "precision": "day",
+      "label": "Survey closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora has announced its 2027 Resident Satisfaction Survey on Engage Aurora. The online survey is listed as coming soon and will be open from January 25 to February 22, 2027."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Quality of life in Aurora",
+        "Town programs and services",
+        "Value for municipal tax dollars",
+        "Community priorities"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says the feedback will show how it is doing, where it can improve and what priorities should guide future programs, services and decisions."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora (Engage Aurora)",
+      "title": "2027 Resident Satisfaction Survey",
+      "url": "https://engageaurora.ca/2027residentsurvey",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}

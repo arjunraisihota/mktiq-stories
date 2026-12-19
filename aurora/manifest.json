@@ -1,10 +1,15 @@
 {
- "version": "2026-12-19T05:04:09.504Z",
+ "version": "2026-12-19T05:04:38.471Z",
  "stories": [
   {
    "slug": "aurora-2026-election-certified-results-mrakas-mayor-31-per-cent-turnout-council-sworn-in-nov-17",
    "v": "a96d0764e5",
    "d": "2026-10-28"
+  },
+  {
+   "slug": "aurora-2027-resident-satisfaction-survey-jan-25-to-feb-22",
+   "v": "33b5135246",
+   "d": "2026-12-19"
   },
   {
    "slug": "aurora-45-tyler-street-draft-plan-of-subdivision-extension-committee-of-the-whole-dec-8",
@@ -15,6 +20,11 @@
    "slug": "aurora-4800-new-trees-635350-federal-grant-urban-canopy-by-end-of-2027",
    "v": "bbdd131c97",
    "d": "2026-10-21"
+  },
+  {
+   "slug": "aurora-archerhill-parkette-bayview-vandorf-design-survey-until-jan-11",
+   "v": "41a6cefca8",
+   "d": "2026-12-19"
   },
   {
    "slug": "aurora-basement-fire-hartwell-way-dec-13-electrical-cause",
@@ -100,6 +110,11 @@
    "slug": "aurora-mayor-and-council-new-years-levee-jan-9-town-square-skating-pancakes",
    "v": "affc1a75b8",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "aurora-public-art-survey-2027-2028-projects-oddside-arts",
+   "v": "3953c23b8e",
+   "d": "2026-12-19"
   },
   {
    "slug": "aurora-recreation-sport-leadership-credit-course-winter-2027-starts-feb-17",

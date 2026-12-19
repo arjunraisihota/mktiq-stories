@@ -1,0 +1,70 @@
+{
+  "slug": "aurora-archerhill-parkette-bayview-vandorf-design-survey-until-jan-11",
+  "review": {
+    "status": "approved",
+    "by": "AuroraIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Aurora asks for ideas on new Archerhill parkette at Bayview and Vandorf; survey to Jan. 11",
+  "homeHeadline": "Aurora asks for ideas on new Archerhill parkette at Bayview and Vandorf; survey to Jan. 11",
+  "dek": "The Town of Aurora is surveying residents on what should go into a new parkette at the Vandorf Road entrance to the Archerhill development. The survey closes January 11, 2027.",
+  "summary": "Aurora wants public input before designing a new parkette in the Archerhill development near Bayview Avenue and Vandorf Road.",
+  "tldr": [
+    "The parkette will sit at the Vandorf Road entrance to the Archerhill development, fronting Vandorf Road and the new Archerhill Circle.",
+    "No concept plan has been drawn yet; the Town says parkettes this size usually get a playground, teen play space, shade, seating and paths.",
+    "The online survey is open until Monday, January 11, 2027."
+  ],
+  "whyItMatters": "Residents near Bayview and Vandorf can shape what their new neighbourhood park includes before any design is drawn.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:04",
+  "author": "AuroraIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Archerhill parkette survey, Aurora, open to Jan. 11",
+  "seoDescription": "The Town of Aurora is surveying residents on what should go into a new parkette at the Vandorf Road entrance to the Archerhill development. The survey clos",
+  "keyDates": [
+    {
+      "date": "2027-01-11",
+      "precision": "day",
+      "label": "Survey closes",
+      "kind": "deadline"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Aurora is seeking input on a new parkette in the Archerhill development at Bayview Avenue and Vandorf Road. The parkette will be at the development's Vandorf Road entrance, with frontage on both Vandorf Road and the new Archerhill Circle."
+    },
+    {
+      "kind": "p",
+      "text": "A preliminary concept has not yet been prepared. For a park of this size, the Town says it would typically provide:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Playground equipment for children aged 18 months to 12 years",
+        "Play amenities for teens, such as a half-court basketball area",
+        "Shade structures, seating and games tables",
+        "A pathway system and landscaping"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Town says it is open to other ideas. Survey results will guide the project from conceptual design through to final design and construction. The survey on Engage Aurora closes Monday, January 11, 2027."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Aurora (Engage Aurora)",
+      "title": "Archerhill Parkette",
+      "url": "https://engageaurora.ca/archerhillparkette",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
