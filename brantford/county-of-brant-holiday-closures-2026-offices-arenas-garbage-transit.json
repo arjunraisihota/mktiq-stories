@@ -1,0 +1,89 @@
+{
+  "slug": "county-of-brant-holiday-closures-2026-offices-arenas-garbage-transit",
+  "review": {
+    "status": "approved",
+    "by": "BrantfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "County of Brant holiday closures for offices, arenas, libraries, garbage and Brant Transit",
+  "homeHeadline": "County of Brant holiday closures for offices, arenas, libraries, garbage and Brant Transit",
+  "dek": "County of Brant customer service offices in Burford and Paris close at noon Dec. 24 and reopen Jan. 4, and garbage pickups on Dec. 25 and Jan. 1 move a day later.",
+  "summary": "County of Brant customer service offices in Burford and Paris close at noon Dec. 24 and reopen Jan. 4, and garbage pickups on Dec. 25 and Jan. 1 move a day later.",
+  "tldr": [
+    "The Burford and Paris customer service offices close at noon on Dec. 24 and reopen at 8:30 a.m. on Monday, Jan. 4.",
+    "Curbside garbage and recycling set for Friday, Dec. 25, is collected Saturday, Dec. 26, and Friday, Jan. 1, pickup moves to Saturday, Jan. 2.",
+    "Brant Transit does not run on Dec. 25 or Jan. 1 and runs regular service on Dec. 26."
+  ],
+  "whyItMatters": "Residents planning trips to county offices, arenas, libraries or the landfill over the holidays need the adjusted dates.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:22",
+  "author": "BrantfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "County of Brant 2026 holiday closures and garbage changes",
+  "seoDescription": "County of Brant customer service offices in Burford and Paris close at noon Dec. 24 and reopen Jan. 4, and garbage pickups on Dec. 25 and Jan. 1 move a day later.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "County customer service offices close at noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "County customer service offices reopen at 8:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The County of Brant posted its 2026 holiday schedule on Dec. 15. The main changes are below."
+    },
+    {
+      "kind": "p",
+      "text": "The Burford and Paris customer service offices close at 12 p.m. on Thursday, Dec. 24, and stay closed Dec. 25 and Dec. 28 to Jan. 1. They reopen at 8:30 a.m. on Monday, Jan. 4. Online chat is also unavailable while the offices are closed. For non-emergency help, such as a fallen tree, the county says to call 519-442-7268 or 1-855-442-7268 and stay on the line for the after-hours service."
+    },
+    {
+      "kind": "p",
+      "text": "County arenas and community centres are open until noon on Dec. 24, with rentals ending at 11 a.m., and are closed Dec. 25, Dec. 26 and Jan. 1. All County of Brant Public Library branches are closed Dec. 25, Dec. 26 and Jan. 1."
+    },
+    {
+      "kind": "p",
+      "text": "The fire administration office closes at noon on Dec. 24 and reopens at 8:30 a.m. on Jan. 4. No building inspections take place from Dec. 24 until Jan. 4."
+    },
+    {
+      "kind": "p",
+      "text": "Because Christmas and New Year's Day fall on regular Friday collection days, curbside garbage and recycling will be picked up a day late: Dec. 25 collection moves to Saturday, Dec. 26, and Jan. 1 collection moves to Saturday, Jan. 2. Materials need to be at the curb by 7 a.m. Waste management facilities are closed Dec. 25, Dec. 26 and Jan. 1."
+    },
+    {
+      "kind": "p",
+      "text": "Curbside Christmas tree pickup runs during the weeks of Jan. 4 to 8 and Jan. 11 to 15. Trees should be at the curb by 7 a.m. on the regular collection day, with no ornaments, lights, stands or plastic bags, since bagged trees will not be picked up. Trees can also be dropped off free at the Paris Transfer Station or Biggars Lane Landfill."
+    },
+    {
+      "kind": "p",
+      "text": "Brant Transit will not run on Dec. 25 or Jan. 1, and will offer regular service on Dec. 26."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "County of Brant",
+      "title": "2026 Christmas Holiday Closures",
+      "url": "https://www.brant.ca/news-and-notices/posts/2026-christmas-holiday-closures/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-15",
+  "guides": [
+    "/holidays/",
+    "/garbage-recycling/"
+  ]
+}
