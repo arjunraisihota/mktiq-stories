@@ -1,0 +1,79 @@
+{
+  "slug": "stratford-public-library-blue-kazoo-jan-18-opting-out-of-ai-feb-10",
+  "review": {
+    "status": "approved",
+    "by": "StratfordIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Stratford library sets Blue Kazoo on Jan. 18 and Opting Out of AI on Feb. 10",
+  "homeHeadline": "Stratford library sets Blue Kazoo on Jan. 18 and Opting Out of AI on Feb. 10",
+  "dek": "The Stratford Public Library will host a drop-in kazoo session on Blue Monday, Jan. 18, and a workshop on turning off AI features on Feb. 10.",
+  "summary": "The Stratford Public Library will host a drop-in kazoo session on Blue Monday, Jan. 18, and a workshop on turning off AI features on Feb. 10.",
+  "tldr": [
+    "Blue Kazoo runs from noon to 12:30 p.m. on Monday, Jan. 18, in the library auditorium; no registration is needed and kazoos are supplied.",
+    "Opting Out of AI runs from 6:30 to 8 p.m. on Feb. 10 in the auditorium and requires registration.",
+    "Both take place in the auditorium at the library, 19 St. Andrew St."
+  ],
+  "whyItMatters": "The sessions add to the library's winter programming.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:27",
+  "author": "StratfordIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Stratford library: Blue Kazoo Jan. 18, AI opt-out Feb. 10",
+  "seoDescription": "The Stratford Public Library will host a drop-in kazoo session on Blue Monday, Jan. 18, and a workshop on turning off AI features on Feb. 10.",
+  "keyDates": [
+    {
+      "date": "2027-01-18",
+      "precision": "day",
+      "label": "Blue Kazoo, noon to 12:30 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2027-02-10",
+      "precision": "day",
+      "label": "Opting Out of AI, 6:30 to 8 p.m.",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Stratford Public Library has two new adult sessions on its winter calendar."
+    },
+    {
+      "kind": "p",
+      "text": "Blue Kazoo takes place on Monday, Jan. 18, often called Blue Monday, from noon to 12:30 p.m. in the library auditorium. The half-hour drop-in session has participants playing well-known songs on kazoos, which the library provides, though people can bring their own. No registration is required, and it is part of the library's January Self-Care series."
+    },
+    {
+      "kind": "p",
+      "text": "Opting Out of AI runs on Feb. 10 from 6:30 to 8 p.m. in the auditorium. Two library staff members will show how to spot websites that use AI, look at alternatives and switch off AI features on several online platforms. Registration is required through the library's event page."
+    },
+    {
+      "kind": "p",
+      "text": "The library is at 19 St. Andrew St. in Stratford."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Blue Kazoo",
+      "url": "https://splibrary.ca/kazoo",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "publisher": "Stratford Public Library",
+      "title": "Opting Out of AI",
+      "url": "https://splibrary.ca/opting-out-ai",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "dateKind": "upcoming-event",
+  "eventDate": "2027-01-18"
+}

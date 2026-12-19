@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T06:27:45.282Z",
+ "version": "2026-12-19T06:31:20.382Z",
  "stories": [
   {
    "slug": "chair-yoga-class-set-january-at-stratford-public-library",
@@ -75,6 +75,11 @@
    "slug": "stratford-free-holiday-skates-rotary-complex-allman-arena-dec-20-jan-3",
    "v": "21499926e6",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "stratford-general-hospital-self-check-in-kiosks-main-lobby",
+   "v": "d7223251d5",
+   "d": "2026-11-24"
   },
   {
    "slug": "stratford-hansik-restaurant-reopens-10-downie-street",
@@ -175,6 +180,11 @@
    "slug": "stratford-perth-snow-squall-warning-10-to-15-cm-dec-18",
    "v": "99f8c4a8d0",
    "d": "2026-12-18"
+  },
+  {
+   "slug": "stratford-public-library-blue-kazoo-jan-18-opting-out-of-ai-feb-10",
+   "v": "bfc0cdc8a7",
+   "d": "2026-12-19"
   },
   {
    "slug": "stratford-public-library-brain-health-kits-session-jan-26",
