@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:07:35.527Z",
+ "version": "2026-12-19T05:11:27.580Z",
  "stories": [
   {
    "slug": "amherstburg-2027-budget-schedule-tabled-jan-18-open-house-jan-30",
@@ -22,6 +22,11 @@
    "d": "2026-12-12"
   },
   {
+   "slug": "amherstburg-lowes-sideroad-closed-fryer-meloche-dec-21-22",
+   "v": "08a295173e",
+   "d": "2026-12-17"
+  },
+  {
    "slug": "amherstburg-municipal-offices-closed-dec-24-to-jan-1-libro-centre-holiday-hours",
    "v": "f1e98f5d4e",
    "d": "2026-12-15"
@@ -35,6 +40,11 @@
    "slug": "essex-council-dec-14-water-rates-up-6-percent-harrow-pickleball-courts",
    "v": "c775c88690",
    "d": "2026-12-17"
+  },
+  {
+   "slug": "essex-county-library-board-applications-due-jan-13",
+   "v": "195530e1e5",
+   "d": "2026-12-18"
   },
   {
    "slug": "essex-seeks-two-youth-council-members-apply-by-jan-11",
@@ -60,6 +70,11 @@
    "slug": "kingsville-extends-board-committee-application-deadline-jan-3",
    "v": "b8b061bc00",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "kingsville-municipal-office-closed-dec-24-to-jan-3",
+   "v": "71acc8481a",
+   "d": "2026-12-18"
   },
   {
    "slug": "kingsville-on-street-parking-bans-72-hours-35-dollar-fine-winter-control",
@@ -119,6 +134,11 @@
   {
    "slug": "leamington-new-traffic-signal-talbot-street-west-armstrong-drive",
    "v": "8363ec4380",
+   "d": "2026-12-17"
+  },
+  {
+   "slug": "leamington-zba-382-50-victoria-avenue-north-public-meeting-jan-12",
+   "v": "20293b0211",
    "d": "2026-12-17"
   },
   {

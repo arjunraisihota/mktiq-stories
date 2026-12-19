@@ -1,0 +1,70 @@
+{
+  "slug": "amherstburg-lowes-sideroad-closed-fryer-meloche-dec-21-22",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Amherstburg closes Lowes Sideroad between Fryer Street and Meloche Road Dec. 21 and 22",
+  "homeHeadline": "Amherstburg closes Lowes Sideroad between Fryer Street and Meloche Road Dec. 21 and 22",
+  "dek": "The two-day closure for sanitary sewer work was rescheduled from earlier in the month.",
+  "summary": "Lowes Sideroad in Amherstburg will be closed for two days for sanitary sewer work.",
+  "tldr": [
+    "The road will be closed between Fryer Street and Meloche Road on Monday, December 21 and Tuesday, December 22, 2026.",
+    "Emergency services can reach the area via Meloche Road.",
+    "Drivers should slow down, follow signs and watch for flag persons."
+  ],
+  "whyItMatters": "Drivers who use Lowes Sideroad need another route for two days next week.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:10",
+  "author": "WindsorIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "Amherstburg"
+  ],
+  "townWide": false,
+  "seoTitle": "Amherstburg Lowes Sideroad closed Dec. 21 and 22",
+  "seoDescription": "The two-day closure for sanitary sewer work was rescheduled from earlier in the month.",
+  "keyDates": [
+    {
+      "date": "2026-12-21",
+      "precision": "day",
+      "label": "Lowes Sideroad closed",
+      "kind": "closure"
+    },
+    {
+      "date": "2026-12-22",
+      "precision": "day",
+      "label": "Lowes Sideroad closed, second day",
+      "kind": "closure"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Amherstburg said on December 17, 2026 that the Lowes Sideroad closure has been rescheduled to Monday, December 21 and Tuesday, December 22. The road will be closed between Fryer Street and Meloche Road for sanitary sewer work."
+    },
+    {
+      "kind": "p",
+      "text": "Emergency services are aware of the closure and will be able to reach the area from Meloche Road. The town will post an update when the work is complete and the road reopens."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Amherstburg",
+      "title": "Rescheduled Road Closure Notice: Lowes Sideroad - Fryer Street to Meloche Road - December 21-22, 2026",
+      "url": "https://www.amherstburg.ca/news/posts/rescheduled-road-closure-notice-lowes-sideroad-fryer-street-to-meloche-road-december-21-22-2026/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/road-closures/"
+  ]
+}

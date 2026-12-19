@@ -1,0 +1,64 @@
+{
+  "slug": "kingsville-municipal-office-closed-dec-24-to-jan-3",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Kingsville municipal office closed Dec. 24 to Jan. 3 for the holidays",
+  "homeHeadline": "Kingsville municipal office closed Dec. 24 to Jan. 3 for the holidays",
+  "dek": "Online services, after-hours phone line and a payment drop box remain available.",
+  "summary": "The Town of Kingsville's municipal office will close for the holidays.",
+  "tldr": [
+    "The office is closed from December 24, 2026 through January 3, 2027.",
+    "Regular hours resume Monday, January 4.",
+    "For urgent matters, call 519-733-2305 and stay on the line or press 0 for after-hours service."
+  ],
+  "whyItMatters": "Residents with urgent municipal matters can call the after-hours line during the closure, and online services and payment options remain available.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:10",
+  "author": "WindsorIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "Kingsville"
+  ],
+  "townWide": false,
+  "seoTitle": "Kingsville municipal office holiday closure",
+  "seoDescription": "Online services, after-hours phone line and a payment drop box remain available.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Regular office hours resume",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Kingsville said on December 18, 2026 that the municipal office will be closed from December 24 through January 3, with regular hours resuming Monday, January 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "Online services remain available at kingsville.ca. Urgent municipal matters can be reported by calling 519-733-2305 and staying on the line or pressing 0. Bills can be paid through online banking or a financial institution, and cheques can be left in the drop box to the right of the main entrance."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Kingsville",
+      "title": "Municipal Office Holiday Hours",
+      "url": "https://www.kingsville.ca/news/posts/municipal-office-holiday-hours/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-18"
+    }
+  ],
+  "newsDate": "2026-12-18",
+  "guides": [
+    "/holidays/"
+  ]
+}
