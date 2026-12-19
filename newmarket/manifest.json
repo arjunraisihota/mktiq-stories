@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T04:58:35.485Z",
+ "version": "2026-12-19T05:01:40.256Z",
  "stories": [
   {
    "slug": "east-gwillimbury-official-plan-approved-in-part-for-hospital",
@@ -32,6 +32,11 @@
    "d": "2026-12-03"
   },
   {
+   "slug": "newmarket-clearmeadow-public-school-holiday-heroes-toy-drive-york-police",
+   "v": "fc648f00c6",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "newmarket-committee-dec-7-2027-user-fees-schedules-effective-jan-1-mulock-park-financial-summary",
    "v": "cd75070c0c",
    "d": "2026-12-07"
@@ -40,6 +45,11 @@
    "slug": "newmarket-community-awards-nominations-open-due-jan-22-2027",
    "v": "3e7f370d10",
    "d": "2026-12-04"
+  },
+  {
+   "slug": "newmarket-council-asks-province-for-e-bike-e-scooter-safety-rules",
+   "v": "79f0176f46",
+   "d": "2026-12-18"
   },
   {
    "slug": "newmarket-council-dec-14-1-p-m-agenda-to-include-2027-fee-changes",
@@ -62,9 +72,19 @@
    "d": "2026-12-08"
   },
   {
+   "slug": "newmarket-holiday-hours-municipal-offices-ray-twinney-magna-library-dec-24-jan-1",
+   "v": "c0cf41f395",
+   "d": "2026-12-15"
+  },
+  {
    "slug": "newmarket-library-sing-along-dec-19-noon-year-party-dec-31",
    "v": "2dafec5429",
    "d": "2026-12-12"
+  },
+  {
+   "slug": "newmarket-mulock-house-secret-city-blood-on-the-clocktower-immersive-game",
+   "v": "8353018e1a",
+   "d": "2026-12-18"
   },
   {
    "slug": "newmarket-new-traffic-lights-eagle-street-west-mccaffrey-road",

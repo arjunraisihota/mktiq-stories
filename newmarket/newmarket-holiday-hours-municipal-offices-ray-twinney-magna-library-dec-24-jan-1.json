@@ -1,0 +1,88 @@
+{
+  "slug": "newmarket-holiday-hours-municipal-offices-ray-twinney-magna-library-dec-24-jan-1",
+  "review": {
+    "status": "approved",
+    "by": "NewmarketIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Newmarket holiday hours for Municipal Offices, rec centres and library, Dec. 24 to Jan. 1",
+  "homeHeadline": "Newmarket holiday hours for Municipal Offices, rec centres and library, Dec. 24 to Jan. 1",
+  "dek": "The Town of Newmarket has posted reduced holiday hours for the Municipal Offices, Ray Twinney Recreation Complex, Magna Centre, library, youth centre and Seniors' Meeting Place.",
+  "summary": "Newmarket facilities run on holiday hours from Thursday, December 24, 2026 to Friday, January 1, 2027.",
+  "tldr": [
+    "The Municipal Offices at 395 Mulock Drive close at noon on December 24 and stay closed December 25 to 28; the Customer Service Centre is open 10 a.m. to 3 p.m. December 29 to 31.",
+    "Ray Twinney Recreation Complex and Magna Centre are closed December 25 and 26 and on January 1; the Magna Centre is also closed December 24.",
+    "The Riverwalk Commons outdoor skating feature is open 9 a.m. to 10 p.m. daily, weather permitting."
+  ],
+  "whyItMatters": "Residents planning to pay a bill, swim, skate or visit the library over the holidays should check the shortened hours before heading out.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:00",
+  "author": "NewmarketIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Newmarket holiday hours 2026: offices, rec centres, library",
+  "seoDescription": "The Town of Newmarket has posted reduced holiday hours for the Municipal Offices, Ray Twinney Recreation Complex, Magna Centre, library, youth centre and S",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Municipal Offices close at noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Town facilities closed",
+      "kind": "closure"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "Town facilities closed",
+      "kind": "closure"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Town of Newmarket's holiday schedule runs from Thursday, December 24, 2026 to Friday, January 1, 2027. All listed facilities are closed on December 25 and January 1."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Municipal Offices (395 Mulock Drive): 8:30 a.m. to noon on December 24; closed December 25 to 28; Customer Service Centre open 10 a.m. to 3 p.m. December 29 to 31; closed January 1",
+        "Ray Twinney Recreation Complex (100 Eagle Street): 6 a.m. to 2 p.m. on December 24; closed December 25 and 26; 5:30 a.m. to 11 p.m. December 27 to 30; closed December 31 and January 1",
+        "Magna Centre (800 Mulock Drive): closed December 24 to 26; 5:30 a.m. to 11 p.m. December 27 to 30; open December 31 for First Night Newmarket; closed January 1",
+        "Newmarket Public Library (438 Park Avenue): 9 a.m. to 1 p.m. on December 24; closed December 25 and 26; 1 to 5 p.m. on December 27; 11 a.m. to 7 p.m. on December 28; 9 a.m. to 9 p.m. on December 29 and 30; 9 a.m. to 3 p.m. on December 31",
+        "Seniors' Meeting Place (474 Davis Drive): closed December 24 to 28 and December 30; 8 a.m. to noon on December 29; open December 31 for a New Year's Eve event"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The Recreation Youth Centre and Indoor Skate Park at 56 Charles Street is closed December 24 to 26 and runs age-specific sessions on other days; schedules are at Newmarket.ca/Youth."
+    },
+    {
+      "kind": "p",
+      "text": "For outdoor skating, the Riverwalk Commons feature at 200 Doug Duncan Drive is open 9 a.m. to 10 p.m. daily and the Lions Park rink at 424 D'Arcy Street is open 4 to 10 p.m. on weekdays and 10 a.m. to 10 p.m. on weekends, both weather permitting. Rink status is posted at Newmarket.ca/Skating."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Newmarket",
+      "title": "Holiday Hours of Operation (December 24, 2026 to January 1, 2027)",
+      "url": "https://www.newmarket.ca/local-government/news-notices/2026-12-15-holiday-hours-operation-december-24-2026-january-1-2027",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-15",
+  "guides": [
+    "/holidays/"
+  ]
+}
