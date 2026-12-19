@@ -1,0 +1,80 @@
+{
+  "slug": "asphodel-norwood-holiday-office-closure-garbage-dates-library-hours",
+  "review": {
+    "status": "approved",
+    "by": "PeterboroughIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Asphodel-Norwood holiday closures: garbage moves to Saturdays Dec. 26 and Jan. 2",
+  "homeHeadline": "Asphodel-Norwood holiday closures: garbage moves to Saturdays Dec. 26 and Jan. 2",
+  "dek": "Asphodel-Norwood's municipal office closes at noon Dec. 24 until Jan. 4, and Friday garbage collection moves to the following Saturdays over Christmas and New Year's.",
+  "summary": "Asphodel-Norwood has posted holiday hours for its office, transfer station and libraries, plus rescheduled garbage dates.",
+  "tldr": [
+    "Friday garbage collection on Dec. 25 moves to Saturday, Dec. 26, and Jan. 1 collection moves to Saturday, Jan. 2.",
+    "The municipal office closes at noon on Dec. 24 and reopens Jan. 4, 2027.",
+    "Township-wide Friday garbage collection begins Jan. 8, 2027."
+  ],
+  "whyItMatters": "Residents on Friday routes need to put garbage out a day later over both holidays.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:04",
+  "author": "PeterboroughIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": false,
+  "seoTitle": "Asphodel-Norwood holiday hours and garbage dates 2026",
+  "seoDescription": "Asphodel-Norwood's municipal office closes at noon Dec. 24 until Jan. 4, and Friday garbage collection moves to the following Saturdays over Christmas and ",
+  "keyDates": [
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "Rescheduled garbage collection for Dec. 25",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Rescheduled garbage collection for Jan. 1",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Township of Asphodel-Norwood's municipal office closes at noon on Thursday, Dec. 24 and reopens Monday, Jan. 4, 2027."
+    },
+    {
+      "kind": "p",
+      "text": "There is no garbage collection on Christmas Day or New Year's Day. For residents with Friday collection, the Dec. 25 pickup moves to Saturday, Dec. 26, and the Jan. 1 pickup moves to Saturday, Jan. 2. Recycling collection does not change. Township-wide Friday garbage collection starts Jan. 8."
+    },
+    {
+      "kind": "p",
+      "text": "Other holiday hours:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Transfer station: closed Saturday, Dec. 26; open 8 a.m. to noon Monday, Dec. 28",
+        "Norwood library branch: closes 1 p.m. Dec. 23, reopens 1 p.m. Jan. 2",
+        "Westwood library branch: closes noon Dec. 24, reopens 10 a.m. Jan. 2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of Asphodel-Norwood",
+      "title": "2026 Holiday Hours and Municipal Service Reminders",
+      "url": "https://www.antownship.ca/news/posts/2026-holiday-hours-and-municipal-service-reminders/",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ],
+  "newsDate": "2026-12-18"
+}
