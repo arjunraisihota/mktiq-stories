@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T06:17:17.008Z",
+ "version": "2026-12-19T06:22:23.726Z",
  "stories": [
   {
    "slug": "city-of-mississauga-lists-holiday-shopping-areas-malls-events",
@@ -25,6 +25,11 @@
    "slug": "mississauga-12-26-park-street-east-26-storey-288-unit-rental-apartment-application-ward-1",
    "v": "03bc16dd38",
    "d": "2026-08-13"
+  },
+  {
+   "slug": "mississauga-1725-mississauga-road-credit-mission-village-archaeological-site-heritage-designation-notice",
+   "v": "eeec6955d9",
+   "d": "2026-12-16"
   },
   {
    "slug": "mississauga-20-thomas-street-streetsville-heritage-designation-notice-objections-dec-30",
@@ -167,6 +172,11 @@
    "d": "2026-12-07"
   },
   {
+   "slug": "mississauga-erindale-st-peters-anglican-church-3041-mississauga-road-heritage-designation-notice",
+   "v": "423286fcee",
+   "d": "2026-12-16"
+  },
+  {
    "slug": "mississauga-fire-services-winter-fire-safety-lithium-ion-batteries",
    "v": "a9e38b6ef7",
    "d": "2026-12-11"
@@ -290,6 +300,11 @@
    "slug": "mississauga-urban-design-program-review-draft-directions-fall-2026-winter-2027-housing-supply",
    "v": "058838f408",
    "d": "2026-06-22"
+  },
+  {
+   "slug": "mississauga-utm-william-g-davis-building-1867-inner-circle-road-heritage-designation-notice",
+   "v": "cd4f9add12",
+   "d": "2026-12-16"
   },
   {
    "slug": "mississauga-winter-commute-safety-tips-67-heated-miway-shelters",
