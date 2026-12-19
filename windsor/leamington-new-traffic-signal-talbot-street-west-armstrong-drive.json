@@ -1,0 +1,57 @@
+{
+  "slug": "leamington-new-traffic-signal-talbot-street-west-armstrong-drive",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Leamington turns on new traffic signal at Talbot Street West and Armstrong Drive",
+  "homeHeadline": "Leamington turns on new traffic signal at Talbot Street West and Armstrong Drive",
+  "dek": "The Fader Avenue crosswalk on Talbot Street West is now permanently closed, and two new pedestrian crossovers are operating while a third is coming online.",
+  "summary": "A new traffic signal at Talbot Street West and Armstrong Drive in Leamington is now operating.",
+  "tldr": [
+    "The signal is part of Leamington's Traffic Infrastructure Improvements Project.",
+    "The existing crosswalk at Talbot Street West and Fader Avenue has been permanently closed; pedestrians should cross at the new signal.",
+    "A new pedestrian crossover at Erie Street North and Clark Street is expected to be working within about a week; until then, people should not use it."
+  ],
+  "whyItMatters": "Pedestrians who used the Fader Avenue crosswalk need to change their route.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:05",
+  "author": "WindsorIQ Newsroom",
+  "topic": "transit",
+  "neighbourhoods": [
+    "Leamington"
+  ],
+  "townWide": false,
+  "seoTitle": "Leamington new signal at Talbot Street West and Armstrong",
+  "seoDescription": "The Fader Avenue crosswalk on Talbot Street West is now permanently closed, and new pedestrian crossovers are coming online.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Municipality of Leamington said on December 17, 2026 that installation of the new traffic signal at Talbot Street West and Armstrong Drive is complete and the signal is operating. The town said the project is meant to improve pedestrian safety and traffic flow."
+    },
+    {
+      "kind": "p",
+      "text": "With the signal in service, the crosswalk at Talbot Street West and Fader Avenue is permanently closed, and pedestrians should use the crossings at the new signalized intersection."
+    },
+    {
+      "kind": "p",
+      "text": "All three new pedestrian crossovers in the project have been installed. Two are now operating, at Oak Street West and Carter Avenue and at Erie Street South and Marlborough Street. The crossover at Erie Street North and Clark Street is expected to be operating within the next week, and pedestrians are asked not to use it until then. Project details are at leamington.ca/TrafficImprovement."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Leamington",
+      "title": "New Traffic Signal Now Operational at Talbot Street West and Armstrong Drive",
+      "url": "https://www.leamington.ca/news/posts/new-traffic-signal-now-operational-at-talbot-street-west-and-armstrong-drive/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17"
+}
