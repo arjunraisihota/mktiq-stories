@@ -1,0 +1,82 @@
+{
+  "slug": "essex-council-dec-14-water-rates-up-6-percent-harrow-pickleball-courts",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Essex council raises 2027 water rates 6%, approves Harrow tennis and pickleball courts",
+  "homeHeadline": "Essex council raises 2027 water rates 6%, approves Harrow tennis and pickleball courts",
+  "dek": "Town of Essex council also moved toward an 80 km/h limit on Concession 4 and heard the Maidstone and Talbot intersection should fully open in early January.",
+  "summary": "Town of Essex council set 2027 water and wastewater rates and approved several projects at its December 14, 2026 meeting.",
+  "tldr": [
+    "Water rates rise 6% in all four wards in 2027, an average of about $2.50 to $3.50 a month; wastewater charges add about $5 to $8 a month where they apply.",
+    "Council chose a $716,914 option for two tennis and four pickleball courts at the Harrow Soccer Complex.",
+    "The Talbot Street and Maidstone Avenue intersection is targeted to be fully operational in early January 2027, after a signal equipment delay."
+  ],
+  "whyItMatters": "Essex households will see higher water and wastewater bills next year, and several local road and recreation projects are moving ahead.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:02",
+  "author": "WindsorIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [
+    "Essex"
+  ],
+  "townWide": false,
+  "seoTitle": "Essex council: water rates up 6%, Harrow pickleball courts",
+  "seoDescription": "Town of Essex council also moved toward an 80 km/h limit on Concession 4 and heard the Maidstone and Talbot intersection should fully open in early January",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Draft 2027 budget released",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-27",
+      "precision": "day",
+      "label": "Budget deliberations begin",
+      "kind": "meeting"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Council finally passed By-Law 2577 setting 2027 water and wastewater rates. Water rates go up 6% across all four wards, which the town estimates at roughly $2.50 to $3.50 more a month on average. Wastewater consumption and base charges also rise in applicable wards, by about $5 to $8 a month on average. Other fees rise January 1, 2027, including a 3.1% CPI increase to applicable fees, 6% for Building Division fees and 3.57% for development charges."
+    },
+    {
+      "kind": "p",
+      "text": "For the Harrow Soccer Complex, council approved two tennis courts and four dedicated pickleball courts at an estimated $716,914.26, paid for with $315,000 in grants, $200,000 in naming rights sponsorship and $201,914.26 from the Asset Management Plan Reserve."
+    },
+    {
+      "kind": "p",
+      "text": "The 2026 speed monitoring report flagged seven road sections, including 3rd and 4th Concession Roads, Dunn Road, Ridge Road, Gosfield Townline West, Fairview Avenue East and Woodview Drive. Council also directed staff to prepare a by-law raising the speed limit on Concession 4 to 80 km/h, which still needs three readings."
+    },
+    {
+      "kind": "p",
+      "text": "The Talbot Street and Maidstone Avenue reconstruction is substantially complete, but new traffic signals and street lights were delayed by a supplier manufacturing issue. Existing road closures and temporary stop signs on Talbot Street stay in place until the intersection is fully operational, targeted for early January 2027."
+    },
+    {
+      "kind": "p",
+      "text": "The draft 2027 budget is scheduled for release January 4, with council deliberations January 27 and 28. A budget outlook report pointed to higher costs for the OPP contract ($390,120), salaries ($392,115) and asset replacement ($414,074), and a proposed 2% Asset Management Plan levy."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Town of Essex",
+      "title": "Council Meeting Summary: December 14, 2026",
+      "url": "https://www.essex.ca/news/posts/council-meeting-summary-december-14-2026/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-17"
+    }
+  ],
+  "newsDate": "2026-12-17",
+  "guides": [
+    "/budget/"
+  ]
+}
