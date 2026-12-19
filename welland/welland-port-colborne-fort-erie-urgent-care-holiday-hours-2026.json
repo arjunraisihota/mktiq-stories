@@ -1,0 +1,88 @@
+{
+  "slug": "welland-port-colborne-fort-erie-urgent-care-holiday-hours-2026",
+  "review": {
+    "status": "approved",
+    "by": "WellandIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Port Colborne and Fort Erie urgent care centres set reduced holiday hours",
+  "homeHeadline": "Port Colborne and Fort Erie urgent care centres set reduced holiday hours",
+  "dek": "Niagara Health says Port Colborne's urgent care centre will run 10 a.m. to 2 p.m. on Dec. 25, 26 and 27, while Fort Erie's will close on Dec. 25 and Jan. 2. The Welland emergency department stays open around the clock.",
+  "summary": "Niagara Health has posted adjusted holiday hours for its two urgent care centres in south Niagara.",
+  "tldr": [
+    "Port Colborne Urgent Care: open 10 a.m. to 2 p.m. on Dec. 25, Dec. 26 and Dec. 27.",
+    "Fort Erie Urgent Care: closed Dec. 25 and Jan. 2. X-ray is also closed during the reduced hours and closures.",
+    "Emergency departments in Welland, Niagara Falls and St. Catharines remain open 24 hours a day."
+  ],
+  "whyItMatters": "Welland-area residents who rely on the Port Colborne or Fort Erie urgent care centres for minor problems will find shorter hours or closures on several holiday dates.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:17",
+  "author": "WellandIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Port Colborne, Fort Erie urgent care holiday hours 2026",
+  "seoDescription": "Holiday hours for Niagara Health's Port Colborne and Fort Erie urgent care centres, plus where Welland residents can get care when they are closed.",
+  "keyDates": [
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "Port Colborne urgent care open 10 a.m. to 2 p.m.; Fort Erie urgent care closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-02",
+      "precision": "day",
+      "label": "Fort Erie urgent care closed",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Niagara Health announced on Dec. 16 that it is making planned changes to hours at its Port Colborne and Fort Erie urgent care centres over the holidays."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Port Colborne Urgent Care: 10 a.m. to 2 p.m. on Friday, Dec. 25, Saturday, Dec. 26 and Sunday, Dec. 27",
+        "Fort Erie Urgent Care: closed Friday, Dec. 25 and Saturday, Jan. 2, 2027"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "X-ray services at both centres will also be unavailable during the adjusted hours and closures. Niagara Health is asking people to check its website to confirm hours before going to an urgent care centre."
+    },
+    {
+      "kind": "p",
+      "text": "The emergency departments in Welland, Niagara Falls and St. Catharines stay open 24/7."
+    },
+    {
+      "kind": "section",
+      "heading": "Other options",
+      "id": "options"
+    },
+    {
+      "kind": "p",
+      "text": "For problems that are not emergencies, Niagara Health suggests a family doctor, nurse practitioner clinic or community health centre, a walk-in clinic, or a pharmacist, since Ontario pharmacists can now assess and prescribe for many common conditions such as pink eye and urinary tract infections. Virtual care is also available at UrgentCareOntario.ca."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Niagara Health",
+      "title": "Holiday Operating Hours for Fort Erie and Port Colborne Urgent Care Centres",
+      "url": "https://www.niagarahealth.on.ca/site/news/2026/12/16/holiday-operating-hours-for-fort-erie-and-port-colborne-urgent-care-centres-",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-16"
+    }
+  ],
+  "newsDate": "2026-12-16",
+  "guides": [
+    "/holidays/"
+  ]
+}
