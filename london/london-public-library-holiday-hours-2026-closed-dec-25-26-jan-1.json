@@ -1,0 +1,94 @@
+{
+  "slug": "london-public-library-holiday-hours-2026-closed-dec-25-26-jan-1",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "London Public Library holiday hours: closed Dec. 25, 26 and Jan. 1; half days Dec. 24, 31",
+  "homeHeadline": "London Public Library holiday hours: closed Dec. 25, 26 and Jan. 1; half days Dec. 24, 31",
+  "dek": "Sunday hours at Bostwick, Sherwood and Stoney Creek branches return Jan. 10.",
+  "summary": "London Public Library has posted its holiday schedule for 2026.",
+  "tldr": [
+    "All locations are closed on December 25, December 26 and January 1.",
+    "On December 24 and December 31, Bostwick and Stoney Creek open 9 a.m. to noon; other locations open 9 a.m. to 12:30 p.m., and Glanworth is closed.",
+    "All locations are open December 29 and 30 and January 2; Sunday hours resume January 10, 2027."
+  ],
+  "whyItMatters": "Anyone planning a library visit over the break should check the days before heading out.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:08",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "London Public Library holiday hours 2026",
+  "seoDescription": "Sunday hours at Bostwick, Sherwood and Stoney Creek branches return Jan. 10.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Open mornings only",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-25",
+      "precision": "day",
+      "label": "All locations closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-26",
+      "precision": "day",
+      "label": "All locations closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2026-12-31",
+      "precision": "day",
+      "label": "Open mornings only",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-01",
+      "precision": "day",
+      "label": "All locations closed",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-10",
+      "precision": "day",
+      "label": "Sunday hours resume",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "London Public Library says all of its locations will be closed on Friday, December 25, Saturday, December 26 and Friday, January 1. On Thursday, December 24 and Thursday, December 31, the library is open mornings only: Bostwick and Stoney Creek branches from 9 a.m. to noon, and all other locations from 9 a.m. to 12:30 p.m., with Glanworth closed."
+    },
+    {
+      "kind": "p",
+      "text": "On Monday, December 28, Central and Children's Library is open from 9 a.m. to 9 p.m.; branches are closed on Mondays. All locations are open on December 29 and 30 and on Saturday, January 2."
+    },
+    {
+      "kind": "p",
+      "text": "Sunday hours at Bostwick, Sherwood and Stoney Creek have ended for now and return on January 10, 2027. Exterior return chutes are available when locations are closed, and the library's digital collection is available with a library card."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London Public Library",
+      "title": "Holiday Hours 2026",
+      "url": "https://www.lpl.ca/holiday-hours-2026",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ]
+}
