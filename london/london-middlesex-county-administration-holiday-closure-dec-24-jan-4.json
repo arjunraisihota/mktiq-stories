@@ -1,0 +1,72 @@
+{
+  "slug": "london-middlesex-county-administration-holiday-closure-dec-24-jan-4",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "Middlesex County administration offices close Dec. 24 at noon, reopen Jan. 4",
+  "homeHeadline": "Middlesex County administration offices close Dec. 24 at noon, reopen Jan. 4",
+  "dek": "Residents can still find Ontario Works, children's services and homelessness prevention information online, and report road problems by phone.",
+  "summary": "Middlesex County's administration offices will close for the holidays from noon on December 24, 2026 until January 4, 2027.",
+  "tldr": [
+    "Offices close at 12 p.m. on Thursday, December 24, 2026 and services resume at 8:30 a.m. on Monday, January 4, 2027.",
+    "Information on Ontario Works, children's services and homelessness prevention is at middlesex.ca/humanservices during the closure.",
+    "Road maintenance concerns can be reported at 519-471-2020 or through an online service request."
+  ],
+  "whyItMatters": "People who rely on county social services or need to report a county road problem should know how to reach help while offices are closed.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "23:59",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Middlesex County holiday office hours 2026",
+  "seoDescription": "Residents can still find Ontario Works, children's services and homelessness prevention information online, and report road problems by phone.",
+  "keyDates": [
+    {
+      "date": "2026-12-24",
+      "precision": "day",
+      "label": "Middlesex County administration offices close at noon",
+      "kind": "milestone"
+    },
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "Offices reopen at 8:30 a.m.",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Middlesex County said on December 17, 2026 that its administration offices will be closed starting at noon on Thursday, December 24, 2026. Services resume on Monday, January 4, 2027 at 8:30 a.m."
+    },
+    {
+      "kind": "p",
+      "text": "During the closure, residents can find information about Ontario Works, children's services and homelessness prevention supports at middlesex.ca/humanservices."
+    },
+    {
+      "kind": "p",
+      "text": "Road maintenance concerns can be reported by calling 519-471-2020 or by submitting an online service request. The county also pointed residents to its events calendar for winter break activities across Middlesex."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Middlesex County",
+      "title": "Middlesex County Administration Holiday Hours 2026",
+      "url": "https://www.middlesex.ca/news/middlesex-county-administration-holiday-hours-2026",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-17"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ],
+  "newsDate": "2026-12-17"
+}

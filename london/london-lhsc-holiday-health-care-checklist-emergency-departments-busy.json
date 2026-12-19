@@ -1,0 +1,71 @@
+{
+  "slug": "london-lhsc-holiday-health-care-checklist-emergency-departments-busy",
+  "review": {
+    "status": "approved",
+    "by": "LondonIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-18"
+  },
+  "headline": "LHSC says London emergency departments face peak volumes over the holidays",
+  "homeHeadline": "LHSC says London emergency departments face peak volumes over the holidays",
+  "dek": "London Health Sciences Centre is urging people to plan ahead, with prescription refills and Virtual Urgent Care among the options it lists for non-emergencies.",
+  "summary": "LHSC has published a holiday health-care checklist warning that its emergency departments are typically busiest at this time of year.",
+  "tldr": [
+    "LHSC's emergency departments stay open 24/7, but the holidays are often their busiest period of the year, and the sickest patients are seen first.",
+    "For non-life-threatening urgent issues, LHSC points to Virtual Urgent Care, with adult and paediatric appointments booked online.",
+    "Waiting-room space is limited: the Children's Hospital ED allows one care partner per patient in the waiting room during respiratory season."
+  ],
+  "whyItMatters": "Families who plan ahead can avoid long waits for problems that a pharmacist, walk-in clinic or virtual visit could handle while many offices are closed.",
+  "publishedAt": "2026-12-18",
+  "publishedTime": "23:59",
+  "author": "LondonIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "LHSC holiday health care checklist for London",
+  "seoDescription": "London Health Sciences Centre is urging people to plan ahead, with prescription refills and Virtual Urgent Care among the options it lists for non-emergenc",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "London Health Sciences Centre said on December 18, 2026 that some health services run reduced hours or close over the holidays, and that knowing the options before they are needed can help people decide where to go."
+    },
+    {
+      "kind": "p",
+      "text": "Anyone with a medical emergency should call 911 or go straight to the nearest emergency department. LHSC said people who come to its EDs without an emergency may face long waits, and that estimated wait times for non-urgent concerns are posted on its website."
+    },
+    {
+      "kind": "p",
+      "text": "At the Children's Hospital emergency department, only one care partner per patient may stay in the waiting room during the busy respiratory season; others can join once the patient has a bed. In the adult ED, waiting-room seats are prioritized for patients."
+    },
+    {
+      "kind": "p",
+      "text": "LHSC suggested these steps before the holidays:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Renew prescriptions early so they last through the holiday period",
+        "Note holiday hours for your family doctor or family health team, plus after-hours and on-call options",
+        "Check which pharmacies near you will be open; pharmacists can treat a number of common ailments",
+        "Know where your nearest walk-in or urgent care clinic is and how to reach it"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "London Health Sciences Centre",
+      "title": "Accessing care during the holidays: LHSC's holiday health care checklist",
+      "url": "https://www.lhsc.on.ca/news/accessing-care-during-the-holidays-lhscs-holiday-health-care-checklist",
+      "retrieved": "2026-12-18",
+      "published": "2026-12-18"
+    }
+  ],
+  "guides": [
+    "/holidays/"
+  ],
+  "newsDate": "2026-12-18"
+}

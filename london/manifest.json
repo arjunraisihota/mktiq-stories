@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18T03:15:29.048Z",
+ "version": "2026-12-19T05:00:01.451Z",
  "stories": [
   {
    "slug": "fanshawe-college-opens-wsib-centre-excellence-immersive-technologies-simulation-workplace-safety",
@@ -57,6 +57,11 @@
    "d": "2026-12-06"
   },
   {
+   "slug": "london-business-cares-food-drive-raises-803000-pounds-2026",
+   "v": "279be948c8",
+   "d": "2026-12-18"
+  },
+  {
    "slug": "london-columbia-avenue-reconstruction-spring-2027-watermain-sewers",
    "v": "cf64ba72ee",
    "d": "2026-12-11"
@@ -82,6 +87,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "london-hydro-holdings-re-established-affiliate-city-owned",
+   "v": "7cfc88568c",
+   "d": "2026-12-16"
+  },
+  {
    "slug": "london-hydro-warns-job-seekers-about-fake-london-hydro-job-postings",
    "v": "2d899150b2",
    "d": "2026-12-03"
@@ -92,6 +102,11 @@
    "d": "2026-12-11"
   },
   {
+   "slug": "london-lhsc-holiday-health-care-checklist-emergency-departments-busy",
+   "v": "c898abb51f",
+   "d": "2026-12-18"
+  },
+  {
    "slug": "london-liquor-licence-applications-swiss-chalet-wellington-road-bag-lady-pall-mall-crooked-leg-bradley-avenue",
    "v": "c28bd0d21a",
    "d": "2026-12-07"
@@ -100,6 +115,11 @@
    "slug": "london-lmlip-welcoming-workplace-award-nominations-jan-29",
    "v": "9db87cfb1c",
    "d": "2026-12-08"
+  },
+  {
+   "slug": "london-middlesex-county-administration-holiday-closure-dec-24-jan-4",
+   "v": "dc17508083",
+   "d": "2026-12-17"
   },
   {
    "slug": "london-mlhu-respiratory-immunization-clinic-citi-plaza-dec-18",
@@ -230,6 +250,11 @@
    "slug": "porter-london-cancun-dec-17-montego-bay-dec-18-flights",
    "v": "49e8389205",
    "d": "2026-12-10"
+  },
+  {
+   "slug": "st-thomas-angus-mckenzie-trail-section-closed-flooding-work",
+   "v": "1bc64f996d",
+   "d": "2026-12-18"
   },
   {
    "slug": "st-thomas-council-highlights-interim-levy-south-edgeware-28-million-new-years-eve-transit",
