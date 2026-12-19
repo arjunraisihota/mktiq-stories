@@ -1,0 +1,88 @@
+{
+  "slug": "west-lincoln-holiday-hours-township-office-closed-dec-24-to-jan-3",
+  "review": {
+    "status": "approved",
+    "by": "GrimsbyIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "West Lincoln's Smithville office shuts Dec. 24 to Jan. 3; Friday garbage shifts a day",
+  "homeHeadline": "West Lincoln's Smithville office shuts Dec. 24 to Jan. 3; Friday garbage shifts a day",
+  "dek": "The Township has posted holiday hours for its office, works yard, community centre and library branches, plus changes to Friday garbage pickup.",
+  "summary": "West Lincoln's administration office closes from Dec. 24 through Jan. 3 and reopens Jan. 4.",
+  "tldr": [
+    "The Township office reopens Jan. 4; payments (no cash) can go in the drop box at the rear entrance.",
+    "All three library branches close Dec. 24, 25, 26 and 31 and Jan. 1.",
+    "Friday waste collection in the weeks of Christmas and New Year's moves one day later."
+  ],
+  "whyItMatters": "West Lincoln residents planning to pay bills, use the community centre or visit a library branch over the holidays need to plan around the closures.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:27",
+  "author": "GrimsbyIQ Newsroom",
+  "topic": "town-hall",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "West Lincoln holiday hours 2026: office, library, garbage",
+  "seoDescription": "West Lincoln holiday closures for the Township office, works yard, community centre and library branches, plus Friday garbage and tree pickup.",
+  "keyDates": [
+    {
+      "date": "2027-01-04",
+      "precision": "day",
+      "label": "West Lincoln Township office reopens",
+      "kind": "milestone"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The Township of West Lincoln released its holiday schedule on Dec. 14."
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Township administration: closed Dec. 24, 2026, through Jan. 3, 2027, reopening Jan. 4. Payments can be left in the drop box at the rear entrance doors, but not cash. Property tax and utility accounts can also be managed online through MyWESTLINCOLN.",
+        "Public Works yard: closed Dec. 24 to 26 and Jan. 1; open Dec. 29, 30 and 31.",
+        "West Lincoln Community Centre: closed Dec. 24, 25 and Jan. 1; regular hours Dec. 26 to 30; 8 a.m. to noon on Dec. 31.",
+        "West Lincoln Public Library (Caistorville, Smithville and Wellandport branches): closed Dec. 24, 25, 26 and 31, and Jan. 1."
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "For help after hours, residents can call 905-957-3346 and follow the recorded instructions; emergencies go to 911."
+    },
+    {
+      "kind": "section",
+      "heading": "Garbage and Christmas trees",
+      "id": "waste"
+    },
+    {
+      "kind": "p",
+      "text": "Friday collection will shift by one day in both the Christmas and New Year's weeks; other days stay the same. Regional disposal sites are closed Dec. 25 and Jan. 1. On the first pickup after Christmas, households may put out two extra bags or cans of garbage per unit without tags."
+    },
+    {
+      "kind": "p",
+      "text": "Natural Christmas trees will be picked up on regular collection days from Jan. 4 to 8. They must be at the curb by 7 a.m. with all lights and decorations removed; trees in plastic bags or buried in snow will be left, and artificial trees are not collected."
+    },
+    {
+      "kind": "p",
+      "text": "The Township also reminds residents that parking on the street is not allowed when snow sticks to the road or when it would get in the way of plows."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Township of West Lincoln",
+      "title": "Holiday hours at Township of West Lincoln facilities",
+      "url": "https://www.westlincoln.ca/news/posts/holiday-hours-at-township-of-west-lincoln-facilities/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-14"
+    }
+  ],
+  "newsDate": "2026-12-14",
+  "guides": [
+    "/garbage-recycling/"
+  ]
+}
