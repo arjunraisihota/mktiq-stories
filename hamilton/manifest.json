@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:02:10.905Z",
+ "version": "2026-12-19T06:24:31.664Z",
  "stories": [
   {
    "slug": "city-of-hamilton-economic-development-survey-open-until-friday",
@@ -227,6 +227,11 @@
    "d": "2026-11-09"
   },
   {
+   "slug": "hamilton-hwdsb-human-rights-policy-five-years-reflections-hwdsb-engage",
+   "v": "0fc2905c32",
+   "d": "2026-12-10"
+  },
+  {
    "slug": "hamilton-kindergarten-entry-information-night-set-january-21-2027",
    "v": "3b4111709a",
    "d": "2026-12-03"
@@ -370,6 +375,11 @@
    "slug": "hamilton-st-josephs-cares-mobile-hospital-team-downtown-core-police-partnership-1-2-million-campaign",
    "v": "7e098d3f9e",
    "d": "2026-11-17"
+  },
+  {
+   "slug": "hamilton-st-josephs-healthcare-rtms-depression-treatment-expansion-network-lead",
+   "v": "b73eb12fde",
+   "d": "2026-12-19"
   },
   {
    "slug": "hamilton-st-josephs-psychedelics-research-centre-chirp-two-1-million-gifts-cascioli-juravinski-foundation",
