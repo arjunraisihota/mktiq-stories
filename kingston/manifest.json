@@ -1,6 +1,11 @@
 {
- "version": "2026-12-19T06:23:09.977Z",
+ "version": "2026-12-19T06:39:54.344Z",
  "stories": [
+  {
+   "slug": "frontenac-county-2026-business-awards-jean-aggies-general-store-business-of-year",
+   "v": "63456698d2",
+   "d": "2026-11-12"
+  },
   {
    "slug": "frontenac-county-2027-budget-public-meeting-jan-20-glenburnie",
    "v": "13558f16d0",
@@ -380,6 +385,11 @@
    "slug": "south-frontenac-holiday-hours-garbage-dec-24-jan-4",
    "v": "dd59edd80d",
    "d": "2026-12-15"
+  },
+  {
+   "slug": "united-way-kfla-2026-campaign-raises-4355000-tops-goal",
+   "v": "8bde3dcfce",
+   "d": "2026-11-26"
   }
  ],
  "removed": []
