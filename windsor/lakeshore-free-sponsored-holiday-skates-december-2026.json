@@ -1,0 +1,79 @@
+{
+  "slug": "lakeshore-free-sponsored-holiday-skates-december-2026",
+  "review": {
+    "status": "approved",
+    "by": "WindsorIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Lakeshore offers seven free sponsored holiday skates, first one on Dec. 20",
+  "homeHeadline": "Lakeshore offers seven free sponsored holiday skates, first one on Dec. 20",
+  "dek": "Local businesses and groups are covering the cost of seven public skates over the holidays.",
+  "summary": "The Municipality of Lakeshore has a series of free holiday skates sponsored by local businesses and community groups.",
+  "tldr": [
+    "The first free skate is December 20, 2026, from 2 to 3:20 p.m.",
+    "The last one is December 30, from noon to 1:20 p.m.",
+    "The full schedule is at Lakeshore.ca/IceDropIn."
+  ],
+  "whyItMatters": "It is a no-cost outing for families over the holidays.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "00:06",
+  "author": "WindsorIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [
+    "Lakeshore"
+  ],
+  "townWide": false,
+  "seoTitle": "Lakeshore free sponsored holiday skates",
+  "seoDescription": "Local businesses and groups are covering the cost of seven public skates over the holidays.",
+  "keyDates": [
+    {
+      "date": "2026-12-20",
+      "precision": "day",
+      "label": "First free sponsored skate, 2 to 3:20 p.m.",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-30",
+      "precision": "day",
+      "label": "Last free sponsored skate",
+      "kind": "event"
+    }
+  ],
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "Lakeshore said on December 15, 2026 that it is offering free holiday skates, each sponsored by a local business or organization. The schedule:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "December 20: 2 to 3:20 p.m. (Shoppers Drug Mart Belle River)",
+        "December 21: noon to 1:20 p.m. (Libro Credit Union)",
+        "December 23: noon to 1:20 p.m. (Knights of Columbus Council 4555)",
+        "December 27: 2 to 3:20 p.m. (Skate Lakeshore)",
+        "December 28: noon to 1:20 p.m. (Belle River BIA)",
+        "December 29: noon to 1:20 p.m. (Boralex)",
+        "December 30: noon to 1:20 p.m. (BK Cornerstone)"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The municipality's notice does not name the arena for each session; check Lakeshore.ca/IceDropIn before heading out."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Municipality of Lakeshore",
+      "title": "Free Holiday Sponsored Skates",
+      "url": "https://www.lakeshore.ca/news/posts/free-holiday-sponsored-skates/",
+      "retrieved": "2026-12-19",
+      "published": "2026-12-15"
+    }
+  ],
+  "newsDate": "2026-12-15"
+}
