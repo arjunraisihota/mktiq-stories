@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19T05:03:49.529Z",
+ "version": "2026-12-19T06:36:19.552Z",
  "stories": [
   {
    "slug": "ajax-christmas-tree-curbside-collection-weeks-of-jan-4-and-11-2027",
@@ -67,6 +67,11 @@
    "d": "2026-12-04"
   },
   {
+   "slug": "ajax-library-55-plus-poetry-contest-opens-jan-1-spark-kids-art-show-jan-4",
+   "v": "e9606c511c",
+   "d": "2026-12-19"
+  },
+  {
    "slug": "ajax-library-winter-scavenger-hunt-december-12-to-20",
    "v": "13968298f8",
    "d": "2026-12-12"
@@ -100,6 +105,11 @@
    "slug": "ajax-power-interruption-dec-14-salem-road-buggey-lane-elexicon",
    "v": "eec66d5dca",
    "d": "2026-12-09"
+  },
+  {
+   "slug": "ajax-public-library-holiday-closures-modified-hours-christmas-new-years",
+   "v": "7af61e9f75",
+   "d": "2026-12-19"
   },
   {
    "slug": "ajax-recreation-centres-holiday-hours-closed-dec-25-26-and-jan-1",

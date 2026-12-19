@@ -1,0 +1,67 @@
+{
+  "slug": "ajax-public-library-holiday-closures-modified-hours-christmas-new-years",
+  "review": {
+    "status": "approved",
+    "by": "AjaxIQ Newsroom (automated publishing; not individually reviewed by the publisher)",
+    "at": "2026-12-19"
+  },
+  "headline": "Ajax Public Library branches closed or on modified hours over Christmas and New Year's",
+  "homeHeadline": "Ajax library holiday closures and modified hours",
+  "dek": "The library lists five holiday dates with closures or reduced hours, and curbside pickup at three branches.",
+  "summary": "Ajax Public Library says its branches will be closed or on modified hours on Christmas Eve, Christmas Day, Boxing Day, New Year's Eve and New Year's Day.",
+  "tldr": [
+    "Affected dates are Thursday, December 24; Friday, December 25; Saturday, December 26; Thursday, December 31; and Friday, January 1.",
+    "Curbside pickup is offered at the Main, Audley and McLean branches by calling 905-683-4000.",
+    "The NovelBranch book vending machine in the Ajax Community Centre lobby is self-serve whenever the centre is open."
+  ],
+  "whyItMatters": "Library users planning to borrow or return items over the break should check which days branches are closed or running shorter hours.",
+  "publishedAt": "2026-12-19",
+  "publishedTime": "01:33",
+  "author": "AjaxIQ Newsroom",
+  "topic": "neighbourhoods",
+  "neighbourhoods": [],
+  "townWide": true,
+  "seoTitle": "Ajax Public Library holiday hours 2026-2027",
+  "seoDescription": "Ajax Public Library branches are closed or on modified hours December 24, 25, 26, 31 and January 1; curbside pickup at Main, Audley and McLean.",
+  "body": [
+    {
+      "kind": "section",
+      "heading": "The details",
+      "id": "details"
+    },
+    {
+      "kind": "p",
+      "text": "The library's holiday hours notice lists the following dates on which branches will either be closed or following modified hours:"
+    },
+    {
+      "kind": "list",
+      "items": [
+        "Thursday, December 24 (Christmas Eve)",
+        "Friday, December 25 (Christmas Day)",
+        "Saturday, December 26 (Boxing Day)",
+        "Thursday, December 31 (New Year's Eve)",
+        "Friday, January 1 (New Year's Day)"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "The notice does not break out which of those days are full closures and which have shorter hours, so patrons may want to call ahead at 905-683-4000."
+    },
+    {
+      "kind": "p",
+      "text": "Curbside pickup is available at the Main, Audley and McLean branches. Patrons park near the branch entrance, call 905-683-4000 and enter the extension shown on the curbside pickup sign, and staff bring the items out."
+    },
+    {
+      "kind": "p",
+      "text": "Ajax's branches are Main at 55 Harwood Avenue South, Audley inside the Audley Recreation Centre at 1955 Audley Road North, McLean inside the McLean Community Centre at 95 Magill Drive, and the mostly self-service Grandview Kids Express branch at 1461 Harwood Avenue North. The NovelBranch book vending machine sits in the Ajax Community Centre lobby at 75 Centennial Road and can be used whenever the centre is open."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Ajax Public Library",
+      "title": "Locations and Hours",
+      "url": "https://ajaxlibrary.ca/locations-hours",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
