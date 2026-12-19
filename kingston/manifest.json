@@ -1,11 +1,6 @@
 {
- "version": "2026-12-19T07:06:50.843Z",
+ "version": "2026-12-19T07:10:21.081Z",
  "stories": [
-  {
-   "slug": "frontenac-county-2026-business-awards-jean-aggies-general-store-business-of-year",
-   "v": "63456698d2",
-   "d": "2026-11-12"
-  },
   {
    "slug": "frontenac-county-2027-budget-public-meeting-jan-20-glenburnie",
    "v": "13558f16d0",
@@ -65,11 +60,6 @@
    "slug": "greater-napanee-proposed-2027-water-sewer-rates-3-5-percent",
    "v": "f8db037920",
    "d": "2026-12-18"
-  },
-  {
-   "slug": "kingston-2026-celebrating-accessibility-awards-four-recipients",
-   "v": "4f25bdeb25",
-   "d": "2026-11-17"
   },
   {
    "slug": "kingston-2026-municipal-election-official-results-glenn-mayor-turnout-33-35-percent",
@@ -352,11 +342,6 @@
    "d": "2026-12-15"
   },
   {
-   "slug": "limestone-vice-principal-drew-boyce-inaugural-otip-vice-principal-award",
-   "v": "28d19f47b0",
-   "d": "2026-11-04"
-  },
-  {
    "slug": "loyalist-township-2027-dog-tags-early-bird-15-dollars",
    "v": "6704da1e72",
    "d": "2026-12-15"
@@ -400,12 +385,12 @@
    "slug": "south-frontenac-holiday-hours-garbage-dec-24-jan-4",
    "v": "dd59edd80d",
    "d": "2026-12-15"
-  },
-  {
-   "slug": "united-way-kfla-2026-campaign-raises-4355000-tops-goal",
-   "v": "8bde3dcfce",
-   "d": "2026-11-26"
   }
  ],
- "removed": []
+ "removed": [
+  "frontenac-county-2026-business-awards-jean-aggies-general-store-business-of-year",
+  "kingston-2026-celebrating-accessibility-awards-four-recipients",
+  "limestone-vice-principal-drew-boyce-inaugural-otip-vice-principal-award",
+  "united-way-kfla-2026-campaign-raises-4355000-tops-goal"
+ ]
 }
